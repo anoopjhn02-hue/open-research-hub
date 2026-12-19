@@ -1,0 +1,35 @@
+{
+  "title": "Shade and classroom comfort | Practice exercise",
+  "format": "presentation",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Shaded classrooms recorded lower afternoon temperatures."
+    },
+    {
+      "id": "C2",
+      "text": "Students in shaded rooms reported better concentration."
+    },
+    {
+      "id": "C3",
+      "text": "Solar panels reduced electricity costs."
+    }
+  ],
+  "passages": [
+    {
+      "source_id": "demo-1",
+      "title": "Campus temperatures (fictional classroom exercise)",
+      "tag": "[demo-1 | Results]",
+      "section": "Results",
+      "text": "Shaded classrooms recorded lower afternoon temperatures. The comparison covered two rooms during one week."
+    },
+    {
+      "source_id": "demo-2",
+      "title": "Student survey (fictional classroom exercise)",
+      "tag": "[demo-2 | Page 2]",
+      "page": 2,
+      "text": "Students in shaded rooms did not report better concentration. The survey included only twelve volunteers."
+    }
+  ],
+  "duration_minutes": 5
+}

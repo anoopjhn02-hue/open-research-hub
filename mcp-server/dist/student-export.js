@@ -1,6 +1,7 @@
 import { open, writeFile } from "node:fs/promises";
 import { extname } from "node:path";
 import { studentBrief } from "./trace-input.js";
+import { planWorkspace } from "./workspace.js";
 import { LibraryError } from "./personal.js";
 // Called only from the explicit CLI branch. No filename is accepted from MCP.
 export async function exportStudent(input, output) {
@@ -17,7 +18,10 @@ export async function exportStudent(input, output) {
     finally {
         await file.close();
     }
-    const brief = await studentBrief(JSON.parse(raw.replace(/^\uFEFF/, "")));
+    const config = JSON.parse(raw.replace(/^\uFEFF/, ""));
+    const brief = config?.duration_minutes !== undefined || config?.word_count !== undefined
+        ? await planWorkspace(config)
+        : await studentBrief(config);
     const ext = extname(output).toLowerCase();
     if (ext !== ".md" && !(ext === ".pptx" && brief.format === "presentation"))
         throw new LibraryError("Use .md for a brief or .pptx for presentation input.");

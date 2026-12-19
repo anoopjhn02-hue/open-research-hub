@@ -1,5 +1,6 @@
 import { createRequire } from "node:module";
 import type { prepareStudy } from "./study.js";
+import { referencesPerSlide, type PlanStep } from "./workspace.js";
 
 const ink = "102F37",
   paper = "FAF9F3",
@@ -20,11 +21,12 @@ function preview(s: string, max: number) {
 }
 
 export async function renderDeck(
-  brief: ReturnType<typeof prepareStudy>,
+  brief: ReturnType<typeof prepareStudy> & { plan?: PlanStep[] },
 ): Promise<Uint8Array> {
   // Load the documented CommonJS constructor only when exporting a deck.
-  const PptxGenJS: typeof import("pptxgenjs").default =
-    createRequire(import.meta.url)("pptxgenjs");
+  const PptxGenJS: typeof import("pptxgenjs").default = createRequire(
+    import.meta.url,
+  )("pptxgenjs");
   const deck = new PptxGenJS();
   deck.layout = "LAYOUT_WIDE";
   deck.author = "Open Research Hub";
@@ -73,7 +75,14 @@ export async function renderDeck(
     text(label, 0.72, 0.35, 10.95, 0.3, 13, accent, true);
     text(number(++page), 12.12, 0.35, 0.48, 0.3, 13, accent, true);
     rule(0.82);
-    return { text, rule, notes: (s: string) => slide.addNotes(clean(s)) };
+    const step = brief.plan?.find((s) => s.physical_slide === page);
+    function notes(s: string) {
+      const rehearsal = step
+        ? [`${step.budget} seconds`, step.cue, step.question, ""].join("\n")
+        : "";
+      slide.addNotes(clean(rehearsal + s));
+    }
+    return { text, rule, notes };
   }
 
   const cover = sheet("OPEN RESEARCH HUB     /     STUDENT BRIEF", true);
@@ -186,8 +195,9 @@ export async function renderDeck(
     check.text(number(i + 1), 0.72, y + 0.1, 0.8, 0.87, 19, mint, true);
     check.text(item, 1.6, y + 0.1, 10.95, 0.87, 19);
   });
-  for (let i = 0; i < brief.references.length; i += 4) {
-    const group = brief.references.slice(i, i + 4);
+  if (brief.plan) check.notes("");
+  for (let i = 0; i < brief.references.length; i += referencesPerSlide) {
+    const group = brief.references.slice(i, i + referencesPerSlide);
     const { text, notes, rule } = sheet(
       "REFERENCES     /     VERIFY BEFORE CITING",
     );

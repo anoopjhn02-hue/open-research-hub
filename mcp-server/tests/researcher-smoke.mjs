@@ -20,6 +20,36 @@ export async function checkResearcherTools(client, home) {
     passages: example.passages,
   });
   assert.equal(checked.status, "matched");
+  const plan = await call("plan_research_workspace", {
+    ...example,
+    title: "Noise",
+    format: "presentation",
+    duration_minutes: 3,
+  });
+  assert.equal(
+    plan.plan.reduce((n, row) => n + row.budget, 0),
+    180,
+  );
+  assert.equal(plan.plan[1].physical_slide, 2);
+  const assignment = await call("plan_research_workspace", {
+    ...example,
+    title: "Noise",
+    format: "assignment",
+    word_count: 817,
+  });
+  assert.equal(assignment.total, 817);
+  assert(assignment.plan.some((row) => row.kind === "counterargument"));
+  const audit = await call("check_workspace_evidence", {
+    ...example,
+    traces: [plan.sections[0].trace],
+    claims: [{ id: "c1", text: "A revised claim." }],
+  });
+  assert.equal(audit.checks[0].status, "claim_changed");
+  const rehearsal = await client.getPrompt({
+    name: "rehearse_presentation",
+    arguments: { topic: "Noise" },
+  });
+  assert.match(rehearsal.messages[0].content.text, /plan_research_workspace/);
   const practice = await call("prepare_viva", example);
   assert.equal(practice.questions.length, 1);
   assert(!("hints" in practice));

@@ -123,7 +123,7 @@ const numbers = (s: string) =>
       /[+\-−]?\d+(?:[.,]\d+)*(?:\s*(?:%|(?:mg|kg|g|ml|km|ms|cm|mm|hours?|days?|weeks?|months?|years?)\b))?/gu,
     )
     ?.map((n) => n.replace(/\s+/g, "")) ?? [];
-function cautions(claim: string, quote: string) {
+export function cautions(claim: string, quote: string) {
   const flags: string[] = [];
   if (
     /\b(no|not|never|neither|without|cannot|failed to|lack(?:s|ed|ing)?|omitted|absent)\b|n['’]t\b/i.test(

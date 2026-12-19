@@ -1,4 +1,5 @@
 import { createRequire } from "node:module";
+import { referencesPerSlide } from "./workspace.js";
 const ink = "102F37", paper = "FAF9F3", jade = "08675D", mint = "A8EACB", rust = "A53D16";
 const number = (i) => String(i).padStart(2, "0");
 // Keep XML controls out of the document. Full original fields remain in the trace.
@@ -47,7 +48,14 @@ export async function renderDeck(brief) {
         text(label, 0.72, 0.35, 10.95, 0.3, 13, accent, true);
         text(number(++page), 12.12, 0.35, 0.48, 0.3, 13, accent, true);
         rule(0.82);
-        return { text, rule, notes: (s) => slide.addNotes(clean(s)) };
+        const step = brief.plan?.find((s) => s.physical_slide === page);
+        function notes(s) {
+            const rehearsal = step
+                ? [`${step.budget} seconds`, step.cue, step.question, ""].join("\n")
+                : "";
+            slide.addNotes(clean(rehearsal + s));
+        }
+        return { text, rule, notes };
     }
     const cover = sheet("OPEN RESEARCH HUB     /     STUDENT BRIEF", true);
     cover.text(brief.title, 0.72, 1.18, 11.8, 3.45, brief.title.length > 90 ? 33 : 46, paper, false, true);
@@ -96,8 +104,10 @@ export async function renderDeck(brief) {
         check.text(number(i + 1), 0.72, y + 0.1, 0.8, 0.87, 19, mint, true);
         check.text(item, 1.6, y + 0.1, 10.95, 0.87, 19);
     });
-    for (let i = 0; i < brief.references.length; i += 4) {
-        const group = brief.references.slice(i, i + 4);
+    if (brief.plan)
+        check.notes("");
+    for (let i = 0; i < brief.references.length; i += referencesPerSlide) {
+        const group = brief.references.slice(i, i + referencesPerSlide);
         const { text, notes, rule } = sheet("REFERENCES     /     VERIFY BEFORE CITING");
         group.forEach((r, j) => {
             const y = 1.05 + 1.54 * j;
