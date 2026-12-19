@@ -1,6 +1,6 @@
 # Discovery and provider decisions
 
-Reviewed against [2bb8eff](https://github.com/anoopjhn02-hue/open-research-hub/tree/2bb8eff) for P6.4. This is a decision record for the source checkout. The public npm and Registry version 0.21.0 has a smaller interface. Provider limits change. Consult the linked official terms before scaling or redistributing data. An unresolved limit or license is never permission.
+Reviewed against [2bb8eff](https://github.com/anoopjhn02-hue/open-research-hub/tree/2bb8eff) for P6.4. This is a decision record for the source checkout. Version 0.21.0 had a smaller interface. Provider limits change. Consult the linked official terms before scaling or redistributing data. An unresolved limit or license is never permission.
 
 ## Decisions before implementation
 

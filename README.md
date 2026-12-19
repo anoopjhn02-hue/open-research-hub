@@ -8,13 +8,13 @@
 
 [Explore papers](https://anoopjhn02-hue.github.io/open-research-hub/) · [Try the evidence demo](https://anoopjhn02-hue.github.io/open-research-hub/demo.html) · [Set up your AI client](https://anoopjhn02-hue.github.io/open-research-hub/install.html) · [Check compatibility](P58-RESULTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Public beta** · 66 tools on npm · 69 tools in the source checkout · 6 subjects · 600 papers in the tested snapshot · [Changelog](CHANGELOG.md)
+**Public beta** · 69 tools in 0.22.0 · 6 subjects · 600 papers in the tested snapshot · [Changelog](CHANGELOG.md)
 
 **Have two minutes?** [Try a beta task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html). Compare two papers or check a claim without an AI account. If you use an MCP client, tell us whether you could find and run a tool. A stopped attempt is useful too. Review the draft locally. Sharing it in a public GitHub issue is optional.
 
 ## Discover a field and check a claim
 
-These features are in the **0.22.0 GitHub source**. The npm and MCP Registry release remains 0.21.0. See [provider decisions, limits and licenses](PROVIDERS.md).
+These features require **0.22.0** or newer. See [provider decisions, limits and licenses](PROVIDERS.md).
 
 1. Ask your client for the `research_anything` prompt with a question. The client can suggest English search terms while retaining the original question, titles and quotations.
 2. Call `search_openalex_field` with `{}` to browse 26 fields offline. Try `{"field_id":17}` for its subfields. Adding `"query":"information retrieval"` sends a bounded open-access search to OpenAlex. The bundled paper collection stays the same. The server reuses its 15-minute memory cache and supports an optional `OPENALEX_API_KEY`.
@@ -52,12 +52,14 @@ For a guided start, use the `research_coach` prompt or call `plan_research_workf
 
 Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recommended. No Python, GitHub token, hosted server or paid AI API is required. This is a **local stdio** server. Use a client that can launch local commands. A GitHub URL alone is not a remote MCP endpoint.
 
-**[npm 0.21.0](https://www.npmjs.com/package/open-research-hub-mcp/v/0.21.0) · [Official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.anoopjhn02-hue%2Fopen-research-hub/versions/0.21.0)** — Use command `npx` with arguments `["-y","open-research-hub-mcp@0.21.0"]`. The npm edition includes 600 records with source links and omits abstract text. Offline search results can differ from the GitHub edition below.
+Check availability before installing. If 0.22.0 is unavailable, use the pinned GitHub archive below.
+
+**[npm 0.22.0](https://www.npmjs.com/package/open-research-hub-mcp/v/0.22.0) · [Official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.anoopjhn02-hue%2Fopen-research-hub/versions/0.22.0)** — Use command `npx` with arguments `["-y","open-research-hub-mcp@0.22.0"]`. The npm edition includes 600 records with source links and omits abstract text. Offline search results can differ from the GitHub edition below.
 
 Test npm from a folder outside this repository. Inside the checkout, npx can resolve the local project instead. After building from source, use `node mcp-server/dist/index.js --doctor` there.
 
 ```sh
-npx -y open-research-hub-mcp@0.21.0 --doctor
+npx -y open-research-hub-mcp@0.22.0 --doctor
 ```
 
 ### GitHub archive option
