@@ -62,7 +62,7 @@ npx -y open-research-hub-mcp@0.21.0 --doctor
 
 ### GitHub archive option
 
-The examples pin the tested [0.21.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/86d05daf3c0cc7507ea3b5d5bb0939627919a403). Copy the server entry into your existing settings. Keep other servers in place.
+The examples pin the tested [0.22.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/517b85f1018fb94447cd1f373a2d65e637b88cb7). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
 
@@ -71,7 +71,7 @@ The examples pin the tested [0.21.0 source revision](https://github.com/anoopjhn
 Run this diagnostic in a terminal. The npx launcher may need network access on every start, even after installation. For offline use, [build once](P58-GUIDE.md#check-the-installation-first) and run `node mcp-server/dist/index.js --doctor`. Leave `--doctor` out of your client configuration.
 
 ```sh
-npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz --doctor
+npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/517b85f1018fb94447cd1f373a2d65e637b88cb7.tar.gz --doctor
 ```
 
 Look for `"ok": true` in the diagnostic output. This checks the server in isolation. After connecting, ask your client to **call search_library with limit 1 and show the returned paper title and ID**. Check the tool result. If setup fails, [report the failing stage](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=compatibility.yml) using a public example. Omit logs, paths and credentials.
@@ -79,7 +79,7 @@ Look for `"ok": true` in the diagnostic output. This checks the server in isolat
 ### Codex
 
 ```sh
-codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz
+codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/517b85f1018fb94447cd1f373a2d65e637b88cb7.tar.gz
 ```
 
 Open a new session and ask **“Use search_library to find three papers with GitHub links. Verify the first paper's references and tell me what I can learn from its repository.”**
@@ -91,7 +91,7 @@ Check registration with `codex mcp get open-research-hub`. Remove it with `codex
 Run this from the project where you want the server available. Check registration with `claude mcp list` and try the search above. Remove the entry with `claude mcp remove open-research-hub` in the same project.
 
 ```sh
-claude mcp add --transport stdio open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz
+claude mcp add --transport stdio open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/517b85f1018fb94447cd1f373a2d65e637b88cb7.tar.gz
 ```
 
 ### Claude Desktop, Cursor, Gemini CLI and compatible clients
@@ -103,7 +103,7 @@ Merge the entry into the client's MCP configuration, keeping existing servers. R
   "mcpServers": {
     "open-research-hub": {
       "command": "npx",
-      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz"]
+      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/517b85f1018fb94447cd1f373a2d65e637b88cb7.tar.gz"]
     }
   }
 }
@@ -220,7 +220,7 @@ Use `get_benchmark_report` with `{}` to see the recorded SciFact comparison. The
 
 Try “Use assess_research_quality online for PMC1817752 as an observational study. Focus on citation rate. Show the evidence for confounding and missing data, explain what remains unclear and cite the paragraph numbers.” The `critical_appraisal` prompt guides this process.
 
-1. Call `get_quality_checklist` with study_design. Choose general, randomized_trial, observational, systematic_review, machine_learning or qualitative. Use general when unsure. These are original educational prompts. They do not certify study quality or implement a validated risk-of-bias instrument.
+1. Call `get_quality_checklist` with study_design. Choose general, randomized_trial, observational, systematic_review, machine_learning, qualitative, law, economics, humanities, engineering or education. Use general when unsure. These are original educational prompts. They do not certify study quality or implement a validated risk-of-bias instrument.
 2. Call `assess_research_quality` with one result as outcome. For offline processing supply text only as the source. For an open PMC body supply identifier and online=true. The outcome is a label. The tool scans all available paragraphs with English cues. A cue may refer to another study or a negated statement. Check the text around each hit. Unknown means the scan found no cue.
 
 ```json
