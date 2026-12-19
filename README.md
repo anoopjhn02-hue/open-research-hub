@@ -12,20 +12,20 @@ Explore [thesis planning](P56-GUIDE.md), the [presentation and assignment worksp
 
 Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recommended. No Python, GitHub token, hosted server or paid AI API is required. This is a **local stdio** server. Use a client that can launch local commands. A GitHub URL alone is not a remote MCP endpoint.
 
-The examples pin the tested [0.19.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/6c4a2762db04b34898f3bc49b3dce20bad2c36f1). Copy the server entry into your existing settings. Keep other servers in place.
+The examples pin the tested [0.20.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/f9320f42afd4421843c593c8b88f4911784b91a3). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
 
-From a built checkout, run this diagnostic in a terminal. Leave `--doctor` out of your client configuration.
+Run this diagnostic in a terminal. First use needs internet to install the package. The check itself works offline. Leave `--doctor` out of your client configuration.
 
 ```sh
-node mcp-server/dist/index.js --doctor
+npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/f9320f42afd4421843c593c8b88f4911784b91a3.tar.gz --doctor
 ```
 
 ### Codex
 
 ```sh
-codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/6c4a2762db04b34898f3bc49b3dce20bad2c36f1.tar.gz
+codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/f9320f42afd4421843c593c8b88f4911784b91a3.tar.gz
 ```
 
 Open a new session and ask **“Use search_library to find three papers with GitHub links. Verify the first paper's references and tell me what I can learn from its repository.”**
@@ -41,7 +41,7 @@ Merge the entry into the client's MCP configuration, keeping existing servers. R
   "mcpServers": {
     "open-research-hub": {
       "command": "npx",
-      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/6c4a2762db04b34898f3bc49b3dce20bad2c36f1.tar.gz"]
+      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/f9320f42afd4421843c593c8b88f4911784b91a3.tar.gz"]
     }
   }
 }

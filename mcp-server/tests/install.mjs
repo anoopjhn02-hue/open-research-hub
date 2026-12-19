@@ -12,10 +12,15 @@ import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js"
 import assert from "node:assert/strict";
 const spec = process.argv[2];
 if (!spec) throw Error("Pass an npm tarball path or release URL");
+// Older npx versions try to execute absolute archive paths as shell commands.
+// Preserve the documented short invocation for the GitHub URL.
+const launch = spec.startsWith("https://")
+  ? ["-y", spec]
+  : ["-y", "--package=" + spec, "open-research-hub-mcp"];
 const client = new Client({ name: "installation-test", version: "1" });
 const transport = new StdioClientTransport({
   command: "npx",
-  args: ["-y", spec],
+  args: launch,
   env: { ...process.env, RESEARCH_HUB_HOME: home },
 });
 try {
@@ -25,7 +30,7 @@ try {
   await checkResearcherTools(client, home);
   // Use the installed server's CLI through npx without shell interpolation.
   const { sync: run } = createRequire(import.meta.url)("cross-spawn");
-  const diagnostic = run("npx", ["-y", spec, "--doctor"], {
+  const diagnostic = run("npx", [...launch, "--doctor"], {
     env: { ...process.env, RESEARCH_HUB_HOME: home },
     timeout: 120000,
     encoding: "utf8",
@@ -39,8 +44,7 @@ try {
   const exported = run(
     "npx",
     [
-      "-y",
-      spec,
+      ...launch,
       "--student-export",
       fileURLToPath(
         new URL("../../examples/student-brief.json", import.meta.url),
@@ -221,7 +225,7 @@ try {
     await resumed.connect(
       new StdioClientTransport({
         command: "npx",
-        args: ["-y", spec],
+        args: launch,
         env: { ...process.env, RESEARCH_HUB_HOME: home },
       }),
     );
