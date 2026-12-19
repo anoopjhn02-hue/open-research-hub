@@ -1,0 +1,28 @@
+# Contributing to Open Research Hub
+
+## Suggest a dataset without writing code
+
+[Open a dataset suggestion](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=dataset.yml) or [report a correction](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=correction.yml). Issues are public. Share only the canonical landing page and public metadata. Do not attach files, records about individuals, private links or keys.
+
+A local MCP client can call **prepare_dataset_contribution** to validate a proposed record. It checks structure and duplicate IDs against the installed snapshot. It cannot verify what a license covers. It never opens an issue or sends your draft anywhere. Copy the checked record into the form after reviewing the source.
+
+## Submit a pull request
+
+1. Fork the repository and create a branch. Check existing suggestions and search [the catalog](mcp-server/src/community.json) for the provider ID and DOI.
+2. Add one object to `mcp-server/src/community.json`. Keep stable IDs. Use a numeric Zenodo record ID as a string, or a Hugging Face dataset ID in owner/name form. Only direct public, ungated dataset pages are eligible.
+3. Use the exact public title, one [subject slug](mcp-server/src/domains.json), 1–10 distinct short keywords and your actual UTC check date (YYYY-MM-DD). Include the dataset DOI if available. Use the provider license identifier from [the allowlist](mcp-server/src/community.ts). Normalize Zenodo cc-zero to cc0-1.0. Never guess a license or copy a linked paper's license.
+4. From `mcp-server`, run the commands below with Node 22.13+ and npm. Commit the source JSON and generated `dist/community.json` together. Daily paper refreshes do not overwrite this catalog.
+5. In the PR describe one useful query, link the provider page and point to its license statement. Do not change unrelated records or install scripts.
+
+```sh
+npm ci
+npm run build
+npm test
+node tests/connect.mjs
+```
+
+## Review and corrections
+
+Reviewers check the provider page, identifiers, file availability without a gate, dataset-specific license, relevance, duplicates and privacy risks. If these are unclear, request clarification or leave the record out. CI validates structure, dates, duplicate detection and build parity. Human review is still needed. Suggestions enter the catalog only via a merged change. Pinned installations need an updated revision to see additions.
+
+For code changes, include a regression test and rebuild dist. Test a provider outage with a mock. Live checks are optional and contact external services. Never execute code linked from a paper as part of validation. For changes to the paper pipeline also run `python -m pytest scripts` and `python scripts/verify.py` from the root with the project requirements installed.

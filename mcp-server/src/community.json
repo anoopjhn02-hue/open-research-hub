@@ -1,0 +1,65 @@
+[
+  {
+    "provider": "huggingface",
+    "id": "rajpurkar/squad",
+    "title": "SQuAD",
+    "domain": "computer-science",
+    "license": "cc-by-sa-4.0",
+    "checked_on": "2026-12-19",
+    "keywords": [
+      "question answering",
+      "reading comprehension",
+      "natural language processing"
+    ]
+  },
+  {
+    "provider": "zenodo",
+    "id": "15567657",
+    "title": "SM2RAIN–Dual: A Global Rainfall Fusion Product Derived from Multi-Source Satellite Soil Moisture Observations",
+    "domain": "engineering-climate",
+    "license": "cc-by-4.0",
+    "checked_on": "2026-12-19",
+    "keywords": ["rainfall", "climate", "soil moisture", "satellite"],
+    "doi": "10.5281/zenodo.15567657"
+  },
+  {
+    "provider": "zenodo",
+    "id": "23880336",
+    "title": "Inflation and Its Impact on Young People",
+    "domain": "economics-finance",
+    "license": "cc-by-4.0",
+    "checked_on": "2026-12-19",
+    "keywords": ["inflation", "economics", "youth"],
+    "doi": "10.5281/zenodo.23880336"
+  },
+  {
+    "provider": "zenodo",
+    "id": "7926078",
+    "title": "Galaxies simulated with GALFORM",
+    "domain": "physics-math",
+    "license": "cc-by-4.0",
+    "checked_on": "2026-12-19",
+    "keywords": ["galaxies", "astronomy", "simulation"],
+    "doi": "10.5281/zenodo.7926078"
+  },
+  {
+    "provider": "zenodo",
+    "id": "25381371",
+    "title": "Supplementary material for \"Bridging the Attainment Gap: Transforming Education in Africa in the 21st Century\"",
+    "domain": "social-sciences",
+    "license": "cc-by-4.0",
+    "checked_on": "2026-12-19",
+    "keywords": ["education", "Africa", "attainment"],
+    "doi": "10.5281/zenodo.25381371"
+  },
+  {
+    "provider": "zenodo",
+    "id": "23946353",
+    "title": "European Health Care Expenditure from EUROSTAT",
+    "domain": "health-medicine",
+    "license": "cc-by-4.0",
+    "checked_on": "2026-12-19",
+    "keywords": ["health", "expenditure", "Europe", "Eurostat"],
+    "doi": "10.5281/zenodo.23946353"
+  }
+]

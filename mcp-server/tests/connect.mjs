@@ -12,6 +12,9 @@ try {
     { resources } = await client.listResources();
   assert.equal(resources.length, 6);
   for (const name of [
+    "semantic_search",
+    "discover_datasets",
+    "prepare_dataset_contribution",
     "get_research_graph",
     "get_citation_network",
     "check_reproducibility",
@@ -44,6 +47,30 @@ try {
     assert(r.structuredContent);
     return JSON.parse(r.content[0].text);
   }
+  const semantic = await call("semantic_search", {
+    query: "federated learning",
+  });
+  assert(semantic.documents > 0);
+  const catalog = await call("discover_datasets", { query: "rainfall" });
+  assert(catalog.results.some((r) => r.id === "15567657"));
+  const draft = await call("prepare_dataset_contribution", {
+    provider: "zenodo",
+    id: "15567657",
+    title: "Existing dataset",
+    domain: "engineering-climate",
+    license: "cc-by-4.0",
+    checked_on: "2026-12-19",
+    keywords: ["rainfall"],
+  });
+  assert.equal(draft.submitted, false);
+  assert.equal(draft.valid, false);
+  console.log(
+    "Offline search",
+    semantic.documents,
+    semantic.results[0]?.title,
+    "Catalog",
+    catalog.results.length,
+  );
   const papers = await call("search_library", { asset: "github" });
   console.log(papers.total, "papers mentioning GitHub");
   if (papers.results.length) {
@@ -63,6 +90,24 @@ try {
     console.log(result.assets[0].repository);
   }
   if (process.argv.includes("--live")) {
+    for (const query of ["rainfall", "squad"]) {
+      const d = await call("discover_datasets", {
+        query,
+        online: true,
+        include_unconfirmed: query === "rainfall",
+        limit: 8,
+      });
+      console.log(
+        query,
+        [...new Set(d.results.map((r) => r.source))],
+        d.warnings,
+      );
+      assert(
+        d.results.some(
+          (r) => r.source === (query === "rainfall" ? "zenodo" : "huggingface"),
+        ),
+      );
+    }
     const live = await call("get_research_graph", {
       identifiers: ["10.1111/2041-210x.12674"],
       online: true,

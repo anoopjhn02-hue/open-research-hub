@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+import { semanticSearch } from "./semantic.js";
+import { discover } from "./datasets.js";
+import { entryFields, prepare } from "./community.js";
 import { researchGraph } from "./graph.js";
 import { citationNetwork } from "./network.js";
 import { reproducibility } from "./reproducibility.js";
@@ -10,7 +13,7 @@ import { searchLibrary, researchAssets } from "./library.js";
 import { z } from "zod";
 import { domains, type Domain } from "./clients.js";
 import { search, details, full, citations, latest } from "./tools.js";
-const server = new McpServer({ name: "open-research-hub", version: "0.3.0" });
+const server = new McpServer({ name: "open-research-hub", version: "0.4.0" });
 const limit = z.number().int().min(1).max(25).optional(),
   domain = z.enum(Object.keys(domains) as [Domain, ...Domain[]]),
   id = z.string().trim().min(1).max(300);
@@ -219,6 +222,41 @@ server.registerTool(
     },
   },
   (p) => reply(reproducibility(p)),
+);
+server.registerTool(
+  "semantic_search",
+  {
+    description:
+      "Offline hybrid LSA and lexical ranking on the bundled paper titles and available abstracts. No network or model downloads. Prefer English queries. Treat topic-only matches as exploratory.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: { query: id, domain: domain.optional(), limit },
+  },
+  (p) => reply(semanticSearch(p)),
+);
+server.registerTool(
+  "discover_datasets",
+  {
+    description:
+      "Search the bundled community dataset catalog. Set online=true for public Zenodo and ungated Hugging Face records. Add include_unconfirmed=true for DataCite candidates with unverified file access. Metadata only.",
+    annotations: { readOnlyHint: true },
+    inputSchema: {
+      query: id,
+      online: z.boolean().optional(),
+      include_unconfirmed: z.boolean().optional(),
+      limit,
+    },
+  },
+  (p) => reply(discover(p)),
+);
+server.registerTool(
+  "prepare_dataset_contribution",
+  {
+    description:
+      "Validate a metadata draft for human review against the bundled catalog. Provide public provider ID, title, domain, license, date checked (YYYY-MM-DD), keywords and optional DOI. Does not publish, contact providers or write files.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: entryFields,
+  },
+  (p) => reply(Promise.resolve(prepare(p))),
 );
 server.registerPrompt(
   "study_paper",

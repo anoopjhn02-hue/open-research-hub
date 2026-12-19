@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**12 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**15 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -63,6 +63,16 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 | `10.1111/2041-210x.12674` | `dataset_doi` = `10.5061/dryad.d0gm2` | Which direction does the registered relation point? |
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
+
+### Offline search, datasets and contributions
+
+First installation requires internet access. For offline startup, point your client at the installed root package's `mcp-server/dist/index.js` with Node. The nested server package alone lacks the paper snapshots. Your AI client may still use a cloud model.
+
+- Ask “Use `semantic_search` for federated learning, limit 5. Explain the matches in my language.” The tool searches bundled titles and available abstracts even if BASE_PAGES_URL is set. Try English keywords and check which terms matched.
+- Ask “Use `discover_datasets` for rainfall.” The offline catalog starts with six records, one per subject. Set `online: true` to send the query to Zenodo and Hugging Face instead. Also set `include_unconfirmed: true` to include DataCite records with unconfirmed file access. Check source licenses before reuse. No dataset files are downloaded.
+- Ask “Use `prepare_dataset_contribution` to check my proposed dataset metadata and flag duplicates.” Review the draft and [submit a suggestion or correction](CONTRIBUTING.md). Publication requires human review.
+
+See [methods and limits](RESEARCH.md#offline-search-and-open-datasets).
 
 ### Build from source
 

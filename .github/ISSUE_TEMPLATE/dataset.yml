@@ -1,0 +1,35 @@
+name: Suggest an open dataset
+description: Propose a public Zenodo or Hugging Face dataset for the offline catalog.
+title: "[Dataset] "
+body:
+  - type: markdown
+    attributes:
+      value: Submit public metadata only. Do not attach files, personal information, private URLs, access tokens or data samples.
+  - type: input
+    id: source
+    attributes:
+      label: Public dataset page
+      description: Provide the Zenodo record or Hugging Face dataset page, without access parameters.
+    validations:
+      required: true
+  - type: textarea
+    id: metadata
+    attributes:
+      label: Title, subject and keywords
+      description: Optionally paste a record from prepare_dataset_contribution.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Access and license evidence
+      description: Give the license name, where it is stated, the date you checked and one learning use.
+    validations:
+      required: true
+  - type: checkboxes
+    id: access
+    attributes:
+      label: Public access
+      options:
+        - label: I checked that the record is publicly available without requesting access.
+          required: true

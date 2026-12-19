@@ -14,6 +14,9 @@ try {
   const { tools } = await client.listTools();
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
+    "semantic_search",
+    "discover_datasets",
+    "prepare_dataset_contribution",
     "get_research_graph",
     "get_citation_network",
     "check_reproducibility",
@@ -21,6 +24,16 @@ try {
     assert(tools.some((t) => t.name === name));
   const resources = (await client.listResources()).resources;
   assert.equal(resources.length, 6);
+  const offline = await client.callTool({
+    name: "semantic_search",
+    arguments: { query: "federated learning" },
+  });
+  assert(offline.structuredContent.documents > 0);
+  const datasets = await client.callTool({
+    name: "discover_datasets",
+    arguments: { query: "rainfall" },
+  });
+  assert(datasets.structuredContent.results.length > 0);
   const data = await client.callTool({
     name: "search_library",
     arguments: { limit: 1 },

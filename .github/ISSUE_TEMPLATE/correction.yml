@@ -1,0 +1,17 @@
+name: Correct a research record
+description: Flag a broken link, incorrect relationship, citation or license issue.
+title: "[Correction] "
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Paper identifier or dataset URL
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: What should change?
+      description: Describe the current claim, corrected information and public source. For privacy issues avoid repeating sensitive details.
+    validations:
+      required: true

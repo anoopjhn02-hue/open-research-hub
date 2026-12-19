@@ -64,3 +64,19 @@ The tool queries [OpenAlex citations](https://help.openalex.org/data/works/citat
 The [NeurIPS checklist](https://neurips.cc/public/guides/PaperChecklist) asks for commands, environment details, access to data and compute requirements. Filename patterns and README line numbers are starting points for those questions. A README may include unrelated commands. The tool does not inspect test outcomes, download datasets, run code or reproduce measurements. It returns execution = not_run and no numeric score. Check actual rights, data versions, preprocessing, hardware, seeds, evaluation metrics and expected tolerances separately.
 
 A check uses up to four ordinary GitHub API requests before retries, subject to [public limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api). For a repeatable example use repository anoopjhn02-hue/open-research-hub at [9528330](https://github.com/anoopjhn02-hue/open-research-hub/tree/9528330cfa42f3797fb60b7cb6cd32981997b020). The live test found a lockfile, CI and tests, without inferring experimental reproducibility.
+
+## Offline search and open datasets
+
+[Latent semantic analysis](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.TruncatedSVD.html) projects sparse term vectors into a smaller space. Our TypeScript implementation uses deterministic subspace iteration on title-weighted TF-IDF vectors from bundled snapshots. It combines latent similarity with direct term and phrase evidence. The index builds once per process without model downloads or API keys.
+
+Topic-only hits are suggestions. Missing abstracts, ambiguous terms and queries in other languages reduce recall. Unseen vocabulary alone yields no hits. Tests include a synthetic topic with no shared query term and block network calls. Retrieval quality across disciplines still needs benchmarking.
+
+### Dataset evidence
+
+- [Zenodo records](https://developers.zenodo.org/) must identify an open dataset and supply a recognized license.
+- Hugging Face distinguishes [gating](https://huggingface.co/docs/hub/en/datasets-gated) from [license metadata](https://huggingface.co/docs/hub/en/repositories-licenses). Require public, ungated status and a single supported license tag.
+- [DataCite queries](https://support.datacite.org/docs/api-queries) restrict results to dataset DOIs. Even a recognized rights statement cannot confirm unrestricted file access. These candidates require explicit opt-in.
+
+Online discovery samples one page per provider and reports failures separately. Restrictive filters will omit some open datasets. Check file-level terms at the source.
+
+[GitHub issue forms](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms) collect evidence for manual review. The [contribution guide](CONTRIBUTING.md) describes duplicate checks, licensing and privacy review. Only the versioned catalog ships with the package. Issues are never ingested automatically.
