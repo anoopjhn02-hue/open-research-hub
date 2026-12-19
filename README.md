@@ -2,7 +2,9 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**48 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**52 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
+
+The five [researcher upgrades](#researcher-upgrades-in-this-checkout) require the local build. The pinned 0.12.0 client examples still use 48 tools.
 
 ## Connect in one step
 
@@ -103,7 +105,27 @@ Ask “Build a Monsoon index for satellite rainfall, then create a living review
 
 Use the `review_updates` prompt to compare the latest two saved versions offline. Check partial coverage before interpreting differences. A missing paper may have moved out of the provider's top results. Local snapshots in personal.sqlite contain queries and metadata, survive source index removal and grow with each refresh. Start a different review to change the protocol. [Methods and limits](RESEARCH.md#living-review-methods).
 
-**Visual prototype.** Download [review-studio.html](review-studio.html) and open it locally. Start with sample counts or paste a single JSON results page from get_living_review_history. Select a version, add checks, annotate with ink or text and save a JSON board before closing. Opening another board replaces the current view. The prototype has no direct access to private MCP data.
+### Researcher upgrades in this checkout
+
+Build from source with `npm --prefix mcp-server ci` and `npm --prefix mcp-server run build`. Launch `node mcp-server/dist/index.js` from the checkout root in your MCP client. No scheduled refreshes are added.
+
+**Check coverage before interpreting changes.** Each source contributes at most 50 records, up to 200 overall. Compare `sampled_count` with `total_available` for each provider. Unknown totals do not imply exhaustive coverage. When `coverage_warning` appears, narrow the search or split it into subtopics in new indexes. Retained batches reflect earlier requests. Explicit builds and refreshes can surface `integrity_leads` from provider metadata. Check the original and notice or journal link yourself. Only returned pages are inspected. An empty list cannot rule out a retraction.
+
+**Export screening results offline.** Call `export_review_prisma_and_citations` with `{"review_name":"Rain watch","version":1}`. Save the returned `markdown`, `bibtex` and `ris` strings locally as UTF-8 .md, .bib and .ris files. Identified counts observed records before deduplication. Screened counts unique records. Included means the metadata met the frozen screening rules. A full PRISMA review also requires human eligibility decisions.
+
+**Retrieve passages only with permission.** For `get_evidence_passages` choose one input below. Add an optional literal `query` or `limit` up to 12. A passage holds at most 1,200 characters. Verify the tagged section or page in context.
+
+| Source | Example input | Access |
+| --- | --- | --- |
+| Europe PMC | `{"source":"pmc","identifier":"PMC1817752","online":true}` | Public JATS body |
+| arXiv | `{"source":"arxiv","identifier":"1706.03762","online":true}` | HTML with abstract fallback |
+| Zotero Desktop | `{"source":"zotero","attachment_key":"ABCD2345","allow_local_pdf":true}` | Replace the example with an attachment key. Enable Desktop's local API and set `RESEARCH_HUB_ZOTERO=local` on the server. |
+
+PDF extraction reads a local text layer only, up to 32 MiB and the first 100 pages. No OCR. The server never uploads the PDF. **The requesting AI client receives the selected excerpts.** Use a local client and model if the text must stay on the device.
+
+**Compare evidence.** Open [Review Studio](review-studio.html) locally. Use `get_living_review_history` for the timeline. Import `read_living_review` evidence or an existing `export_evidence_matrix` result for editing. Keep backups private. The browser cannot write to SQLite. Review the downloaded payload and pass it explicitly to `save_evidence_matrix`.
+
+Supply the review name, version, review revision, custom columns and rows linked by record ID. Each populated cell needs a column, value and citation. For example, a cell might contain `{"column":"Sample","value":"120","citation":"[example | Methods]"}`. Keep full rows across pages. Replacing the matrix requires its current `matrix_revision` and replaces the entire selection. Use `export_evidence_matrix` with review name and version for CSV, Markdown, .excalidraw JSON and Mermaid. Diagram edits do not sync back. Deleting the review removes its stored matrices. Downloaded copies remain.
 
 **For contributors.** The [architecture and roadmap](ARCHITECTURE.md), [visual feasibility study](VISUAL-RESEARCH.md) and [team workflow](AGENTS.md) document the project. The four [Codex roles](.codex/agents) are for a trusted source checkout with project agents enabled. They are separate from the MCP tools installed by npx.
 

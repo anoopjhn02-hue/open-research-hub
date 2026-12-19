@@ -38,8 +38,8 @@ export function paper(w, domain) {
         cited_by_count: w.count ?? null,
     };
 }
-export function alex(w, domain = "general") {
-    if (w.is_retracted || !w.open_access?.is_oa)
+export function alex(w, domain = "general", includeFlagged = false) {
+    if ((w.is_retracted && !includeFlagged) || !w.open_access?.is_oa)
         throw Error("No eligible open-access work");
     const words = [];
     for (const [word, pos] of Object.entries(w.abstract_inverted_index || {}))
@@ -49,7 +49,7 @@ export function alex(w, domain = "general") {
         id: w.id,
         arxiv_url: w.ids?.arxiv,
         title: w.title,
-        authors: w.authorships.map((a) => a.author.display_name),
+        authors: array(w.authorships).map((a) => a.author?.display_name),
         source: "openalex",
         date: w.publication_date,
         venue: w.primary_location?.source?.display_name,
@@ -61,23 +61,29 @@ export function alex(w, domain = "general") {
         count: w.cited_by_count,
     }, domain);
 }
-export async function list(filter, n, domain = "general", query = "") {
+export async function list(filter, n, domain = "general", query = "", observe) {
     const data = await json(works, {
-        filter: "is_oa:true,is_retracted:false" + (filter ? "," + filter : ""),
+        filter: (observe ? "is_oa:true" : "is_oa:true,is_retracted:false") +
+            (filter ? "," + filter : ""),
         per_page: String(n),
         ...(query ? { search: query } : { sort: "cited_by_count:desc" }),
     });
+    observe?.(data.meta?.count, data.results);
     return data.results
-        .filter((w) => w.open_access?.is_oa && !w.is_retracted)
-        .map((w) => alex(w, domain));
+        .filter((w) => w.open_access?.is_oa && (observe || !w.is_retracted))
+        .map((w) => alex(w, domain, !!observe));
 }
-export async function europe(query, n) {
+export async function europe(query, n, observe) {
     const data = await json(pmc + "search", {
-        query: "(" + query + ') AND OPEN_ACCESS:y NOT PUB_TYPE:"Retracted Publication"',
+        query: "(" +
+            query +
+            ") AND OPEN_ACCESS:y" +
+            (observe ? "" : ' NOT PUB_TYPE:"Retracted Publication"'),
         format: "json",
         resultType: "core",
         pageSize: String(n),
     });
+    observe?.(data.hitCount, data.resultList.result);
     return data.resultList.result
         .filter((w) => w.isOpenAccess === "Y")
         .map((w) => {
@@ -98,9 +104,11 @@ export async function europe(query, n) {
         }, "health-medicine");
     });
 }
-export async function arxiv(params, domain) {
+export async function arxiv(params, domain, observe) {
     const xml = await request("https://export.arxiv.org/api/query?" + new URLSearchParams(params));
-    const entries = array(parser.parse(xml).feed.entry);
+    const feed = parser.parse(xml).feed;
+    const entries = array(feed.entry);
+    observe?.(feed.totalResults, entries);
     return entries.map((e) => {
         const id = e.id.split("/abs/")[1];
         if (!id)
@@ -159,7 +167,7 @@ export function sections(xml) {
         .trim();
 }
 export const fullXML = async (id) => sections(await request(pmc + id + "/fullTextXML"));
-export async function crossref(key, n = 0) {
+export async function crossref(key, n = 0, observe) {
     const url = "https://api.crossref.org/works";
     const params = n
         ? {
@@ -171,6 +179,8 @@ export async function crossref(key, n = 0) {
     if (process.env.CONTACT_EMAIL)
         params.mailto = process.env.CONTACT_EMAIL;
     const { message } = await json(n ? url : url + "/" + encodeURIComponent(key), params);
+    if (n)
+        observe?.(message["total-results"], message.items);
     return (n ? message.items : [message]).flatMap((w) => {
         const license = array(w.license).find((l) => /^https?:\/\/creativecommons.org\/(licenses|publicdomain)\//.test(l.URL) &&
             l["content-version"] === "vor" &&

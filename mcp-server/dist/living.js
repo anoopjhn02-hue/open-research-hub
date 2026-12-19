@@ -65,6 +65,8 @@ function present(v) {
         revision: v.revision,
         created: v.created,
         index: v.report.index,
+        coverage_warning: v.report.index.coverage_warning,
+        integrity_leads: v.report.index.integrity_leads,
         screening: v.report.screening,
         changes: v.changes,
         interval_days,
@@ -78,7 +80,7 @@ function exists(db) {
         .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='living_versions'")
         .get();
 }
-function get(db, name, version) {
+export function get(db, name, version) {
     const row = exists(db) &&
         db
             .prepare("SELECT data FROM living_versions WHERE name=? AND (? IS NULL OR version=?) ORDER BY version DESC LIMIT 1")
@@ -190,6 +192,8 @@ export async function historyLiving(input) {
                     revision,
                     created,
                     partial: index.partial,
+                    coverage_warning: index.coverage_warning,
+                    integrity_leads: index.integrity_leads,
                     included: screening.included,
                     ...changes,
                 };
@@ -235,6 +239,10 @@ export async function removeLiving(input) {
     const { review_name, revision } = removeLivingSchema.parse(input);
     return transaction(true, (db) => {
         check(db, review_name, revision);
+        if (db
+            .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='evidence_matrices'")
+            .get())
+            db.prepare("DELETE FROM evidence_matrices WHERE review_name=?").run(review_name);
         const removed_versions = db
             .prepare("DELETE FROM living_versions WHERE name=?")
             .run(review_name).changes;

@@ -7,6 +7,7 @@ import { validDOI } from "./fulltext.js";
 import { arxivId } from "./evidence.js";
 import { LibraryError, transaction } from "./personal.js";
 
+import { integrity, type Lead } from "./integrity.js";
 const providers = ["openalex", "arxiv", "europe_pmc", "crossref"] as const;
 type Provider = (typeof providers)[number];
 const provider = z.enum(providers);
@@ -62,10 +63,13 @@ type Entry = {
 type Batch = {
   source: Provider;
   status: "ok" | "unavailable" | "retained";
+  total_available?: number | null;
+  sampled_count?: number;
   fetched?: string;
   entries: Entry[];
 };
 export type Saved = {
+  integrity_leads?: Lead[];
   index_name: string;
   query: string;
   per_source: number;
@@ -115,10 +119,47 @@ function entry(p: Paper, i: number): Entry[] {
     },
   ];
 }
+function parseTotal(value: unknown): number | null {
+  const n =
+    typeof value === "string" && /^\d+$/.test(value.trim())
+      ? Number(value)
+      : value;
+  return typeof n === "number" && Number.isSafeInteger(n) && n >= 0 ? n : null;
+}
+function coverage(batches: Batch[]) {
+  const warning =
+    "Provider results exceed this bounded sample. Narrow the query or split it into sub-topics before screening.";
+  const sources = batches.map(({ entries, ...meta }) => {
+    const total_available = meta.total_available ?? null,
+      sampled_count = entries.length;
+    return {
+      ...meta,
+      total_available,
+      sampled_count,
+      count: sampled_count,
+      coverage_warning:
+        total_available !== null && total_available > sampled_count
+          ? warning
+          : undefined,
+    };
+  });
+  return {
+    sources,
+    coverage_warning: sources.some((s) => s.coverage_warning)
+      ? warning
+      : undefined,
+  };
+}
 async function fetchBatch(source: Provider, q: string, n: number) {
   const phrase = '"' + q.replace(/["\\]/g, " ") + '"';
+  let total_available: number | null = null;
+  let leads: Lead[] = [];
+  const observe = (value: unknown, records: any[]) => {
+    total_available = parseTotal(value);
+    leads = integrity(source, records.slice(0, n));
+  };
   const papers = await (source === "openalex"
-    ? list("", n, "general", q)
+    ? list("", n, "general", q, observe)
     : source === "arxiv"
       ? arxiv(
           {
@@ -127,11 +168,13 @@ async function fetchBatch(source: Provider, q: string, n: number) {
             sortBy: "relevance",
           },
           "general",
+          observe,
         )
       : source === "europe_pmc"
-        ? europe(phrase, n)
-        : crossref(q, n));
-  return papers.slice(0, n).flatMap(entry);
+        ? europe(phrase, n, observe)
+        : crossref(q, n, observe));
+  const entries = papers.slice(0, n).flatMap(entry);
+  return { leads, entries, total_available, sampled_count: entries.length };
 }
 export function combine(batches: Batch[]) {
   const groups = new Map<string, Array<{ item: Entry; batch: Batch }>>();
@@ -184,10 +227,7 @@ export function summary(s: Saved, rows: ReturnType<typeof combine>) {
   const total = batches.reduce((n, b) => n + b.entries.length, 0);
   return {
     ...info,
-    sources: batches.map(({ entries, ...meta }) => ({
-      ...meta,
-      count: entries.length,
-    })),
+    ...coverage(batches),
     records: total,
     unique: rows.length,
     duplicates: total - rows.length,
@@ -256,24 +296,74 @@ export async function fetchSnapshot(
     sources.map((s) => withoutCache(() => fetchBatch(s, p.query, n))),
   );
   const updated = new Date().toISOString();
+  const signals: Lead[] = [];
   const batches: Batch[] = replies.map((r, i) => {
-    if (r.status === "fulfilled")
+    if (r.status === "fulfilled") {
+      const { leads, ...batch } = r.value;
+      signals.push(...leads);
       return {
         source: sources[i],
         status: "ok",
-        entries: r.value,
+        ...batch,
         fetched: updated,
       };
+    }
     const old = before?.batches[i];
+    if (old?.fetched)
+      signals.push(
+        ...(before?.integrity_leads ?? []).filter(
+          (x) => x.source === old.source,
+        ),
+      );
     return old?.fetched
       ? { ...old, status: "retained" }
-      : { source: sources[i], status: "unavailable", entries: [] };
+      : {
+          source: sources[i],
+          status: "unavailable",
+          entries: [],
+          total_available: null,
+          sampled_count: 0,
+        };
   });
   if (!batches.some((b) => b.status === "ok"))
     throw new LibraryError(
       "All selected providers unavailable. No index changes.",
     );
+  // Europe PMC links often name the original by accession even when we stored a DOI.
+  const aliases = new Map<string, string>();
+  for (const batch of [...(before?.batches ?? []), ...batches]) {
+    if (batch.source !== "europe_pmc") continue;
+    for (const item of batch.entries) {
+      const ids = item.record_url?.match(
+        /^https:\/\/europepmc\.org\/article\/([A-Z]+)\/([\w.-]+)$/,
+      );
+      if (ids) aliases.set("epmc:" + ids[1] + ":" + ids[2], item.id);
+    }
+  }
+  const unique = new Map<string, Lead>();
+  for (const l of signals) {
+    const lead = { ...l, record_id: aliases.get(l.record_id) ?? l.record_id };
+    unique.set(JSON.stringify(lead), lead);
+  }
+  // Never introduce a flagged work, even through a second provider. A work
+  // already under review stays visible when returned with a new warning.
+  const previous = new Set(
+    before?.batches.flatMap((batch) => batch.entries.map((row) => row.id)),
+  );
+  const flagged = new Set(
+    [...unique.values()]
+      .filter((lead) => lead.kind === "retraction")
+      .map((lead) => lead.record_id),
+  );
+  for (const batch of batches) {
+    if (batch.status !== "ok") continue;
+    batch.entries = batch.entries.filter(
+      (row) => !flagged.has(row.id) || previous.has(row.id),
+    );
+    batch.sampled_count = batch.entries.length;
+  }
   return {
+    integrity_leads: [...unique.values()],
     index_name: p.index_name,
     revision: randomUUID(),
     updated,
@@ -331,6 +421,8 @@ export async function searchIndex(input: z.input<typeof searchSchema>) {
     limit = p.limit ?? 10;
   return {
     index,
+    coverage_warning: index.coverage_warning,
+    integrity_leads: index.integrity_leads,
     total: filtered.length,
     results: filtered.slice(offset, offset + limit),
     next_offset: offset + limit < filtered.length ? offset + limit : null,

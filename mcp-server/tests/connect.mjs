@@ -1,3 +1,4 @@
+import { checkResearcherTools } from "./researcher-smoke.mjs";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -191,6 +192,10 @@ try {
     "list_quality_appraisals",
     "compare_quality_appraisals",
     "remove_quality_appraisal",
+    "export_review_prisma_and_citations",
+    "get_evidence_passages",
+    "save_evidence_matrix",
+    "export_evidence_matrix",
     "create_living_review",
     "list_living_reviews",
     "read_living_review",
@@ -256,6 +261,7 @@ try {
     assert(r.structuredContent);
     return JSON.parse(r.content[0].text);
   }
+  await checkResearcherTools(client, home);
   await call("update_personal_paper", {
     id: 1,
     revision: 1,

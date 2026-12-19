@@ -28,6 +28,7 @@ const { chromium } = require("playwright"),
             no_longer_seen: 0,
             partial: false,
             included: 30,
+            coverage_warning: "Narrow this query or split by topic.",
             created: new Date().toISOString(),
           },
         ],
@@ -35,34 +36,50 @@ const { chromium } = require("playwright"),
     );
     await page.click("#load");
     assert.match(await page.innerText("#details"), /3 newly/);
+    assert.match(await page.innerText("#details"), /Narrow this query/);
+    await page.fill(
+      "#raw",
+      JSON.stringify({
+        review_name: "Studio",
+        version: 1,
+        revision: "12345678-1234-4234-8234-123456789012",
+        evidence: [{ id: "doi:10.1234/1", title: "Methods <img src=x>" }],
+      }),
+    );
+    await page.press("#load", "Enter");
     await page.click("summary");
     await page.fill("#task", "മലയാളം");
     await page.press("#task", "Enter");
     await page.check("li input");
-    await page.fill("#note", "സ്കെച്ച്");
-    const pad = page.locator("#pad");
-    await pad.scrollIntoViewIfNeeded();
-    let r = await pad.boundingBox();
-    await page.mouse.move(r.x + 30, r.y + 40);
-    await page.mouse.down();
-    await page.mouse.move(r.x + 170, r.y + 60, { steps: 20 });
-    await page.mouse.up();
-    assert.equal(await page.locator("polyline").count(), 1);
+    await page.fill("#note", "പരിശോധന");
+    assert.equal(await page.locator("#pad,polyline,#matrix img").count(), 0);
+    await page.fill("#columnName", "QA metric");
+    await page.press("#addColumn", "Enter");
+    assert.match(await page.innerText("#matrix"), /QA metric/);
+    await page.fill("#cellValue0", "12");
+    await page.fill("#cellCitation0", "[10.1234/1 | Page 2]");
+    const matrixFile = page.waitForEvent("download");
+    await page.press("#downloadMatrix", "Enter");
+    const payload = JSON.parse(
+      require("node:fs").readFileSync(await (await matrixFile).path(), "utf8"),
+    );
+    assert.equal(payload.rows[0].record_id, "doi:10.1234/1");
+    assert.deepEqual(payload.rows[0].cells, [
+      { column: "QA metric", value: "12", citation: "[10.1234/1 | Page 2]" },
+    ]);
     const file = page.waitForEvent("download");
     await page.click("#save");
     const saved = await (await file).path();
-    await page.click("#undo");
-    assert.equal(await page.locator("polyline").count(), 0);
     await page.reload();
     await page.click("summary");
     await page.setInputFiles("#file", saved);
-    await page.waitForSelector("polyline");
-    assert.equal(await page.inputValue("#note"), "സ്കെച്ച്");
+    await page.getByText("QA metric", { exact: false }).first().waitFor();
+    assert.equal(await page.inputValue("#note"), "പരിശോധന");
     assert(await page.isChecked("li input"));
     await page.fill("#raw", "{}");
     await page.click("#load");
     assert.match(await page.innerText("#feedback"), /Invalid/);
-    assert.equal(await page.locator("polyline").count(), 1);
+    assert.match(await page.innerText("#matrix"), /QA metric/);
     await page.setViewportSize({ width: 375, height: 800 });
     assert(
       await page.evaluate(

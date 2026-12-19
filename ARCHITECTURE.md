@@ -16,7 +16,9 @@ flowchart LR
   DB --> I[Named indexes]
   I -->|baseline copy| L[Versioned reviews]
   L -->|screen and compare| MCP
-  MCP -. future explicit export .-> Board[Local planning board]
+  DB --> Matrix[Versioned evidence matrix]
+  Matrix --> Files[CSV, Markdown, Mermaid and Excalidraw]
+  MCP -. explicit JSON handoff .-> Studio[Offline review studio]
   Board -. local only .-> Notes[(Sketches and decisions)]
 ```
 
@@ -69,10 +71,10 @@ The required fields are id, task, base commit, from, to, finding, evidence URLs,
 | 1 | Architecture, agent roles, research | Review assumptions and agree on schemas before coding |
 | 2 | Versioned living review MCP tools | Refresh a real index, reproduce the baseline, simulate partial outages and stale edits |
 | 3 | Local review timeline and evidence cards | Compare two versions offline by keyboard and inspect sources without a network request |
-| 4 | Linked plan and sketch board | Recover after reload, undo a stroke, navigate without dragging and round-trip an export |
+| 4 | Linked evidence matrix and graph exports | Preserve citations across keyboard edits and verify deterministic one-way diagram exports |
 | 5 | Quality assessment and optional scheduling | Document study-specific criteria, human overrides, consent and stop controls |
 
-The [offline studio](review-studio.html) prototypes timeline selection, a checklist, sketching and board backups. Phases 3–5 still require production hardening, linked evidence and user testing. Reassess usability and privacy after each phase before adding hosted collaboration or background services.
+The [researcher addendum](ADDENDUM.md) supersedes the original sketch proposal in [visual research](VISUAL-RESEARCH.md). The [offline studio](review-studio.html) handles timeline selection, checklist, notes and matrix edits. Explicit JSON handoffs keep browser scripts outside the database trust boundary. Users edit diagrams in external tools. There is no reverse import of diagram changes.
 
 ## Running the team
 

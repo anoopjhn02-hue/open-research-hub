@@ -1,6 +1,6 @@
 {
   "name": "open-research-hub-mcp",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "Find open-access papers and check GitHub and DataCite references over MCP stdio.",
   "license": "MIT",
   "repository": "github:anoopjhn02-hue/open-research-hub",
@@ -17,6 +17,8 @@
     "LICENSE",
     "CONTRIBUTING.md",
     "ARCHITECTURE.md",
+    "ADDENDUM.md",
+    "addendum-briefs.jsonl",
     "BENCHMARK-*.md",
     "QUALITY-PLAN.md",
     "QUALITY-RESEARCH.md",
@@ -29,6 +31,8 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.3",
     "fast-xml-parser": "5.12.1",
+    "htmlparser2": "12.0.0",
+    "pdfjs-dist": "5.7.284",
     "zod": "4.6.7"
   }
 }

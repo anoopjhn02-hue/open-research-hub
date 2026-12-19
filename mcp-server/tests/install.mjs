@@ -1,3 +1,5 @@
+import { checkResearcherTools } from "./researcher-smoke.mjs";
+import manifest from "../../package.json" with { type: "json" };
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -16,6 +18,8 @@ const transport = new StdioClientTransport({
 try {
   await client.connect(transport, { timeout: 120000 });
   const { tools } = await client.listTools();
+  assert.equal(client.getServerVersion().version, manifest.version);
+  await checkResearcherTools(client, home);
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
     "get_quality_checklist",

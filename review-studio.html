@@ -179,17 +179,19 @@
         min-width: 0;
         flex: 1;
       }
-      svg {
+      #matrix {
+        overflow-wrap: anywhere;
+      }
+      #matrix label,
+      #matrix select {
         display: block;
+        margin-top: 15px;
+      }
+      #matrix select {
         width: 100%;
-        aspect-ratio: 2/1;
-        touch-action: none;
-        cursor: crosshair;
-        background: radial-gradient(#bacbc1 0.8px, transparent 1px) 0 0/16px
-          16px;
-        border: 1px solid #ccd6cf;
-        border-radius: 10px;
-        margin: 14px 0;
+      }
+      #matrix button {
+        margin-bottom: 10px;
       }
       textarea {
         width: 100%;
@@ -228,8 +230,8 @@
       </header>
       <h1>Review studio</h1>
       <p>
-        Compare search updates, plan your next checks and sketch connections.
-        This local prototype keeps edits in memory. Save a board before closing.
+        Compare search updates, plan your next checks and compare evidence. This
+        local prototype keeps edits in memory. Save a board before closing.
       </p>
       <section>
         <div class="row">
@@ -239,10 +241,12 @@
         <div id="bars"></div>
         <div id="details" aria-live="polite"></div>
         <details>
-          <summary>Load review history or restore a board</summary>
+          <summary>Load a matrix, review, history or saved board</summary>
           <p>
-            Paste the JSON result of get_living_review_history or open a saved
-            board. Loading replaces the current board. No data is uploaded.
+            Paste the JSON result of get_living_review_history,
+            read_living_review or export_evidence_matrix, or open a saved board.
+            Save your board first. A matrix import replaces the matrix. A
+            history import replaces the board. No data is uploaded.
           </p>
           <input
             type="file"
@@ -273,35 +277,31 @@
           </form>
         </section>
         <section>
-          <div class="row">
-            <h2>Sketchpad</h2>
-            <div>
-              <button id="pen" aria-pressed="true">Ink</button>
-              <button id="accent" aria-pressed="false">Amber</button>
-              <button id="undo" disabled>Undo</button>
-            </div>
-          </div>
-          <svg
-            id="pad"
-            viewBox="0 0 800 400"
-            role="img"
-            aria-label="Freehand research sketch"
-          ></svg>
-          <label for="note">Sketch description or research question</label
+          <h2>Review notes</h2>
+          <label for="note">Research question or notes</label
           ><textarea id="note" rows="2" maxlength="4000"></textarea>
         </section>
       </div>
+      <section>
+        <h2>Evidence matrix</h2>
+        <p>
+          Only supplied papers appear. Add further IDs from the same version as
+          needed. Cite each comparison. Send downloaded matrix JSON to
+          save_evidence_matrix, then use export_evidence_matrix for the latest
+          revision and diagrams.
+        </p>
+        <div id="matrix"></div>
+      </section>
       <p>
         <small
-          >Save board downloads the timeline, checklist, sketch and notes as
+          >Save board downloads the timeline, checklist, matrix and notes as
           JSON. Keep this file private. This page has no access to your MCP
           database.</small
         >
       </p>
     </main>
     <script>
-      const $ = (id) => document.getElementById(id),
-        colors = ["#155849", "#bd5917"];
+      const $ = (id) => document.getElementById(id);
       let rows = [14, 20, 19, 25].map((included, i) => ({
           version: i + 1,
           included,
@@ -315,9 +315,6 @@
           "Read newly observed records",
           "Verify citations before revising conclusions",
         ].map((text) => ({ text, done: false })),
-        lines = [],
-        ink = 0,
-        current = null,
         sample = true;
       function drawHistory() {
         $("mode").textContent = sample ? "Sample history" : "Imported history";
@@ -331,7 +328,8 @@
           b.onclick = () => {
             for (const btn of $("bars").children)
               btn.setAttribute("aria-pressed", String(btn === b));
-            $("details").className = r.partial ? "warn" : "";
+            $("details").className =
+              r.partial || r.coverage_warning ? "warn" : "";
             $("details").textContent =
               (r.created
                 ? new Date(r.created).toISOString().slice(0, 10) + " · "
@@ -345,7 +343,8 @@
                   " changed · " +
                   r.no_longer_seen +
                   " no longer seen") +
-              ". Missing results may reflect ranking or coverage.";
+              ". Missing results may reflect ranking or coverage. " +
+              (r.coverage_warning || "");
           };
           $("bars").append(b);
         }
@@ -386,77 +385,219 @@
         showTasks();
         $("task").focus();
       };
-      const pad = $("pad");
-      function stroke(line) {
-        const node = document.createElementNS(pad.namespaceURI, "polyline");
-        node.setAttribute("fill", "none");
-        node.setAttribute("stroke", colors[line.ink]);
-        node.setAttribute("stroke-linecap", "round");
-        node.setAttribute("stroke-linejoin", "round");
-        node.setAttribute("stroke-width", 5);
-        node.setAttribute("points", line.points.join(" "));
-        pad.append(node);
-        $("undo").disabled = false;
-        return node;
-      }
-      function point(e) {
-        const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(
-          pad.getScreenCTM().inverse(),
+
+      let matrix = null;
+      function parseMatrix(obj) {
+        const { review_name, version, revision, matrix_revision } = obj;
+        const uuid = /^[a-f\d]{8}-(?:[a-f\d]{4}-){3}[a-f\d]{12}$/i;
+        function text(value, max, required = false) {
+          check(
+            typeof value === "string" &&
+              value.length <= max &&
+              (!required || value.trim()),
+          );
+          return value;
+        }
+        text(review_name, 100, true);
+        check(
+          Number.isSafeInteger(version) &&
+            version > 0 &&
+            typeof revision === "string" &&
+            uuid.test(revision),
         );
-        return [
-          Math.max(0, Math.min(Math.round(p.x), 800)),
-          Math.max(0, Math.min(Math.round(p.y), 400)),
-        ];
-      }
-      pad.onpointerdown = (e) => {
-        if (e.button || current) return;
-        if (lines.length >= 500) return alert("Maximum 500 strokes");
-        pad.setPointerCapture(e.pointerId);
-        const line = { ink, points: [point(e), point(e)] };
-        lines.push(line);
-        current = { id: e.pointerId, line, node: stroke(line) };
-      };
-      pad.onpointermove = (e) => {
-        if (current?.id !== e.pointerId || current.line.points.length >= 2000)
-          return;
-        current.line.points.push(point(e));
-        current.node.setAttribute("points", current.line.points.join(" "));
-      };
-      pad.onlostpointercapture =
-        pad.onpointercancel =
-        pad.onpointerup =
-          (e) => {
-            if (current?.id === e.pointerId) current = null;
+        if (matrix_revision !== undefined)
+          check(
+            typeof matrix_revision === "string" && uuid.test(matrix_revision),
+          );
+        const fromReview = Array.isArray(obj.evidence);
+        const columns = fromReview ? [] : obj.columns;
+        const records = fromReview ? obj.evidence : obj.rows;
+        check(
+          Array.isArray(columns) &&
+            columns.length <= 20 &&
+            new Set(columns).size === columns.length,
+        );
+        columns.forEach((c) => text(c, 80, true));
+        check(Array.isArray(records) && records.length <= 200);
+        const rows = records.map((r) => {
+          const cells = fromReview ? [] : r.cells;
+          check(
+            Array.isArray(cells) &&
+              cells.length <= columns.length &&
+              new Set(cells.map((c) => c.column)).size === cells.length,
+          );
+          return {
+            record_id: text(fromReview ? r.id : r.record_id, 500, true),
+            title: text(r.title ?? "", 1500),
+            decision: text(r.decision ?? "", 150),
+            notes: text(r.notes ?? "", 2000),
+            cells: cells.map(({ column, value, citation }) => {
+              check(columns.includes(column));
+              return {
+                column,
+                value: text(value, 400),
+                citation: text(citation, 300),
+              };
+            }),
           };
-      $("undo").onclick = () => {
-        current = null;
-        lines.pop();
-        pad.lastChild?.remove();
-        $("undo").disabled = !lines.length;
-      };
-      for (const [i, id] of ["pen", "accent"].entries())
-        $(id).onclick = () => {
-          ink = i;
-          $("pen").setAttribute("aria-pressed", String(!i));
-          $("accent").setAttribute("aria-pressed", String(!!i));
-        };
-      $("save").onclick = () => {
-        const data = JSON.stringify({
-          format: "hub-board-1",
-          sample,
-          results: rows,
-          tasks,
-          lines,
-          note: $("note").value,
         });
+        check(new Set(rows.map((r) => r.record_id)).size === rows.length);
+        return {
+          review_name,
+          version,
+          revision,
+          matrix_revision,
+          coverage_warning: text(obj.coverage_warning ?? obj.index?.coverage_warning ?? "", 2000),
+          columns,
+          rows,
+        };
+      }
+      function download(data, filename) {
         const a = document.createElement("a");
         a.href = URL.createObjectURL(
-          new Blob([data], { type: "application/json" }),
+          new Blob([JSON.stringify(data)], { type: "application/json" }),
         );
-        a.download = "review-board.json";
+        a.download = filename;
         a.click();
         setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-      };
+      }
+      function drawMatrix(index = 0) {
+        const box = $("matrix");
+        box.replaceChildren();
+        if (!matrix) {
+          box.textContent =
+            "Load read_living_review or export_evidence_matrix JSON above to start.";
+          return;
+        }
+        const { columns, rows } = matrix;
+        function element(tag, id, caption) {
+          const node = document.createElement(tag);
+          if (id) node.id = id;
+          node.textContent = caption;
+          box.append(node);
+          return node;
+        }
+        function field(id, title, max, object = {}, key = id) {
+          const label = element("label", "", title);
+          label.htmlFor = id;
+          const input = element("textarea", id, "");
+          input.rows = 1;
+          input.maxLength = max;
+          input.value = object[key] ?? "";
+          input.oninput = () => {
+            object[key] = input.value;
+          };
+          return input;
+        }
+        element(
+          "h3",
+          "",
+          matrix.review_name +
+            " · v" +
+            matrix.version +
+            " · " +
+            rows.length +
+            " papers",
+        );
+        if (matrix.coverage_warning) element("p", "", matrix.coverage_warning);
+        const column = field("columnName", "New comparison column", 80);
+        element("button", "addColumn", "Add column").onclick = () => {
+          const name = column.value.trim();
+          if (
+            !name ||
+            columns.some((c) => c.toLowerCase() === name.toLowerCase()) ||
+            columns.length >= 20
+          )
+            return alert("Use a unique column name. Maximum 20 columns.");
+          columns.push(name);
+          drawMatrix(index);
+          ($("cellValue" + (columns.length - 1)) || $("columnName")).focus();
+        };
+        const record = field("recordId", "Add paper by stable record ID", 500);
+        element("button", "addRecord", "Add paper").onclick = () => {
+          const record_id = record.value.trim();
+          if (
+            !record_id ||
+            rows.length >= 200 ||
+            rows.some((r) => r.record_id === record_id)
+          )
+            return alert(
+              "Use a unique ID from this review. Maximum 200 papers.",
+            );
+          rows.push({ record_id, cells: [] });
+          drawMatrix(rows.length - 1);
+          $("decision").focus();
+        };
+        const row = rows[index];
+        if (!row) return;
+        const choose = element("select", "paper", "");
+        choose.setAttribute("aria-label", "Paper to compare");
+        rows.forEach((r, i) =>
+          choose.add(new Option(r.record_id + " " + (r.title || ""), i)),
+        );
+        choose.selectedIndex = index;
+        choose.onchange = () => {
+          drawMatrix(choose.selectedIndex);
+          $("paper").focus();
+        };
+        element("p", "", row.title || row.record_id);
+        field("decision", "Screening decision", 150, row, "decision");
+        field("notes", "Paper notes", 2000, row, "notes");
+        columns.forEach((column, i) => {
+          let cell = row.cells.find((c) => c.column === column);
+          if (!cell) {
+            cell = { column, value: "", citation: "" };
+            row.cells.push(cell);
+          }
+          field("cellValue" + i, column, 400, cell, "value");
+          field(
+            "cellCitation" + i,
+            column + " · citation or page",
+            300,
+            cell,
+            "citation",
+          );
+        });
+        element("button", "downloadMatrix", "Download matrix JSON").onclick =
+          () => {
+            if (!columns.length) return alert("Add a comparison column first.");
+            const payload = {
+              ...matrix,
+              coverage_warning: undefined,
+              rows: rows.map(({ record_id, decision, notes, cells }) => ({
+                record_id,
+                decision: decision?.trim() || undefined,
+                notes: notes?.trim() || undefined,
+                cells: cells.filter((c) => c.value.trim() || c.citation.trim()),
+              })),
+            };
+            const missing = payload.rows.findIndex((r) =>
+              r.cells.some((c) => !c.value.trim() || !c.citation.trim()),
+            );
+            if (missing !== -1) {
+              drawMatrix(missing);
+              return alert(
+                "Each populated cell needs both a value and citation. Check the selected paper.",
+              );
+            }
+            if (JSON.stringify(payload).length > 300000)
+              return alert("Shorten the matrix before export.");
+            download(payload, "evidence-matrix.json");
+          };
+      }
+      drawMatrix();
+      $("save").onclick = () =>
+        download(
+          {
+            format: "hub-board-2",
+            sample,
+            results: rows,
+            tasks,
+            matrix,
+            note: $("note").value,
+          },
+          "review-board.json",
+        );
       function check(ok) {
         if (!ok) throw Error();
       }
@@ -464,7 +605,21 @@
         try {
           check(text.length <= 12000000);
           const obj = JSON.parse(text),
-            board = obj.format === "hub-board-1";
+            board = ["hub-board-1", "hub-board-2"].includes(obj.format);
+          if (!board && (obj.rows || obj.evidence)) {
+            matrix = parseMatrix(obj);
+            drawMatrix();
+            $("feedback").textContent =
+              "Loaded matrix. " +
+              (obj.next_offset != null
+                ? "More records exist in later pages. "
+                : "") +
+              (typeof obj.coverage_warning === "string"
+                ? obj.coverage_warning
+                : "");
+            $("raw").value = "";
+            return;
+          }
           check(!obj.format || board);
           const data = obj.results;
           check(Array.isArray(data) && data.length && data.length <= 100);
@@ -492,7 +647,13 @@
                     created.length <= 40 &&
                     Number.isFinite(Date.parse(created))),
               );
+              check(
+                r.coverage_warning == null ||
+                  (typeof r.coverage_warning === "string" &&
+                    r.coverage_warning.length <= 2000),
+              );
               return {
+                coverage_warning: r.coverage_warning,
                 version,
                 included,
                 added,
@@ -505,15 +666,13 @@
             .sort((a, b) => a.version - b.version);
           check(new Set(next.map((r) => r.version)).size === next.length);
           const t = board ? obj.tasks : [],
-            l = board ? obj.lines : [],
+            nextMatrix = board && obj.matrix ? parseMatrix(obj.matrix) : null,
             note = board ? obj.note : "";
           check(
             typeof note === "string" &&
               note.length <= 4000 &&
               Array.isArray(t) &&
-              t.length <= 100 &&
-              Array.isArray(l) &&
-              l.length <= 500,
+              t.length <= 100,
           );
           const cleanTasks = t.map(({ text, done }) => {
             check(
@@ -523,35 +682,22 @@
             );
             return { text, done };
           });
-          const cleanLines = l.map(({ ink, points }) => {
-            check(
-              [0, 1].includes(ink) &&
-                Array.isArray(points) &&
-                points.length <= 2000 &&
-                points.every(
-                  (p) =>
-                    Array.isArray(p) &&
-                    p.length === 2 &&
-                    p.every((n) => Number.isInteger(n) && n >= 0 && n <= 800),
-                ),
-            );
-            return { ink, points };
-          });
-          current = null;
+          matrix = nextMatrix;
           rows = next;
           tasks = cleanTasks;
-          lines = cleanLines;
+          drawMatrix();
           sample = board && obj.sample === true;
           $("note").value = note;
-          pad.replaceChildren();
-          $("undo").disabled = true;
-          lines.forEach(stroke);
+
           showTasks();
           drawHistory();
           $("feedback").textContent =
             "Loaded " +
             rows.length +
             " versions." +
+            (board && obj.lines?.length
+              ? " Legacy sketches omitted. Keep the original file."
+              : "") +
             (obj.next_offset != null
               ? " More history exists. This view contains the supplied page only."
               : "");

@@ -1,0 +1,72 @@
+import assert from "node:assert/strict";
+export async function checkResearcherTools(client, home) {
+  async function call(name, args) {
+    const r = await client.callTool({ name, arguments: args });
+    assert(!r.isError, r.content[0].text);
+    assert(r.structuredContent);
+    return JSON.parse(r.content[0].text);
+  }
+  const denied = await client.callTool({
+    name: "get_evidence_passages",
+    arguments: { source: "pmc", identifier: "PMC1234" },
+  });
+  assert(denied.isError);
+  assert.match(denied.content[0].text, /online|consent|opt.in/i);
+  const { buildIndex } = await import("../dist/multisource.js");
+  const originalHome = process.env.RESEARCH_HUB_HOME,
+    originalFetch = globalThis.fetch;
+  process.env.RESEARCH_HUB_HOME = home;
+  try {
+    globalThis.fetch = async () =>
+      Response.json({
+        meta: { count: 2 },
+        results: [
+          {
+            id: "https://openalex.org/W1",
+            title: "Rainfall",
+            doi: "10.1234/1",
+            open_access: { is_oa: true, oa_url: "https://example.org/1" },
+          },
+        ],
+      });
+    await buildIndex({
+      index_name: "fixture",
+      query: "rainfall",
+      sources: ["openalex"],
+    });
+  } finally {
+    globalThis.fetch = originalFetch;
+    if (originalHome === undefined) delete process.env.RESEARCH_HUB_HOME;
+    else process.env.RESEARCH_HUB_HOME = originalHome;
+  }
+  const fixtureReview = await call("create_living_review", {
+    review_name: "fixture",
+    index_name: "fixture",
+    query: "rainfall",
+  });
+  const reviewRef = { review_name: "fixture", version: 1 };
+  const prisma = await call("export_review_prisma_and_citations", reviewRef);
+  assert.equal(prisma.included, 1);
+  assert.ok(prisma.coverage_warning);
+  const matrix = await call("save_evidence_matrix", {
+    ...reviewRef,
+    revision: fixtureReview.revision,
+    columns: ["Metric"],
+    rows: [
+      {
+        record_id: "doi:10.1234/1",
+        cells: [
+          { column: "Metric", value: "12", citation: "[10.1234/1 | Page 2]" },
+        ],
+      },
+    ],
+  });
+  const exported = await call("export_evidence_matrix", reviewRef);
+  assert.equal(exported.matrix_revision, matrix.matrix_revision);
+  assert.match(exported.csv, /Metric/);
+  await call("remove_living_review", {
+    review_name: "fixture",
+    revision: fixtureReview.revision,
+    confirm: true,
+  });
+}
