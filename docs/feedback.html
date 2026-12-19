@@ -56,6 +56,7 @@ summary { cursor:pointer; font-weight:650 }
       <strong>Open Research Hub</strong>
       <a href="index.html" id="home" hidden>Paper explorer</a>
       <a href="quick-start.html">Quick start</a>
+      <a href="beta.html">Beta tasks</a>
       <span class="eyebrow">Beta feedback</span>
     </nav>
     <div class="hero">
@@ -214,7 +215,8 @@ copy.onclick = async () => {
     message.textContent = "Copy manually using Ctrl+C, Command+C or your device’s Copy action.";
   }
 };
-task.value = "";
+const requestedTask = location.hash.slice(1);
+task.value = Object.hasOwn(prompts, requestedTask) ? requestedTask : "";
 changeTask();
 window.addEventListener("pageshow", event => {
   if (event.persisted) {

@@ -10,6 +10,7 @@ personal.sqlite*
 .preview*
 P60-VIDEO.md
 orh-feedback*.txt
+orh-feedback*.json
 .ruff_cache/
 Open Research Hub.html
 ACTION_PLAN.md

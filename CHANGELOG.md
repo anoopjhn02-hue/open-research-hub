@@ -4,6 +4,8 @@ These entries describe source versions. GitHub tags, npm versions and Registry l
 
 ## Unreleased · First use and feedback
 
+- Add [beta exercises](docs/beta.html), a [facilitator kit](P67-KIT.md) and a [local dashboard](docs/beta-dashboard.html) for reviewed ORH61 reports.
+
 - Add two browser-first [quick starts](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html) with optional MCP tasks.
 - Save a reviewed ORH61 draft locally or share it through a chosen app. Keep the public issue form optional.
 

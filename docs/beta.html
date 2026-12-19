@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Try a research task · Open Research Hub</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#10383a;--paper:#faf8ef;--mint:#bcead4;--apricot:#ffcf96;--line:#ccd9d0}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+.wrap{width:min(1100px,91%);margin:auto}
+header{background:var(--ink);color:var(--paper)}
+nav,.links,footer{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+nav{padding:1rem 0;border-bottom:1px solid #527370}
+nav strong{margin-right:auto}
+a{color:inherit;text-underline-offset:4px;font-weight:650}
+header a{color:var(--mint)}
+.hero{display:grid;grid-template-columns:1.9fr 1fr;align-items:center;gap:1rem;padding:2.6rem 0 3rem}
+svg{width:100%;max-width:300px;justify-self:end}
+h1,h2,h3{font:normal 2rem/1.1 Georgia,serif;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(2.7rem,5.6vw,4.6rem)}
+h2{font-size:clamp(2rem,3.5vw,2.7rem)}
+p{margin:.65rem 0 1rem}
+.hero p{max-width:57ch;margin-bottom:0}
+.tag{display:block;font:700 .82rem/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;margin-bottom:.65rem}
+header .tag{color:var(--apricot)}
+section{margin:2.2rem 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+article{display:flex;flex-direction:column;align-items:start;padding:clamp(1.1rem,2.5vw,2rem);border:1px solid var(--line);background:#fffefa;border-radius:16px;border-top:6px solid #53b993}
+#client article{border-top-color:#e49d4d}
+article p{margin-bottom:1.5rem}
+.links{margin-top:auto}
+.go{border-radius:2rem;padding:.65rem 1rem;text-decoration:none;background:var(--mint)}
+#client .go{background:var(--apricot)}
+.go:hover{text-decoration:underline}
+aside{padding:1.4rem;background:#e1efe5;border-radius:14px}
+aside p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 3rem;margin-top:2rem}
+footer strong{margin-right:auto}
+:focus-visible{outline:3px solid #ab4215;outline-offset:4px}
+header :focus-visible{outline-color:var(--apricot)}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{padding:1.8rem 0 2rem}svg{display:none}nav strong{width:100%}.links{gap:1rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Hub">
+      <strong>Open Research Hub</strong>
+      <a href="quick-start.html">Quick start</a>
+      <a href="feedback.html">Beta feedback</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <span class="tag">Beta exercise · 15 minutes · Ages 18+</span>
+        <h1>Try one research task</h1>
+        <p>Choose a question you might face in class or during a review. Try it your way, then tell us where you got stuck. You can skip any step or stop without sharing anything.</p>
+      </div>
+      <svg viewBox="0 0 300 180" aria-hidden="true" fill="none">
+        <g transform="rotate(-11 100 88)">
+          <rect x="23" y="22" width="110" height="133" rx="8" fill="#bcead4"/>
+          <path d="M40 43h53M40 55h73M40 67h63M40 79h72M40 130h47" stroke="#306257" stroke-width="4"/>
+          <path d="M40 113l17-13 14 6 27-22" stroke="#10383a" stroke-width="4"/>
+        </g>
+        <g transform="rotate(7 173 92)">
+          <rect x="112" y="17" width="112" height="142" rx="8" fill="#fffefa"/>
+          <path d="M128 39h62M128 54h78M128 66h54M128 113h75M128 126h54" stroke="#42766c" stroke-width="4"/>
+          <path d="M126 86h79" stroke="#ffcf96" stroke-width="20"/>
+          <path d="M128 86h69" stroke="#10383a" stroke-width="4"/>
+        </g>
+        <circle cx="211" cy="93" r="37" stroke="#10383a" stroke-width="11"/>
+        <path d="M238 120l36 36" stroke="#ffcf96" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="211" cy="93" r="37" stroke="#ffcf96" stroke-width="5"/>
+      </svg>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section aria-labelledby="browser">
+    <h2 id="browser">In your browser</h2>
+    <p>No account or AI client needed. Task links open in a new tab. Return here for feedback.</p>
+    <div class="grid">
+      <article>
+        <span class="tag">01 · Student</span>
+        <h3>Would you keep the slide?</h3>
+        <p>Open <strong>02 · Focus</strong> in the fictional survey demo. Decide whether to use the proposed sentence on a slide. Before choosing an answer, identify the words that led you there.</p>
+        <div class="links"><a class="go" href="demo.html" target="_blank" rel="noopener noreferrer">Open demo ↗</a><a href="feedback.html#evidence">Report claim check</a></div>
+      </article>
+      <article>
+        <span class="tag">02 · Researcher</span>
+        <h3>Which paper would you read?</h3>
+        <p>Find two public papers about climate in the online explorer. Compare them for a reading list. Name one difference or one missing detail that affects your choice.</p>
+        <div class="links"><a class="go" href="https://anoopjhn02-hue.github.io/open-research-hub/index.html" target="_blank" rel="noopener noreferrer">Open explorer ↗</a><a href="feedback.html#compare">Report comparison</a></div>
+      </article>
+    </div>
+  </section>
+  <section id="client" aria-labelledby="desktop">
+    <h2 id="desktop">In an AI client</h2>
+    <p>Optional desktop tasks. Use a device you have permission to configure. Your client may send prompts and results to its provider. Use only public examples.</p>
+    <div class="grid">
+      <article>
+        <span class="tag">03 · Connection</span>
+        <h3>Can you find the tool?</h3>
+        <p>Connect Open Research Hub. Find <code>search_library</code> in the connected server’s tool list. If setup stops you, report that step even if you never reach the list.</p>
+        <div class="links"><a class="go" href="install.html" target="_blank" rel="noopener noreferrer">Open setup ↗</a><a href="feedback.html#discovery">Report connection</a></div>
+      </article>
+      <article>
+        <span class="tag">04 · Search</span>
+        <h3>Did the search actually run?</h3>
+        <p>In your connected client, ask for papers with GitHub links using <code>search_library</code>. Find the tool response behind the answer. Even an empty result can show a completed call.</p>
+        <div class="links"><a class="go" href="install.html" target="_blank" rel="noopener noreferrer">Check setup ↗</a><a href="feedback.html#invocation">Report search</a></div>
+      </article>
+    </div>
+  </section>
+  <aside aria-labelledby="sharing">
+    <h2 id="sharing">You choose what to share</h2>
+    <p>The report link selects only the task. Choose an outcome and an obstacle, then review the line. You can save it privately, send it to the person who invited you or post it publicly on GitHub. Nothing is submitted automatically. Leave out private work, names and logs.</p>
+    <p>Hosted visits may be logged by GitHub. The paper explorer stores saved items in your browser. For a 30-minute facilitated session, agree on notes, access, withdrawal and deletion with your facilitator before starting.</p>
+  </aside>
+  <footer>
+    <strong>Running a session?</strong>
+    <a href="https://github.com/anoopjhn02-hue/open-research-hub/blob/main/P67-KIT.md">Facilitator kit</a>
+    <a href="beta-dashboard.html">Local dashboard</a>
+  </footer>
+</main>
+</body>
+</html>

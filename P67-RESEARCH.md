@@ -1,0 +1,31 @@
+# P6.7 · Community outreach and beta testing
+
+**Decision** — Equip volunteers and facilitators to run a small, voluntary pilot. Keep the site static and make the first exercise possible without an account. No participant results, partner commitments or recruitment activity are claimed here.
+
+## Starting point
+
+At [3cd73e8](https://github.com/anoopjhn02-hue/open-research-hub/tree/3cd73e8), the [quick starts](docs/quick-start.html) teach two workflows, [feedback](docs/feedback.html) can save one fixed-choice ORH61 line and [the Python counter](https://github.com/anoopjhn02-hue/open-research-hub/blob/3cd73e8/scripts/feedback.py) summarizes reviewed lines. The [previous guide](P61-GUIDE.md) and [adoption plan](https://github.com/anoopjhn02-hue/open-research-hub/blob/3cd73e8/P65-RESEARCH.md) describe a small study. Participants still need neutral tasks before seeing instructions, and facilitators need a way to count reports without Python. A public issue requires an account and is a poor default for private observations.
+
+| Question | Evidence and decision | Limitation |
+| --- | --- | --- |
+| Where could volunteers come from? | Ask a neutral librarian or reading group organizer first. The University of Calicut library has an indexed [workshop page](https://library.uoc.ac.in/en/academics/workshop). [CE Vadakara FOSS Club](https://foss.cev.ac.in/) and the [Society of Research Software Engineering](https://society-rse.org/get-involved/slack-faq/) are possible sources of specialist testers. | Direct access to the library workshop page could not be verified. Confirm current channels and obtain moderator permission separately. Technical communities can overrepresent confident users. Never request rosters. |
+| How many people? | [GOV.UK planning guidance](https://www.gov.uk/service-manual/user-research/plan-user-research-for-your-service) suggests four to eight per formative round. Plan two rounds of six different adults, three students and three researchers each. Fix a recurring obstacle between rounds. | This is a purposive sample for finding problems. Do not rank groups or extrapolate adoption. [Recruit varied users](https://www.gov.uk/service-manual/user-research/find-user-research-participants) including people using assistive technology. |
+| How should testing work? | Offer a 15-minute self-guided exercise and a separate 30-minute [moderated session](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing). Ask for a decision before revealing a worked answer. Preserve access accommodations. | Guided attempts, silent failures, skipped tasks and self-selected submissions have different meanings. An installation or tool call alone cannot establish evidence accuracy. |
+| What may we record? | Follow [consent guidance](https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research) and [participant privacy guidance](https://www.gov.uk/service-manual/user-research/managing-user-research-data-participant-privacy). Keep scheduling, notes and optional follow-up permissions separate. Agree on withdrawal and deletion before collecting notes. | Guidance is not local institutional approval. Check applicable campus procedures. Unlinked feedback cannot be reliably matched to a later withdrawal request. |
+| Where do answers go? | [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) serves static files and logs visitor IPs for security. Preserve reviewed manual sharing. Prefer a local copy for facilitation. | No automatic collection means no reliable response rate without a separate, approved invitation log. A messaging app can reveal identity. Avoid hosted survey accounts and tracking for this pilot. |
+| How should we count? | Read only [user-selected files](https://developer.mozilla.org/en-US/docs/Web/API/File_API/Using_files_from_web_applications) or pasted lines. Match the existing counter with strict ASCII values, at most 10,000 reports and 128 bytes per line. Reject an invalid batch as a whole. Follow [accessible tables](https://www.w3.org/WAI/tutorials/tables/) and [status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html). | An exported aggregate can reveal information about small groups. Restrict it to the facilitator. Do not post individual reports or rare breakdowns. |
+
+## Measurement rules
+
+Keep one task, edition, revision and round identifiable in the facilitator's private notes. Use separate batches for guided sessions, self-reports and retests. Merge only comparable reports. Never mix demos or automated checks with field results.
+
+- Count each valid line as a report. Repeated lines can be legitimate. Remove confirmed duplicate submissions before analysis. ORH61 cannot identify individuals.
+- Attempts include independent, assisted and blocked reports. Self-reported completion is independent plus assisted over attempts. Show skips separately and leave rates unmeasured for zero attempts. Obstacles include skipped reports.
+- Separately assess first judgments against source wording. Among assessed claims of completion count cases where the reported success was incorrect. Leave unknown judgments unassessed. Never infer correctness from the four ORH61 fields. See [usability benchmarking](https://www.gov.uk/service-manual/measuring-success/usability-benchmarking-a-website-or-whole-service).
+- Reproduce potential privacy, accessibility or misleading-evidence issues immediately with synthetic inputs. For other obstacles, prioritize recurrence across two independently observed people. Retest one change at a time. Report counts and remaining uncertainty.
+
+## Delivery plan
+
+Allow one to two engineering days for the [participant page](docs/beta.html), [facilitator kit](P67-KIT.md), [local dashboard](docs/beta-dashboard.html) and regression tests. A later pilot may take three to four weeks plus institutional review time. Twelve half-hour sessions represent six participant-hours. No new paid service is required. Budget separately for accommodations, staff time or compensation if applicable.
+
+The release gate covers synthetic browser and counter tests. Starting recruitment requires an approved channel, named independent contact, consent process and a real deletion schedule. Publishing this toolkit does not start recruitment.

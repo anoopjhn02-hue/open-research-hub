@@ -2,6 +2,8 @@
 
 [Choose a task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html) or open [feedback.html](docs/feedback.html) locally to prepare a report. A browser can run the exercise without an account. Visiting the hosted pages requires a connection. Client tasks require a local MCP client and may involve its provider.
 
+For a neutral first attempt, [try one task](https://anoopjhn02-hue.github.io/open-research-hub/beta.html) before opening a worked example. Organizers can use the [session kit](P67-KIT.md) and [dashboard](https://anoopjhn02-hue.github.io/open-research-hub/beta-dashboard.html). Use separate batches for each round and edition.
+
 ## For participants
 
 Pick a task that fits your work. Stop at any time. If a step fails, record where you stopped. A skipped task means you did not try it.

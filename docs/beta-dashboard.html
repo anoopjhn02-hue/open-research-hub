@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Beta feedback dashboard · Open Research Hub</title>
+<style>
+* { box-sizing:border-box }
+:root { --ink:#10383a; --mint:#bcead4; --cream:#faf8ef; --line:#c5d6cd }
+body { margin:0; color:var(--ink); background:var(--cream); font:1rem/1.5 system-ui,sans-serif; overflow-wrap:anywhere }
+.wrap { width:min(1080px,91%); margin:auto }
+header { background:var(--ink); color:var(--cream) }
+nav,.actions,.heading { display:flex; align-items:center; flex-wrap:wrap; gap:.8rem }
+nav { padding:1rem 0; border-bottom:1px solid #53716e }
+nav strong { margin-right:auto }
+a { color:var(--mint); font-weight:650; text-underline-offset:.25rem }
+.hero { padding:2rem 0 2.5rem }
+h1,h2,h3 { font:normal 2rem/1.08 Georgia,serif; margin:0; letter-spacing:-.03em }
+h1 { font-size:clamp(2.4rem,6vw,4.4rem) }
+p { margin:.65rem 0 0 }
+.hero p { max-width:65ch }
+main { padding:1.7rem 0 4rem }
+section,article { min-width:0; padding:clamp(1rem,3vw,1.6rem); border:1px solid var(--line); border-radius:16px; background:white }
+.intro,.cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.3rem }
+.intro { grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) }
+aside { padding:1.3rem; background:var(--mint); border-radius:16px }
+aside h2,h3 { font-size:1.65rem }
+label { display:block; margin:1rem 0 .35rem; font-weight:700 }
+input,textarea,button { font:inherit; max-width:100%; color:inherit }
+textarea,input { display:block; width:100%; padding:.55rem; border:1px solid #6a8783; border-radius:8px; background:var(--cream) }
+textarea { font:1rem/1.45 ui-monospace,monospace; resize:vertical }
+button,input::file-selector-button { font-weight:650; padding:.65rem .9rem; color:var(--ink); background:white; border-radius:8px; border:1px solid #628480; cursor:pointer }
+input::file-selector-button { margin-right:.65rem }
+button:disabled { opacity:.65; cursor:default }
+#analyze,#download:enabled { background:var(--ink); color:white }
+:focus-visible { outline:3px solid #c85400; outline-offset:4px }
+nav :focus-visible { outline-color:#ffca68 }
+.actions,#sample { margin-top:1rem }
+#status { font-weight:650; min-height:1.5em }
+.heading { justify-content:space-between; padding:2rem 0 1rem }
+.cards { margin-top:1rem }
+article { border-top:5px solid #2c7967 }
+article p { font-weight:650 }
+.completion { display:block; height:.65rem; background:#e0e9e4; border-radius:1rem; overflow:hidden; margin-top:.55rem }
+.completion span { display:block; height:100%; background:#26735f }
+#jump { display:inline-block; margin-top:.5rem; color:var(--ink) }
+#jump[hidden] { display:none }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums }
+caption { text-align:left; font-weight:700; padding:1rem 0 .35rem }
+th,td { padding:.25rem 0; text-align:left; border-top:1px solid var(--line) }
+th { font-weight:400 }
+td { text-align:right; padding-left:.75rem }
+#results { background:transparent; border:0; padding:0 }
+@media(max-width:740px) { .intro,.cards { grid-template-columns:1fr } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Hub">
+      <strong>Open Research Hub</strong>
+      <a href="beta.html">Beta tasks</a>
+      <a href="feedback.html">Give feedback</a>
+    </nav>
+    <div class="hero">
+      <h1>Beta feedback dashboard</h1>
+      <p>For facilitators. Review one batch of task reports in this tab. The dashboard works offline and does not upload reports or save them between visits.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>Enable JavaScript to analyze reports in this tab.</noscript>
+  <div class="intro">
+    <section aria-labelledby="input-title">
+      <h2 id="input-title">Review a batch</h2>
+      <p id="instructions">Use only reviewed ORH61 lines shared with permission. Choose files or paste lines. Switching replaces the previous input.</p>
+      <label for="files">Select one or more text files</label>
+      <input id="files" type="file" accept=".txt,text/plain" multiple aria-describedby="instructions limits">
+      <label for="lines">Or paste one report per line</label>
+      <textarea id="lines" rows="4" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" aria-describedby="instructions limits"></textarea>
+      <p id="limits">Up to 10,000 reports, 128 bytes each including line endings. Leave out names, notes, headers and blank lines.</p>
+      <div class="actions">
+        <button id="analyze" type="button">Analyze batch</button>
+        <button id="clear" type="button">Clear</button>
+      </div>
+      <p id="status" role="status"></p>
+      <a id="jump" href="#summary" hidden>View task breakdown ↓</a>
+    </section>
+    <aside>
+      <h2>Read the counts carefully</h2>
+      <p>Each report describes one self-reported outcome. The same person can submit several reports. Identical lines are counted separately.</p>
+      <p>Keep each round, software version and feedback channel separate. Confirm answer correctness during observation. These counts cannot measure it.</p>
+      <p>Keep small groups private. Even aggregate files can identify someone by context. Clear resets this page only. It leaves downloaded files and copied text intact.</p>
+      <button id="sample" type="button" aria-describedby="demo-note">Try synthetic data</button>
+      <p id="demo-note">This replaces the current input with a separate demonstration.</p>
+    </aside>
+  </div>
+  <div class="heading">
+    <h2 id="summary" tabindex="-1">Task breakdown</h2>
+    <button type="button" id="download" disabled>Save counts as JSON</button>
+  </div>
+  <section id="results" aria-labelledby="summary" hidden></section>
+</main>
+<script>
+"use strict";
+const tasks = ["compare", "evidence", "discovery", "invocation"];
+const outcomes = ["independent", "assisted", "blocked", "skipped"];
+const barriers = ["none", "navigation", "wording", "setup", "accessibility", "other"];
+const maxReports = 10000, maxBytes = 128;
+
+// Keep the input contract and JSON shape aligned with scripts/feedback.py.
+function summarize(text) {
+  const invalid = () => { throw new Error("Invalid batch"); };
+  if (typeof text !== "string" || text.length > maxReports * maxBytes || /[^\x00-\x7f]/.test(text)) invalid();
+  const zero = keys => Object.fromEntries(keys.map(k => [k, 0]));
+  const result = { reports: 0, tasks: {} };
+  for (const task of tasks) {
+    result.tasks[task] = { attempts: 0, outcomes: zero(outcomes), barriers: zero(barriers) };
+  }
+  let start = 0;
+  while (start < text.length) {
+    const lf = text.indexOf("\n", start);
+    const end = lf === -1 ? text.length : lf + 1;
+    if (end - start > maxBytes || result.reports >= maxReports) invalid();
+    const fields = text.slice(start, end).replace(/\r?\n$/, "").split("|");
+    const [version, task, outcome, barrier] = fields;
+    if (fields.length !== 4 || version !== "ORH61" || !tasks.includes(task) ||
+        !outcomes.includes(outcome) || !barriers.includes(barrier)) invalid();
+    const row = result.tasks[task];
+    if (outcome !== "skipped") row.attempts++;
+    row.outcomes[outcome]++;
+    row.barriers[barrier]++;
+    result.reports++;
+    start = end;
+  }
+  return result;
+}
+
+if (typeof document !== "undefined") {
+  const get = id => document.getElementById(id);
+  const files = get("files"), lines = get("lines"), status = get("status");
+  const results = get("results"), download = get("download");
+  const names = ["Compare papers", "Check a claim", "Find a tool", "Run a search"];
+  const labels = {
+    independent:"Finished independently", assisted:"Finished with help",
+    blocked:"Blocked", skipped:"Skipped", none:"None", navigation:"Navigation",
+    wording:"Wording", setup:"Setup", accessibility:"Accessibility", other:"Other"
+  };
+  let revision = 0, summary = null;
+  function invalidate(message = "") {
+    revision++;
+    summary = null;
+    download.disabled = true;
+    get("jump").hidden = true;
+    results.hidden = true;
+    results.replaceChildren();
+    status.textContent = message;
+  }
+  function clear() {
+    files.value = lines.value = "";
+    invalidate("Ready for a batch.");
+  }
+  function add(parent, tag, text) {
+    const element = document.createElement(tag);
+    if (text !== undefined) element.textContent = text;
+    parent.append(element);
+    return element;
+  }
+  function counts(parent, caption, values) {
+    const table = add(parent, "table");
+    add(table, "caption", caption);
+    for (const [name, count] of Object.entries(values)) {
+      const row = table.insertRow();
+      add(row, "th", labels[name]).scope = "row";
+      add(row, "td", count);
+    }
+  }
+  function render(data, sample) {
+    const message = (sample ? "Synthetic example · " : "Reviewed batch · ") +
+      data.reports + (data.reports === 1 ? " report" : " reports");
+    add(results, "strong", message);
+    add(results, "p", "Completions include independent and assisted finishes. Attempts exclude skips. Obstacles include all reports, even skips.");
+    const cards = add(results, "div");
+    cards.className = "cards";
+    tasks.forEach((task, index) => {
+      const row = data.tasks[task];
+      const card = add(cards, "article");
+      add(card, "h3", names[index]);
+      const finished = row.outcomes.independent + row.outcomes.assisted;
+      add(card, "p", row.attempts ? finished + " of " + row.attempts + " attempts completed" : "Unmeasured · 0 attempts");
+      if (row.attempts) {
+        const bar = add(card, "div");
+        bar.className = "completion";
+        bar.setAttribute("aria-hidden", "true");
+        add(bar, "span").style.width = (100 * finished / row.attempts) + "%";
+      }
+      counts(card, "Outcomes", row.outcomes);
+      counts(card, "Obstacles", row.barriers);
+    });
+    if (!sample) {
+      summary = data;
+      download.disabled = false;
+    }
+    results.hidden = false;
+    get("jump").hidden = false;
+    status.textContent = message + ". See task breakdown below.";
+  }
+  files.onchange = () => { lines.value = ""; invalidate(); };
+  lines.oninput = () => { files.value = ""; invalidate(); };
+  get("clear").onclick = () => { clear(); files.focus(); };
+  get("sample").onclick = () => {
+    clear();
+    render(summarize([
+      "ORH61|compare|independent|none",
+      "ORH61|compare|blocked|navigation",
+      "ORH61|evidence|assisted|wording",
+      "ORH61|discovery|skipped|setup"
+    ].join("\n")), true);
+  };
+  get("analyze").onclick = async () => {
+    invalidate("Checking reports…");
+    const run = revision;
+    try {
+      let text = lines.value;
+      if (files.files.length) {
+        if (files.files.length > maxReports || text) throw new Error();
+        const parts = [];
+        let bytes = 0;
+        for (const file of Array.from(files.files)) {
+          bytes += file.size;
+          if (!file.size || bytes > maxReports * maxBytes) throw new Error();
+          const raw = new Uint8Array(await file.arrayBuffer());
+          if (run !== revision) return;
+          if (raw.some(byte => byte > 127)) throw new Error();
+          const part = new TextDecoder().decode(raw);
+          if (part.endsWith("\r")) throw new Error();
+          parts.push(part.endsWith("\n") ? part : part + "\n");
+        }
+        text = parts.join("");
+      }
+      const data = summarize(text);
+      if (!data.reports) return invalidate("Choose files or paste at least one report.");
+      render(data, false);
+    } catch {
+      if (run === revision) invalidate("Invalid batch. Check every ORH61 line, file and size limit. No results shown.");
+    }
+  };
+  download.onclick = () => {
+    if (!summary) return;
+    const blob = new Blob([JSON.stringify(summary, null, 2)], {type:"application/json"});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    try {
+      link.href = url;
+      link.download = "orh-feedback-summary.json";
+      document.body.append(link);
+      link.click();
+      status.textContent = "Counts download requested. Keep the file private.";
+    } finally {
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+    }
+  };
+  clear();
+  window.addEventListener("pageshow", clear);
+}
+</script>
+</body>
+</html>

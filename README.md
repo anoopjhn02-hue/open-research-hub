@@ -12,7 +12,9 @@
 
 **Choose a quick start** · [Student](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html#student) for assignments, slides and viva practice · [Researcher](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html#researcher) for comparing papers, checking evidence and citations. Start in the browser without an AI account. Client steps are optional.
 
-**Have two minutes?** [Try a beta task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html). Compare two papers or check a claim without an AI account. If you use an MCP client, tell us whether you could find and run a tool. A stopped attempt is useful too. Review the draft locally. Save the one-line text file or use the device share menu to send it to a trusted facilitator. No account is required for the download. The Hub receives nothing automatically. Posting a public GitHub issue is optional.
+**Have 15 minutes?** [Try one beta task](https://anoopjhn02-hue.github.io/open-research-hub/beta.html). Compare two papers or check a claim without an AI account. If you use an MCP client, tell us whether you could find and run a tool. A stopped attempt is useful too. Review the draft locally. Save the one-line text file or use the device share menu to send it to a trusted facilitator. No account is required for the download. The Hub receives nothing automatically. Posting a public GitHub issue is optional.
+
+**Running a session?** Use the [facilitator kit](P67-KIT.md) for invitation drafts, consent and a 30-minute script. Open the [local dashboard](https://anoopjhn02-hue.github.io/open-research-hub/beta-dashboard.html) to try synthetic data or summarize reviewed reports. Multiple reports may come from one person. [Study design and privacy limits](P67-RESEARCH.md).
 
 ## Discover a field and check a claim
 

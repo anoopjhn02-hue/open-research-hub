@@ -33,7 +33,7 @@ for (const file of files) {
     !path.isAbsolute(file) && !file.includes("\\") && !file.includes(".."),
   );
   assert(
-    /^(?:[\w-]+\.md|[\w-]+\.jsonl|LICENSE|package\.json|server\.json|review-studio\.html|QUALITY-CANDIDATES\.tsv|docs\/topics\/[\w-]+\/latest\.json|docs\/(?:demo|feedback|install|quick-start)\.html|assets\/(?:research-hub|workflow)\.svg|mcp-server\/dist\/[\w-]+\.(?:js|json)|examples\/[\w-]+\.json|csl\/[\w-]+\.(?:csl|xml|md))$/.test(
+    /^(?:[\w-]+\.md|[\w-]+\.jsonl|LICENSE|package\.json|server\.json|review-studio\.html|QUALITY-CANDIDATES\.tsv|docs\/topics\/[\w-]+\/latest\.json|docs\/(?:demo|feedback|install|quick-start|beta|beta-dashboard)\.html|assets\/(?:research-hub|workflow)\.svg|mcp-server\/dist\/[\w-]+\.(?:js|json)|examples\/[\w-]+\.json|csl\/[\w-]+\.(?:csl|xml|md))$/.test(
       file,
     ),
     "Review unexpected package path " + file,
@@ -59,6 +59,10 @@ for (const file of [
   "P62-RESEARCH.md",
   "docs/install.html",
   "docs/feedback.html",
+  "docs/beta.html",
+  "docs/beta-dashboard.html",
+  "P67-KIT.md",
+  "P67-RESEARCH.md",
   "docs/quick-start.html",
   "docs/demo.html",
   "CHANGELOG.md",
