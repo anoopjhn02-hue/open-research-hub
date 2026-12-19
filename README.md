@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**28 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**30 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -63,6 +63,30 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 | `10.1111/2041-210x.12674` | `dataset_doi` = `10.5061/dryad.d0gm2` | Which direction does the registered relation point? |
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
+
+### Full-text research and citation verification
+
+Try the MCP prompt `check_cited_claim` with DOI `10.1371/journal.pone.0000308` and claim “Sharing data causes a paper to receive more citations.” Ask the assistant to distinguish association from causation and show where each passage came from.
+
+**Find passages.** Call `analyze_full_text` with a PMCID or DOI. Omit query to sample across sections. Supply a heading substring to restrict the search. A query ranks paragraphs by distinct matching words. Use limit 1–12.
+
+```json
+{"identifier":"PMC1817752","section":"Results","query":"citations","limit":3}
+```
+
+The tool reads the open PMC article body, reports the outline and flags possible limitations. Each passage has a section, paragraph number and excerpt. If a confirmed body is unavailable, the tool returns an error. Arbitrary PDFs and arXiv abstracts are outside this tool's scope.
+
+**Check a citation.** Call `verify_citation` with the cited DOI. Include the fields you want compared.
+
+```json
+{"doi":"10.1371/journal.pone.0000308","first_author_family":"Piwowar","year":2007,"title":"Sharing Detailed Research Data Is Associated with Increased Citation Rate"}
+```
+
+- For a reference check, supply the DOI of the paper doing the citing as `citing_doi`. For example, check `{"doi":"10.1177/1075547095016004003","citing_doi":"10.1371/journal.pone.0000308"}`.
+- Both tools accept `quote` (12–400 characters) for a case-sensitive search within one body paragraph after whitespace normalization. Check the surrounding paragraph and source link.
+- Metadata, reference-list and quotation results are independent. A DOI match alone cannot verify a claim. Missing metadata, formatting and incomplete reference lists can prevent confirmation.
+
+Both tools are read-only and require internet access. The server sends identifiers to providers. It compares supplied text locally. See [methods and result labels](RESEARCH.md#full-text-and-citation-checks).
 
 ### Automatic literature review and research gap discovery
 

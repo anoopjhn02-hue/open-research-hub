@@ -106,6 +106,8 @@ try {
   );
   for (const name of [
     "generate_literature_review",
+    "analyze_full_text",
+    "verify_citation",
     "discover_research_gaps",
     "save_research_memory",
     "recall_research_memory",
@@ -223,6 +225,49 @@ try {
     assert.equal(result.paper.id, p.id);
     assert(result.assets.some((a) => a.repository));
     console.log(result.assets[0].repository);
+  }
+  if (process.argv.includes("--p4")) {
+    const doi = "10.1371/journal.pone.0000308";
+    const article = await call("analyze_full_text", {
+      identifier: "PMC1817752",
+      section: "results",
+      query: "citations",
+    });
+    assert.equal(article.doi, doi);
+    const quote = article.passages[0].excerpt.slice(0, 80).trim();
+    const checked = await call("verify_citation", {
+      doi,
+      quote,
+      first_author_family: "Piwowar",
+      year: 2007,
+      title:
+        "Sharing Detailed Research Data Is Associated with Increased Citation Rate",
+    });
+    assert.equal(checked.status, "supplied_fields_match");
+    assert.equal(checked.quotation.status, "located");
+    const other = await call("verify_citation", {
+      doi: "10.1177/1075547095016004003",
+      citing_doi: doi,
+    });
+    assert.equal(other.reference.status, "listed");
+    assert.equal(
+      (await call("verify_citation", { doi, year: 1990 })).status,
+      "metadata_mismatch",
+    );
+    const fallback = await call("verify_citation", {
+      doi: "10.14454/qdd3-ps68",
+    });
+    assert.equal(fallback.sources.at(-1).registry, "DataCite");
+    assert.equal(fallback.status, "doi_found");
+    console.log(
+      "P4 live",
+      article.format,
+      article.paragraphs,
+      checked.status,
+      checked.quotation.status,
+      other.reference.status,
+      fallback.status,
+    );
   }
   if (process.argv.includes("--live")) {
     for (const query of ["rainfall", "squad"]) {

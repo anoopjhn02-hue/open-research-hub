@@ -19,6 +19,8 @@ try {
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
     "generate_literature_review",
+    "analyze_full_text",
+    "verify_citation",
     "discover_research_gaps",
     "save_research_memory",
     "recall_research_memory",
