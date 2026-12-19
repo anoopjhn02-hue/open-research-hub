@@ -5,12 +5,17 @@ import { mkdtempSync, rmSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 const home = mkdtempSync(join(tmpdir(), "hub-client-"));
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
 import assert from "node:assert/strict";
-const spec = process.argv[2];
+const input = process.argv[2];
+// Run outside this same-named checkout so npx resolves the published binary.
+const spec =
+  input?.endsWith(".tgz") && !input.startsWith("https://")
+    ? resolve(input)
+    : input;
 if (!spec) throw Error("Pass an npm tarball path or release URL");
 // Older npx versions try to execute absolute archive paths as shell commands.
 // Preserve the documented short invocation for the GitHub URL.
@@ -21,6 +26,7 @@ const client = new Client({ name: "installation-test", version: "1" });
 const transport = new StdioClientTransport({
   command: "npx",
   args: launch,
+  cwd: home,
   env: { ...process.env, RESEARCH_HUB_HOME: home },
 });
 try {
@@ -31,6 +37,7 @@ try {
   // Use the installed server's CLI through npx without shell interpolation.
   const { sync: run } = createRequire(import.meta.url)("cross-spawn");
   const diagnostic = run("npx", [...launch, "--doctor"], {
+    cwd: home,
     env: { ...process.env, RESEARCH_HUB_HOME: home },
     timeout: 120000,
     encoding: "utf8",
@@ -51,7 +58,11 @@ try {
       ),
       deck,
     ],
-    { env: { ...process.env, RESEARCH_HUB_HOME: home }, timeout: 120000 },
+    {
+      cwd: home,
+      env: { ...process.env, RESEARCH_HUB_HOME: home },
+      timeout: 120000,
+    },
   );
   assert.equal(exported.status, 0, "Installed PowerPoint export failed");
   assert.equal(readFileSync(deck).subarray(0, 2).toString(), "PK");
@@ -226,6 +237,7 @@ try {
       new StdioClientTransport({
         command: "npx",
         args: launch,
+        cwd: home,
         env: { ...process.env, RESEARCH_HUB_HOME: home },
       }),
     );

@@ -36,6 +36,16 @@ For a guided start, use the `research_coach` prompt or call `plan_research_workf
 
 Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recommended. No Python, GitHub token, hosted server or paid AI API is required. This is a **local stdio** server. Use a client that can launch local commands. A GitHub URL alone is not a remote MCP endpoint.
 
+**[npm 0.21.0](https://www.npmjs.com/package/open-research-hub-mcp/v/0.21.0) · [Official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.anoopjhn02-hue%2Fopen-research-hub/versions/0.21.0)** — Use command `npx` with arguments `["-y","open-research-hub-mcp@0.21.0"]`. The npm edition includes 600 records with source links and omits abstract text. Offline search results can differ from the GitHub edition below.
+
+Test npm from a folder outside this repository. Inside the checkout, npx can resolve the local project instead. After building from source, use `node mcp-server/dist/index.js --doctor` there.
+
+```sh
+npx -y open-research-hub-mcp@0.21.0 --doctor
+```
+
+### GitHub archive option
+
 The examples pin the tested [0.21.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/86d05daf3c0cc7507ea3b5d5bb0939627919a403). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)

@@ -41,6 +41,13 @@ blockquote{background:#dceee2;border-radius:8px;padding:1.25rem;margin:1rem 0;fo
 <h2>1. Review the launcher</h2>
 <p>Your client will run code from this pinned GitHub archive and its dependencies. The <code>-y</code> flag accepts the package installation prompt. The launcher may need network access on each start.</p>
 <pre id="command">npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz</pre>
+<details>
+<summary>Prefer the published npm edition?</summary>
+<p>The <a href="https://www.npmjs.com/package/open-research-hub-mcp/v/0.21.0">npm package</a> in the <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.anoopjhn02-hue%2Fopen-research-hub/versions/0.21.0">MCP Registry</a> includes 600 paper records with source links. It omits abstract text, so offline matches can differ.</p>
+<p>Use command <code>npx</code> and arguments <code>["-y","open-research-hub-mcp@0.21.0"]</code> in your local client. Test from outside the source checkout with the terminal command below. Omit <code>--doctor</code> in the client.</p>
+<pre tabindex="0">npx -y open-research-hub-mcp@0.21.0 --doctor</pre>
+<p>The shortcuts and settings below use the GitHub archive.</p>
+</details>
 <details id="diagnostics">
 <summary>Test the launcher in a terminal</summary>
 <p>Run this separately. Leave <code>--doctor</code> out of your client settings.</p>
