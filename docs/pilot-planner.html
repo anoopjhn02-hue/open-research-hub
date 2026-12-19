@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Private pilot planner · Open Research Hub</title>
+<style>
+* { box-sizing:border-box }
+:root { --ink:#10383a; --mint:#bcead4; --cream:#faf8ef; --line:#c5d6cd }
+body { margin:0; background:var(--cream); color:var(--ink); font:1rem/1.5 system-ui,sans-serif; overflow-wrap:anywhere }
+.wrap { width:min(1060px,92%); margin:auto }
+header { background:var(--ink); color:var(--cream) }
+nav,.actions { display:flex; flex-wrap:wrap; gap:1rem; align-items:center }
+nav { border-bottom:1px solid #53716e; padding:1rem 0 }
+nav strong { margin-right:auto }
+a { color:var(--mint); font-weight:650; text-underline-offset:4px }
+h1,h2,h3 { font:normal 2rem/1.1 Georgia,serif; letter-spacing:-.03em; margin:0 }
+h1 { font-size:clamp(2.5rem,6vw,4.5rem) }
+h3 { font-size:1.55rem }
+p { margin:.6rem 0 0 }
+.hero,.rounds { display:grid; gap:1.3rem; align-items:center; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) }
+.hero { padding:2rem 0 }
+.rounds { grid-template-columns:repeat(2,minmax(0,1fr)); margin:1.5rem 0; align-items:stretch }
+.score,section { padding:clamp(1.1rem,3vw,1.6rem); border-radius:16px; min-width:0 }
+.score { background:var(--mint); color:var(--ink); font-weight:650 }
+#credit { font:normal 3rem/1 Georgia,serif }
+progress { width:100%; display:block; accent-color:var(--ink); margin-top:.5rem }
+progress[hidden] { display:none }
+main { padding:1.5rem 0 3rem }
+section { background:white; border:1px solid var(--line) }
+.rounds section { border-top:6px solid #53b993 }
+.rounds section+section { border-top-color:#e49d4d }
+article { border-top:1px solid var(--line); padding-top:1rem; margin-top:1rem }
+.pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:.8rem 0 }
+label { font-weight:650 }
+input,button { font:inherit; color:inherit; max-width:100%; border:1px solid #628480; border-radius:.5rem; padding:.65rem }
+input { display:block; width:100%; background:var(--cream); margin-top:.3rem; font-weight:400 }
+button { cursor:pointer; font-weight:650; background:white; padding-inline:1rem }
+#download { background:var(--ink); color:white }
+button:disabled { opacity:.6; cursor:default }
+input[aria-invalid=true] { border:2px solid #a23215 }
+:focus-visible { outline:3px solid #ba4516; outline-offset:4px }
+nav :focus-visible { outline-color:#ffcf96 }
+.actions { margin-top:1rem }
+#status { font-weight:700 }
+@media(max-width:740px) { .hero,.rounds { grid-template-columns:1fr } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Hub">
+      <strong>Open Research Hub</strong>
+      <a href="join.html">Invitation</a>
+      <a href="beta.html">Beta tasks</a>
+      <a href="beta-dashboard.html">Feedback dashboard</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Private pilot planner</h1>
+        <p>Plan two rounds with three students and three researchers each. This worksheet starts empty on every visit. Only you enter counts here.</p>
+      </div>
+      <div class="score">
+        <span id="credit">0</span> of 12 target places filled
+        <progress id="progress" max="12" value="0" aria-label="Target places filled"></progress>
+        <p id="totals"></p>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>Enable JavaScript to calculate or restore counts.</noscript>
+  <p>Count each consenting adult once across both rounds, under one primary role. Keep scheduling and consent records separately. Exclude cancellations, withdrawals and sessions with no task attempted.</p>
+  <p><strong>Booked</strong> means future appointments only. When someone tries a task, even if blocked, move them from booked to <strong>attended</strong>. Extra attendees cannot fill another group’s places. Feedback lines cannot identify unique people.</p>
+  <p id="status" role="status"></p>
+  <div class="rounds">
+    <section aria-labelledby="round1">
+      <h2 id="round1">Round 1</h2>
+      <article>
+        <h3>Students</h3>
+        <div class="pair">
+          <label>Booked<input id="r1s-booked" type="text" inputmode="numeric" aria-label="Round 1 students booked" autocomplete="off" value="0"></label>
+          <label>Attended<input id="r1s-attended" type="text" inputmode="numeric" aria-label="Round 1 students attended" autocomplete="off" value="0"></label>
+        </div>
+        <p id="r1s-summary"></p>
+      </article>
+      <article>
+        <h3>Researchers</h3>
+        <div class="pair">
+          <label>Booked<input id="r1r-booked" type="text" inputmode="numeric" aria-label="Round 1 researchers booked" autocomplete="off" value="0"></label>
+          <label>Attended<input id="r1r-attended" type="text" inputmode="numeric" aria-label="Round 1 researchers attended" autocomplete="off" value="0"></label>
+        </div>
+        <p id="r1r-summary"></p>
+      </article>
+    </section>
+    <section aria-labelledby="round2">
+      <h2 id="round2">Round 2</h2>
+      <article>
+        <h3>Students</h3>
+        <div class="pair">
+          <label>Booked<input id="r2s-booked" type="text" inputmode="numeric" aria-label="Round 2 students booked" autocomplete="off" value="0"></label>
+          <label>Attended<input id="r2s-attended" type="text" inputmode="numeric" aria-label="Round 2 students attended" autocomplete="off" value="0"></label>
+        </div>
+        <p id="r2s-summary"></p>
+      </article>
+      <article>
+        <h3>Researchers</h3>
+        <div class="pair">
+          <label>Booked<input id="r2r-booked" type="text" inputmode="numeric" aria-label="Round 2 researchers booked" autocomplete="off" value="0"></label>
+          <label>Attended<input id="r2r-attended" type="text" inputmode="numeric" aria-label="Round 2 researchers attended" autocomplete="off" value="0"></label>
+        </div>
+        <p id="r2r-summary"></p>
+      </article>
+    </section>
+  </div>
+  <section aria-labelledby="transfer">
+    <h2 id="transfer">Keep a private copy</h2>
+    <p>Export only the eight counts to resume later. These small groups can reveal participation by context. Keep the file outside Git and shared folders. This page never uploads it.</p>
+    <div class="actions">
+      <button type="button" id="download" disabled>Save counts as JSON</button>
+      <button type="button" id="clear">Clear</button>
+    </div>
+    <p>Clear resets this page only. Restoring a valid file replaces all counts.</p>
+    <label>Restore saved JSON (up to 4,096 bytes)<input id="import" type="file" accept=".json,application/json"></label>
+  </section>
+</main>
+<script>
+"use strict";
+const ids = ["r1s","r1r","r2s","r2r"];
+const fields = ["booked","attended"];
+function requireKeys(obj, keys) {
+  if (!obj || typeof obj !== "object" || Array.isArray(obj) ||
+      Object.keys(obj).length !== keys.length ||
+      !keys.every(k => Object.hasOwn(obj, k))) throw new Error("Invalid fields");
+}
+function calculate(groups) {
+  requireKeys(groups, ids);
+  const result = {actual:0, credit:0, unbooked:0, groups:{}};
+  for (const id of ids) {
+    const group = groups[id];
+    requireKeys(group, fields);
+    const {booked, attended} = group;
+    for (const value of [booked, attended]) {
+      if (!Number.isInteger(value) || value < 0 || value > 999) throw new Error("Invalid count");
+    }
+    const credit = Math.min(attended, 3);
+    const remaining = 3 - credit;
+    const unbooked = Math.max(0, remaining - booked);
+    result.groups[id] = {actual:attended, credit, remaining, unbooked};
+    result.actual += attended;
+    result.credit += credit;
+    result.unbooked += unbooked;
+  }
+  result.remaining = 12 - result.credit;
+  result.met = result.remaining === 0;
+  return result;
+}
+if (typeof document !== "undefined") {
+  const get = id => document.getElementById(id);
+  const status = get("status"), save = get("download"), picker = get("import");
+  let revision = 0, snapshot = null;
+  function disable(message) {
+    snapshot = null;
+    save.disabled = true;
+    get("credit").textContent = "—";
+    get("totals").textContent = "";
+    get("progress").hidden = true;
+    for (const id of ids) get(id+"-summary").textContent = "";
+    status.textContent = message;
+  }
+  function update() {
+    revision++;
+    picker.value = "";
+    const groups = {};
+    let valid = true;
+    for (const id of ids) {
+      groups[id] = {};
+      for (const key of fields) {
+        const input = get(id+"-"+key);
+        const ok = /^[0-9]{1,3}$/.test(input.value);
+        input.setAttribute("aria-invalid", String(!ok));
+        if (!ok) valid = false;
+        else groups[id][key] = Number(input.value);
+      }
+    }
+    if (!valid) return disable("Invalid count. Enter 1 to 3 digits from 0 to 999 in each field.");
+    const data = calculate(groups);
+    snapshot = {version:1, groups};
+    save.disabled = false;
+    get("credit").textContent = data.credit;
+    get("progress").hidden = false;
+    get("progress").value = data.credit;
+    get("totals").textContent = data.actual + " attended · " + data.remaining + " remaining · " + data.unbooked + " unbooked";
+    for (const id of ids) {
+      const row = data.groups[id];
+      get(id+"-summary").textContent = row.credit + " of 3 filled · " + row.remaining + " remaining · " + row.unbooked + " unbooked";
+    }
+    status.textContent = data.met ? "Target met across all four groups." :
+      data.remaining + " target places still need attendance. " + data.unbooked + " need booking.";
+  }
+  function populate(groups) {
+    for (const id of ids) {
+      for (const key of fields) get(id+"-"+key).value = groups ? groups[id][key] : 0;
+    }
+    update();
+  }
+  for (const id of ids) {
+    for (const key of fields) get(id+"-"+key).oninput = update;
+  }
+  get("clear").onclick = () => {
+    populate();
+    get("r1s-booked").focus();
+  };
+  picker.onchange = async () => {
+    const file = picker.files[0];
+    if (!file) return update();
+    const request = ++revision;
+    disable("Checking saved counts…");
+    try {
+      if (!file.size || file.size > 4096) throw new Error();
+      const raw = await file.text();
+      if (request !== revision) return;
+      const obj = JSON.parse(raw);
+      requireKeys(obj, ["version","groups"]);
+      if (obj.version !== 1) throw new Error();
+      calculate(obj.groups);
+      populate(obj.groups);
+      status.textContent = "Restored counts. " + status.textContent;
+    } catch {
+      if (request !== revision) return;
+      picker.value = "";
+      disable("Invalid file. Previous entries remain. Edit a count, clear the page or restore a valid planner file.");
+    }
+  };
+  save.onclick = () => {
+    if (!snapshot) return;
+    const link = document.createElement("a");
+    const url = URL.createObjectURL(new Blob([JSON.stringify(snapshot, null, 2)], {type:"application/json"}));
+    try {
+      link.href = url;
+      link.download = "orh-pilot-counts.json";
+      document.body.append(link);
+      link.click();
+      status.textContent = "Download requested. Keep the counts private.";
+    } finally {
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+    }
+  };
+  populate();
+  window.addEventListener("pageshow", event => { if (event.persisted) populate(); });
+}
+</script>
+</body>
+</html>

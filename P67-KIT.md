@@ -2,6 +2,8 @@
 
 Use the [research plan](P67-RESEARCH.md) to prepare two rounds of six different adults, ideally three students and three researchers per round. This is a proposed pilot. No community has agreed to host it. Copy only the relevant invitation and replace every bracketed field before use.
 
+For the [first 12 pilot](P68-OUTREACH.md), send invitations only through an approved organizer who can receive private replies. Replace public contact placeholders with “reply privately to the person who invited you.” Supply contact details only in the private information sheet.
+
 ## Ask the organizer first
 
 > Hello [organizer], may [team] share one invitation in [channel] for a voluntary Open Research Hub usability test? Adults will try a public paper or fictional example. Please advise on local review, accessibility requirements and where an invitation is welcome. If approved, could an independent organizer forward it? Please keep your membership list private.

@@ -4,6 +4,8 @@ These entries describe source versions. GitHub tags, npm versions and Registry l
 
 ## Unreleased · First use and feedback
 
+- Add the [printable invitation](docs/join.html), [outreach plan](P68-OUTREACH.md) and [offline pilot planner](docs/pilot-planner.html). The planner tracks future bookings and attended sessions separately from task feedback.
+
 - Add [beta exercises](docs/beta.html), a [facilitator kit](P67-KIT.md) and a [local dashboard](docs/beta-dashboard.html) for reviewed ORH61 reports.
 
 - Add two browser-first [quick starts](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html) with optional MCP tasks.
