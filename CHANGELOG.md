@@ -2,6 +2,11 @@
 
 These entries describe source versions. GitHub tags, npm versions and Registry listings are separate publication steps.
 
+## Unreleased · Community feedback
+
+- [Try a short task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html), preview a fixed-choice report locally and optionally share it on GitHub.
+- [Count reviewed reports offline](P61-GUIDE.md) with separate outcomes for client discovery and tool execution. No MCP server changes.
+
 ## 0.21.0 · Public beta
 
 - [Explore papers](https://anoopjhn02-hue.github.io/open-research-hub/), try the fictional exercise and find client setup from the same site. Keep private notes out of shared browser storage.

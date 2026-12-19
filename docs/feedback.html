@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Beta feedback · Open Research Hub</title>
+<style>
+* { box-sizing: border-box }
+:root { --ink:#10383a; --paper:#faf8ef; --mint:#bcead4; --muted:#456362; --line:#cbd4c8 }
+body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.5 system-ui,sans-serif }
+header { background:var(--ink); color:var(--paper) }
+.wrap { width:min(1040px,90%); margin:auto }
+nav,.actions { display:flex; gap:12px; flex-wrap:wrap; align-items:center }
+nav { justify-content:space-between; padding:16px 0; border-bottom:1px solid #53716e }
+a { color:inherit; text-underline-offset:4px; font-weight:650 }
+nav a { color:var(--mint) }
+h1 { font:normal clamp(2.2rem,6vw,4.2rem)/1.06 Georgia,serif; margin:0; letter-spacing:-.035em }
+h2 { font:normal 1.95rem/1.15 Georgia,serif; margin:8px 0 16px }
+p { margin:10px 0 }
+.hero { padding:28px 0 30px }
+.hero p { margin-bottom:0; max-width:62ch }
+.eyebrow { font:700 .8rem/1.5 ui-monospace,monospace; letter-spacing:.09em; text-transform:uppercase }
+nav .eyebrow { color:#ffca68 }
+main { padding:36px 0 }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:5%; align-items:start }
+section { min-width:0 }
+.panel { padding:clamp(16px,3vw,30px); border:1px solid var(--line); border-radius:16px; background:white }
+label { display:block; font-weight:650; margin:16px 0 6px }
+select,textarea,button { font:inherit; color:inherit; border:1px solid #698783; border-radius:9px; padding:10px 12px }
+select,textarea { width:100%; background:white }
+textarea { display:block; font:1rem/1.6 ui-monospace,monospace; background:var(--paper); resize:vertical; overflow-wrap:anywhere }
+button { cursor:pointer; font-weight:650; background:white }
+#copy { background:var(--ink); color:white }
+#copy:disabled { cursor:default; color:var(--muted); background:#ebefeb }
+:focus-visible { outline:3px solid #cd590e; outline-offset:3px }
+.actions { margin-top:14px }
+#guide { background:var(--mint); border-radius:9px; padding:14px 16px; margin-top:12px; overflow-wrap:anywhere }
+#guide p { margin:0 }
+#guide a { display:inline-block; margin-top:10px }
+#status { color:var(--muted); min-height:1.5em }
+.share { border-top:1px solid var(--line); padding-top:6px; margin-top:16px }
+@media (max-width:760px) {
+  .grid { grid-template-columns:1fr; gap:24px }
+  main { padding:24px 0 }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Hub">
+      <strong>Open Research Hub</strong>
+      <a href="index.html" id="home" hidden>Paper explorer</a>
+      <span class="eyebrow">Beta feedback</span>
+    </nav>
+    <div class="hero">
+      <h1>How did it go?</h1>
+      <p>Try one task or tell us about a step you already tried. You can stop at any point. Your choices stay in this tab until you choose to copy them.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>Enable JavaScript to prepare a local draft. Sharing is optional.</noscript>
+  <div id="workspace" hidden>
+    <div class="grid">
+      <section aria-labelledby="try">
+        <span class="eyebrow">01 · Try</span>
+        <h2 id="try">Choose a task</h2>
+        <label for="task">What would you like to try?</label>
+        <select id="task" autocomplete="off">
+          <option value="">Choose one…</option>
+          <option value="compare">Compare two papers</option>
+          <option value="evidence">Check a claim · C2</option>
+          <option value="discovery">Find a tool in my AI client</option>
+          <option value="invocation">Run a search in my AI client</option>
+        </select>
+        <div id="guide" aria-live="polite"></div>
+        <label for="outcome">How far did you get?</label>
+        <select id="outcome" autocomplete="off" disabled>
+          <option value="">Choose an outcome…</option>
+          <option value="independent">I finished on my own</option>
+          <option value="assisted">I finished with help</option>
+          <option value="blocked">I got stuck</option>
+          <option value="skipped">I skipped this task</option>
+        </select>
+        <label for="barrier">What was the main obstacle?</label>
+        <select id="barrier" autocomplete="off" disabled>
+          <option value="">Choose an obstacle…</option>
+          <option value="none">None</option>
+          <option value="navigation">Finding the next step</option>
+          <option value="wording">Unclear wording</option>
+          <option value="setup">Installation or setup</option>
+          <option value="accessibility">Accessibility</option>
+          <option value="other">Something else</option>
+        </select>
+      </section>
+      <section class="panel" aria-labelledby="review">
+        <span class="eyebrow">02 · Review</span>
+        <h2 id="review">Your local draft</h2>
+        <p>Only the exercise version, task, outcome and obstacle appear here. Nothing is submitted automatically.</p>
+        <label for="draft">Feedback line</label>
+        <textarea id="draft" rows="2" readonly autocomplete="off" spellcheck="false"></textarea>
+        <div class="actions">
+          <button id="copy" type="button" disabled>Copy draft</button>
+          <button id="clear" type="button">Clear</button>
+        </div>
+        <p id="status" role="status"></p>
+        <div class="share">
+          <p><strong>Sharing is optional.</strong> Keep a copy for yourself or paste the line into a public GitHub issue. Posting requires an account and shows your GitHub username. Leave out personal details, logs and private research.</p>
+          <a id="issue" href="https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=beta.yml" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Open GitHub form ↗</a> (new tab)
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<script>
+"use strict";
+const get = id => document.getElementById(id);
+const task = get("task"), outcome = get("outcome"), barrier = get("barrier");
+const draft = get("draft"), copy = get("copy"), message = get("status");
+const hosted = /^https?:$/.test(location.protocol);
+const base = hosted ? "" : "https://anoopjhn02-hue.github.io/open-research-hub/";
+const prompts = {
+  compare: ["Compare two public papers. Find one difference worth checking or a detail missing from the comparison.", "index.html", "Open explorer"],
+  evidence: ["Read fictional case C2. Would you keep the proposed sentence on a slide? Decide which wording led you there.", "demo.html", "Open evidence demo"],
+  discovery: ["Connect the Hub and look for search_library in your AI client’s tool list. A browser alone cannot check your connection.", "install.html", "Open setup guide"],
+  invocation: ["Ask your connected AI client to use search_library to find papers with GitHub links. Check whether the tool actually returned a result.", "install.html", "Open setup guide"]
+};
+function preview() {
+  draft.value = task.value && outcome.value && barrier.value
+    ? ["ORH61", task.value, outcome.value, barrier.value].join("|") : "";
+  copy.disabled = !draft.value;
+  message.textContent = draft.value ? "Ready to review." : "Choose all three options to preview your draft.";
+}
+function changeTask() {
+  outcome.value = barrier.value = "";
+  outcome.disabled = barrier.disabled = !task.value;
+  preview();
+  const guide = get("guide");
+  guide.textContent = "The first two tasks work in a browser. The last two require a local MCP client.";
+  if (!task.value) return;
+  const [cue, file, label] = prompts[task.value];
+  const text = document.createElement("p"), link = document.createElement("a");
+  text.textContent = cue;
+  link.href = base + file;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = label + " ↗ (new tab" + (hosted ? "" : ", online") + ")";
+  guide.replaceChildren(text, link);
+}
+task.onchange = changeTask;
+outcome.onchange = barrier.onchange = preview;
+get("clear").onclick = () => {
+  task.value = "";
+  changeTask();
+  task.focus();
+};
+copy.onclick = async () => {
+  const line = draft.value;
+  if (!line) return;
+  try {
+    await navigator.clipboard.writeText(line);
+    if (draft.value === line) message.textContent = "Copied. Nothing was submitted.";
+  } catch {
+    if (draft.value !== line) return;
+    draft.focus();
+    draft.select();
+    message.textContent = "Copy manually using Ctrl+C, Command+C or your device’s Copy action.";
+  }
+};
+task.value = "";
+changeTask();
+get("home").hidden = !hosted;
+get("workspace").hidden = false;
+</script>
+</body>
+</html>

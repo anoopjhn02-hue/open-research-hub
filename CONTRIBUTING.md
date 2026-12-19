@@ -2,6 +2,10 @@
 
 ## Try a workflow in two minutes
 
+[Choose one beta task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html) and record how far you got. Copy the single-line draft if you want to keep it. You can stop there. To share, paste the reviewed line into the [short beta form](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=beta.yml). GitHub publishes the report under your account when you submit it. Never include personal details or private material.
+
+Facilitating a session or reviewing reports? Use the [field guide and offline counter](P61-GUIDE.md). See the [research brief](P61-RESEARCH.md) for design decisions and limitations.
+
 Download [the standalone demo](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/demo.html) and open the saved HTML file locally. Compare claim C2 with the survey wording. Decide what you would change before citing it. Try again using just the keyboard.
 
 If a step is confusing, [share workflow feedback](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=workflow.yml) using a public case ID. We welcome reports about unclear evidence, keyboard access and unexpected next steps. Check for an existing issue first. Use the [compatibility form](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=compatibility.yml) for installation failures.

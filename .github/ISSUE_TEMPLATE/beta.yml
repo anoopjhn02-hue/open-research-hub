@@ -1,0 +1,24 @@
+name: Beta task feedback
+description: Share one reviewed draft from the optional beta exercise.
+title: "[Beta] Task feedback"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public and linked to your GitHub account.
+        Copy one line from the [beta exercise](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html).
+        Keep the default title. Leave out names, private notes, screenshots, logs, credentials and attachments.
+  - type: input
+    id: draft
+    attributes:
+      label: Reviewed draft
+      description: Paste only the line beginning with ORH61.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public preview
+      options:
+        - label: I reviewed the preview and want to share only this draft publicly.
+          required: true

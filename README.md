@@ -8,6 +8,8 @@
 
 **Public beta** · 66 MCP tools · 6 subjects · 600 papers in the tested snapshot · [Changelog](CHANGELOG.md)
 
+**Have two minutes?** [Try a beta task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html). Compare two papers or check a claim without an AI account. If you use an MCP client, tell us whether you could find and run a tool. A stopped attempt is useful too. Review the draft locally. Sharing it in a public GitHub issue is optional.
+
 ## Try the evidence demo
 
 > **Proposed claim** — Students in shaded rooms reported better concentration.
