@@ -43,6 +43,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22.13.0'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: npm ci --ignore-scripts
         working-directory: mcp-server
       - name: Exercise installed package on the minimum Node version
@@ -51,5 +54,14 @@ jobs:
           node scripts/check-package.mjs < "$RUNNER_TEMP/package.json"
           archive=$(node -p "require(process.env.RUNNER_TEMP+'/package.json')[0].filename")
           node mcp-server/tests/install.mjs "$PWD/$archive"
+        env:
+          npm_config_ignore_scripts: 'true'
+      - name: Test the metadata-only npm edition without publishing
+        run: |
+          python scripts/registry_check.py
+          python scripts/build_npm.py
+          python scripts/verify_npm.py
+          archive=$(node -p "require('./.preview-npm/pack.json')[0].filename")
+          node mcp-server/tests/install.mjs "$PWD/.preview-npm/$archive"
         env:
           npm_config_ignore_scripts: 'true'
