@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
+import { createHybrid } from "../dist/hybrid.js";
 import { createIndex, words } from "../dist/semantic.js";
 
 const { archive_sha256, documents, queries, judgments } = JSON.parse(
@@ -96,17 +97,25 @@ function evaluate(run, k) {
     },
   };
 }
-const delta = evaluate(hub, 10).scores.map((r) => r.ndcg);
-evaluate(lexical, 10).scores.forEach((r, i) => (delta[i] -= r.ndcg));
-let seed = 42;
-const bootstrap = Array.from({ length: 10000 }, () => {
-  let total = 0;
-  for (let i = 0; i < delta.length; i++) {
-    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
-    total += delta[Math.floor((seed / 4294967296) * delta.length)];
-  }
-  return total / delta.length;
-}).sort((a, b) => a - b);
+function paired(first, second) {
+  const delta = evaluate(first, 10).scores.map((r) => r.ndcg);
+  evaluate(second, 10).scores.forEach((r, i) => (delta[i] -= r.ndcg));
+  let seed = 42;
+  const bootstrap = Array.from({ length: 10000 }, () => {
+    let total = 0;
+    for (let i = 0; i < delta.length; i++) {
+      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+      total += delta[Math.floor((seed / 4294967296) * delta.length)];
+    }
+    return total / delta.length;
+  }).sort((a, b) => a - b);
+  return {
+    difference: rounded(mean(delta)),
+    bootstrap_95: [rounded(bootstrap[249]), rounded(bootstrap[9749])],
+    resamples: 10000,
+    seed: 42,
+  };
+}
 function summary(run) {
   return {
     at_3: evaluate(run, 3).summary,
@@ -115,30 +124,98 @@ function summary(run) {
     query_ms: run.query_ms,
   };
 }
-console.log(
-  JSON.stringify(
-    {
-      dataset: "BEIR SciFact test",
-      archive_sha256,
-      documents: corpus.length,
-      queries: queries.length,
-      positive_pairs: Object.values(judgments).flat().length,
-      excerpt_chars: 1200,
-      hub: summary(hub),
-      bm25: summary(lexical),
-      paired_ndcg_at_10: {
-        hub_minus_bm25: rounded(mean(delta)),
-        bootstrap_95: [rounded(bootstrap[249]), rounded(bootstrap[9749])],
-        resamples: 10000,
-        seed: 42,
-      },
-      runtime: {
-        node: process.version,
-        platform: process.platform,
-        arch: process.arch,
-      },
+const comparison = paired(hub, lexical);
+const report = {
+  dataset: "BEIR SciFact test",
+  archive_sha256,
+  documents: corpus.length,
+  queries: queries.length,
+  positive_pairs: Object.values(judgments).flat().length,
+  excerpt_chars: 1200,
+  hub: summary(hub),
+  bm25: summary(lexical),
+  paired_ndcg_at_10: {
+    hub_minus_bm25: comparison.difference,
+    bootstrap_95: comparison.bootstrap_95,
+    resamples: comparison.resamples,
+    seed: comparison.seed,
+  },
+  runtime: {
+    node: process.version,
+    platform: process.platform,
+    arch: process.arch,
+  },
+};
+if (process.argv.includes("--hybrid")) {
+  const extra = [];
+  function production(mode) {
+    return rank((docs) => {
+      const search = createHybrid(docs);
+      // Include lazy index construction in setup for each independent mode.
+      search({ query: "evidence", mode, limit: 10 });
+      return (query) => {
+        const run = search({
+          query,
+          mode,
+          limit: 10,
+          include_alternatives: mode === "hybrid",
+        });
+        if (mode === "hybrid") extra.push(run.alternatives.map((r) => r.id));
+        return run.results.map((r) => r.id);
+      };
+    });
+  }
+  const bm = production("bm25"),
+    semantic = production("semantic"),
+    hybrid = production("hybrid");
+  assert.deepEqual(bm.ranks, lexical.ranks, "BM25 rank mismatch");
+  assert.deepEqual(semantic.ranks, hub.ranks, "Semantic rank mismatch");
+  const overlap = { both: 0, only_bm25: 0, only_semantic: 0, neither: 0 };
+  const hits = (run) => evaluate(run, 10).scores.map((s) => s.recall > 0);
+  const bmHits = hits(bm),
+    semanticHits = hits(semantic);
+  bmHits.forEach((b, i) => {
+    overlap[
+      b
+        ? semanticHits[i]
+          ? "both"
+          : "only_bm25"
+        : semanticHits[i]
+          ? "only_semantic"
+          : "neither"
+    ]++;
+  });
+  let rescued = 0,
+    additional = 0;
+  queries.forEach(({ id }, i) => {
+    const top = new Set(hybrid.ranks[i]);
+    const outside = new Set(
+      [...bm.ranks[i], ...semantic.ranks[i]].filter((d) => !top.has(d)),
+    );
+    assert.deepEqual(new Set(extra[i]), outside);
+    additional += extra[i].length;
+    if (
+      !judgments[id].some((d) => top.has(d)) &&
+      judgments[id].some((d) => outside.has(d))
+    )
+      rescued++;
+  });
+  report.production = {
+    alternatives: {
+      additional_candidates: additional,
+      previously_missed_queries_with_hit: rescued,
     },
-    null,
-    2,
-  ),
-);
+    bm25: summary(bm),
+    semantic: summary(semantic),
+    hybrid: summary(hybrid),
+    overlap_at_10: overlap,
+    paired_ndcg_at_10: {
+      hybrid_minus_bm25: paired(hybrid, bm),
+      hybrid_minus_semantic: paired(hybrid, semantic),
+    },
+    reference_top10_match: true,
+    rank_constant: 60,
+    window: 50,
+  };
+}
+console.log(JSON.stringify(report, null, 2));

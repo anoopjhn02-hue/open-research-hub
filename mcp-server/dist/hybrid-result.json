@@ -1,0 +1,137 @@
+{
+    "dataset": "BEIR SciFact test",
+    "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+    "documents": 5183,
+    "queries": 300,
+    "positive_pairs": 339,
+    "excerpt_chars": 1200,
+    "hub": {
+        "at_3": {
+            "missed": 106,
+            "recall": 0.626944,
+            "mrr": 0.58,
+            "ndcg": 0.584101
+        },
+        "at_10": {
+            "missed": 69,
+            "recall": 0.751778,
+            "mrr": 0.602206,
+            "ndcg": 0.632408
+        },
+        "build_ms": 6892,
+        "query_ms": 4006
+    },
+    "bm25": {
+        "at_3": {
+            "missed": 97,
+            "recall": 0.66,
+            "mrr": 0.603333,
+            "ndcg": 0.612341
+        },
+        "at_10": {
+            "missed": 68,
+            "recall": 0.751611,
+            "mrr": 0.61954,
+            "ndcg": 0.646913
+        },
+        "build_ms": 511,
+        "query_ms": 583
+    },
+    "paired_ndcg_at_10": {
+        "hub_minus_bm25": -0.014505,
+        "bootstrap_95": [
+            -0.035602,
+            0.006547
+        ],
+        "resamples": 10000,
+        "seed": 42
+    },
+    "runtime": {
+        "node": "v24.19.0",
+        "platform": "win32",
+        "arch": "x64"
+    },
+    "production": {
+        "alternatives": {
+            "additional_candidates": 1510,
+            "previously_missed_queries_with_hit": 5
+        },
+        "bm25": {
+            "at_3": {
+                "missed": 97,
+                "recall": 0.66,
+                "mrr": 0.603333,
+                "ndcg": 0.612341
+            },
+            "at_10": {
+                "missed": 68,
+                "recall": 0.751611,
+                "mrr": 0.61954,
+                "ndcg": 0.646913
+            },
+            "build_ms": 770,
+            "query_ms": 842
+        },
+        "semantic": {
+            "at_3": {
+                "missed": 106,
+                "recall": 0.626944,
+                "mrr": 0.58,
+                "ndcg": 0.584101
+            },
+            "at_10": {
+                "missed": 69,
+                "recall": 0.751778,
+                "mrr": 0.602206,
+                "ndcg": 0.632408
+            },
+            "build_ms": 7950,
+            "query_ms": 4143
+        },
+        "hybrid": {
+            "at_3": {
+                "missed": 100,
+                "recall": 0.650278,
+                "mrr": 0.604444,
+                "ndcg": 0.609109
+            },
+            "at_10": {
+                "missed": 63,
+                "recall": 0.768278,
+                "mrr": 0.626545,
+                "ndcg": 0.654474
+            },
+            "build_ms": 7600,
+            "query_ms": 4258
+        },
+        "overlap_at_10": {
+            "both": 222,
+            "only_bm25": 10,
+            "only_semantic": 9,
+            "neither": 59
+        },
+        "paired_ndcg_at_10": {
+            "hybrid_minus_bm25": {
+                "difference": 0.007561,
+                "bootstrap_95": [
+                    -0.005676,
+                    0.020928
+                ],
+                "resamples": 10000,
+                "seed": 42
+            },
+            "hybrid_minus_semantic": {
+                "difference": 0.022066,
+                "bootstrap_95": [
+                    0.009311,
+                    0.035839
+                ],
+                "resamples": 10000,
+                "seed": 42
+            }
+        },
+        "reference_top10_match": true,
+        "rank_constant": 60,
+        "window": 50
+    }
+}

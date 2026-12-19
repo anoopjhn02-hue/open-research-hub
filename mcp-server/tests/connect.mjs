@@ -232,16 +232,29 @@ try {
 
   const synthesis = await client.getPrompt({
     name: "review_and_find_gaps",
-    arguments: { query: "education", language: "Malayalam" },
+    arguments: { query: "education" },
   });
-  assert(synthesis.messages[0].content.text.includes("Malayalam"));
+  assert.match(synthesis.messages[0].content.text, /education/);
+  assert.match(
+    synthesis.messages[0].content.text,
+    /generate_literature_review/,
+  );
   const prompt = await client.getPrompt({
     name: "study_paper",
     arguments: { identifier: "2409.06857" },
   });
-  assert(
-    prompt.messages[0].content.text.includes("preferred conversation language"),
-  );
+  assert(prompt.messages[0].content.text.includes("2409.06857"));
+  assert.match(prompt.messages[0].content.text, /verify_research_links/);
+  const { prompts } = await client.listPrompts();
+  for (const [name, arg] of [
+    ["review_and_find_gaps", "query"],
+    ["study_paper", "identifier"],
+  ]) {
+    assert.deepEqual(
+      prompts.find((p) => p.name === name)?.arguments?.map((a) => a.name),
+      [arg],
+    );
+  }
   let count = 0;
   for (const { uri } of resources) {
     const r = await client.readResource({ uri });

@@ -207,7 +207,13 @@ function locate(blocks, pattern) {
             continue;
         const start = Math.max(0, hit.index - 145);
         const excerpt = text.slice(start, start + 400);
-        const possible_negation = /\b(no|not|never|cannot|unable|without|unclear|uncertain|unknown|lack\w*|neither|unavailable|failed to|non[- ]?randomi[sz]\w*)\b|n['’]t\b/i.test(excerpt);
+        // Keep omission cues close to this criterion, inside the same clause.
+        const after = text.slice(hit.index + hit[0].length, hit.index + hit[0].length + 70);
+        const before = text.slice(Math.max(0, hit.index - 50), hit.index);
+        const omitted = /^\s+(?:(?:was|were|is|are|has been|had been|have been)\s+)?(?:(?:explicitly|deliberately|entirely)\s+)?(?:omitted|skipped)\b/i.test(after) ||
+            /\b(?:omitted|skipped|omission of)\s+(?:(?:the|an|external|independent|internal)\s+){0,3}$/i.test(before);
+        const possible_negation = omitted ||
+            /\b(no|not|never|cannot|unable|without|unclear|uncertain|unknown|lack\w*|neither|unavailable|failed to|non[- ]?randomi[sz]\w*)\b|n['’]t\b/i.test(excerpt);
         matches.push({
             section,
             paragraph: i + 1,

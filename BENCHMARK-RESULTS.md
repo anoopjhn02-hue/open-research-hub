@@ -44,4 +44,4 @@ The QA agent prepared synthetic labels before running the search, screening and 
 
 Run `run_research_benchmark` with `{"include_cases":true}` for each expected and observed case. Baseline equality includes both known errors. CI checks all cases and fingerprints through npm test. A change, even an improvement, requires review. Inspect the detailed diff, document the reason, version changed fixtures and have QA review before replacing the baseline with the full output of computeReport(). Rerun the external split when retrieval changes. Keep development questions separate.
 
-Future work should measure Malayalam and other languages with independent reviewers, resolve ambiguous judgments and cover multiple subjects. No results here validate model-generated answers, live providers, personal data workflows or the entire tool collection.
+Future work should test English scientific terminology with independent reviewers, resolve ambiguous judgments and cover multiple subjects. No results here validate model-generated answers, live providers, personal data workflows or the entire tool collection.

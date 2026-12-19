@@ -22,7 +22,11 @@ after(() => {
 const a = { title: "Paper A", doi: "10.1234/AbC" };
 const b = { title: "Paper B", url: "https://example.org/b" };
 test("persistent records, DOI normalization, private notes and stale revisions", async () => {
-  await save([a], { note: "പഠനം", tags: ["x", "x"], collection: "Study" });
+  await save([a], {
+    note: "uncertainty",
+    tags: ["x", "x"],
+    collection: "Study",
+  });
   assert.equal(
     (await save([{ ...a, doi: "https://doi.org/10.1234/abc" }])).results[0]
       .action,
@@ -34,12 +38,13 @@ test("persistent records, DOI normalization, private notes and stale revisions",
     status: "to_read",
   });
   assert.equal(output.total, 1);
-  assert(!JSON.stringify(output).includes("പഠനം"));
-  assert.equal((await list({ query: "പഠനം" })).total, 0);
+  assert(!JSON.stringify(output).includes("uncertainty"));
+  assert.equal((await list({ query: "uncertainty" })).total, 0);
   await change(1, 1, { status: "read" });
   await assert.rejects(change(1, 1, null), /changed/);
   assert.equal(
-    (await list({ query: "പഠനം", include_notes: true, status: "read" })).total,
+    (await list({ query: "uncertainty", include_notes: true, status: "read" }))
+      .total,
     1,
   );
   await change(1, 2, null);

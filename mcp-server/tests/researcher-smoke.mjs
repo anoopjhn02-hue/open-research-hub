@@ -6,6 +6,8 @@ export async function checkResearcherTools(client, home) {
     assert(r.structuredContent);
     return JSON.parse(r.content[0].text);
   }
+  const benchmark = await call("get_benchmark_report", {});
+  assert.equal(benchmark.hybrid_study.production.hybrid.at_10.missed, 63);
   const denied = await client.callTool({
     name: "get_evidence_passages",
     arguments: { source: "pmc", identifier: "PMC1234" },
@@ -45,6 +47,21 @@ export async function checkResearcherTools(client, home) {
     index_name: "fixture",
     query: "rainfall",
   });
+  const ranked = await call("hybrid_search", {
+    index_name: "fixture",
+    revision: fixtureIndex.revision,
+    query: "precipitation",
+    aliases: ["rainfall"],
+  });
+  assert.equal(ranked.results[0].id, "doi:10.1234/1");
+  assert.equal(ranked.results[0].bm25_rank, 1);
+  assert.equal(ranked.results[0].semantic_rank, 1);
+  assert.ok(ranked.coverage_warning);
+  const offline = await call("hybrid_search", {
+    query: "machine learning",
+    limit: 3,
+  });
+  assert.equal(offline.results.length, 3);
   const reviewRef = { review_name: "fixture", version: 1 };
   const prisma = await call("export_review_prisma_and_citations", reviewRef);
   assert.equal(prisma.included, 1);

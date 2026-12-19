@@ -64,6 +64,7 @@ function basis(matrix: Row[], width: number, rank: number) {
 }
 
 export function createIndex(papers: Paper[], dimensions = 40) {
+  const titles = papers.map((p) => " " + words(p.title).join(" ") + " ");
   const dict = new Map<string, number>(),
     df: number[] = [];
   const counts = papers.map((p) => {
@@ -141,7 +142,7 @@ export function createIndex(papers: Paper[], dimensions = 40) {
       const matched = known.filter((w) => counts[i].has(dict.get(w)!));
       const coverage =
         matched.reduce((n, w) => n + idf[dict.get(w)!], 0) / weight;
-      const title = " " + words(p.title).join(" ") + " ";
+      const title = titles[i];
       const phraseMatch =
         known.length > 0 && title.includes(" " + phrase + " ");
       const score =

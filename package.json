@@ -1,6 +1,6 @@
 {
   "name": "open-research-hub-mcp",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "description": "Find open-access papers and check GitHub and DataCite references over MCP stdio.",
   "license": "MIT",
   "repository": "github:anoopjhn02-hue/open-research-hub",
@@ -19,6 +19,7 @@
     "ARCHITECTURE.md",
     "ADDENDUM.md",
     "addendum-briefs.jsonl",
+    "HYBRID-*.md",
     "BENCHMARK-*.md",
     "QUALITY-PLAN.md",
     "QUALITY-RESEARCH.md",

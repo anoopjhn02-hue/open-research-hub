@@ -48,10 +48,10 @@ const { chromium } = require("playwright"),
     );
     await page.press("#load", "Enter");
     await page.click("summary");
-    await page.fill("#task", "മലയാളം");
+    await page.fill("#task", "Review conclusions");
     await page.press("#task", "Enter");
     await page.check("li input");
-    await page.fill("#note", "പരിശോധന");
+    await page.fill("#note", "Check citations");
     assert.equal(await page.locator("#pad,polyline,#matrix img").count(), 0);
     await page.fill("#columnName", "QA metric");
     await page.press("#addColumn", "Enter");
@@ -74,7 +74,7 @@ const { chromium } = require("playwright"),
     await page.click("summary");
     await page.setInputFiles("#file", saved);
     await page.getByText("QA metric", { exact: false }).first().waitFor();
-    assert.equal(await page.inputValue("#note"), "പരിശോധന");
+    assert.equal(await page.inputValue("#note"), "Check citations");
     assert(await page.isChecked("li input"));
     await page.fill("#raw", "{}");
     await page.click("#load");

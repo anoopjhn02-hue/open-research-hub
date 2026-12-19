@@ -43,10 +43,10 @@ def dataset(path):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("Usage: python scripts/scifact.py path/to/scifact.zip")
+    if len(sys.argv) < 2 or sys.argv[2:] not in ([], ["--hybrid"]):
+        raise SystemExit("Usage: python scripts/scifact.py path/to/scifact.zip [--hybrid]")
     subprocess.run(
-        ["node", str(ROOT / "mcp-server/tests/scifact.mjs")],
+        ["node", str(ROOT / "mcp-server/tests/scifact.mjs"), *sys.argv[2:]],
         input=json.dumps(dataset(sys.argv[1])).encode(),
         check=True,
     )

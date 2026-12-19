@@ -1,7 +1,7 @@
 {
-  "fixture_version": "1.0.0",
-  "fixture_sha256": "3d069c19d3fd9a27b9437c96512113baf14d543f1609b3757d8bcc054c43cd16",
-  "corpus_sha256": "ebc96808c75d61c0f6ac1821b1c61d1072593087960f8bcc9805649cf0f0a789",
+  "fixture_version": "1.1.0",
+  "fixture_sha256": "78b7c503749f81a6617b42b57c8946db871364ed6642ffdc01330610f078f0b6",
+  "corpus_sha256": "950d6804dc855658ff8b6c9273d81e67489e4417f4508b789f726185763089fa",
   "scope": "Frozen synthetic regression cases only. Retrieval averages include zero hits and report empty relevance separately. Screening pools document decisions. Negation and locator denominators use labeled positive passages. Undefined rates are null. No scientific validity or field accuracy claim.",
   "retrieval": {
     "queries": 14,
@@ -241,14 +241,14 @@
       "accuracy": 1
     },
     "negation": {
-      "tp": 5,
+      "tp": 6,
       "fp": 0,
       "tn": 6,
-      "fn": 1,
+      "fn": 0,
       "precision": 1,
-      "recall": 0.8333333333333334,
-      "f1": 0.9090909090909091,
-      "accuracy": 0.9166666666666666
+      "recall": 1,
+      "f1": 1,
+      "accuracy": 1
     },
     "locator": {
       "correct": 12,
@@ -379,7 +379,7 @@
         "paragraph": 1,
         "observed": [1],
         "negated": true,
-        "flagged": false,
+        "flagged": true,
         "found": true
       },
       {

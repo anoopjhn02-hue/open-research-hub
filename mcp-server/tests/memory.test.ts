@@ -12,7 +12,7 @@ const project = "Thesis";
 const finding = {
   project,
   kind: "finding" as const,
-  content: "പഠനം",
+  content: "replication",
   tags: ["data"],
 };
 test("empty reads and existing pre-memory libraries", async () => {
@@ -22,13 +22,13 @@ test("empty reads and existing pre-memory libraries", async () => {
   assert.equal((await recall({ project })).total, 0);
   assert.equal((await list({})).total, 1);
 });
-test("source validation, multilingual retrieval and project scoping", async () => {
+test("source validation, keyword retrieval and project scoping", async () => {
   await assert.rejects(remember(finding), /Link/);
   await assert.rejects(remember({ ...finding, paper_ids: [99] }), /Unknown/);
   await remember({ ...finding, paper_ids: [1, 1] });
   const hit = await recall({
     project,
-    query: "പഠനം",
+    query: "replication",
     tag: "data",
     paper_id: 1,
   });

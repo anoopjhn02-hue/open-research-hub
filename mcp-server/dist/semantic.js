@@ -61,6 +61,7 @@ function basis(matrix, width, rank) {
     return cols;
 }
 export function createIndex(papers, dimensions = 40) {
+    const titles = papers.map((p) => " " + words(p.title).join(" ") + " ");
     const dict = new Map(), df = [];
     const counts = papers.map((p) => {
         const tf = new Map();
@@ -125,7 +126,7 @@ export function createIndex(papers, dimensions = 40) {
                 continue;
             const matched = known.filter((w) => counts[i].has(dict.get(w)));
             const coverage = matched.reduce((n, w) => n + idf[dict.get(w)], 0) / weight;
-            const title = " " + words(p.title).join(" ") + " ";
+            const title = titles[i];
             const phraseMatch = known.length > 0 && title.includes(" " + phrase + " ");
             const score = 0.46 * literal[i] +
                 0.3 * Math.max(0, similarity) +

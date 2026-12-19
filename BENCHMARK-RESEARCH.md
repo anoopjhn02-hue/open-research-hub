@@ -8,7 +8,7 @@ The [semantic index](mcp-server/src/semantic.ts) combines literal and latent sig
 
 | Component | Fixed input and expected behavior | What remains unresolved |
 | --- | --- | --- |
-| Retrieval | Freeze a small corpus, questions, relevant ID sets and hard distractors. Report recall and reciprocal rank at k, per query and macro mean. Include cross-topic, phrase, paraphrase and unrelated examples. | Real user relevance, multilingual recall and performance on future snapshots. |
+| Retrieval | Freeze a small corpus, questions, relevant ID sets and hard distractors. Report recall and reciprocal rank at k, per query and macro mean. Include cross-topic, phrase, paraphrase and unrelated examples. | Real user relevance, abbreviation recall and performance on future snapshots. |
 | [Citation verification](mcp-server/src/citation.ts) | Replay known metadata. Check DOI identity, punctuation, wrong year, print versus online dates, missing fields and unavailable responses. Record exact expected statuses. | Matching a citation does not validate the underlying claim or peer review. |
 | [Passage location](mcp-server/src/fulltext.ts) | Use known paragraphs. Check normalized whitespace, wrong section, near quotes, exact source location and negative examples. | A quotation may be accurate while its use is misleading. |
 | [Quality cues](mcp-server/src/quality.ts) | Compare pre-annotated paragraph and criterion IDs. Include negation, quoted third-party work, missing methods and late passages. Test that an unknown remains explicit. | A hit is only a cue. Validating bias judgments requires a different study with independent experts. |
@@ -40,4 +40,4 @@ The search covered BEIR evaluation, NIST trec_eval, SciFact evidence selection, 
 1. Commit deterministic original cases with IDs, independent expected labels, version and scope. Exercise actual production logic, bypassing only provider transport. Fail on unexpected network or private database access.
 2. Compare per-case observations against reviewed expectations. Test a deliberate mismatch, an empty case set and an unavailable provider. Keep timing diagnostics out of deterministic checks. Record any changed fixture or baseline with a rationale and independent review.
 3. Run a clean install and CI. Publish an explicit coverage table separating benchmarked behavior from ordinary unit and integration tests. No blanket accuracy claim for all 46 starting tools.
-4. Later run an independent multisubject study with two reviewers, conflict resolution, held-out questions, non-English slices and uncertainty intervals. Measure passage precision and recall against an adjudicated set before recommending automated judgments.
+4. Later run an independent multisubject study with two reviewers, conflict resolution, held-out questions, English terminology variants and uncertainty intervals. Measure passage precision and recall against an adjudicated set before recommending automated judgments.

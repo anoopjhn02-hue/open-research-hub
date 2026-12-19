@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "documents": [
         {
             "id": "c1",
@@ -129,8 +129,8 @@
         },
         {
             "id": "g3",
-            "title": "മഴയും ജലനിരപ്പും",
-            "abstract": "മഴ കൂടുതൽ ലഭിച്ച പ്രദേശങ്ങളിലെ ജലനിരപ്പ് പരിശോധിച്ചു.",
+            "title": "Precipitation and streamflow",
+            "abstract": "Streamflow was measured in regions with elevated precipitation.",
             "year": 2023,
             "domain": "engineering-climate"
         },
@@ -215,7 +215,7 @@
             "relevant": ["g1", "g2"],
             "domain": "engineering-climate"
         },
-        { "id": "ret-10", "query": "മഴ ജലനിരപ്പ്", "relevant": ["g3"] },
+        { "id": "ret-10", "query": "precipitation streamflow", "relevant": ["g3"] },
         {
             "id": "ret-11",
             "query": "peer feedback writing",
@@ -247,7 +247,7 @@
         { "id": "screen-4", "query": "night", "included": ["h1"], "year_to": 2021 },
         { "id": "screen-5", "query": "learning", "included": ["c1", "s3"] },
         { "id": "screen-6", "query": "insurance", "included": ["e3", "e4"] },
-        { "id": "screen-7", "query": "മഴ", "included": ["g3"] },
+        { "id": "screen-7", "query": "precipitation", "included": ["g3"] },
         { "id": "screen-8", "query": "supernova", "included": [] },
         {
             "id": "screen-9",

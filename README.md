@@ -1,10 +1,10 @@
 # Open Research Hub
 
-Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
+Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The Hub preserves source text in its published language. Your AI client decides how to explain it.
 
-**52 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
+**53 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
 
-Version 0.13.0 includes [five researcher upgrades](#researcher-upgrades) for coverage, screening exports, integrity checks, passage retrieval and evidence comparison.
+Version 0.14.0 adds [hybrid research search](#hybrid-research-search) alongside the [researcher upgrades](#researcher-upgrades) for coverage, screening exports, integrity checks, passage retrieval and evidence comparison.
 
 ## Connect in one step
 
@@ -43,7 +43,7 @@ The first launch downloads the GitHub package and npm dependencies. Allow time f
 
 ### Explore a paper and its evidence
 
-The three tools below return structured JSON. Use IDs from `search_library` to start with the bundled snapshot. Ask your assistant to draw a graph or explain the returned evidence in your preferred language.
+The three tools below return structured JSON. Use IDs from `search_library` to start with the bundled snapshot. Ask your assistant to draw a graph or explain the returned evidence.
 
 | Tool | Example arguments | How to read the result |
 | --- | --- | --- |
@@ -66,15 +66,30 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
 
+### Hybrid research search
+
+Ask “Use hybrid_search for flooding with the aliases flood and inundation. Show the ten leading papers, then check the alternatives. Explain why each method ranked them differently.”
+
+```json
+{"query":"flooding","aliases":["flood","inundation"],"mode":"hybrid","limit":10,"include_alternatives":true}
+```
+
+- Choose `bm25` for fast keyword search, `semantic` for the existing topic and term ranking, or `hybrid` for reciprocal rank fusion. Check `bm25_rank`, `semantic_rank`, `matched_terms` and any abstract excerpt. A missing rank contributes zero. Topic-only leads need verification. Scores have no probability interpretation.
+- Hybrid combines up to 50 candidates per method. Its total counts the candidate union. The optional alternatives list shows papers in either method's first ten that missed the combined first ten. It stays the same across pages and can overlap later results. Deduplicate by ID when reviewing.
+- Search the bundled snapshot by default, optionally with `domain`. To search a saved index offline use `{"index_name":"Monsoon","query":"rainfall","limit":8}`. Carry its returned `index.revision` as `revision` and use `next_offset` as `offset` on later calls. Inspect coverage warnings and integrity leads. Review inclusion rules stay unchanged.
+- Up to five aliases can supply synonyms or abbreviations. The client or researcher supplies these explicitly. Check unknown terms. For exact DOI matching use `search_research_index`. No model downloads or provider calls.
+
+[Measurements and trade-offs](HYBRID-RESULTS.md) · [Research brief](HYBRID-RESEARCH.md) · [Evaluation plan](HYBRID-PROTOCOL.md)
+
 ### Research validation and benchmarking
 
-Ask “Run run_research_benchmark with include_cases=true and explain the missed evidence in my language.” This local check compares search, screening, appraisal cues and citation handling against 55 fixed cases. Matching the reference includes two known misses.
+Ask “Run run_research_benchmark with include_cases=true and explain the missed evidence.” This local check compares legacy search, screening, appraisal cues and citation handling against 55 fixed cases. The reference still includes a retrieval miss. Separate tests exercise hybrid ranking.
 
 Use `get_benchmark_report` with `{}` to see the recorded SciFact comparison. The Hub found at least one judged paper in the first ten results for 231 of 300 English questions. The local BM25 reference did so for 232. See the [results and reproduction commands](BENCHMARK-RESULTS.md), [study plan](BENCHMARK-PROTOCOL.md) and [research brief](BENCHMARK-RESEARCH.md). These tools require no keys and read no personal library data.
 
 ### Research quality assessment
 
-Try “Use assess_research_quality online for PMC1817752 as an observational study. Focus on citation rate. Show the evidence for confounding and missing data, explain what remains unclear and cite the paragraph numbers.” The `critical_appraisal` prompt guides this process in your preferred language.
+Try “Use assess_research_quality online for PMC1817752 as an observational study. Focus on citation rate. Show the evidence for confounding and missing data, explain what remains unclear and cite the paragraph numbers.” The `critical_appraisal` prompt guides this process.
 
 1. Call `get_quality_checklist` with study_design. Choose general, randomized_trial, observational, systematic_review, machine_learning or qualitative. Use general when unsure. These are original educational prompts. They do not certify study quality or implement a validated risk-of-bias instrument.
 2. Call `assess_research_quality` with one result as outcome. For offline processing supply text only as the source. For an open PMC body supply identifier and online=true. The outcome is a label. The tool scans all available paragraphs with English cues. A cue may refer to another study or a negated statement. Check the text around each hit. Unknown means the scan found no cue.
@@ -178,9 +193,9 @@ Both tools are read-only and require internet access. The server sends identifie
 
 ### Automatic literature review and research gap discovery
 
-Try the MCP prompt `review_and_find_gaps` with query `learning` and language `Malayalam`. Or ask your assistant “Compare the methods and reported findings for learning. Cite each paper, mark missing abstracts and test which topics need follow-up searches.”
+Try the MCP prompt `review_and_find_gaps` with query `learning`. Or ask your assistant “Compare the methods and reported findings for learning. Cite each paper, mark missing abstracts and test which topics need follow-up searches.”
 
-**1. Generate a review.** Call `generate_literature_review` with focused keywords. The server returns screening counts, an extractive overview with paper IDs, theme groups and a page of evidence with source links and selected sentences. Your AI client writes the synthesis in your language.
+**1. Generate a review.** Call `generate_literature_review` with focused keywords. The server returns screening counts, an extractive overview with paper IDs, theme groups and a page of evidence with source links and selected sentences. Your AI client writes the synthesis.
 
 ```json
 {"query":"learning","themes":["artificial intelligence","machine learning"],"limit":8}
@@ -252,7 +267,7 @@ This is a one-way metadata copy from the current user's library. It skips duplic
 
 First installation requires internet access. For offline startup, point your client at the installed root package's `mcp-server/dist/index.js` with Node. The nested server package alone lacks the paper snapshots. Your AI client may still use a cloud model.
 
-- Ask “Use `semantic_search` for federated learning, limit 5. Explain the matches in my language.” The tool searches bundled titles and available abstracts even if BASE_PAGES_URL is set. Try English keywords and check which terms matched.
+- Ask “Use `semantic_search` for federated learning, limit 5. Explain the matches.” The tool searches bundled titles and available abstracts even if BASE_PAGES_URL is set. Try English keywords and check which terms matched.
 - Ask “Use `discover_datasets` for rainfall.” The offline catalog starts with six records, one per subject. Set `online: true` to send the query to Zenodo and Hugging Face instead. Also set `include_unconfirmed: true` to include DataCite records with unconfirmed file access. Check source licenses before reuse. No dataset files are downloaded.
 - Ask “Use `prepare_dataset_contribution` to check my proposed dataset metadata and flag duplicates.” Review the draft and [submit a suggestion or correction](CONTRIBUTING.md). Publication requires human review.
 
@@ -273,11 +288,11 @@ Use `node` as the command and the absolute path to `mcp-server/dist/index.js` as
 
 Try these requests in a new chat.
 
-- “Use search_library with asset github. Pick a paper, call get_research_assets with its ID, then use GitHub to check the README and license. Explain the connection in my language.”
+- “Use search_library with asset github. Pick a paper, call get_research_assets with its ID, then use GitHub to check the README and license. Explain the connection.”
 - “Compare two papers on education from search_library. Cite the DOI, identify limitations of each abstract and suggest a question for further study.”
 - “Look up arXiv 2305.10403 with get_research_assets. Which dataset cards cite this paper? Separate those from data actually used in the study.”
 
-Clients supporting MCP prompts can use study_paper with an identifier and optional language. Clients supporting resources can read research://library/computer-science or replace the slug with any other subject. Each resource returns up to 100 records. The same data lives under docs/topics/*/latest.json for scripts and GitHub readers.
+Clients supporting MCP prompts can use study_paper with an identifier. Clients supporting resources can read research://library/computer-science or replace the slug with any other subject. Each resource returns up to 100 records. The same data lives under docs/topics/*/latest.json for scripts and GitHub readers.
 
 search_library filters the snapshot by text and optional asset kind. get_research_assets uses the exact local record when available. Set online=false to skip live paper, DataCite and Hugging Face queries. BASE_PAGES_URL, if configured, always reads the snapshot remotely. Modern arXiv IDs enable [Hugging Face paper and card discovery](https://huggingface.co/docs/hub/en/paper-pages). A citation or link alone does not establish that a repository implements the paper or a dataset was used to train a model. Abstracts may be truncated. Use check_repository_citation for public repository metadata and a separate GitHub connector to read code within its permissions. No GitHub token is needed in this server.
 
@@ -385,7 +400,7 @@ For a portable snapshot, run `python scripts/offline.py` after a refresh and ope
 
 ## Read, compare and review
 
-**Read & translate** opens a paper reader. New readers start with the original text. Your last language choice persists for this browser origin. The selector uses [Google language codes](https://cloud.google.com/translate/docs/languages). Google Translate opens in a separate tab and receives the title and abstract in the URL, which may be saved in browser history. Its own picker determines current availability. **Translate here** only appears for [supported browser pairs](https://developer.chrome.com/docs/ai/translator-api) from English. The browser may need a model download. **Copy explanation prompt** creates a prompt you can paste into an AI assistant. No review notes are sent by these controls.
+**Read paper** displays the original title and abstract. Copy the explanation prompt into your preferred AI client. Review notes stay local.
 
 **Compare** selects two to four papers across subjects. Open the bottom comparison tray for publication data, citations, abstracts, links and your recorded evidence. Selection resets on reload. **Add all to review** keeps copies of the records for later.
 

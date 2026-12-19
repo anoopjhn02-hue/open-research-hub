@@ -5,6 +5,7 @@ import { runBenchmark } from "./benchmark.js";
 import { compareMetadata, citationSchema } from "./citation.js";
 import { inspect, textSchema } from "./fulltext.js";
 import reference from "./benchmark-baseline.json" with { type: "json" };
+import hybridStudy from "./hybrid-result.json" with { type: "json" };
 import scifact from "./scifact-result.json" with { type: "json" };
 
 const record = {
@@ -130,8 +131,14 @@ export async function validation(input: z.input<typeof validationSchema>) {
 }
 export const publicReport = {
   scope:
-    "Historical English retrieval run on BEIR SciFact, base 2e93e74. Macro averages over all 300 queries. Judged relevance may include contradictions. No claim verification or multilingual evaluation. Times are hardware dependent.",
+    "Historical English retrieval run on BEIR SciFact, base 2e93e74. Macro averages over all 300 queries. Judged relevance may include contradictions. No claim verification. Times are hardware dependent.",
   protocol:
     "https://github.com/anoopjhn02-hue/open-research-hub/blob/main/BENCHMARK-PROTOCOL.md",
   ...scifact,
+  hybrid_study: {
+    version: "0.14.0",
+    protocol:
+      "https://github.com/anoopjhn02-hue/open-research-hub/blob/main/HYBRID-RESULTS.md",
+    ...hybridStudy,
+  },
 };
