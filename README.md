@@ -34,7 +34,7 @@ For a guided start, use the `research_coach` prompt or call `plan_research_workf
 
 Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recommended. No Python, GitHub token, hosted server or paid AI API is required. This is a **local stdio** server. Use a client that can launch local commands. A GitHub URL alone is not a remote MCP endpoint.
 
-The examples pin the tested [0.20.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/f9320f42afd4421843c593c8b88f4911784b91a3). Copy the server entry into your existing settings. Keep other servers in place.
+The examples pin the tested [0.21.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/86d05daf3c0cc7507ea3b5d5bb0939627919a403). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
 
@@ -43,13 +43,13 @@ The examples pin the tested [0.20.0 source revision](https://github.com/anoopjhn
 Run this diagnostic in a terminal. The npx launcher may need network access on every start, even after installation. For offline use, [build once](P58-GUIDE.md#check-the-installation-first) and run `node mcp-server/dist/index.js --doctor`. Leave `--doctor` out of your client configuration.
 
 ```sh
-npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/f9320f42afd4421843c593c8b88f4911784b91a3.tar.gz --doctor
+npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz --doctor
 ```
 
 ### Codex
 
 ```sh
-codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/f9320f42afd4421843c593c8b88f4911784b91a3.tar.gz
+codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz
 ```
 
 Open a new session and ask **“Use search_library to find three papers with GitHub links. Verify the first paper's references and tell me what I can learn from its repository.”**
@@ -65,7 +65,7 @@ Merge the entry into the client's MCP configuration, keeping existing servers. R
   "mcpServers": {
     "open-research-hub": {
       "command": "npx",
-      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/f9320f42afd4421843c593c8b88f4911784b91a3.tar.gz"]
+      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz"]
     }
   }
 }
