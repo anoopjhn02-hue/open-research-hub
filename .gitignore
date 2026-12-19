@@ -9,6 +9,7 @@ personal.sqlite*
 *.tgz
 .preview*
 P60-VIDEO.md
+orh-feedback*.txt
 .ruff_cache/
 Open Research Hub.html
 ACTION_PLAN.md

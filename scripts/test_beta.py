@@ -16,7 +16,7 @@ def test_pages_files():
     docs = ROOT / "docs"
     expected = {
         "index.html", "demo.html", "install.html", "feedback.html",
-        "llms.txt", "llms-full.txt",
+        "quick-start.html", "llms.txt", "llms-full.txt",
     }
     expected.update(
         f"topics/{topic}/{name}" for topic in TOPICS

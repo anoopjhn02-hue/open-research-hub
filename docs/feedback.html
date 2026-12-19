@@ -33,7 +33,9 @@ select,textarea { width:100%; background:white }
 textarea { display:block; font:1rem/1.6 ui-monospace,monospace; background:var(--paper); resize:vertical; overflow-wrap:anywhere }
 button { cursor:pointer; font-weight:650; background:white }
 #copy { background:var(--ink); color:white }
-#copy:disabled { cursor:default; color:var(--muted); background:#ebefeb }
+button:disabled { cursor:default; color:var(--muted); background:#ebefeb }
+.privacy { font-size:.94rem; color:var(--muted) }
+summary { cursor:pointer; font-weight:650 }
 :focus-visible { outline:3px solid #cd590e; outline-offset:3px }
 .actions { margin-top:14px }
 #guide { background:var(--mint); border-radius:9px; padding:14px 16px; margin-top:12px; overflow-wrap:anywhere }
@@ -53,11 +55,12 @@ button { cursor:pointer; font-weight:650; background:white }
     <nav aria-label="Hub">
       <strong>Open Research Hub</strong>
       <a href="index.html" id="home" hidden>Paper explorer</a>
+      <a href="quick-start.html">Quick start</a>
       <span class="eyebrow">Beta feedback</span>
     </nav>
     <div class="hero">
       <h1>How did it go?</h1>
-      <p>Try one task or tell us about a step you already tried. You can stop at any point. Your choices stay in this tab until you choose to copy them.</p>
+      <p>Choose one task and preview a short report. No account is needed. You can stop at any time. Your choices stay in this tab until you copy, save or share them.</p>
     </div>
   </div>
 </header>
@@ -102,14 +105,21 @@ button { cursor:pointer; font-weight:650; background:white }
         <p>Only the exercise version, task, outcome and obstacle appear here. Nothing is submitted automatically.</p>
         <label for="draft">Feedback line</label>
         <textarea id="draft" rows="2" readonly autocomplete="off" spellcheck="false"></textarea>
+        <p class="privacy">To give feedback without GitHub, save this line and send it to the facilitator who invited you, or use your device’s share menu if available. Check the recipient first. The Hub receives nothing automatically.</p>
         <div class="actions">
           <button id="copy" type="button" disabled>Copy draft</button>
+          <button id="download" type="button" disabled>Save .txt</button>
+          <button id="share" type="button" hidden disabled>Share via device</button>
           <button id="clear" type="button">Clear</button>
         </div>
         <p id="status" role="status"></p>
+        <p class="privacy">Clear resets this page only. Clipboard history, saved files and messages can persist or sync. Your chosen app may reveal your identity.</p>
         <div class="share">
-          <p><strong>Sharing is optional.</strong> Keep a copy for yourself or paste the line into a public GitHub issue. Posting requires an account and shows your GitHub username. Leave out personal details, logs and private research.</p>
+          <details open>
+          <summary>Optional public feedback on GitHub</summary>
+          <p>Paste only the reviewed line. Posting requires an account and shows your GitHub username. Leave out personal details, logs and private research.</p>
           <a id="issue" href="https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=beta.yml" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Open GitHub form ↗</a> (new tab)
+          </details>
         </div>
       </section>
     </div>
@@ -120,6 +130,8 @@ button { cursor:pointer; font-weight:650; background:white }
 const get = id => document.getElementById(id);
 const task = get("task"), outcome = get("outcome"), barrier = get("barrier");
 const draft = get("draft"), copy = get("copy"), message = get("status");
+const save = get("download"), share = get("share");
+share.hidden = typeof navigator.share !== "function";
 const hosted = /^https?:$/.test(location.protocol);
 const base = hosted ? "" : "https://anoopjhn02-hue.github.io/open-research-hub/";
 const prompts = {
@@ -131,7 +143,7 @@ const prompts = {
 function preview() {
   draft.value = task.value && outcome.value && barrier.value
     ? ["ORH61", task.value, outcome.value, barrier.value].join("|") : "";
-  copy.disabled = !draft.value;
+  copy.disabled = save.disabled = share.disabled = !draft.value;
   message.textContent = draft.value ? "Ready to review." : "Choose all three options to preview your draft.";
 }
 function changeTask() {
@@ -157,6 +169,38 @@ get("clear").onclick = () => {
   changeTask();
   task.focus();
 };
+save.onclick = () => {
+  const line = draft.value;
+  if (!line) return;
+  try {
+    const url = URL.createObjectURL(new Blob([line + "\n"], { type: "text/plain;charset=utf-8" }));
+    const link = document.createElement("a");
+    try {
+      link.download = "orh-feedback.txt";
+      link.href = url;
+      document.body.append(link);
+      link.click();
+      message.textContent = "Download requested. Nothing was submitted.";
+    } finally {
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+    }
+  } catch {
+    message.textContent = "Download unavailable. Copy the line instead.";
+  }
+};
+share.onclick = async () => {
+  const line = draft.value;
+  if (!line || share.hidden) return;
+  try {
+    await navigator.share({ text: line });
+    if (draft.value === line) message.textContent = "Share menu opened. Check delivery in your chosen app.";
+  } catch (error) {
+    if (draft.value === line) message.textContent = error?.name === "AbortError"
+      ? "Sharing canceled. Your draft is still here."
+      : "Sharing unavailable. Save or copy the line instead.";
+  }
+};
 copy.onclick = async () => {
   const line = draft.value;
   if (!line) return;
@@ -172,6 +216,12 @@ copy.onclick = async () => {
 };
 task.value = "";
 changeTask();
+window.addEventListener("pageshow", event => {
+  if (event.persisted) {
+    task.value = "";
+    changeTask();
+  }
+});
 get("home").hidden = !hosted;
 get("workspace").hidden = false;
 </script>

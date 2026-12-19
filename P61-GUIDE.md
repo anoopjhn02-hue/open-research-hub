@@ -13,7 +13,11 @@ Pick a task that fits your work. Stop at any time. If a step fails, record where
 | discovery | Connect your client and look for `search_library`. | Find the actual tool in the connected server's list. |
 | invocation | Ask the client to call `search_library` for papers with GitHub links. | Inspect the returned tool result. An empty result can still demonstrate a successful call. A generated answer alone cannot. |
 
-Choose the outcome and the main difficulty. You can keep the draft privately. Copy puts it on the system clipboard, which may be shared across devices. Clearing the page does not erase clipboard history. If you choose to share, review the line and paste only that line into the [public beta form](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=beta.yml). Your GitHub account will be visible. Avoid screenshots, logs, private research and information about other people.
+For a guided exercise, open the [student path](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html#student) or [researcher path](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html#researcher). Pick the matching task in the feedback page. The checklists do not submit results.
+
+Choose the outcome and the main difficulty. Use **Save .txt** to download `orh-feedback.txt`. Give it to the facilitator who invited you through an agreed private channel, or choose **Share via device** in a supported browser. Check the app and recipient before sending. The file contains just the preview line. Your messaging app or file system may reveal your identity. The project cannot see downloads or confirm delivery. Clear leaves external copies intact.
+
+You can keep the draft privately. Copy puts it on the system clipboard, which may be shared across devices. Clearing the page does not erase clipboard history. If you choose to share, review the line and paste only that line into the [public beta form](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=beta.yml). Your GitHub account will be visible. Avoid screenshots, logs, private research and information about other people.
 
 ## For facilitators
 
@@ -25,6 +29,14 @@ Use this invitation on project pages or with volunteers who have opted in.
 2. Use one build per round. Record its revision outside the draft. Start with the task table and wait before offering help. Use a clean browser profile and public examples. Do not ask to view account settings.
 3. Ask “What did you expect here?” and “Which cue would have helped?” Record one agreed outcome per task. Mark assisted completion separately. Keep private notes outside the checkout and delete them as agreed.
 4. Keep public self-reports, moderated observations, automated tests and retests in separate batches. A public report without a known revision belongs in an unknown-revision batch. The draft prefix identifies a format, not the installed software.
+
+## Run a private pilot
+
+Invite adults through a neutral organizer. Offer a browser-only path and ask about access needs. Explain who can see the notes, retention dates, how to withdraw and how to contact the facilitator. Participation is voluntary and unrelated to grades or supervision. Do not collect names, private work, logs or recordings in the exercise. Agree on a private delivery channel first. The optional GitHub issue is public.
+
+For a 30-minute session, allow 3 minutes for consent, 8 for comparison or optional client setup, 6 for finding a public paper, 8 for a claim check and 5 for feedback. Ask for a first decision before revealing the demo answer. Record whether the participant found the wording and locator separately from their confidence. A checked box or a matching trace does not prove a claim.
+
+Keep participant observations outside the repository. Separate self-reports from observed correctness, skipped tasks from attempts and unknown versions from verified builds. Only count a reviewed line once if the same participant sent it through two channels. The file format cannot identify duplicates. Do not use report counts as unique user counts.
 
 ## Count reviewed drafts
 

@@ -2,6 +2,11 @@
 
 These entries describe source versions. GitHub tags, npm versions and Registry listings are separate publication steps.
 
+## Unreleased · First use and feedback
+
+- Add two browser-first [quick starts](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html) with optional MCP tasks.
+- Save a reviewed ORH61 draft locally or share it through a chosen app. Keep the public issue form optional.
+
 ## 0.22.0 · Discovery and evidence checks
 
 - Browse 26 OpenAlex fields and 252 subfields offline and explicitly search one scope online.

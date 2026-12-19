@@ -10,7 +10,9 @@
 
 **Public beta** · 69 tools in 0.22.0 · 6 subjects · 600 papers in the tested snapshot · [Changelog](CHANGELOG.md)
 
-**Have two minutes?** [Try a beta task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html). Compare two papers or check a claim without an AI account. If you use an MCP client, tell us whether you could find and run a tool. A stopped attempt is useful too. Review the draft locally. Sharing it in a public GitHub issue is optional.
+**Choose a quick start** · [Student](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html#student) for assignments, slides and viva practice · [Researcher](https://anoopjhn02-hue.github.io/open-research-hub/quick-start.html#researcher) for comparing papers, checking evidence and citations. Start in the browser without an AI account. Client steps are optional.
+
+**Have two minutes?** [Try a beta task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html). Compare two papers or check a claim without an AI account. If you use an MCP client, tell us whether you could find and run a tool. A stopped attempt is useful too. Review the draft locally. Save the one-line text file or use the device share menu to send it to a trusted facilitator. No account is required for the download. The Hub receives nothing automatically. Posting a public GitHub issue is optional.
 
 ## Discover a field and check a claim
 

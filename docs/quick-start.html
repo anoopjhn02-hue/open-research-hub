@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Student and researcher quick starts · Open Research Hub</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#10383a;--mint:#bcead4;--paper:#faf8ef;--line:#c9d8ce}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+header{color:var(--paper);background:var(--ink)}
+.wrap{width:min(1120px,92%);margin:auto}
+nav,.row,footer{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+nav{padding:1rem 0;border-bottom:1px solid #53716e}
+a{color:inherit;text-underline-offset:4px;font-weight:650}
+header a{color:var(--mint)}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:2rem;padding:2rem 0 3.5rem}
+svg{width:100%;max-width:360px;justify-self:end}
+h1,h2{font:normal clamp(2.7rem,5.6vw,4.8rem)/1.03 Georgia,serif;letter-spacing:-.04em;margin:0}
+h2{font-size:clamp(2rem,3.3vw,2.85rem)}
+p{margin:.6rem 0 1rem}
+.paths{display:flex;gap:.75rem;flex-wrap:wrap}
+.paths a,button{padding:.65rem 1rem;border-radius:2rem;font:650 .95rem/1.5 system-ui,sans-serif;cursor:pointer}
+.paths a{color:var(--ink);background:var(--mint);text-decoration:none}
+.paths a:last-child{background:#ffcf96}
+.paths a:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:-1.35rem}
+section{background:#fffefa;border:1px solid var(--line);border-top:6px solid #5bc59d;border-radius:16px;padding:clamp(1rem,2.4vw,2rem);scroll-margin:12px}
+#researcher{border-top-color:#f3a14f}
+.label{font-size:.8rem;font-weight:750;text-transform:uppercase;letter-spacing:.11em;margin:0 0 .5rem;color:#456362}
+.row{margin:1rem 0;gap:.5rem}
+.row[hidden]{display:none}
+button{background:transparent;border:1px solid #678883;color:inherit;padding:.45rem .85rem}
+button:hover,summary:hover{background:#daeee4}
+output{font-variant-numeric:tabular-nums;font-weight:650}
+ol{margin:0 0 1rem;list-style:none;padding:0}
+li{border-top:1px solid var(--line);padding:.85rem 0}
+li p{margin:.15rem 0 0 2.1rem}
+label{display:flex;gap:.8rem;align-items:flex-start;cursor:pointer;font-weight:700;font-size:1.1rem}
+input{flex:none;width:1.3rem;height:1.3rem;margin:.22rem 0 0;accent-color:var(--ink)}
+details{background:#ecf4ed;border-radius:10px;margin:0 0 1rem}
+summary{cursor:pointer;padding:.85rem 1rem;font-weight:700}
+details p{padding:0 1rem 1rem;margin:0}
+code{font-size:.93em}
+footer{padding:1.5rem 0 3rem}
+footer p{max-width:72ch;margin:0}
+:focus-visible{outline:3px solid #aa3f13;outline-offset:4px}
+header :focus-visible{outline-color:#ffcf96}
+@media(max-width:830px){.grid{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:1fr}.hero svg{display:none}nav{gap:.5rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Hub">
+      <strong>Open Research Hub</strong>
+      <a href="feedback.html">Beta feedback</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>What does the evidence say?</h1>
+        <p>Try three steps in your browser. No account or AI client required. Use public papers and fictional examples. Your checkmarks stay in this tab and reset on reload.</p>
+        <div class="paths">
+          <a href="#student">Student quick start ↓</a>
+          <a href="#researcher">Researcher quick start ↓</a>
+        </div>
+      </div>
+      <svg aria-hidden="true" viewBox="0 0 330 180" fill="none">
+        <path d="M4 95H320M160 4V174" stroke="#547678" stroke-dasharray="3 7"/>
+        <circle cx="170" cy="88" r="79" stroke="#547678"/>
+        <g transform="rotate(-9 110 92)">
+          <rect x="62" y="24" width="105" height="134" rx="6" fill="#bcead4"/>
+          <path d="M78 45h50M78 58h71M78 72h66" stroke="#10383a" stroke-width="5"/>
+          <path d="M80 135v-22m16 22V95m16 40v-30m16 30V86" stroke="#277366" stroke-width="9"/>
+        </g>
+        <g transform="rotate(7 204 90)">
+          <rect x="143" y="16" width="105" height="140" rx="6" fill="#faf8ef" stroke="#10383a" stroke-width="3"/>
+          <path d="M158 39h40M158 53h74M158 120h74M158 134h42" stroke="#577979" stroke-width="5"/>
+          <rect x="154" y="70" width="82" height="31" rx="4" fill="#ffcf96"/>
+          <path d="M161 81h67M161 92h54" stroke="#10383a" stroke-width="4"/>
+        </g>
+        <path d="m242 113 40 40" stroke="#bcead4" stroke-width="13" stroke-linecap="round"/>
+        <circle cx="217" cy="88" r="38" stroke="#10383a" stroke-width="11"/>
+        <circle cx="217" cy="88" r="38" stroke="#ffcf96" stroke-width="5"/>
+      </svg>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="grid">
+    <section id="student" aria-labelledby="student-title">
+      <p class="label">Student quick start</p>
+      <h2 id="student-title">Build a defensible slide</h2>
+      <p>Could shade help students concentrate? Check a sample sentence before you present it.</p>
+      <div class="row" hidden>
+        <output aria-live="polite"></output>
+        <button type="button">Reset student steps</button>
+      </div>
+      <ol>
+        <li>
+          <label><input type="checkbox" autocomplete="off">Test a claim</label>
+          <p>Open the <a href="demo.html" target="_blank" rel="noopener noreferrer">evidence demo</a> and choose <strong>02 · Focus</strong>. Decide whether the survey supports the sentence. Identify the words that matter before revealing the explanation.</p>
+        </li>
+        <li>
+          <label><input type="checkbox" autocomplete="off">Draft an assignment paragraph</label>
+          <p>Write one sentence about what the volunteers reported and one about what the survey cannot establish. Add the page number. Mark the example as fictional.</p>
+        </li>
+        <li>
+          <label><input type="checkbox" autocomplete="off">Rehearse your viva</label>
+          <p>Turn the paragraph into a slide with one takeaway and a source line. Explain aloud how self-reports differ from measured performance. For a real assignment, find a published source in the <a data-explorer href="https://anoopjhn02-hue.github.io/open-research-hub/index.html" target="_blank" rel="noopener noreferrer">paper explorer</a> and read it before citing.</p>
+        </li>
+      </ol>
+      <details>
+        <summary>Optional AI client · Assignment, slides and viva</summary>
+        <p>After <a href="install.html" target="_blank" rel="noopener noreferrer">client setup</a>, try this with the full toolset.</p>
+        <p>“Use the fictional survey below. Call <code>prepare_student_brief</code> with the title ‘Shade and concentration’ and format <code>presentation</code>. Show the claim, source wording and limitations. Then call <code>prepare_viva</code> with the same claim and passage. Wait for my answer before giving hints.”</p>
+        <p>Claim — Students in shaded rooms reported better concentration.<br>Passage [demo-2 | Page 2] — Students in shaded rooms did not report better concentration. The survey included only twelve volunteers.</p>
+        <p>For an assignment outline, change the format to <code>assignment</code>. Check the passage yourself before using the outline.</p>
+      </details>
+      <a href="feedback.html">Give feedback on checking a claim →</a>
+    </section>
+    <section id="researcher" aria-labelledby="researcher-title">
+      <p class="label">Researcher quick start</p>
+      <h2 id="researcher-title">Start a literature review</h2>
+      <p>Build a comparison you can audit. Begin with one question and two candidate papers.</p>
+      <div class="row" hidden>
+        <output aria-live="polite"></output>
+        <button type="button">Reset researcher steps</button>
+      </div>
+      <ol>
+        <li>
+          <label><input type="checkbox" autocomplete="off">Find two candidates</label>
+          <p>Search the <a data-explorer href="https://anoopjhn02-hue.github.io/open-research-hub/index.html" target="_blank" rel="noopener noreferrer">paper explorer</a> for <strong>climate</strong>. Choose Compare on two papers, then Compare in the selection bar. Record your query, the date and each paper’s DOI or source link.</p>
+        </li>
+        <li>
+          <label><input type="checkbox" autocomplete="off">Compare the evidence</label>
+          <p>Read each source. Record the study period, method and one limitation. Mark unavailable details as unknown. Test the difference between missing evidence and contradiction in the <a href="demo.html" target="_blank" rel="noopener noreferrer">evidence demo</a> under <strong>03 · Cost</strong>.</p>
+        </li>
+        <li>
+          <label><input type="checkbox" autocomplete="off">Trace one citation</label>
+          <p>Write a cautious comparison. Link each finding to its section or page and check the title, authors and year against the publication. If only a title is available, leave the finding open.</p>
+        </li>
+      </ol>
+      <details>
+        <summary>Optional AI client · Review and citations</summary>
+        <p>After <a href="install.html" target="_blank" rel="noopener noreferrer">client setup</a>, try this with the full toolset.</p>
+        <p>“Use <code>search_library</code> for climate. Show two titles and paper IDs. Call <code>generate_literature_review</code> with the same query on the bundled snapshot. Report missing abstracts, exclusions and coverage limits. Use <code>format_citations</code> with the two paper IDs and style <code>apa</code>.”</p>
+        <p>The npm snapshot omits abstract text. A preliminary review may have too little evidence. With public passages, ask for <code>map_claim_evidence</code> and <code>verify_evidence_trace</code>. A matching passage still needs human interpretation.</p>
+      </details>
+      <a href="feedback.html">Give feedback on comparing papers →</a>
+    </section>
+  </div>
+  <footer>
+    <p>Explorer, demo and setup links open in new tabs. The explorer needs a connection when opened from a downloaded guide. Your AI client may send prompts and results to its provider.</p>
+    <a href="#student">Student steps</a>
+    <a href="#researcher">Researcher steps</a>
+  </footer>
+</main>
+<script>
+"use strict";
+if (/^https?:$/.test(location.protocol)) {
+  for (const link of document.querySelectorAll("[data-explorer]")) link.href = "index.html";
+}
+for (const section of document.querySelectorAll("main section")) {
+  const steps = [...section.querySelectorAll("input")];
+  const output = section.querySelector("output");
+  function count() {
+    output.value = steps.filter(step => step.checked).length + " of " + steps.length + " complete";
+  }
+  function reset() {
+    for (const step of steps) step.checked = false;
+    count();
+  }
+  section.addEventListener("change", count);
+  section.querySelector("button").onclick = reset;
+  section.querySelector(".row").hidden = false;
+  reset();
+}
+</script>
+</body>
+</html>
