@@ -2,6 +2,20 @@
   <title id="title">Open Research Hub</title>
   <desc id="description">Evidence, code and data. A magnifying glass highlights the word “not” in a stack of papers. A dotted line points to a question for review.</desc>
   <defs>
+    <style>
+      @keyframes settle { from { transform: translate(-34px, 12px) } to { transform: translate(0, 0) } }
+      @keyframes mark { from { transform: scaleX(.06) } to { transform: scaleX(1) } }
+      @keyframes follow { to { stroke-dashoffset: -48 } }
+      @keyframes lift { 50% { transform: translateY(-9px) } }
+      .ink-mark { transform-origin: -58px 0 }
+      @media (prefers-reduced-motion: no-preference) {
+        .lens { animation: settle 1.25s cubic-bezier(.2,.8,.2,1) both }
+        .ink-mark { animation: mark .75s 1.05s ease-out both }
+        .thread { animation: follow 1.3s 1.7s ease-in-out }
+        .question { animation: lift .8s 2.6s ease-in-out }
+      }
+      @media (prefers-reduced-motion: reduce) { * { animation: none } }
+    </style>
     <linearGradient id="ink" x1="0" y1="1" x2="1" y2="0">
       <stop stop-color="#082e37"/>
       <stop offset="1" stop-color="#125253"/>
@@ -81,16 +95,19 @@
   </g>
 
   <!-- A human review question sits outside the original source. -->
-  <path d="M1178 185C1230 210 1302 224 1325 151" fill="none" stroke="#ffd683" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/>
+  <path class="thread" d="M1178 185C1230 210 1302 224 1325 151" fill="none" stroke="#ffd683" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/>
   <g transform="translate(1322 124) rotate(9)">
+    <g class="question">
     <path d="M-46-41H46V31H-8l-22 22V31h-16Z" fill="#06272e" opacity=".45" transform="translate(-4 7)"/>
     <path d="M-46-41H46V31H-8l-22 22V31h-16Z" fill="#ff9276"/>
     <path d="M-13-16c0-18 29-17 26-1C11-8 0-9 0 1" fill="none" stroke="#12393e" stroke-width="7" stroke-linecap="round"/>
     <circle cy="14" r="4.5" fill="#12393e"/>
+    </g>
   </g>
 
   <!-- The lens isolates one word in the fictional classroom exercise. -->
   <g transform="translate(1108 183)">
+    <g class="lens">
     <circle cx="-8" cy="14" r="112" fill="#06272e" opacity=".32"/>
     <g transform="rotate(39)">
       <rect x="94" y="-12" width="56" height="24" fill="url(#metal)" stroke="#0b333b" stroke-width="5"/>
@@ -102,10 +119,11 @@
     <circle r="94" fill="url(#glass)" stroke="#0f4347" stroke-width="7"/>
     <g transform="rotate(-5)">
       <path d="M-63-44h127M-65 53H41" stroke="#7fae9e" stroke-width="8" stroke-linecap="round"/>
-      <path d="M-58 9l118-4 1 24-119 4Z" fill="#ffca69"/>
+      <path class="ink-mark" d="M-58 9l118-4 1 24-119 4Z" fill="#ffca69"/>
       <text text-anchor="middle" y="20" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="bold" font-style="italic" fill="#0b3840">not</text>
     </g>
     <path d="M-78-24a82 82 0 0 1 53-54" fill="none" stroke="white" stroke-width="8" stroke-linecap="round" opacity=".81"/>
     <path d="M73 33a80 80 0 0 1-41 40" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".68"/>
+    </g>
   </g>
 </svg>

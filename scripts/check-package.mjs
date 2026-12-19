@@ -23,7 +23,7 @@ for (const file of files) {
     !path.isAbsolute(file) && !file.includes("\\") && !file.includes(".."),
   );
   assert(
-    /^(?:[\w-]+\.md|[\w-]+\.jsonl|LICENSE|package\.json|server\.json|review-studio\.html|QUALITY-CANDIDATES\.tsv|docs\/topics\/[\w-]+\/latest\.json|docs\/demo\.html|assets\/research-hub\.svg|mcp-server\/dist\/[\w-]+\.(?:js|json)|examples\/[\w-]+\.json|csl\/[\w-]+\.(?:csl|xml|md))$/.test(
+    /^(?:[\w-]+\.md|[\w-]+\.jsonl|LICENSE|package\.json|server\.json|review-studio\.html|QUALITY-CANDIDATES\.tsv|docs\/topics\/[\w-]+\/latest\.json|docs\/demo\.html|assets\/(?:research-hub|workflow)\.svg|mcp-server\/dist\/[\w-]+\.(?:js|json)|examples\/[\w-]+\.json|csl\/[\w-]+\.(?:csl|xml|md))$/.test(
       file,
     ),
     "Review unexpected package path " + file,
@@ -40,6 +40,9 @@ for (const file of [
   "csl/modern-language-association.csl",
   "csl/locales-en-US.xml",
   "assets/research-hub.svg",
+  "assets/workflow.svg",
+  "P60-RESEARCH.md",
+  "P60-VIDEO.md",
   "docs/demo.html",
   "CHANGELOG.md",
   ...Object.keys(

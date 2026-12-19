@@ -4,7 +4,7 @@
 
 **Follow a research claim back to its source.** Search open papers, find their code and datasets, and check the wording behind a citation from your AI client.
 
-[Try the demo](#try-the-evidence-demo) · [Connect a client](#connect-in-one-step) · [Check compatibility](P58-RESULTS.md) · [Browse workflows](P57-GUIDE.md) · [Contribute](CONTRIBUTING.md)
+[Explore papers](https://anoopjhn02-hue.github.io/open-research-hub/) · [Try the evidence demo](https://anoopjhn02-hue.github.io/open-research-hub/demo.html) · [Set up your AI client](https://anoopjhn02-hue.github.io/open-research-hub/install.html) · [Check compatibility](P58-RESULTS.md) · [Contribute](CONTRIBUTING.md)
 
 **Public beta** · 66 MCP tools · 6 subjects · 600 papers in the tested snapshot · [Changelog](CHANGELOG.md)
 
@@ -75,6 +75,11 @@ The first launch downloads the GitHub package and npm dependencies. Allow time f
 
 ## Where your data goes
 
+![Your AI client connects to the local MCP server. Bundled search returns evidence for you to review. Provider queries and Zotero reads are optional.](assets/workflow.svg)
+
+<details>
+<summary>Inspect the data paths</summary>
+
 ```mermaid
 flowchart TD
   Client[AI client] -->|stdio| Hub[Local Research Hub]
@@ -85,9 +90,11 @@ flowchart TD
   Hub -->|evidence and gaps| Review[Your review]
 ```
 
+</details>
+
 Bundled search and local review can run offline after setup. Live tools send queries or identifiers to providers. Check what your AI client sends to its own service before sharing private work. You decide how to interpret a match.
 
-[Architecture](ARCHITECTURE.md) · [Installation help](P58-GUIDE.md) · [Public paper checks](P58-RESULTS.md) · [Workflow benchmarks](P57-RESULTS.md) · [Launch checklist](P59-LAUNCH.md)
+[Architecture](ARCHITECTURE.md) · [Installation help](P58-GUIDE.md) · [Public paper checks](P58-RESULTS.md) · [Workflow benchmarks](P57-RESULTS.md) · [Launch checklist](P59-LAUNCH.md) · [Beta decisions](P60-RESEARCH.md) · [Launch film prompts](P60-VIDEO.md)
 
 ## Tool reference
 

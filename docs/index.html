@@ -63,6 +63,19 @@
       color: #12674b;
       text-underline-offset: 4px;
     }
+    #hubLinks {
+      font-size: 14px;
+      gap: 12px;
+    }
+    .privacy {
+      font-size: 14px;
+      color: #425e55;
+      margin: 14px 0;
+    }
+    :focus-visible {
+      outline: 3px solid #b95513;
+      outline-offset: 2px;
+    }
     b.brand {
       font: bold 23px Georgia;
       letter-spacing: -0.7px;
@@ -462,14 +475,25 @@
         <circle cx="18" cy="5" r="4" fill="#d68140" stroke="none" /></svg
       >Open Research Hub</b
     >
-    <div class="tools">
+    <div class="tools" id="hubLinks" hidden>
       <a href="demo.html">Evidence demo</a>
+      <a href="install.html">Client setup</a>
+      <a href="https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=workflow.yml" referrerpolicy="no-referrer">Beta feedback on GitHub</a>
+    </div>
+    <div class="tools">
       <button id="review">Literature review</button
       ><button id="saved" aria-pressed="false">Saved (0)</button
       ><button class="solid" id="copy">Copy LLM context URL</button>
     </div>
   </header>
   <main>
+    <noscript>
+      <style>
+        header .tools, main > :not(noscript) { display: none; }
+      </style>
+      <p>Enable JavaScript to explore papers or
+        <a href="https://github.com/anoopjhn02-hue/open-research-hub/tree/main/docs/topics">browse topic files on GitHub</a>.</p>
+    </noscript>
     <section class="hero">
       <svg viewBox="0 0 470 340" id="orbit" aria-hidden="true"></svg>
       <small id="stats">Open-access library</small>
@@ -492,6 +516,11 @@
           aria-label="Search papers"
       /></label>
     </section>
+    <p class="privacy">
+      <strong>Public beta.</strong> Check original papers before citing.
+      Saved papers and review notes use browser storage shared with other pages
+      on this origin. Keep sensitive material out and export work you need to keep.
+    </p>
     <nav aria-label="Subject"></nav>
     <div id="resources" hidden></div>
     <div role="status" id="note"></div>
@@ -1044,6 +1073,7 @@
       ? JSON.parse($("snapshot").textContent)
       : null;
     if (snapshot) $("copy").textContent = "Copy paper context";
+    else if (/^https?:$/.test(location.protocol)) $("hubLinks").hidden = false;
     $("copy").onclick = async () => {
       if (snapshot) {
         const rows = results.slice(0, 5);

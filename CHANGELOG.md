@@ -2,7 +2,10 @@
 
 These entries describe source versions. GitHub tags, npm versions and Registry listings are separate publication steps.
 
-## 0.21.0 · Public beta preparation
+## 0.21.0 · Public beta
+
+- [Explore papers](https://anoopjhn02-hue.github.io/open-research-hub/), try the fictional exercise and find client setup from the same site. Keep private notes out of shared browser storage.
+- Follow the evidence path in two self-contained README illustrations. Both respect reduced motion. See the [launch film storyboard](P60-VIDEO.md).
 
 - Start from a disputed claim in the README and follow it into a standalone [evidence exercise](docs/demo.html). Three fictional examples cover support, contradiction and missing evidence.
 - Inspect the launcher in the [local setup page](docs/install.html). VS Code can request client approval. Other clients can use the copyable settings.

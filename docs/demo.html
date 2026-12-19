@@ -52,6 +52,8 @@ h2{font-size:18px;margin:25px 0 15px}
 #actions[hidden], [hidden]{display:none}
 #next:hover{background:#195654}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:20px 0 28px;margin-top:32px}
+#hubLinks a{display:inline-block;color:var(--ink);margin:14px 14px 0 0;text-underline-offset:4px}
+#hubLinks a:focus-visible{outline:3px solid #ad4d14;outline-offset:4px}
 noscript p{margin:18px auto}
 @media(max-width:810px){
 .intro{padding-right:0}
@@ -166,10 +168,17 @@ h2{font-size:17px;margin-top:18px}
 <div id="feedback" role="status" tabindex="-1" hidden></div>
 <div id="actions" hidden><button id="retry">Try again</button><button id="next">Next claim →</button></div>
 </div>
-<footer>Fictional exercise · No live search, uploads or tracking. Choices stay in this tab until you refresh or reset.</footer>
+<footer>Fictional exercise · No live search, uploads or tracking. Choices stay in this tab until you refresh or reset.
+<div id="hubLinks" hidden>
+<a href="index.html">Paper explorer</a>
+<a href="install.html">Client setup</a>
+<a href="https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=workflow.yml" referrerpolicy="no-referrer">Beta feedback on GitHub</a>
+</div>
+</footer>
 </main>
 <script>
 "use strict";
+if (/^https?:$/.test(location.protocol)) document.getElementById("hubLinks").hidden = false;
 const cases = [
   {
     claim:"Shaded classrooms recorded lower afternoon temperatures.",

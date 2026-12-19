@@ -41,9 +41,16 @@ hr{border:0;border-top:1px solid #b8c9bc;margin-top:2rem}
 <button id="copy" type="button">Copy settings</button>
 <output id="message" role="status"></output>
 <small>Merge the entry into your existing settings. Keep other servers. Restart your client, then ask it to call search_library with limit 1. Check your client’s privacy settings before sharing research.</small>
+<nav id="hubLinks" aria-label="Open Research Hub" hidden>
+<hr>
+<a href="index.html">Paper explorer</a>
+<a href="demo.html">Evidence demo</a>
+<a href="https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=workflow.yml" referrerpolicy="no-referrer">Beta feedback on GitHub</a>
+</nav>
 </main>
 <script>
 const byId = id => document.getElementById(id);
+if (/^https?:$/.test(location.protocol)) byId("hubLinks").hidden = false;
 const name = "open-research-hub";
 const pin = byId("command").textContent.split(" ")[2];
 const server = {command:"npx",args:["-y",pin]};
