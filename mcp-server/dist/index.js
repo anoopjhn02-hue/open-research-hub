@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+import { researchGraph } from "./graph.js";
+import { citationNetwork } from "./network.js";
+import { reproducibility } from "./reproducibility.js";
 import { verify } from "./verify.js";
 import { inspectRepository } from "./evidence.js";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
@@ -7,7 +10,7 @@ import { searchLibrary, researchAssets } from "./library.js";
 import { z } from "zod";
 import { domains } from "./clients.js";
 import { search, details, full, citations, latest } from "./tools.js";
-const server = new McpServer({ name: "open-research-hub", version: "0.2.0" });
+const server = new McpServer({ name: "open-research-hub", version: "0.3.0" });
 const limit = z.number().int().min(1).max(25).optional(), domain = z.enum(Object.keys(domains)), id = z.string().trim().min(1).max(300);
 async function reply(job) {
     try {
@@ -122,6 +125,39 @@ server.registerTool("verify_research_links", {
             .optional(),
     },
 }, (p) => reply(verify(p)));
+const graphLimit = z.number().int().min(1).max(15).optional();
+server.registerTool("get_research_graph", {
+    description: "Build an evidence graph for 1–4 paper identifiers. Snapshot by default. Set online=true for live discovery. Edges distinguish author labels, subjects, code mentions and registered relationships. Limit is per paper for names and assets.",
+    annotations: { readOnlyHint: true },
+    inputSchema: {
+        identifiers: z.array(id).min(1).max(4),
+        online: z.boolean().optional(),
+        limit: graphLimit,
+    },
+}, (p) => reply(researchGraph(p)));
+server.registerTool("get_citation_network", {
+    description: "Find incoming citations, outgoing references or both for a DOI, OpenAlex work ID or arXiv ID. Open-access one-hop network with verified edge directions and citations among returned neighbors. Limit is per direction.",
+    annotations: { readOnlyHint: true },
+    inputSchema: {
+        identifier: id,
+        direction: z.enum(["incoming", "outgoing", "both"]).optional(),
+        limit: graphLimit,
+    },
+}, (p) => reply(citationNetwork(p)));
+server.registerTool("check_reproducibility", {
+    description: "Static reproducibility indicators for a public GitHub owner/repo. Optionally pin a full commit SHA and check a DOI or arXiv ID in the README. Does not execute code or certify results.",
+    annotations: { readOnlyHint: true },
+    inputSchema: {
+        repository: z
+            .string()
+            .regex(/^[a-zA-Z0-9][a-zA-Z0-9-]{0,38}\/[\w.-]{1,100}$/),
+        commit: z
+            .string()
+            .regex(/^[a-fA-F0-9]{40}$/)
+            .optional(),
+        identifier: id.optional(),
+    },
+}, (p) => reply(reproducibility(p)));
 server.registerPrompt("study_paper", {
     description: "Trace a paper to code and data and explain the evidence in your language.",
     argsSchema: {

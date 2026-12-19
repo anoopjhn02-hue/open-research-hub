@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**9 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**12 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -38,6 +38,20 @@ Merge the entry into the client's MCP configuration, keeping existing servers. R
 ```
 
 The first launch downloads the GitHub package and npm dependencies. Allow time for installation. The server waits for an MCP client on standard input. The snapshot is part of the installed version. Set `BASE_PAGES_URL` to `https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs` for the latest published topic lists.
+
+### Explore a paper and its evidence
+
+The three tools below return structured JSON. Use IDs from `search_library` to start with the bundled snapshot. Ask your assistant to draw a graph or explain the returned evidence in your preferred language.
+
+| Tool | Example arguments | How to read the result |
+| --- | --- | --- |
+| `get_research_graph` | `{"identifiers":["10.1111/2041-210x.12674"],"online":true}` | Follow the edge from the Dryad record to the paper. Check the source and direction before inferring use. |
+| `get_citation_network` | `{"identifier":"10.1371/journal.pone.0000308","direction":"both","limit":3}` | Explore references and later citations. Arrows always point from the citing paper to the cited paper. |
+| `check_reproducibility` | `{"repository":"tigerchen52/awesome_role_of_small_models","identifier":"2409.06857"}` | Examine README signals, environment files, tests and missing instructions. The tool never runs the repository. |
+
+Try asking **“Compare the first three papers returned by search_library with asset github. Build their research graph and show any shared repositories. Check the most relevant repository for reproducibility. Cite the exact commit and list what remains unverified.”**
+
+See [graph semantics, limits and research sources](RESEARCH.md#graphs-and-reproducibility) for how the tools handle incomplete evidence.
 
 ### Try a relationship check
 

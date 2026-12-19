@@ -8,6 +8,13 @@ type Asset = {
   url: string;
   evidence: string;
   repository?: string;
+  source?: string;
+  title?: string;
+  license?: string | null;
+  relations?: string[];
+  metadata_url?: string;
+  relationship?:
+    "card_cites" | "listed_on_paper_page" | "mentions" | "hosted_at";
 };
 export function mentions(p: Paper): Asset[] {
   const found = new Map<string, Asset>();
@@ -56,6 +63,7 @@ export function mentions(p: Paper): Asset[] {
           kind: "github",
           url,
           evidence,
+          relationship: fromLocation ? "hosted_at" : "mentions",
           repository: owner + "/" + repo.replace(/\.git$/, ""),
         });
       } else if (host === "huggingface.co" && repo) {
@@ -158,7 +166,12 @@ export async function linked(id: string, limit: number) {
   ) {
     for (const a of mentions({ abstract: page.value.githubRepo } as Paper))
       if (a.kind === "github")
-        assets.push({ ...a, evidence: "Hugging Face paper page " + id });
+        assets.push({
+          ...a,
+          relationship: "listed_on_paper_page",
+          source: "https://huggingface.co/papers/" + id,
+          evidence: "Hugging Face paper page " + id,
+        });
   } else if (page.status === "rejected")
     warnings.push("No accessible Hugging Face paper page");
   groups.forEach((group, i) => {
@@ -173,6 +186,7 @@ export async function linked(id: string, limit: number) {
       assets.push({
         kind,
         url: "https://huggingface.co/" + (i ? "" : "datasets/") + r.id,
+        relationship: "card_cites",
         evidence: "Card cites arxiv:" + id,
       });
     }

@@ -41,3 +41,26 @@ These selected cases demonstrate connectivity and relationship handling. They ar
 ## Proposed student pilot
 
 Choose 24 papers across the six topics, including papers with no published artifacts, surveys and papers with separate data releases. Have two reviewers independently label links as original code, independent reproduction, dataset used, citation only or unknown. Compare ordinary search with the hub on the same questions in alternating order. Record time to a correct source, false claims of official status, missed known resources and the proportion of links a student can open. Include at least one non-English conversation. Expand the index only if users reach correct sources faster without an increase in unsupported claims.
+
+
+## Graphs and reproducibility
+
+### Research knowledge graph
+
+`get_research_graph` accepts one to four identifiers. It reads the snapshot by default. With BASE_PAGES_URL configured, that snapshot is fetched remotely. Set online to true to enable live paper and artifact lookups. The limit of 1–15 (default 8) applies separately to author names and assets per root. A missing paper remains an unresolved node with a warning. A shared name is a shared text label, not proof of a shared author.
+
+The response includes roots, nodes, directed edges, source fields and warnings. The design follows the provenance principle of recording where a claim came from, as described in [W3C PROV-O](https://www.w3.org/TR/prov-o/). It uses simple JSON, without requiring an RDF store. Paper mentions and hosting links point toward resources. A Hugging Face card citing a paper points toward the paper. DataCite relations preserve the [registrant's direction and term](https://datacite-metadata-schema.readthedocs.io/en/4.6/properties/relatedidentifier/). The same GitHub repository across different file paths maps to one repository node. An edge retains the referenced file URL in detail.
+
+### Citation network
+
+`get_citation_network` accepts a DOI, OpenAlex work ID or arXiv ID. The default is both directions, with five neighbors per direction and a maximum of 15. Incoming works cite the seed. Outgoing works appear in its references. The network also includes citations among returned neighbors, without recursively expanding them. The result is a ranked sample, not a complete bibliometric study. Citation counts are not measures of study quality.
+
+The tool queries [OpenAlex citations](https://help.openalex.org/data/works/citations/) and checks each directed link against the citing work's [referenced_works](https://help.openalex.org/data/works/attributes/). It filters out non-OA and flagged retracted works. A failed direction is marked unavailable, distinct from a successful empty query. Snapshot figures can differ as indexes change. One test with DOI 10.1371/journal.pone.0000308 and limit 3 returned seven nodes and seven edges, including one connection between neighbors.
+
+### Reproducibility evidence
+
+`check_reproducibility` takes a public GitHub owner/repo, an optional full 40-character commit SHA and an optional DOI or arXiv identifier. It resolves one revision and queries its [Git tree](https://docs.github.com/en/rest/git/trees) and README. The report includes commit and tree SHA, documentation, citation metadata, license paths, environment, lockfiles, containers, workflow entry points, tests, CI and data instructions. Only regular files are considered. Common vendor and build directories are skipped. A truncated listing makes unmatched checks unknown. Otherwise unmatched checks are not_detected. Up to three matching paths per check are shown. Repository license metadata reflects the current repository, while file paths and README signals refer to the pinned revision.
+
+The [NeurIPS checklist](https://neurips.cc/public/guides/PaperChecklist) asks for commands, environment details, access to data and compute requirements. Filename patterns and README line numbers are starting points for those questions. A README may include unrelated commands. The tool does not inspect test outcomes, download datasets, run code or reproduce measurements. It returns execution = not_run and no numeric score. Check actual rights, data versions, preprocessing, hardware, seeds, evaluation metrics and expected tolerances separately.
+
+A check uses up to four ordinary GitHub API requests before retries, subject to [public limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api). For a repeatable example use repository anoopjhn02-hue/open-research-hub at [9528330](https://github.com/anoopjhn02-hue/open-research-hub/tree/9528330cfa42f3797fb60b7cb6cd32981997b020). The live test found a lockfile, CI and tests, without inferring experimental reproducibility.

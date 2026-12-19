@@ -79,5 +79,18 @@ export async function json(url, params = {}, headers) {
         u.searchParams.set(k, v);
     if (u.hostname === "api.openalex.org" && process.env.OPENALEX_API_KEY)
         u.searchParams.set("api_key", process.env.OPENALEX_API_KEY);
-    return JSON.parse(await request(u.href, headers));
+    try {
+        return JSON.parse(await request(u.href, headers));
+    }
+    catch (error) {
+        // One bounded retry for transient DataCite failures. HTTP 429 has its own policy.
+        if (u.hostname !== "api.datacite.org" ||
+            !(error instanceof Error) ||
+            !(error.name === "TimeoutError" ||
+                error.message === "fetch failed" ||
+                /^api\.datacite\.org HTTP (502|503|504)$/.test(error.message)))
+            throw error;
+        await sleep(750);
+        return JSON.parse(await request(u.href, headers));
+    }
 }

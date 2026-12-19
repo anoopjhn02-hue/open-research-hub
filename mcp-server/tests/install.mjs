@@ -13,6 +13,12 @@ try {
   await client.connect(transport, { timeout: 120000 });
   const { tools } = await client.listTools();
   assert(tools.some((t) => t.name === "verify_research_links"));
+  for (const name of [
+    "get_research_graph",
+    "get_citation_network",
+    "check_reproducibility",
+  ])
+    assert(tools.some((t) => t.name === name));
   const resources = (await client.listResources()).resources;
   assert.equal(resources.length, 6);
   const data = await client.callTool({
@@ -21,6 +27,11 @@ try {
   });
   assert(!data.isError);
   assert(data.structuredContent.total > 0);
+  const graph = await client.callTool({
+    name: "get_research_graph",
+    arguments: { identifiers: [data.structuredContent.results[0].id] },
+  });
+  assert(graph.structuredContent?.nodes?.length > 0);
   console.log(
     tools.length,
     "tools,",

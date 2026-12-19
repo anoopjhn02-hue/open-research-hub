@@ -11,6 +11,13 @@ try {
   const tools = await client.listTools(),
     { resources } = await client.listResources();
   assert.equal(resources.length, 6);
+  for (const name of [
+    "get_research_graph",
+    "get_citation_network",
+    "check_reproducibility",
+  ])
+    assert(tools.tools.some((t) => t.name === name));
+
   const prompt = await client.getPrompt({
     name: "study_paper",
     arguments: { identifier: "2409.06857" },
@@ -41,6 +48,12 @@ try {
   console.log(papers.total, "papers mentioning GitHub");
   if (papers.results.length) {
     const p = papers.results[0];
+    const graph = await call("get_research_graph", {
+      identifiers: papers.results.slice(0, 3).map((p) => p.id),
+    });
+    assert(graph.nodes.some((n) => n.kind === "github"));
+    assert(graph.edges.every((e) => e.source));
+    console.log("Snapshot graph", graph.nodes.length, graph.edges.length);
     const result = await call("get_research_assets", {
       identifier: p.id,
       online: false,
@@ -50,6 +63,46 @@ try {
     console.log(result.assets[0].repository);
   }
   if (process.argv.includes("--live")) {
+    const live = await call("get_research_graph", {
+      identifiers: ["10.1111/2041-210x.12674"],
+      online: true,
+    });
+    console.log("Live graph", live.warnings, live.edges.length);
+    assert(
+      live.edges.some(
+        (e) =>
+          e.relation === "IsCitedBy" &&
+          e.from === "https://doi.org/10.5061/dryad.d0gm2",
+      ),
+    );
+    const net = await call("get_citation_network", {
+      identifier: "10.1371/journal.pone.0000308",
+      limit: 3,
+    });
+    assert(
+      net.edges.some((e) => e.from === net.root) &&
+        net.edges.some((e) => e.to === net.root),
+    );
+    console.log(
+      "Citation network",
+      net.nodes.length,
+      net.edges.length,
+      net.counts,
+    );
+    const audit = await call("check_reproducibility", {
+      repository: "anoopjhn02-hue/open-research-hub",
+      commit: "9528330cfa42f3797fb60b7cb6cd32981997b020",
+    });
+    assert.equal(audit.execution, "not_run");
+    assert(
+      audit.checks.some((c) => c.check === "lockfile" && c.status === "found"),
+    );
+    console.log(
+      "Static checks",
+      audit.commit,
+      audit.checks.map((c) => c.status),
+      audit.warnings,
+    );
     const pair = await call("verify_research_links", {
       identifier: "10.1111/2041-210x.12674",
       dataset_doi: "10.5061/dryad.d0gm2",
