@@ -10,14 +10,14 @@ Version 0.17.0 adds a [presentation and assignment workspace](P55-GUIDE.md). Pla
 
 Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recommended. No Python, GitHub token, hosted server or paid AI API is required. This is a **local stdio** server. Use a client that can launch local commands. A GitHub URL alone is not a remote MCP endpoint.
 
-The examples pin the tested [0.16.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/ba9046e74526e4c9782c2f652dd979ff2c8207a9). Copy the server entry into your existing settings. Keep other servers in place.
+The examples pin the tested [0.17.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/d998e8a598b5bc63053241335cce175f3a4e37cc). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
 
 ### Codex
 
 ```sh
-codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/ba9046e74526e4c9782c2f652dd979ff2c8207a9.tar.gz
+codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/d998e8a598b5bc63053241335cce175f3a4e37cc.tar.gz
 ```
 
 Open a new session and ask **“Use search_library to find three papers with GitHub links. Verify the first paper's references and tell me what I can learn from its repository.”**
@@ -33,7 +33,7 @@ Merge the entry into the client's MCP configuration, keeping existing servers. R
   "mcpServers": {
     "open-research-hub": {
       "command": "npx",
-      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/ba9046e74526e4c9782c2f652dd979ff2c8207a9.tar.gz"]
+      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/d998e8a598b5bc63053241335cce175f3a4e37cc.tar.gz"]
     }
   }
 }
