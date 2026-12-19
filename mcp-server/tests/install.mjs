@@ -1,6 +1,9 @@
 import { checkResearcherTools } from "./researcher-smoke.mjs";
 import manifest from "../../package.json" with { type: "json" };
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, rmSync, readFileSync } from "node:fs";
+
+import { fileURLToPath } from "node:url";
+import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 const home = mkdtempSync(join(tmpdir(), "hub-client-"));
@@ -20,6 +23,24 @@ try {
   const { tools } = await client.listTools();
   assert.equal(client.getServerVersion().version, manifest.version);
   await checkResearcherTools(client, home);
+  // Use the installed server's CLI through npx without shell interpolation.
+  const { sync: run } = createRequire(import.meta.url)("cross-spawn");
+  const deck = join(home, "example.pptx");
+  const exported = run(
+    "npx",
+    [
+      "-y",
+      spec,
+      "--student-export",
+      fileURLToPath(
+        new URL("../../examples/student-brief.json", import.meta.url),
+      ),
+      deck,
+    ],
+    { env: { ...process.env, RESEARCH_HUB_HOME: home }, timeout: 120000 },
+  );
+  assert.equal(exported.status, 0, "Installed PowerPoint export failed");
+  assert.equal(readFileSync(deck).subarray(0, 2).toString(), "PK");
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
     "get_quality_checklist",

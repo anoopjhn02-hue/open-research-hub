@@ -7,6 +7,31 @@ export async function checkResearcherTools(client, home) {
     return JSON.parse(r.content[0].text);
   }
   const benchmark = await call("get_benchmark_report", {});
+  const example = {
+    claims: [{ id: "c1", text: "The trial measured classroom noise." }],
+    passages: [
+      { tag: "[demo | Methods]", text: "The trial measured classroom noise." },
+    ],
+  };
+  const evidence = await call("map_claim_evidence", example);
+  const trace = evidence.mappings[0].candidates[0].trace;
+  const checked = await call("verify_evidence_trace", {
+    trace,
+    passages: example.passages,
+  });
+  assert.equal(checked.status, "matched");
+  const outline = await call("prepare_student_brief", {
+    ...example,
+    title: "Classroom noise",
+    format: "assignment",
+  });
+  assert.equal(outline.sections[0].trace.trace_id, trace.trace_id);
+  assert.match(outline.markdown, /\[S1\]/);
+  const studyPrompt = await client.getPrompt({
+    name: "student_research",
+    arguments: { topic: "Classroom noise", format: "assignment" },
+  });
+  assert.match(studyPrompt.messages[0].content.text, /map_claim_evidence/);
   assert.equal(benchmark.hybrid_study.production.hybrid.at_10.missed, 63);
   const denied = await client.callTool({
     name: "get_evidence_passages",

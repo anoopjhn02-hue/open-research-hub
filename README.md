@@ -2,9 +2,9 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The Hub preserves source text in its published language. Your AI client decides how to explain it.
 
-**53 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
+**56 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
 
-Version 0.14.0 adds [hybrid research search](#hybrid-research-search) alongside the [researcher upgrades](#researcher-upgrades) for coverage, screening exports, integrity checks, passage retrieval and evidence comparison.
+Version 0.15.0 adds [claim mapping and student briefs](#claim-mapping-and-student-briefs) alongside [hybrid search](#hybrid-research-search) and the [researcher upgrades](#researcher-upgrades).
 
 ## Connect in one step
 
@@ -65,6 +65,40 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 | `10.1111/2041-210x.12674` | `dataset_doi` = `10.5061/dryad.d0gm2` | Which direction does the registered relation point? |
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
+
+### Claim mapping and student briefs
+
+Try the `student_research` MCP prompt with a topic and format `assignment` or `presentation`. Or ask your assistant “Help me compare shade and classroom comfort. Find two relevant papers. Map each proposed claim to an exact passage, flag contrary evidence and leave gaps where evidence is missing. Ask me what I conclude.”
+
+1. Use `hybrid_search` to find papers. Pass up to 12 exact bundled IDs with available abstracts as `paper_ids`. Alternatively supply `passages` from `get_evidence_passages` or your own excerpts. Choose one input. For repeated sections of a paper, use the same `source_id` and a precise `tag` per passage.
+2. Call `map_claim_evidence` with the claims and sources. Examine matching words, numbers, units, negatives and surrounding context. Each candidate includes a `trace`. The mapper needs two informative terms in a sentence or window when available. It can miss paraphrases or retrieve counterevidence.
+3. Call `verify_evidence_trace` with one unchanged `trace` and the original `passages` or `paper_ids`. Results distinguish `matched`, `source_missing`, `passage_changed` and `trace_mismatch`. Positions count UTF-16 code units from zero within the selected input passage, excluding the end. A match checks consistency only. Verify the publication and whether the quote actually supports your argument.
+4. Call `prepare_student_brief` with the mapping inputs plus a title and format. It uses the first candidate per claim, checks each trace and returns Markdown, section prompts, a checklist and keyed references. Review other candidates before relying on the outline. Complete citations from the original sources and follow course rules.
+
+Example input for the mapper
+
+```json
+{
+  "claims": [{"id":"C1","text":"Students in shaded rooms reported better concentration."}],
+  "passages": [{"tag":"[demo | Page 2]","page":2,"text":"Students in shaded rooms did not report better concentration."}]
+}
+```
+
+This fictional example should trigger a negation caution. An exact quotation can challenge a claim. The tools accept 1–10 claims of up to 500 characters and up to 60 passages of 2,000 characters each. The default is three candidates per claim, up to five. All three tools work offline without saving input. The requesting AI client can see the text and output.
+
+#### Export an editable presentation or assignment
+
+From the repository root, run the following once to try the [fictional exercise](examples/student-brief.json). Use a new output name each time. The CLI refuses to overwrite existing files.
+
+```sh
+npm --prefix mcp-server ci
+node mcp-server/dist/index.js --student-export examples/student-brief.json practice.pptx
+node mcp-server/dist/index.js --student-export examples/student-brief.json practice.md
+```
+
+For your own work, copy the example outside the repository. Replace the example claims and passages. Set format to `assignment` for an assignment outline and choose a .md output. Use `presentation` for .pptx or .md. The PowerPoint includes editable slides, source markers, full trace details in speaker notes and a references section when sources are linked. Long text may be shortened on slides. Notes can contain private source excerpts. Review them before sharing. Only the explicit local command writes an output file.
+
+[Research and repository comparison](TRACE-RESEARCH.md) · [Contracts and limits](TRACE-PLAN.md)
 
 ### Hybrid research search
 
