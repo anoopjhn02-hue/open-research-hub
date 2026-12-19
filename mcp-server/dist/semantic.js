@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { domains } from "./clients.js";
 const stop = new Set("a an the is am are was were be been of and in on to by with or at that this those it we their its more from through into for study studies research paper how what why which where as our do does can using new based analysis results".split(" "));
-function words(text) {
+export function words(text) {
     return (text
         .normalize("NFKC")
         .toLowerCase()
@@ -157,12 +157,14 @@ export function createIndex(papers, dimensions = 40) {
     };
 }
 let cache;
-async function loadIndex() {
+export async function bundledPapers() {
     const groups = await Promise.all(Object.keys(domains).map(async (domain) => JSON.parse(await readFile(new URL("../../docs/topics/" + domain + "/latest.json", import.meta.url), "utf8"))));
-    return createIndex(groups.flat());
+    return groups.flat();
 }
 export async function semanticSearch(input) {
-    cache ??= loadIndex().catch((err) => {
+    cache ??= bundledPapers()
+        .then(createIndex)
+        .catch((err) => {
         cache = undefined;
         throw err;
     });

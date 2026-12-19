@@ -6,7 +6,7 @@ const stop = new Set(
     " ",
   ),
 );
-function words(text: string) {
+export function words(text: string) {
   return (
     text
       .normalize("NFKC")
@@ -176,7 +176,7 @@ export function createIndex(papers: Paper[], dimensions = 40) {
   };
 }
 let cache: Promise<ReturnType<typeof createIndex>> | undefined;
-async function loadIndex() {
+export async function bundledPapers() {
   const groups = await Promise.all(
     Object.keys(domains).map(
       async (domain) =>
@@ -191,14 +191,16 @@ async function loadIndex() {
         ) as Paper[],
     ),
   );
-  return createIndex(groups.flat());
+  return groups.flat();
 }
 export async function semanticSearch(
   input: Parameters<ReturnType<typeof createIndex>>[0],
 ) {
-  cache ??= loadIndex().catch((err) => {
-    cache = undefined;
-    throw err;
-  });
+  cache ??= bundledPapers()
+    .then(createIndex)
+    .catch((err) => {
+      cache = undefined;
+      throw err;
+    });
   return (await cache)(input);
 }

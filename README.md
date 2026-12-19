@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**26 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**28 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -63,6 +63,29 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 | `10.1111/2041-210x.12674` | `dataset_doi` = `10.5061/dryad.d0gm2` | Which direction does the registered relation point? |
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
+
+### Automatic literature review and research gap discovery
+
+Try the MCP prompt `review_and_find_gaps` with query `learning` and language `Malayalam`. Or ask your assistant “Compare the methods and reported findings for learning. Cite each paper, mark missing abstracts and test which topics need follow-up searches.”
+
+**1. Generate a review.** Call `generate_literature_review` with focused keywords. The server returns screening counts, an extractive overview with paper IDs, theme groups and a page of evidence with source links and selected sentences. Your AI client writes the synthesis in your language.
+
+```json
+{"query":"learning","themes":["artificial intelligence","machine learning"],"limit":8}
+```
+
+**2. Check coverage.** Call `discover_research_gaps` with the same filters. Add contexts for a matrix of co-mentions. Inspect source IDs and author limitation excerpts before pursuing the suggested questions.
+
+```json
+{"query":"learning","themes":["artificial intelligence","machine learning"],"contexts":["education","students"]}
+```
+
+Both tools are read-only and offline. Use `collection` to restrict either tool to one exact personal library collection, including imported Zotero citations. The query is optional for collections. Only exact DOI matches can add a bundled abstract to personal metadata. Private notes and research memories are excluded. Your AI client can see the results.
+
+- For the bundled snapshot, provide a query and optionally a domain. All retained query terms must occur in the title or abstract excerpt. Check the returned query_terms. Use short keywords and separate searches for synonyms.
+- Optional filters include year_from, year_to and exclude (up to ten phrases). Themes and contexts accept up to six phrases each. Without themes the tools look for recurring title terms.
+- Use next_offset as offset for more review evidence. The default limit is 8 and the maximum is 15. Coverage counts always use the complete filtered set.
+- Sparse cells suggest searches. They cannot establish novelty or scientific consensus. Read the [methods and caveats](RESEARCH.md#review-and-gap-discovery) before interpreting the results.
 
 ### Personal research library
 

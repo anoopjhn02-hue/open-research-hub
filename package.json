@@ -1,6 +1,6 @@
 {
   "name": "open-research-hub-mcp",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Find open-access papers and check GitHub and DataCite references over MCP stdio.",
   "license": "MIT",
   "repository": "github:anoopjhn02-hue/open-research-hub",

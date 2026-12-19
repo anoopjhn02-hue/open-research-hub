@@ -18,6 +18,8 @@ try {
   const { tools } = await client.listTools();
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
+    "generate_literature_review",
+    "discover_research_gaps",
     "save_research_memory",
     "recall_research_memory",
     "update_research_memory",
@@ -47,6 +49,27 @@ try {
     saved.structuredContent?.results[0].action,
     "saved",
     saved.content[0].text,
+  );
+  const review = await client.callTool({
+    name: "generate_literature_review",
+    arguments: { query: "learning", limit: 1 },
+  });
+  assert(
+    review.structuredContent?.screening.examined > 0,
+    review.content[0].text,
+  );
+  const gaps = await client.callTool({
+    name: "discover_research_gaps",
+    arguments: {
+      query: "learning",
+      themes: ["privacy", "equity"],
+      contexts: ["online"],
+    },
+  });
+  assert.equal(gaps.structuredContent.cells.length, 2);
+  assert.equal(
+    gaps.structuredContent.screening.included,
+    review.structuredContent.screening.included,
   );
   const personal = await client.callTool({
     name: "search_personal_library",
