@@ -37,7 +37,7 @@ import { exploreTopics, frameQuestion, topicsInput, questionInput, } from "./fra
 import { planThesis, thesisInput } from "./thesis.js";
 import { planWorkflow, workflowInput } from "./workflow.js";
 import { evaluateWorkflows, evaluationInput } from "./workflow-eval.js";
-const server = new McpServer({ name: "open-research-hub", version: "0.20.0" });
+const server = new McpServer({ name: "open-research-hub", version: "0.21.0" });
 const limit = z.number().int().min(1).max(25).optional(), domain = z.enum(Object.keys(domains)), id = z.string().trim().min(1).max(300);
 async function reply(job) {
     try {

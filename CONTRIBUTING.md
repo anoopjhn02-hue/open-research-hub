@@ -1,5 +1,11 @@
 # Contributing to Open Research Hub
 
+## Try a workflow in two minutes
+
+Download [the standalone demo](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/demo.html) and open the saved HTML file locally. Compare claim C2 with the survey wording. Decide what you would change before citing it. Try again using just the keyboard.
+
+If a step is confusing, [share workflow feedback](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=workflow.yml) using a public case ID. We welcome reports about unclear evidence, keyboard access and unexpected next steps. Check for an existing issue first. Use the [compatibility form](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=compatibility.yml) for installation failures.
+
 ## Test a client without sharing your research
 
 Follow the [public demo](P58-GUIDE.md). Check open issues first. If something fails, [report a compatibility issue](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=compatibility.yml). Identify the first failing stage and include the Hub, OS, client, Node and npm versions. Reproduce with the public example and summarize the error in your own words. Never paste full configuration, terminal logs, screenshots, machine paths, credentials, PDFs or unpublished projects. Review the public preview. Keep security concerns out of public issues.

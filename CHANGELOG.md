@@ -1,0 +1,34 @@
+# Changelog
+
+These entries describe source versions. GitHub tags, npm versions and Registry listings are separate publication steps.
+
+## 0.21.0 · Public beta preparation
+
+- Start from a disputed claim in the README and follow it into a standalone [evidence exercise](docs/demo.html). Three fictional examples cover support, contradiction and missing evidence.
+- Inspect the launcher in the [local setup page](docs/install.html). VS Code can request client approval. Other clients can use the copyable settings.
+- Report a public workflow example using the new feedback form. Review the editable architecture and [launch checks](P59-LAUNCH.md).
+- Check packaged content, integrity and distribution metadata before a clean install. The nested development package is private. No new tool, account, network lookup or database migration is required.
+
+## 0.20.0 · Installation and validation
+
+Added --doctor, full first-author comparison, public-paper controls and a minimum Node package test. See [observed compatibility and limits](P58-RESULTS.md).
+
+## 0.19.0 · Research workflows
+
+Added nine guided paths, caller-managed progress and a [synthetic workflow benchmark](P57-RESULTS.md).
+
+## 0.18.0 · Thesis planning
+
+Added [topic exploration, research questions and schedules](P56-GUIDE.md).
+
+## 0.17.0 · Student workspace
+
+Added [timed talks, assignment budgets and evidence checks after edits](P55-GUIDE.md).
+
+## 0.16.0 · Study practice
+
+Added [viva practice, flashcards and local citation styles](LEARNING-GUIDE.md).
+
+## 0.15.0 · Traceability
+
+Added claim mapping, passage verification and student exports. See [the original evaluation](TRACE-RESEARCH.md).

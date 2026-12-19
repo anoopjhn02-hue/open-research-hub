@@ -47,7 +47,9 @@ jobs:
         working-directory: mcp-server
       - name: Exercise installed package on the minimum Node version
         run: |
-          archive=$(npm pack --ignore-scripts --silent)
+          npm pack --ignore-scripts --json > "$RUNNER_TEMP/package.json"
+          node scripts/check-package.mjs < "$RUNNER_TEMP/package.json"
+          archive=$(node -p "require(process.env.RUNNER_TEMP+'/package.json')[0].filename")
           node mcp-server/tests/install.mjs "$PWD/$archive"
         env:
           npm_config_ignore_scripts: 'true'

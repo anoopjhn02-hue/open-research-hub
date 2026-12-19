@@ -1,12 +1,34 @@
 # Open Research Hub
 
-Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The Hub preserves source text in its published language. Your AI client decides how to explain it.
+![A magnifier highlights a disputed passage and connects it to a question for review.](assets/research-hub.svg)
 
-**66 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
+**Follow a research claim back to its source.** Search open papers, find their code and datasets, and check the wording behind a citation from your AI client.
 
-Version 0.20.0 adds an [offline installation check and compatibility guide](P58-GUIDE.md) and optional full first-author comparison. See the [public paper checks](P58-RESULTS.md) and [guided workflows](P57-GUIDE.md). Try the `research_coach` prompt or call `plan_research_workflow` with `{"goal":"project"}`.
+[Try the demo](#try-the-evidence-demo) · [Connect a client](#connect-in-one-step) · [Check compatibility](P58-RESULTS.md) · [Browse workflows](P57-GUIDE.md) · [Contribute](CONTRIBUTING.md)
 
-Explore [thesis planning](P56-GUIDE.md), the [presentation and assignment workspace](P55-GUIDE.md), [viva practice, flashcards and citation formatting](LEARNING-GUIDE.md), [claim mapping and student briefs](#claim-mapping-and-student-briefs), [hybrid search](#hybrid-research-search) and the [researcher upgrades](#researcher-upgrades).
+**Public beta** · 66 MCP tools · 6 subjects · 600 papers in the tested snapshot · [Changelog](CHANGELOG.md)
+
+## Try the evidence demo
+
+> **Proposed claim** — Students in shaded rooms reported better concentration.
+>
+> **Survey, page 2** — Students in shaded rooms did **not** report better concentration.
+
+One word reverses the conclusion. See if you can distinguish support, contradiction and missing evidence in three fictional cases.
+
+**[Download the offline exercise](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/demo.html)** · [View source](docs/demo.html)
+
+Save the linked file as `demo.html` and open it in a browser. In a checkout, open `docs/demo.html` directly. This simulation uses no account, server or uploads. [Tell us where you got stuck](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=workflow.yml).
+
+| What are you working on? | A useful first step |
+| --- | --- |
+| Choosing a thesis topic | [Compare research questions and methods](P56-GUIDE.md) |
+| Writing an assignment or preparing slides | [Trace each claim and plan the talk](P55-GUIDE.md) |
+| Studying for a viva | [Rehearse, make flashcards or format citations](LEARNING-GUIDE.md) |
+| Reviewing a field | [Search the snapshot](#hybrid-research-search), [assess study quality](#research-quality-assessment) and [follow new evidence](#living-literature-reviews) |
+| Checking an implementation | [Follow repository and data links](#explore-a-paper-and-its-evidence) |
+
+For a guided start, use the `research_coach` prompt or call `plan_research_workflow` with `{"goal":"project"}`. The Hub preserves the publication language. Your client chooses how to explain it.
 
 ## Connect in one step
 
@@ -15,6 +37,8 @@ Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recom
 The examples pin the tested [0.20.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/f9320f42afd4421843c593c8b88f4911784b91a3). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
+
+**VS Code shortcut** · [Save the setup page](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/install.html) as `install.html`, open it locally and review the command before choosing **Open in VS Code**. Browsers may block the handoff. The page also provides copyable client settings. [Inspect the source](docs/install.html).
 
 Run this diagnostic in a terminal. The npx launcher may need network access on every start, even after installation. For offline use, [build once](P58-GUIDE.md#check-the-installation-first) and run `node mcp-server/dist/index.js --doctor`. Leave `--doctor` out of your client configuration.
 
@@ -48,6 +72,24 @@ Merge the entry into the client's MCP configuration, keeping existing servers. R
 ```
 
 The first launch downloads the GitHub package and npm dependencies. Allow time for installation. The server waits for an MCP client on standard input. The snapshot is part of the installed version. Set `BASE_PAGES_URL` to `https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs` for the latest published topic lists.
+
+## Where your data goes
+
+```mermaid
+flowchart TD
+  Client[AI client] -->|stdio| Hub[Local Research Hub]
+  Hub --> Catalog[Bundled papers]
+  Hub --> Local[Local SQLite library]
+  Hub -. requested lookup .-> Public[Public providers]
+  Hub -. opt-in read .-> Zotero[Zotero Desktop]
+  Hub -->|evidence and gaps| Review[Your review]
+```
+
+Bundled search and local review can run offline after setup. Live tools send queries or identifiers to providers. Check what your AI client sends to its own service before sharing private work. You decide how to interpret a match.
+
+[Architecture](ARCHITECTURE.md) · [Installation help](P58-GUIDE.md) · [Public paper checks](P58-RESULTS.md) · [Workflow benchmarks](P57-RESULTS.md) · [Launch checklist](P59-LAUNCH.md)
+
+## Tool reference
 
 ### Explore a paper and its evidence
 

@@ -1,0 +1,51 @@
+name: Workflow feedback
+description: Help improve a student exercise or research workflow using public examples.
+title: "[Workflow] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Use the fictional demo or bundled public examples. Omit private drafts, names, screenshots, credentials, tokens, logs, local paths and PDFs.
+  - type: input
+    id: version
+    attributes:
+      label: Hub version or commit and client or browser
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did you need help?
+      options:
+        - Offline demo
+        - Tool selection and progress
+        - Citation and evidence checks
+        - Accessibility
+        - Other public example
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce with a public example
+      description: Include a case ID such as C2 or a public workflow checkpoint. Use your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened and what would have helped?
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public preview
+      options:
+        - label: I checked the preview and removed private data.
+          required: true

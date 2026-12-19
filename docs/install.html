@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Connect a client · Open Research Hub</title>
+<style>
+[hidden]{display:none}*{box-sizing:border-box}body{margin:0;background:#f8f6ed;color:#123a38;font:17px/1.55 system-ui}
+header{background:#0a393a;color:#d6f2dd;padding:1.35rem max(5vw, (100vw - 760px)/2);font-weight:700;letter-spacing:.04em}
+main{width:min(90%,760px);margin:2.5rem auto 5rem}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12}
+h1{font-size:clamp(2.4rem,6vw,3.8rem);letter-spacing:-.04em;margin:.35em 0}
+h2{font-size:1.7rem;margin:1.35em 0 .5em}
+pre{border:1px solid #b8c9bc;border-left:4px solid #af601e;background:#fffef8;white-space:pre-wrap;overflow-wrap:anywhere;padding:1.1rem;font:14px/1.6 Consolas,monospace}
+a,button,select{display:inline-block;font:inherit;font-weight:600;border:1px solid #135752;border-radius:6px;background:transparent;color:#124943;padding:.6em .9em;cursor:pointer;margin:.2em .35em .2em 0;max-width:100%}
+a{background:#104743;color:white;text-decoration:none}
+:focus-visible{outline:3px solid #b95513;outline-offset:4px}
+small,output{display:block;font-size:.91rem}output{font-weight:600;min-height:1.7em}
+hr{border:0;border-top:1px solid #b8c9bc;margin-top:2rem}
+</style>
+<header>Open Research Hub &nbsp; / &nbsp; Client setup</header>
+<main>
+<h1>Connect your research tools</h1>
+<p>Install Node.js 24 with npm. Review the pinned GitHub archive below. Your client will run code from that archive and its dependencies. The launcher may use the network on every start.</p>
+<h2>1. Check the command</h2>
+<pre id="command">npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/f9320f42afd4421843c593c8b88f4911784b91a3.tar.gz</pre>
+<p>In a terminal, append <code>--doctor</code> to test the installation. Leave it out of your client configuration.</p>
+<h2>2. Choose a client</h2>
+<p>VS Code can open an installation prompt. Confirm the server name and command in the editor before approving. If the browser blocks the prompt, use the manual settings below.</p>
+<a id="vscode" hidden>Open in VS Code ↗</a>
+<noscript>Use the command and arguments above in your client. JavaScript enables the VS Code prompt and additional formats.</noscript>
+<hr>
+<h2>Manual settings</h2>
+<label for="host">Configuration format</label><br>
+<select id="host">
+<option value="shared">Claude Desktop / Cursor</option>
+<option value="vscode">VS Code · mcp.json</option>
+<option value="codex">Codex · config.toml</option>
+</select>
+<pre id="config" tabindex="0"></pre>
+<button id="copy" type="button">Copy settings</button>
+<output id="message" role="status"></output>
+<small>Merge the entry into your existing settings. Keep other servers. Restart your client, then ask it to call search_library with limit 1. Check your client’s privacy settings before sharing research.</small>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const name = "open-research-hub";
+const pin = byId("command").textContent.split(" ")[2];
+const server = {command:"npx",args:["-y",pin]};
+const link = byId("vscode");
+link.href = "vscode:mcp/install?" + encodeURIComponent(JSON.stringify({name,...server}));
+link.hidden = false;
+const config = byId("config");
+const formats = {
+ shared: JSON.stringify({mcpServers:{[name]:server}},null,2),
+ vscode: JSON.stringify({servers:{[name]:{type:"stdio",...server}}},null,2),
+ codex: '[mcp_servers.open-research-hub]\ncommand = "npx"\nargs = '+JSON.stringify(server.args)+'\nstartup_timeout_sec = 120'
+};
+function render(){config.textContent = formats[byId("host").value];byId("message").textContent = "";}
+byId("host").addEventListener("change",render);
+render();
+byId("copy").addEventListener("click",async()=>{
+  try {await navigator.clipboard.writeText(config.textContent);byId("message").textContent="Settings copied.";}
+  catch {const range=document.createRange();range.selectNodeContents(config);const s=getSelection();s.removeAllRanges();s.addRange(range);byId("message").textContent="Copy the selected text with your keyboard.";}
+});
+</script>
+</html>

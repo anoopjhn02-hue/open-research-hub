@@ -1,6 +1,7 @@
 {
   "name": "open-research-hub-mcp",
-  "version": "0.20.0",
+  "private": true,
+  "version": "0.21.0",
   "type": "module",
   "bin": {
     "open-research-hub-mcp": "./dist/index.js"

@@ -1,9 +1,12 @@
 {
   "name": "open-research-hub-mcp",
-  "version": "0.20.0",
+  "mcpName": "io.github.anoopjhn02-hue/open-research-hub",
+  "version": "0.21.0",
   "description": "Find open-access papers and check GitHub and DataCite references over MCP stdio.",
   "license": "MIT",
   "repository": "github:anoopjhn02-hue/open-research-hub",
+  "homepage": "https://github.com/anoopjhn02-hue/open-research-hub#readme",
+  "bugs": "https://github.com/anoopjhn02-hue/open-research-hub/issues",
   "type": "module",
   "bin": {
     "open-research-hub-mcp": "mcp-server/dist/index.js"
@@ -24,6 +27,11 @@
     "P56-*.md",
     "P57-*.md",
     "P58-*.md",
+    "P59-*.md",
+    "CHANGELOG.md",
+    "assets/research-hub.svg",
+    "docs/demo.html",
+    "server.json",
     "examples/thesis-project.json",
     "examples/timed-talk.json",
     "examples/assignment.json",

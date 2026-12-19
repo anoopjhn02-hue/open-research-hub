@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Shade and classroom comfort · Open Research Hub</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#10383a;--muted:#456362;--line:#cbd4c8;--paper:#faf8ef;--mint:#bcead4;--gold:#ffca68}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,sans-serif}
+header{background:var(--ink);color:var(--paper)}
+.wrap{width:min(1090px,90%);margin:auto}
+.bar,.row,nav,.choices{display:flex;align-items:center;gap:12px}
+.bar,.row{justify-content:space-between}
+.bar{padding:16px 0;border-bottom:1px solid #456264;font-size:15px}
+.brand{display:flex;align-items:center;gap:9px}
+.label,.tag{font:700 12px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase}
+.bar .label{color:var(--mint)}
+.hero{display:grid;grid-template-columns:55% 45%;align-items:end}
+.intro{align-self:center;padding:28px 20px 28px 0}
+.intro .label{color:var(--gold)}
+h1,blockquote,h2,p{margin:0}
+h1{font:normal clamp(38px,4.7vw,62px)/1.02 Georgia,serif;letter-spacing:-.035em;margin:11px 0 14px}
+.intro p{max-width:440px;color:#d8e9de}
+.scene{width:100%;display:block}
+.row{margin:24px 0;flex-wrap:wrap}
+button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--ink);color:inherit;border-radius:7px;background:transparent;padding:10px 18px;min-height:44px}
+button:hover{background:#e0eee4}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid #ad4d14;outline-offset:4px}
+nav{gap:5px}
+nav button{border-color:transparent;font-size:14px;padding:9px 14px}
+nav button[aria-current],#next,.choices button[aria-pressed=true]{background:var(--ink);color:white}
+nav button.done:after{content:" ✓"}
+.meta{display:flex;align-items:center;gap:18px;font-size:14px}
+#progress{font-variant-numeric:tabular-nums}
+#reset,#retry{border:0;text-decoration:underline;text-underline-offset:4px;padding:6px}
+.reading{display:grid;grid-template-columns:44% 56%;border-block:1px solid var(--line)}
+article{padding:27px 35px 29px 0}
+article+article{padding-left:32px;padding-right:26px;background:#e9f0e7;border-left:1px solid var(--line)}
+article .label{color:var(--muted)}
+blockquote{font:normal clamp(24px,2.4vw,33px)/1.25 Georgia,serif;letter-spacing:-.015em;margin-top:13px}
+#passage{font:normal 21px/1.42 Georgia,serif;margin:11px 0}
+.tag{letter-spacing:0;text-transform:none;color:var(--muted);overflow-wrap:anywhere}
+h2{font-size:18px;margin:25px 0 15px}
+.choices button{flex:1}
+.choices span{font-size:19px;margin-right:6px}
+#feedback{margin-top:21px;border-left:4px solid #267159;padding:16px 22px;background:#def1e5}
+#feedback.again{background:#ffedc8;border-color:#ad6511}
+#feedback p{margin-top:5px}
+#actions{display:flex;align-items:center;justify-content:flex-end;gap:24px;margin:16px 0}
+#actions[hidden], [hidden]{display:none}
+#next:hover{background:#195654}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:20px 0 28px;margin-top:32px}
+noscript p{margin:18px auto}
+@media(max-width:810px){
+.intro{padding-right:0}
+.hero{grid-template-columns:54% 46%}
+.row{gap:4px;margin:14px 0}
+.choices{gap:7px}
+.choices button{padding:8px 5px;font-size:15px}
+.choices span{display:none}
+article+article{padding:22px}
+}
+@media(max-width:670px){
+.bar{font-size:13px;gap:6px;padding:11px 0}
+.bar .label{font-size:10px;text-align:right}
+.hero,.reading{display:block}
+.intro{padding:20px 0 10px}
+.intro p{font-size:14px}
+h1{margin:6px 0 8px;font-size:36px}
+.scene{width:255px;max-width:100%;margin:auto}
+nav,.meta{width:100%;justify-content:space-between}
+nav button{padding:8px 6px;font-size:13px;flex:auto}
+.row{margin:12px 0 0}
+article{padding:16px 0 20px}
+article+article{border-left:0;padding:16px}
+blockquote{margin-top:7px}
+#passage{font-size:19px}
+.choices{display:grid;grid-template-columns:1fr 1fr}
+.choices button:last-child{grid-column:1/-1}
+h2{font-size:17px;margin-top:18px}
+#actions{justify-content:space-between;gap:4px}
+#feedback{padding:14px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="bar">
+<strong class="brand"><svg width="27" height="27" viewBox="0 0 28 28" aria-hidden="true"><path fill="#bcead4" d="M1 4l12 4v18L1 22zm26 0L15 8v18l12-4z"/><path fill="#ffca68" d="M6 1l8 3 8-3-8 6z"/></svg>Open Research Hub</strong>
+<span class="label">Offline simulation</span>
+</div>
+<div class="hero">
+<div class="intro">
+<span class="label">Evidence lab &nbsp; / &nbsp; Fictional study</span>
+<h1>Shade and classroom comfort</h1>
+<p>Compare three claims with the available evidence. Decide what each source allows you to say.</p>
+</div>
+<svg class="scene" viewBox="0 0 500 250" aria-hidden="true">
+<defs>
+<clipPath id="window"><path d="M85 18H451V193H85z"/></clipPath>
+<pattern id="rule" width="5" height="6" patternUnits="userSpaceOnUse"><path stroke="#87aaa0" d="M0 1H5"/></pattern>
+</defs>
+<g clip-path="url(#window)">
+<path fill="#bcead4" d="M80 10h380v190H80z"/>
+<circle fill="#ffc355" cx="331" cy="85" r="48"/>
+<path fill="#fff7da" d="M90 76q6-14 23-9 21-33 44 0 17-5 26 9zm297-12q9-13 23-9 16-23 40 9z"/>
+<path fill="#78b49c" d="M70 171Q133 73 223 135T361 141 468 112V205H70"/>
+<path fill="#39867b" d="M70 153Q123 177 202 138T338 158 462 120V205H70"/>
+<path fill="#fcedbc" d="M134 134h102v62H134zM172 117h29v20h-29z"/>
+<path fill="#ba5d38" d="M125 135l20-17h25l16-16 19 16h20l18 17z"/>
+<path fill="#236763" d="M146 144h14v18h-14zm32 0h14v18h-14zm32 0h14v18h-14z"/>
+<path fill="#235957" d="M58 174Q137 145 184 172T339 172 469 171V200H58"/>
+<g stroke="#10383a" stroke-width="8"><path d="M207 16v178m73-178v178m120-178v178M80 106h377"/></g>
+<path fill="#10383a" opacity=".32" d="M80 10h203L80 140z"/>
+</g>
+<path fill="#80b5a6" d="M72 193h393v5H72z"/>
+<path fill="#e9aa68" d="M52 199h418l30 51H0z"/>
+<path fill="#ffdb8a" d="M197 199h80l-76 51H92zm98 0h104l-66 51H220zm116 0h35l-47 51h-48z"/>
+<path fill="#255a54" d="M103 180Q38 167 37 112q59 11 66 68m1-11Q97 101 150 94q-7 51-46 75"/>
+<path fill="#72b59a" d="M100 164Q49 105 80 68q42 24 20 96m-1 10q29-57 76-36-23 41-76 36"/>
+<path fill="none" stroke="#bcead4" stroke-width="2" d="M103 181L58 137m45 44 31-64m-31 64L86 93m17 88 53-37"/>
+<path fill="#d96544" d="M73 170h64l-10 46H83z"/>
+<path fill="#fc9970" d="M69 168h73v9H69zm26 10h32l-7 38h-19z"/>
+<path fill="#154848" d="M131 235l66-31 134 4 12 32-113 5z"/>
+<path fill="#f9f6de" d="M145 231l47-29q40-2 68 8 28-9 63-6l12 31q-49-4-103 5-32-10-87-9"/>
+<path fill="url(#rule)" d="M165 226l32-20q34-1 55 6l-21 23q-32-10-66-9m102-13q20-6 50-5l9 22q-37-2-82 6z"/>
+<path stroke="#93afa4" d="M232 239l28-29"/>
+<path stroke="#134846" stroke-width="5" d="M355 229l55-23"/>
+<path fill="#fcf1d4" d="M344 234l11-8 2 5z"/>
+<path fill="#175859" d="M362 182q19-69 53-68t33 66l4 53-11 3-3-45h-61l-6 17-11 2z"/>
+<path fill="#317770" d="M369 171q7-47 40-47 27-2 29 45z"/>
+<path stroke="#82bbaa" stroke-width="3" d="M386 144l35-1"/>
+</svg>
+</div>
+</div>
+</header>
+<main class="wrap">
+<noscript>
+<h2>Read the exercise without JavaScript</h2>
+<p>The two shaded rooms were cooler in the afternoon during the study week. The observation supports a limited temperature claim.</p>
+<p>The twelve volunteers did not report better concentration. That conflicts with a claim of reported improvement.</p>
+<p>No electricity bills or solar panel data were supplied. A claim about reduced costs remains unresolved.</p>
+</noscript>
+<div id="exercise" hidden>
+<div class="row">
+<nav aria-label="Choose a claim">
+<button data-case="C1">01 · Heat</button>
+<button data-case="C2">02 · Focus</button>
+<button data-case="C3">03 · Cost</button>
+</nav>
+<div class="meta"><span id="progress" aria-live="polite"></span><button id="reset">Reset all</button></div>
+</div>
+<div class="reading">
+<article><div class="label" id="number"></div><blockquote id="claim" tabindex="-1"></blockquote></article>
+<article><div class="label" id="source"></div><p id="passage"></p><p class="tag" id="locator"></p></article>
+</div>
+<h2 id="prompt">How does the evidence relate to the claim?</h2>
+<div class="choices" role="group" aria-labelledby="prompt">
+<button data-answer="supported"><span aria-hidden="true">✓</span>Supported</button>
+<button data-answer="contradicted"><span aria-hidden="true">×</span>Contradicted</button>
+<button data-answer="insufficient"><span aria-hidden="true">?</span>Insufficient evidence</button>
+</div>
+<div id="feedback" role="status" tabindex="-1" hidden></div>
+<div id="actions" hidden><button id="retry">Try again</button><button id="next">Next claim →</button></div>
+</div>
+<footer>Fictional exercise · No live search, uploads or tracking. Choices stay in this tab until you refresh or reset.</footer>
+</main>
+<script>
+"use strict";
+const cases = [
+  {
+    claim:"Shaded classrooms recorded lower afternoon temperatures.",
+    source:"Campus temperatures", locator:"[demo-1 | Results]",
+    passage:"Shaded classrooms recorded lower afternoon temperatures. The comparison covered two rooms during one week.",
+    answer:"supported", explanation:"The passage reports a lower temperature. Limit the conclusion to the two rooms and the week observed. The comparison alone cannot establish cause.",
+    revision:"In this one-week comparison of two rooms, shaded classrooms recorded lower afternoon temperatures."
+  },
+  {
+    claim:"Students in shaded rooms reported better concentration.",
+    source:"Student survey", locator:"[demo-2 | Page 2]",
+    passage:"Students in shaded rooms did not report better concentration. The survey included only twelve volunteers.",
+    answer:"contradicted", explanation:"The word “not” reverses the claim. The survey describes self-reports from twelve volunteers, so it cannot establish a change in measured performance.",
+    revision:"In this survey, students in shaded rooms did not report better concentration."
+  },
+  {
+    claim:"Solar panels reduced electricity costs.",
+    source:"Source check", locator:"Two sources reviewed · No matching passage",
+    passage:"The available sources cover room temperatures and a student survey. Neither supplies solar generation data or electricity bills.",
+    answer:"insufficient", explanation:"Missing evidence leaves the claim open. Compare bills, usage and tariffs for equivalent periods before and after installation.",
+    revision:"How did electricity costs change after solar panels were installed?"
+  }
+];
+const get = id => document.getElementById(id);
+const tabs = [...document.querySelectorAll("[data-case]")];
+const buttons = [...document.querySelectorAll("[data-answer]")];
+const answers = Array(cases.length).fill(null);
+let current = 0;
+function render(){
+  const item = cases[current], choice = answers[current];
+  tabs.forEach((tab,i)=>{
+    if(i===current) tab.setAttribute("aria-current","step");
+    else tab.removeAttribute("aria-current");
+    tab.classList.toggle("done",Boolean(answers[i]));
+  });
+  const count = answers.filter(Boolean).length;
+  get("progress").textContent = count + " of " + cases.length + " reviewed";
+  get("number").textContent = "Proposed claim · C" + (current+1);
+  for (const key of ["claim","source","passage","locator"]) get(key).textContent = item[key];
+  buttons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.answer===choice)));
+  const feedback=get("feedback");
+  feedback.hidden = get("actions").hidden = !choice;
+  feedback.replaceChildren();
+  if(!choice) return;
+  const correct = choice===item.answer;
+  feedback.classList.toggle("again",!correct);
+  const title=document.createElement("strong"), explanation=document.createElement("p"), revision=document.createElement("p");
+  title.textContent = (correct ? "Correct" : "Review this choice") + " · " + (item.answer==="insufficient" ? "Insufficient evidence" : item.answer[0].toUpperCase()+item.answer.slice(1));
+  explanation.textContent = item.explanation;
+  revision.textContent = (current===2 ? "Ask instead — " : "Suggested revision — ") + item.revision;
+  feedback.append(title,explanation,revision);
+  get("next").textContent = count===cases.length ? "Start over ↻" : "Next claim →";
+}
+function show(i){
+  current=i;
+  render();
+  get("claim").focus();
+}
+function reset(){ answers.fill(null); show(0); }
+tabs.forEach((tab,i)=>tab.onclick=()=>show(i));
+buttons.forEach(button=>button.onclick=()=>{
+  answers[current]=button.dataset.answer;
+  render();
+  get("feedback").focus();
+});
+get("reset").onclick=reset;
+get("retry").onclick=()=>{answers[current]=null;render();buttons[0].focus()};
+get("next").onclick=()=>{
+  for(let offset=1;offset<=cases.length;offset++){
+    const i=(current+offset)%cases.length;
+    if(!answers[i]) return show(i);
+  }
+  reset();
+};
+render();
+get("exercise").hidden=false;
+</script>
+</body>
+</html>

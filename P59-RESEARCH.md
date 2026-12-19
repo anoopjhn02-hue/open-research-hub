@@ -1,0 +1,36 @@
+# P5.9 · Developer experience and public launch preparation
+
+Pre-implementation review of e9e53b2 on 19 December 2026. This is a decision brief. The estimates assume one maintainer familiar with the codebase and include focused tests. Allow another 2–4 hours for integration, accessibility review and clean installation. External account setup and approval time are excluded.
+
+## First visit
+
+A new visitor should be able to answer three questions before connecting a client. What will the Hub do with a paper? Which parts can work offline? How can I test a public example without sharing my work?
+
+The [OmniRoute README source](https://raw.githubusercontent.com/cheaper-inference/OmniRoute/main/README.md) pairs a first-screen visual with local diagram assets. The [official GitHub MCP server README](https://raw.githubusercontent.com/github/github-mcp-server/main/README.md) offers installation paths by host. Adopt the clear entry points. Keep the Hub's visual identity original, preserve existing section anchors and avoid copying assets, provider badges or remote tracking images. The [existing evidence checks](P58-RESULTS.md) distinguish a working CLI from a verified call inside an AI client.
+
+| Area | Recommendation and trade-off | Acceptance gate | Effort |
+| --- | --- | --- | --- |
+| README | Go. Give a student a first exercise and a developer a pinned setup path. Retain detailed references further down. | Existing links still resolve. Counts come from the tested release. | 2–3 h |
+| Illustration and architecture | Go. Use original repository-owned artwork and editable diagrams showing local stdio, optional providers and human decisions. Small screens can hide labels. | Text equivalents, accessible contrast and light/dark checks. No invented screenshots or private content. | 2–4 h |
+| Interactive demo | Go. Use fictional evidence from the [student exercise](examples/student-brief.json). A browser can demonstrate a decision without running a server. | Clearly label simulation. Show a conflict, a gap and a way to retry. Keyboard operation, no uploads, telemetry or automatic calls. | 3–5 h |
+| Installation | Go for a reviewed VS Code install prompt and copyable fallback. Defer claims of universal one-click support. | Decode the configuration and compare it with the tested client arguments. No automatic launch or stored credentials. | 2–4 h |
+| npm | Go for package inspection and clean installation. Defer publication until ownership, license and account controls are verified. | Inspect the exact tarball. Include required data, styles and notices. Exclude private files. | 1–3 h |
+| MCP Registry | Go for a documented checklist. Defer listing until a verifiable distribution exists. | Validate a matching namespace, package, transport, version and ownership proof before submission. | 1–2 h |
+| Releases and changelog | Go for human-readable change history and release notes. A tag and public release need a verified target and approved publication scope. | Link tested commits, note compatibility limits and verify CI before a release. | 1–2 h |
+| Community feedback | Go for a structured, public, sanitized workflow report alongside existing correction and compatibility forms. | Minimal reproduction, expected and observed behavior, release version and explicit privacy instructions. | 1–2 h |
+
+## Installation and demonstration boundaries
+
+[VS Code's installation URL guide](https://code.visualstudio.com/api/extension-guides/ai/mcp) specifies a vscode:mcp/install URI with an encoded JSON configuration. Include the server name, executable and arguments. Offer the visible configuration separately because browsers and Markdown renderers can restrict custom schemes. A launch action should require a deliberate click and leave approval to the host. Test with the [VS Code template](clients/vscode.json). Keep a manual route for Codex and other clients.
+
+The [Cursor install link documentation](https://cursor.com/docs/context/mcp/install-links) redirected during review. A [community report](https://forum.cursor.com/t/install-link-generator-for-mcp-servers-produces-invalid-config-parameter/128080) describes invalid generated configuration. This individual report cannot establish current prevalence. Keep the [portable JSON](clients/mcp.json) available even if an experimental handoff is provided. Encoding a URL does not conceal secrets.
+
+The [Pages workflow](.github/workflows/deploy-pages.yml) gates deployment on the repository's PUBLISH_PAGES setting. Provide a local demo path and verify a deployed URL separately. [WCAG keyboard guidance](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html) supports testing the entire interaction without a pointer. Include a plain-text example for users without JavaScript. Separate first-download requirements from local operation. The [previous install test](P58-RESULTS.md) found npx could request the archive again.
+
+## Distribution sequence
+
+1. Inspect the [root manifest](package.json). It names open-research-hub-mcp and launches mcp-server/dist/index.js. The public [npm metadata endpoint](https://registry.npmjs.org/open-research-hub-mcp) returned HTTP 404 on the review date. This does not reserve the name or prove it can be published. Verify actual rights and review third-party terms including [style notices](csl/NOTICE.md) and redistribution of bundled records. Run npm pack and test the exact package from a clean environment. Keep the GitHub archive as the working route.
+2. If approved later, confirm the publisher identity, [npm publishing controls](https://docs.npmjs.com/requiring-2fa-for-package-publishing-and-settings-modification/) and [trusted publisher setup](https://docs.npmjs.com/trusted-publishers/). Keep publishing separate from routine test jobs. Do not add long-lived credentials to examples or source control.
+3. Before the intended npm publication, choose and verify a Registry namespace. A possible name is io.github.anoopjhn02-hue/open-research-hub subject to ownership verification. The [Registry package specification](https://modelcontextprotocol.io/registry/package-types) requires the published package's mcpName to equal the server manifest name. Follow the [publisher quickstart](https://modelcontextprotocol.io/registry/quickstart) for current schema validation and authentication. After npm publication, verify the exact package version and stdio transport before submitting. Confirm the resulting listing before advertising it.
+4. Follow [GitHub release guidance](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository). Prepare a draft against the verified commit, check notes and artifacts, then publish only within the authorized release scope. Record user-visible changes and rollback instructions separately from the commit log. Never imply a GitHub push also publishes to npm.
+5. Use [GitHub issue forms](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms) to separate workflow feedback from installation failures and factual corrections. Ask for examples drawn from the public demo. Avoid full logs, real student drafts, screenshots, personal paths, keys and PDFs. Public previews still require human review.
