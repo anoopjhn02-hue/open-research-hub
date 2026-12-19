@@ -16,7 +16,7 @@ The examples pin the tested [0.20.0 source revision](https://github.com/anoopjhn
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
 
-Run this diagnostic in a terminal. First use needs internet to install the package. The check itself works offline. Leave `--doctor` out of your client configuration.
+Run this diagnostic in a terminal. The npx launcher may need network access on every start, even after installation. For offline use, [build once](P58-GUIDE.md#check-the-installation-first) and run `node mcp-server/dist/index.js --doctor`. Leave `--doctor` out of your client configuration.
 
 ```sh
 npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/f9320f42afd4421843c593c8b88f4911784b91a3.tar.gz --doctor

@@ -16,6 +16,12 @@ Windows, Node 24.19.0, local built entry and isolated test profiles. Client sett
 
 The [configuration checks](scripts/test_client_configs.py) compare the exact source pins, formats and launcher arguments. SDK checks and native observations answer different questions. No model output was scored.
 
+## Installation and continuous integration
+
+A fresh GitHub archive install in a separate Windows npm cache passed the SDK exercise and --doctor. The documented npx command succeeded with download access. Forcing npm offline with the same cache returned ENOTCACHED. The local built Node entry avoids that launcher dependency. The diagnostic uses local data after startup.
+
+The initial Linux Node 22.13.0 package test failed because npx treated the absolute tarball path as a command. Supplying the local package and executable separately fixed the invocation. Both the [minimum-version packaged test and Node 24 checks](https://github.com/anoopjhn02-hue/open-research-hub/actions/runs/50517330682) passed. The latter included 138 Node tests, 14 Python tests, generated file parity, MCP checks and the diagnostic.
+
 ## Public records and controlled changes
 
 Four convenience cases from [snapshot d11957a](https://github.com/anoopjhn02-hue/open-research-hub/tree/d11957a/docs/topics) had usable abstract text. No records were dropped from this set. The snapshot as a whole contained 600 records with 389 available abstracts. The four were selected for inspectable quantitative statements. They cannot establish general accuracy.

@@ -6,7 +6,7 @@ Use Node.js 24 with npm, or Node.js 22.13 or newer. The Hub runs as a local stdi
 
 Use the pinned npx command with --doctor in the [current quick start](https://github.com/anoopjhn02-hue/open-research-hub#connect-in-one-step). First use downloads the source archive and npm dependencies. A revision pin fixes the Hub source. Use a locked checkout when you need reproducible dependency versions.
 
-From a trusted checkout, run these commands from the repository root. The first two are setup steps.
+The npx launcher can request the archive again, even with a warm cache. For reliable offline use, run the following commands from the root of a trusted checkout. Complete the first two setup steps while online. For subsequent starts use the local Node entry directly. Configure the client with the same absolute Node and built file paths without --doctor.
 
 ```sh
 npm ci --ignore-scripts --prefix mcp-server
