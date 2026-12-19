@@ -7,6 +7,36 @@ export async function checkResearcherTools(client, home) {
     return JSON.parse(r.content[0].text);
   }
   const benchmark = await call("get_benchmark_report", {});
+  const discovery = await call("explore_research_topics", {
+    query: "student learning",
+    limit: 5,
+  });
+  assert(discovery.papers.length > 0 && discovery.papers.length <= 5);
+  const framed = await call("frame_research_question", {
+    topic: "feedback",
+    unit: "students",
+    context: "online courses",
+    aim: "explore",
+  });
+  assert(framed.methods.length >= 2);
+  const thesis = await call("plan_thesis_project", {
+    question: framed.question,
+    method: "review",
+    objectives: ["Compare how studies define feedback."],
+    weeks: 12,
+    deadline: "2028-02-29",
+    word_count: 8000,
+  });
+  assert.equal(thesis.milestones.at(-1).end_date, "2028-02-29");
+  assert.equal(
+    thesis.chapters.reduce((sum, c) => sum + c.words, 0),
+    8000,
+  );
+  const planning = await client.getPrompt({
+    name: "thesis_planning",
+    arguments: { topic: "Feedback" },
+  });
+  assert.match(planning.messages[0].content.text, /plan_thesis_project/);
   const example = {
     claims: [{ id: "c1", text: "The trial measured classroom noise." }],
     passages: [
