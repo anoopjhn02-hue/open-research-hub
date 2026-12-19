@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**15 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**22 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -63,6 +63,38 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 | `10.1111/2041-210x.12674` | `dataset_doi` = `10.5061/dryad.d0gm2` | Which direction does the registered relation point? |
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
+
+### Personal research library
+
+Try “Find two papers on federated learning in the bundled snapshot. Save the first with its title and DOI to my Thesis collection. Tag it privacy. Show my reading queue.”
+
+| Tool | Use |
+| --- | --- |
+| `save_personal_paper` | Supply a title plus DOI or HTTP(S) URL. Optional fields include authors, year, collection, tags, status and note. No metadata lookup. |
+| `search_personal_library` | Search citation text or filter by id, collection, tag and status. Use limit and next_offset as the next offset. Only request include_notes when you want notes searched and returned. |
+| `update_personal_paper` | Supply the id and revision from search. Replace selected fields among tags, note, collection and status. Use to_read, reading, read or archived. |
+| `remove_personal_paper` | Permanently delete one local record and its note with current id, revision and confirm=true. |
+
+The default file is `~/.open-research-hub/personal.sqlite`. To isolate projects or Zotero profiles, set `RESEARCH_HUB_HOME` to a separate absolute directory per profile. Stop all server instances before copying the file for backup. Data persists across upgrades. The database is unencrypted. Clients running as the same user share it by default. Tool inputs and results may reach your AI provider. Keep private material out of untrusted clients.
+
+### Connect Zotero Desktop (optional)
+
+1. Open Zotero. Under Settings → Advanced enable “Allow other applications on this computer to communicate with Zotero”. This permits other local applications to read your library. Keep port 23119 private.
+2. Add the following environment setting to the existing server entry and restart your MCP client. No Zotero API key is required.
+
+For Codex TOML add this table once, or merge the variable into your existing table.
+
+```toml
+[mcp_servers.open-research-hub.env]
+RESEARCH_HUB_ZOTERO = "local"
+```
+
+For JSON clients add `"env": {"RESEARCH_HUB_ZOTERO": "local"}` alongside command and args.
+
+3. Ask “Use list_zotero_collections and search_zotero to find papers on rainfall. Show titles and keys before importing anything.” Search accepts a query, collection_key, offset and limit.
+4. Pass the selected results' `zotero` values to `import_from_zotero`, for example `{"keys":["ABCD2345"],"collection":"Thesis","tags":["climate"]}`. Replace the example key. Up to 25 references per batch. A missing or unsupported selection cancels the batch.
+
+This is a one-way metadata copy from the current user's library. It skips duplicate DOIs, Zotero keys and matching URLs where either DOI is absent. Re-importing preserves your edits. No background sync, group libraries, attachments, Zotero notes or writes to Zotero. Disable the variable to stop access from this server. Existing imports remain local.
 
 ### Offline search, datasets and contributions
 

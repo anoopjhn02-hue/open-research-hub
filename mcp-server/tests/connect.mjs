@@ -1,3 +1,7 @@
+import { mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+const home = mkdtempSync(join(tmpdir(), "hub-client-"));
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
 import assert from "node:assert/strict";
@@ -5,13 +9,39 @@ import { fileURLToPath } from "node:url";
 const client = new Client({ name: "library-smoke", version: "1" });
 const entry = fileURLToPath(new URL("../dist/index.js", import.meta.url));
 await client.connect(
-  new StdioClientTransport({ command: process.execPath, args: [entry] }),
+  new StdioClientTransport({
+    command: process.execPath,
+    args: [entry],
+    env: { RESEARCH_HUB_HOME: home },
+  }),
 );
 try {
   const tools = await client.listTools(),
     { resources } = await client.listResources();
   assert.equal(resources.length, 6);
+  const saved = await client.callTool({
+    name: "save_personal_paper",
+    arguments: { title: "Demo", doi: "10.1234/test", note: "private" },
+  });
+  assert.equal(
+    saved.structuredContent?.results[0].action,
+    "saved",
+    saved.content[0].text,
+  );
+  const personal = await client.callTool({
+    name: "search_personal_library",
+    arguments: { query: "demo" },
+  });
+  assert.equal(personal.structuredContent.total, 1);
+  assert(!JSON.stringify(personal).includes("private"));
   for (const name of [
+    "save_personal_paper",
+    "search_personal_library",
+    "update_personal_paper",
+    "remove_personal_paper",
+    "search_zotero",
+    "import_from_zotero",
+    "list_zotero_collections",
     "semantic_search",
     "discover_datasets",
     "prepare_dataset_contribution",
@@ -47,6 +77,30 @@ try {
     assert(r.structuredContent);
     return JSON.parse(r.content[0].text);
   }
+  await call("update_personal_paper", {
+    id: 1,
+    revision: 1,
+    status: "reading",
+  });
+  assert.equal(
+    (
+      await call("search_personal_library", {
+        status: "reading",
+        include_notes: true,
+      })
+    ).results[0].note,
+    "private",
+  );
+  assert(
+    (
+      await client.callTool({
+        name: "remove_personal_paper",
+        arguments: { id: 1, revision: 2 },
+      })
+    ).isError,
+  );
+  await call("remove_personal_paper", { id: 1, revision: 2, confirm: true });
+  assert.equal((await call("search_personal_library", {})).total, 0);
   const semantic = await call("semantic_search", {
     query: "federated learning",
   });
@@ -191,4 +245,5 @@ try {
   }
 } finally {
   await client.close();
+  rmSync(home, { recursive: true, force: true });
 }

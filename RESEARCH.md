@@ -80,3 +80,11 @@ Topic-only hits are suggestions. Missing abstracts, ambiguous terms and queries 
 Online discovery samples one page per provider and reports failures separately. Restrictive filters will omit some open datasets. Check file-level terms at the source.
 
 [GitHub issue forms](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms) collect evidence for manual review. The [contribution guide](CONTRIBUTING.md) describes duplicate checks, licensing and privacy review. Only the versioned catalog ships with the package. Issues are never ingested automatically.
+
+## Personal library and Zotero
+
+[Node SQLite](https://nodejs.org/docs/latest-v22.x/api/sqlite.html) allows a persistent per-user database outside the installed package with no separate database service. Each write uses an immediate transaction. Updates and deletion check a revision to prevent stale edits across clients. Search scans saved records locally and omits note content by default. This design targets personal collections. Large-library latency has not been benchmarked.
+
+The [Zotero Local API](https://www.zotero.org/support/dev/web_api/v3/local_api) supports offline reads from a running desktop client. The connector uses the [v3 collections and top-level items endpoints](https://www.zotero.org/support/dev/web_api/v3/basics) for user 0 on loopback only, with redirects disabled. It never opens Zotero's database. Searches return selected citation fields, and imports request only selected item keys. Year extraction is best effort. Verify unusual dates and individual author credits against the original record.
+
+Automated tests use temporary SQLite databases and simulated Zotero responses. To check a real installation, follow the [setup guide](README.md#connect-zotero-desktop-optional), import one test citation twice and confirm the second result says skipped. Compare the title and DOI with Zotero, restart the MCP client and search for the citation again.
