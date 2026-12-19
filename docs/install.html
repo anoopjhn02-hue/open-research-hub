@@ -17,30 +17,70 @@ a{background:#104743;color:white;text-decoration:none}
 :focus-visible{outline:3px solid #b95513;outline-offset:4px}
 small,output{display:block;font-size:.91rem}output{font-weight:600;min-height:1.7em}
 hr{border:0;border-top:1px solid #b8c9bc;margin-top:2rem}
+body{overflow-wrap:anywhere}
+code{font: .93em Consolas,monospace}
+.eyebrow{font:700 .86rem Consolas,monospace;text-transform:uppercase;letter-spacing:.11em;color:#266358}
+.routes{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}
+.routes a{margin:0}
+a:hover,button:hover{background:#17615b;color:white}
+summary{cursor:pointer;font-weight:650;color:#124943;padding:.8rem 0}
+details{border-block:1px solid #b8c9bc;margin-top:1.25rem}
+details[open]{padding-bottom:1.2rem}
+blockquote{background:#dceee2;border-radius:8px;padding:1.25rem;margin:1rem 0;font:1.35rem/1.4 Georgia,serif}
+@media(max-width:520px){
+ main{margin:1.6rem auto 3rem}
+ .routes a,button,select{width:100%;text-align:center;margin-inline:0}
+ pre{padding:.8rem}
+}
 </style>
 <header>Open Research Hub &nbsp; / &nbsp; Client setup</header>
 <main>
+<div class="eyebrow">Local MCP server · Public beta</div>
 <h1>Connect your research tools</h1>
-<p>Install Node.js 24 with npm. Review the pinned GitHub archive below. Your client will run code from that archive and its dependencies. The launcher may use the network on every start.</p>
-<h2>1. Check the command</h2>
+<p>Use a desktop client that can run local commands. Install Node.js 24 with npm (minimum Node.js 22.13). No research API key is needed for your first search.</p>
+<h2>1. Review the launcher</h2>
+<p>Your client will run code from this pinned GitHub archive and its dependencies. The <code>-y</code> flag accepts the package installation prompt. The launcher may need network access on each start.</p>
 <pre id="command">npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz</pre>
-<p>In a terminal, append <code>--doctor</code> to test the installation. Leave it out of your client configuration.</p>
+<details id="diagnostics">
+<summary>Test the launcher in a terminal</summary>
+<p>Run this separately. Leave <code>--doctor</code> out of your client settings.</p>
+<noscript>Append a space and <code>--doctor</code> to the command above.</noscript>
+<pre id="doctor" tabindex="0"></pre>
+<button id="copyDoctor" type="button" hidden>Copy diagnostic command</button>
+<output id="doctorMessage" role="status"></output>
+<small>Look for <code>"ok": true</code> in the output. This checks the server, bundled search, workflow planning and citations. You still need to connect your client. If it fails, check <code>node -v</code>, <code>npm -v</code> and network access, then retry.</small>
+</details>
 <h2>2. Choose a client</h2>
-<p>VS Code can open an installation prompt. Confirm the server name and command in the editor before approving. If the browser blocks the prompt, use the manual settings below.</p>
+<p>Choose one route. The shortcuts request an install prompt in the selected editor. Confirm <code>open-research-hub</code> and the command before approving.</p>
+<div class="routes">
+<a id="cursor" hidden>Open in Cursor ↗</a>
 <a id="vscode" hidden>Open in VS Code ↗</a>
-<noscript>Use the command and arguments above in your client. JavaScript enables the VS Code prompt and additional formats.</noscript>
-<hr>
-<h2>Manual settings</h2>
-<label for="host">Configuration format</label><br>
+</div>
+<noscript>Use the command and arguments above in your client under the name open-research-hub. JavaScript enables editor prompts and copyable settings.</noscript>
+<div id="manual" hidden>
+<p>Using another client or seeing a blocked prompt? Choose a configuration file or terminal command.</p>
+<label for="host"><strong>Manual setup</strong></label><br>
 <select id="host">
-<option value="shared">Claude Desktop / Cursor</option>
+<option value="shared">Claude Desktop / Cursor · JSON</option>
 <option value="vscode">VS Code · mcp.json</option>
 <option value="codex">Codex · config.toml</option>
+<option value="codex-cli">Codex · terminal</option>
+<option value="claude-cli">Claude Code · terminal</option>
 </select>
 <pre id="config" tabindex="0"></pre>
 <button id="copy" type="button">Copy settings</button>
 <output id="message" role="status"></output>
-<small>Merge the entry into your existing settings. Keep other servers. Restart your client, then ask it to call search_library with limit 1. Check your client’s privacy settings before sharing research.</small>
+<small id="hint" aria-live="polite"></small>
+</div>
+<details>
+<summary>Windows or offline setup</summary>
+<p>If Windows cannot find <code>npx</code>, try <code>npx.cmd</code> in manual settings. Restart your client after installing Node.js.</p>
+<p>For a local launch after building from source, set the command to <code>node</code>. Replace both arguments with one absolute path to <code>mcp-server/dist/index.js</code> in your build.</p>
+</details>
+<h2>3. Try a real search</h2>
+<p>Restart the client and look for <code>search_library</code>. Ask it to run this public example.</p>
+<blockquote>Call search_library with limit 1. Show me the paper title and its source link from the tool result.</blockquote>
+<p>Inspect the tool result to confirm the search ran. Review your client’s privacy settings before sharing research.</p>
 <nav id="hubLinks" aria-label="Open Research Hub" hidden>
 <hr>
 <a href="index.html">Paper explorer</a>
@@ -52,23 +92,59 @@ hr{border:0;border-top:1px solid #b8c9bc;margin-top:2rem}
 const byId = id => document.getElementById(id);
 if (/^https?:$/.test(location.protocol)) byId("hubLinks").hidden = false;
 const name = "open-research-hub";
-const pin = byId("command").textContent.split(" ")[2];
+const launcher = byId("command").textContent;
+const pin = launcher.split(" ")[2];
 const server = {command:"npx",args:["-y",pin]};
 const link = byId("vscode");
 link.href = "vscode:mcp/install?" + encodeURIComponent(JSON.stringify({name,...server}));
 link.hidden = false;
+const cursor = byId("cursor");
+cursor.href = "cursor://anysphere.cursor-deeplink/mcp/install?name=" + name +
+  "&config=" + encodeURIComponent(btoa(JSON.stringify(server)));
+cursor.hidden = false;
+byId("doctor").textContent = launcher + " --doctor";
+byId("copyDoctor").hidden = false;
 const config = byId("config");
 const formats = {
  shared: JSON.stringify({mcpServers:{[name]:server}},null,2),
  vscode: JSON.stringify({servers:{[name]:{type:"stdio",...server}}},null,2),
- codex: '[mcp_servers.open-research-hub]\ncommand = "npx"\nargs = '+JSON.stringify(server.args)+'\nstartup_timeout_sec = 120'
+ codex: '[mcp_servers.open-research-hub]\ncommand = "npx"\nargs = '+JSON.stringify(server.args)+'\nstartup_timeout_sec = 120',
+ "codex-cli": "codex mcp add " + name + " -- " + launcher,
+ "claude-cli": "claude mcp add --transport stdio " + name + " -- " + launcher
 };
-function render(){config.textContent = formats[byId("host").value];byId("message").textContent = "";}
+function render(){
+  const host = byId("host").value;
+  const cli = host.endsWith("-cli");
+  config.textContent = formats[host];
+  byId("message").textContent = "";
+  byId("copy").textContent = cli ? "Copy command" : "Copy settings";
+  byId("hint").textContent = cli
+    ? "Run once in your terminal to register the server. Check registration with " +
+      (host === "codex-cli" ? "codex mcp list" : "claude mcp list") + "."
+    : "Merge the entry into your existing settings. Keep your other servers.";
+}
 byId("host").addEventListener("change",render);
 render();
-byId("copy").addEventListener("click",async()=>{
-  try {await navigator.clipboard.writeText(config.textContent);byId("message").textContent="Settings copied.";}
-  catch {const range=document.createRange();range.selectNodeContents(config);const s=getSelection();s.removeAllRanges();s.addRange(range);byId("message").textContent="Copy the selected text with your keyboard.";}
-});
+byId("manual").hidden = false;
+function enableCopy(button, source, status){
+  byId(button).addEventListener("click", async () => {
+    const text = source.textContent;
+    try {
+      await navigator.clipboard.writeText(text);
+      if (text === source.textContent) byId(status).textContent = "Copied.";
+    } catch {
+      if (text !== source.textContent) return;
+      source.focus();
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      const selection = getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      byId(status).textContent = "Copy the selected text with Ctrl+C, Command+C or your device’s Copy action.";
+    }
+  });
+}
+enableCopy("copy", config, "message");
+enableCopy("copyDoctor", byId("doctor"), "doctorMessage");
 </script>
 </html>

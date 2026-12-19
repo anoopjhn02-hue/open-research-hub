@@ -40,13 +40,15 @@ The examples pin the tested [0.21.0 source revision](https://github.com/anoopjhn
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
 
-**VS Code shortcut** · [Save the setup page](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/install.html) as `install.html`, open it locally and review the command before choosing **Open in VS Code**. Browsers may block the handoff. The page also provides copyable client settings. [Inspect the source](docs/install.html).
+**[Open the setup page](https://anoopjhn02-hue.github.io/open-research-hub/install.html)** and review the command. Choose **Open in Cursor** or **Open in VS Code** to request installation. Approve only after checking the name and command in the editor. If the browser blocks the link, copy the manual settings. You can also [save the page](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/install.html) as `install.html` and open it locally. [Inspect the source](docs/install.html).
 
 Run this diagnostic in a terminal. The npx launcher may need network access on every start, even after installation. For offline use, [build once](P58-GUIDE.md#check-the-installation-first) and run `node mcp-server/dist/index.js --doctor`. Leave `--doctor` out of your client configuration.
 
 ```sh
 npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz --doctor
 ```
+
+Look for `"ok": true` in the diagnostic output. This checks the server in isolation. After connecting, ask your client to **call search_library with limit 1 and show the returned paper title and ID**. Check the tool result. If setup fails, [report the failing stage](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=compatibility.yml) using a public example. Omit logs, paths and credentials.
 
 ### Codex
 
@@ -57,6 +59,14 @@ codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open
 Open a new session and ask **“Use search_library to find three papers with GitHub links. Verify the first paper's references and tell me what I can learn from its repository.”**
 
 Check registration with `codex mcp get open-research-hub`. Remove it with `codex mcp remove open-research-hub`.
+
+### Claude Code
+
+Run this from the project where you want the server available. Check registration with `claude mcp list` and try the search above. Remove the entry with `claude mcp remove open-research-hub` in the same project.
+
+```sh
+claude mcp add --transport stdio open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/86d05daf3c0cc7507ea3b5d5bb0939627919a403.tar.gz
+```
 
 ### Claude Desktop, Cursor, Gemini CLI and compatible clients
 

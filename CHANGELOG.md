@@ -2,7 +2,10 @@
 
 These entries describe source versions. GitHub tags, npm versions and Registry listings are separate publication steps.
 
-## Unreleased · Community feedback
+## Unreleased · Client installation and community feedback
+
+- [Open setup](https://anoopjhn02-hue.github.io/open-research-hub/install.html) to review the pinned launcher, request a Cursor or VS Code installation, or copy commands for Claude Code and Codex.
+- Check the local server separately with `--doctor`, then verify an actual client search. See [distribution decisions](P62-RESEARCH.md) for package and Registry limitations.
 
 - [Try a short task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html), preview a fixed-choice report locally and optionally share it on GitHub.
 - [Count reviewed reports offline](P61-GUIDE.md) with separate outcomes for client discovery and tool execution. No MCP server changes.
