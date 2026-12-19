@@ -16,6 +16,7 @@ export async function checkResearcherTools(client, home) {
   const originalHome = process.env.RESEARCH_HUB_HOME,
     originalFetch = globalThis.fetch;
   process.env.RESEARCH_HUB_HOME = home;
+  let fixtureIndex;
   try {
     globalThis.fetch = async () =>
       Response.json({
@@ -29,7 +30,7 @@ export async function checkResearcherTools(client, home) {
           },
         ],
       });
-    await buildIndex({
+    fixtureIndex = await buildIndex({
       index_name: "fixture",
       query: "rainfall",
       sources: ["openalex"],
@@ -67,6 +68,11 @@ export async function checkResearcherTools(client, home) {
   await call("remove_living_review", {
     review_name: "fixture",
     revision: fixtureReview.revision,
+    confirm: true,
+  });
+  await call("remove_research_index", {
+    index_name: "fixture",
+    revision: fixtureIndex.revision,
     confirm: true,
   });
 }

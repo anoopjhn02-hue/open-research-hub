@@ -4,20 +4,20 @@ Find an open-access paper, follow its code and dataset links, and check which so
 
 **52 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
 
-The five [researcher upgrades](#researcher-upgrades-in-this-checkout) require the local build. The pinned 0.12.0 client examples still use 48 tools.
+Version 0.13.0 includes [five researcher upgrades](#researcher-upgrades) for coverage, screening exports, integrity checks, passage retrieval and evidence comparison.
 
 ## Connect in one step
 
 Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recommended. No Python, GitHub token, hosted server or paid AI API is required. This is a **local stdio** server. Use a client that can launch local commands. A GitHub URL alone is not a remote MCP endpoint.
 
-The examples pin the tested [0.12.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/79983c8d59164fb1536509346ee624cc72b44087). Copy the server entry into your existing settings. Keep other servers in place.
+The examples pin the tested [0.13.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/b12f081d3add90f0d051433c4eabdee9d1768853). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
 
 ### Codex
 
 ```sh
-codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/79983c8d59164fb1536509346ee624cc72b44087.tar.gz
+codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/b12f081d3add90f0d051433c4eabdee9d1768853.tar.gz
 ```
 
 Open a new session and ask **“Use search_library to find three papers with GitHub links. Verify the first paper's references and tell me what I can learn from its repository.”**
@@ -33,7 +33,7 @@ Merge the entry into the client's MCP configuration, keeping existing servers. R
   "mcpServers": {
     "open-research-hub": {
       "command": "npx",
-      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/79983c8d59164fb1536509346ee624cc72b44087.tar.gz"]
+      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/b12f081d3add90f0d051433c4eabdee9d1768853.tar.gz"]
     }
   }
 }
@@ -105,9 +105,9 @@ Ask “Build a Monsoon index for satellite rainfall, then create a living review
 
 Use the `review_updates` prompt to compare the latest two saved versions offline. Check partial coverage before interpreting differences. A missing paper may have moved out of the provider's top results. Local snapshots in personal.sqlite contain queries and metadata, survive source index removal and grow with each refresh. Start a different review to change the protocol. [Methods and limits](RESEARCH.md#living-review-methods).
 
-### Researcher upgrades in this checkout
+### Researcher upgrades
 
-Build from source with `npm --prefix mcp-server ci` and `npm --prefix mcp-server run build`. Launch `node mcp-server/dist/index.js` from the checkout root in your MCP client. No scheduled refreshes are added.
+For an optional local build, use `npm --prefix mcp-server ci` and `npm --prefix mcp-server run build`. Launch `node mcp-server/dist/index.js` from the checkout root in your MCP client. No scheduled refreshes are added.
 
 **Check coverage before interpreting changes.** Each source contributes at most 50 records, up to 200 overall. Compare `sampled_count` with `total_available` for each provider. Unknown totals do not imply exhaustive coverage. When `coverage_warning` appears, narrow the search or split it into subtopics in new indexes. Retained batches reflect earlier requests. Explicit builds and refreshes can surface `integrity_leads` from provider metadata. Check the original and notice or journal link yourself. Only returned pages are inspected. An empty list cannot rule out a retraction.
 
