@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Review studio · Open Research Hub</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f4f3ec;
+        color: #172d2d;
+        font:
+          16px/1.45 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1160px;
+        margin: auto;
+        padding: 28px 4%;
+      }
+      header,
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        border-bottom: 1px solid #bfcac2;
+        padding-bottom: 16px;
+      }
+      header b {
+        letter-spacing: 0.12em;
+        font-size: 13px;
+      }
+      h1,
+      h2 {
+        font:
+          normal 27px/1.1 Georgia,
+          serif;
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(42px, 6vw, 72px);
+        letter-spacing: -0.045em;
+        margin: 28px 0 8px;
+      }
+      p {
+        color: #475e5d;
+        margin: 8px 0 18px;
+      }
+      button,
+      select,
+      input,
+      textarea {
+        font: inherit;
+        color: inherit;
+        background: #fff;
+        border: 1px solid #a8b8ae;
+        padding: 9px 13px;
+        min-height: 44px;
+        border-radius: 8px;
+        max-width: 100%;
+      }
+      button,
+      select,
+      summary {
+        cursor: pointer;
+      }
+      button:hover {
+        background: #e0f1e9;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+      .primary,
+      button[aria-pressed="true"] {
+        color: white;
+        background: #175d50;
+        border-color: #175d50;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #c05c1e;
+        outline-offset: 2px;
+      }
+      section {
+        min-width: 0;
+        margin: 18px 0;
+        background: #fffefa;
+        border: 1px solid #d9ded6;
+        padding: 22px;
+        border-radius: 16px;
+      }
+      small,
+      #mode {
+        font-size: 13px;
+        color: #53635c;
+      }
+      #mode {
+        background: #e4efe5;
+        padding: 5px 12px;
+        border-radius: 20px;
+      }
+      #bars {
+        display: flex;
+        gap: 10px;
+        align-items: end;
+        overflow: auto;
+        padding: 12px 3px;
+      }
+      #bars button {
+        min-width: 93px;
+        flex: 1;
+        display: grid;
+        gap: 4px;
+        height: auto;
+        font-variant-numeric: tabular-nums;
+      }
+      #details {
+        background: #edf2ed;
+        padding: 14px;
+        border-radius: 8px;
+      }
+      #details.warn {
+        background: #ffedcb;
+        color: #763d06;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: 2fr 3fr;
+        gap: 16px;
+      }
+      .cols section {
+        margin: 0;
+      }
+      ul {
+        padding: 0;
+        list-style: none;
+      }
+      li {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        border-bottom: 1px solid #d9ded6;
+        padding: 6px 0;
+        overflow-wrap: anywhere;
+      }
+      li label {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      input[type="checkbox"] {
+        height: 24px;
+        min-width: 20px;
+        accent-color: #175d50;
+      }
+      input:checked + span {
+        text-decoration: line-through;
+        color: #657873;
+      }
+      form {
+        display: flex;
+        gap: 6px;
+      }
+      #task {
+        min-width: 0;
+        flex: 1;
+      }
+      svg {
+        display: block;
+        width: 100%;
+        aspect-ratio: 2/1;
+        touch-action: none;
+        cursor: crosshair;
+        background: radial-gradient(#bacbc1 0.8px, transparent 1px) 0 0/16px
+          16px;
+        border: 1px solid #ccd6cf;
+        border-radius: 10px;
+        margin: 14px 0;
+      }
+      textarea {
+        width: 100%;
+        display: block;
+        margin: 8px 0;
+      }
+      details {
+        margin-top: 15px;
+      }
+      summary {
+        color: #225c50;
+        font-weight: 600;
+      }
+      #feedback {
+        min-height: 24px;
+        margin: 6px 0;
+      }
+      @media (max-width: 760px) {
+        .cols {
+          grid-template-columns: 1fr;
+        }
+        section {
+          padding: 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <b>◒ OPEN RESEARCH HUB</b>
+        <div class="row">
+          <span id="mode">Sample history</span
+          ><button id="save" class="primary">Save board</button>
+        </div>
+      </header>
+      <h1>Review studio</h1>
+      <p>
+        Compare search updates, plan your next checks and sketch connections.
+        This local prototype keeps edits in memory. Save a board before closing.
+      </p>
+      <section>
+        <div class="row">
+          <h2>Evidence timeline</h2>
+          <small>Included records per version · Select a bar</small>
+        </div>
+        <div id="bars"></div>
+        <div id="details" aria-live="polite"></div>
+        <details>
+          <summary>Load review history or restore a board</summary>
+          <p>
+            Paste the JSON result of get_living_review_history or open a saved
+            board. Loading replaces the current board. No data is uploaded.
+          </p>
+          <input
+            type="file"
+            id="file"
+            accept=".json"
+            aria-label="Choose JSON file"
+          /><textarea
+            id="raw"
+            aria-label="History or board JSON"
+            placeholder='{"results":[…]}'
+          ></textarea
+          ><button id="load">Load JSON</button>
+          <div id="feedback" role="status"></div>
+        </details>
+      </section>
+      <div class="cols">
+        <section>
+          <h2>Review checklist</h2>
+          <ul id="tasks"></ul>
+          <form id="add">
+            <input
+              id="task"
+              aria-label="New task"
+              maxlength="200"
+              placeholder="Add a check…"
+              required
+            /><button class="primary">Add</button>
+          </form>
+        </section>
+        <section>
+          <div class="row">
+            <h2>Sketchpad</h2>
+            <div>
+              <button id="pen" aria-pressed="true">Ink</button>
+              <button id="accent" aria-pressed="false">Amber</button>
+              <button id="undo" disabled>Undo</button>
+            </div>
+          </div>
+          <svg
+            id="pad"
+            viewBox="0 0 800 400"
+            role="img"
+            aria-label="Freehand research sketch"
+          ></svg>
+          <label for="note">Sketch description or research question</label
+          ><textarea id="note" rows="2" maxlength="4000"></textarea>
+        </section>
+      </div>
+      <p>
+        <small
+          >Save board downloads the timeline, checklist, sketch and notes as
+          JSON. Keep this file private. This page has no access to your MCP
+          database.</small
+        >
+      </p>
+    </main>
+    <script>
+      const $ = (id) => document.getElementById(id),
+        colors = ["#155849", "#bd5917"];
+      let rows = [14, 20, 19, 25].map((included, i) => ({
+          version: i + 1,
+          included,
+          added: [14, 7, 2, 6][i],
+          changed: [0, 1, 0, 3][i],
+          no_longer_seen: [0, 1, 3, 0][i],
+          partial: i === 2,
+        })),
+        tasks = [
+          "Check source coverage",
+          "Read newly observed records",
+          "Verify citations before revising conclusions",
+        ].map((text) => ({ text, done: false })),
+        lines = [],
+        ink = 0,
+        current = null,
+        sample = true;
+      function drawHistory() {
+        $("mode").textContent = sample ? "Sample history" : "Imported history";
+        $("bars").replaceChildren();
+        const max = Math.max(1, ...rows.map((r) => r.included));
+        for (const r of rows) {
+          const b = document.createElement("button");
+          b.style.height = 72 + (85 * r.included) / max + "px";
+          b.textContent =
+            "v" + r.version + " · " + r.included + (r.partial ? " ⚠" : "");
+          b.onclick = () => {
+            for (const btn of $("bars").children)
+              btn.setAttribute("aria-pressed", String(btn === b));
+            $("details").className = r.partial ? "warn" : "";
+            $("details").textContent =
+              (r.created
+                ? new Date(r.created).toISOString().slice(0, 10) + " · "
+                : "") +
+              (r.partial ? "Incomplete coverage · " : "") +
+              (r.version === 1
+                ? "Baseline · " + r.included + " included"
+                : r.added +
+                  " newly observed · " +
+                  r.changed +
+                  " changed · " +
+                  r.no_longer_seen +
+                  " no longer seen") +
+              ". Missing results may reflect ranking or coverage.";
+          };
+          $("bars").append(b);
+        }
+        $("bars").lastChild.click();
+        $("bars").scrollLeft = $("bars").scrollWidth;
+      }
+      function showTasks() {
+        $("tasks").replaceChildren();
+        tasks.forEach((t, i) => {
+          const item = document.createElement("li"),
+            label = document.createElement("label"),
+            box = document.createElement("input"),
+            span = document.createElement("span"),
+            remove = document.createElement("button");
+          box.type = "checkbox";
+          box.checked = t.done;
+          box.onchange = () => (t.done = box.checked);
+          span.textContent = t.text;
+          remove.textContent = "×";
+          remove.setAttribute("aria-label", "Remove " + t.text);
+          remove.onclick = () => {
+            tasks.splice(i, 1);
+            showTasks();
+            $("task").focus();
+          };
+          label.append(box, span);
+          item.append(label, remove);
+          $("tasks").append(item);
+        });
+      }
+      $("add").onsubmit = (e) => {
+        e.preventDefault();
+        const text = $("task").value.trim();
+        if (!text) return;
+        if (tasks.length >= 100) return alert("Maximum 100 tasks");
+        tasks.push({ text, done: false });
+        $("task").value = "";
+        showTasks();
+        $("task").focus();
+      };
+      const pad = $("pad");
+      function stroke(line) {
+        const node = document.createElementNS(pad.namespaceURI, "polyline");
+        node.setAttribute("fill", "none");
+        node.setAttribute("stroke", colors[line.ink]);
+        node.setAttribute("stroke-linecap", "round");
+        node.setAttribute("stroke-linejoin", "round");
+        node.setAttribute("stroke-width", 5);
+        node.setAttribute("points", line.points.join(" "));
+        pad.append(node);
+        $("undo").disabled = false;
+        return node;
+      }
+      function point(e) {
+        const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(
+          pad.getScreenCTM().inverse(),
+        );
+        return [
+          Math.max(0, Math.min(Math.round(p.x), 800)),
+          Math.max(0, Math.min(Math.round(p.y), 400)),
+        ];
+      }
+      pad.onpointerdown = (e) => {
+        if (e.button || current) return;
+        if (lines.length >= 500) return alert("Maximum 500 strokes");
+        pad.setPointerCapture(e.pointerId);
+        const line = { ink, points: [point(e), point(e)] };
+        lines.push(line);
+        current = { id: e.pointerId, line, node: stroke(line) };
+      };
+      pad.onpointermove = (e) => {
+        if (current?.id !== e.pointerId || current.line.points.length >= 2000)
+          return;
+        current.line.points.push(point(e));
+        current.node.setAttribute("points", current.line.points.join(" "));
+      };
+      pad.onlostpointercapture =
+        pad.onpointercancel =
+        pad.onpointerup =
+          (e) => {
+            if (current?.id === e.pointerId) current = null;
+          };
+      $("undo").onclick = () => {
+        current = null;
+        lines.pop();
+        pad.lastChild?.remove();
+        $("undo").disabled = !lines.length;
+      };
+      for (const [i, id] of ["pen", "accent"].entries())
+        $(id).onclick = () => {
+          ink = i;
+          $("pen").setAttribute("aria-pressed", String(!i));
+          $("accent").setAttribute("aria-pressed", String(!!i));
+        };
+      $("save").onclick = () => {
+        const data = JSON.stringify({
+          format: "hub-board-1",
+          sample,
+          results: rows,
+          tasks,
+          lines,
+          note: $("note").value,
+        });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(
+          new Blob([data], { type: "application/json" }),
+        );
+        a.download = "review-board.json";
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+      };
+      function check(ok) {
+        if (!ok) throw Error();
+      }
+      function load(text) {
+        try {
+          check(text.length <= 12000000);
+          const obj = JSON.parse(text),
+            board = obj.format === "hub-board-1";
+          check(!obj.format || board);
+          const data = obj.results;
+          check(Array.isArray(data) && data.length && data.length <= 100);
+          const next = data
+            .map((r) => {
+              const {
+                version,
+                included,
+                added,
+                changed,
+                no_longer_seen,
+                partial,
+                created,
+              } = r;
+              check(
+                [version, included, added, changed, no_longer_seen].every(
+                  (n) => Number.isSafeInteger(n) && n >= 0,
+                ) &&
+                  version > 0 &&
+                  typeof partial === "boolean",
+              );
+              check(
+                created === undefined ||
+                  (typeof created === "string" &&
+                    created.length <= 40 &&
+                    Number.isFinite(Date.parse(created))),
+              );
+              return {
+                version,
+                included,
+                added,
+                changed,
+                no_longer_seen,
+                partial,
+                created,
+              };
+            })
+            .sort((a, b) => a.version - b.version);
+          check(new Set(next.map((r) => r.version)).size === next.length);
+          const t = board ? obj.tasks : [],
+            l = board ? obj.lines : [],
+            note = board ? obj.note : "";
+          check(
+            typeof note === "string" &&
+              note.length <= 4000 &&
+              Array.isArray(t) &&
+              t.length <= 100 &&
+              Array.isArray(l) &&
+              l.length <= 500,
+          );
+          const cleanTasks = t.map(({ text, done }) => {
+            check(
+              typeof text === "string" &&
+                text.length <= 200 &&
+                typeof done === "boolean",
+            );
+            return { text, done };
+          });
+          const cleanLines = l.map(({ ink, points }) => {
+            check(
+              [0, 1].includes(ink) &&
+                Array.isArray(points) &&
+                points.length <= 2000 &&
+                points.every(
+                  (p) =>
+                    Array.isArray(p) &&
+                    p.length === 2 &&
+                    p.every((n) => Number.isInteger(n) && n >= 0 && n <= 800),
+                ),
+            );
+            return { ink, points };
+          });
+          current = null;
+          rows = next;
+          tasks = cleanTasks;
+          lines = cleanLines;
+          sample = board && obj.sample === true;
+          $("note").value = note;
+          pad.replaceChildren();
+          $("undo").disabled = true;
+          lines.forEach(stroke);
+          showTasks();
+          drawHistory();
+          $("feedback").textContent =
+            "Loaded " +
+            rows.length +
+            " versions." +
+            (obj.next_offset != null
+              ? " More history exists. This view contains the supplied page only."
+              : "");
+          $("raw").value = "";
+        } catch {
+          $("feedback").textContent =
+            "Invalid history or board. Check the JSON format and size.";
+        }
+      }
+      $("load").onclick = () => load($("raw").value);
+      $("file").onchange = async (e) => {
+        const f = e.target.files[0];
+        if (!f) return;
+        try {
+          check(f.size <= 12000000);
+          load(await f.text());
+        } catch {
+          $("feedback").textContent =
+            "Cannot read file. Select JSON below 12 MB.";
+        }
+        e.target.value = "";
+      };
+      showTasks();
+      drawHistory();
+    </script>
+  </body>
+</html>

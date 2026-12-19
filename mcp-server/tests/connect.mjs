@@ -24,6 +24,16 @@ try {
     arguments: {},
   });
   assert.deepEqual(indexes.structuredContent.results, []);
+  const living = await client.callTool({
+    name: "list_living_reviews",
+    arguments: { due_only: true },
+  });
+  assert.deepEqual(living.structuredContent.results, []);
+  const updatePrompt = await client.getPrompt({
+    name: "review_updates",
+    arguments: { review_name: "Sample" },
+  });
+  assert(updatePrompt.messages[0].content.text.includes("read_living_review"));
   const saved = await client.callTool({
     name: "save_personal_paper",
     arguments: { title: "Demo", doi: "10.1234/test", note: "private" },
@@ -110,6 +120,12 @@ try {
     ).structuredContent.removed,
   );
   for (const name of [
+    "create_living_review",
+    "list_living_reviews",
+    "read_living_review",
+    "get_living_review_history",
+    "refresh_living_review",
+    "remove_living_review",
     "build_research_index",
     "search_research_index",
     "list_research_indexes",
@@ -250,6 +266,28 @@ try {
     );
     assert(result.unique > 0);
     const ref = { index_name, revision: result.revision };
+    const review_name = "live-review";
+    const initial = await call("create_living_review", {
+      review_name,
+      index_name,
+      index_revision: result.revision,
+    });
+    assert.equal(initial.version, 1);
+    const refresh = await call("refresh_living_review", {
+      review_name,
+      revision: initial.revision,
+    });
+    assert.equal(refresh.version, 2);
+    assert.equal(
+      (await call("get_living_review_history", { review_name })).results.length,
+      2,
+    );
+    console.log(
+      "Living review",
+      initial.screening.included,
+      refresh.screening.included,
+      refresh.index.partial,
+    );
     const page = await call("search_research_index", { ...ref, limit: 2 });
     assert.equal(page.total, result.unique);
     const reader = new Client({ name: "offline-index", version: "1" });
@@ -266,7 +304,14 @@ try {
         arguments: { ...ref, limit: 2 },
       });
       assert.deepEqual(reopened.structuredContent.results, page.results);
-      console.log("Second MCP process recovered the same ranked page");
+      const historical = await reader.callTool({
+        name: "read_living_review",
+        arguments: { review_name, version: 1 },
+      });
+      assert.equal(historical.structuredContent.revision, initial.revision);
+      console.log(
+        "Second MCP process recovered the original review and ranked page",
+      );
     } finally {
       await reader.close();
     }
@@ -279,6 +324,20 @@ try {
     assert.equal(gaps.screening.included, result.unique);
     assert(
       (await call("remove_research_index", { ...ref, confirm: true })).removed,
+    );
+    assert.equal(
+      (await call("read_living_review", { review_name })).version,
+      2,
+    );
+    assert.equal(
+      (
+        await call("remove_living_review", {
+          review_name,
+          revision: refresh.revision,
+          confirm: true,
+        })
+      ).removed_versions,
+      2,
     );
   }
   if (process.argv.includes("--p4")) {

@@ -65,7 +65,7 @@ type Batch = {
   fetched?: string;
   entries: Entry[];
 };
-type Saved = {
+export type Saved = {
   index_name: string;
   query: string;
   per_source: number;
@@ -133,7 +133,7 @@ async function fetchBatch(source: Provider, q: string, n: number) {
         : crossref(q, n));
   return papers.slice(0, n).flatMap(entry);
 }
-function combine(batches: Batch[]) {
+export function combine(batches: Batch[]) {
   const groups = new Map<string, Array<{ item: Entry; batch: Batch }>>();
   for (const batch of batches)
     for (const item of batch.entries) {
@@ -179,7 +179,7 @@ function combine(batches: Batch[]) {
     })
     .sort((a, b) => b.score - a.score || a.id.localeCompare(b.id));
 }
-function summary(s: Saved, rows: ReturnType<typeof combine>) {
+export function summary(s: Saved, rows: ReturnType<typeof combine>) {
   const { batches, ...info } = s;
   const total = batches.reduce((n, b) => n + b.entries.length, 0);
   return {
@@ -202,7 +202,7 @@ function exists(db: DatabaseSync) {
     )
     .get();
 }
-function load(db: DatabaseSync, name: string): Saved | undefined {
+export function load(db: DatabaseSync, name: string): Saved | undefined {
   const row =
     exists(db) &&
     db.prepare("SELECT data FROM research_indexes WHERE name=?").get(name);
@@ -218,6 +218,27 @@ export async function buildIndex(input: z.input<typeof buildSchema>) {
   const p = buildSchema.parse(input);
   const before = await transaction(false, (db) => load(db, p.index_name));
   check(before, p.revision);
+  const saved = await fetchSnapshot(p, before);
+  const info = summary(saved, combine(saved.batches));
+  return transaction(true, (db) => {
+    check(load(db, p.index_name), p.revision);
+    db.exec(
+      "CREATE TABLE IF NOT EXISTS research_indexes(name TEXT PRIMARY KEY,updated TEXT NOT NULL,info TEXT NOT NULL,data TEXT NOT NULL)",
+    );
+    db.prepare("INSERT OR REPLACE INTO research_indexes VALUES(?,?,?,?)").run(
+      p.index_name,
+      saved.updated,
+      JSON.stringify(info),
+      JSON.stringify(saved),
+    );
+    return info;
+  });
+}
+
+export async function fetchSnapshot(
+  p: z.infer<typeof buildSchema>,
+  before?: Saved,
+): Promise<Saved> {
   const sources = p.sources
     ? [...new Set(p.sources)]
     : (before?.batches.map((b) => b.source) ?? providers);
@@ -252,7 +273,7 @@ export async function buildIndex(input: z.input<typeof buildSchema>) {
     throw new LibraryError(
       "All selected providers unavailable. No index changes.",
     );
-  const saved = {
+  return {
     index_name: p.index_name,
     revision: randomUUID(),
     updated,
@@ -260,21 +281,6 @@ export async function buildIndex(input: z.input<typeof buildSchema>) {
     per_source: n,
     batches,
   };
-  const rows = combine(batches);
-  const info = summary(saved, rows);
-  return transaction(true, (db) => {
-    check(load(db, p.index_name), p.revision);
-    db.exec(
-      "CREATE TABLE IF NOT EXISTS research_indexes(name TEXT PRIMARY KEY,updated TEXT NOT NULL,info TEXT NOT NULL,data TEXT NOT NULL)",
-    );
-    db.prepare("INSERT OR REPLACE INTO research_indexes VALUES(?,?,?,?)").run(
-      p.index_name,
-      updated,
-      JSON.stringify(info),
-      JSON.stringify(saved),
-    );
-    return info;
-  });
 }
 
 export async function readIndex(name: string, expected?: string) {

@@ -99,7 +99,7 @@ async function fetchBatch(source, q, n) {
                 : crossref(q, n));
     return papers.slice(0, n).flatMap(entry);
 }
-function combine(batches) {
+export function combine(batches) {
     const groups = new Map();
     for (const batch of batches)
         for (const item of batch.entries) {
@@ -142,7 +142,7 @@ function combine(batches) {
     })
         .sort((a, b) => b.score - a.score || a.id.localeCompare(b.id));
 }
-function summary(s, rows) {
+export function summary(s, rows) {
     const { batches, ...info } = s;
     const total = batches.reduce((n, b) => n + b.entries.length, 0);
     return {
@@ -163,7 +163,7 @@ function exists(db) {
         .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='research_indexes'")
         .get();
 }
-function load(db, name) {
+export function load(db, name) {
     const row = exists(db) &&
         db.prepare("SELECT data FROM research_indexes WHERE name=?").get(name);
     return row ? JSON.parse(String(row.data)) : undefined;
@@ -176,6 +176,16 @@ export async function buildIndex(input) {
     const p = buildSchema.parse(input);
     const before = await transaction(false, (db) => load(db, p.index_name));
     check(before, p.revision);
+    const saved = await fetchSnapshot(p, before);
+    const info = summary(saved, combine(saved.batches));
+    return transaction(true, (db) => {
+        check(load(db, p.index_name), p.revision);
+        db.exec("CREATE TABLE IF NOT EXISTS research_indexes(name TEXT PRIMARY KEY,updated TEXT NOT NULL,info TEXT NOT NULL,data TEXT NOT NULL)");
+        db.prepare("INSERT OR REPLACE INTO research_indexes VALUES(?,?,?,?)").run(p.index_name, saved.updated, JSON.stringify(info), JSON.stringify(saved));
+        return info;
+    });
+}
+export async function fetchSnapshot(p, before) {
     const sources = p.sources
         ? [...new Set(p.sources)]
         : (before?.batches.map((b) => b.source) ?? providers);
@@ -202,7 +212,7 @@ export async function buildIndex(input) {
     });
     if (!batches.some((b) => b.status === "ok"))
         throw new LibraryError("All selected providers unavailable. No index changes.");
-    const saved = {
+    return {
         index_name: p.index_name,
         revision: randomUUID(),
         updated,
@@ -210,14 +220,6 @@ export async function buildIndex(input) {
         per_source: n,
         batches,
     };
-    const rows = combine(batches);
-    const info = summary(saved, rows);
-    return transaction(true, (db) => {
-        check(load(db, p.index_name), p.revision);
-        db.exec("CREATE TABLE IF NOT EXISTS research_indexes(name TEXT PRIMARY KEY,updated TEXT NOT NULL,info TEXT NOT NULL,data TEXT NOT NULL)");
-        db.prepare("INSERT OR REPLACE INTO research_indexes VALUES(?,?,?,?)").run(p.index_name, updated, JSON.stringify(info), JSON.stringify(saved));
-        return info;
-    });
 }
 export async function readIndex(name, expected) {
     const s = await transaction(false, (db) => load(db, name));

@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**34 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**40 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -63,6 +63,25 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 | `10.1111/2041-210x.12674` | `dataset_doi` = `10.5061/dryad.d0gm2` | Which direction does the registered relation point? |
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
+
+### Living literature reviews
+
+Ask “Build a Monsoon index for satellite rainfall, then create a living review called Rain watch. Check every 30 days when I ask which reviews are due. Keep previous versions.” The reminder is local. There is no background scheduler or automatic notification.
+
+| MCP tool | Workflow |
+| --- | --- |
+| `create_living_review` | Copy a named index into version 1 offline. Supply review_name, index_name and optionally index_revision. The optional query, year_from, year_to, exclude and themes are local screening rules. interval_days accepts 1–365 and defaults to 30. |
+| `list_living_reviews` | Read current revision IDs and next due dates. Set due_only=true to show overdue reviews. |
+| `refresh_living_review` | Supply review_name and the current **review** revision. Sends the original index query to its providers. Saves another version without changing the source index. |
+| `get_living_review_history` | Read version counts, coverage warnings and changes, newest first. |
+| `read_living_review` | Retrieve the latest evidence and changed IDs, or choose a version number. Use next_offset as offset to read another page. |
+| `remove_living_review` | Delete all versions of one review with the latest revision and confirm=true. Copies in board exports remain. |
+
+Use the `review_updates` prompt to compare the latest two saved versions offline. Check partial coverage before interpreting differences. A missing paper may have moved out of the provider's top results. Local snapshots in personal.sqlite contain queries and metadata, survive source index removal and grow with each refresh. Start a different review to change the protocol. [Methods and limits](RESEARCH.md#living-review-methods).
+
+**Visual prototype.** Download [review-studio.html](review-studio.html) and open it locally. Start with sample counts or paste a single JSON results page from get_living_review_history. Select a version, add checks, annotate with ink or text and save a JSON board before closing. Opening another board replaces the current view. The prototype has no direct access to private MCP data.
+
+**For contributors.** The [architecture and roadmap](ARCHITECTURE.md), [visual feasibility study](VISUAL-RESEARCH.md) and [team workflow](AGENTS.md) document the project. The four [Codex roles](.codex/agents) are for a trusted source checkout with project agents enabled. They are separate from the MCP tools installed by npx.
 
 ### Multi-source research index
 

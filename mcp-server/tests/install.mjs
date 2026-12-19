@@ -18,6 +18,12 @@ try {
   const { tools } = await client.listTools();
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
+    "create_living_review",
+    "list_living_reviews",
+    "read_living_review",
+    "get_living_review_history",
+    "refresh_living_review",
+    "remove_living_review",
     "build_research_index",
     "search_research_index",
     "list_research_indexes",
@@ -52,6 +58,16 @@ try {
     arguments: {},
   });
   assert.deepEqual(indexes.structuredContent.results, []);
+  const living = await client.callTool({
+    name: "list_living_reviews",
+    arguments: { due_only: true },
+  });
+  assert.deepEqual(living.structuredContent.results, []);
+  const updatePrompt = await client.getPrompt({
+    name: "review_updates",
+    arguments: { review_name: "Sample" },
+  });
+  assert(updatePrompt.messages[0].content.text.includes("read_living_review"));
   const saved = await client.callTool({
     name: "save_personal_paper",
     arguments: { title: "Demo", doi: "10.1234/test", note: "private" },
