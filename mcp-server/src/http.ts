@@ -1,3 +1,8 @@
+import { AsyncLocalStorage } from "node:async_hooks";
+const direct = new AsyncLocalStorage<boolean>();
+export function withoutCache<T>(job: () => Promise<T>) {
+  return direct.run(true, job);
+}
 const cache = new Map<string, { until: number; value: string }>();
 const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 let queue = Promise.resolve();
@@ -39,7 +44,8 @@ export async function request(
   wait = sleep,
 ) {
   const cached = cache.get(url);
-  if (cached && cached.until > Date.now()) return cached.value;
+  if (!direct.getStore() && cached && cached.until > Date.now())
+    return cached.value;
   const host = new URL(url).hostname;
   for (let n = 0; n <= 3; n++) {
     await throttle(host);

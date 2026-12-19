@@ -1,3 +1,8 @@
+import { AsyncLocalStorage } from "node:async_hooks";
+const direct = new AsyncLocalStorage();
+export function withoutCache(job) {
+    return direct.run(true, job);
+}
 const cache = new Map();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let queue = Promise.resolve();
@@ -33,7 +38,7 @@ async function arxiv(url, options) {
 const body = new WeakMap();
 export async function request(url, headers = {}, wait = sleep) {
     const cached = cache.get(url);
-    if (cached && cached.until > Date.now())
+    if (!direct.getStore() && cached && cached.until > Date.now())
         return cached.value;
     const host = new URL(url).hostname;
     for (let n = 0; n <= 3; n++) {

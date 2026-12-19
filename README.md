@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**30 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**34 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -64,6 +64,29 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
 
+### Multi-source research index
+
+Try “Build an index called Monsoon on satellite rainfall with 15 records per source. Report coverage and missing providers. Review the saved index and map gaps using the same revision.”
+
+**Build online.** Call `build_research_index` once per topic. This sends your query to the selected providers and stores the query and results locally. Keep sensitive search terms out of the request. Omit sources to use all four.
+
+```json
+{"index_name":"Monsoon","query":"satellite rainfall","per_source":15,"sources":["openalex","arxiv","europe_pmc","crossref"]}
+```
+
+**Work offline.** These operations use the SQLite database shared with your personal library. Indexes are separate from personal papers and the bundled collection. The database is unencrypted and shared by clients using the same RESEARCH_HUB_HOME. Your AI provider may see tool results.
+
+| Tool | How to use it |
+| --- | --- |
+| `list_research_indexes` | Find names, queries, revision IDs, provider status and counts. |
+| `search_research_index` | Pass index_name and optionally query (exact DOI or all words), source, year_from, year_to or has_abstract. Follow next_offset with offset. Use revision for consistent pages. |
+| `generate_literature_review` and `discover_research_gaps` | Supply the same index_name and revision to both. Omit query to screen the entire index. Do not combine this mode with domain or collection. |
+| `remove_research_index` | After confirmation, supply index_name, revision and confirm=true. This removes only that index. |
+
+**Refresh explicitly.** Call `build_research_index` with the original index_name, query and current revision. Omitted settings are reused. Use a new name for different settings or to keep an earlier snapshot. A successful source replaces its previous batch, including when empty. Failed sources show retained with their old date, or unavailable if never fetched. If every source fails, nothing changes.
+
+Each source contributes one page of up to 50 records (default 10). Provider filters, outages and duplicates reduce the total. Inspect partial, sources and abstract_source before drawing conclusions. See [coverage and ranking](RESEARCH.md#multi-source-index).
+
 ### Full-text research and citation verification
 
 Try the MCP prompt `check_cited_claim` with DOI `10.1371/journal.pone.0000308` and claim “Sharing data causes a paper to receive more citations.” Ask the assistant to distinguish association from causation and show where each passage came from.
@@ -104,7 +127,7 @@ Try the MCP prompt `review_and_find_gaps` with query `learning` and language `Ma
 {"query":"learning","themes":["artificial intelligence","machine learning"],"contexts":["education","students"]}
 ```
 
-Both tools are read-only and offline. Use `collection` to restrict either tool to one exact personal library collection, including imported Zotero citations. The query is optional for collections. Only exact DOI matches can add a bundled abstract to personal metadata. Private notes and research memories are excluded. Your AI client can see the results.
+Both tools are read-only and offline. Use `index_name` for a saved multi-source index or `collection` for one exact personal library collection, including imported Zotero citations. The query is optional in either mode. Only exact DOI matches can add a bundled abstract to personal metadata. Private notes and research memories are excluded. Your AI client can see the results.
 
 - For the bundled snapshot, provide a query and optionally a domain. All retained query terms must occur in the title or abstract excerpt. Check the returned query_terms. Use short keywords and separate searches for synonyms.
 - Optional filters include year_from, year_to and exclude (up to ten phrases). Themes and contexts accept up to six phrases each. Without themes the tools look for recurring title terms.

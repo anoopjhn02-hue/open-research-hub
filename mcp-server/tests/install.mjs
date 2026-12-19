@@ -18,6 +18,10 @@ try {
   const { tools } = await client.listTools();
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
+    "build_research_index",
+    "search_research_index",
+    "list_research_indexes",
+    "remove_research_index",
     "generate_literature_review",
     "analyze_full_text",
     "verify_citation",
@@ -43,6 +47,11 @@ try {
     assert(tools.some((t) => t.name === name));
   const resources = (await client.listResources()).resources;
   assert.equal(resources.length, 6);
+  const indexes = await client.callTool({
+    name: "list_research_indexes",
+    arguments: {},
+  });
+  assert.deepEqual(indexes.structuredContent.results, []);
   const saved = await client.callTool({
     name: "save_personal_paper",
     arguments: { title: "Demo", doi: "10.1234/test", note: "private" },

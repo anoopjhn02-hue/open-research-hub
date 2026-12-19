@@ -124,3 +124,18 @@ The outline lists at most 100 section names. The tool samples one passage per se
 - located and not_located refer only to text presence. unavailable means the body could not be confirmed. No status certifies claim support, retraction status or peer review.
 
 For a live smoke test run `node mcp-server/tests/connect.mjs --p4` after building. It checks [Piwowar et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC1817752/), a quotation from Results, a cited DOI, a deliberately incorrect year and a DataCite record. The default tests use simulated responses.
+
+## Multi-source index
+
+Each named index is an on-demand sample. Four parallel requests use the existing open-access clients. The name stays local. The query goes to the chosen providers. Search semantics, coverage, licensing and ranking differ across services.
+
+- [OpenAlex](https://help.openalex.org/api/) uses keyword search with open-access and retraction filters.
+- [arXiv](https://info.arxiv.org/help/api/user-manual.html) uses a quoted all-fields query ordered by relevance. Preprints may change or later appear in journals.
+- [Europe PMC](https://europepmc.org/RestfulWebService) uses a phrase search with an open-access filter and excludes retracted publication types.
+- [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/) uses a CC BY 4.0 license filter. The client also checks for an active Creative Commons version-of-record license. License coverage and access can change.
+
+**Identity and ranking.** Use normalized DOI first. Collapse arXiv identifiers and corresponding 10.48550/arXiv DOIs across version suffixes when a different publication DOI is absent. Otherwise retain source IDs. Titles alone never merge records. Preprints and publications may remain separate. Identical DOIs, including potentially incorrect provider assignments, are grouped. Each provider contributes once per ID to [reciprocal rank fusion](https://www.elastic.co/guide/en/elasticsearch/reference/current/rrf.html), using 1 / (60 + rank) with ranks starting at one among eligible provider results. Ties use the record ID. A higher score measures retrieval agreement, not research quality. The first fresh result by provider rank supplies the displayed title. Inspect alternate titles, dates, links and retained evidence in sources.
+
+**Storage and reproduction.** The server stores bounded batches in SQLite, scans one named index at a time and keeps up to 20 author names per record. Abstract excerpts are limited to 1,200 characters with a conservative CC BY or CC0 license check. There are no PDF downloads. Offline search applies all normalized query tokens across titles, retained author names, IDs and available excerpts. An exact DOI query bypasses token matching. The review tools use their own screening rules. Record index name, revision, query, source counts and dates. Refresh bypasses the server's HTTP cache, checks the revision again at commit and preserves failed batches with an explicit status. Old revisions cannot be retrieved after replacement.
+
+Run `node mcp-server/tests/connect.mjs --index` after building to exercise live providers, re-open a temporary index from a second MCP process, review the same revision and remove it. Offline tests simulate outages, duplicate IDs, failed refreshes and stale edits.

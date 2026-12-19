@@ -19,6 +19,11 @@ try {
   const tools = await client.listTools(),
     { resources } = await client.listResources();
   assert.equal(resources.length, 6);
+  const indexes = await client.callTool({
+    name: "list_research_indexes",
+    arguments: {},
+  });
+  assert.deepEqual(indexes.structuredContent.results, []);
   const saved = await client.callTool({
     name: "save_personal_paper",
     arguments: { title: "Demo", doi: "10.1234/test", note: "private" },
@@ -105,6 +110,10 @@ try {
     ).structuredContent.removed,
   );
   for (const name of [
+    "build_research_index",
+    "search_research_index",
+    "list_research_indexes",
+    "remove_research_index",
     "generate_literature_review",
     "analyze_full_text",
     "verify_citation",
@@ -225,6 +234,52 @@ try {
     assert.equal(result.paper.id, p.id);
     assert(result.assets.some((a) => a.repository));
     console.log(result.assets[0].repository);
+  }
+  if (process.argv.includes("--index")) {
+    const index_name = "live-test";
+    const result = await call("build_research_index", {
+      index_name,
+      query: "machine learning",
+      per_source: 8,
+    });
+    console.log(
+      "Index",
+      result.sources.map((s) => [s.source, s.status, s.count]),
+      result.unique,
+      result.with_abstract,
+    );
+    assert(result.unique > 0);
+    const ref = { index_name, revision: result.revision };
+    const page = await call("search_research_index", { ...ref, limit: 2 });
+    assert.equal(page.total, result.unique);
+    const reader = new Client({ name: "offline-index", version: "1" });
+    try {
+      await reader.connect(
+        new StdioClientTransport({
+          command: process.execPath,
+          args: [entry],
+          env: { RESEARCH_HUB_HOME: home },
+        }),
+      );
+      const reopened = await reader.callTool({
+        name: "search_research_index",
+        arguments: { ...ref, limit: 2 },
+      });
+      assert.deepEqual(reopened.structuredContent.results, page.results);
+      console.log("Second MCP process recovered the same ranked page");
+    } finally {
+      await reader.close();
+    }
+    const review = await call("generate_literature_review", ref);
+    assert.equal(review.screening.examined, result.unique);
+    const gaps = await call("discover_research_gaps", {
+      ...ref,
+      themes: ["classification", "prediction"],
+    });
+    assert.equal(gaps.screening.included, result.unique);
+    assert(
+      (await call("remove_research_index", { ...ref, confirm: true })).removed,
+    );
   }
   if (process.argv.includes("--p4")) {
     const doi = "10.1371/journal.pone.0000308";

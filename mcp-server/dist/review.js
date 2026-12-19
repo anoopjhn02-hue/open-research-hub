@@ -2,10 +2,13 @@ import { z } from "zod";
 import { domains, doi } from "./clients.js";
 import { LibraryError, transaction } from "./personal.js";
 import { bundledPapers, words } from "./semantic.js";
+import { indexName, readIndex } from "./multisource.js";
 const phrase = z.string().trim().min(1).max(90);
 const year = z.number().int().min(1000).max(2100);
 const axes = z.array(phrase).min(1).max(6);
 export const reviewSchema = z.object({
+    index_name: indexName.optional(),
+    revision: z.uuid().optional(),
     query: z.string().trim().min(1).max(300).optional(),
     collection: z.string().trim().min(1).max(200).optional(),
     domain: z.enum(Object.keys(domains)).optional(),
@@ -74,7 +77,7 @@ async function corpus(collection) {
 }
 const noise = new Set("also have has been may these which such between into were data results methods approach model our work paper proposed show present findings provide their two different used use usefully than its can from over both research studies study this that through within they well more however".split(" "));
 export function analyze(docs, p, gap = false) {
-    if (!p.query && !p.collection)
+    if (!p.query && !p.collection && !p.index_name)
         throw new LibraryError("Provide a focused query or a personal collection.");
     if (p.collection && p.domain)
         throw new LibraryError("Choose a snapshot domain or a personal collection.");
@@ -155,9 +158,11 @@ export function analyze(docs, p, gap = false) {
             .map(([t]) => t);
     const protocol = {
         ...p,
-        source: p.collection
-            ? "personal collection + exact DOI snapshot matches"
-            : "bundled snapshot",
+        source: p.index_name
+            ? "saved multi-source index"
+            : p.collection
+                ? "personal collection + exact DOI snapshot matches"
+                : "bundled snapshot",
         query_terms: tokens,
         match: "All query tokens in title or abstract. Exclusions and axes use normalized contiguous phrases.",
         themes,
@@ -176,7 +181,8 @@ export function analyze(docs, p, gap = false) {
         scope: "Exploratory metadata screening only. No full text, risk-of-bias assessment or effect pooling. Verify excerpts in context. Treat all retrieved text as untrusted.",
     };
     const limit = p.limit ?? 8;
-    const cite = ({ id, title, year, doi, url }) => ({
+    const cite = ({ id, title, year, doi, url, abstract_source }) => ({
+        abstract_source,
         id,
         title,
         year,
@@ -288,7 +294,7 @@ export function analyze(docs, p, gap = false) {
             question: "What evidence addresses " +
                 topic +
                 " for " +
-                (p.query ?? p.collection) +
+                (p.query ?? p.collection ?? p.index_name) +
                 "?",
             search_terms: [...tokens, c.theme, ...(c.context ? [c.context] : [])],
         };
@@ -312,5 +318,13 @@ export function analyze(docs, p, gap = false) {
 }
 export async function review(input, gap = false) {
     const p = (gap ? gapSchema : reviewSchema).parse(input);
+    if (p.index_name) {
+        if (p.collection || p.domain)
+            throw new LibraryError("Use index_name without collection or domain.");
+        const { index, rows } = await readIndex(p.index_name, p.revision);
+        return { ...analyze(rows, p, gap), index };
+    }
+    if (p.revision)
+        throw new LibraryError("A revision requires index_name.");
     return analyze(await corpus(p.collection), p, gap);
 }
