@@ -118,7 +118,7 @@ import {
 import { planThesis, thesisInput } from "./thesis.js";
 import { planWorkflow, workflowInput } from "./workflow.js";
 import { evaluateWorkflows, evaluationInput } from "./workflow-eval.js";
-const server = new McpServer({ name: "open-research-hub", version: "0.19.0" });
+const server = new McpServer({ name: "open-research-hub", version: "0.20.0" });
 const limit = z.number().int().min(1).max(25).optional(),
   domain = z.enum(Object.keys(domains) as [Domain, ...Domain[]]),
   id = z.string().trim().min(1).max(300);
@@ -829,7 +829,7 @@ server.registerTool(
   "verify_citation",
   {
     description:
-      "Compare a cited DOI with Crossref or DataCite metadata. Optionally check if citing_doi lists this DOI and locate a quote in the cited open PMC article. Supply first_author_family as surname only. Report each status separately. Matching metadata does not establish claim support.",
+      "Compare a cited DOI with Crossref or DataCite metadata. Optionally check citing_doi or a quote in the cited open PMC article. Use first_author_family for surname only, first_author_full for given names followed by family name. Review spelling differences and initials manually. Matching metadata does not establish identity or claim support.",
     annotations: { readOnlyHint: true, openWorldHint: true },
     inputSchema: citationSchema.shape,
   },
@@ -1100,7 +1100,24 @@ server.registerPrompt(
     ],
   }),
 );
-if (process.argv[2] === "--student-export") {
+if (process.argv[2] === "--doctor") {
+  try {
+    if (process.argv.length !== 3) throw new Error();
+    const { runDoctor } = await import("./doctor.js");
+    console.log(JSON.stringify(await runDoctor()));
+  } catch (err) {
+    const stage =
+      err instanceof Error &&
+      /^Offline diagnostic failed during [a-z _]+\.$/.test(err.message)
+        ? err.message
+        : "Offline check failed. Run --doctor without arguments.";
+    console.error(
+      stage,
+      "Check Node, the installed package and temporary directory access. See P58-GUIDE.md.",
+    );
+    process.exitCode = 1;
+  }
+} else if (process.argv[2] === "--student-export") {
   try {
     if (process.argv.length !== 5)
       throw new LibraryError(

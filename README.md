@@ -4,7 +4,7 @@ Find an open-access paper, follow its code and dataset links, and check which so
 
 **66 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
 
-Version 0.19.0 adds [guided research workflows](P57-GUIDE.md). Try the `research_coach` prompt or call `plan_research_workflow` with `{"goal":"project"}` to go from a topic to a presentation one decision at a time.
+Version 0.20.0 adds an [offline installation check and compatibility guide](P58-GUIDE.md) and optional full first-author comparison. See the [public paper checks](P58-RESULTS.md) and [guided workflows](P57-GUIDE.md). Try the `research_coach` prompt or call `plan_research_workflow` with `{"goal":"project"}`.
 
 Explore [thesis planning](P56-GUIDE.md), the [presentation and assignment workspace](P55-GUIDE.md), [viva practice, flashcards and citation formatting](LEARNING-GUIDE.md), [claim mapping and student briefs](#claim-mapping-and-student-briefs), [hybrid search](#hybrid-research-search) and the [researcher upgrades](#researcher-upgrades).
 
@@ -15,6 +15,12 @@ Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recom
 The examples pin the tested [0.19.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/6c4a2762db04b34898f3bc49b3dce20bad2c36f1). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
+
+From a built checkout, run this diagnostic in a terminal. Leave `--doctor` out of your client configuration.
+
+```sh
+node mcp-server/dist/index.js --doctor
+```
 
 ### Codex
 

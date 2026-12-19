@@ -19,8 +19,10 @@ flowchart LR
   DB --> Matrix[Versioned evidence matrix]
   Matrix --> Files[CSV, Markdown, Mermaid and Excalidraw]
   MCP -. explicit JSON handoff .-> Studio[Offline review studio]
-  Board -. local only .-> Notes[(Sketches and decisions)]
+  Files -. user opens diagram .-> Diagram[External diagram editor]
 ```
+
+The AI client launches the Hub over stdio. Bundled queries stay local to the server. Provider requests and Zotero reads are explicit. Review Studio accepts a file selected by the user and has no direct SQLite connection. Diagram export is one way. Check how the AI client handles returned text before using private sources.
 
 Keep the static website independent of the private database. A hosted page cannot safely inherit local database privileges. A versioned user-controlled export can bridge the two later. No private snapshots, API keys, notes or query history belong in Git or CI. Local databases are unencrypted. Tools return content to the AI client, whose data handling applies.
 

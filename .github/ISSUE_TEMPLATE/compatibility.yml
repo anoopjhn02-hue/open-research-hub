@@ -1,0 +1,46 @@
+name: Report an installation or client problem
+description: Share a minimal public reproduction using the bundled example.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Omit keys, tokens, machine paths, screenshots, private queries, PDFs, full logs and configuration files. Do not report sensitive issues here.
+  - type: input
+    id: client
+    attributes:
+      label: Client and version
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: OS, Node, npm and Hub versions
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: First failing stage
+      options:
+        - Installation
+        - Offline diagnostic
+        - Registration
+        - Server startup
+        - Tool discovery
+        - Tool call
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal sanitized steps
+      description: Use the public example in P58-GUIDE.md. Describe the steps in words.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed results
+      description: Include only a short redacted error or stage. Preview your report before submitting.
+    validations:
+      required: true

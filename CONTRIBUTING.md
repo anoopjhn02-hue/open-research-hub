@@ -1,5 +1,11 @@
 # Contributing to Open Research Hub
 
+## Test a client without sharing your research
+
+Follow the [public demo](P58-GUIDE.md). Check open issues first. If something fails, [report a compatibility issue](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=compatibility.yml). Identify the first failing stage and include the Hub, OS, client, Node and npm versions. Reproduce with the public example and summarize the error in your own words. Never paste full configuration, terminal logs, screenshots, machine paths, credentials, PDFs or unpublished projects. Review the public preview. Keep security concerns out of public issues.
+
+A small first pull request can clarify one client setup step or add a fictional failure case to the existing tests. State what you actually observed, including whether you tested a native tool call or only read a config. Keep registry tests mocked in CI. Use permanent public links for factual corrections.
+
 ## Suggest a dataset without writing code
 
 [Open a dataset suggestion](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=dataset.yml) or [report a correction](https://github.com/anoopjhn02-hue/open-research-hub/issues/new?template=correction.yml). Issues are public. Share only the canonical landing page and public metadata. Do not attach files, records about individuals, private links or keys.

@@ -8,11 +8,22 @@ export const citationSchema = z.object({
     doi: identifier,
     title: z.string().trim().min(1).max(2000).optional(),
     first_author_family: field.optional(),
+    first_author_full: field
+        .optional()
+        .describe("Given names followed by family name. Compared only when the registry supplies both parts."),
     year: z.number().int().min(1000).max(2100).optional(),
     venue: field.optional(),
     citing_doi: identifier.optional(),
     quote: quoteField.optional(),
 });
+function fullName(given, family) {
+    if (typeof given !== "string" ||
+        typeof family !== "string" ||
+        !given.trim() ||
+        !family.trim())
+        return undefined;
+    return given.trim() + " " + family.trim();
+}
 const clean = (s) => s
     .normalize("NFKC")
     .toLowerCase()
@@ -46,6 +57,7 @@ async function lookup(key, registry) {
             data = {
                 title: m.title?.[0]?.replace(/<\/?[^>]+>/g, ""),
                 first_author_family: m.author?.[0]?.family,
+                first_author_full: fullName(m.author?.[0]?.given, m.author?.[0]?.family),
                 years: [...new Set(years)],
                 venue: m["container-title"]?.[0],
                 type: m.type,
@@ -59,6 +71,7 @@ async function lookup(key, registry) {
             data = {
                 title: a.titles?.[0]?.title,
                 first_author_family: a.creators?.[0]?.familyName,
+                first_author_full: fullName(a.creators?.[0]?.givenName, a.creators?.[0]?.familyName),
                 years: Number.isInteger(a.publicationYear) ? [a.publicationYear] : [],
                 venue: a.container?.title,
                 type: a.types?.resourceTypeGeneral,
@@ -103,6 +116,7 @@ export function compareMetadata(p, sources) {
     for (const field of [
         "title",
         "first_author_family",
+        "first_author_full",
         "year",
         "venue",
     ]) {
@@ -160,6 +174,6 @@ export async function verifyCitation(input) {
         checks,
         reference,
         quotation,
-        scope: "Status covers registry metadata only. Compare full first-author family name and full venue. Online and print years may differ. Missing or mismatched records may reflect coverage or formatting. Reference lists can be partial. Quotes use case-sensitive whitespace-normalized body paragraphs. None of these checks establishes claim support, publication quality or retraction status.",
+        scope: "Status covers supplied registry fields only. Family names alone cannot identify authors. Compare full names in given then family order. Check initials, name order, transliteration and online versus print years manually. Reference lists can be partial. Quotes use case-sensitive whitespace-normalized body paragraphs. None of these checks establishes claim support, publication quality or retraction status.",
     };
 }

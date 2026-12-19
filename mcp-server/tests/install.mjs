@@ -25,6 +25,16 @@ try {
   await checkResearcherTools(client, home);
   // Use the installed server's CLI through npx without shell interpolation.
   const { sync: run } = createRequire(import.meta.url)("cross-spawn");
+  const diagnostic = run("npx", ["-y", spec, "--doctor"], {
+    env: { ...process.env, RESEARCH_HUB_HOME: home },
+    timeout: 120000,
+    encoding: "utf8",
+  });
+  assert.equal(diagnostic.status, 0, "Installed diagnostic failed");
+  const health = JSON.parse(diagnostic.stdout);
+  assert.equal(health.ok, true);
+  assert.equal(health.version, manifest.version);
+  assert.equal(health.tools, tools.length);
   const deck = join(home, "example.pptx");
   const exported = run(
     "npx",
