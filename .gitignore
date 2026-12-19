@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.env*
+*.pdf
+*.tgz
+.preview*
+.ruff_cache/
+Open Research Hub.html
+ACTION_PLAN.md
+!mcp-server/dist/
+!mcp-server/dist/*.js
+!mcp-server/dist/*.json

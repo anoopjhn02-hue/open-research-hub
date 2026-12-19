@@ -1,0 +1,48 @@
+name: Daily Sync
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  sync:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      revision: ${{ steps.push.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r scripts/requirements.txt
+      - run: python -m pytest scripts
+      - run: python scripts/fetch_papers.py
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+      - run: python scripts/public_index.py
+      - run: python scripts/build_llms_txt.py
+        env:
+          BASE_PAGES_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/docs
+      - run: python scripts/verify.py
+      - id: push
+        run: |
+          git add docs llms.txt llms-full.txt
+          if ! git diff --cached --quiet; then
+            git config user.name github-actions[bot]
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh open research indexes'
+            git push
+            echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          fi
+  publish:
+    needs: sync
+    if: vars.PUBLISH_PAGES == 'true' && needs.sync.outputs.revision != ''
+    uses: ./.github/workflows/deploy-pages.yml
+    with:
+      revision: ${{ needs.sync.outputs.revision }}

@@ -1,0 +1,8 @@
+# Economics Finance
+
+> Recent open-access research. Abstracts may be shortened.
+
+## Resources
+
+- [Papers](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/topics/economics-finance/latest.md)
+- [Structured data](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/topics/economics-finance/latest.json)

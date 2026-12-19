@@ -1,0 +1,24 @@
+{
+    "computer-science": {
+        "openalex": "primary_topic.field.id:fields/17,is_oa:true",
+        "arxiv": "cat:cs.AI OR cat:cs.LG OR cat:cs.SE OR cat:cs.CR"
+    },
+    "health-medicine": {
+        "openalex": "primary_topic.domain.id:domains/4,is_oa:true",
+        "europe_pmc": "OPEN_ACCESS:y AND PUB_TYPE:\"Journal Article\""
+    },
+    "economics-finance": {
+        "openalex": "primary_topic.field.id:fields/20,is_oa:true",
+        "arxiv": "cat:econ.* OR cat:q-fin.*"
+    },
+    "physics-math": {
+        "openalex": "primary_topic.field.id:fields/31|fields/26,is_oa:true",
+        "arxiv": "cat:physics.* OR cat:quant-ph OR cat:math.* OR cat:stat.ML"
+    },
+    "engineering-climate": {
+        "openalex": "primary_topic.field.id:fields/22|fields/21|fields/23,is_oa:true"
+    },
+    "social-sciences": {
+        "openalex": "primary_topic.field.id:fields/33,is_oa:true"
+    }
+}

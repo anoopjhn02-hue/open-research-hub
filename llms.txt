@@ -1,0 +1,13 @@
+# Open Research Hub
+
+> Open-access research across six subjects. Follow topic links for abstracts and identifiers.
+
+## Resources
+
+- [Cross-domain digest](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/llms-full.txt)
+- [Computer Science](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/topics/computer-science/llms.txt)
+- [Health Medicine](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/topics/health-medicine/llms.txt)
+- [Economics Finance](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/topics/economics-finance/llms.txt)
+- [Physics Math](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/topics/physics-math/llms.txt)
+- [Engineering Climate](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/topics/engineering-climate/llms.txt)
+- [Social Sciences](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/docs/topics/social-sciences/llms.txt)
