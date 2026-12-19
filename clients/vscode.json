@@ -5,7 +5,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "https://github.com/anoopjhn02-hue/open-research-hub/archive/977fb64f37440399c10cf4906e8dca3769c1876d.tar.gz"
+        "https://github.com/anoopjhn02-hue/open-research-hub/archive/8bcf833742d3392fc2c73a590ef612c4642d7eaf.tar.gz"
       ]
     }
   }
