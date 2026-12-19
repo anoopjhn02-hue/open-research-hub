@@ -17,7 +17,10 @@ export async function runDoctor() {
                 command: process.execPath,
                 args: [fileURLToPath(new URL("./index.js", import.meta.url))],
                 cwd: home,
-                env: { RESEARCH_HUB_HOME: home },
+                env: {
+                    RESEARCH_HUB_HOME: home,
+                    RESEARCH_HUB_TOOLSETS: process.env.RESEARCH_HUB_TOOLSETS || "all",
+                },
                 stderr: "ignore",
             });
             const options = { timeout: 20000 };

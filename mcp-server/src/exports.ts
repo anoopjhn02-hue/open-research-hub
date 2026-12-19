@@ -19,8 +19,14 @@ const tex = (s: string) =>
           ? "\\textasciicircum{}"
           : "\\" + c,
   );
-type Row = ReturnType<typeof combine>[number];
-function bib(r: Row, i: number) {
+type Row = {
+  title: string;
+  authors: string[];
+  year?: number | null;
+  doi?: string | null;
+  url: string;
+};
+export function bib(r: Row, i: number) {
   const fields = [
     ["title", tex(r.title)],
     ["author", r.authors.map(tex).filter(Boolean).join(" and ")],
@@ -39,7 +45,7 @@ function bib(r: Row, i: number) {
     "\n}\n"
   );
 }
-function risEntry(r: Row) {
+export function risEntry(r: Row) {
   return (
     [
       "TY  - GEN",
@@ -79,6 +85,8 @@ export async function exportReview(input: z.input<typeof exportReviewSchema>) {
     throw new LibraryError("Inconsistent review counts.");
   const coverage_warning = report.index.coverage_warning;
   const integrity_leads = report.index.integrity_leads ?? [];
+  const integrity_warning =
+    "Stored metadata only. Leads can concern excluded works. Check original notices before citing. Missing signals cannot establish that a paper is current.";
   const markdown = [
     "# PRISMA summary for review version " + version,
     "",
@@ -97,6 +105,10 @@ export async function exportReview(input: z.input<typeof exportReviewSchema>) {
     ),
     "- Included: " + included,
     "",
+    "## Integrity leads",
+    "",
+    integrity_warning,
+    "",
     ...integrity_leads.map(
       (l) =>
         "- High priority for human verification: " +
@@ -104,13 +116,17 @@ export async function exportReview(input: z.input<typeof exportReviewSchema>) {
         " (" +
         l.source +
         ") " +
-        encodeURI(l.record_id),
+        encodeURI(l.record_id) +
+        (l.target_id ? " → " + encodeURI(l.target_id) : "") +
+        (l.reported_by?.length ? " via " + l.reported_by.join(", ") : ""),
     ),
     "",
   ].join("\n");
   return {
     version,
     integrity_leads,
+    integrity_warning,
+    partial: report.index.partial,
     identified,
     duplicates_removed,
     screened,

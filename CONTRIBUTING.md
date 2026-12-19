@@ -42,3 +42,9 @@ node tests/connect.mjs
 Reviewers check the provider page, identifiers, file availability without a gate, dataset-specific license, relevance, duplicates and privacy risks. If these are unclear, request clarification or leave the record out. CI validates structure, dates, duplicate detection and build parity. Human review is still needed. Suggestions enter the catalog only via a merged change. Pinned installations need an updated revision to see additions.
 
 For code changes, include a regression test and rebuild dist. Test a provider outage with a mock. Live checks are optional and contact external services. Never execute code linked from a paper as part of validation. For changes to the paper pipeline also run `python -m pytest scripts` and `python scripts/verify.py` from the root with the project requirements installed.
+
+## Share a reproducible example
+
+Try a [public sample task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html) and record the client, version, expected result and where you stopped. Use synthetic questions and public identifiers. Remove personal notes, paths and credentials before submitting a public issue.
+
+If sharing your own experience, disclose your affiliation and ask one specific question about the workflow. Follow each community's rules. Use a runnable demo for [Show HN](https://news.ycombinator.com/showhn.html), review the [Product Hunt launch guide](https://www.producthunt.com/launch) and respect [Reddit's spam policy](https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam). Avoid repeated cross-posts and requests for votes.

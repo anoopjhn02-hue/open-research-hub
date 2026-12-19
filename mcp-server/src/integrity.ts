@@ -6,6 +6,7 @@ export type Lead = {
   priority: "high";
   record_id: string;
   target_id?: string;
+  reported_by?: string[];
 };
 const doiId = (v: unknown) =>
   typeof v === "string" && v.length <= 300 && validDOI(v)
@@ -20,6 +21,7 @@ const pmcId = (r: any) =>
 const list = (v: unknown): any[] => (Array.isArray(v) ? v.slice(0, 100) : []);
 export function integrity(source: string, records: any[]) {
   const out: Lead[] = [];
+  const retractions = new Map<string, Lead>();
   for (const w of records) {
     if (!w || typeof w !== "object") continue;
     const id =
@@ -47,10 +49,7 @@ export function integrity(source: string, records: any[]) {
     };
     if (source === "openalex" && w.is_retracted === true) add("retraction", id);
     if (source === "crossref") {
-      for (const x of list(w["update-to"]))
-        if (x?.type === "retraction") add("retraction", doiId(x.DOI), id);
-      for (const x of list(w["updated-by"]))
-        if (x?.type === "retraction") add("retraction", id, doiId(x.DOI));
+      collectRetractions(w, retractions);
       for (const x of list(w.relation?.["is-preprint-of"]))
         if (doiId(x?.id)) add("published_version", id, doiId(x.id));
       for (const x of list(w.relation?.["has-preprint"]))
@@ -75,5 +74,46 @@ export function integrity(source: string, records: any[]) {
         add("retraction", id);
     }
   }
-  return out;
+  return [...out, ...retractions.values()];
+}
+
+// The work is always record_id. A retraction notice is its target, never
+// evidence that the notice itself has been withdrawn.
+function collectRetractions(w: any, pairs: Map<string, Lead>) {
+  const id = doiId(w?.DOI ?? w?.doi);
+  let partial = !id;
+  for (const key of ["updated-by", "update-to"]) {
+    const links = w?.[key];
+    if (links == null) continue;
+    if (!Array.isArray(links) || links.length > 100) partial = true;
+    for (const link of list(links)) {
+      if (typeof link?.type !== "string") partial = true;
+      if (link?.type !== "retraction") continue;
+      const related = doiId(link.DOI);
+      const [record_id, target_id] =
+        key === "updated-by" ? [id, related] : [related, id];
+      if (!related || record_id === target_id) partial = true;
+      if (!record_id || record_id === target_id) continue;
+      const pair = JSON.stringify([record_id, target_id]);
+      const lead: Lead = pairs.get(pair) ?? {
+        kind: "retraction",
+        source: "crossref",
+        priority: "high",
+        record_id,
+        ...(target_id ? { target_id } : {}),
+      };
+      if (["publisher", "retraction-watch"].includes(link.source)) {
+        lead.reported_by = [
+          ...new Set([...(lead.reported_by ?? []), link.source]),
+        ].sort();
+      }
+      pairs.set(pair, lead);
+    }
+  }
+  return partial;
+}
+export function crossrefRetractions(w: any) {
+  const pairs = new Map<string, Lead>();
+  const partial = collectRetractions(w, pairs);
+  return { leads: [...pairs.values()], partial };
 }

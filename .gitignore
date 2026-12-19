@@ -8,6 +8,7 @@ personal.sqlite*
 *.pdf
 *.tgz
 .preview*
+P60-VIDEO.md
 .ruff_cache/
 Open Research Hub.html
 ACTION_PLAN.md

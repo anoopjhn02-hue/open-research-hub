@@ -1,6 +1,9 @@
 import { z } from "zod";
 import { doi } from "./clients.js";
 import { json } from "./http.js";
+import { LibraryError } from "./personal.js";
+import { crossrefRetractions } from "./integrity.js";
+import { crossCheck } from "./opencitations.js";
 import { quoteField, validDOI, analyzeText } from "./fulltext.js";
 
 const identifier = z.string().trim().max(300).refine(validDOI);
@@ -17,6 +20,12 @@ export const citationSchema = z.object({
   year: z.number().int().min(1000).max(2100).optional(),
   venue: field.optional(),
   citing_doi: identifier.optional(),
+  opencitations: z
+    .boolean()
+    .optional()
+    .describe(
+      "Also send the citing DOI to OpenCitations to check this outgoing reference. Requires citing_doi.",
+    ),
   quote: quoteField.optional(),
 });
 type Metadata = {
@@ -55,6 +64,7 @@ type Lookup = {
   registry: string;
   url: string;
   data?: Metadata;
+  retractions?: ReturnType<typeof crossrefRetractions>;
   status: "found" | "not_found" | "unavailable";
 };
 async function lookup(
@@ -68,8 +78,10 @@ async function lookup(
         key.split("/").map(encodeURIComponent).join("/");
   try {
     let data: Metadata;
+    let retractions: Lookup["retractions"];
     if (registry === "Crossref") {
       const m = await crossRecord(key);
+      retractions = crossrefRetractions(m);
       const years = [
         "published",
         "published-print",
@@ -105,7 +117,7 @@ async function lookup(
         type: a.types?.resourceTypeGeneral,
       };
     }
-    return { registry, url, data, status: "found" };
+    return { registry, url, data, status: "found", retractions };
   } catch (e) {
     return {
       registry,
@@ -183,11 +195,17 @@ export function compareMetadata(
 export async function verifyCitation(input: z.input<typeof citationSchema>) {
   const p = citationSchema.parse(input),
     key = doi(p.doi);
-  const sources = [await lookup(key, "Crossref")];
+  if (p.opencitations && !p.citing_doi)
+    throw new LibraryError("OpenCitations requires citing_doi.");
+  const { retractions, ...registry } = await lookup(key, "Crossref");
+  const sources = [registry];
   if (!sources[0].data) sources.push(await lookup(key, "DataCite"));
   const { checks, status } = compareMetadata(p, sources);
-  const [reference, quotation] = await Promise.all([
+  const [reference, opencitations, quotation] = await Promise.all([
     p.citing_doi ? relation(doi(p.citing_doi), key) : undefined,
+    p.opencitations && p.citing_doi
+      ? crossCheck(doi(p.citing_doi), key)
+      : undefined,
     p.quote
       ? analyzeText({ identifier: key, quote: p.quote })
           .then((t) => ({
@@ -205,6 +223,26 @@ export async function verifyCitation(input: z.input<typeof citationSchema>) {
     sources,
     checks,
     reference,
+    opencitations,
+    integrity_leads: retractions?.leads ?? [],
+    retraction_check: {
+      status: retractions?.leads.length
+        ? "lead"
+        : !retractions || retractions.partial
+          ? "unknown"
+          : "not_observed",
+      partial: retractions?.partial ?? true,
+      source: registry.url,
+      roles: [
+        ...new Set(
+          retractions?.leads.map((l) =>
+            l.record_id === "doi:" + key ? "original" : "notice",
+          ),
+        ),
+      ],
+      scope:
+        "Crossref metadata including publisher and Retraction Watch updates. Verify each original (record_id) against its notice (target_id) manually. A missing signal is inconclusive.",
+    },
     quotation,
     scope:
       "Status covers supplied registry fields only. Family names alone cannot identify authors. Compare full names in given then family order. Check initials, name order, transliteration and online versus print years manually. Reference lists can be partial. Quotes use case-sensitive whitespace-normalized body paragraphs. None of these checks establishes claim support, publication quality or retraction status.",

@@ -10,6 +10,11 @@ export const studyDesign = z.enum([
   "systematic_review",
   "machine_learning",
   "qualitative",
+  "law",
+  "economics",
+  "humanities",
+  "engineering",
+  "education",
 ]);
 export const checklistSchema = z.object({ study_design: studyDesign });
 const sourceInstructions =
@@ -52,6 +57,91 @@ const shared: Criterion[] = [
 ];
 // Independently written prompts. A lexical hit is only a navigation aid.
 const specific: Record<Design, Criterion[]> = {
+  law: [
+    [
+      "jurisdiction",
+      "Which jurisdiction and date determine the applicable version of the law?",
+      /\b(jurisdictions?|applicable law|effective date|in force|amendments?)\b/i,
+    ],
+    [
+      "authority",
+      "Which primary authorities are binding and which are persuasive?",
+      /\b(binding|persuasive|precedents?|statutes?|case law|regulations?)\b/i,
+    ],
+    [
+      "contrary_authority",
+      "How does the argument address conflicting decisions, later treatment or exceptions?",
+      /\b(overrul\w+|dissent\w*|contrary authority|distinguish\w*|exceptions?|repeal\w*)\b/i,
+    ],
+  ],
+  economics: [
+    [
+      "identification",
+      "Which assumptions support the interpretation of the estimate, especially any causal claim?",
+      /\b(identification|endogeneity|counterfactuals?|parallel trends|instrumental variables?)\b/i,
+    ],
+    [
+      "inference",
+      "How does inference account for dependence across units or time?",
+      /\b(standard errors?|cluster\w*|serial correlation|autocorrelation|bootstrap\w*)\b/i,
+    ],
+    [
+      "robustness",
+      "How sensitive are the estimates to alternative specifications, samples and time windows?",
+      /\b(robustness|specifications?|placebo tests?|sensitivity analys[ei]s)\b/i,
+    ],
+  ],
+  humanities: [
+    [
+      "provenance",
+      "Who produced and preserved the primary sources, and whose accounts are missing?",
+      /\b(provenance|archives?|authorship|primary sources?|manuscripts?)\b/i,
+    ],
+    [
+      "mediation",
+      "How could editorial choices, translation or gaps in the surviving material affect the reading?",
+      /\b(editions?|translat\w+|editorial|transcriptions?|variants?|lacunae)\b/i,
+    ],
+    [
+      "alternative_readings",
+      "How do competing readings fit the cited passages and historical context?",
+      /\b(alternative readings?|interpretations?|historical context|counterarguments?|close reading)\b/i,
+    ],
+  ],
+  engineering: [
+    [
+      "requirements",
+      "Which operating conditions, constraints and tolerances define success?",
+      /\b(requirements?|tolerances?|operating conditions?|design constraints?|load cases?)\b/i,
+    ],
+    [
+      "validation",
+      "How were simulations or prototype measurements checked against independent benchmarks?",
+      /\b(prototypes?|simulations?|benchmarks?|validation|calibrat\w+)\b/i,
+    ],
+    [
+      "failure_modes",
+      "Which failure modes and boundary conditions were tested, and what remains untested?",
+      /\b(failure modes?|boundary conditions?|stress tests?|fatigue|faults?|durability)\b/i,
+    ],
+  ],
+  education: [
+    [
+      "learning_outcomes",
+      "Do the assessments measure the intended learning outcomes beyond practice on the same tasks?",
+      /\b(learning outcomes?|achievement|assessments?|test scores?|retention|transfer of learning)\b/i,
+    ],
+    [
+      "classroom_context",
+      "How do prior attainment and grouping by school, class or teacher affect comparisons?",
+      /\b(prior attainment|classrooms?|teachers?|schools?|pre[- ]?tests?|clustering)\b/i,
+    ],
+    [
+      "implementation",
+      "How consistently was instruction delivered and which learners could participate?",
+      /\b(fidelity|instruction|attendance|accessibility|accommodations?|lesson plans?)\b/i,
+    ],
+  ],
   general: [
     [
       "measurement",
@@ -181,7 +271,7 @@ export function checklist(input: z.input<typeof checklistSchema>) {
       question,
     })),
     instructions:
-      "Choose the study design and one specific result. Record evidence, rationale and unresolved questions per criterion. Use general if the design is unclear. This exploratory checklist is not a validated risk-of-bias instrument.",
+      "Choose a study design or discipline and one specific finding. Record evidence, rationale and unresolved questions per criterion. Use general if the scope is unclear. This exploratory checklist is not a validated risk-of-bias instrument.",
   };
 }
 

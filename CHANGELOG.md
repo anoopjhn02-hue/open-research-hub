@@ -2,7 +2,13 @@
 
 These entries describe source versions. GitHub tags, npm versions and Registry listings are separate publication steps.
 
-## Unreleased · Client installation and community feedback
+## 0.22.0 · Discovery and evidence checks
+
+- Browse 26 OpenAlex fields and 252 subfields offline and explicitly search one scope online.
+- Check citation integrity leads, optionally compare OpenCitations references and retain review warnings in exports.
+- Add the core tool profile, guided prompt, five appraisal checklists and offline manuscript and Markdown exports. [Provider decisions](PROVIDERS.md) explain the boundaries.
+
+## Client installation and community feedback
 
 - [Open setup](https://anoopjhn02-hue.github.io/open-research-hub/install.html) to review the pinned launcher, request a Cursor or VS Code installation, or copy commands for Claude Code and Codex.
 - Check the local server separately with `--doctor`, then verify an actual client search. See [distribution decisions](P62-RESEARCH.md) for package and Registry limitations.
@@ -13,7 +19,7 @@ These entries describe source versions. GitHub tags, npm versions and Registry l
 ## 0.21.0 · Public beta
 
 - [Explore papers](https://anoopjhn02-hue.github.io/open-research-hub/), try the fictional exercise and find client setup from the same site. Keep private notes out of shared browser storage.
-- Follow the evidence path in two self-contained README illustrations. Both respect reduced motion. See the [launch film storyboard](P60-VIDEO.md).
+- Follow the evidence path in two self-contained README illustrations. Both respect reduced motion.
 
 - Start from a disputed claim in the README and follow it into a standalone [evidence exercise](docs/demo.html). Three fictional examples cover support, contradiction and missing evidence.
 - Inspect the launcher in the [local setup page](docs/install.html). VS Code can request client approval. Other clients can use the copyable settings.

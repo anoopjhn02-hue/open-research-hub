@@ -1,6 +1,6 @@
-# P6.2 | Distribution, installation and launch film
+# P6.2 | Distribution and installation
 
-Pre-implementation decision for [0f0d1bf](https://github.com/anoopjhn02-hue/open-research-hub/tree/0f0d1bf). The goal is to get from the project page to one verifiable paper result. The separate film should demonstrate why checking a source matters. This brief records proposed work and acceptance conditions. It contains no installation or user-study results.
+Pre-implementation decision for [0f0d1bf](https://github.com/anoopjhn02-hue/open-research-hub/tree/0f0d1bf). The goal is to get from the project page to one verifiable paper result. This brief records proposed work and acceptance conditions. It contains no installation or user-study results.
 
 ## Decisions
 
@@ -10,10 +10,9 @@ Pre-implementation decision for [0f0d1bf](https://github.com/anoopjhn02-hue/open
 | Codex and Claude | Go. Offer copyable CLI and config options generated from the same public archive | A CLI command changes client settings when run. Keep registration and test commands separate | 2–3 h |
 | Diagnostics and onboarding | Go. Show an explicit doctor command and a first real search from the README and setup page | Browser code cannot inspect local processes. Use the local diagnostic and explain what it proves | 2–3 h |
 | Package and Registry | Go for readiness checks. Defer publication and token configuration | Namespace, redistribution and publisher permissions need independent verification | 2–4 h excluding approvals |
-| Launch film | Go for an original 36-second motion design using the existing storyboard, real public demo captures and editorial typography | Small controls become unreadable on mobile. Crop to the relevant claim, supply legible captions and test playback | 4–8 h plus local rendering |
 | Verification | Go for decoded links, fresh install, live page, packaging and CI | A decoded link alone cannot prove native installation. Report evidence per client | 2–4 h |
 
-These are planning estimates for one maintainer. Existing local assets and offline rendering avoid a paid service. No extra MCP endpoint, browser extension, telemetry, credentials or database migration is required.
+These are planning estimates for one maintainer. No extra MCP endpoint, browser extension, telemetry, credentials or database migration is required.
 
 ## What the evidence changes
 
@@ -31,9 +30,6 @@ Compare [package.json](package.json), [server.json](server.json), the packed fil
 
 ## Acceptance and rollback
 
-The film can use a locally composed original score with a quiet beat at the negation and a short resolving interval over the title. Keep the meaning clear with sound muted.
-
 - Decode both links offline and compare every command argument to the client fixtures. Check keyboard use, mobile width, unavailable clipboard, no automatic launch and no external page dependencies. Test the public project subpath.
 - Run the diagnostic separately from registration. Keep diagnostic flags out of server commands. Check fresh installation, server discovery and a real local call. Record native client coverage honestly. Keep the previous archive pin if the runtime is unchanged.
-- Follow [One word changes the answer](P60-VIDEO.md) with original paper and lens motion, a readable C2 negation, fictional labels and a final site address. Composite the actual interface from a clean profile. Avoid account details, fabricated results and third-party footage. Check duration, start and end frames, contrast, audio where used and playback. Keep raw renders outside the public package and Pages artifact.
 - If a handler fails, remove its shortcut and retain the manual configuration. If a package check fails, continue the tested GitHub path and investigate before publishing. Never interpret a click as adoption.

@@ -30,6 +30,7 @@ jobs:
         working-directory: mcp-server
       - run: git diff --exit-code -- mcp-server/dist
       - run: node mcp-server/tests/connect.mjs
+      - run: node mcp-server/tests/discovery-smoke.mjs
       - run: node mcp-server/tests/coverage.mjs
       - run: node mcp-server/dist/index.js --doctor
   packaged:

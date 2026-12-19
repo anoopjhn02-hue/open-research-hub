@@ -6,12 +6,12 @@
     "url": "https://github.com/anoopjhn02-hue/open-research-hub",
     "source": "github"
   },
-  "version": "0.21.0",
+  "version": "0.22.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "open-research-hub-mcp",
-      "version": "0.21.0",
+      "version": "0.22.0",
       "transport": { "type": "stdio" }
     }
   ]

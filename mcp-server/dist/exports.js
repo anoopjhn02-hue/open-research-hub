@@ -14,7 +14,7 @@ const tex = (s) => plain(s).replace(/[\\{}#$%&_~^]/g, (c) => c === "\\"
         : c === "^"
             ? "\\textasciicircum{}"
             : "\\" + c);
-function bib(r, i) {
+export function bib(r, i) {
     const fields = [
         ["title", tex(r.title)],
         ["author", r.authors.map(tex).filter(Boolean).join(" and ")],
@@ -31,7 +31,7 @@ function bib(r, i) {
             .join(",\n") +
         "\n}\n");
 }
-function risEntry(r) {
+export function risEntry(r) {
     return ([
         "TY  - GEN",
         "TI  - " + plain(r.title),
@@ -61,6 +61,7 @@ export async function exportReview(input) {
         throw new LibraryError("Inconsistent review counts.");
     const coverage_warning = report.index.coverage_warning;
     const integrity_leads = report.index.integrity_leads ?? [];
+    const integrity_warning = "Stored metadata only. Leads can concern excluded works. Check original notices before citing. Missing signals cannot establish that a paper is current.";
     const markdown = [
         "# PRISMA summary for review version " + version,
         "",
@@ -77,17 +78,25 @@ export async function exportReview(input) {
         ...Object.entries(excluded_by_reason).map(([k, v]) => "  - " + k + ": " + v),
         "- Included: " + included,
         "",
+        "## Integrity leads",
+        "",
+        integrity_warning,
+        "",
         ...integrity_leads.map((l) => "- High priority for human verification: " +
             l.kind +
             " (" +
             l.source +
             ") " +
-            encodeURI(l.record_id)),
+            encodeURI(l.record_id) +
+            (l.target_id ? " → " + encodeURI(l.target_id) : "") +
+            (l.reported_by?.length ? " via " + l.reported_by.join(", ") : "")),
         "",
     ].join("\n");
     return {
         version,
         integrity_leads,
+        integrity_warning,
+        partial: report.index.partial,
         identified,
         duplicates_removed,
         screened,

@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "documents": [
     {
       "id": "c1",
@@ -182,7 +182,11 @@
       "query": "independent validation households",
       "relevant": ["c4"]
     },
-    { "id": "ret-3", "query": "sleep night shifts", "relevant": ["h1", "h2"] },
+    {
+      "id": "ret-3",
+      "query": "sleep night shifts",
+      "relevant": ["h1", "h2"]
+    },
     {
       "id": "ret-4",
       "query": "walking older adults",
@@ -215,14 +219,26 @@
       "relevant": ["g1", "g2"],
       "domain": "engineering-climate"
     },
-    { "id": "ret-10", "query": "precipitation streamflow", "relevant": ["g3"] },
+    {
+      "id": "ret-10",
+      "query": "precipitation streamflow",
+      "relevant": ["g3"]
+    },
     {
       "id": "ret-11",
       "query": "peer feedback writing",
       "relevant": ["s1", "s2"]
     },
-    { "id": "ret-12", "query": "leakage test set", "relevant": ["c3"] },
-    { "id": "ret-13", "query": "seismic tomography", "relevant": [] },
+    {
+      "id": "ret-12",
+      "query": "leakage test set",
+      "relevant": ["c3"]
+    },
+    {
+      "id": "ret-13",
+      "query": "seismic tomography",
+      "relevant": []
+    },
     {
       "id": "ret-14",
       "query": "dark matter",
@@ -243,19 +259,48 @@
       "included": ["e3", "g1", "g2"],
       "year_from": 2022
     },
-    { "id": "screen-3", "query": "distance learning", "included": ["s3"] },
-    { "id": "screen-4", "query": "night", "included": ["h1"], "year_to": 2021 },
-    { "id": "screen-5", "query": "learning", "included": ["c1", "s3"] },
-    { "id": "screen-6", "query": "insurance", "included": ["e3", "e4"] },
-    { "id": "screen-7", "query": "precipitation", "included": ["g3"] },
-    { "id": "screen-8", "query": "supernova", "included": [] },
+    {
+      "id": "screen-3",
+      "query": "distance learning",
+      "included": ["s3"]
+    },
+    {
+      "id": "screen-4",
+      "query": "night",
+      "included": ["h1"],
+      "year_to": 2021
+    },
+    {
+      "id": "screen-5",
+      "query": "learning",
+      "included": ["c1", "s3"]
+    },
+    {
+      "id": "screen-6",
+      "query": "insurance",
+      "included": ["e3", "e4"]
+    },
+    {
+      "id": "screen-7",
+      "query": "precipitation",
+      "included": ["g3"]
+    },
+    {
+      "id": "screen-8",
+      "query": "supernova",
+      "included": []
+    },
     {
       "id": "screen-9",
       "query": "validation",
       "included": ["c4"],
       "year_from": 2024
     },
-    { "id": "screen-10", "query": "peer feedback", "included": ["s1", "s2"] }
+    {
+      "id": "screen-10",
+      "query": "peer feedback",
+      "included": ["s1", "s2"]
+    }
   ],
   "quality": [
     {
@@ -394,6 +439,121 @@
       "study_design": "qualitative",
       "criterion": "interpretation",
       "text": "We described our objectives.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-19",
+      "study_design": "law",
+      "criterion": "jurisdiction",
+      "text": "# Methods\nThe report describes one example.\nThe statute applies in this jurisdiction.",
+      "paragraph": 2,
+      "negated": false
+    },
+    {
+      "id": "cue-20",
+      "study_design": "law",
+      "criterion": "authority",
+      "text": "# Methods\nThe report describes one example.\nNo binding precedent was cited.",
+      "paragraph": 2,
+      "negated": true
+    },
+    {
+      "id": "cue-21",
+      "study_design": "law",
+      "criterion": "contrary_authority",
+      "text": "# Methods\nThe report describes one example.\nThe opinion interprets a regulation.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-22",
+      "study_design": "economics",
+      "criterion": "identification",
+      "text": "# Methods\nThe report describes one example.\nThe authors assumed parallel trends.",
+      "paragraph": 2,
+      "negated": false
+    },
+    {
+      "id": "cue-23",
+      "study_design": "economics",
+      "criterion": "inference",
+      "text": "# Methods\nThe report describes one example.\nStandard errors were omitted.",
+      "paragraph": 2,
+      "negated": true
+    },
+    {
+      "id": "cue-24",
+      "study_design": "economics",
+      "criterion": "robustness",
+      "text": "# Methods\nThe report describes one example.\nWe estimated an effect by regression.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-25",
+      "study_design": "humanities",
+      "criterion": "provenance",
+      "text": "# Methods\nThe report describes one example.\nThe archive documents authorship.",
+      "paragraph": 2,
+      "negated": false
+    },
+    {
+      "id": "cue-26",
+      "study_design": "humanities",
+      "criterion": "mediation",
+      "text": "# Methods\nThe report describes one example.\nThe edition lacks a translation.",
+      "paragraph": 2,
+      "negated": true
+    },
+    {
+      "id": "cue-27",
+      "study_design": "humanities",
+      "criterion": "alternative_readings",
+      "text": "# Methods\nThe report describes one example.\nThe text survives in three copies.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-28",
+      "study_design": "engineering",
+      "criterion": "requirements",
+      "text": "# Methods\nThe report describes one example.\nOperating conditions covered seasonal variation.",
+      "paragraph": 2,
+      "negated": false
+    },
+    {
+      "id": "cue-29",
+      "study_design": "engineering",
+      "criterion": "validation",
+      "text": "# Methods\nThe report describes one example.\nNo prototype was available.",
+      "paragraph": 2,
+      "negated": true
+    },
+    {
+      "id": "cue-30",
+      "study_design": "engineering",
+      "criterion": "failure_modes",
+      "text": "# Methods\nThe report describes one example.\nWe calibrated the fixture.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-31",
+      "study_design": "education",
+      "criterion": "learning_outcomes",
+      "text": "# Methods\nThe report describes one example.\nThe assessment measured retention.",
+      "paragraph": 2,
+      "negated": false
+    },
+    {
+      "id": "cue-32",
+      "study_design": "education",
+      "criterion": "classroom_context",
+      "text": "# Methods\nThe report describes one example.\nWe did not group learners by classroom.",
+      "paragraph": 2,
+      "negated": true
+    },
+    {
+      "id": "cue-33",
+      "study_design": "education",
+      "criterion": "implementation",
+      "text": "# Methods\nThe report describes one example.\nLearners took two tests.",
       "paragraph": null
     }
   ]

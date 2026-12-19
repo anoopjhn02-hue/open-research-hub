@@ -1,0 +1,1166 @@
+[
+  {
+    "field_id": 11,
+    "name": "Agricultural and Biological Sciences",
+    "subfields": [
+      {
+        "subfield_id": 1100,
+        "name": "General Agricultural and Biological Sciences"
+      },
+      {
+        "subfield_id": 1102,
+        "name": "Agronomy and Crop Science"
+      },
+      {
+        "subfield_id": 1103,
+        "name": "Animal Science and Zoology"
+      },
+      {
+        "subfield_id": 1104,
+        "name": "Aquatic Science"
+      },
+      {
+        "subfield_id": 1105,
+        "name": "Ecology, Evolution, Behavior and Systematics"
+      },
+      {
+        "subfield_id": 1106,
+        "name": "Food Science"
+      },
+      {
+        "subfield_id": 1107,
+        "name": "Forestry"
+      },
+      {
+        "subfield_id": 1108,
+        "name": "Horticulture"
+      },
+      {
+        "subfield_id": 1109,
+        "name": "Insect Science"
+      },
+      {
+        "subfield_id": 1110,
+        "name": "Plant Science"
+      },
+      {
+        "subfield_id": 1111,
+        "name": "Soil Science"
+      }
+    ]
+  },
+  {
+    "field_id": 12,
+    "name": "Arts and Humanities",
+    "subfields": [
+      {
+        "subfield_id": 1200,
+        "name": "General Arts and Humanities"
+      },
+      {
+        "subfield_id": 1202,
+        "name": "History"
+      },
+      {
+        "subfield_id": 1203,
+        "name": "Language and Linguistics"
+      },
+      {
+        "subfield_id": 1204,
+        "name": "Archeology (arts and humanities)"
+      },
+      {
+        "subfield_id": 1205,
+        "name": "Classics"
+      },
+      {
+        "subfield_id": 1206,
+        "name": "Conservation"
+      },
+      {
+        "subfield_id": 1207,
+        "name": "History and Philosophy of Science"
+      },
+      {
+        "subfield_id": 1208,
+        "name": "Literature and Literary Theory"
+      },
+      {
+        "subfield_id": 1209,
+        "name": "Museology"
+      },
+      {
+        "subfield_id": 1210,
+        "name": "Music"
+      },
+      {
+        "subfield_id": 1211,
+        "name": "Philosophy"
+      },
+      {
+        "subfield_id": 1212,
+        "name": "Religious studies"
+      },
+      {
+        "subfield_id": 1213,
+        "name": "Visual Arts and Performing Arts"
+      }
+    ]
+  },
+  {
+    "field_id": 13,
+    "name": "Biochemistry, Genetics and Molecular Biology",
+    "subfields": [
+      {
+        "subfield_id": 1302,
+        "name": "Aging"
+      },
+      {
+        "subfield_id": 1303,
+        "name": "Biochemistry"
+      },
+      {
+        "subfield_id": 1304,
+        "name": "Biophysics"
+      },
+      {
+        "subfield_id": 1305,
+        "name": "Biotechnology"
+      },
+      {
+        "subfield_id": 1306,
+        "name": "Cancer Research"
+      },
+      {
+        "subfield_id": 1307,
+        "name": "Cell Biology"
+      },
+      {
+        "subfield_id": 1308,
+        "name": "Clinical Biochemistry"
+      },
+      {
+        "subfield_id": 1309,
+        "name": "Developmental Biology"
+      },
+      {
+        "subfield_id": 1310,
+        "name": "Endocrinology"
+      },
+      {
+        "subfield_id": 1311,
+        "name": "Genetics"
+      },
+      {
+        "subfield_id": 1312,
+        "name": "Molecular Biology"
+      },
+      {
+        "subfield_id": 1313,
+        "name": "Molecular Medicine"
+      },
+      {
+        "subfield_id": 1314,
+        "name": "Physiology"
+      },
+      {
+        "subfield_id": 1315,
+        "name": "Structural Biology"
+      }
+    ]
+  },
+  {
+    "field_id": 14,
+    "name": "Business, Management and Accounting",
+    "subfields": [
+      {
+        "subfield_id": 1402,
+        "name": "Accounting"
+      },
+      {
+        "subfield_id": 1403,
+        "name": "Business and International Management"
+      },
+      {
+        "subfield_id": 1404,
+        "name": "Management Information Systems"
+      },
+      {
+        "subfield_id": 1405,
+        "name": "Management of Technology and Innovation"
+      },
+      {
+        "subfield_id": 1406,
+        "name": "Marketing"
+      },
+      {
+        "subfield_id": 1407,
+        "name": "Organizational Behavior and Human Resource Management"
+      },
+      {
+        "subfield_id": 1408,
+        "name": "Strategy and Management"
+      },
+      {
+        "subfield_id": 1409,
+        "name": "Tourism, Leisure and Hospitality Management"
+      },
+      {
+        "subfield_id": 1410,
+        "name": "Industrial relations"
+      }
+    ]
+  },
+  {
+    "field_id": 15,
+    "name": "Chemical Engineering",
+    "subfields": [
+      {
+        "subfield_id": 1502,
+        "name": "Bioengineering"
+      },
+      {
+        "subfield_id": 1503,
+        "name": "Catalysis"
+      },
+      {
+        "subfield_id": 1504,
+        "name": "Chemical Health and Safety"
+      },
+      {
+        "subfield_id": 1506,
+        "name": "Filtration and Separation"
+      },
+      {
+        "subfield_id": 1507,
+        "name": "Fluid Flow and Transfer Processes"
+      },
+      {
+        "subfield_id": 1508,
+        "name": "Process Chemistry and Technology"
+      }
+    ]
+  },
+  {
+    "field_id": 16,
+    "name": "Chemistry",
+    "subfields": [
+      {
+        "subfield_id": 1602,
+        "name": "Analytical Chemistry"
+      },
+      {
+        "subfield_id": 1603,
+        "name": "Electrochemistry"
+      },
+      {
+        "subfield_id": 1604,
+        "name": "Inorganic Chemistry"
+      },
+      {
+        "subfield_id": 1605,
+        "name": "Organic Chemistry"
+      },
+      {
+        "subfield_id": 1606,
+        "name": "Physical and Theoretical Chemistry"
+      },
+      {
+        "subfield_id": 1607,
+        "name": "Spectroscopy"
+      }
+    ]
+  },
+  {
+    "field_id": 17,
+    "name": "Computer Science",
+    "subfields": [
+      {
+        "subfield_id": 1702,
+        "name": "Artificial Intelligence"
+      },
+      {
+        "subfield_id": 1703,
+        "name": "Computational Theory and Mathematics"
+      },
+      {
+        "subfield_id": 1704,
+        "name": "Computer Graphics and Computer-Aided Design"
+      },
+      {
+        "subfield_id": 1705,
+        "name": "Computer Networks and Communications"
+      },
+      {
+        "subfield_id": 1706,
+        "name": "Computer Science Applications"
+      },
+      {
+        "subfield_id": 1707,
+        "name": "Computer Vision and Pattern Recognition"
+      },
+      {
+        "subfield_id": 1708,
+        "name": "Hardware and Architecture"
+      },
+      {
+        "subfield_id": 1709,
+        "name": "Human-Computer Interaction"
+      },
+      {
+        "subfield_id": 1710,
+        "name": "Information Systems"
+      },
+      {
+        "subfield_id": 1711,
+        "name": "Signal Processing"
+      },
+      {
+        "subfield_id": 1712,
+        "name": "Software"
+      }
+    ]
+  },
+  {
+    "field_id": 18,
+    "name": "Decision Sciences",
+    "subfields": [
+      {
+        "subfield_id": 1800,
+        "name": "General Decision Sciences"
+      },
+      {
+        "subfield_id": 1802,
+        "name": "Information Systems and Management"
+      },
+      {
+        "subfield_id": 1803,
+        "name": "Management Science and Operations Research"
+      },
+      {
+        "subfield_id": 1804,
+        "name": "Statistics, Probability and Uncertainty"
+      }
+    ]
+  },
+  {
+    "field_id": 19,
+    "name": "Earth and Planetary Sciences",
+    "subfields": [
+      {
+        "subfield_id": 1902,
+        "name": "Atmospheric Science"
+      },
+      {
+        "subfield_id": 1904,
+        "name": "Earth-Surface Processes"
+      },
+      {
+        "subfield_id": 1906,
+        "name": "Geochemistry and Petrology"
+      },
+      {
+        "subfield_id": 1907,
+        "name": "Geology"
+      },
+      {
+        "subfield_id": 1908,
+        "name": "Geophysics"
+      },
+      {
+        "subfield_id": 1910,
+        "name": "Oceanography"
+      },
+      {
+        "subfield_id": 1911,
+        "name": "Paleontology"
+      },
+      {
+        "subfield_id": 1912,
+        "name": "Space and Planetary Science"
+      }
+    ]
+  },
+  {
+    "field_id": 20,
+    "name": "Economics, Econometrics and Finance",
+    "subfields": [
+      {
+        "subfield_id": 2000,
+        "name": "General Economics, Econometrics and Finance"
+      },
+      {
+        "subfield_id": 2002,
+        "name": "Economics and Econometrics"
+      },
+      {
+        "subfield_id": 2003,
+        "name": "Finance"
+      }
+    ]
+  },
+  {
+    "field_id": 21,
+    "name": "Energy",
+    "subfields": [
+      {
+        "subfield_id": 2100,
+        "name": "General Energy"
+      },
+      {
+        "subfield_id": 2102,
+        "name": "Energy Engineering and Power Technology"
+      },
+      {
+        "subfield_id": 2103,
+        "name": "Fuel Technology"
+      },
+      {
+        "subfield_id": 2104,
+        "name": "Nuclear Energy and Engineering"
+      },
+      {
+        "subfield_id": 2105,
+        "name": "Renewable Energy, Sustainability and the Environment"
+      }
+    ]
+  },
+  {
+    "field_id": 22,
+    "name": "Engineering",
+    "subfields": [
+      {
+        "subfield_id": 2200,
+        "name": "General Engineering"
+      },
+      {
+        "subfield_id": 2202,
+        "name": "Aerospace Engineering"
+      },
+      {
+        "subfield_id": 2203,
+        "name": "Automotive Engineering"
+      },
+      {
+        "subfield_id": 2204,
+        "name": "Biomedical Engineering"
+      },
+      {
+        "subfield_id": 2205,
+        "name": "Civil and Structural Engineering"
+      },
+      {
+        "subfield_id": 2206,
+        "name": "Computational Mechanics"
+      },
+      {
+        "subfield_id": 2207,
+        "name": "Control and Systems Engineering"
+      },
+      {
+        "subfield_id": 2208,
+        "name": "Electrical and Electronic Engineering"
+      },
+      {
+        "subfield_id": 2209,
+        "name": "Industrial and Manufacturing Engineering"
+      },
+      {
+        "subfield_id": 2210,
+        "name": "Mechanical Engineering"
+      },
+      {
+        "subfield_id": 2211,
+        "name": "Mechanics of Materials"
+      },
+      {
+        "subfield_id": 2212,
+        "name": "Ocean Engineering"
+      },
+      {
+        "subfield_id": 2213,
+        "name": "Safety, Risk, Reliability and Quality"
+      },
+      {
+        "subfield_id": 2214,
+        "name": "Media Technology"
+      },
+      {
+        "subfield_id": 2215,
+        "name": "Building and Construction"
+      },
+      {
+        "subfield_id": 2216,
+        "name": "Architecture"
+      }
+    ]
+  },
+  {
+    "field_id": 23,
+    "name": "Environmental Science",
+    "subfields": [
+      {
+        "subfield_id": 2302,
+        "name": "Ecological Modeling"
+      },
+      {
+        "subfield_id": 2303,
+        "name": "Ecology"
+      },
+      {
+        "subfield_id": 2304,
+        "name": "Environmental Chemistry"
+      },
+      {
+        "subfield_id": 2305,
+        "name": "Environmental Engineering"
+      },
+      {
+        "subfield_id": 2306,
+        "name": "Global and Planetary Change"
+      },
+      {
+        "subfield_id": 2307,
+        "name": "Health, Toxicology and Mutagenesis"
+      },
+      {
+        "subfield_id": 2308,
+        "name": "Management, Monitoring, Policy and Law"
+      },
+      {
+        "subfield_id": 2309,
+        "name": "Nature and Landscape Conservation"
+      },
+      {
+        "subfield_id": 2310,
+        "name": "Pollution"
+      },
+      {
+        "subfield_id": 2311,
+        "name": "Waste Management and Disposal"
+      },
+      {
+        "subfield_id": 2312,
+        "name": "Water Science and Technology"
+      }
+    ]
+  },
+  {
+    "field_id": 24,
+    "name": "Immunology and Microbiology",
+    "subfields": [
+      {
+        "subfield_id": 2402,
+        "name": "Applied Microbiology and Biotechnology"
+      },
+      {
+        "subfield_id": 2403,
+        "name": "Immunology"
+      },
+      {
+        "subfield_id": 2404,
+        "name": "Microbiology"
+      },
+      {
+        "subfield_id": 2405,
+        "name": "Parasitology"
+      },
+      {
+        "subfield_id": 2406,
+        "name": "Virology"
+      }
+    ]
+  },
+  {
+    "field_id": 25,
+    "name": "Materials Science",
+    "subfields": [
+      {
+        "subfield_id": 2500,
+        "name": "General Materials Science"
+      },
+      {
+        "subfield_id": 2502,
+        "name": "Biomaterials"
+      },
+      {
+        "subfield_id": 2503,
+        "name": "Ceramics and Composites"
+      },
+      {
+        "subfield_id": 2504,
+        "name": "Electronic, Optical and Magnetic Materials"
+      },
+      {
+        "subfield_id": 2505,
+        "name": "Materials Chemistry"
+      },
+      {
+        "subfield_id": 2506,
+        "name": "Metals and Alloys"
+      },
+      {
+        "subfield_id": 2507,
+        "name": "Polymers and Plastics"
+      },
+      {
+        "subfield_id": 2508,
+        "name": "Surfaces, Coatings and Films"
+      }
+    ]
+  },
+  {
+    "field_id": 26,
+    "name": "Mathematics",
+    "subfields": [
+      {
+        "subfield_id": 2602,
+        "name": "Algebra and Number Theory"
+      },
+      {
+        "subfield_id": 2604,
+        "name": "Applied Mathematics"
+      },
+      {
+        "subfield_id": 2605,
+        "name": "Computational Mathematics"
+      },
+      {
+        "subfield_id": 2607,
+        "name": "Discrete Mathematics and Combinatorics"
+      },
+      {
+        "subfield_id": 2608,
+        "name": "Geometry and Topology"
+      },
+      {
+        "subfield_id": 2610,
+        "name": "Mathematical Physics"
+      },
+      {
+        "subfield_id": 2611,
+        "name": "Modeling and Simulation"
+      },
+      {
+        "subfield_id": 2612,
+        "name": "Numerical Analysis"
+      },
+      {
+        "subfield_id": 2613,
+        "name": "Statistics and Probability"
+      },
+      {
+        "subfield_id": 2614,
+        "name": "Theoretical Computer Science"
+      }
+    ]
+  },
+  {
+    "field_id": 27,
+    "name": "Medicine",
+    "subfields": [
+      {
+        "subfield_id": 2702,
+        "name": "Anatomy"
+      },
+      {
+        "subfield_id": 2703,
+        "name": "Anesthesiology and Pain Medicine"
+      },
+      {
+        "subfield_id": 2704,
+        "name": "Biochemistry (medical)"
+      },
+      {
+        "subfield_id": 2705,
+        "name": "Cardiology and Cardiovascular Medicine"
+      },
+      {
+        "subfield_id": 2706,
+        "name": "Critical Care and Intensive Care Medicine"
+      },
+      {
+        "subfield_id": 2707,
+        "name": "Complementary and alternative medicine"
+      },
+      {
+        "subfield_id": 2708,
+        "name": "Dermatology"
+      },
+      {
+        "subfield_id": 2711,
+        "name": "Emergency Medicine"
+      },
+      {
+        "subfield_id": 2712,
+        "name": "Endocrinology, Diabetes and Metabolism"
+      },
+      {
+        "subfield_id": 2713,
+        "name": "Epidemiology"
+      },
+      {
+        "subfield_id": 2714,
+        "name": "Family Practice"
+      },
+      {
+        "subfield_id": 2715,
+        "name": "Gastroenterology"
+      },
+      {
+        "subfield_id": 2716,
+        "name": "Genetics (clinical)"
+      },
+      {
+        "subfield_id": 2717,
+        "name": "Geriatrics and Gerontology"
+      },
+      {
+        "subfield_id": 2718,
+        "name": "Health Informatics"
+      },
+      {
+        "subfield_id": 2720,
+        "name": "Hematology"
+      },
+      {
+        "subfield_id": 2721,
+        "name": "Hepatology"
+      },
+      {
+        "subfield_id": 2723,
+        "name": "Immunology and Allergy"
+      },
+      {
+        "subfield_id": 2724,
+        "name": "Internal Medicine"
+      },
+      {
+        "subfield_id": 2725,
+        "name": "Infectious Diseases"
+      },
+      {
+        "subfield_id": 2726,
+        "name": "Microbiology (medical)"
+      },
+      {
+        "subfield_id": 2727,
+        "name": "Nephrology"
+      },
+      {
+        "subfield_id": 2728,
+        "name": "Clinical Neurology"
+      },
+      {
+        "subfield_id": 2729,
+        "name": "Obstetrics and Gynecology"
+      },
+      {
+        "subfield_id": 2730,
+        "name": "Oncology"
+      },
+      {
+        "subfield_id": 2731,
+        "name": "Ophthalmology"
+      },
+      {
+        "subfield_id": 2732,
+        "name": "Orthopedics and Sports Medicine"
+      },
+      {
+        "subfield_id": 2733,
+        "name": "Otorhinolaryngology"
+      },
+      {
+        "subfield_id": 2734,
+        "name": "Pathology and Forensic Medicine"
+      },
+      {
+        "subfield_id": 2735,
+        "name": "Pediatrics, Perinatology and Child Health"
+      },
+      {
+        "subfield_id": 2736,
+        "name": "Pharmacology (medical)"
+      },
+      {
+        "subfield_id": 2737,
+        "name": "Physiology (medical)"
+      },
+      {
+        "subfield_id": 2738,
+        "name": "Psychiatry and Mental health"
+      },
+      {
+        "subfield_id": 2739,
+        "name": "Public Health, Environmental and Occupational Health"
+      },
+      {
+        "subfield_id": 2740,
+        "name": "Pulmonary and Respiratory Medicine"
+      },
+      {
+        "subfield_id": 2741,
+        "name": "Radiology, Nuclear Medicine and Imaging"
+      },
+      {
+        "subfield_id": 2742,
+        "name": "Rehabilitation"
+      },
+      {
+        "subfield_id": 2743,
+        "name": "Reproductive Medicine"
+      },
+      {
+        "subfield_id": 2745,
+        "name": "Rheumatology"
+      },
+      {
+        "subfield_id": 2746,
+        "name": "Surgery"
+      },
+      {
+        "subfield_id": 2747,
+        "name": "Transplantation"
+      },
+      {
+        "subfield_id": 2748,
+        "name": "Urology"
+      }
+    ]
+  },
+  {
+    "field_id": 28,
+    "name": "Neuroscience",
+    "subfields": [
+      {
+        "subfield_id": 2802,
+        "name": "Behavioral Neuroscience"
+      },
+      {
+        "subfield_id": 2803,
+        "name": "Biological Psychiatry"
+      },
+      {
+        "subfield_id": 2804,
+        "name": "Cellular and Molecular Neuroscience"
+      },
+      {
+        "subfield_id": 2805,
+        "name": "Cognitive Neuroscience"
+      },
+      {
+        "subfield_id": 2806,
+        "name": "Developmental Neuroscience"
+      },
+      {
+        "subfield_id": 2807,
+        "name": "Endocrine and Autonomic Systems"
+      },
+      {
+        "subfield_id": 2808,
+        "name": "Neurology"
+      },
+      {
+        "subfield_id": 2809,
+        "name": "Sensory Systems"
+      }
+    ]
+  },
+  {
+    "field_id": 29,
+    "name": "Nursing",
+    "subfields": [
+      {
+        "subfield_id": 2910,
+        "name": "Issues, ethics and legal aspects"
+      },
+      {
+        "subfield_id": 2911,
+        "name": "Leadership and Management"
+      },
+      {
+        "subfield_id": 2916,
+        "name": "Nutrition and Dietetics"
+      },
+      {
+        "subfield_id": 2922,
+        "name": "Research and Theory"
+      }
+    ]
+  },
+  {
+    "field_id": 30,
+    "name": "Pharmacology, Toxicology and Pharmaceutics",
+    "subfields": [
+      {
+        "subfield_id": 3002,
+        "name": "Drug Discovery"
+      },
+      {
+        "subfield_id": 3003,
+        "name": "Pharmaceutical Science"
+      },
+      {
+        "subfield_id": 3004,
+        "name": "Pharmacology"
+      },
+      {
+        "subfield_id": 3005,
+        "name": "Toxicology"
+      }
+    ]
+  },
+  {
+    "field_id": 31,
+    "name": "Physics and Astronomy",
+    "subfields": [
+      {
+        "subfield_id": 3102,
+        "name": "Acoustics and Ultrasonics"
+      },
+      {
+        "subfield_id": 3103,
+        "name": "Astronomy and Astrophysics"
+      },
+      {
+        "subfield_id": 3104,
+        "name": "Condensed Matter Physics"
+      },
+      {
+        "subfield_id": 3105,
+        "name": "Instrumentation"
+      },
+      {
+        "subfield_id": 3106,
+        "name": "Nuclear and High Energy Physics"
+      },
+      {
+        "subfield_id": 3107,
+        "name": "Atomic and Molecular Physics, and Optics"
+      },
+      {
+        "subfield_id": 3108,
+        "name": "Radiation"
+      },
+      {
+        "subfield_id": 3109,
+        "name": "Statistical and Nonlinear Physics"
+      }
+    ]
+  },
+  {
+    "field_id": 32,
+    "name": "Psychology",
+    "subfields": [
+      {
+        "subfield_id": 3200,
+        "name": "General Psychology"
+      },
+      {
+        "subfield_id": 3202,
+        "name": "Applied Psychology"
+      },
+      {
+        "subfield_id": 3203,
+        "name": "Clinical Psychology"
+      },
+      {
+        "subfield_id": 3204,
+        "name": "Developmental and Educational Psychology"
+      },
+      {
+        "subfield_id": 3205,
+        "name": "Experimental and Cognitive Psychology"
+      },
+      {
+        "subfield_id": 3206,
+        "name": "Neuropsychology and Physiological Psychology"
+      },
+      {
+        "subfield_id": 3207,
+        "name": "Social Psychology"
+      }
+    ]
+  },
+  {
+    "field_id": 33,
+    "name": "Social Sciences",
+    "subfields": [
+      {
+        "subfield_id": 3300,
+        "name": "General Social Sciences"
+      },
+      {
+        "subfield_id": 3302,
+        "name": "Archeology"
+      },
+      {
+        "subfield_id": 3303,
+        "name": "Development"
+      },
+      {
+        "subfield_id": 3304,
+        "name": "Education"
+      },
+      {
+        "subfield_id": 3305,
+        "name": "Geography, Planning and Development"
+      },
+      {
+        "subfield_id": 3306,
+        "name": "Health"
+      },
+      {
+        "subfield_id": 3307,
+        "name": "Human Factors and Ergonomics"
+      },
+      {
+        "subfield_id": 3308,
+        "name": "Law"
+      },
+      {
+        "subfield_id": 3309,
+        "name": "Library and Information Sciences"
+      },
+      {
+        "subfield_id": 3310,
+        "name": "Linguistics and Language"
+      },
+      {
+        "subfield_id": 3311,
+        "name": "Safety Research"
+      },
+      {
+        "subfield_id": 3312,
+        "name": "Sociology and Political Science"
+      },
+      {
+        "subfield_id": 3313,
+        "name": "Transportation"
+      },
+      {
+        "subfield_id": 3314,
+        "name": "Anthropology"
+      },
+      {
+        "subfield_id": 3315,
+        "name": "Communication"
+      },
+      {
+        "subfield_id": 3316,
+        "name": "Cultural Studies"
+      },
+      {
+        "subfield_id": 3317,
+        "name": "Demography"
+      },
+      {
+        "subfield_id": 3318,
+        "name": "Gender Studies"
+      },
+      {
+        "subfield_id": 3319,
+        "name": "Life-span and Life-course Studies"
+      },
+      {
+        "subfield_id": 3320,
+        "name": "Political Science and International Relations"
+      },
+      {
+        "subfield_id": 3321,
+        "name": "Public Administration"
+      },
+      {
+        "subfield_id": 3322,
+        "name": "Urban Studies"
+      }
+    ]
+  },
+  {
+    "field_id": 34,
+    "name": "Veterinary",
+    "subfields": [
+      {
+        "subfield_id": 3402,
+        "name": "Equine"
+      },
+      {
+        "subfield_id": 3404,
+        "name": "Small Animals"
+      }
+    ]
+  },
+  {
+    "field_id": 35,
+    "name": "Dentistry",
+    "subfields": [
+      {
+        "subfield_id": 3500,
+        "name": "General Dentistry"
+      },
+      {
+        "subfield_id": 3504,
+        "name": "Oral Surgery"
+      },
+      {
+        "subfield_id": 3505,
+        "name": "Orthodontics"
+      },
+      {
+        "subfield_id": 3506,
+        "name": "Periodontics"
+      }
+    ]
+  },
+  {
+    "field_id": 36,
+    "name": "Health Professions",
+    "subfields": [
+      {
+        "subfield_id": 3600,
+        "name": "General Health Professions"
+      },
+      {
+        "subfield_id": 3603,
+        "name": "Complementary and Manual Therapy"
+      },
+      {
+        "subfield_id": 3604,
+        "name": "Emergency Medical Services"
+      },
+      {
+        "subfield_id": 3605,
+        "name": "Health Information Management"
+      },
+      {
+        "subfield_id": 3607,
+        "name": "Medical Laboratory Technology"
+      },
+      {
+        "subfield_id": 3608,
+        "name": "Medical Terminology"
+      },
+      {
+        "subfield_id": 3609,
+        "name": "Occupational Therapy"
+      },
+      {
+        "subfield_id": 3611,
+        "name": "Pharmacy"
+      },
+      {
+        "subfield_id": 3612,
+        "name": "Physical Therapy, Sports Therapy and Rehabilitation"
+      },
+      {
+        "subfield_id": 3614,
+        "name": "Radiological and Ultrasound Technology"
+      },
+      {
+        "subfield_id": 3616,
+        "name": "Speech and Hearing"
+      }
+    ]
+  }
+]

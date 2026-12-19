@@ -1,6 +1,6 @@
 {
-    "fixture_version": "1.1.0",
-    "fixture_sha256": "78b7c503749f81a6617b42b57c8946db871364ed6642ffdc01330610f078f0b6",
+    "fixture_version": "1.2.0",
+    "fixture_sha256": "75f1ea78d1d12645b0fd3aa5377296bc23d54d033b4ab4d8b172e61bd67be60a",
     "corpus_sha256": "950d6804dc855658ff8b6c9273d81e67489e4417f4508b789f726185763089fa",
     "scope": "Frozen synthetic regression cases only. Retrieval averages include zero hits and report empty relevance separately. Screening pools document decisions. Negation and locator denominators use labeled positive passages. Undefined rates are null. No scientific validity or field accuracy claim.",
     "retrieval": {
@@ -229,11 +229,11 @@
         ]
     },
     "quality": {
-        "examples": 18,
+        "examples": 33,
         "cue": {
-            "tp": 12,
+            "tp": 22,
             "fp": 0,
-            "tn": 6,
+            "tn": 11,
             "fn": 0,
             "precision": 1,
             "recall": 1,
@@ -241,9 +241,9 @@
             "accuracy": 1
         },
         "negation": {
-            "tp": 6,
+            "tp": 11,
             "fp": 0,
-            "tn": 6,
+            "tn": 11,
             "fn": 0,
             "precision": 1,
             "recall": 1,
@@ -251,8 +251,8 @@
             "accuracy": 1
         },
         "locator": {
-            "correct": 12,
-            "total": 12,
+            "correct": 22,
+            "total": 22,
             "rate": 1
         },
         "cases": [
@@ -412,6 +412,141 @@
             {
                 "id": "cue-18",
                 "criterion": "interpretation",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-19",
+                "criterion": "jurisdiction",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-20",
+                "criterion": "authority",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-21",
+                "criterion": "contrary_authority",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-22",
+                "criterion": "identification",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-23",
+                "criterion": "inference",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-24",
+                "criterion": "robustness",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-25",
+                "criterion": "provenance",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-26",
+                "criterion": "mediation",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-27",
+                "criterion": "alternative_readings",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-28",
+                "criterion": "requirements",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-29",
+                "criterion": "validation",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-30",
+                "criterion": "failure_modes",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-31",
+                "criterion": "learning_outcomes",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-32",
+                "criterion": "classroom_context",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-33",
+                "criterion": "implementation",
                 "paragraph": null,
                 "observed": [],
                 "negated": false,

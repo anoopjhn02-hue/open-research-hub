@@ -1,14 +1,30 @@
 # Open Research Hub
 
+[![npm version](https://img.shields.io/npm/v/open-research-hub-mcp)](https://www.npmjs.com/package/open-research-hub-mcp) [![Install in Cursor or VS Code](https://img.shields.io/badge/Install-Cursor%20%2F%20VS%20Code-10534c)](https://anoopjhn02-hue.github.io/open-research-hub/install.html) [![GitHub checks](https://github.com/anoopjhn02-hue/open-research-hub/actions/workflows/checks.yml/badge.svg)](https://github.com/anoopjhn02-hue/open-research-hub/actions/workflows/checks.yml)
+
 ![A magnifier highlights a disputed passage and connects it to a question for review.](assets/research-hub.svg)
 
 **Follow a research claim back to its source.** Search open papers, find their code and datasets, and check the wording behind a citation from your AI client.
 
 [Explore papers](https://anoopjhn02-hue.github.io/open-research-hub/) · [Try the evidence demo](https://anoopjhn02-hue.github.io/open-research-hub/demo.html) · [Set up your AI client](https://anoopjhn02-hue.github.io/open-research-hub/install.html) · [Check compatibility](P58-RESULTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Public beta** · 66 MCP tools · 6 subjects · 600 papers in the tested snapshot · [Changelog](CHANGELOG.md)
+**Public beta** · 66 tools on npm · 69 tools in the source checkout · 6 subjects · 600 papers in the tested snapshot · [Changelog](CHANGELOG.md)
 
 **Have two minutes?** [Try a beta task](https://anoopjhn02-hue.github.io/open-research-hub/feedback.html). Compare two papers or check a claim without an AI account. If you use an MCP client, tell us whether you could find and run a tool. A stopped attempt is useful too. Review the draft locally. Sharing it in a public GitHub issue is optional.
+
+## Discover a field and check a claim
+
+These features are in the **0.22.0 GitHub source**. The npm and MCP Registry release remains 0.21.0. See [provider decisions, limits and licenses](PROVIDERS.md).
+
+1. Ask your client for the `research_anything` prompt with a question. The client can suggest English search terms while retaining the original question, titles and quotations.
+2. Call `search_openalex_field` with `{}` to browse 26 fields offline. Try `{"field_id":17}` for its subfields. Adding `"query":"information retrieval"` sends a bounded open-access search to OpenAlex. The bundled paper collection stays the same. The server reuses its 15-minute memory cache and supports an optional `OPENALEX_API_KEY`.
+3. Use returned abstract passages with `map_claim_evidence` and `verify_evidence_trace`. Check partial results before drawing conclusions. With permission, ask `verify_citation` for Crossref notices. Set `opencitations:true` with a citing DOI and target DOI for a second reference check. Missing records cannot establish absence.
+4. Try `get_quality_checklist` for law, economics, humanities, engineering or education. Review each question yourself.
+
+For a smaller menu, set `RESEARCH_HUB_TOOLSETS=core` in the server environment and restart the client. This exposes 14 tools and the guided prompt. The default `all` keeps existing workflows and both writing tools available. This setting controls discovery and invocation, not filesystem permissions.
+
+- `resolve_manuscript_citations` uses supplied records to replace `[@doi:10.1234/example]` in plain text and return BibTeX and RIS. Markers in code blocks are also processed. Unresolved references stay visible.
+- `export_obsidian_notes` previews Markdown paths for supplied records. Set `dry_run:false` for Markdown content to save yourself. The server never opens your vault.
 
 ## Try the evidence demo
 
@@ -116,7 +132,7 @@ flowchart TD
 
 Bundled search and local review can run offline after setup. Live tools send queries or identifiers to providers. Check what your AI client sends to its own service before sharing private work. You decide how to interpret a match.
 
-[Architecture](ARCHITECTURE.md) · [Installation help](P58-GUIDE.md) · [Public paper checks](P58-RESULTS.md) · [Workflow benchmarks](P57-RESULTS.md) · [Launch checklist](P59-LAUNCH.md) · [Beta decisions](P60-RESEARCH.md) · [Launch film prompts](P60-VIDEO.md)
+[Architecture](ARCHITECTURE.md) · [Installation help](P58-GUIDE.md) · [Public paper checks](P58-RESULTS.md) · [Workflow benchmarks](P57-RESULTS.md) · [Launch checklist](P59-LAUNCH.md) · [Beta decisions](P60-RESEARCH.md)
 
 ## Tool reference
 
