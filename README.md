@@ -8,14 +8,14 @@ Find an open-access paper, follow its code and dataset links, and check which so
 
 Install [Node.js](https://nodejs.org/) 22.13 or newer with npm. Node 24 is recommended. No Python, GitHub token, hosted server or paid AI API is required. This is a **local stdio** server. Use a client that can launch local commands. A GitHub URL alone is not a remote MCP endpoint.
 
-The examples pin the tested [0.4.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/2be7d4c3cd5838bfcff80bd65bc9cc84d1aad2cb). Copy the server entry into your existing settings. Keep other servers in place.
+The examples pin the tested [0.5.0 source revision](https://github.com/anoopjhn02-hue/open-research-hub/tree/917cb03560e14bf4d25a90cbe487bb5ad0ad342a). Copy the server entry into your existing settings. Keep other servers in place.
 
 [Codex TOML](clients/codex.toml) · [MCP JSON](clients/mcp.json) · [VS Code .vscode/mcp.json](clients/vscode.json)
 
 ### Codex
 
 ```sh
-codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/2be7d4c3cd5838bfcff80bd65bc9cc84d1aad2cb.tar.gz
+codex mcp add open-research-hub -- npx -y https://github.com/anoopjhn02-hue/open-research-hub/archive/917cb03560e14bf4d25a90cbe487bb5ad0ad342a.tar.gz
 ```
 
 Open a new session and ask **“Use search_library to find three papers with GitHub links. Verify the first paper's references and tell me what I can learn from its repository.”**
@@ -31,7 +31,7 @@ Merge the entry into the client's MCP configuration, keeping existing servers. R
   "mcpServers": {
     "open-research-hub": {
       "command": "npx",
-      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/2be7d4c3cd5838bfcff80bd65bc9cc84d1aad2cb.tar.gz"]
+      "args": ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/917cb03560e14bf4d25a90cbe487bb5ad0ad342a.tar.gz"]
     }
   }
 }

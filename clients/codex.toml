@@ -1,4 +1,4 @@
 [mcp_servers.open-research-hub]
 command = "npx"
-args = ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/2be7d4c3cd5838bfcff80bd65bc9cc84d1aad2cb.tar.gz"]
+args = ["-y", "https://github.com/anoopjhn02-hue/open-research-hub/archive/917cb03560e14bf4d25a90cbe487bb5ad0ad342a.tar.gz"]
 startup_timeout_sec = 120
