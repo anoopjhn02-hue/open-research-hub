@@ -56,6 +56,12 @@ The lead routes messages between task owners. Start with a shared issue or a loc
 
 Research hands off source links and unresolved assumptions. Implementation returns changed files and contract changes. QA sends failures directly to implementation and the lead with reproduction steps. DevOps receives the exact reviewed paths, build result and release target. Only the lead authorizes a release within user scope. Run roles sequentially when capacity is limited. Never let two roles edit one file concurrently. The maintainer agents are separate from the published MCP runtime.
 
+## Research-only role and rolling handoffs
+
+Use hub_research for deep research only. Check primary methods, the plugin directory, code paths and licenses, and community evidence. Give the same actionable brief to the architecture lead, hub_implementation and hub_qa as soon as the finding is available. The lead decides scope, implementation identifies the interface, and QA translates acceptance criteria into independent tests. For missing recipients, record the delivery gap and route through the lead. Correct stale claims by sending a superseding brief. Deliver the consolidated report before implementing a new feature.
+
+The required fields are id, task, base commit, from, to, finding, evidence URLs, limits, decision and acceptance. See [four normalized briefs](quality-briefs.jsonl) from the quality assessment work. The JSONL file summarizes the handoffs for later review. Live delivery uses agent messages in an active session. There is no autonomous background service. Deep research denotes this investigation protocol and does not activate a separate product subscription.
+
 ## Ordered roadmap and exit criteria
 
 | Phase | Deliverable | Exit test |

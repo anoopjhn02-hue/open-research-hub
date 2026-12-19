@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**40 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**46 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -63,6 +63,24 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 | `10.1111/2041-210x.12674` | `dataset_doi` = `10.5061/dryad.d0gm2` | Which direction does the registered relation point? |
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
+
+### Research quality assessment
+
+Try “Use assess_research_quality online for PMC1817752 as an observational study. Focus on citation rate. Show the evidence for confounding and missing data, explain what remains unclear and cite the paragraph numbers.” The `critical_appraisal` prompt guides this process in your preferred language.
+
+1. Call `get_quality_checklist` with study_design. Choose general, randomized_trial, observational, systematic_review, machine_learning or qualitative. Use general when unsure. These are original educational prompts. They do not certify study quality or implement a validated risk-of-bias instrument.
+2. Call `assess_research_quality` with one result as outcome. For offline processing supply text only as the source. For an open PMC body supply identifier and online=true. The outcome is a label. The tool scans all available paragraphs with English cues. A cue may refer to another study or a negated statement. Check the text around each hit. Unknown means the scan found no cue.
+
+```json
+{"study_design":"observational","outcome":"Citation rate","text":"## Methods\nWe used regression to adjust for confounding."}
+```
+
+3. Use `save_quality_appraisal` only for a human's own decisions. Include study_id, reviewer alias, outcome, study_design, source_version and rubric_version from the assessment, confirm=true and a decisions array. An example decision is `{"criterion":"confounding","judgment":"unclear","reason":"The excerpt does not identify the covariates."}`. Judgments can be addressed, concern, unclear or not_applicable. Every decision needs a reason. The first two require a locator such as “Methods, paragraph 2”. A new save creates another record.
+4. Use `list_quality_appraisals` to get IDs, optionally by study_id. Supply appraisal_id alone to retrieve one detailed record. Call `compare_quality_appraisals` with first and second appraisal IDs. The same study, design, outcome, text fingerprint and checklist version are required. Review differences by hand. `remove_quality_appraisal` takes appraisal_id and confirm=true.
+
+The scan does not store pasted text in the library. Only explicitly saved entries persist in local unencrypted SQLite, including reasons and locators. Other clients sharing this database can read them. The AI client can see inputs and outputs. Use aliases and avoid sensitive text. This workflow does not enforce blinding or authenticate reviewers. Source fingerprints identify normalized text, not the authenticity of a paper.
+
+[Research and community findings](QUALITY-RESEARCH.md) · [Implementation plan](QUALITY-PLAN.md) · [Candidate inventory](QUALITY-CANDIDATES.tsv)
 
 ### Living literature reviews
 

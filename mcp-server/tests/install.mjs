@@ -18,6 +18,12 @@ try {
   const { tools } = await client.listTools();
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
+    "get_quality_checklist",
+    "assess_research_quality",
+    "save_quality_appraisal",
+    "list_quality_appraisals",
+    "compare_quality_appraisals",
+    "remove_quality_appraisal",
     "create_living_review",
     "list_living_reviews",
     "read_living_review",
@@ -68,6 +74,60 @@ try {
     arguments: { review_name: "Sample" },
   });
   assert(updatePrompt.messages[0].content.text.includes("read_living_review"));
+  const design = { study_design: "observational" };
+  const assessment = await client.callTool({
+    name: "assess_research_quality",
+    arguments: {
+      ...design,
+      text: "We used regression analysis to adjust for confounding.",
+    },
+  });
+  assert(
+    assessment.structuredContent?.criteria.some(
+      (c) => c.status === "cue_found",
+    ),
+    assessment.content[0].text,
+  );
+  const { source_version, rubric_version } = assessment.structuredContent;
+  const judgment = {
+    ...design,
+    study_id: "Demo",
+    outcome: "Example",
+    source_version,
+    rubric_version,
+    confirm: true,
+    decisions: [
+      { criterion: "analysis", judgment: "unclear", reason: "No details" },
+    ],
+  };
+  const ids = [];
+  for (const reviewer of ["A", "B"]) {
+    const result = await client.callTool({
+      name: "save_quality_appraisal",
+      arguments: { ...judgment, reviewer },
+    });
+    assert(result.structuredContent?.appraisal_id, result.content[0].text);
+    ids.push(result.structuredContent.appraisal_id);
+  }
+  const comparison = await client.callTool({
+    name: "compare_quality_appraisals",
+    arguments: { first: ids[0], second: ids[1] },
+  });
+  assert(comparison.structuredContent?.comparable);
+  assert.equal(
+    (await client.callTool({ name: "list_quality_appraisals", arguments: {} }))
+      .structuredContent.results.length,
+    2,
+  );
+  for (const appraisal_id of ids)
+    assert(
+      (
+        await client.callTool({
+          name: "remove_quality_appraisal",
+          arguments: { appraisal_id, confirm: true },
+        })
+      ).structuredContent.removed,
+    );
   const saved = await client.callTool({
     name: "save_personal_paper",
     arguments: { title: "Demo", doi: "10.1234/test", note: "private" },
