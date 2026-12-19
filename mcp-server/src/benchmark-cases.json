@@ -1,0 +1,400 @@
+{
+  "version": "1.0.0",
+  "documents": [
+    {
+      "id": "c1",
+      "title": "Federated learning for mobile keyboards",
+      "abstract": "Local updates improve text predictions while keeping device data private.",
+      "year": 2023,
+      "domain": "computer-science"
+    },
+    {
+      "id": "c2",
+      "title": "Decentralized training on handheld devices",
+      "abstract": "Phone keyboards train predictive models by averaging gradients without pooling text.",
+      "year": 2024,
+      "domain": "computer-science"
+    },
+    {
+      "id": "c3",
+      "title": "Leakage in model validation",
+      "abstract": "Reusing training households in the test set inflates performance.",
+      "year": 2020,
+      "domain": "computer-science"
+    },
+    {
+      "id": "c4",
+      "title": "Independent validation of a forecasting model",
+      "abstract": "Households were separated before training and evaluation.",
+      "year": 2024,
+      "domain": "computer-science"
+    },
+    {
+      "id": "h1",
+      "title": "Sleep quality among shift workers",
+      "abstract": "A longitudinal survey of nurses compared sleep before and after night work.",
+      "year": 2021,
+      "domain": "health-medicine"
+    },
+    {
+      "id": "h2",
+      "title": "Night schedules and insomnia",
+      "abstract": "Shift workers reported insomnia after rotating assignments.",
+      "year": 2024,
+      "domain": "health-medicine"
+    },
+    {
+      "id": "h3",
+      "title": "Walking routes for older adults",
+      "abstract": "Neighborhood access predicted walking frequency in retirement.",
+      "year": 2019,
+      "domain": "health-medicine"
+    },
+    {
+      "id": "h4",
+      "title": "Walking frequency and park access",
+      "abstract": "A cohort of older adults wore activity monitors.",
+      "year": 2023,
+      "domain": "health-medicine"
+    },
+    {
+      "id": "e1",
+      "title": "Inflation and rent affordability",
+      "abstract": "Rising prices and rental costs reduce disposable income.",
+      "year": 2020,
+      "domain": "economics-finance"
+    },
+    {
+      "id": "e2",
+      "title": "Housing costs during price shocks",
+      "abstract": "Rental households reported lower savings when the cost of living increased.",
+      "year": 2022,
+      "domain": "economics-finance"
+    },
+    {
+      "id": "e3",
+      "title": "Flood insurance premiums",
+      "abstract": "River flood exposure changes insurance premiums in coastal cities.",
+      "year": 2024,
+      "domain": "economics-finance"
+    },
+    {
+      "id": "e4",
+      "title": "Insurance uptake after flooding",
+      "abstract": "Demand for coverage increases after a river flood.",
+      "year": 2021,
+      "domain": "economics-finance"
+    },
+    {
+      "id": "p1",
+      "title": "Stellar spectra and chemical composition",
+      "abstract": "Spectral lines reveal the abundance of elements in stars.",
+      "year": 2020,
+      "domain": "physics-math"
+    },
+    {
+      "id": "p2",
+      "title": "Measuring metallicity from starlight",
+      "abstract": "Absorption lines indicate iron abundance in distant stars.",
+      "year": 2023,
+      "domain": "physics-math"
+    },
+    {
+      "id": "p3",
+      "title": "Gravitational lensing by galaxy clusters",
+      "abstract": "Image distortions constrain the distribution of dark matter.",
+      "year": 2022,
+      "domain": "physics-math"
+    },
+    {
+      "id": "p4",
+      "title": "Mapping dark matter using gravitational lensing",
+      "abstract": "Cluster mass estimates use arcs of light from background galaxies.",
+      "year": 2023,
+      "domain": "physics-math"
+    },
+    {
+      "id": "g1",
+      "title": "Satellite rainfall and river flood forecasting",
+      "abstract": "A radar model forecasts rising water during the monsoon.",
+      "year": 2022,
+      "domain": "engineering-climate"
+    },
+    {
+      "id": "g2",
+      "title": "River flood forecasting using rain gauges",
+      "abstract": "Daily rainfall measurements support flood prediction.",
+      "year": 2024,
+      "domain": "engineering-climate"
+    },
+    {
+      "id": "g3",
+      "title": "മഴയും ജലനിരപ്പും",
+      "abstract": "മഴ കൂടുതൽ ലഭിച്ച പ്രദേശങ്ങളിലെ ജലനിരപ്പ് പരിശോധിച്ചു.",
+      "year": 2023,
+      "domain": "engineering-climate"
+    },
+    {
+      "id": "g4",
+      "title": "Satellite rainfall editorial",
+      "abstract": "Commentary on radar calibration and measurement uncertainty.",
+      "year": 2024,
+      "domain": "engineering-climate"
+    },
+    {
+      "id": "s1",
+      "title": "Peer feedback in undergraduate writing",
+      "abstract": "Students revised essays using comments from classmates.",
+      "year": 2022,
+      "domain": "social-sciences"
+    },
+    {
+      "id": "s2",
+      "title": "Classroom collaboration and essay revision",
+      "abstract": "Undergraduates gave written feedback on peer drafts.",
+      "year": 2024,
+      "domain": "social-sciences"
+    },
+    {
+      "id": "s3",
+      "title": "Distance learning in schools",
+      "abstract": "Access to online lessons varies by district.",
+      "year": 2020,
+      "doi": "10.1234/school",
+      "domain": "social-sciences"
+    },
+    {
+      "id": "s4",
+      "title": "Distance learning in schools",
+      "year": 2020,
+      "doi": "https://doi.org/10.1234/SCHOOL",
+      "domain": "social-sciences"
+    }
+  ],
+  "retrieval": [
+    {
+      "id": "ret-1",
+      "query": "federated learning keyboards",
+      "relevant": ["c1", "c2"]
+    },
+    {
+      "id": "ret-2",
+      "query": "independent validation households",
+      "relevant": ["c4"]
+    },
+    { "id": "ret-3", "query": "sleep night shifts", "relevant": ["h1", "h2"] },
+    {
+      "id": "ret-4",
+      "query": "walking older adults",
+      "relevant": ["h3", "h4"]
+    },
+    {
+      "id": "ret-5",
+      "query": "inflation rental costs",
+      "relevant": ["e1", "e2"]
+    },
+    {
+      "id": "ret-6",
+      "query": "river flood insurance",
+      "relevant": ["e3", "e4"],
+      "domain": "economics-finance"
+    },
+    {
+      "id": "ret-7",
+      "query": "stellar abundance lines",
+      "relevant": ["p1", "p2"]
+    },
+    {
+      "id": "ret-8",
+      "query": "gravitational lensing",
+      "relevant": ["p3", "p4"]
+    },
+    {
+      "id": "ret-9",
+      "query": "river flood forecasting",
+      "relevant": ["g1", "g2"],
+      "domain": "engineering-climate"
+    },
+    { "id": "ret-10", "query": "മഴ ജലനിരപ്പ്", "relevant": ["g3"] },
+    {
+      "id": "ret-11",
+      "query": "peer feedback writing",
+      "relevant": ["s1", "s2"]
+    },
+    { "id": "ret-12", "query": "leakage test set", "relevant": ["c3"] },
+    { "id": "ret-13", "query": "seismic tomography", "relevant": [] },
+    {
+      "id": "ret-14",
+      "query": "dark matter",
+      "relevant": [],
+      "domain": "social-sciences"
+    }
+  ],
+  "screening": [
+    {
+      "id": "screen-1",
+      "query": "rainfall",
+      "included": ["g1", "g2"],
+      "exclude": ["editorial"]
+    },
+    {
+      "id": "screen-2",
+      "query": "river flood",
+      "included": ["e3", "g1", "g2"],
+      "year_from": 2022
+    },
+    { "id": "screen-3", "query": "distance learning", "included": ["s3"] },
+    { "id": "screen-4", "query": "night", "included": ["h1"], "year_to": 2021 },
+    { "id": "screen-5", "query": "learning", "included": ["c1", "s3"] },
+    { "id": "screen-6", "query": "insurance", "included": ["e3", "e4"] },
+    { "id": "screen-7", "query": "മഴ", "included": ["g3"] },
+    { "id": "screen-8", "query": "supernova", "included": [] },
+    {
+      "id": "screen-9",
+      "query": "validation",
+      "included": ["c4"],
+      "year_from": 2024
+    },
+    { "id": "screen-10", "query": "peer feedback", "included": ["s1", "s2"] }
+  ],
+  "quality": [
+    {
+      "id": "cue-1",
+      "study_design": "general",
+      "criterion": "limitations",
+      "text": "An initial observation.\nLimitations include a small sample.",
+      "paragraph": 2,
+      "negated": false
+    },
+    {
+      "id": "cue-2",
+      "study_design": "general",
+      "criterion": "transparency",
+      "text": "No source code is available.",
+      "paragraph": 1,
+      "negated": true
+    },
+    {
+      "id": "cue-3",
+      "study_design": "general",
+      "criterion": "measurement",
+      "text": "We introduced our project.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-4",
+      "study_design": "randomized_trial",
+      "criterion": "randomization",
+      "text": "## Methods\nThe sequence was randomized by computer.",
+      "paragraph": 1,
+      "negated": false
+    },
+    {
+      "id": "cue-5",
+      "study_design": "randomized_trial",
+      "criterion": "deviations",
+      "text": "Outcome assessors were not blinded.",
+      "paragraph": 1,
+      "negated": true
+    },
+    {
+      "id": "cue-6",
+      "study_design": "randomized_trial",
+      "criterion": "reporting",
+      "text": "Assignment followed recruitment.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-7",
+      "study_design": "observational",
+      "criterion": "confounding",
+      "text": "City residents participated.\nWe adjusted for age and income.",
+      "paragraph": 2,
+      "negated": false
+    },
+    {
+      "id": "cue-8",
+      "study_design": "observational",
+      "criterion": "missing_data",
+      "text": "We did not impute incomplete observations.",
+      "paragraph": 1,
+      "negated": true
+    },
+    {
+      "id": "cue-9",
+      "study_design": "observational",
+      "criterion": "temporality",
+      "text": "The sample included three groups.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-10",
+      "study_design": "systematic_review",
+      "criterion": "search_strategy",
+      "text": "## Sources\nWe searched two databases.",
+      "paragraph": 1,
+      "negated": false
+    },
+    {
+      "id": "cue-11",
+      "study_design": "systematic_review",
+      "criterion": "appraisal",
+      "text": "No risk of bias assessment was attempted.",
+      "paragraph": 1,
+      "negated": true
+    },
+    {
+      "id": "cue-12",
+      "study_design": "systematic_review",
+      "criterion": "synthesis",
+      "text": "Reviewers recorded study labels.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-13",
+      "study_design": "machine_learning",
+      "criterion": "data_leakage",
+      "text": "We checked model size.\nHouseholds were split across partitions.",
+      "paragraph": 2,
+      "negated": false
+    },
+    {
+      "id": "cue-14",
+      "study_design": "machine_learning",
+      "criterion": "validation",
+      "text": "External validation was omitted.",
+      "paragraph": 1,
+      "negated": true
+    },
+    {
+      "id": "cue-15",
+      "study_design": "machine_learning",
+      "criterion": "replication",
+      "text": "We compared accuracy across models.",
+      "paragraph": null
+    },
+    {
+      "id": "cue-16",
+      "study_design": "qualitative",
+      "criterion": "reflexivity",
+      "text": "The researcher discussed positionality.",
+      "paragraph": 1,
+      "negated": false
+    },
+    {
+      "id": "cue-17",
+      "study_design": "qualitative",
+      "criterion": "context",
+      "text": "Interviews were never recorded.",
+      "paragraph": 1,
+      "negated": true
+    },
+    {
+      "id": "cue-18",
+      "study_design": "qualitative",
+      "criterion": "interpretation",
+      "text": "We described our objectives.",
+      "paragraph": null
+    }
+  ]
+}

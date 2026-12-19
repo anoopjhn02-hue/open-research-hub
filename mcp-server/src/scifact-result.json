@@ -1,0 +1,51 @@
+{
+  "dataset": "BEIR SciFact test",
+  "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "documents": 5183,
+  "queries": 300,
+  "positive_pairs": 339,
+  "excerpt_chars": 1200,
+  "hub": {
+    "at_3": {
+      "missed": 106,
+      "recall": 0.626944,
+      "mrr": 0.58,
+      "ndcg": 0.584101
+    },
+    "at_10": {
+      "missed": 69,
+      "recall": 0.751778,
+      "mrr": 0.602206,
+      "ndcg": 0.632408
+    },
+    "build_ms": 6511,
+    "query_ms": 6181
+  },
+  "bm25": {
+    "at_3": {
+      "missed": 97,
+      "recall": 0.66,
+      "mrr": 0.603333,
+      "ndcg": 0.612341
+    },
+    "at_10": {
+      "missed": 68,
+      "recall": 0.751611,
+      "mrr": 0.61954,
+      "ndcg": 0.646913
+    },
+    "build_ms": 404,
+    "query_ms": 481
+  },
+  "paired_ndcg_at_10": {
+    "hub_minus_bm25": -0.014505,
+    "bootstrap_95": [-0.035602, 0.006547],
+    "resamples": 10000,
+    "seed": 42
+  },
+  "runtime": {
+    "node": "v24.19.0",
+    "platform": "win32",
+    "arch": "x64"
+  }
+}

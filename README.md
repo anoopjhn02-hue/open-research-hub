@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**46 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**48 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -63,6 +63,12 @@ Ask your assistant to call **verify_research_links** with one of these inputs.
 | `10.1111/2041-210x.12674` | `dataset_doi` = `10.5061/dryad.d0gm2` | Which direction does the registered relation point? |
 
 The tool checks one public GitHub repository and one DataCite record per call. Omit a candidate to use the first suitable discovery result. It reports matching lines, registry relations, unavailable sources and missing identifiers separately. Reciprocal links are evidence of a reference. They cannot establish original authorship, actual dataset use, or reproducibility.
+
+### Research validation and benchmarking
+
+Ask “Run run_research_benchmark with include_cases=true and explain the missed evidence in my language.” This local check compares search, screening, appraisal cues and citation handling against 55 fixed cases. Matching the reference includes two known misses.
+
+Use `get_benchmark_report` with `{}` to see the recorded SciFact comparison. The Hub found at least one judged paper in the first ten results for 231 of 300 English questions. The local BM25 reference did so for 232. See the [results and reproduction commands](BENCHMARK-RESULTS.md), [study plan](BENCHMARK-PROTOCOL.md) and [research brief](BENCHMARK-RESEARCH.md). These tools require no keys and read no personal library data.
 
 ### Research quality assessment
 

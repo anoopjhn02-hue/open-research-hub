@@ -23,7 +23,7 @@ import { searchLibrary, researchAssets } from "./library.js";
 import { z } from "zod";
 import { domains } from "./clients.js";
 import { search, details, full, citations, latest } from "./tools.js";
-const server = new McpServer({ name: "open-research-hub", version: "0.11.0" });
+const server = new McpServer({ name: "open-research-hub", version: "0.12.0" });
 const limit = z.number().int().min(1).max(25).optional(), domain = z.enum(Object.keys(domains)), id = z.string().trim().min(1).max(300);
 async function reply(job) {
     try {
@@ -209,7 +209,18 @@ server.registerPrompt("study_paper", {
         },
     ],
 }));
+import { validationSchema, validation, publicReport } from "./validation.js";
 const localRead = { readOnlyHint: true, openWorldHint: false };
+server.registerTool("run_research_benchmark", {
+    description: "Run frozen offline regression cases for retrieval, screening, quality cues and citations. Matching baseline includes known errors. Optionally show per-case results.",
+    inputSchema: validationSchema.shape,
+    annotations: localRead,
+}, (p) => reply(validation(p)));
+server.registerTool("get_benchmark_report", {
+    description: "Read historical BEIR SciFact retrieval results with BM25 comparison, paired uncertainty and limits. No live search.",
+    inputSchema: {},
+    annotations: localRead,
+}, () => reply(Promise.resolve(publicReport)));
 const localWrite = {
     readOnlyHint: false,
     destructiveHint: false,

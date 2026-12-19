@@ -19,6 +19,17 @@ try {
   const tools = await client.listTools(),
     { resources } = await client.listResources();
   assert.equal(resources.length, 6);
+  const regression = await client.callTool({
+    name: "run_research_benchmark",
+    arguments: {},
+  });
+  assert.equal(regression.structuredContent.matches_baseline, true);
+  const aggregate = await client.callTool({
+    name: "get_benchmark_report",
+    arguments: {},
+  });
+  assert.equal(aggregate.structuredContent.documents, 5183);
+  assert.equal(aggregate.structuredContent.queries, 300);
   const indexes = await client.callTool({
     name: "list_research_indexes",
     arguments: {},

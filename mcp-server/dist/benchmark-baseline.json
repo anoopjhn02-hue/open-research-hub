@@ -1,0 +1,495 @@
+{
+    "fixture_version": "1.0.0",
+    "fixture_sha256": "3d069c19d3fd9a27b9437c96512113baf14d543f1609b3757d8bcc054c43cd16",
+    "corpus_sha256": "ebc96808c75d61c0f6ac1821b1c61d1072593087960f8bcc9805649cf0f0a789",
+    "scope": "Frozen synthetic regression cases only. Retrieval averages include zero hits and report empty relevance separately. Screening pools document decisions. Negation and locator denominators use labeled positive passages. Undefined rates are null. No scientific validity or field accuracy claim.",
+    "retrieval": {
+        "queries": 14,
+        "judged_queries": 12,
+        "k": 3,
+        "precision_at_k": 0.5555555555555555,
+        "recall_at_k": 0.9583333333333334,
+        "mrr_at_k": 1,
+        "ndcg_at_k": 0.9677622660637882,
+        "abstention": {
+            "correct": 2,
+            "total": 2,
+            "rate": 1
+        },
+        "cases": [
+            {
+                "id": "ret-1",
+                "relevant": ["c1", "c2"],
+                "ranked": ["c1", "s4", "s3"],
+                "precision": 0.3333333333333333,
+                "recall": 0.5,
+                "reciprocal_rank": 1,
+                "ndcg": 0.6131471927654584
+            },
+            {
+                "id": "ret-2",
+                "relevant": ["c4"],
+                "ranked": ["c4", "c3", "e2"],
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-3",
+                "relevant": ["h1", "h2"],
+                "ranked": ["h1", "h2"],
+                "precision": 0.6666666666666666,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-4",
+                "relevant": ["h3", "h4"],
+                "ranked": ["h3", "h4"],
+                "precision": 0.6666666666666666,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-5",
+                "relevant": ["e1", "e2"],
+                "ranked": ["e1", "e2"],
+                "precision": 0.6666666666666666,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-6",
+                "relevant": ["e3", "e4"],
+                "ranked": ["e3", "e4"],
+                "precision": 0.6666666666666666,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-7",
+                "relevant": ["p1", "p2"],
+                "ranked": ["p1", "p2"],
+                "precision": 0.6666666666666666,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-8",
+                "relevant": ["p3", "p4"],
+                "ranked": ["p3", "p4"],
+                "precision": 0.6666666666666666,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-9",
+                "relevant": ["g1", "g2"],
+                "ranked": ["g2", "g1"],
+                "precision": 0.6666666666666666,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-10",
+                "relevant": ["g3"],
+                "ranked": ["g3"],
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-11",
+                "relevant": ["s1", "s2"],
+                "ranked": ["s1", "s2"],
+                "precision": 0.6666666666666666,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-12",
+                "relevant": ["c3"],
+                "ranked": ["c3", "c4"],
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1,
+                "ndcg": 1
+            },
+            {
+                "id": "ret-13",
+                "relevant": [],
+                "ranked": [],
+                "precision": 0,
+                "recall": null,
+                "reciprocal_rank": null,
+                "ndcg": null
+            },
+            {
+                "id": "ret-14",
+                "relevant": [],
+                "ranked": [],
+                "precision": 0,
+                "recall": null,
+                "reciprocal_rank": null,
+                "ndcg": null
+            }
+        ]
+    },
+    "screening": {
+        "queries": 10,
+        "tp": 15,
+        "fp": 0,
+        "tn": 225,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "cases": [
+            {
+                "id": "screen-1",
+                "included": ["g1", "g2"],
+                "observed": ["g1", "g2"],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-2",
+                "included": ["e3", "g1", "g2"],
+                "observed": ["e3", "g1", "g2"],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-3",
+                "included": ["s3"],
+                "observed": ["s3"],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-4",
+                "included": ["h1"],
+                "observed": ["h1"],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-5",
+                "included": ["c1", "s3"],
+                "observed": ["c1", "s3"],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-6",
+                "included": ["e3", "e4"],
+                "observed": ["e3", "e4"],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-7",
+                "included": ["g3"],
+                "observed": ["g3"],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-8",
+                "included": [],
+                "observed": [],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-9",
+                "included": ["c4"],
+                "observed": ["c4"],
+                "missed": [],
+                "extra": []
+            },
+            {
+                "id": "screen-10",
+                "included": ["s1", "s2"],
+                "observed": ["s1", "s2"],
+                "missed": [],
+                "extra": []
+            }
+        ]
+    },
+    "quality": {
+        "examples": 18,
+        "cue": {
+            "tp": 12,
+            "fp": 0,
+            "tn": 6,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "accuracy": 1
+        },
+        "negation": {
+            "tp": 5,
+            "fp": 0,
+            "tn": 6,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "accuracy": 0.9166666666666666
+        },
+        "locator": {
+            "correct": 12,
+            "total": 12,
+            "rate": 1
+        },
+        "cases": [
+            {
+                "id": "cue-1",
+                "criterion": "limitations",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-2",
+                "criterion": "transparency",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-3",
+                "criterion": "measurement",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-4",
+                "criterion": "randomization",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-5",
+                "criterion": "deviations",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-6",
+                "criterion": "reporting",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-7",
+                "criterion": "confounding",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-8",
+                "criterion": "missing_data",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-9",
+                "criterion": "temporality",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-10",
+                "criterion": "search_strategy",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-11",
+                "criterion": "appraisal",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-12",
+                "criterion": "synthesis",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-13",
+                "criterion": "data_leakage",
+                "paragraph": 2,
+                "observed": [2],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-14",
+                "criterion": "validation",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": true,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-15",
+                "criterion": "replication",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            },
+            {
+                "id": "cue-16",
+                "criterion": "reflexivity",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": false,
+                "flagged": false,
+                "found": true
+            },
+            {
+                "id": "cue-17",
+                "criterion": "context",
+                "paragraph": 1,
+                "observed": [1],
+                "negated": true,
+                "flagged": true,
+                "found": true
+            },
+            {
+                "id": "cue-18",
+                "criterion": "interpretation",
+                "paragraph": null,
+                "observed": [],
+                "negated": false,
+                "flagged": false,
+                "found": false
+            }
+        ]
+    },
+    "citation": {
+        "fixture_sha256": "52bcf486c6b596574924c5cfc031402a3c8173a1195f7f270f12e36d491f392a",
+        "correct": 13,
+        "total": 13,
+        "cases": [
+            {
+                "id": "metadata-1",
+                "expected": "supplied_fields_match",
+                "observed": "supplied_fields_match"
+            },
+            {
+                "id": "metadata-2",
+                "expected": "supplied_fields_match",
+                "observed": "supplied_fields_match"
+            },
+            {
+                "id": "metadata-3",
+                "expected": "metadata_mismatch",
+                "observed": "metadata_mismatch"
+            },
+            {
+                "id": "metadata-4",
+                "expected": "metadata_mismatch",
+                "observed": "metadata_mismatch"
+            },
+            {
+                "id": "metadata-5",
+                "expected": "incomplete",
+                "observed": "incomplete"
+            },
+            {
+                "id": "metadata-6",
+                "expected": "not_found",
+                "observed": "not_found"
+            },
+            {
+                "id": "metadata-7",
+                "expected": "unavailable",
+                "observed": "unavailable"
+            },
+            {
+                "id": "metadata-8",
+                "expected": "doi_found",
+                "observed": "doi_found"
+            },
+            {
+                "id": "quote-1",
+                "expected": 1,
+                "observed": 1
+            },
+            {
+                "id": "quote-2",
+                "expected": 2,
+                "observed": 2
+            },
+            {
+                "id": "quote-3",
+                "expected": null,
+                "observed": null
+            },
+            {
+                "id": "quote-4",
+                "expected": null,
+                "observed": null
+            },
+            {
+                "id": "quote-5",
+                "expected": null,
+                "observed": null
+            }
+        ]
+    }
+}

@@ -115,11 +115,10 @@ async function relation(from: string, target: string) {
     return { from, to: target, source, status: "unavailable" };
   }
 }
-export async function verifyCitation(input: z.input<typeof citationSchema>) {
-  const p = citationSchema.parse(input),
-    key = doi(p.doi);
-  const sources = [await lookup(key, "Crossref")];
-  if (!sources[0].data) sources.push(await lookup(key, "DataCite"));
+export function compareMetadata(
+  p: z.infer<typeof citationSchema>,
+  sources: Lookup[],
+) {
   const metadata = sources.at(-1)?.data;
   const checks = [];
   for (const field of [
@@ -154,6 +153,14 @@ export async function verifyCitation(input: z.input<typeof citationSchema>) {
         : checks.some((c) => c.status === "unknown")
           ? "incomplete"
           : "supplied_fields_match";
+  return { checks, status };
+}
+export async function verifyCitation(input: z.input<typeof citationSchema>) {
+  const p = citationSchema.parse(input),
+    key = doi(p.doi);
+  const sources = [await lookup(key, "Crossref")];
+  if (!sources[0].data) sources.push(await lookup(key, "DataCite"));
+  const { checks, status } = compareMetadata(p, sources);
   const [reference, quotation] = await Promise.all([
     p.citing_doi ? relation(doi(p.citing_doi), key) : undefined,
     p.quote
