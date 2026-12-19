@@ -1,4 +1,4 @@
-"""Validate the four project agents without starting Codex or contacting a model."""
+"""Validate project agents without starting Codex or contacting a model."""
 
 from pathlib import Path
 
@@ -14,7 +14,7 @@ except ModuleNotFoundError:  # Python 3.10 with pytest's TOML dependency
 AGENTS = Path(__file__).resolve().parents[1] / ".codex" / "agents"
 
 
-@pytest.mark.parametrize("role", ["research", "implementation", "qa", "devops"])
+@pytest.mark.parametrize("role", ["research", "implementation", "qa", "devops", "visual_planner"])
 def test_agent_role(role):
     path = AGENTS / f"{role}.toml"
     with path.open("rb") as stream:

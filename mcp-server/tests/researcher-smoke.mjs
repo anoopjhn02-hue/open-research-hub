@@ -20,6 +20,38 @@ export async function checkResearcherTools(client, home) {
     passages: example.passages,
   });
   assert.equal(checked.status, "matched");
+  const practice = await call("prepare_viva", example);
+  assert.equal(practice.questions.length, 1);
+  assert(!("hints" in practice));
+  const revealed = await call("prepare_viva", { ...example, reveal: true });
+  assert.equal(revealed.hints[0].trace.trace_id, trace.trace_id);
+  const cards = await call("create_research_flashcards", example);
+  assert.equal(cards.cards[0].trace.trace_id, trace.trace_id);
+  assert(cards.anki_tsv.includes("#separator:Tab"));
+  const oral = await client.getPrompt({
+    name: "viva_practice",
+    arguments: { topic: "Study design" },
+  });
+  assert.match(oral.messages[0].content.text, /prepare_viva/);
+  for (const style of ["apa", "ieee", "mla"]) {
+    const refs = await call("format_citations", {
+      style,
+      items: [
+        {
+          id: "one",
+          title: "Campus sound",
+          authors: [{ family: "Morgan", given: "Alex" }],
+          year: 2024,
+          venue: "Example Journal",
+          volume: "2",
+          issue: "3",
+          pages: "12-15",
+        },
+      ],
+    });
+    assert.match(refs.bibliography[0], /Morgan/);
+    assert.equal(refs.bibliography_ids[0], "one");
+  }
   const outline = await call("prepare_student_brief", {
     ...example,
     title: "Classroom noise",

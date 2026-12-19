@@ -2,9 +2,9 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The Hub preserves source text in its published language. Your AI client decides how to explain it.
 
-**56 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
+**59 MCP tools in this checkout · 6 subject collections · 600 papers in the first snapshot**
 
-Version 0.15.0 adds [claim mapping and student briefs](#claim-mapping-and-student-briefs) alongside [hybrid search](#hybrid-research-search) and the [researcher upgrades](#researcher-upgrades).
+Version 0.16.0 adds [viva practice, research flashcards and citation formatting](LEARNING-GUIDE.md). Start with [claim mapping and student briefs](#claim-mapping-and-student-briefs) alongside [hybrid search](#hybrid-research-search) and the [researcher upgrades](#researcher-upgrades).
 
 ## Connect in one step
 
