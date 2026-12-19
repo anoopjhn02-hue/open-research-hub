@@ -7,11 +7,53 @@ export async function checkResearcherTools(client, home) {
     return JSON.parse(r.content[0].text);
   }
   const benchmark = await call("get_benchmark_report", {});
+  const planner = "plan_research_workflow";
+  const inventory = new Set(
+    (await client.listTools()).tools.map((t) => t.name),
+  );
+  for (const goal of [
+    "thesis",
+    "project",
+    "assignment",
+    "presentation",
+    "evidence",
+    "review",
+    "viva",
+    "flashcards",
+    "citations",
+  ]) {
+    const route = await call(planner, { goal, detail: "full" });
+    for (const step of route.steps) {
+      if (step.tool !== null) assert(inventory.has(step.tool), step.tool);
+    }
+  }
+  const coach = await client.getPrompt({
+    name: "research_coach",
+    arguments: { request: "Plan my presentation" },
+  });
+  assert.match(coach.messages[0].content.text, /plan_research_workflow/);
+  const evaluation = await call("evaluate_research_workflows", {});
+  assert.deepEqual(evaluation.failed_ids, []);
+  assert.equal(evaluation.passed, evaluation.total);
+  assert(
+    evaluation.total >= 28 && evaluation.compact_bytes < evaluation.full_bytes,
+  );
+  assert(!("cases" in evaluation));
+  // The test client, not the server, drives the tool calls and human decisions.
+  const completed = [];
+  async function advance(name) {
+    const state = await call(planner, { goal: "project", completed });
+    assert.equal(state.next.tool, name);
+    completed.push(state.next.id);
+  }
+  await advance("explore_research_topics");
   const discovery = await call("explore_research_topics", {
     query: "student learning",
     limit: 5,
   });
   assert(discovery.papers.length > 0 && discovery.papers.length <= 5);
+  await advance(null);
+  await advance("frame_research_question");
   const framed = await call("frame_research_question", {
     topic: "feedback",
     unit: "students",
@@ -19,6 +61,8 @@ export async function checkResearcherTools(client, home) {
     aim: "explore",
   });
   assert(framed.methods.length >= 2);
+  await advance(null);
+  await advance("plan_thesis_project");
   const thesis = await call("plan_thesis_project", {
     question: framed.question,
     method: "review",
@@ -37,6 +81,61 @@ export async function checkResearcherTools(client, home) {
     arguments: { topic: "Feedback" },
   });
   assert.match(planning.messages[0].content.text, /plan_thesis_project/);
+  await advance("hybrid_search");
+  const sources = await call("hybrid_search", {
+    query: "student feedback",
+    limit: 10,
+  });
+  assert(sources.results.length);
+  await advance(null);
+  // The student supplies an independent fictional passage for this exercise.
+  await advance("map_claim_evidence");
+  const exercise = {
+    claims: [{ id: "first", text: "Students reported faster feedback." }],
+    passages: [
+      {
+        tag: "[demo | Results]",
+        text: "Students did not report faster feedback.",
+      },
+    ],
+  };
+  const disputed = await call("map_claim_evidence", exercise);
+  assert(disputed.mappings[0].candidates[0].cautions.includes("negation"));
+  const pause = await call(planner, {
+    goal: "project",
+    completed,
+    blocked: true,
+  });
+  assert.equal(pause.next, null);
+  assert.equal(pause.pending.id, "project.inspect");
+  completed.pop();
+  exercise.claims[0].text = exercise.passages[0].text;
+  await advance("map_claim_evidence");
+  const revised = await call("map_claim_evidence", exercise);
+  await advance(null);
+  await advance("plan_research_workspace");
+  const slides = await call("plan_research_workspace", {
+    ...exercise,
+    format: "presentation",
+    title: "Feedback",
+  });
+  assert.equal(
+    slides.sections[0].trace.trace_id,
+    revised.mappings[0].candidates[0].trace.trace_id,
+  );
+  await advance("check_workspace_evidence");
+  const check = await call("check_workspace_evidence", {
+    ...exercise,
+    traces: [slides.sections[0].trace],
+  });
+  assert.equal(check.checks[0].status, "matched");
+  assert(check.checks[0].cautions.includes("negation"));
+  await advance(null);
+  await advance(null);
+  assert.equal(
+    (await call(planner, { goal: "project", completed })).status,
+    "complete",
+  );
   const example = {
     claims: [{ id: "c1", text: "The trial measured classroom noise." }],
     passages: [
