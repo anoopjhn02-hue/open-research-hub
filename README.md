@@ -2,7 +2,7 @@
 
 Find an open-access paper, follow its code and dataset links, and check which sources actually cite each other. The assistant explains the evidence in your language.
 
-**22 MCP tools · 6 subject collections · 600 papers in the first snapshot**
+**26 MCP tools · 6 subject collections · 600 papers in the first snapshot**
 
 ## Connect in one step
 
@@ -76,6 +76,23 @@ Try “Find two papers on federated learning in the bundled snapshot. Save the f
 | `remove_personal_paper` | Permanently delete one local record and its note with current id, revision and confirm=true. |
 
 The default file is `~/.open-research-hub/personal.sqlite`. To isolate projects or Zotero profiles, set `RESEARCH_HUB_HOME` to a separate absolute directory per profile. Stop all server instances before copying the file for backup. Data persists across upgrades. The database is unencrypted. Clients running as the same user share it by default. Tool inputs and results may reach your AI provider. Keep private material out of untrusted clients.
+
+### Persistent research memory
+
+Try this across two sessions with the same local database.
+
+1. “Use save_research_memory to remember a next_step for project Monsoon. Compare the rainfall measurements in our two papers.”
+2. In a new session ask “Use recall_research_memory for Monsoon. List my open questions and next steps. Check which findings still have sources.”
+3. After completing the comparison, save the result as a finding linked to the relevant personal paper IDs. Mark the original step resolved.
+
+| Tool | Inputs and behavior |
+| --- | --- |
+| `save_research_memory` | Exact project name, kind (question, finding, decision or next_step), content, optional tags and paper_ids. Findings require at least one saved personal paper. |
+| `recall_research_memory` | Project required. Returns active entries newest first. Filter by kind, id, tag, paper_id or content substring (query). Pass status=all to include resolved and superseded entries. Use next_offset as offset to page. |
+| `update_research_memory` | Project, id and current revision plus changed content, tags, paper_ids or status (active, resolved or superseded). Edits replace old values. To retain an outdated finding, mark it superseded and add its replacement separately. |
+| `forget_research_memory` | Project, id, revision and confirm=true remove one entry. Linked papers remain. |
+
+Memory lives in the same local SQLite database as the personal library. No chats are automatically recorded. Project names are case-sensitive filters, not access controls. Configure client approvals for writes and deletion. Only store text you want your client to recall. A paper link records your attribution and does not verify a claim. Removing a paper marks its link missing. Any text you saved separately remains until you edit or forget it.
 
 ### Connect Zotero Desktop (optional)
 

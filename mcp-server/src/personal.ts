@@ -57,7 +57,10 @@ export const filters = z.object({
   limit: z.number().int().min(1).max(25).optional(),
 });
 
-async function transaction<T>(write: boolean, fn: (db: DatabaseSync) => T) {
+export async function transaction<T>(
+  write: boolean,
+  fn: (db: DatabaseSync) => T,
+) {
   const dir =
     process.env.RESEARCH_HUB_HOME || join(homedir(), ".open-research-hub");
   if (!isAbsolute(dir))

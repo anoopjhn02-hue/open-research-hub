@@ -18,6 +18,10 @@ try {
   const { tools } = await client.listTools();
   assert(tools.some((t) => t.name === "verify_research_links"));
   for (const name of [
+    "save_research_memory",
+    "recall_research_memory",
+    "update_research_memory",
+    "forget_research_memory",
     "save_personal_paper",
     "search_personal_library",
     "update_personal_paper",
@@ -50,6 +54,55 @@ try {
   });
   assert.equal(personal.structuredContent.total, 1);
   assert(!JSON.stringify(personal).includes("private"));
+  const project = "test";
+  const memory = await client.callTool({
+    name: "save_research_memory",
+    arguments: { project, kind: "finding", content: "sample", paper_ids: [1] },
+  });
+  assert.equal(memory.structuredContent?.revision, 1, memory.content[0].text);
+  const resumed = new Client({ name: "resume", version: "1" });
+  try {
+    await resumed.connect(
+      new StdioClientTransport({
+        command: "npx",
+        args: ["-y", spec],
+        env: { ...process.env, RESEARCH_HUB_HOME: home },
+      }),
+    );
+    const state = await resumed.callTool({
+      name: "recall_research_memory",
+      arguments: { project },
+    });
+    assert.equal(
+      state.structuredContent.results[0].sources[0].doi,
+      "10.1234/test",
+    );
+    assert(!JSON.stringify(state).includes("private"));
+  } finally {
+    await resumed.close();
+  }
+  const ref = { project, id: 1, revision: 1 };
+  const changed = await client.callTool({
+    name: "update_research_memory",
+    arguments: { ...ref, status: "superseded" },
+  });
+  assert.equal(changed.structuredContent.revision, 2);
+  assert(
+    (
+      await client.callTool({
+        name: "forget_research_memory",
+        arguments: { ...ref, revision: 2 },
+      })
+    ).isError,
+  );
+  assert(
+    (
+      await client.callTool({
+        name: "forget_research_memory",
+        arguments: { ...ref, revision: 2, confirm: true },
+      })
+    ).structuredContent.removed,
+  );
   const offline = await client.callTool({
     name: "semantic_search",
     arguments: { query: "federated learning" },

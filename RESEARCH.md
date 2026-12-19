@@ -88,3 +88,14 @@ Online discovery samples one page per provider and reports failures separately. 
 The [Zotero Local API](https://www.zotero.org/support/dev/web_api/v3/local_api) supports offline reads from a running desktop client. The connector uses the [v3 collections and top-level items endpoints](https://www.zotero.org/support/dev/web_api/v3/basics) for user 0 on loopback only, with redirects disabled. It never opens Zotero's database. Searches return selected citation fields, and imports request only selected item keys. Year extraction is best effort. Verify unusual dates and individual author credits against the original record.
 
 Automated tests use temporary SQLite databases and simulated Zotero responses. To check a real installation, follow the [setup guide](README.md#connect-zotero-desktop-optional), import one test citation twice and confirm the second result says skipped. Compare the title and DOI with Zotero, restart the MCP client and search for the citation again.
+
+## Persistent research memory
+
+The [MCP tools specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) recommends human oversight of tool use. Memory is explicit and project-scoped. Each entry represents one assertion, question, decision or action. The server neither records conversations nor sends memory to external retrieval services. The client controls approvals and may transmit results to a model.
+
+SQLite transactions check revisions and validate personal paper IDs on write. Reference IDs remain visible after source deletion so a missing citation can be reviewed. The design deliberately avoids [cascading deletes](https://www.sqlite.org/foreignkeys.html#fk_actions) from papers to research notes. A revision is a concurrency check, not a stored copy. Resolved and superseded entries stay out of default retrieval. Forgetting removes the live row and cannot remove copies in backups or client transcripts.
+
+The MCP smoke test opens two independent server processes against a temporary database and checks retrieval of the linked DOI without personal notes. Optional Zotero checks use temporary databases as well.
+
+- Run `node mcp-server/tests/zotero-live.mjs --public` to test the v3 adapter against the [public collaborative scholarship library](https://www.zotero.org/groups/691/collaborative_scholarship_in_the_digital_humanities). Only the test redirects its requests to the public Web API. It sends no personal library data.
+- Run `node mcp-server/tests/zotero-live.mjs --local` with Zotero Desktop open and the local API enabled to exercise the loopback endpoint. It reads up to 25 items and imports one into a disposable database. It prints no titles or identifiers.

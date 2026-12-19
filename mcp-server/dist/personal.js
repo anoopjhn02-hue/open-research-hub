@@ -51,7 +51,7 @@ export const filters = z.object({
     offset: z.number().int().min(0).optional(),
     limit: z.number().int().min(1).max(25).optional(),
 });
-async function transaction(write, fn) {
+export async function transaction(write, fn) {
     const dir = process.env.RESEARCH_HUB_HOME || join(homedir(), ".open-research-hub");
     if (!isAbsolute(dir))
         throw new LibraryError("Use an absolute RESEARCH_HUB_HOME directory.");
