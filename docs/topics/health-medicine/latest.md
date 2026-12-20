@@ -1,5 +1,405 @@
 # Health Medicine
 
+### Correlation between glycemic control and cardio-metabolic risk factors in type 2 diabetes patients: Cross-sectional experimental study
+
+Faisal Ali, Lutfi Al-Maktari, Mariam Shakeebd, Noora Al-khaldid · 2026-12-20 · World Journal of Experimental Medicine
+
+DOI 10.5493/wjem.118234 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=118234&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E33D9484A3F6602AF9CD57A8242D1DABB0BF4A4101FB56620C
+
+Abstract unavailable.
+
+### Edukasi dan Konseling Kontrasepsi bagi Pasangan Usia Subur dalam Upaya Mendukung Keputusan Keluarga Berencana di Desa Tumbu-Tumbu Jaya
+
+Andriyani, Sulfayani, Irman Idrus, Yusnah Diansah, Shinta, Sri Yustin, Sri Yuliana, Mu’arifatun Nisa et al. · 2026-12-20 · JURNAL LENTERA ILMIAH PENGABDIAN MASYARAKAT
+
+DOI 10.52120/jlipm.v3i3003 | openalex | License cc-by
+
+https://ojs.q2lii.id/index.php/JLIPM/article/download/246/200
+
+Keluarga berencana memungkinkan pasangan merencanakan jumlah, jarak, dan waktu kehamilan, tetapi keputusan kontrasepsi di tingkat masyarakat dipengaruhi oleh pengetahuan, kekhawatiran terhadap efek samping, informasi yang keliru, dan komunikasi pasangan. Kegiatan pengabdian kepada masyarakat ini bertujuan memberikan edukasi dan konseling kontrasepsi berbasis pasangan kepada pasangan usia subur (PUS) di Desa Tumbu-Tumbu Jaya, Kecamatan Kolono Timur, Kabupaten Konawe Selatan, dalam rangkaian Praktik Lapangan Kebidanan Komunitas tahun 2026. Kegiatan dilaporkan secara deskriptif dan terdiri atas lima tahap: identifikasi kebutuhan bersama kader dan tenaga kesehatan, edukasi kelompok, konseling pasangan dengan prinsip pilihan terinformasi (informed choice) dan pengambilan keputusan bersama (shared decision-making), klarifikasi mitos dan fakta, serta penyampaian informasi akses layanan melalui kader. Penilaian kelayakan medis dan pemberian metode tetap menjadi kewenangan tenaga kesehatan. Evaluasi menggunakan pengamatan partisipasi dan catatan tanya jawab pelaksana. Dokumentasi yang tersedia tidak memuat jumlah PUS dan suami yang hadir, skor pengetahuan sebelum dan sesudah kegiatan,…
+
+### Artificial intelligence and prediagnostic computed tomography body composition in pancreatic cancer: An unresolved early-warning interval
+
+Ahmed Salman, Asmaa Awwad · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.129823 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=129823&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3B55A43AB3AE5A1D5A6E09F437753061A0F756439DDAB59CB
+
+Abstract unavailable.
+
+### Advances in the application of non-invasive imaging techniques for the diagnosis and treatment of liver cirrhosis
+
+Jia-Bao Tao, Wei Mao, Longxin Xiong · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.128526 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128526&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3D33DA175284CBCF0FC8F1349F60237D970669D06717AAAE1
+
+Abstract unavailable.
+
+### Application of artificial intelligence in gastroenterology and hepatology: Latest advances and future trends
+
+Tao-Jin Huang, Yuan Liu, Yong-Song Guan · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.128114 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128114&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E34A38E15197C0724EF0AC612C11961DED7F7FC3B658577758
+
+Abstract unavailable.
+
+### ChatGPT in pediatric ophthalmology: Comparative appraisal of free and paid versions using a multidomain expert framework
+
+Shweta Dhiman, Prolima Thacker, Maniar Ashini, Paromita Dutta, Savleen Kaur, Raj Vaishal Kenia, Logesh Balakrishnan, Chitaranjan Mishra et al. · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.127335 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127335&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A18F14F5043EEA9435B5375E6E91999EA38931498AE64CA6
+
+Abstract unavailable.
+
+### Methodological advances in understanding essential tremor: Integrating neuroimaging, genetics, and environmental exposure assessment
+
+Yu-Jie Zhao, Zi-Fan Zhu, Hao-gang LI, Yi-Xiang Huang, Mei Chen, Xiao-Hui Huang, Shu-Er Liu, Zheng Liu · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.127036 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127036&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3827BCD80F66B5743D29DE77D5413E184C544262EBF29B765
+
+Abstract unavailable.
+
+### Clinical outcomes after phacoemulsification in patients with concurrent pseudoexfoliation syndrome and diabetes mellitus
+
+Shaina, Mehul Shah, Puja Hingorani Bang, Aprajita Sinha, Shreya Shah, Hemlata Udenia · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.126507 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126507&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E35FC94EDE51995DFC1FBFB38070F0BF957938C7C8A40A6283
+
+Abstract unavailable.
+
+### Factors underlying differences in organ donation for transplantation among apparently homogeneous countries
+
+Francisca González Cohens, Fernando M Gonzalez · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.125060 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125060&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3437DE85EB2601157BFD9C2924D4585635D98BA69B9A43081
+
+Abstract unavailable.
+
+### Obesity and length of hospital stay in children undergoing surgery for adenotonsillar hypertrophy: A retrospective study in Chile
+
+Vezna Sabando Franulic, Osvaldo Arriagada Poblete, Nataly Droguett Droguett, Begoña Yarza, Margarita Fuentes Díaz, Karina Díaz Díaz · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.124989 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124989&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3E1FB5262B27C394AA5E22245C1D49BC139DDC3119C3AE37B
+
+Abstract unavailable.
+
+### Development of a risk prediction model for hemoptysis recurrence after bronchial artery embolization based on logistic regression analysis
+
+Hong-Jiang Zhu, Chang-Zheng Qu, Peng-Peng Zhao · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.124595 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124595&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E30F6F6387223C5E7CD2B9A44657FFD85C1FB3D73F51932CB4
+
+Abstract unavailable.
+
+### Prevalence and association of self-reported dry eye and gastroesophageal reflux symptoms in adults: A cross-sectional study
+
+Ali Mohammed Someili, Osama Ahmed Mobarki, Ahmed Najmi, Seba Y. Muzaiiadi, Osama A Alhazmi, Raum A Ayoub, Revan Arishi, Ohoud M Masmali et al. · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.121625 | openalex | License cc-by-nc
+
+https://doi.org/10.5662/wjm.121625
+
+Abstract unavailable.
+
+### Retromode imaging for quantitative mapping and phenotypic characterization of subretinal Drusenoid deposits in age-related macular degeneration: A multimodal methodological study
+
+Ramesh Venkatesh, Prathiba Hande, Vighnesh Shetty, Gaurav Malwe, Deepika Chennapura Parameswarappa, Vishma Prabhu, Rohit Shetty · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.121613 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=121613&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3F4E65A7F6EB5F2F29EB3A2BBD5EEE5BED84429447628D3A3
+
+Abstract unavailable.
+
+### Pharmacology and cardiometabolic impacts of the oral small-molecule glucagon-like peptide-1 receptor agonist orforglipron
+
+Kevan J English, Kritikka Ajit Kumar · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.121475 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=121475&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3066B84AA93F02FFDF10BF5ED30505ECACF3207A2A4FFC2D0
+
+Abstract unavailable.
+
+### Were we ready? Variability in design and implementation of triage policies during the COVID-19 pandemic
+
+Philip Berry, Sreelakshmi Kotha · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.121471 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=121471&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36A81EC9B2D1D26C305BF148A3C1F73F7A314D9B2F2DF01FA
+
+Abstract unavailable.
+
+### Pigmented fungiform papillae of the tongue and other mucocutaneous melanoses: Distinct conditions or manifestations of Laugier-Hunziker syndrome?
+
+Francisco Urbina, Emilio Sudy · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.119601 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=119601&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3EAC396D8A92FCDF76ACC3EF782B9130CB5F516D3DF45197B
+
+Abstract unavailable.
+
+### Artificial intelligence in medical education: Conceptual framework for competency, diligence, directions, and phased practical curriculum development
+
+Sunil Jain, Prem Kamal Jain, Vishal Marwaha · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.118029 | openalex | License cc-by-nc
+
+https://doi.org/10.5662/wjm.118029
+
+Abstract unavailable.
+
+### Impact of clinical and demographic characteristics on the age at death among Brazilian individuals with type 2 diabetes
+
+Lucas Casagrande Passoni Lopes, Mauro Wieczorek, Marina dos Santos de Carvalho Pinto, Carlos Antônio Negrato · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.117351 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=117351&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E32D88F06C43E92BC5B2C6429BA05F8042D02E1977B282EE76
+
+Abstract unavailable.
+
+### Point-of-care ultrasound-guided saline flush test and 4-point evaluation for confirmation and malposition detection of central venous catheter tip
+
+Ashutosh Kaushal, Anuj Jain, L. Pfokreni, Ujjwal Gupta, Rhea Thotungal, Jai Prakash Sharma, Saurabh Saigal, Sweta Kumari · 2026-12-20 · World Journal of Methodology
+
+DOI 10.5662/wjm.112506 | openalex | License cc-by-nc
+
+https://doi.org/10.5662/wjm.112506
+
+Abstract unavailable.
+
+### Sevoflurane and desflurane in ischemia-reperfusion injury: Direct and remote organ protection from experimental to clinical evidence
+
+Necmiye Şengel, Mustafa Arslan · 2026-12-20 · World Journal of Experimental Medicine
+
+DOI 10.5493/wjem.127933 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127933&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3F1068467A904A76D8B7F81A928156EC67060CF55981A3E6C
+
+Abstract unavailable.
+
+### Glomerular crescents in proliferative glomerular diseases and short-term renal outcomes: A retrospective cohort study
+
+Nihal Mohammed Sadagah, Muhammad Abdul Mabood Khalil, Hinda Hassan Khideer Mahmood, Bodoor Alahmadi, Wafaa Mohammed Alalyani, Abdullah M. Zain Aldeen, Turki Abdulrahman Hamdi, Ammar Elgadi et al. · 2026-12-20 · World Journal of Experimental Medicine
+
+DOI 10.5493/wjem.127829 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127829&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E30529D9E7E59A1073E9E3FEEDDBBA1F032A21342DFA5CFADD
+
+Abstract unavailable.
+
+### Modulation of activated coagulation factor XIII activity is associated with altered fibrin ultrastructure and protein release in injectable platelet-rich fibrin
+
+Anju Sangeeth, Naveen Jeyaraman, Ravichandran Venkatasalam, Arulkumar Nallakumarasamy, Sathish Muthu, Madhan Jeyaraman · 2026-12-20 · World Journal of Experimental Medicine
+
+DOI 10.5493/wjem.126998 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126998&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3177B23BD8E9CA5993795C7AC4630F6CFA961E25ED3851A43
+
+Abstract unavailable.
+
+### Comprehensive comparative characterization of physicochemical, biochemical, growth factor, and cytokine profiles of platelet-rich plasma variants
+
+Ravi Kerur, Rajesh Mane, Naveen Jeyaraman, Ravichandran Venkatasalam, Arulkumar Nallakumarasamy, Sathish Muthu, Madhan Jeyaraman · 2026-12-20 · World Journal of Experimental Medicine
+
+DOI 10.5493/wjem.126815 | openalex | License cc-by-nc
+
+https://doi.org/10.5493/wjem.126815
+
+Abstract unavailable.
+
+### Periodontal status and systemic interleukin-6 levels in stroke patients: A cross-sectional study
+
+Hanim Afzan Ibrahim, Nur Najla Qistina Kharul Nizam, Harishini Rajaratinam, Muhammad Hafiz Hanafi, Haslina Taib, Rabiatul Adawiyah Mohamad Noor, Nur Karyatee Kassim · 2026-12-20 · World Journal of Experimental Medicine
+
+DOI 10.5493/wjem.126679 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126679&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3C4B0990432813183F8877ABF527201959254AB6FA0FFFEB3
+
+Abstract unavailable.
+
+### Clinical factors associated with early vancomycin exposure target attainment in hospitalized children: A Bayesian therapeutic drug monitoring study
+
+Chi Kien Phung, Thi Nhung Vo, Pham Minh Chau Do, Tran Phuong Nga, Linh Phuong Nguyen, Manh Hung Vu, Thi Thao Nguyen, Thanh Hai Nguyen et al. · 2026-12-20 · World Journal of Experimental Medicine
+
+DOI 10.5493/wjem.126496 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126496&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E32E772489782305F98DDB1366B5F7D35A0EFB6B4CA28BF236
+
+Abstract unavailable.
+
+### Health Financing After Aid: The Economic Cost of Donor Withdrawal and Domestic Resource Mobilisation for HIV, Immunisation and Primary Healthcare in Nigeria, 2010-2025
+
+Attah Samuel ADEJOH, Suleiman Sayo Muazu · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25372091 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25372091
+
+This study examines the economic cost of donor withdrawal and the capacity for domestic resource mobilisation (DRM) to sustain HIV, immunisation and primary healthcare (PHC) services in Nigeria following the sharp reduction in United States foreign aid in 2025. Donor funding, particularly through PEPFAR and USAID, has historically financed over 70% of Nigeria's HIV response and a substantial share of immunisation and community health programmes. Using secondary data from 2010-2025 sourced from WHO Global Health Expenditure Database, Federal Ministry of Health budgets, UNAIDS, NPHCDA and National Bureau of Statistics, the study employed Interrupted Time Series (ITS), Autoregressive Distributed Lag (ARDL) model and Fiscal Space Analysis. Results revealed a significant structural break in 2025 following a 92% cut in USAID funding. External health expenditure fell by 38.6%, while domestic government health expenditure rose by only 11.2%, leaving a financing gap of $412 million for HIV alone in 2025. HIV treatment coverage stagnated at 89% after growing at 2.4% annually pre-shock, routine immunisation (DPT3) declined from 62% to 57%, and PHC utilisation fell by 14.3% in…
+
+### The Tripple Burden: Effect of Out-of-Pocket Expenditure, Medical Brain Drain and Health Infrastructure Deficit on Maternal Mortality in Nigeria, 2000Q1-2024Q4
+
+Attah Samuel ADEJOH, Suleiman Sayo Muazu · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25343066 | openalex | License cc-by
+
+https://zenodo.org/records/25343067/files/d26-kwa12.pdf
+
+This study examined the effect of the triple burden of healthcare financing, medical brain drain and health infrastructure deficit on maternal mortality ratio (MMR) in Nigeria from 2000 to 2024. The motivation stems from Nigeria's persistently high MMR of 512 deaths per 100,000 live births despite several interventions, and the need to quantify the simultaneous impact of financial, human resource and infrastructural failures. Anchored on Grossman's Health Demand Model, Lee's Push-Pull Migration Theory and Donabedian's Structure-Process-Outcome framework, the study employed the Autoregressive Distributed Lag (ARDL) bounds test approach. This was justified by mixed order of integration - MMR, OOPE, BRAIN_DRAIN and GOVT_HEALTH_EXP were I, while INFRA_DEFICIT and FEMALE_EDU were I. Data was sourced from World Development Indicators, NDHS, NBS and MDCN. The descriptive statistics showed mean MMR of 512.34, OOPE of 72.8% and annual emigration of 1,245 doctors. The correlation matrix revealed strong positive association between MMR and OOPE (0.784), BRAIN_DRAIN (0.713) and INFRA_DEFICIT (0.692) with no severe multicollinearity. The ARDL bounds test F-statistic of 7.842 exceeded the…
+
+### Comprehensive Anaesthetic Management for Esophageal Foreign Body Removal Procedure in the Tertiary Care Centre of Eastern Nepal: An Observational Study
+
+Rahul Chaudhary · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.18173394 | openalex | License cc-by
+
+https://zenodo.org/records/18173395/files/AJPN%2317.pdf
+
+Background: Esophageal Foreign Body (EFB) ingestion is a frequent emergency, particularly in children and neurologicallyimpaired adults. In resource-limited settings like Eastern Nepal, optimal anaesthetic management remains challenging due toinfrastructure constraints and lack of standardized protocols. Methods: This observational study at a Nepalese tertiary hospital analysed 40 EFB cases (ages 1 to 75 years) over two months. Using convenience sampling, we documented anaesthetic techniques, airway management and outcomes through structuredinterviews and medical records. Results: Paediatric cases comprised 55% of presentations. Coins (27.5%), chicken bones (17.5%) and fish bones (15%) weremost common, primarily lodged in upper esophagus (37.5%). Intravenous anaesthesia (60%) surpassed general anaesthesia(40%), with nasopharyngeal tubes (65%) preferred over endotracheal intubation (35%). Propofol (75%) and fentanyl (55%) weremainstay medications. Mean procedure duration was 15 to 20 minutes with Para oxygenation in 67.5% cases. Complication ratewas 17.5% (desaturation 10%, laryngospasm 5%). Conclusion: Resource-adapted anaesthetic approaches demonstrated safety in EFB removal,…
+
+### Edukasi Hipertensi pada Kelompok Usia 20–39 Tahun di Wilayah Kerja Puskesmas Kolaka
+
+Elma Elmika, Nur Afni, Sitti Nurfaidah, Ulni Ramadani Witak, Witrayani, Sri Rizki Amelia, Muhammad Hidayatullah, Bahar Basri · 2026-12-20 · JURNAL LENTERA ILMIAH PENGABDIAN MASYARAKAT
+
+DOI 10.52120/wpty6e64 | openalex | License cc-by
+
+https://ojs.q2lii.id/index.php/JLIPM/article/download/265/205
+
+Hipertensi merupakan faktor risiko utama penyakit kardiovaskular dan dapat ditemukan sejak usia produktif awal. Kegiatan pengabdian kepada masyarakat ini memberikan edukasi hipertensi kepada kelompok usia 20–39 tahun di wilayah kerja Puskesmas Kolaka, dan artikel ini bertujuan mendeskripsikan pelaksanaan kegiatan, karakteristik peserta, serta distribusi kategori pengetahuan pada evaluasi akhir. Kegiatan dilaksanakan pada 7–8 Mei 2026 di posyandu wilayah kerja Puskesmas Kolaka dan kantor Desa Lamokato melalui ceramah berbantuan presentasi, leaflet, poster, diskusi interaktif, dan pemeriksaan tekanan darah. Pengetahuan peserta dievaluasi dengan tes yang dikelompokkan ke dalam kategori baik, cukup, dan kurang; data yang tersedia hanya berupa distribusi kategori akhir sehingga dianalisis secara deskriptif (frekuensi dan persentase). Sebanyak 46 peserta terlibat, terdiri atas 10 laki-laki (21,74%) dan 36 perempuan (78,26%); 29 peserta (63,04%) berusia 30–39 tahun dan 17 peserta (36,96%) berusia 20–29 tahun. Evaluasi akhir menunjukkan 42 peserta (91,30%) berada pada kategori pengetahuan baik, 3 peserta (6,52%) cukup, dan 1 peserta (2,17%) kurang. Karena skor pre-test dan post-test…
+
+### Edukasi Gizi, Pengenalan Faktor Risiko, dan Yoga Prenatal bagi Ibu Hamil di Wilayah Pesisir Desa Tumbu-Tumbu Jaya
+
+Putri Rosanti Caesaria, Ayu Zulfikar, Selfi, Eliana, Citra, Astianta Anabela Gaharpung, Diah Pratiwi, Dian Pertiwi et al. · 2026-12-20 · JURNAL LENTERA ILMIAH PENGABDIAN MASYARAKAT
+
+DOI 10.52120/jlipm.v3i3005 | openalex | License cc-by
+
+https://ojs.q2lii.id/index.php/JLIPM/article/download/248/202
+
+Ibu hamil membutuhkan dukungan gizi, pengenalan faktor risiko dan tanda bahaya, serta aktivitas fisik yang aman, sementara di wilayah pesisir akses informasi dan layanan kesehatan dapat menjadi tantangan. Kegiatan pengabdian kepada masyarakat ini bertujuan memberikan edukasi gizi, edukasi faktor risiko dan tanda bahaya kehamilan, serta pengenalan yoga prenatal kepada ibu hamil di Desa Tumbu-Tumbu Jaya, Kecamatan Kolono Timur, Kabupaten Konawe Selatan, dalam rangkaian kegiatan Kebidanan Komunitas Program Studi Pendidikan Profesi Bidan Universitas Pelita Ibu tahun 2026. Sasaran adalah ibu hamil di wilayah desa tanpa kriteria risiko tertentu, sehingga peserta tidak diklasifikasikan sebagai kehamilan berisiko. Kegiatan dilaporkan secara deskriptif dan meliputi identifikasi kebutuhan bersama pemerintah desa, kader, dan tenaga kesehatan; edukasi gizi berbasis pangan lokal; edukasi faktor risiko dan tanda bahaya disertai skrining sederhana sesuai kewenangan; serta demonstrasi dan praktik yoga prenatal. Evaluasi menggunakan pengamatan partisipasi, tanya jawab, kemampuan menjelaskan kembali materi, dan kemampuan mengikuti gerakan. Dokumentasi yang tersedia tidak memuat jumlah dan…
+
+### Edukasi Perawatan Diri dan Deteksi Tanda Bahaya bagi Ibu Nifas Pasca Sectio Caesarea di Desa Tumbu-Tumbu Jaya
+
+Sulfianti A Yusuf, Nurhayati Kari, Ayustika Jayanti Kudaso, Yuyun Wulandari, Widiastuti, Siti Hasma, Nurlinsa, Helni et al. · 2026-12-20 · JURNAL LENTERA ILMIAH PENGABDIAN MASYARAKAT
+
+DOI 10.52120/jlipm.v3i3004 | openalex | License cc-by
+
+https://ojs.q2lii.id/index.php/JLIPM/article/download/247/201
+
+Ibu nifas pasca sectio caesarea (SC) membutuhkan dukungan perawatan diri setelah pulang ke rumah, meliputi perawatan luka operasi, pemenuhan nutrisi, mobilisasi bertahap, dan pengenalan tanda bahaya. Kegiatan pengabdian kepada masyarakat ini bertujuan memberikan edukasi dan demonstrasi perawatan diri kepada ibu nifas pasca SC beserta keluarga dan kader di Desa Tumbu-Tumbu Jaya, Kecamatan Kolono Timur, Kabupaten Konawe Selatan, pada tahun 2026. Kegiatan dilaporkan secara deskriptif dan terdiri atas lima tahap: identifikasi kebutuhan bersama kader dan tenaga kesehatan, edukasi dan demonstrasi perawatan luka, edukasi nutrisi berbasis pangan lokal, demonstrasi mobilisasi bertahap, serta edukasi tanda bahaya yang disertai diskusi dan pengulangan informasi oleh ibu (teach-back). Penilaian kondisi luka dan keputusan klinis tetap menjadi kewenangan tenaga kesehatan. Dokumentasi yang tersedia tidak memuat jumlah ibu, anggota keluarga, dan kader yang hadir, maupun skor pengetahuan sebelum dan sesudah kegiatan. Catatan pelaksana menunjukkan bahwa pertanyaan peserta terutama berkaitan dengan kekhawatiran terhadap luka ketika bergerak, pemilihan makanan setelah operasi, aktivitas yang boleh…
+
+### Edukasi dan Demonstrasi Perawatan Payudara serta Teknik Menyusui untuk Mendukung Kesiapan Menyusui Ibu di Desa Tumbu-Tumbu Jaya
+
+Via Zakiah, Iramaya Damayanti, Orin Desmita, Leli Isna Yanti, Desrianti, Sri Hastuti Bani, Ira Setiawati Kartika Dara, Novi Yulianti Sonaru et al. · 2026-12-20 · JURNAL LENTERA ILMIAH PENGABDIAN MASYARAKAT
+
+DOI 10.52120/88403d85 | openalex | License cc-by
+
+https://ojs.q2lii.id/index.php/JLIPM/article/download/249/203
+
+praktik menyusui dipengaruhi oleh pengetahuan, keterampilan, kondisi payudara, dan dukungan yang diterima ibu. Kegiatan pengabdian kepada masyarakat ini bertujuan memberikan edukasi dan demonstrasi perawatan payudara serta teknik menyusui kepada ibu di Desa Tumbu-Tumbu Jaya, Kecamatan Kolono Timur, Kabupaten Konawe Selatan, Sulawesi Tenggara, dalam rangkaian kegiatan Kebidanan Komunitas Program Studi Pendidikan Profesi Bidan Universitas Pelita Ibu tahun 2026. Kegiatan dilaporkan secara deskriptif. Tahapannya meliputi identifikasi kebutuhan melalui observasi serta diskusi dengan ibu, kader, dan tenaga kesehatan; edukasi interaktif; demonstrasi perawatan payudara, posisi, dan perlekatan; praktik ulang oleh ibu dengan umpan balik; serta diskusi masalah laktasi. Evaluasi menggunakan pengamatan praktik, diskusi, dan permintaan kepada ibu untuk menjelaskan kembali materi. Dokumentasi yang tersedia tidak memuat jumlah dan karakteristik peserta, skor pengetahuan sebelum dan sesudah kegiatan, maupun lembar penilaian keterampilan. Catatan pelaksana menunjukkan bahwa kebutuhan ibu mencakup posisi bayi, perlekatan, frekuensi menyusui, tanda kecukupan ASI, dan penanganan awal keluhan…
+
+### Рецептурно-технологические основы повышения пищевой ценности и конкурентоспособности мучных кондитерских изделий на базе вторичных ресурсов зернопереработки
+
+Азиза Мырзаханова, Гульмира Есенбаева · 2026-12-20 · InterConf
+
+DOI 10.51582/interconf.19-20.12.2026.032 | openalex | License cc-by-sa
+
+https://doi.org/10.51582/interconf.19-20.12.2026.032
+
+Abstract unavailable.
+
+### От детского сада к дому: партнёрство семьи и педагога в поддержке просьб с помощью PECS у детей 3–4 лет с РАС
+
+Ақбота Рәсіл, Зейнеп Бекбаева · 2026-12-20 · InterConf
+
+DOI 10.51582/interconf.19-20.12.2026.010 | openalex | License cc-by-sa
+
+https://doi.org/10.51582/interconf.19-20.12.2026.010
+
+Abstract unavailable.
+
+### Knowledge and Health Literacy Regarding BPJS Kesehatan among Fishing Communities in Malabero Urban Village, Bengkulu City
+
+Abelia Riski Alifta, Iqbal Rahmat Gani, Amilya Tria Lestari, Ahmmad Baldan, Fachry Alhilal · 2026-12-20 · MIMBAR: Jurnal Penelitian Sosial Dan Politik
+
+DOI 10.32663/bxj2jm54 | openalex | License cc-by-nc-sa
+
+https://journals.unihaz.ac.id/index.php/mimbar/article/view/5746
+
+Abstract unavailable.
+
+### Formulasi Body Lotion Alami Berbahan Lidah Buaya, Bunga Mawar, Dan Kulit Lemon Sebagai Solusi Perawatan Kulit Yang Menyegarkan
+
+Khansa Ufairah · 2026-12-20 · JURNAL ILMIAH MAHASISWA
+
+DOI 10.22373/14zd9j40 | openalex | License unknown
+
+https://publication.ar-raniry.ac.id/index.php/jim/article/download/475/365
+
+Abstract unavailable.
+
+### Gen-Z Students’ Health Information Literacy in the Use of Artificial Intelligence: An Analysis of the Big Six Model and Experiences of Health Anxiety
+
+M. Adrian Nastiar, Fransiska Timoria Samosir, Lailatus Sa’diyah, Araf Aliwijaya · 2026-12-20 · TADWIN: Jurnal Ilmu Perpustakaan dan Informasi
+
+DOI 10.19109/tadwin.v7i2.38114 | openalex | License cc-by-sa
+
+https://doi.org/10.19109/tadwin.v7i2.38114
+
+Abstract unavailable.
+
+### Dietary quality and associated factors among elderly persons receiving Social Assistance Grant for Empowerment (SAGE) in Gulu and Kole districts, Northern Uganda
+
+Jasper Omoko, Sunday Mark Oyet, Bonny Aloka, Solomon Olum, Duncan Ongeng · 2026-12-19 · BMC Nutrition
+
+DOI 10.1186/s40795-026-01592-x | openalex | License cc-by-nc-nd
+
+https://doi.org/10.1186/s40795-026-01592-x
+
+Abstract unavailable.
+
+### Factors influencing cervical cancer screening participation and HPV-vaccination uptake among Syrian-Dutch women: a qualitative study
+
+Nadien Haitham Salam Al-Rubaie, Tharsini Veeravagu, Mart L. Stein, Josina L.I. van Wijk, Rik Crutzen, Aura Timen, Nora Hamdiui · 2026-12-19 · BMC Public Health
+
+DOI 10.1186/s12889-026-30238-7 | openalex | License cc-by
+
+https://doi.org/10.1186/s12889-026-30238-7
+
+Background In the Netherlands, a free national cervical cancer (CC) screening program is available for women aged 30 to 60 years. Participation rates in the CC screening program are lower among Turkish- and Moroccan-Dutch women compared to native-Dutch women. However, specific data on Syrian-Dutch women is lacking. It is unclear how Syrian-Dutch women decide whether to participate in CC screening and HPV-vaccination in the Dutch context. This study aims to explore how and why Syrian-Dutch women decide to participate in the Dutch national CC screening program and whether to vaccinate their children against HPV. Methods Twelve semi-structured interviews were conducted with Syrian-Dutch women aged 30–60 or having a daughter between 9–26 years, between March and July 2023. The interview guide was based on the Health Belief Model, the Reasoned Action Approach, and Betancourt's Model of Culture and Behavior. The interviews were audio recorded, transcribed verbatim and thematically analyzed. Results Overall, participants had a positive attitude towards CC screening and HPV-vaccination program uptake. Participants indicated barriers for participation like a lack of knowledge about…
+
+### Evaluasi Rasionalitas Penggunaan Antibiotik pada Pasien ISPA di Puskesmas Bahaur Hilir Kabupaten Pulang Pisau
+
+Vieni Fitria, Nur Hidayah, Raihanah Raihanah, Dewi Susanti Atmaja · 2026-12-19 · Jurnal Farmasi Syifa
+
+DOI 10.63004/jfs.v5i1.2030 | openalex | License cc-by-nc
+
+https://doi.org/10.63004/jfs.v5i1.2030
+
+Abstract unavailable.
+
 ### Impacts of paroxetine-based psychological intervention on blood pressure and depression in patients with hypertension and comorbid depression
 
 Ying Zhang, Dong-Sheng Liu · 2026-12-19 · World Journal of Psychiatry
@@ -270,6 +670,146 @@ https://doi.org/10.5498/wjp.118405
 
 Abstract unavailable.
 
+### What are the most effective interventions for treating opioid use disorder in incarcerated individuals?
+
+Tripdatabase · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401703 | openalex | License cc-by-nc
+
+https://doi.org/10.5281/zenodo.25401703
+
+Abstract unavailable.
+
+### Effectiveness of Social Support Interventions for Pain Relief and Quality of Life among Adults with Low Back Pain: A Scoping Review of Randomized Controlled Trials
+
+Ethelbert C. Agu, Philip Chukwuemeka Mefoh, Chiagoziem Isaac Aneke, Onyedikachi C. Nnamchi, Morenike Esther Olaleru, Loveth Nworie · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401605 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401605
+
+Aging is a very critical stage of human development because it is often accompanied by accumulationof wisdom from lived experiences. However, it also comes with a range of health-related challenges. As some people get older, they commonly experience increased risk of chronic diseases, weakenedimmunity, decreased bone density and muscle mass, memory loss, slower mental processing, sensoryimpairments, as well as mobility and balance issues. One prominent health condition faced by agingadults is the low back pain which threatens their quality of life and overall wellbeing. This systematicreview explored the role of social support in reducing pain and enhancing quality of life among adults,as evidenced by findings from randomized controlled trials. Relevant literature were obtained byconducting a broad search from PsycINFO and Medline databases. Using some sets of predeterminedsearch terms, Boolean operators, inclusion and exclusion criteria five relevant studies were selectedfor analysis. The results revealed diverse ways in which social support intervention can help attenuatethe pain of adults such as Facebook group peer support, coach-led programs or family support. Whilethe…
+
+### Music, Medicine, and What the Third Grader Knew
+
+Thomas F Heston · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25400906 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400906
+
+Music, Medicine, and What the Third Grader Knew is a musical essay that pairs a short reflective essay with the piano score Bells, composed by the author in the third grade (© 1971). Written from the perspective of a physician after decades of clinical practice, the essay considers how the simple beauty first found in childhood, here a fascination with music and the joy of harmony, stays meaningful through a medical career. Medicine brings the full breadth of human experience, from first breaths to last, from gratitude to grief, and that breadth can at times overwhelm. The essay argues that staying connected to childhood wonder is more than a refuge in hard times: it sustains curiosity, keeps a sense of continuity with one's earlier self, and supports an ongoing search for harmony in music, in medicine, and in life. The work continues the author's series of musical essays connecting music and medicine, following The Beholder.
+
+### Restoring The Midfoot Architecture After Lisfranc Injuries With Open Reduction And Internal Fixation: A Prospective Observational Study
+
+Zahir-Ul Islam, Ahasan Habib, Mohammad Lockman, K. M. Taufiqur Rahman, Ahmad Hussain Siddique, Mahfuzul Hoque · 2026-12-19 · The Planet
+
+DOI 10.5281/zenodo.25400124 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400124
+
+Restoring The Midfoot Architecture After Lisfranc Injuries With Open Reduction And Internal Fixation: A Prospective Observational Study
+
+### Lumbar Disc Herniation - A Paradigm Shift Toward Full-Endoscopic Spine Surgery: A Prospective Observational Study
+
+Shariful Islam, Mohammed Abdul Kadir, Mohammad Aminul Islam, Balayet Hossain, Ahasan Habib, Abdul Awal · 2026-12-19 · The Planet
+
+DOI 10.5281/zenodo.25400112 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400112
+
+Lumbar Disc Herniation - A Paradigm Shift Toward Full-Endoscopic Spine Surgery: A Prospective Observational Study
+
+### Clinical Presentation and Therapeutic Management of Placenta Previa at Dhaka Medical College Hospital
+
+Amrin Salam, Shamima Begum · 2026-12-19 · The Planet
+
+DOI 10.5281/zenodo.25400102 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400102
+
+Clinical Presentation and Therapeutic Management of Placenta Previa at Dhaka Medical College Hospital
+
+### Comparison of Shear Bond Strength of Orthodontic brackets over polished and unpolished enamel surface: In Vitro Study
+
+Zafrina Islam, Muhammad Muktadir Hossain, Sarah Rahman, Mahobubur Rahman, Muhammad Saifur Rahman, Asraqur Rahman Raihan · 2026-12-19 · The Planet
+
+DOI 10.5281/zenodo.25400085 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400085
+
+Comparison of Shear Bond Strength of Orthodontic brackets over polished and unpolished enamel surface: In Vitro Study
+
+### NT-pro is an important Biochemical marker which is associated with detecting the severity of Heart failure
+
+Sudip Barua, Sushanta Barua, Abu Towab, Goutom Chandra Bhowmik, Haripada Roy · 2026-12-19 · The Planet
+
+DOI 10.5281/zenodo.25400079 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400079
+
+NT-pro is an important Biochemical marker which is associated with detecting the severity of Heart failure
+
+### Pattern of Referral of Obstetric Emergency Cases to ICU (Intensive Care Unit) and Their Outcome
+
+Jasmin Rahman, Suraya Sharmin, Rasheduzzman, Qazi Salah Uddin Rijon, Nazma Akter Ripa · 2026-12-19 · The Planet
+
+DOI 10.5281/zenodo.25400069 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400069
+
+Pattern of Referral of Obstetric Emergency Cases to ICU (Intensive Care Unit) and Their Outcome
+
+### Prevalence and Risk Factors of Infertility Among Women of Reproductive Age Attending MFSTC 100 Bedded Mother &amp; Child Health Hospital, Dhaka, Bangladesh
+
+Irine Parvin, A K M Shahjanur Alam, Saher Seraj, Munmun Ferjana · 2026-12-19 · The Planet
+
+DOI 10.5281/zenodo.25400018 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400018
+
+No title provided
+
+### Clinical Outcome of Locking Plate Versus Intramedullary Nail in Extra-Articular Distal Tibial Fractures
+
+Mushfique Manjur, Masud Rana, Anwarul Kabir Khan, Tanvir Naz Chowdhury, Asif Deen Ahmed · 2026-12-19 · The Planet
+
+DOI 10.5281/zenodo.25400008 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400008
+
+Clinical Outcome of Locking Plate Versus Intramedullary Nail in Extra-Articular Distal Tibial Fractures
+
+### SignalGuard-ABSM: An Adaptive Balancing Scaling Model for Temporally Stable ECG Signal-Quality Probability Streams
+
+Parthib Ghosh · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25396482 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25396482
+
+This preprint introduces SignalGuard-ABSM, a lightweight, causal, label-free, logit-domain post-processing framework for improving the temporal stability of ECG signal-quality classification outputs. The study investigates probability fluctuations in frame-wise ECG quality classifiers, where successive predictions may alternate between clean and noisy states despite relatively consistent underlying signal conditions. SignalGuard-ABSM addresses this issue through a signed rational logit transformation followed by recursive blending of the transformed previous state and the current model logit. The framework operates without retraining the underlying classifier. The proposed method is evaluated using the MIT-BIH Arrhythmia Database and MIT-BIH Noise Stress Test Database. Experiments employ two frozen classifiers: Logistic Regression and Random Forest, and compare ABSM against raw predictions, causal Moving Average (MA), and Exponential Moving Average (EMA) baselines. Synthetic baseline wander, muscle artifact, and electrode motion noise are introduced at multiple signal-to-noise ratios. Across eight held-out test records, ABSM reduces temporal probability roughness by 23.6% for…
+
+### Parent-reported allergy is common among schoolchildren in Yogyakarta, Indonesia, with temperature as the leading perceived trigger
+
+Anna Wahyuni Widayanti, Akhmad Abdil Haq, Ahmad Nuha Raihan, Yana Muliana, Laily Herawati, Raizka Nabillah Qatrunnada, Alya Salsabila Dewantho, Kumala Alsya Mulia et al. · 2026-12-19 · Pharmacy Reports
+
+DOI 10.51511/pr.135 | openalex | License cc-by
+
+https://doi.org/10.51511/pr.135
+
+Allergic diseases are a considerable burden among schoolchildren, but Indonesian evidence on perceived triggers and physician diagnosis across school levels remains limited. This study aimed to determine the frequency of parent-reported allergy, reported physician diagnosis, perceived triggers, and symptoms among students at three school levels. This cross-sectional survey used two-stage cluster sampling of elementary, junior high, and senior high schools in the Special Region of Yogyakarta in 2023-2024. Parents or guardians completed a digital questionnaire, and the data were analyzed descriptively. Among 870 students, allergy was reported for 78/154 (50.65%) elementary, 116/372 (31.18%) junior high, and 155/344 (45.06%) senior high school students. Of the 349 students with reported allergy, 195 (55.87%) had a reported physician diagnosis and 205 (58.74%) had a family history of allergy. Temperature was the most frequently reported trigger (167/349; 47.85%), followed by house dust (37.54%) and food (32.09%). Urticaria and rhinitis were the most common symptoms. In conclusion, parents reported allergy in about one-third to one-half of students, but only about half of these cases…
+
+### Exploring dissemination and use of maternal clinical guidelines in primary health care facilities: A qualitative study from two counties in Kenya
+
+Erato Atsali, Doreen Kaura, Mark W. Tomlinson, Linnea Stansert Katzen · 2026-12-19 · African Journal of Primary Health Care &amp; Family Medicine
+
+DOI 10.4102/phcfm.v18i1.5314 | openalex | License cc-by
+
+https://doi.org/10.4102/phcfm.v18i1.5314
+
+Background: Maternal clinical guideline (MCG) dissemination and its use are one strategy to improve the quality of care for women. Often, guidelines do not reach the intended users at a primary health care (PHC) level, and sometimes they are disseminated but not utilised. Aim: This article will discuss key stakeholders’ experiences of the dissemination and use of MCGs at PHC. Setting: The study was conducted in Nyamira and Nairobi Counties in Kenya. Methods: An explanatory descriptive multiple case study approach was utilised to explore the dissemination and use of guidelines among stakeholders in two counties. Stakeholders were preselected from two counties: two County Nursing Officers (CNOs), two Reproductive Health Coordinators (RHCs) and two County Clinical Officers (CCOs). Individual interviews were conducted with six key stakeholders until data saturation was attained. Deductive thematic analysis was used to analyse the data. Results: Four main themes emerged following a thematic analysis: (1) dissemination strategies, (2) facilitators for dissemination, (3) barriers for dissemination and (4) monitoring and evaluation of MCGs. Conclusion: The findings of this study…
+
 ### Conducting research at a private practice or hospital
 
 Marule Paul Kgagudi · 2026-12-19 · Journal of the Colleges of Medicine of South Africa
@@ -300,702 +840,162 @@ https://doi.org/10.4102/hsag.v31i0.3365
 
 Background: Psychosocial hazards are linked to work-related stress, high workload, long working hours, shift work, fatigue and occupational injuries and are closely connected with health disorders such as depression and anxiety that can affect workers’ mental and physical functioning. Train drivers in South Africa are exposed to numerous psychosocial hazards, including traumatic events, demanding shift schedules and deteriorating infrastructure. Aim: The study aimed to explore and describe the experiences of workers with psychosocial hazards in a commuter railway company in Gauteng, South Africa. Setting: A contextual study carried out at a commuter railway company situated in Gauteng province, South Africa. Methods: A descriptive qualitative research design was followed. Managers (N = 9), train drivers (N = 19) and occupational health practitioners (N = 2) were purposively sampled. Data were collected through individual semi-structured interviews and focus group discussions and analysed using thematic analysis. Ethical considerations and trustworthiness were adhered to. Results: Participants experienced a deteriorating physical work environment with limited support systems. Long…
 
-### Hypothesis on the Self-Organizing Process in the Function of the Helical Myocardium
+### An outbreak of acute gastroenteritis caused by norovirus-contaminated water in a self-supply drinking water system
 
-Jorge Carlos Trainini · 2026-12-18 · American Journal of Biomedical Science &amp; Research
+Xiaoli Ma, Fenghong Wu, Kongqian Wang, Rui Du · 2026-12-19 · Journal of Water and Health
 
-DOI 10.34297/ajbsr.2025.29.003818 | openalex | License cc-by
+DOI 10.2166/wh.2026.078 | openalex | License cc-by-nd
 
-https://biomedgrid.com/pdf/AJBSR.MS.ID.003818.pdf
-
-The relationship between the cardiac fulcrum, the AV node, and the stimulation circuit that activates the myocardial double helix-which begins and ends at a support (fulcrum)-is likened to a system comprised of basic elements and organized around the reception, feedback, and transmission of information. This collected information has the capacity for negentropic regulation, as it reduces uncertainty and degradation (entropy), allowing the system to self-organize in decision-making since different alternatives may arise. In this way, the heart is not only subject to external fluctuations connected to the Central Nervous System (CNS), but also to an internal organizing process that provides information management that maintains the required homeostasis. The concept of a field, which can be defined as a potential force in space without any substance on which to support these forces, influenced this current scientific view. This concept, coupled with the dissolution of objective reality, means that science describes not the behavior of the reality of the world, but rather the knowledge we have of said behavior.
-
-### Caring for the Cut: Improving Patient Education Procedures on Post-Cesarean Section Wound Care
-
-Anoushka Basu · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
-
-DOI unavailable | openalex | License unknown
-
-https://repository.usfca.edu/context/capstone/article/3482/viewcontent/Anoushka_Basu_Final_QI_Paper.docx.pdf
+https://doi.org/10.2166/wh.2026.078
 
 Abstract unavailable.
 
-### From Waiting to Knowing: Improving Communication and Patient Experience in the Emergency Department
+### Prevalence, structure and gender characteristics of nicotine use among junior medical students with assessment of COPD risk by CDQ
 
-Lesly A Velasquez Guevara · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
+A. Yu. Ionov, Semyon A. Shanavskiy, I. V. Kryuchkova, O. G. Kindalyova, E. A. Kuznetsova, A. A. Ionova, Kristina G. Chernyshova, Karina A. Tolstykh et al. · 2026-12-19 · Siberian Journal of Life Sciences and Agriculture
 
-DOI unavailable | openalex | License unknown
+DOI 10.12731/2658-6649-2027-19-2-1774 | openalex | License cc-by-nc-nd
 
-https://repository.usfca.edu/context/capstone/article/3510/viewcontent/Final_Draft__QI_Paper__3_.pdf
-
-Abstract unavailable.
-
-### Just A Message Away: Keeping Patients In The Know About Their Plan of Care
-
-Chasity LP Bumanglag · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
-
-DOI unavailable | openalex | License unknown
-
-https://repository.usfca.edu/context/capstone/article/3509/viewcontent/Just_A_Message_Away__Keeping_Patients_In_The_Know_About_Their_Plan_of_Care.pdf
+https://doi.org/10.12731/2658-6649-2027-19-2-1774
 
 Abstract unavailable.
 
-### Think Fast, BE-FAST: Improving Swallow Screen Compliance Among ED Nurses
+### Efficacy of domperidone versus erythromycin in reducing gastric residual volume among critically ill adults: a randomized controlled trial
 
-Luis A Avalos · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
+Saeed Parian, Arash Peivandi Yazdi, Omid Javdanfar, Mohaddeseh Badpeyma, Fatemeh Sistanian, Benyamin Fazli · 2026-12-19 · BMC Research Notes
 
-DOI unavailable | openalex | License unknown
+DOI 10.1186/s13104-026-08058-0 | openalex | License cc-by
 
-https://repository.usfca.edu/context/capstone/article/3475/viewcontent/Final_Draft.pdf
+https://doi.org/10.1186/s13104-026-08058-0
 
-Abstract unavailable.
+Objective This study aimed to compare the effectiveness of domperidone and erythromycin in preventing increased gastric residual volume (GRV) among critically ill patients in the intensive care unit (ICU) who are at high risk of feeding intolerance. Results This double-blind clinical trial was conducted on 60 patients admitted to Imam Reza Hospital in Mashhad in 2025 who were mechanically ventilated in a general ICU and identified as having a high risk of feeding intolerance. Patients were randomly assigned to receive either domperidone (10 mg) or erythromycin (200 mg). Laboratory and clinical parameters, GRV, SOFA score, APACHE II score, general complications, and prokinetic-related adverse effects were compared between the two groups. GRV decreased by approximately 23% in the domperidone group and by 50% in the erythromycin group, reaching the normal range in both. Repeated-measures ANOVA indicated that both interventions significantly reduced GRV (F = 123.7, P &lt; 0.005), with no significant difference between domperidone and erythromycin in their effect on GRV (F = 0.17, P = 0.91). Both domperidone and erythromycin similarly facilitated the improvement of gastrointestinal…
 
-### Enhancing Compliance Auditing Tools in an Assisted Living and Memory Care Unit
+### Short course supervised preoperative quadriceps activation training is associated with earlier straight leg raise recovery after subvastus total knee arthroplasty: a propensity score matched cohort analysis
 
-Alex Li Feng Xu · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
+Bingqian Zheng, Bei Li, Lei Zhang, Changzhi Huang, Jinwen He, Kaiyuan Zheng, Jiagu Huang, Xiaoyong Wang et al. · 2026-12-19 · BMC Sports Science Medicine and Rehabilitation
 
-DOI unavailable | openalex | License unknown
+DOI 10.1186/s13102-026-02358-5 | openalex | License cc-by
 
-https://repository.usfca.edu/context/capstone/article/3498/viewcontent/Enhancing_Compliance_Auditing_Tools_in_an_Assisted_Living_and_Memory_Care_Unit___Xu_Alex.pdf
+https://doi.org/10.1186/s13102-026-02358-5
 
-Abstract unavailable.
+Background Early recovery of active quadriceps control is clinically important after total knee arthroplasty (TKA). The subvastus approach preserves the extensor mechanism, but whether short course preoperative quadriceps activation training is associated with earlier postoperative straight leg raise (SLR) recovery in this surgical setting remains unclear. This study evaluated the association between 3 day supervised preoperative quadriceps activation training and early recovery after subvastus TKA. Methods This single center retrospective cohort study included patients who underwent unilateral primary elective subvastus TKA for knee osteoarthritis between January 2023 and June 2026. Patients were divided into a prehabilitation group and a conventional rehabilitation group according to whether supervised preoperative quadriceps activation training was recorded. Propensity score matching was performed using age, sex, body mass index, Kellgren-Lawrence grade, American Society of Anesthesiologists grade, preoperative visual analogue scale score, preoperative Hospital for Special Surgery knee score, hypertension, and diabetes mellitus. The primary outcome was postoperative SLR…
 
-### Reducing Inpatient Falls: Strengthening Nurses’ Confidence in Identifying Fall Risks and Implementing Precautions
+### Prevalence and factors associated with low back pain among Lebanese school adolescents
 
-Tina T Duong · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
+Gergi Antoun, Sylvia Pelayo, Jihan Allaw, Antonio Pinti, Roy Abi Zeid Daou, Ahmad Rifai Sarraj · 2026-12-19 · Discover Public Health
 
-DOI unavailable | openalex | License unknown
+DOI 10.1186/s12982-026-03491-9 | openalex | License cc-by-nc-nd
 
-https://repository.usfca.edu/context/capstone/article/3495/viewcontent/12.8_Tina_Duong_Final_QI_Project_Paper_.docx.pdf
-
-Abstract unavailable.
-
-### Up to Date on Updates: A Text Message-Based Initiative to Strengthen Patient-Staff Communication in the Emergency Department Waiting Room
-
-Lucas K. Chen · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
-
-DOI unavailable | openalex | License unknown
-
-https://repository.usfca.edu/context/capstone/article/3492/viewcontent/LC_QualityImprovementPaper__2_.pdf
+https://doi.org/10.1186/s12982-026-03491-9
 
 Abstract unavailable.
 
-### A Hard Pill to Swallow: Improving Swallow Screening Documentation Compliance in Emergency Department Nurses Caring for Patients with Stroke-Like Symptoms
+### A population-based characterization of opioid agonist therapy episodes and adherence among people living with HIV, opioid use disorder, and mental disorders
 
-Casey Donovan Murray · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
+Kiana Yazdani, Cassidy Tam, Xinmiao Wang, Scott D. Emerson, Katherine W. Kooij, Jason Trigg, Mary A. De Vera, Fidel Vila‐Rodriguez et al. · 2026-12-19 · Harm Reduction Journal
 
-DOI unavailable | openalex | License unknown
+DOI 10.1186/s12954-026-01604-w | openalex | License cc-by
 
-https://repository.usfca.edu/context/capstone/article/3474/viewcontent/auto_convert.pdf
+https://doi.org/10.1186/s12954-026-01604-w
 
-Abstract unavailable.
+Background Co-occurring mental disorders can complicate the effectiveness of opioid agonist therapy (OAT) for opioid use disorder (OUD) management, especially among people living with HIV (PLWH). While research has focused on OAT retention, less is known about the broader continuum of OAT care in multimorbid populations. This study characterized OAT episodes and adherence among PLWH with co-occurring OUD and mood and anxiety disorders (MAD-Only), psychotic disorders (PsyD-Only), or both (MAD-PsyD). Methods We used data from the population-based C omparative O utcomes and S ervice U tilization T rends cohort in British Columbia, including PLWH aged ≥ 19 years (2012 − 2020). Using Allen’s relations, temporal margins (Ɛ), and drug-specific permissible gaps, we classified OAT episodes as monotherapy, transition, multitherapy, or transition-multitherapy. Key outcomes included induction completion (achieving a therapeutic dose), stabilization (continued treatment post-induction), retention (treatment duration &gt; 1 year), and adherence. Adherence was measured using the prescription- and interval-based proportion of days covered. The latter was calculated annually and across the study…
 
-### Reducing Acute Healthcare Services with Self-Management of Blood Pressure Monitoring Through Remote Patient Monitoring for Hypertensive Patients A Quality Improvement Project
+### Changes in ambulatory care utilization during the COVID-19 lockdown among cancer and non-cancer patients in Switzerland: a retrospective observational study using nationwide administrative data and insurance claims (2017–2021)
 
-Becky J Wagner · 2026-12-18 · Duquesne Scholarship Collection (Duquesne University)
+Karine Moschetti, Loïc Brunner, Anna Nicolet, Joachim Marti, Jean‐Luc Bulliard, Isabelle Peytremann‐Bridevaux, Marie‐Annick Le Pogam · 2026-12-19 · BMC Health Services Research
 
-DOI unavailable | openalex | License unknown
+DOI 10.1186/s12913-026-16283-3 | openalex | License cc-by
 
-https://dsc.duq.edu/context/dnp/article/1099/viewcontent/DNP_Manuscript___FINAL.pdf
+https://doi.org/10.1186/s12913-026-16283-3
 
-Abstract unavailable.
+Background The COVID-19 pandemic posed unprecedented challenges to healthcare systems worldwide, requiring the management of critically ill patients while maintaining essential services. Cancer care was particularly vulnerable to service disruptions during that period. Switzerland lacks comprehensive, population-based evidence on ambulatory oncology care during the pandemic. This study compared outpatient healthcare utilization among cancer and non-cancer patients during and after the COVID-19 lockdown relative to pre-pandemic period. Methods A retrospective observational study was conducted using routinely collected administrative data from two sources covering adult outpatient care in Switzerland from 2017 to 2021. Data were derived from a nationwide hospital outpatient billing data (Patientendatensammlung Spital ambulant) and claims data from the largest mandatory health insurers, covering both hospital- and community-based ambulatory services. Services analyzed included diagnostic procedures (histopathology and imaging), consultations (in-person and telemedicine), and, for cancer patients, chemotherapy sessions, radiotherapy sessions and antineoplastic agents. Because…
 
-### Integrating Evidence-Based Congestive Heart Failure Guidelines into the Discharge Planning Process
+### Challenges in diagnosing and interdisciplinary treatment of a patient with Gardner syndrome: a case report
 
-Hilda Manzo-Luna · 2026-12-18 · USF Scholarship Repository (University of San Francisco)
+P. Carlos Vega, Paula Rosa, Catalina Nestler, Z. Maria Jose Pinto, Ignacia Cuellar-Chaparro, Roberto Requena, Joselin Del valle Jaimes, Francisco López et al. · 2026-12-19 · BMC Oral Health
 
-DOI unavailable | openalex | License unknown
+DOI 10.1186/s12903-026-10771-y | openalex | License cc-by-nc-nd
 
-https://repository.usfca.edu/context/dnp/article/1468/viewcontent/Manzo.DNP_Final_Executive_Summary_12.26.pdf
-
-Abstract unavailable.
-
-### Printability, Stability, and Mechanical Performance of Proposed Antimicrobial Strategies for 3D-Printed Denture Base Resins
-
-Gregory W. Bennett · 2026-12-18 · DigitalCommons@UNMC
-
-DOI unavailable | openalex | License cc-by
-
-https://digitalcommons.unmc.edu/context/etd/article/2140/viewcontent/2026_Bennett_ETD.pdf
-
-The introduction of 3D printing into complete denture fabrication has driven rapid advances in technologies, materials, and workflows. These developments introduce new strategies that impart antimicrobial properties to printed denture bases. Any such approach must maintain the printability, stability, and mechanical performance required for denture bases. This dissertation evaluated three proposed strategies according to these criteria, using ISO 20795-1:2013 as the mechanical benchmark. Chapter 2 assessed a bulk additive, 0.4 wt% 30 nm titanium dioxide nanoparticles, in a printable denture base resin over eight weeks. The resin printed successfully for seven weeks but failed in the eighth. The printed discs demonstrated color difference and surface roughness values outside of acceptable ranges. Chapter 3 investigated 4% w/w K18, a quaternary ammonium silane delivered in isobornyl acrylate, in three commercial resins on four printers using three printing technologies. Resins were printed immediately after mixing and again after one week of storage. K18 reduced flexural strength and modulus across all resin-printer combinations, and no modified group met the ISO 20795-1:2013…
-
-### Evaluation of the Biological and Antitumor Effects of siRNA-Mediated BMI1Silencing in Group 3 Medulloblastoma Cells
-
-Noran Ahmed Amir Radwan · 2026-12-18 · DigitalCommons@UNMC
-
-DOI unavailable | openalex | License unknown
-
-https://digitalcommons.unmc.edu/context/etd/article/2136/viewcontent/2026_Radwan_ETD.pdf
+https://doi.org/10.1186/s12903-026-10771-y
 
 Abstract unavailable.
 
-### How to manage dyslipidaemias in pregnancy
+### Pain and oral health-related quality of life with clear aligners versus fixed appliances: a systematic review and meta-analysis
 
-Constantine E. Kosmas, Loukianos S. Rallidis, Ioannis S. Hoursalas, Stylianos L. Rallidis, Evangelia J. Papakonstantinou, Christina E. Kostara · 2026-12-18 · Drugs in Context
+Parsa Vafaei, Ailar Yousefbeigi, Soheil Jafari, Leila Rostamian, Edwin Sarkisians, Tina Soleymanpourshamsi, Asal Rezaeiyazdi, Seyed Alireza Mousavi Fard · 2026-12-19 · BMC Oral Health
 
-DOI 10.7573/dic.2026-6-3 | openalex | License cc-by-nc-nd
+DOI 10.1186/s12903-026-10722-7 | openalex | License cc-by
 
-https://doi.org/10.7573/dic.2026-6-3
+https://doi.org/10.1186/s12903-026-10722-7
 
-Abstract unavailable.
+Background Clear aligner therapy (CAT) is often assumed to cause less pain and to affect oral health-related quality of life (OHRQoL) less than fixed appliance therapy (FAT). We compared pain intensity and OHRQoL between CAT and FAT, analysing randomized and non-randomized evidence separately. Methods PubMed/MEDLINE, Embase, the Cochrane Library, Web of Science and Scopus were searched to 30 January 2026 for comparative studies of CAT versus FAT reporting pain or OHRQoL. Numerical data were verified against full texts and overlapping cohorts were merged. Time-specific mean differences (MD; CAT minus FAT) were pooled within study-design strata using random-effects models (REML with modified Hartung–Knapp inference). Risk of bias was assessed with RoB 2 and ROBINS-I, and certainty of evidence with GRADE. Results Thirty-two reports describing 30 independent cohorts were included (9 randomized controlled trials [RCTs], 16 non-randomized longitudinal and 5 cross-sectional studies). Randomized pain data could not be pooled because compatible means and standard deviations were not reported; of six RCTs, four reported lower early pain or discomfort with CAT, one found no difference and…
 
-### Liver transplantation as a bailout strategy for severe hepatic trauma: Indications, timing, and outcomes
+### Cough syncope attributed to severe bilateral vertebral artery ostial stenosis: a report of two cases
 
-Srinivasan Muthukrishnan, Niket Harsh, Thomas M Scalea, Chandra Shekhar Bhati · 2026-12-18 · World Journal of Transplantation
+Jingjing Fan, Zhen Gao, Haiqin Wu, Shuqin Zhan, Dacheng Liu · 2026-12-19 · BMC Neurology
 
-DOI 10.5500/wjt.130059 | openalex | License cc-by-nc
+DOI 10.1186/s12883-026-05730-7 | openalex | License cc-by
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=130059&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3CF16455E9B2EE2A1E04E12CB1D640E2706EBDC69F9F1919D
+https://doi.org/10.1186/s12883-026-05730-7
 
-Abstract unavailable.
+Background Syncope, characterized by transient and global loss of consciousness, is prevalent and contains multiple subtypes. Cough syncope, usually occurred within seconds after coughing, is a small and special subtype of situational reflex syncope. Cough syncope usually occurs with pulmonary disease or cardiac disease. In specific circumstance, it could be caused by cerebrovascular disease. In this study, we reported two rare cases of cough syncope possibly related to severe bilateral vertebral artery ostial stenosis. The cough syncope symptoms of two patients both disappeared after vertebral artery stent implantation therapy. Case presentation Case 1 was of a 73-year-old man who experienced cough syncope for 2 months. Meanwhile, he had chronic obstructive pulmonary disease and pulmonary infection. Cough syncope didn’t alleviate after anti-infection and cough-relief therapy. The cerebral angiography showed severe bilateral vertebral artery ostial stenosis. He received vertebral artery stent implantation, then he experienced complete remission. Case 2 was of a 68-year-old male who experienced cough syncope for 5 years and exacerbated for 1 week. Severe bilateral vertebral artery…
 
-### Tumor multiplicity and post-transplant survival in hepatocellular carcinoma under expanded morphologic criteria
+### Development and internal validation of a model predicting persistent postsurgical pain three months after transforaminal lumbar interbody fusion
 
-Mirella M M Marta, Paulo Celso B Massarollo, Vincenzo Pugliese, B.B. Benini, Iron P de Abreu Neto, Raymundo S de Azevedo Neto, João Luis E Pessoa, Francisco Monteiro et al. · 2026-12-18 · World Journal of Transplantation
+Bairu Chen, Jie He, Dan Chen, Xuewei Wang · 2026-12-19 · Scientific Reports
 
-DOI 10.5500/wjt.129591 | openalex | License cc-by-nc
+DOI 10.1038/s41598-026-85069-8 | openalex | License cc-by
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=129591&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E338AAB4959C0072721D6D69D091F13B085310C1A55D33690D
+https://doi.org/10.1038/s41598-026-85069-8
 
-Abstract unavailable.
+We developed and internally validated a model to estimate the probability of persistent postsurgical pain (PPSP) at three months using information available 24 h after open transforaminal lumbar interbody fusion (TLIF). Consecutive patients with lumbar degenerative disease were enrolled in a prospective single-center cohort from February to October 2025. Patients rated their low back and leg pain together at three months. An overall visual analogue scale score ≥ 3 met the pain-intensity criterion after assessment for identifiable surgical complications. Among 178 patients analyzed, 61 (34.3%) met the outcome definition. The logistic regression model included preoperative pain catastrophizing, estimated intraoperative blood loss, operative duration, and patient-controlled intravenous analgesia (PCIA) use. Higher pain catastrophizing, greater blood loss, and non-use of PCIA were associated with increased odds of PPSP, whereas the adjusted association with operative duration remained uncertain. The model’s apparent area under the receiver operating characteristic curve (AUC) was 0.818; after optimism correction using 1,000 bootstrap resamples, the AUC was 0.801, the calibration…
 
-### Psychiatric comorbidities in organ transplant recipients
+### Integrated multi-omics and functional validation reveal ACE2-associated programs linked to hypoxia, TNF signaling, and cancer progression
 
-İmran Metin, Öner Özdemir · 2026-12-18 · World Journal of Transplantation
+Songqi Duan, Xueying Li, Manli Li, Yaqi Han, Shili Li, Bao Qiang, Jinpeng Li, T Zhang et al. · 2026-12-19 · Cell Death Discovery
 
-DOI 10.5500/wjt.127813 | openalex | License cc-by-nc
+DOI 10.1038/s41420-026-03480-6 | openalex | License cc-by
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127813&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3DBCB7FD863124840B8B75913865A57DFDCB6E51993A0DF71
+https://doi.org/10.1038/s41420-026-03480-6
 
-Abstract unavailable.
+Angiotensin-converting enzyme 2 (ACE2) is a central component of the renin-angiotensin system, but its cell-type-resolved expression and functional significance in cancer remain incompletely defined. We analyzed ACE2 across 31 human cancers and focused on kidney renal papillary cell carcinoma (KIRP), pancreatic adenocarcinoma (PAAD), stomach adenocarcinoma (STAD), and colon adenocarcinoma (COAD), in which ACE2 was elevated at the bulk-tissue level. Single-cell RNA sequencing identified cell-type-associated ACE2 enrichment in tumor samples, with prominent expression in proximal tubule, ductal, gastric mucosa, and enterocyte populations. A patient-level reanalysis of normal and tumor samples broadly reproduced these patterns. SCENIC, GSVA, and CellPhoneDB analyses linked ACE2-high cellular states to interferon-responsive transcriptional programs, hypoxia, angiogenesis, TNF/NF-κB-related signaling, and altered ligand-receptor interactions. Functional experiments showed that ACE2 knockdown reduced proliferation, migration, and invasion; re-expression of an siRNA-resistant ACE2 construct partially rescued migration and invasion, whereas ACE2 overexpression enhanced these two…
 
-### Governing xenotransplantation in low- and middle-income countries: A ten-domain ethical and regulatory framework for clinical translation
+### GBP5 as a potential marker for changing trends in transaminase levels in children with infectious mononucleosis: an exploratory study
 
-Pranjal Kashiv, Khushboo Saxena, Priyanka R Tolani, Amit S Pasari, Sweety Pasari, Manish Ramesh Balwani, Vivek B Kute · 2026-12-18 · World Journal of Transplantation
+Kun Wang, Yan Li, Yanyan Luo, Yulan Ma, Jiamei Tang, 谢新宝, Fangfang Cheng, Jianmei Tian · 2026-12-19 · Jornal de Pediatria
 
-DOI 10.5500/wjt.127750 | openalex | License cc-by-nc
+DOI 10.1016/j.jped.2026.101644 | openalex | License cc-by
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127750&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E32CF925E3CFA49E424ED23E992BC5D4C4D68DC417078C3B9C
+https://doi.org/10.1016/j.jped.2026.101644
 
-Abstract unavailable.
+OBJECTIVE: This study aims to explore whether GBP5 is associated with changing trends in transaminase levels in children with infectious mononucleosis (IM). METHODS: 100 children with IM were divided into the non-liver injury group (NLIG) and the liver injury group (LIG) according to liver function status. The expression level of GBP5 in peripheral blood mononuclear cells (PBMCs) from each group was measured using qPCR. All children with IM underwent liver function reexamination on day 14 after disease onset, leading to a further division into two groups based on these results: the non-progressive transaminase elevation group (NPTEG) and the progressive transaminase elevation group (PTEG). Clinical data and laboratory examination results from all enrolled children were collected for subsequent analysis. RESULTS: Compared with the NLIG, children in the LIG exhibited a higher GBP5 expression level (p 50% achieved recovery within 30 days, with a maximum recovery time of 130 days. CONCLUSION: GBP5 demonstrated apparent predictive discrimination for changing trends in transaminase levels in children with IM, warranting further multivariable assessment and external validation.
 
-### Kidney outcomes following simultaneous liver-kidney transplantation utilizing normothermic machine perfusion for the liver allograft
+### Feasibility and clinical relevance of the G-CODE in older adults enrolled in phase I clinical trials
 
-Maria R. Baimas‐George, Haaris Kadri, Namratha Mylarapu, Andrew McMahon, Marina Sycheva, W. Archie, Annise Chung, Chris Fotadis et al. · 2026-12-18 · World Journal of Transplantation
+Capucine Baldini, Lauren Seknazi, Nikolina Gkolemi, Vincent Goldschmidt, Kaïssa Ouali, Madona Sakkal, Cristina Smolenschi, Antoine Hollebecque et al. · 2026-12-19 · ESMO Open
 
-DOI 10.5500/wjt.127456 | openalex | License cc-by-nc
+DOI 10.1016/j.esmoop.2026.108646 | openalex | License cc-by-nc-nd
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127456&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3BADC794E47BEB467A07037580F9A577146DF249CE081CC04
-
-Abstract unavailable.
-
-### High-dose chemotherapy and single autologous stem cell transplantation in relapsed or refractory germ cell tumour
-
-P. Mounika, Deepam Pushpam, Sameer Bakhshi, Sabitha Paramasivam, Atul Batra, Ranjit Kumar Sahoo, Sushant Chib, Debabrata Mohapatra · 2026-12-18 · World Journal of Transplantation
-
-DOI 10.5500/wjt.126790 | openalex | License cc-by-nc
-
-https://doi.org/10.5500/wjt.126790
+https://doi.org/10.1016/j.esmoop.2026.108646
 
 Abstract unavailable.
 
-### Outcomes of pregnancy in kidney transplant recipients: A retrospective longitudinal single-centre cohort study
+### Interprofessional training in robotic surgery: emergency undocking performance following rapid cycle deliberate practice—a pilot quasi-experimental study
 
-Nauka Shah, Modi Hardik, Khushboo Saxena, Ashish Dubey, Ruchir Dave, Subho Banerjee, Divyesh P. Engineer, Rahul Yadav et al. · 2026-12-18 · World Journal of Transplantation
+Fernanda Ferreira e Silva, Juliana Faria Campos, Heitor SANTOS, Bruna G. R. Araujo, Patricia Simas de Souza, Sérgio Abreu de Jesus, Nathália Cristina Ferreira Dias, Carla Rodrigues Mendes · 2026-12-19 · Journal of Robotic Surgery
 
-DOI 10.5500/wjt.126458 | openalex | License cc-by-nc
+DOI 10.1007/s11701-026-04325-1 | openalex | License cc-by
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126458&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3EBBCBF6EFED0E808D156365AB1035471A628DC5B0165EA9B
+https://doi.org/10.1007/s11701-026-04325-1
 
-Abstract unavailable.
+Emergency undocking in robotic surgery is a rare, time-sensitive event requiring rapid technical execution and coordinated interprofessional action. This study explored changes in team performance following Rapid Cycle Deliberate Practice (RCDP)-based emergency undocking training. An exploratory pilot quasi-experimental pre–post simulation study without a control group involved two interprofessional robotic surgery teams (14 professionals). The team was the unit of assessment for performance outcomes. Two independent evaluators assessed video-recorded performance during simulated ventricular fibrillation using a preliminary 21-item technical checklist, time to the operational undocking endpoint, and the Team Emergency Assessment Measure (TEAM). Inter-rater agreement, satisfaction, and self-confidence were also assessed. Pre–post changes were analyzed descriptively. Technical performance increased from 23.81% to 69.05% in Team 1 and from 47.62% to 59.52% in Team 2. Median times to the operational undocking endpoint decreased from 58.50 to 22.50 s and from 39.00 to 21.00 s, respectively. Overall TEAM scores increased from 38.64% to 93.18% in Team 1 but decreased from 80.68% to…
 
-### Exploratory circulating miRNA profile associated with cardiac allograft antibody-mediated rejection: A pilot single-center study
+### Global burden of acute myeloid leukemia in adults aged 65 years and older, 1990–2021: a systematic analysis for the Global Burden of Disease study 2021
 
-Daria Kilina, Ekaterina Konstantinovna Zaikova, Lubov Korneva, Maria Osipova, Larisa Vasilieva, Maria Bortsova, Sitnikova Maria, D. B. Sambur et al. · 2026-12-18 · World Journal of Transplantation
+Xiaoshan Zhou, Kezhi Huang, Danian Nie, 李志彪, Shuangfeng Xie, Jie Xiao, Wenjuan Yang, Caiju Luo et al. · 2026-12-19 · Annals of Hematology
 
-DOI 10.5500/wjt.126281 | openalex | License cc-by-nc
+DOI 10.1007/s00277-026-07408-z | openalex | License cc-by
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126281&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3251179E821AF8A42C192876E8BE49A2EF017CAB9A544A7CD
+https://doi.org/10.1007/s00277-026-07408-z
 
-Abstract unavailable.
-
-### Role of natural killer cells in antibody mediated rejection in kidney transplantation
-
-Khawar Abbas, Wajiha Musharraf, Muhammed Mubarak, Rubina Naqvi · 2026-12-18 · World Journal of Transplantation
-
-DOI 10.5500/wjt.125021 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125021&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A5F3A7A665826820C4EEB71DF9DAA5D57686C03099B74724
-
-Abstract unavailable.
-
-### Donor heart preservation fluids: Conventional solutions, emerging strategies, and current evidence
-
-Salman Pervaiz Butt, Mitesh Badiwala, Rhea Anand, Salman Abdulaziz, Irfan Rasheed, Nadya Al Matrooshi, Gopal Bhatnagar · 2026-12-18 · World Journal of Transplantation
-
-DOI 10.5500/wjt.124920 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124920&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E314684E0DFAFB0791C65A2F8D2171B84FC3726EA77B356780
-
-Abstract unavailable.
-
-### Kidney graft survival in spousal living-donor transplantation: A retrospective cohort study comparing living-related and living-unrelated donors
-
-Oumaima Guissouss, Ghislaine Medkouri, B. Ramdani, Mohammed Benghanem Gharbi, Majda Taoudi Benchekroun, Siham Bennani · 2026-12-18 · World Journal of Transplantation
-
-DOI 10.5500/wjt.124915 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124915&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A7525E38F47261C2CE58EDBFA77D3E45055B415189A717E9
-
-Abstract unavailable.
-
-### Risk factors for survival after kidney transplantation: A propensity score-matched analysis
-
-Juan Carlos H Hernandez Rivera, Ramón Espinoza Pérez, Germán Bernaldez Gómez, Cruz Vargas-De León, Jorge David Cancino López, Arlette Robledo Meléndez, María Alejandra Morinelli Astorquizaga, Lorena Noriega-Salas et al. · 2026-12-18 · World Journal of Transplantation
-
-DOI 10.5500/wjt.122918 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=122918&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36737614347591C27BDE2345E5324E7E04F3F0D908339F2BB
-
-Abstract unavailable.
-
-### Deep-frozen adult fibular allograft reconstruction for post-infectious segmental tibial bone defect in a child: A case report
-
-Qi Lu, Chai Ya-sheng, Fei Zhu, Hua-Yun Deng · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.128469 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128469&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3B9E8E029DC839CFDCCD15B93BE6838F45FCDF69AB57F607E
-
-Abstract unavailable.
-
-### Differences in parental perceptions during Ponseti treatment for talipes equinovarus
-
-Hiram E Luigi Martinez, Joseph Salem-Hernández, Antonio M. Fernandez-Perez, Samuel Fernández, Pablo Marrero, Norman Ramírez · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.128277 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128277&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3C7803B5214958369660429F8B3E5B0CDBB726A594D50981A
-
-Abstract unavailable.
-
-### Chronic nonunion of a large osteochondral defect of the medial femoral condyle successfully treated with the Cargo-Net technique: A case report
-
-Bandar A Ahmed, Husam S Almajed, Rana Hussain Jahhaf, Renad M Alshahrani · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.127826 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127826&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3DC690BBD1B5D49A5496625E1D0A3A7FCD934B4FB565BA619
-
-Abstract unavailable.
-
-### From empiric cell therapy to precision mesenchymal stromal cell and extracellular vesicle therapy for osteoarthritis
-
-Liang Dong, Tao Zhang, Yuyang Wang, Xu Wensheng · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.127281 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127281&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3DDAFCD0B1D2261D618814E38F97540429CBFA8EE58FA7F9A
-
-Abstract unavailable.
-
-### Open surgery and minimally invasive management of traumatic spinal injury: A descriptive retrospective study
-
-Ahmed El-Faramawy, Naushad Ahmad Khan, Ali K Sulaiman, Abdulnasser Alyafai, Ammar Almadani, Ibrahim Afifi, Mushreq Al-Ani, Mohammed Farhat et al. · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.126980 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126980&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E306791F70D9D251EF355C4FC6386745D32715F8049E40AB00
-
-Abstract unavailable.
-
-### Calcium pyrophosphate deposition disease of the lumbar spine mimicking spondylodiscitis: A case report
-
-Julia R. Gottreich, Dustin H. Massel, Thomas H. Hudgins · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.126975 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126975&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3C927EA0B754886EB8FA98D66A240C987EA57EF6DA3FC714E
-
-Abstract unavailable.
-
-### Clinical and microbiological outcomes of spinal surgical site infection managed with a tier-based algorithm
-
-Anil Kumar, Kaustubh Ahuja, Arkadip Chakraborty, Vibhor Abrol, Bhaskar Sarkar, Pankaj Kandwal · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.126865 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126865&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3AEB99E69810F6637B77302A6DEE04AB457F94D823266344F
-
-Abstract unavailable.
-
-### Sex-specific associations of body mass index with hip bone mineral density according to type 2 diabetes status
-
-Sheng-Yu Jin, Heng Tian, Quan-Zhe Liu · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.126308 | openalex | License cc-by-nc
-
-https://doi.org/10.5312/wjo.126308
-
-Abstract unavailable.
-
-### Clinical, radiological, and demographic features associated with malignancy in soft tissue vascular lesions
-
-Recep Öztürk, Emin Bulut, Fisun Ardıç Yükrük, Hamit Göksu · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.126147 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126147&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3F2742733477B2A825088308733A8757414E503C33E7C6AF9
-
-Abstract unavailable.
-
-### Dual-implant fixation for combined femoral neck and subtrochanteric fractures: A case report
-
-Reham Nasser Alsaud, Abdulaziz Ahmed Abdulaziz, Abdulhafiz Wazuddin, Hassan Ashry, Khalid Ibrahim Najjar, Khalid Ahmad Alnofeay, Atif ahmed labban · 2026-12-18 · World Journal of Orthopedics
-
-DOI 10.5312/wjo.125987 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125987&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E331DAA9B3AC5F4BFC3F219C880A8052D22692966787F713EB
-
-Abstract unavailable.
-
-### Effects of Pelvic Physiotherapy in the Treatment of Rectus Abdominis Diastasis – A Literature Review
-
-Andressa Bortolloto Cardoso, Tayse Martins · 2026-12-18 · Monumenta - Revista Científica Multidisciplinar
-
-DOI 10.5281/zenodo.25258125 | openalex | License cc-by-nc-sa
-
-https://monumenta.emnuvens.com.br/monumenta/article/view/247
-
-Abstract unavailable.
-
-### Anticuerpos monoclonales en el tratamiento del asma
-
-Zaida Brigitte Guevara Frutos, Josué Acosta Acosta · 2026-12-18 · Ciencia y Educación
-
-DOI 10.5281/zenodo.18869324 | openalex | License cc-by-nc
-
-https://cienciayeducacion.com/index.php/journal/article/download/zenodo.18869325/2750
-
-Abstract unavailable.
-
-### Scaling Telemedicine for Specialist Consultations in Francophone West Africa: A Case Study of Facilitators and Barriers in Seychelles
-
-Jean-Paul Morel, Anita Labiche, Marie-Ange Hoareau · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.18361861 | openalex | License cc-by
-
-https://zenodo.org/records/18361862/files/zenodo.18361862.pdf
-
-This case study investigates the facilitators and barriers to scaling telemedicine for specialist consultations in Seychelles, a small island developing state (SIDS), between 2021 and 2026. The research addresses the persistent challenge of equitable access to specialist healthcare in geographically dispersed island nations. A qualitative methodology was employed, involving thematic analysis of national policy documents, in-depth interviews with health ministry officials, clinicians, and IT specialists, and a review of operational data from the national telemedicine platform initiated in 2022. Key findings indicate that strong political commitment and a centralised public health system were primary facilitators for initial implementation. However, significant barriers to sustainable scale-up were identified, including unreliable high-speed internet connectivity on outer islands, variable digital literacy among older patient populations, and concerns regarding the long-term financial sustainability of the service model. The study concludes that while technological infrastructure is a prerequisite, socio-cultural and economic factors are equally critical for successful adoption and…
-
-### Embedding Public and Patient Involvement in a Mixed-Methods Study of Cancer Patients’ Experiences of Hospital Healthcare Spaces
-
-Natalia Trzeciak · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.517 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.517
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Patient and Public Involvement and Engagement (PPIE) was utilised to ensure that proposed methods were meaningful and practically relevant for cancer-patient lived experience, refining decisions across the wider project. These activities addressed the overarching question: How can PPIE enhance the development and implementation of innovative approaches for understanding how cancer patients experience, use, and navigate hospital healthcare spaces? The wider PhD project aims to explore how cancer patients experience, use, and navigate hospital healthcare spaces, situating findings within a national scope by evaluating the feasibility and acceptability of novel and spatially sensitive methods for capturing patient-experience feedback, including AI-supported photo-elicitation interviews, reflective survey tasks, and structured non-participant observations as compared to secondary national satisfaction data.
-
-### Health Seeking Behaviours and Healthcare Service Use Between Hypertensive and Non Hypertensive Adults Aged 18 Years and Above
-
-Mustapha Sanyang · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.508 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.508
-
-This is an accepted article with a DOI pre-assigned that is not yet published. This study examines differences in health-seeking behaviours and healthcare service utiliation between hypertensive and non-hypertensive adults aged 18 years and above. Understanding these behavioural patterns is critical for improving early detection, treatment adherence, and overall management of hypertension, a major public health concern.
-
-### Touring Musicians’ Well-being: A Mixed-Methods Investigation.
-
-Helen Rowell · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.506 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.506
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Touring musicians at grassroots and mid-level are largely absent from well-being research despite facing significant occupational pressures. This study examines what shapes their well-being and why.
-
-### Development of Novel Therapeutics for Chronic Respiratory Diseases and their Functional Characterisation by Bioassays
-
-Sinosha Paralikar · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.500 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.500
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Chronic Respiratory Diseases (CRDs), such as chronic obstructive pulmonary disease (COPD) and asthma, are currently the sixth leading cause of death, affecting more than 350 million people globally, and effective, affordable treatments remain a key unmet global health need. Generic therapies such as corticosteroids provide temporary relief, with the downside of side effects, while biologic therapies such as antibodies are promising for the reduction of exacerbations, especially in asthma, offering more specificity and avoiding off-target effects.
-
-### Developing a WhatsApp-Based Smoking Cessation Intervention: Integrating Evidence, Behavioural Theory, and Participant Insights
-
-Oluwakemi Ololade Odukoya · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.496 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.496
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Background: Digital smoking cessation interventions for young adults are increasingly delivered through online group chat platforms; however, many rely on behavioural theory, empirical evidence, or user perspectives alone, with limited systematic integration of all three. There is a need for approaches that systematically combine these elements to enhance relevance and effectiveness. This presentation outlines a structured, integrated approach to developing a digital smoking cessation intervention by combining evidence, behavioural theory, and participant insights within a low-resource setting.
-
-### Which Dimensions of Social Identity Shape the Lived Experiences of People with Young Onset Dementia, and How Do These Dimensions Contribute to Marginalisation and Inequalities in Accessing and Receiving Health and Social Care? A Scoping Review
-
-Abigail Moon · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.493 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.493
-
-This is an accepted article with a DOI pre-assigned that is not yet published. People living with young onset dementia (YOD) have distinct needs and experiences compared with individuals diagnosed with dementia later in life, yet they remain underrepresented in policy, services, and research. Although lived experiences are shaped by social circumstances and identity, people living with YOD are frequently regarded as a homogenous group. This can obscure important differences in identity and experiences, with implications for equitable service design and policy. Addressing this gap requires recontextualising experiences of YOD through attention to heterogeneity across intersecting dimensions of social identity. However, evidence exploring social identity in this context is limited and dispersed across multiple disciplines, with no existing synthesis of this body of work. This scoping review will identify and map the dimensions of social identity shaping the lived experiences of people with YOD, and examine how these dimensions contribute to marginalisation and inequalities in accessing and receiving health and social care.
-
-### Poster: Public Involvement Engagement: Co-Producing an Accessible Participant Information Video With People Living With Dementia in a PPI Research Network – Processes and Lessons Learnt
-
-Abigail Moon · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.492 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.492
-
-This is an accepted article with a DOI pre-assigned that is not yet published. The 5-year Lived Experience Narratives in Dementia (LEND: NIHR206255) programme aims to develop online interventions to improve quality of life for people with dementia and their family carers. My PhD studentship within this NIHR funded programme explores the lived experiences of people with young onset dementia through analysis of their personal narrative accounts.
-
-### Poster: The Effectiveness of Ayurvedic Nutrition and Lifestyle Management of PCOS Symptoms – Systematic Literature
-
-Varsha Khatri · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.481 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.481
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Polycystic Ovarian Syndrome (PCOS) is a complex endocrine disorder affecting 6-13% of women of reproductive age. This chronic health condition is associated with symptoms ranging from menstrual irregularities, hirsutism due to excess androgen, acne, weight gain, enlarged ovaries that contain fluid-filled sacs, and infertility. Those with PCOS have an increased risk of developing further health complications such as cardiovascular disease, obstructive sleep apnoea, type two diabetes, endometrial cancer and non-alcoholic fatty liver disease. As a chronic condition with no known cure, there is a growing need for evidencebased self-management strategies. Ayurveda, a holistic medical system originating in India, offers potential symptom management through dietary and lifestyle interventions.
-
-### Poster: A New Treatment for Glioblastoma: ICT12035
-
-Gina Jandu · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.474 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.474
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Glioblastoma is the most common primary brain tumour, associated with a poor prognosis and a median survival of only 14.6 months even with most aggressive treatment. The persistent challenge of resistance to standard chemotherapy, specifically Temozolomide (TMZ) and Carmustine (BCNU), highlights an urgent need to optimize current therapeutic strategies. We have hypothesized that therapy-induced necrosis releases factors, such as Annexin A1 and short peptides such as fMLF, into the tumour microenvironment which then bind to the formyl peptide receptor 1 (FPR1) on tumour cells in the periphery of these necrotic cores bestowing resistance to further therapy. Therefore, targeting the FPR1 with a small-molecule FPR1 inhibitor, ICT12035 is a potential new therapeutic avenue for glioblastoma. This project aims to evaluate the efficacy of ICT12035 in preventing TMZ and BCNU resistance in preclinical models in order to demonstrate its use as a new adjuvant therapy for glioblastoma patients.
-
-### Exploring Factors Impacting the Self-Management of Type 2 Diabetes Mellitus in Older Black African and Afro-Caribbean People: A Systematic Review
-
-Dionne Henry · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.471 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.471
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Purpose: Type 2 Diabetes Mellitus (T2DM) is a global health issue that creates mental, physical, spiritual and financial burden to the affected individuals, family members and society. Persons of Afro-Caribbean and Black African descent have an increased risk of developing T2DM, with higher prevalence of mortality, complications, and poorer health outcomes in older persons of this background.
-
-### Poster: Do Healthcare Professionals Use Non-Pharmacological Interventions as a First-Line Treatment for the Management of Neuropsychiatric Symptoms in Dementia? A Mixed-Methods Study
-
-Reyes Garcia Freijeiro · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.464 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.464
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Background Dementia is a progressive neurodegenerative disorder affecting approximately 55 million people worldwide. People living with dementia frequently experience neuropsychiatric symptoms such as agitation, anxiety, and depression, which significantly impact their quality of life. In absence of cure, national and international guidelines recommend non-pharmacological interventions (NPIs) as a first-line treatment for managing these symptoms. However, their use in practice remains inconsistent, and evidence is limited on whether healthcare professionals adopt NPIs as a first-line treatment as per guidance.
-
-### Artificial Intelligence and Machine Learning for Missed Diagnosis in Adult Emergency Department Patients with Abdominal Pain: A Systematic Review
-
-Nazanin Faradonbeh · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.462 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.462
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Background Abdominal pain is the most common and one of the most challenging diagnoses in emergency departments (EDs) as it constitutes roughly 5-10% of all ED cases globally. Despite its frequency, it continues to be among the major causes of diagnostic errors made by doctors in the acute setting. Such diseases as acute appendicitis, mesenteric ischemia, and intestinal obstruction have the potential to quickly progress if not diagnosed immediately upon presentation and may thus bring negative results to patients. The use of artificial intelligence (AI) and machine learning (ML) has been widely discussed in relation to improving diagnostic accuracy in emergency medicine.
-
-### Integration of Mental Health in HIV Care: A Relational and Structural Perspective from Adolescents and Young People in Southern Nigeria
-
-Essien Esther · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.461 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.461
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Purpose of Study This study explores how adolescents and young people living with HIV (AYPLHIV) perceive and experience mental health within HIV care services.
-
-### Poster: The Effect of Psychological Risk Factors on Nicotine Addiction
-
-Marisha Tamar David · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.457 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.457
-
-This is an accepted article with a DOI pre-assigned that is not yet published. The number of children that smoked vapes in the United Kingdom (UK) has multiplied three times in the last three years (The Department of Health and Social Care, 2024). New legislation, the Tobacco and Vapes Bill (2024) was recently introduced; however, this research considers that it would be more effective to investigate the risk aspects that lead to smoking initiation and development.
-
-### Poster: Preparing Ghana’s Healthcare Workforce for Dementia Care: Voices Across Education, Policy and Clinical Practice
-
-Irene Botchway · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.455 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.455
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Dementia is a growing public health concern in Ghana and wider sub-Saharan Africa, yet healthcare systems face significant challenges in workforce preparedness. While current studies have focused on caregivers’ burden and sociocultural beliefs around ageing and dementia, little attention has been given to perspectives of healthcare professionals, policymakers and educators on health system capacity for dementia care training and delivery.
-
-### Young onset dementia and intersectionality: Developing a programme of doctoral research with Patient and Public Involvement
-
-Abigail Moon · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.451 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.451
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Young onset dementia (YOD) refers to dementia experienced by people who first develop symptoms before the age of 65. People living with YOD have distinct needs and experiences, yet remain underrepresented in services, policy and research. Despite the influence of social circumstances and identity on lived experiences, research and policy frequently represent people living with dementia as a homogeneous group. This article introduces a doctoral research study funded by the National Institute for Health and Care Research (NIHR). The study uses an intersectional theoretical framework to explore how social identity and structural inequalities shape the lived experiences of people with YOD. Patient and Public Involvement (PPI) is central to the research, recognising people living with dementia as experts whose contributions can shape research priorities, design and dissemination. Through ongoing collaboration with the Dementia Experts for Involvement Network-Young Onset (DEfIN-YD), people living with YOD have contributed their expertise to the development of this doctoral research. The article reflects on…
-
-### Psychosocial Pathways to Loneliness and Social Isolation Among Family Carers of People Living with Dementia in the UK: A Mixed-Method Sequential Doctoral Research Project
-
-Askandha · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.444 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.444
-
-This is an accepted article with a DOI pre-assigned that is not yet published. While caring for a person with dementia can be deeply rewarding, carers often face loneliness and reduced social interaction due to the timeconsuming and intense nature of care, which can lead to social isolation and reduced quality of life.
-
-### Prevalence and Determinants of Antenatal Anxiety and Depression Among Pregnant Adolescents in Ghana
-
-Rosemond Appiah · 2026-12-18 · New Vistas
-
-DOI 10.36828/newvistas.442 | openalex | License cc-by
-
-https://doi.org/10.36828/newvistas.442
-
-This is an accepted article with a DOI pre-assigned that is not yet published. Depression and anxiety impact many pregnant women, especially adolescents, who face developmental, childbirth, and parenting challenges amid financial and social difficulties. However, little research exists on mental health in Ghanaian pregnant adolescents. This study examined the prevalence and determinants of depression and anxiety in this group
-
-### Artificial intelligence for transarterial chemoembolization in hepatocellular carcinoma: From outcome prediction to clinical decision support
-
-Guang-Hua Liu, Mingke Qiu, Yu-Xin Dai, Jing-Yu Peng, Yang Wang, Shuai Yuan, Jing-Min Ou · 2026-12-18 · Artificial Intelligence in Gastroenterology
-
-DOI 10.35712/aig.129370 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=129370&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3AFB47A1E0DAB44C63AE9970424A45E0D027F80C1C450AB26
-
-Abstract unavailable.
-
-### Multimodal artificial intelligence for precision management of pediatric inflammatory bowel disease: A state-of-the-art review and translation framework
-
-Hakim Rahmoune, Nada Boutrid, Isra Benchoufi · 2026-12-18 · Artificial Intelligence in Gastroenterology
-
-DOI 10.35712/aig.127179 | openalex | License cc-by-nc
-
-https://doi.org/10.35712/aig.127179
-
-Abstract unavailable.
-
-### Clinician-rated accuracy, readability, and inter-rater agreement of three large language models in answering guideline-based inflammatory bowel disease questions
-
-Madeline Baker, Sarmad Mohammed Salih, Anthony F. Skryd, Rebecca Lipscomb, Mira Eid, Kim-Phung Nguyen, Ahmed Allawi · 2026-12-18 · Artificial Intelligence in Gastroenterology
-
-DOI 10.35712/aig.126973 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126973&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3662534D691095B6BC58C244056826B97D6661455D8F3F64E
-
-Abstract unavailable.
-
-### Reducing the impact of workplace trauma on acute mental health wards: The effectiveness of the Workplace Trauma Support intervention optimised to meet the needs of minoritised staff (Staff TIME 2)
-
-Kate Allsopp, Helen Louise Brooks, Andrew C. Grundy, Mark Hann, Emily Harris, Owen Price, Rachel Meacock, Hein Ten Cate et al. · 2026-12-18 · Venue unspecified
-
-DOI 10.17605/osf.io/nwkyx | openalex | License cc-by-nc-nd
-
-https://osf.io/nwkyx
-
-Abstract unavailable.
-
-### Changes in peripheral blood lymphocyte subtypes after transjugular intrahepatic portosystemic shunt in patients with decompensated liver cirrhosis: a prospective cohort study
-
-Lihu Gu, Qingping Wu, Qifeng Mao, Yingying Fang, Xingfen Zhang · 2026-12-18 · Journal of Gastrointestinal and Liver Diseases
-
-DOI 10.15403/jgld-7152 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.15403/jgld-7152
-
-Abstract unavailable.
-
-### Carbendazim, Thiophanate-methyl and Benomyl (Pesticides).
-
-Unknown authors · 2026-12-18 · Food safety (Tokyo, Japan)
-
-DOI 10.14252/foodsafetyfscj.d-26-00019 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13862795
-
-Food Safety Commission of Japan (FSCJ) conducted separate risk assessments for carbendazim, thiophanate-methyl, and benomyl in response to the assessment request for these benzimidazole fungicides from risk management organizations. These fungicides were, however, assessed as a combined group, because of the consistent metabolic conversion into carbendazim in plants. FSCJ conducted a risk assessment of carbendazim based on food safety assessment reports from the Joint FAO/WHO Meeting on Pesticide Residues (JMPR), the Australian Pesticides and Veterinary Medicines Authority (APVMA), the European Food Safety Authority (EFSA), the United States Environmental Protection Agency (EPA), and Health Canada (HC). Major adverse effects of carbendazim were found in the liver (including hepatocellular hypertrophy) and the testes (including seminiferous tubule atrophy), in which the lowest-observed-adverse-effect level (LOAEL) were observed. In genotoxicity studies, induction of micronuclei was observed, but the effects were attributed to aneuploidy induced through inhibition of tubulin polymerization. It was thus possible to establish a threshold for evaluation. FSCJ adopted an ADI of 0.025…
-
-### Heat Inactivation Conditions for a Foodborne Virus, Sapovirus.
-
-Oka T, Tohya M, Uema M, Takagi H · 2026-12-18 · Food safety (Tokyo, Japan)
-
-DOI 10.14252/foodsafetyfscj.d-26-00017 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13862802
-
-Sapovirus causes food poisoning, which is characterized mainly by acute gastroenteritis. The primary aim of this study was to determine the heat inactivation conditions for human sapovirus at temperatures typically used in ordinary cooking, from the perspectives of food poisoning prevention and food hygiene management. We used two human sapovirus strains propagated in cultured cells (GI.1 and GII.3) and qualitatively examined their propagation ability with an antigen-ELISA method capable of detecting de novo synthesis of the major viral structural protein. Human sapovirus was inactivated at 70 °C or higher for 1 min, at 64-65 °C for 10 min, at 60-63 °C for 30 min, and at 55 °C for 60 min. Longer heating times were required to inactivate the GII.3 strain than the GI.1 strain under conditions of 61-65 °C for 5 or 10 min. In addition, at 50 °C, the lowest temperature tested in this study, sapoviruses did not lose infectivity even after 60 min of heating. This study demonstrated that human sapovirus can be inactivated at the widely known inactivation temperature suggested by Codex (85-90 °C within 1.5 min of exposure) for other foodborne viruses (i.e., norovirus and hepatitis A…
-
-### Species-specific Predictors of Hospitalisation across Marine Toxin Outbreaks in the United States, 1998-2023.
-
-Fok L · 2026-12-18 · Food safety (Tokyo, Japan)
-
-DOI 10.14252/foodsafetyfscj.d-26-00015 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13862799
-
-Seafood-associated toxin outbreaks are relatively uncommon but can lead to clinically significant illness. These outbreaks are typically studied as discrete toxin-specific syndromes, although etiology classification in surveillance data is often incomplete. Seafood species may serve as an integrative proxy for toxin exposure and outbreak severity. Outbreak-level data were obtained from the National Outbreak Reporting System (NORS) for 1998-2023. Outbreaks were included if the reported etiology corresponded to a marine toxin. The primary exposure was implicated seafood species, grouped into biologically meaningful categories. The outcome was the outbreak hospitalisation rate, modelled using negative binomial regression to estimate adjusted incidence rate ratios (IRRs) while controlling for outbreak setting, etiology confirmation status, and calendar year. A total of 909 outbreaks comprising 3,343 illnesses and 245 hospitalisations were included. Hospitalisation rates differed significantly by seafood species (global p &lt; 0.0001). Compared with tuna-associated outbreaks, those involving shellfish (IRR = 15.6, 95% CI: 5.8 - 42.5), barracuda (IRR = 9.9, 95% CI: 4.6 - 20.8),…
-
-### Evolution of Food Defense in Japan: A Guidance-Based Developmental Pathway in an International Regulatory Context.
-
-Katoh H, Nagata M, Tagawa Y, Tasaki H, Fujiuchi R, Kanagawa Y, Iccho S, Yamaguchi K et al. · 2026-12-18 · Food safety (Tokyo, Japan)
-
-DOI 10.14252/foodsafetyfscj.d-26-00012 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13862798
-
-Food defense encompasses measures aimed at the proactive prevention of intentional acts that compromise the safety, integrity, or continuity of food and food supply systems. Since the early 2000s, multiple jurisdictions and international organizations have developed regulatory and practical approaches to intentional adulteration as a component of broader food safety governance. While the United States established a regulatory system under the Food Safety Modernization Act (FSMA) and the European Union integrated food defense into existing food safety structures, the developmental trajectory in Japan has followed a distinct pathway. This narrative review organizes the evolution of food defense measures in Japan and examines their characteristics in relation to international food safety governance frameworks. Relevant academic publications, government-funded research reports, public documents, and international guidance published between 2005 and 2026 were analyzed. The development of food defense in Japan was organized into six developmental stages and one emerging boundary domain: (1) conceptual introduction; (2) establishment of checklist-based facility management measures; (3)…
-
-### Growth of Diarrheagenic &lt;i&gt;Escherichia Coli&lt;/i&gt; at Low Temperature under Experimental Conditions.
-
-Kubokawa S, Shimada S, Yoshida R, Igimi S, Doi R, Narisawa K · 2026-12-18 · Food safety (Tokyo, Japan)
-
-DOI 10.14252/foodsafetyfscj.d-26-00010 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13862800
-
-To elucidate the growth behavior of diarrheagenic Escherichia coli (DEC) at low temperatures and to determine appropriate temperature conditions for inhibiting DEC growth, we monitored changes in bacterial counts over approximately one week at 10 °C, 8 °C, and 6 °C in non-selective liquid medium using 14 DEC strains and 4 reference strains. While approximately 90% of the tested strains proliferated at 10 °C, growth was substantially reduced at 8 °C, and no strains grew at 6 °C. These findings suggest that, for the purpose of controlling the growth of E. coli through low-temperature management, temperatures of ≤8 °C are suitable for short-term control (within a few days), whereas temperatures of ≤6 °C are desirable for reliable control over approximately one week.
-
-### Integrating Artificial Intelligence and Next-Generation Exposure Assessment into Food Safety Risk Assessment: Opportunities, Limitations, and Regulatory Implications.
-
-Sophian A · 2026-12-18 · Food safety (Tokyo, Japan)
-
-DOI 10.14252/foodsafetyfscj.d-26-00001 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13862796
-
-Food safety risk assessment is increasingly challenged by the complexity of global food systems, emerging contaminants, and rapidly changing consumption patterns. Conventional exposure assessment and hazard characterization methods, while robust, often struggle to integrate large-scale, heterogeneous datasets generated from modern surveillance, omics technologies, and real-time monitoring systems. Recently, artificial intelligence (AI) and advanced data analytics have emerged as promising tools to enhance food safety risk assessment by improving data integration, predictive accuracy, and decision-making efficiency. This review critically examines recent advances (2022-2025) in the application of AI-driven approaches-including machine learning, deep learning, and hybrid modeling frameworks-for hazard identification, exposure assessment, and risk characterization in food safety. Particular attention is given to how AI can support probabilistic exposure assessment, early detection of foodborne hazards, and dynamic risk estimation across the food chain. We also discuss the integration of AI with next-generation data sources such as high-resolution dietary surveys, metabolomics, and…
-
-### Docetaxel-based perioperative chemotherapy cycles for gastric and gastroesophageal junction cancer: A network meta-analysis
-
-Yu-Miao Wang, Chai Li-xin · 2026-12-18 · World Journal of Meta-Analysis
-
-DOI 10.13105/wjma.121594 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=121594&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3ABC4B6EA91E8B37E6D3DAA182A089B69280E2B38C5116B39
-
-Abstract unavailable.
-
-### Type III popliteal artery branching variants: morphometric characterization, preoperative CTA assessment, and clinical implications for lower-leg flap surgery: a cohort study and meta-analysis
-
-Yujian Xu, Xi Yang, Xing Liu, Yuexian Xu, Ying Xu, Xiaoqing He · 2026-12-18 · European journal of medical research
-
-DOI 10.1186/s40001-026-05644-7 | openalex | License cc-by
-
-https://doi.org/10.1186/s40001-026-05644-7
-
-Background This study aimed to systematically characterize the prevalence and morphometric features of Type III popliteal artery branching variants in a computed tomography angiography (CTA) cohort of Chinese patients, and to derive global prevalence estimates and identify sources of heterogeneity via meta-analysis. Methods This retrospective cohort comprised 235 consecutive patients (470 lower extremities) who underwent bilateral lower-extremity CTA between April 2020 and December 2024. Branching patterns were classified according to the Kim-Lippert system. CTA images were reviewed for popliteal artery branching and anatomical variations. Morphometric assessment included proximal diameters at the tibiofibular neck, terminal diameters of compensatory vessels, hypoplasia/aplasia classification, termination-point localization, and target-artery-to-peroneal-artery (PA) diameter ratios. Four databases were searched for the meta-analysis. Pooled prevalence was estimated using a random-effects model with Freeman-Tukey double arcsine transformation. Results Type III variants were identified in 24 patients (10.21%) and 32 limbs (6.81%), comprising Type IIIA (3.19% limbs), IIIB (2.55%…
+Acute myeloid leukemia (AML) predominantly occurs in older adults, with rapid progression and a poor prognosis. However, the global burden in this population has not been comprehensively characterized. Using data from the Global Burden of Disease (GBD) 2021 study, we analyzed age-standardized incidence (ASIR), age-standardized mortality (ASMR), and age-standardized disability-adjusted life year (DALY) rates (ASDR) for AML among adults aged 65 years and older across 204 countries and territories from 1990 to 2021. The burden was stratified by sex, socio-demographic index (SDI) quintile, and 21 GBD regions. Joinpoint regression was applied to identify temporal trends, and a Bayesian age–period–cohort model was used to project rates to 2040. According to our study, incident cases rose from 25,161 in 1990 to 74,366 in 2021, while deaths increased from 25,622 to 70,876 globally. Joinpoint regression showed that ASIR, ASMR and ASDR generally increased during the earlier part of the study period and then stabilized or declined in recent years. These recent declines were more consistent for mortality and DALY rates than for incidence and were concentrated mainly in high- and…

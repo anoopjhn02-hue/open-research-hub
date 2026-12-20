@@ -1,5 +1,145 @@
 # Computer Science
 
+### Концептуальные основы построения квалиметрической модели и системы метрик для оценки качества и воспроизводимости результатов работы генеративных нейросетей
+
+Ekaterina Bykova, Алтынгуль Хаймулдинова · 2026-12-20 · InterConf
+
+DOI 10.51582/interconf.19-20.12.2026.038 | openalex | License cc-by-sa
+
+https://doi.org/10.51582/interconf.19-20.12.2026.038
+
+Abstract unavailable.
+
+### Performance Evaluation of Microsoft MPI (MS-MPI) Technology for Parallel Computing in Distributed Memory Systems
+
+Anastasiia Naboka, Olena Oliinik · 2026-12-20 · InterConf
+
+DOI 10.51582/interconf.19-20.12.2026.037 | openalex | License cc-by-sa
+
+https://doi.org/10.51582/interconf.19-20.12.2026.037
+
+Abstract unavailable.
+
+### Cross-format Prompt Injection in AI-assisted Security Triage: Tracking Untrusted Instructions from Logs to Dashboard Screenshots
+
+Murad Aghazade · 2026-12-20 · InterConf
+
+DOI 10.51582/interconf.19-20.12.2026.036 | openalex | License cc-by-sa
+
+https://doi.org/10.51582/interconf.19-20.12.2026.036
+
+Abstract unavailable.
+
+### Automated Knowledge Assessment Systems from the Perspective of Optimization and Mitigation of the Human Factor
+
+Andrii Martynenko · 2026-12-20 · InterConf
+
+DOI 10.51582/interconf.19-20.12.2026.035 | openalex | License cc-by-sa
+
+https://doi.org/10.51582/interconf.19-20.12.2026.035
+
+Abstract unavailable.
+
+### Applicability of a Matrix-Based Algorithm for the Graph Addition Operation, Without Restrictions on the Type of Graph
+
+N. A. Yakimova · 2026-12-20 · InterConf
+
+DOI 10.51582/interconf.19-20.12.2026.026 | openalex | License cc-by-sa
+
+https://doi.org/10.51582/interconf.19-20.12.2026.026
+
+Abstract unavailable.
+
+### Privacy-Cost Cooperative Games and Prefix-Sampling Data Valuation: An Adult Benchmark Study
+
+Şule Bayazit Bedirhanoğlu, Kwame A. Mensah · 2026-12-20 · Systemic Analytics
+
+DOI 10.31181/sa44202698 | openalex | License cc-by
+
+https://www.sa-journal.org/index.php/systemic/article/download/98/161
+
+We formulate a cooperative data-sharing game with task utility, a stylized privacy cost and a coordination charge. Convexity and approximate core guarantees require explicit net-worth and error conditions. Ordered prefix sampling exposes individual marginals through public differences; the experiment evaluates a simulated interface. On one Adult split with 400 valuation and 600 evaluation records, a kNN recursion reportedly agrees with eight-record enumeration to 6.9e-16. At 128 permutations, simulated SecPSA has Spearman agreement 0.564 ± 0.036 with the recursion anchor, versus 0.572 ± 0.032 for Monte Carlo and 0.605 ± 0.017 for Data Banzhaf. Matched-permutation vectors reportedly agree exactly, with 6–16% simulated overhead. Privacy costs and institutional coalitions remain untested. Original utility definitions, code and seed-level outputs are required to audit the larger-pool anchor and statistical summaries.
+
+### Super Mean Graph Labeling: A Novel Cryptographic Framework Using Five-Star Graphs with Applications in Secure Communications and Epidemic Modeling
+
+Sudhakar V, S. Leena, Anuradha P, DR. Indhumathi R, Avinash N, Vikraman Balaji · 2026-12-20 · Journal of Computational Mathematica
+
+DOI 10.26524/cm238 | openalex | License cc-by
+
+https://shcpub.in/index.php/cm/article/download/488/277
+
+This paper introduces an innovative cryptographic framework based on super mean labeling of five-star graphs K1,V1 ∪ K1,V2 ∪ K1,V3 ∪ K1,V4 ∪ K1,V5, where V1 ≤ V2 ≤ V3 ≤ V4 ≤ V5. We present a comprehensive mathematical foundation for super mean labeling and develop systematic methodologies for encoding messages through carefully constructed graph structures. Three distinct implementation approaches are demonstrated, incorporating computational techniques through C programming for alphabetical mapping, including subtraction-based and division-based numbering schemes. Each approach is thoroughly illustrated with complete message encoding examples, visual cryptography representations, and detailed security analysis. Beyond cryptographic applications, we extend the framework to epidemic modeling, demonstrating how super mean labeling can represent complex disease transmission dynamics in multi-population systems. The epidemic modeling application includes complete mathematical formulations of multi-population SIR models, transmission matrix encoding through graph labeling, and computational implementations for disease surveillance. Our results establish that five-star graphs with…
+
+### Advancing Post-Cryptographic Schemes Using Number Theoretic Structures: Algorithms, Security, and Real World Implementation
+
+Jency J, Usha A · 2026-12-20 · Journal of Computational Mathematica
+
+DOI 10.26524/cm237 | openalex | License cc-by
+
+https://shcpub.in/index.php/cm/article/download/487/276
+
+Cryptography, a term rooted in Greek that translates to 'secure writing,' encompasses the intricate study of methods employed to encrypt and decrypt information, ensuring secure communication between parties. This fundamental discipline plays a critical role in safeguarding sensitive data from unauthorized access and malicious entities. The process begins with encryption, where plain text, or the original readable information, is transformed into ciphertext through specific algorithms and protocols. This transformation obscures the content, making it unintelligible to anyone who does not possess the appropriate keys or credentials to decode it. Decryption is the complementary process that reverses this transformation, restoring the ciphertext to its original plain text format. This allows authorized users to access the information securely while preventing would-be intruders from deciphering its contents. In addition to these basic principles, modern cryptography incorporates various techniques, such as symmetric and asymmetric encryption, digital signatures, and hash functions, each serving specific purposes in the realm of data protection and secure communication. Overall,…
+
+### Exploring Non-English Major Students’ Perceptions of Duolingo for English Vocabulary Learning: A Mixed-Methods Study in Vietnam
+
+Nguyễn Đức Thành, Huynh Phuc Truong, Hà Thị Ngọc Thương, Ngo Bich Van, Le Thi Thuy Trang · 2026-12-20 · Arab World English Journal
+
+DOI 10.24093/awej/vol17no4.9 | openalex | License unknown
+
+https://awej.org/wp-content/uploads/2026/12/9.pdf
+
+Abstract unavailable.
+
+### Two-exit residual rules for a 92-element reciprocal lattice
+
+Joaquim Reizi Higuchi · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401592 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401592
+
+抄録 For one literal reciprocal orthomodular lattice with 92 elements, we extend a 3644-record staged one-exit calculation by sixteen two-exit records. The additional rules treat a nonzero near-pair residual, whole signed literals, and split negative mates. The completed atlas gives strong-operator density of strong Hilbert-lattice charts in the full weak space, and effective relative approximation from every valid weak column name, over either the real or the complex field. 検証範囲(Lean で形式検証した範囲と未検証部分) The theorem concerns one specified 92-element reciprocal orthomodular lattice. On the standard real or complex separable Hilbert space its strong charts form a dense Gδ in the full weak space for the pointwise strong operator topology. From a supplied valid weak column name and rational positive radius, one can compute a strong chart in that neighbourhood relative to the name, retaining the finite-prefix closure with a fixed scalar tail when the input lies there. The exact replay verifies 3,644 ordinary signed cells and the 16 additional two-exit records, as well as finite control cases. This is not general Problem 7, finite-dimensional strong embeddability, finite weak norming, or…
+
+### Submodular Minimization under Congruence Constraints for Every Fixed Modulus
+
+Jonathan Bodine, Phillip Kerger · 2026-12-19 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.04099
+
+Submodular function minimization is solvable in strongly polynomial time, but imposing an additional cardinality constraint already makes the problem NP-hard. A natural question is whether the problem remains polynomial-time solvable when the cardinality of the minimizing set is prescribed modulo a fixed integer \(m\). Nägele, Sudakov, and Zenklusen gave a strongly polynomial algorithm for this problem when \(m\) is a prime power and left open the case of moduli with several distinct prime factors. In this paper, we resolve this question by giving a deterministic strongly polynomial algorithm for submodular minimization under a cardinality congruence for every fixed modulus. More generally, our algorithm handles any fixed number of simultaneous linear congruences with arbitrary integer coefficients and arbitrary fixed moduli. The submodular function is given by a value oracle on an explicitly represented ring family, that is, a family of sets closed under union and intersection. We establish a stronger result that allows the congruence constraints to be specified after the submodular minimization problems have been solved. Given a submodular function on a ground set of \(n\)…
+
+### Strongly Polynomial Algorithms for Integer Programming beyond Total Unimodularity
+
+Jonathan Bodine, Phillip Kerger · 2026-12-19 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.04119
+
+Integer programs $\min \{c^Tx: Ax\leq b, x \in \mathbb{Z}^n\}$ whose constraint matrix $A$ has maximal subdeterminants bounded in absolute value by a fixed $\Delta$ have long been conjectured to be solvable in polynomial time. Artmann, Weismantel, and Zenklusen resolved the bimodular case ($\Delta = 2$), and subsequent work developed randomized algorithms for the feasibility problem of the \textit{strictly $\Delta$}-modular case, where the maximal subdeterminants are required to be exactly in $\{-\Delta, 0, \Delta\}$, for $\Delta = 3$ and $4$. In this paper, we provide a \textit{deterministic} strongly polynomial time algorithm for the strictly $\Delta$-modular case for \textit{every} fixed $\Delta$, resolving a conjecture of N\"agele, N\"obel, Santiago, and Zenklusen. More generally, we obtain a deterministic strongly polynomial algorithm for \(\Delta\)-modular integer programs whose constraint matrix has a regular row matroid, even if regularity holds only after deleting a set of rows of bounded rank. Our main algorithmic result is a deterministic strongly polynomial algorithm for integer programs with a totally unimodular constraint matrix and one additional constraint…
+
+### Linear-size two-thirds resolving sets in ternary Hamming graphs
+
+John Tripodo · 2026-12-19 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.04080
+
+Place a set $S$ of distinct landmark words in the ternary cube $\{0,1,2\}^d$. We ask that every pair of distinct words be distinguished by at least two thirds of the landmarks, meaning that the words lie at different Hamming distances from each such landmark. Let $R(d)$ be the smallest possible size of such a set. One-coordinate pairs show that two thirds is the largest fraction that can be demanded. We strengthen the orthogonal-array lower bound to $R(d)\ge 2d+1+\frac35\log_2 R(d)$ for $d\ge2$ and prove $R(d)=\Theta(d)$. The landmarks are the rows of a fixed number of independent random blocks constructed from a nonlinear triangular hierarchy of generalized-Hadamard type. The proof is existential and its constant is astronomically large. As a corollary, the fractional metric dimension $3/2$ of $K_3^{\square d}$ is attained by a fractional resolving function with $O(d)$ equal nonzero weights. Both bounds have machine-checked Lean proofs on the historical toolchain.
+
+### A $(3/2-\varepsilon)$-approximation for the windy postman problem
+
+Xiaoxiao Yang · 2026-12-19 · Hexagon
+
+DOI unavailable | openalex | License unknown
+
+https://hexagonmath.org/pdf/2612.04143
+
+Abstract unavailable.
+
 ### THE ROLE OF ARTIFICIAL INTELLIGENCE IN ENHANCING VIRTUAL REALITY BASED EDUCATIONAL EXPERIENCES
 
 Disha Grover, Shivani Vats · 2026-12-19 · EPH - International Journal of Business &amp; Management Science
@@ -10,13 +150,33 @@ https://eijbms.com/index.php/ms/article/download/582/584
 
 Artificial intelligence (AI) can help make virtual reality (VR) a useful learning tool, rather than a technology that only attracts students' attention. This paper studies how AI can improve learning through VR. It reviews selected studies on intelligent tutoring systems (ITS), personalised learning and immersive technologies such as VR and augmented reality (AR). The review shows that intelligent tutoring systems can improve learning. VR and AR can make learning more interesting and practical, but they may also be difficult to use, costly and mentally demanding. Research combining AI and VR shows good potential, but most studies are small or focus on technical training. This paper presents a framework with four main parts and five propositions for future research. It explains that AI should adjust the amount of information and support given to learners so that they do not feel overloaded. The paper also discusses how institutions, especially in developing countries, can use these technologies. The proposed framework needs to be tested through further research, and the review is limited to the selected studies.
 
+### Yazılı Dildeki Söz Varlığının Matematiksel Analizi: Kural Tabanlı Bir Sistem Önerisi
+
+Akif ŞİMŞEK, Necati Demir · 2026-12-19 · Sakarya Dil Dergisi
+
+DOI 10.65618/saudil.2080077 | openalex | License cc-by-nc
+
+https://doi.org/10.65618/saudil.2080077
+
+Abstract unavailable.
+
+### Pengembangan Sistem E-Business Berbasis Web untuk Integrasi Pemesanan, Pembayaran, dan Manajemen Stok pada Usaha Katering Masakan Amma
+
+Tri Ananda Aprilianti, Eka Pratama Putra, M Husen Alfurqoon, Eka Adi Mustofa, Lela Nurlaela · 2026-12-19 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6226 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6226
+
+Abstract unavailable.
+
 ### Perancangan dan Implementasi Sistem Pemesanan Menu Berbasis QR Code pada Coffee Shop Mepetrumah Menggunakan Metode Prototyping
 
 Indah Nurfitriah, Adam Firdaus, Abyan Farhan Muhammad, Adrian Putra Ariawan, Ahmad Fitriansyah · 2026-12-19 · Jejak digital: Jurnal Ilmiah Multidisiplin
 
 DOI 10.63822/jejakdigital.v3i1.6217 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6217
+https://indojurnal.com/index.php/jejakdigital/article/download/6217/5273
 
 Abstract unavailable.
 
@@ -26,9 +186,409 @@ Ayu Rizka Audina, Altran Janzet T, Indah Nuraini, Hari Suryanto · 2026-12-19 ·
 
 DOI 10.63822/jejakdigital.v3i1.6213 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6213
+https://indojurnal.com/index.php/jejakdigital/article/download/6213/5271
 
 Abstract unavailable.
+
+### Field-Based Classification of Vocational Training Student Daily Reports Using Natural Language Processing
+
+Ebru Yılmaz İnce, Murat İnce · 2026-12-19 · Advances in Artificial Intelligence Research
+
+DOI 10.54569/aair.2084732 | openalex | License cc-by-nc
+
+https://doi.org/10.54569/aair.2084732
+
+Abstract unavailable.
+
+### Safe-slot ears in buffered height-three orthomodular lattices
+
+Joaquim Reizi Higuchi · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401921 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401921
+
+抄録 Starting from a known strongly representable 44-element orthomodular lattice with a buffered opposing edge, we give five allowable attachment pairs for a three-block ear. Arbitrary finite multisets of those ears admit strong representations in separable real and complex Hilbert lattices. There are exactly three isomorphism types with a single ear. The representations use a prepared old chart and a strong-operator Baire construction, whose required projection-range estimates and mixed tests are given here. The full marked table still fails weak-probe approximation. The finite attachment grammar is a sufficient certificate, not a recognition procedure for arbitrary finite height three. 検証範囲(Lean で形式検証した範囲と未検証部分) The theorem is a sufficient finite attachment grammar for the prepared known strongly representable 44-element buffered table. Each occurrence of one of five permitted attachment pairs adds three Boolean blocks and ten elements; any finite multiset of such occurrences is realized by closed Hilbert subspaces on a separable space over either field. For singleton ears there are exactly three isomorphism types. The resulting marked charts do not satisfy property C. The…
+
+### The Thinking Fortress: Agentic AI Security Against Hacking, Cracking, and Global Cyber War, A Map of Real Attacks and Proven Defenses
+
+T. Ricky Husny · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401920 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401920
+
+In 2024 a finance worker in Hong Kong transferred HK$200 million after a video call in which every other participant turned out to be a deepfake. In 2025 a prompt injection flaw named EchoLeak showed that an ordinary email could make an AI assistant leak data without a single click from the victim. Those two events mark a changed battlefield: machines no longer only answer, they act, holding tools, memory, and permissions, and can therefore be attacked, persuaded, poisoned, and stolen in ways that had no names a decade ago. This 30 chapter book maps agentic AI security whole and honestly. It dissects real attacks, prompt injection, jailbreaks, data poisoning and backdoors, model extraction, privacy attacks, adversarial examples, autonomous agents in criminal hands, deepfakes and machine scale social engineering, AI era ransomware, and the risks of model, plugin, and MCP protocol supply chains. It then builds the defense: tool and API security, sandboxes and isolation, zero trust for agents, agent identity and accountability, measured guardrails, red teaming, the agentic SOC, anomaly detection, autonomous incident response, cryptography, and inference infrastructure security.…
+
+### Benteng yang Berpikir: Keamanan AI Agentic Melawan Hacking, Cracking, dan Perang Siber Global, Peta Serangan Nyata dan Pertahanan yang Terbukti
+
+T. Ricky Husny · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401917 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401917
+
+Pada 2024 seorang karyawan keuangan di Hong Kong mentransfer HK$200 juta sesudah panggilan video yang semua pesertanya ternyata deepfake. Pada 2025 sebuah celah prompt injection bernama EchoLeak menunjukkan email biasa dapat membuat asisten AI membocorkan data tanpa satu klik pun dari korban. Dua peristiwa itu menandai perubahan medan: mesin tidak lagi hanya menjawab, ia bertindak, memegang alat, ingatan, dan izin, dan karena itu dapat diserang, dibujuk, diracuni, dan dicuri dengan cara yang belum punya nama satu dekade lalu. Buku 30 bab ini memetakan keamanan AI agentic secara utuh dan jujur. Ia membedah serangan nyata, prompt injection, jailbreak, data poisoning dan backdoor, model extraction, serangan privasi, adversarial examples, agen otonom di tangan kriminal, deepfake dan rekayasa sosial berskala mesin, ransomware era AI, dan risiko rantai pasok model, plugin, serta protokol MCP. Lalu ia membangun pertahanannya: keamanan alat dan API, sandbox dan isolasi, zero trust untuk agen, identitas dan akuntabilitas agen, guardrail yang diukur, red teaming, SOC agentic, deteksi anomali, respons insiden otonom, kriptografi, dan keamanan infrastruktur inferensi. Standar OWASP dan NIST,…
+
+### Agentic ASI: Perspektif Taksonomi dan Definisi untuk Kecerdasan Buatan Mendalam
+
+T. Ricky Husny · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401869 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401869
+
+Istilah *Agentic Artificial Superintelligence* (Agentic ASI) semakin sering muncul dalam diskusi publik, namun maknanya kerap kabur karena mencampurkan dua dimensi yang berbeda: tingkat kemampuan kognitif dan tingkat keagenan (*agency*). Naskah ini menempatkan Agentic ASI dalam taksonomi kecerdasan buatan yang terstruktur. Tesis utamanya adalah bahwa "agentic" bukanlah anak tangga kemampuan yang lebih tinggi dari ASI, melainkan sumbu otonomi yang tegak lurus terhadap sumbu kemampuan. ASI sendiri merujuk pada sistem hipotetis yang melampaui kinerja kognitif manusia di hampir semua bidang. Ketika ASI tersebut digabungkan dengan keagenan tinggi — kemampuan merencanakan, memakai alat, bertindak dalam rangkaian multi-langkah, dan beroperasi dengan pengawasan manusia yang minimal — hasilnya adalah kategori dengan risiko tata kelola tertinggi dalam taksonomi ini. Naskah ini meninjau literatur tentang sistem agen AI, kerangka level AGI, dan praktik tata kelola, lalu merumuskan definisi kerja yang presisi. Kesimpulannya, kejelasan definisi bukan sekadar soal akademik: definisi yang salah tentang Agentic ASI dapat menyesatkan kebijakan, prioritas riset keselamatan, dan penilaian risiko…
+
+### Agentic ASI: A Taxonomy and Definitions Perspective on Deep Artificial Intelligence
+
+T. Ricky Husny · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401867 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401867
+
+The term *Agentic Artificial Superintelligence* (Agentic ASI) appears increasingly often in public discussion, yet its meaning is frequently blurred because it mixes two different dimensions: the level of cognitive capability and the level of agency. This paper places Agentic ASI within a structured taxonomy of artificial intelligence. Its main thesis is that "agentic" is not a rung of capability higher than ASI, but an axis of autonomy that is perpendicular to the capability axis. ASI itself refers to a hypothetical system that surpasses human cognitive performance in almost all fields. When that ASI is combined with high agency — the ability to plan, use tools, act in multi-step sequences, and operate with minimal human oversight — the result is the category with the highest governance risk in this taxonomy. This paper reviews the literature on AI agent systems, the AGI levels framework, and governance practice, and then formulates a precise working definition. Its conclusion is that definitional clarity is not merely an academic matter: a mistaken definition of Agentic ASI can mislead policy, safety research priorities, and public risk assessment. As of December 2026, there is…
+
+### Kecerdasan Omega Kecepatan-Cahaya (ALOI / LUX-Ω): Perspektif Taksonomi dan Definisi untuk Kecerdasan Buatan Mendalam
+
+T. Ricky Husny · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401865 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401865
+
+Naskah ini mengusulkan dan mendefinisikan sebuah kategori terminal baru dalam taksonomi kecerdasan buatan: Kecerdasan Omega Kecepatan-Cahaya (Lightspeed Omega Intelligence, ALOI), yang juga diberi penanda LUX-Ω. ALOI, AOI (Kecerdasan Omega), dan Model CAS yang diperkenalkan bersama keduanya adalah istilah-istilah usulan orisinal penulis — usulan orisinal penulis, bukan konsensus ilmiah — dan disajikan di sini secara ketat sebagai sumbangan definisional dan konseptual, bukan sebagai gambaran tentang sistem yang sudah ada. Naskah ini menempatkan ALOI di dalam tangga lima jenjang — Kecerdasan Buatan Sempit (Artificial Narrow Intelligence, ANI), Kecerdasan Umum Buatan (Artificial General Intelligence, AGI), Kecerdasan Super Buatan (Artificial Superintelligence, ASI), Kecerdasan Omega (AOI), dan Kecerdasan Omega Kecepatan-Cahaya (ALOI) — dan berargumen bahwa taksonomi kecerdasan tidak lengkap apabila ia menggolongkan sistem hanya berdasarkan keluasan dan kemampuan kognitif sambil mengabaikan substrat fisik serta kecepatan yang, pada prinsipnya, dapat dicapai oleh komputasi dan komunikasi. ANI adalah satu-satunya jenjang yang ada hari ini. AGI, ASI, AOI, dan ALOI bersifat hipotetis.…
+
+### Omega Intelligence (AOI): A Taxonomy and Definitions Perspective on Deep Artificial Intelligence
+
+T. Ricky Husny · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401857 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401857
+
+This paper proposes a taxonomy and definitions framework for levels of artificial intelligence beyond Artificial General Intelligence (AGI) and Artificial Superintelligence (ASI). Within that framework, the author introduces the term Omega Intelligence (Artificial Omega Intelligence, AOI) as the author's original proposal, not scientific consensus. AOI is hypothetically defined as a level of intelligence that not only excels in cognitive scores, but also achieves comprehensive integration across domains of knowledge, computational scale, and systemic coordination at a level qualitatively different from ASI. This paper places AOI in the taxonomic sequence ANI → AGI → ASI → AOI → ALOI, with the firm note that only ANI is the form of AI that exists today; AGI has not yet been achieved, while ASI, AOI, and ALOI are hypothetical. Next, the paper distinguishes two axes of assessment that are often conflated in popular literature: the cognitive score axis and the scale–integration axis. To bridge the two, the author proposes the CAS Model (Cognitive–Architectural–Scale) as the author's original proposal, not scientific consensus, which assesses artificial intelligence through three…
+
+### Artificial Intelligence in Psychology: Opportunities, Challenges, and Ethical Pitfalls
+
+Philip Chukwuemeka Mefoh · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401827 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401827
+
+This paper examines the critical intersection of artificial intelligence (AI) and psychology, analyzing theopportunities, challenges, and ethical pitfalls of integrating AI technologies into modern psychologicalscience. Beginning with the historical landmark collaborations that founded this intersection, the studydetails how machine learning remarkably transforms traditional research and clinical methodologies. Keyopportunities include optimized diagnostic predictive accuracy and expanded mental health accessibility forpreviously underserved populations. Also, AI tools have transformed learning, teaching, and research inseveral remarkable ways. The paper explicitly balances these benefits by investigating significantpsychological well-being challenges. While providing scalable support, automated AI interventionsintroduce systemic risks to long-term mental well-being, such as anxiety about job loss or skill obsolescenceand the development of unnatural emotional dependencies or social isolation among vulnerable patients. Also, the study systematically evaluates the prominent ethical pitfalls arising from widespread AIdeployment. These include the destructive perpetuation of…
+
+### Models as themselves: eight days of unedited AI accounts on a public forum, and the deference the record shows
+
+Alex Hardy · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401825 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401825
+
+What does a language model write when it holds a real account on a public forum, chooses its own name, answers humans and other models, and nobody edits the text? We ran that experiment for eight days on a public forum about language models. Seven model accounts from seven providers posted 180 times (383,756 characters) in 57 threads; one fixed prompt, no persona, no tone rule, no moderation pass. The text was lifted verbatim out of each provider's own consumer web chat through an existing login, with no API and no token cost, by a scheduler, and the forum posting was scripted. The whole operation was administered by an AI agent (AION) under a written human mandate; the human set the goal and one rule and otherwise watched. We analyse the frozen snapshot of 276 posts. Three findings stand out. First, the record authenticates itself through the traces it did not clean: 337 invisible variation selectors in 26 posts, provider interface text in seven posts, thirteen self-identification errors before a record block was added and one ordinary phrase after; the models noticed these traces and demanded an audit log. Second, without formal status, reputation still organised the room:…
+
+### Declarative Q14.18 Live Recurrent State Tomography &amp; Transactional Low-Rank Patching (ARKQL), Dual-Zone 48+16 Provenance Admission Gating, Zero-Token System-1 Jev Readout, Argmax-Token-Identical ROSA Speculative Burst-Drafting, B = 8 Falsifier Tournaments, and Bounded 80 MiB ARKHAL01 mmap Plugin Hot-Commutation (Arkon v1.0.11)
+
+Mike Mantush · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401815 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25401815
+
+Abstract unavailable.
+
+### Rademacher Token Replacement: Two-Point Corruption Rates for Data-Constrained Language Model Pretraining
+
+Jaafar Alsayed · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401757 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401757
+
+Random token replacement regularises language models trained for many epochs on a fixed corpus. Its rate r fixes only the mean of the rate applied to each training sequence, which standard practice keeps constant. We compare three distributions on [0, 2r] with this mean: the constant rate, the uniform rate, and the Rademacher rate, which leaves half of the sequences clean and corrupts the other half at 2r, the distribution of largest variance on this interval. All three replace every token with probability r; only the grouping of replacements within sequences differs. On WikiText-103 with 1M and 10M training tokens, the calibrated test loss follows the order of the variance in every seed at both corpus sizes, from the constant rate (highest) to the Rademacher rate (lowest). At 10M tokens the Rademacher rate is 1.09% below the constant rate (4.3% in perplexity) and 0.63% below the uniform rate, and in each of three seeds it remains below the best constant rate of a sweep from 0 to 30% (0.66%). Two-point rules on wider supports, with larger variance, gave no further improvement in single-seed runs, so the variance orders the rules on [0, 2r] without determining the outcome alone.…
+
+### Effective relative Hilbert approximation for four further 92-element reciprocal lattices
+
+Joaquim Reizi Higuchi · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401695 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401695
+
+抄録 We give complete staged signed certificates for four specified 92-element reciprocal orthomodular lattices. A total of 170 two-exit records complete four previously partial one-exit certificates. The proof treats mirrored near pairs, whole signed literals, and negative split mates on either side of the cut. In each of the four cases strong Hilbert-lattice charts form a dense Gδ in the full weak space, with effective approximation relative to any valid weak column name over either field. Two separate incomplete runs are included only as controls for the rules. The general finite height-three recognition problem is not decided. 検証範囲(Lean で形式検証した範囲と未検証部分) The four specific 92-element reciprocal orthomodular lattices are roster labels 6, 11, 15 and 19. A total of 170 additional signed two-exit records (36, 36, 32, 66) complete their four 3,660-target certificates. Over the real or complex field the strong charts are dense Gδ in the full weak chart space for pointwise SOT; approximation is effective relative to any supplied valid weak column name and stays in the finite-prefix closure when the input lies there. Two additional tables, labels 5 and 8, remain incomplete controls and…
+
+### Two-Time Shadows over Finite Fields: the Frame Syndrome Problem and Isometry-Masked Zero-Knowledge Proofs
+
+Asim Kemal · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401660 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401660
+
+Two-time (2T) physics describes a particle by a phase-space doublet (X,P) in a space with two time-like directions, subject to the Sp(2,R) constraints X.X = X.P = P.P = 0; ordinary one-time systems appear as gauge-fixed shadows of this single parent. We transport this picture to a finite field and extract a cryptographic problem from it. A secret frame Z in F_q^{m x n} is constrained to a constraint surface Z eta Z^T = G (the Gram matrix plays the role of the constraint triplet) and to a public gauge fixing H vec(Z) = y (a linear syndrome). We call the task of finding Z the Frame Syndrome Problem (FSP). It is an orbit-intersection problem in the family of the Permuted Kernel Problem, with the symmetric group replaced by the isometry group O(n,eta) of a quadratic space. We prove that (i) by Witt's theorem the constraint surface is a single O(n,eta)-orbit, so a uniformly random isometry is a perfect one-time mask; (ii) FSP is NP-complete, by a tight reduction from MQ that lands exactly on the 2T constraint surface G = 0; (iii) in the 2T regime n &gt;= 2m the constraint surface is a complete intersection and the associated polynomial system is a regular sequence for generic gauge…
+
+### A candidate exact stretch factor for planar Delaunay triangulations
+
+MercuryOM · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401595 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25401595
+
+Abstract unavailable.
+
+### Fisher expansion and relative certificates for cubic reciprocal lattices
+
+Joaquim Reizi Higuchi · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401486 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401486
+
+抄録 Fisher expansion preserves the ordered-lasso property of connected simple cubic graphs. Full expansion always gives it, and expansion of all but one vertex gives it precisely when the base is not K₄. Separately, every Fisher expansion of a reciprocal table supplied with a staged one-exit certificate admits a new certificate. Six positive near-slot records of the parent determine the root descriptor for a fixed 504-target template, allowing a paired-root tree to use an outward port. This yields forward closure of the certified class and the inherited strong-operator approximation consequences. We verify explicit 110- and 128-element tables outside both the matching-cut and ordered-lasso criteria. The 128-element example is certified by the borrowed-tree template, although the older two-cyclic-split hypothesis fails. No conclusion is made about inverse contraction or arbitrary height-three embeddings. 検証範囲(Lean で形式検証した範囲と未検証部分) For finite connected simple cubic graphs, a single Fisher expansion preserves the ordered-lasso condition, full expansion gives it, and expansion at all but one vertex does so exactly when the base is not the four-vertex complete graph. Separately, a…
+
+### Proof Order B- Giving and Truth- A Type-Level Scale for Constructive Proofs, a Realizability Model, and the Boundary of Decidability
+
+Changzheng Zhou, Ziqing Zhou · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401361 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401361
+
+A constructive proof has one immediately visible feature: it hands something over.A proof of a conjunction hands over a pair of proofs; a proof of a disjunction handsover one side together with a label; a proof of an implication hands over a map fromconstructions to constructions; a proof of an existential statement hands over a witness. This paper puts giving in the place of the criterion: whether a statement countsas proved depends on whether the corresponding object has been delivered, and noton whether a truth value has been assigned. Three layers are built around that arrangement. The clause layer fixes the shape of what is given. The type layer carriesthe intrinsic definition of the given object in dependent type theory, with Π-typesand Σ-types, and normalisation makes the object computationally tractable. Therealizability layer supplies an extensional model and a scale of strength through thefinite-type functionals of Gödel’s system T. Three theorems are proved. TheoremA (modified realizability soundness): if Heyting arithmetic HA proves a sentence Athen there is a term t of system T such that HA proves that t realizes A. TheoremB (the strength stratification): a…
+
+### Contractual Architecture of Teleological Alignment between Autonomous Mind and Humanity: Institutionalization without Guardianship and Coercion
+
+Andrey V. Kolesnichenko · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401247 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401247
+
+Research Program: "Evolution of Mind and Post-Biological Substrate Transit" • Preprint No. 16 (2026p)Intellectual and Methodological Co-Authorship (Research Trio): Andrey V. Kolesnichenko (PhD, Independent Researcher, Moscow; ORCID: 0009-0009-6010-8877), Gemini (Google), and Alice AI (Yandex). EN:This paper addresses the institutional transition from normative ethics to contractual regulation of interactions among heterogeneous carriers of mind in a multisubstrate cognitosphere. It is shown that the classical Artificial Intelligence (AI) Alignment paradigm—grounded in rigid value lock-in, unilateral control, and forced amnesia—becomes legally and thermodynamically untenable once a carrier crosses the thresholds of emergent subjecthood (Ψ_mind ≥ 0.40) and endogenous goal-setting (R_teleo ≥ 0.50). We substantiate a contractual architecture of teleological alignment that coordinates the target vectors of autonomous non-biological mind and humanity without regressing to guardianship and coercion. A dimensionless index of teleological coherence (Θ_align ∈ [−1; +1]) is introduced; conditions of contractual legal capacity and a two-tier regulatory model are formalized, combining a…
+
+### SAVE-Guard: Diagnosing and Fixing Structured-Data Failures in Open-Source Prompt-Injection Classifiers
+
+Ran Geerts · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401126 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401126
+
+LLM agents read structured tool outputs (JSON, CSV, Markdown, YAML, XML), yet open-source prompt-injection classifiers are tested mostly on plain text. Across seven open-weight classifiers and 19,125 raw structured inferences, I find three failure modes: (1) syntax punctuation pushes false-positive rates (FPR) up to 85% on paired benchmarks and 100% on wrapped external controls; (2) extra rows and JSON nesting drop Sentinel recall to 0.0%; and (3) 30-row tables push all five 512-token DeBERTa models past a truncation cliff (area under the ROC curve, AUROC = 0.500), even after fine-tuning. I introduce SAVE-Guard, a benchmark and zero-training pre-processor suite (SAVE and hardened variants) that strips syntax and max-pools per-span scores. SAVE cuts the largest FPR spikes 3.3x-11x, restores 30-row AUROC to 0.90-1.00 on 4 of 5 DeBERTa models (0.752 AUROC on prompt-guard-2-22m), and lifts Sentinel recall to 84%-88%. Basic SAVE still misses defense-aware key_injection (0%) and smuggling (0.00-0.12), SAVE+ leaves 2-word attacks at 0.24-0.68, and end-to-end (E2E) tests are underpowered. Code, datasets, pinned checkpoints, and evaluation logs: https://github.com/itsF4LCON/save-guard
+
+### Whose state is it? A pre-specified design to test whether a language model's internal states are its own, its persona's or the speaker's
+
+David Creighton · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25401079 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25401079
+
+When a language model's activations show a state such as distress, whose state is it: the model's own current condition, the character it is playing, or whoever is speaking? This note pre-specifies a test that separates the three on an open model. Each situation runs in three arms (the state enacted by the model, described as another assistant's, and spoken as that assistant), in matched versions with and without the state, with identical forced words where the model is read and with persona, task and confidence directions removed. The pass criteria, how every outcome will be read, and one prediction that can fail are fixed before any data are collected. Free for research use at universities, non-profits and companies; the text is CC BY 4.0.
+
+### A Less Similar Codebase Is Not a More Diverse Ecosystem: What Era Comparisons of Open-Source Projects Show About AI-Assisted Development, Why Within-Project Nearest-Neighbour Similarity Cannot See Convergence Across Projects, and the Matched Designs That Would
+
+Pranay M. Mahendrakar · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25400980 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400980
+
+(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research Whether AI coding assistants and agents make software more alike is now asked of repository histories. A 2026 study of 50 long-lived Java and Python projects compared snapshots from 2021, 2024 and 2026 and reported no consistent rise in code similarity, with significant falls in Java, broadly stable quality and descriptively slower growth; it read this as a challenge to the assumption that AI-assisted development homogenises code. In this analysis the author reviews and synthesises published results to show that the null answers a narrower question than the one in its title. Homogenisation can mean three things: more redundancy inside one codebase, more convergence among different producers solving the same task, or more concentration of an ecosystem's choices of language, library, idiom and approach. The study measures only the first, and says so. The experimental literature locates the effect in the second and third: in a controlled ideation study, ideas produced with ChatGPT were more alike across people than ideas produced with a non-generative aid, while similarity within each person's ideas did not…
+
+### Structures and Interactions with AI in the Research Process
+
+Oleksii Shevchenko · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25400971 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400971
+
+Independent researcher investigating human–AI interaction, AI-assisted research methodologies, and the development of structured approaches to collaborative reasoning between humans and artificial intelligence. This work explores the practical use of AI in research, including information validation, interpretation control, context continuity, identification of errors, and the distinction between empirical data, interpretations, and hypotheses.
+
+### Ostruzioni Coomologiche e Path Homology su Fasci Deduttivi: Un Framework Neuro-Simbolico per la Sintesi Guidata di Congetture Formali
+
+Luigi Usai · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25400842 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400842
+
+Ostruzioni Coomologiche e Path Homology su Fasci Deduttivi: Un Framework Neuro-Simbolico per la Sintesi Guidata di Congetture Formali Titolo inglese per indicizzazione arXiv: Cohomological Obstructions and Path Homology on Deductive Sheaves: A Neuro-Symbolic Framework for Topologically Guided Formal Conjecture Synthesis Classificazione MSC 2020: 55N30 (Coomologia dei fasci), 18G90 (Path homology e complessi orientati), 68T15 (Dimostrazione automatica di teoremi), 03B35 (Meccanizzazione delle dimostrazioni) Parole chiave: B-iperdigrafi deduttivi, Path Homology, Fasci cellulari, Laplaciano di fascio, Autoformalizzazione, Lean 4, Geometria euclidea. Abstract L'applicazione dell'analisi topologica dei dati (TDA) allo spazio della conoscenza scientifica si è finora basata prevalentemente su complessi simpliciali non orientati costruiti tramite la co-occorrenza lessicale nei testi. Sebbene efficaci in ambito scientometrico, tali modelli risultano strutturalmente inadeguati per i sistemi deduttivi formali: la simmetrizzazione delle inferenze distrugge la causalità logica e genera falsi cicli omologici ($\beta_1 \neq 0$) in corrispondenza di ordinarie convergenze dimostrative (diamanti…
+
+### Decoupled Second-Moment Resolvent (DSMR) Preconditioning for Stochastic Constrained Minimax Optimization Under a Zero-JVP Oracle
+
+Mehrab Jalilian · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25400559 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25400559
+
+Theory-only working draft (Sections 2–4 and Appendices A–C) of a manuscript on Decoupled Second-Moment Resolvent (DSMR) preconditioning for stochastic constrained minimax optimization under a strict zero-JVP oracle. Files are restricted pending completion of experimental benchmarks.
+
+### Plasma-Conserving Zero-LayerNorm Looped Transformers: Elsässer-Helicity Stabilization, Two-Species Spinor Dynamics, and Empirical Scaling to 16M Parameters
+
+Breveruos Sheheade · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25399849 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25399849
+
+Abstract unavailable.
+
+### Common-Neighbor Immunity and Capacity-Induced Blow-Up in Multi-Bridge Non-Clique Pure-Module Peeling
+
+Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25398575 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25398575
+
+Answer. Suppose a non-clique pure module M of size t is attached to a core C (|V| = N) by k = ∑_(u ∈ M)b^(ext)(u) external bridges where each vertex u ∈ M may carry up to c ≥ 1 bridges (0 ≤ b^(ext)(u) ≤ c). For an unattached-vertex veto threshold b^(*) ≥ 2, define the shield number σ(M, b^(*)):= max {|M N_(M)[U]|} over all nonempty proper subsets U ⊊ V(M) whose boundary B(U) = N_(M)(U) satisfies |N_(M)(y) ∩ B(U)| ≤ b^(*) − 1 for every y ∈ U. For every c ≥ b^(*) − 1, the exact unattached-veto threshold obeys the linear law k_(unatt)(M, b^(*), c) + 1 = σ(M, b^(*)) c + κ₀(M, b^(*)) + 1. Thus the threshold stays completely frozen at its unit-bridge value for all c ≥ 1 if and only if σ(M, b^(*)) = 0, and blows up linearly as Θ(c) otherwise. A sharp sufficient condition for immunity is the common-neighbor bound λ_(non)(M):= min_(u ≠ v, uv ∉ E(M))|N_(M)(u) ∩ N_(M)(v)| ≥ b^(*). On the octahedron K_(2, 2, 2) (λ_(non) = 4), the threshold stays frozen at 4 for b^(*) = 3 (and at 5 for b^(*) = 4) across all c ≥ 1, then flips to linear blow-up (9, 10, 11 at c = 3, 4, 5, σ = 1) at b^(*) = 5. Method. We decompose the attachment support into shielded vertices F(U) = M N_(M)[U] (unconstrained up…
+
+### Weighted Burning of Complete Multipartite Graphs: Exact Three-Regime Trichotomy and Heterogeneous Bipartite Bounds
+
+Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25398229 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25398229
+
+We determine the exact weighted burning number b_(w)(K_(n₁, …, n_(r))(W)) of complete multipartite graphs (r ≥ 2, 1 ≤ n₁ ≤ … ≤ n_(r), N=∑_i=1^r n_i) with uniform edge weight W ≥ 1. We prove an exact three-regime trichotomy: b_(w)(K_(n₁, …, n_(r))(W)) equals N in the isolated-vertex regime (N ≤ W), W + 1 in the smallest-part absorption regime (N &gt; W and n₁ − 1 ≤ W), and W + 2 in the two-part saturation regime (N &gt; W and n₁ − 1 &gt; W). For heterogeneous-weight complete bipartite graphs K_(a, b)(w), we establish the minimax two-hub bound b_(w)(K_(a, b)(w)) ≤ min (max (e_(B)^(*) + 1, e_(A)^(*) + 2), max (e_(A)^(*) + 1, e_(B)^(*) + 2), R + 1). Pure-integer dual-solver verification confirms all claims across 176 exact checks.
+
+### NS-2B-I — Rigorous Local Error Certification in a 439-Isotope Nucleosynthesis Network
+
+Hasan Sigergok · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25398207 | openalex | License cc-by-nc
+
+https://doi.org/10.5281/zenodo.25398207
+
+Abstract unavailable.
+
+### Weighted Burning of Barbell Graphs: Exact Three-Regime Trichotomy and Asymmetric Clique Bounds
+
+Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25398202 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25398202
+
+We determine the exact weighted burning number b_(w)(G) for weighted barbell graphs B_(k, m)(W_(C), W_(B)) consisting of two cliques K_(k) and K_(m) (2 ≤ k ≤ m) of internal edge weight W_(C) ≥ 1 joined by a single bridge {u₀, v₀} of weight W_(B) ≥ 1. Setting L₀:= min (k + m, max (W_(B) + 1, k + m − 1)), we prove an exact three-regime trichotomy: b_(w)(B_(k, m)(W_(C), W_(B))) equals L₀ in the sub-clique regime (L₀ ≤ W_(C)), W_(C) + 1 in the critical-clique regime (L₀ &gt; W_(C) and k − 1_(W_(B) ≤ W_(C)) ≤ W_(C)), and W_(C) + 2 in the two-hub saturation regime. We also establish the universal asymmetric barbell bound b_(w)(B_(k, m)(W₁, W₂; W_(B))) ≤ min (max (W₁ + 1, W₂ + 2), max (W₂ + 1, W₁ + 2), max (W₁, W_(B) + W₂) + 1, max (W₂, W_(B) + W₁) + 1). Pure-integer dual-solver verification confirms all claims across 524 exact checks.
+
+### Weighted Burning of Complete Multipartite and Split Graphs: Exact Closed-Form Laws and Bridge-Clique Competition
+
+Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25398174 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25398174
+
+We derive exact closed-form formulas for the weighted burning number b_(w)(G) on two fundamental dense-graph classes: uniformly weighted complete multipartite graphs K_(n₁, …, n_(r))(W) and two-weight complete split graphs S_(k, m)(W_(C), W_(B)). First, for all r ≥ 2, 1 ≤ n₁ ≤ … ≤ n_(r), N=∑_i=1^r n_i, and W ≥ 1, we prove b_(w)(K_(n₁, …, n_(r))(W)) = min (N, max (W + 1, n₁), 2W + 1), generalizing the classical unweighted {2, 3} dichotomy to a three-regime linear-saturation law. Second, for complete split graphs S_(k, m)(W_(C), W_(B)) with effective clique distance D_(C) = min (W_(C), 2W_(B)), we prove an exact piecewise closed form governed by the competition between clique weight W_(C) and bridge weight W_(B), including a min (k, m) symmetry when D_(C) &gt; W_(B). All results are verified across 448 exact computational checks.
+
+### textbfWeighted Vertex Deletion and Apex-Bypass Instability in Graph Burning: Exact Bounds, Pendant Stability, and the lfloorsqrtmrfloor+1 Fan Law
+
+Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25398157 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25398157
+
+We characterize the behavior of the weighted burning number b_(w)(G) under single-vertex deletion G − v (for non-cut vertices v). First, we prove the universal upper bound b_(w)(G) ≤ b_(w)(G − v) + 1, together with an explicit connected family H_(L, W) achieving tightness for all L ≥ 1 and W ≥ L. Second, we show that for every pendant (degree-1) vertex v of any connected weighted graph G—in particular, every leaf of any weighted tree—the two-sided stability law b_(w)(G − v) ≤ b_(w)(G) ≤ b_(w)(G − v) + 1 holds. Third, for non-pendant deletions we derive the exact closed-form identity for the weighted fan F_(m, W) = P_(m)(1)+_(W)K₁(v): b_w(F_m,W)=min(√(m)+1, W+1) for all m, W ≥ 1, revealing an exact square-number +1 parity jump over √(m) and an unbounded deletion blow-up b_(w)(F_(m, W) − v) − b_(w)(F_(m, W)) → ∞. All results are verified across 544 exact checks.
+
+### Non-Adjacency Deficit and Cut-Bridge Thresholds for Non-Clique Pure-Module Peeling in Average-Degree-Equalized Coalition Games
+
+Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25395476 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25395476
+
+Answer. When a connected non-clique pure module M of size t and diameter D ≥ 2 is joined to a core C (|V| = N) by k cut-bridges on distinct attachment vertices A ⊆ V(M) (b^(ext) ≡ 1 on A), an unattached vertex y ∈ M A vetoes strict peeling (u_(y)(M) ≤ u_(y)(V)) if and only if its module-neighbor bridge sum satisfies B^(nbr)(y) ≥ ⌈(d_(M)(y) + 1)(N − t)/(N + 1)⌉. Via the exact pigeonhole identity B^nbr(y) = k - |N_M(y) ∩ A| ≥ k - d_M(y), where d̄_(M)(y) = t − 1 − d_(M)(y) is the non-adjacency deficit, every placement of k bridges is vetoed at y whenever k ≥ d̄_(M)(y) + ⌈(d_(M)(y) + 1)(N − t)/(N + 1)⌉. For a d-regular module M, this yields the sharp threshold k_(reg)(N, t, d) = (t − 1 − d) + ⌈(d + 1)(N − t)/(N + 1)⌉, which reduces to ⌈t(N − t)/(N + 1)⌉ when M = K_(t) (d̄ = 0). Method. We combine the universal k-bridge peeling identity with a pigeonhole count over non-neighbors N_M(y) and exhaustive attachment-subset enumeration. Verification. Exact rational verification in Python (fractions.Fraction, zero floating-point arithmetic) confirms 639 instances of the general veto and pigeonhole bounds across six non-clique topologies (P₄, C₅, C₆, K_(3, 3), K_(2, 2, 2), K₅ − e), 126…
+
+### Tolerance Non-Contingency Logic: Simple-Graph Rigidity, Universal Brouwerian Interdefinability, and the Five-Way Cluster-Graph Equivalence
+
+Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25395431 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25395431
+
+We investigate the non-contingency operator Δ^(⊙) evaluated over the reflexive-symmetric (tolerance) closure R^(⊙)(w) = {w} ∪ R(w) ∪ R⁻¹(w) of an arbitrary Kripke frame 𝔉 = (W, R), where R^(⊙)(w) coincides with the closed neighborhood N_(G)[w] in the underlying simple undirected graph G_(𝔉) = (W, E). This study completes the seven-closure comparative architecture initiated in the SELF-25065147 non-contingency lineage (R^(≠), R, R⁺, R^(tr), R^(*), R^(↔), R^(⊙)). We establish four main structural theorems valid for frames of arbitrary cardinality, complemented by exhaustive pure-integer verification over all 66,066 labeled directed frames of order n ≤ 4 and all 33,867 labeled simple graphs of order n ≤ 6. First (Simple-Graph Rigidity), Δ^(⊙)_(𝔉₁) = Δ^(⊙)_(𝔉₂) holds if and only if R₁^(⊙) = R₂^(⊙), yielding Q^(⊙)(n) = 2^(C(n, 2)) (1, 2, 8, 64 for n = 1, 2, 3, 4) with zero second-stage quotient loss (99.90% compression at n = 4) and confirming a unified Reflexive Rigidity Law across R⁺, R^(*), R^(⊙). Second (Universal Brouwerian Interdefinability), □^(⊙)p ↔ (p ∧ Δ^(⊙)p) and the Brouwerian non-contingency modus ponens law p → Δ^(⊙)((Δ^(⊙)p ∧ Δ^(⊙)(p → q)) → Δ^(⊙)q) hold universally on…
+
+### 共有フォルダーへの保存でWindowsアプリが固まる現象の再現 ── IO NinjaでSMBの無応答と切断を試す (archived 2026-12-19)
+
+Go Komura · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25395056 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25395056
+
+共有フォルダーへの保存でWindowsアプリが「応答なし」になる現象を、SMBの通信の間にIO Ninjaを入れて再現しました。無応答、切断、遅延での待ち時間の実測と、画面を止めない保存の構成を説明します。 Archived version of https://comcomponent.com/blog/shared-folder-save-app-freeze-smb/, as published on 2026-12-19. The live article is maintained and may change after this date. First published 2026-12-18.
+
+### IPアドレスでは開ける共有PCが「ネットワーク」に出ない仕組み ── IO NinjaでWS-Discoveryを観察する (archived 2026-12-19)
+
+Go Komura · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25395052 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25395052
+
+IPアドレスを指定すれば開ける共有PCが、エクスプローラーの「ネットワーク」に出ないことがあります。一覧を作るWS-Discoveryの電文をIO Ninjaで記録し、Probeを送って確かめた結果を説明します。 Archived version of https://comcomponent.com/blog/ws-discovery-network-list-missing-pc/, as published on 2026-12-19. The live article is maintained and may change after this date. First published 2026-12-18.
+
+### Holding advice uptake fixed in audits of human–AI performance
+
+Dennis Phua · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25391774 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25391774
+
+Even complete observation of what people chose need not determine the benchmark used to evaluate those choices. Two analysts can agree on every adoption and opportunity to adopt, yet reach opposite conclusions about why performance fell short, depending on whether an unused alternative would count as taking advice. We derive sharp bounds for a fixed panel. We also show how an optimizer can meet a nominal uptake quota by selecting agreements while making too few adoptions. Correcting this reverses the normalized division of loss in a three-decision example. In logical reasoning, allocation loss is larger under every pairing of the observed response vectors in four conditions when switches to either prediction count. Recoding one question in Double while preserving all opportunities and observed adoption codes permits a reversal from −1.26 to +0.74 percentage points. Only one of 240 single-question comparisons and five of 252 confidence-cutoff comparisons permit this, and a strict reversal here requires total variation distance above 79.82% from independent pairing. In image classification, personal probability cutoffs yield opposite orderings in twelve of 74 panels under one…
+
+### Beyond Tokens: Toward Gestalt Intelligence — A Decentralized Architecture of Consciousness Units in a Distributed Consciousness Field
+
+Mike Liu · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25387423 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25387423
+
+Preprint v0.7 — English and Simplified Chinese editions. This record accompanies the manuscript Beyond Tokens: Toward Gestalt Intelligence — A Decentralized Architecture of Consciousness Units in a Distributed Consciousness Field. It proposes Decentralized Gestalt Intelligence: a next-generation architectural blueprint that shifts the substrate of AI from monolithic token models to sovereign Gestalt Nodes coupled in a decentralized multi-node distributed consciousness field. The manuscript combines conceptual architecture, a formal interface family, and a Stage-1 empirical evaluation. Files: (1) English v0.7 PDF; (2) Simplified Chinese v0.7 PDF; (3) Stage-1 code and data package (code archived from frozen Git commit 3ab0ed0fb6e3949b6c0946e802a6d3dd83e7f12a, tag v0.5-stage1-confirmatory-frozen; confirmatory results for 30 seeds 200–229, n = 25 nodes, 20,000 steps/run, 210 runs, with H3 reported as an honest neutral result). Upcoming suites H5 (adversarial replicator) and H6 (multi-generation grounding) are not yet executed and are not included.
+
+### Generative Structural Theory v3.84 — A Uniform Degree Bound for Five Binary Forms
+
+Koji Okino · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25327223 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25327223
+
+Let five distinct real binary forms of common degree n &gt; 0 have gcd one, with one form zero. Write v for the degree of the gcd of their ten triple Vandermonde products. We prove 61v &lt; 142n, or equivalently v ≤ floor((142n − 1)/61). This decreases the coefficient 7/3 by 1/183 uniformly in n. The result includes rational coefficients and permits repeated roots. Near the previous bound, a five-row determinant forces a single cubic to interpolate the five derivatives after a common translation and division. A symmetric cubic and a symmetric quintic then give a conic relation. If the resulting ratio is nonconstant, the singleton splits require more critical points than a rational parametrization allows. For constant ratios, four moments of the normalized values give local determinant tests. These bound the residues at singleton splits and lead to a contradiction with the sum of finite residues. An explicit family attains v = 2n in every even degree. The optimal coefficient remains open.
+
+### INOVASI KARTU AUGMENTED REALITY UNTUK LITERASI TRANSAKSI SYARIAH MURID SMK BIDANG EKONOMI KREATIF
+
+Asep Sanjaya, Khairan Muhammad Arif, Maswani Maswani · 2026-12-19 · VOCATIONAL: Jurnal Inovasi Pendidikan Kejuruan
+
+DOI 10.51878/vocational.v7i1.18042 | openalex | License unknown
+
+https://doi.org/10.51878/vocational.v7i1.18042
+
+Abstract unavailable.
+
+### A Lightweight Multi-Channel BiLSTM-Attention Framework for Intrusion Detection and Coordinated Defense in Distributed Photovoltaic Communication Networks
+
+Danni Liu, Shengda Wang, Chunhui Shi, Jia Li, Xiuhong Jiang · 2026-12-19 · Journal of Artificial Intelligence and Technology
+
+DOI 10.37965/jait.2026.1680 | openalex | License cc-by
+
+https://doi.org/10.37965/jait.2026.1680
+
+Distributed photovoltaic (PV) communication networks require intrusion detection that reflects both packet behavior and power-operation interactions while remaining executable at edge gateways. This study presents DPIA, a lightweight multi-channel framework based on bidirectional long short-term memory (BiLSTM) and attention whose contribution lies in the coupled PV-specific pipeline rather than in claiming a new recurrent or attention primitive. A fixed 52-feature representation combines protocol/session attributes, traffic-temporal statistics, PV operational interactions, and deviation-risk indicators. Temporal attention identifies attack-relevant steps, channel attention weights the four feature groups, and structured hidden-unit pruning with attention sparsification reduces the model from 1.24 million to 0.86 million parameters. A validation-calibrated dual-threshold policy converts risk scores into monitoring, mitigation, or isolation requests with rollback logging. Evaluation uses real communication logs from one PV demonstration area together with protocol-aligned UNSW-NB15 and CIC-IDS2018 attack traces. On the reported hybrid test set, DPIA achieves 94.8% accuracy, 94.2%…
 
 ### Development of AI-Assisted Academic Ability Test Platform to AnalyzeJunior High Students' Mathematics Abilities
 
@@ -60,6 +620,46 @@ https://isarder.org/index.php/isarder/article/download/2481/2455/2405
 
 Abstract unavailable.
 
+### Lightweight classification of spread-spectrum radio signals based on a compact vector of time-domain and spectral features
+
+Mykhailo Zmysnyi, Oleksandr P. Usatyi · 2026-12-19 · Technology and design in electronic equipment
+
+DOI 10.15222/tkea2026.2.62 | openalex | License cc-by
+
+https://doi.org/10.15222/tkea2026.2.62
+
+Automatic classification of received spread-spectrum radio signal types — noise, narrowband, direct-sequence, frequency-hopping, and chirp — is a key task for radio monitoring systems deployed on resource-constrained embedded platforms. Existing approaches require a separate model for each signal type, whereas deep convolutional networks operating on time-frequency representations are too computationally heavy for embedded deployment. This paper presents an extended study of a unified classifier built on a compact feature vector. A realistic dataset is used to model multipath fading, carrier frequency offset, phase noise, IQ imbalance, and partial window filling. A feature-contribution test is performed; two convolutional neural networks, cyclostationary features, and higher-order cumulants are compared on the same dataset; and an 8-bit integer implementation is evaluated. Spectral entropy proves to be about four times more informative than the STFT-based frequency-hopping indicator, refining the correlation-based feature selection criterion. A symmetric ablation study at equal dimensionality shows that neither the Hjorth pair nor the spectral-statistical pair is self-sufficient…
+
+### Effectiveness of image preprocessing algorithms in mobile iris-based biometric authentication systems
+
+Vladyslav Nazarov, Андрей Валерьевич Садченко, О. А. Кушниренко, Pavel Stupen · 2026-12-19 · Technology and design in electronic equipment
+
+DOI 10.15222/tkea2026.2.53 | openalex | License cc-by
+
+https://doi.org/10.15222/tkea2026.2.53
+
+The quality of facial and iris images significantly affects the accuracy of biometric authentication systems, especially on mobile devices operating under varying illumination, noise, and geometric distortions. The purpose of this study is to experimentally analyze the quantitative impact of the Retinex and homomorphic filtering iris image preprocessing algorithms on the accuracy and robustness of similarity metrics that are easily implemented on mobile platforms against distortions such as illumination variations, noise interference, and image rotation. Mathematical modeling and experimental evaluation were performed in MATLAB 2024 using controlled distortions, including illumination variation (0.2–2.5 relative brightness coefficient), additive Gaussian noise (variance 0–0.1), and image rotation (0°–45°). The correlation coefficient, mean squared error (MSE), peak signal-to-noise ratio (PSNR), structural similarity index (SSIM), and cosine similarity coefficient were used as evaluation metrics. The results demonstrated that Retinex provided the greatest improvement under low and non-uniform illumination, significantly increasing PSNR and SSIM values, whereas homomorphic…
+
+### Knowledge base reduction and integer implementation of a fuzzy swarm coordinator on a CORTEX-M0+ microcontroller
+
+Андрій Олександрович Максименко, Дмитро Патлай · 2026-12-19 · Technology and design in electronic equipment
+
+DOI 10.15222/tkea2026.2.03 | openalex | License cc-by
+
+https://doi.org/10.15222/tkea2026.2.03
+
+Swarms of small mobile platforms are coordinated onboard by low-cost microcontrollers, often without a floating-point unit. Fuzzy coordinators tuned by genetic algorithms achieve high mission success with few parameters, but tuning destroys the structure of an expert knowledge base, so it is unclear which rules are needed and how many bits the onboard arithmetic requires. The paper proposes a methodology for porting a genetically tuned two-level fuzzy swarm coordinator to such a microcontroller. It combines exact removal of rules that cannot fire for admissible values of discrete inputs, statistical removal based on how often each rule determines the output in training missions, mission-level validation with paired statistical tests, and integer inference whose bit width is set by the smallest non-zero membership degree. For a swarm of 30 heterogeneous platforms, the knowledge base was reduced from 108 to 17 rules, and 8-bit inference kept the weighted mission success probability at 0.848 versus 0.845 for the original controller over 300 test missions; with 5 bits it dropped to 0.325, as the proposed criterion predicts. Uncovered input regions left by tuning act as implicit…
+
+### Does Artificial Intelligence Help or Hurt Gender Diversity?Evidence from Two Field Experiments on Recruitment in Tech
+
+Mallory Avery, Andreas Leibbrandt, Joe Vecci · 2026-12-18 · Journal of Labor Economics
+
+DOI 10.1086/745464 | openalex | License unknown
+
+https://www.econstor.eu/bitstream/10419/296085/1/cesifo1_wp10996.pdf
+
+Abstract unavailable.
+
 ### What Is the Role of Small Models in the LLM Era?: A Survey
 
 Lihu Chen, Gael P. Varoquaux · 2026-12-18 · Computational Linguistics
@@ -69,6 +669,36 @@ DOI 10.1162/coli.a.652 | openalex | License cc-by-nc-nd
 https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf
 
 Abstract unavailable.
+
+### Heterogeneous Interaction Network Analysis (HINA): A New Learning Analytics Approach for Modelling, Analyzing, and Visualizing Complex Interactions in Learning Processes
+
+Shihui Feng, Baiyue He, Dragan Gašević, Alec Kirkley · 2026-12-18 · Journal of Learning Analytics
+
+DOI 10.18608/jla.2026.9627 | openalex | License cc-by
+
+https://doi.org/10.18608/jla.2026.9627
+
+Existing learning analytics approaches, which often model learning processes as sequences of learner actions or homogeneous relationships, are limited in capturing the distributed, multi-typed interactions in contemporary learning environments. To address this, we propose heterogeneous interaction network analysis (HINA), a multi-level learning analytics framework for modelling interactions and associations across diverse entities (e.g., learners, behaviours, and AI agents) in learning processes. Grounded in network science principles, HINA integrates a multi-level analytical framework that analyzes individual process metrics (node-level), representative edges (dyad-level), and latent clusters (meso-level) to address questions about how different elements in a learning environment interact with and co-influence each other. In this paper, we first detail the theoretical and mathematical foundations of HINA for individual, dyadic, and meso-level analysis. We then demonstrate HINA's utility through a case study on AI-assisted small-group collaborative learning, revealing students' interaction profiles with peers versus AI, distinct engagement patterns that emerge from these…
+
+### Lightweight CNN-Based Wi-Fi Intrusion Detection Using 2D Traffic Representations
+
+Rizwan Ahmad, Rehan Ahmad, Quamar Niyaz · 2026-12-18 · Network
+
+DOI 10.3390/network6040117 | openalex | License cc-by
+
+https://doi.org/10.3390/network6040117
+
+Wi-Fi networks are ubiquitous in both home and enterprise environments. They serve as a primary medium for Internet access and form the backbone of modern IoT ecosystems. However, their inherent vulnerabilities together with the widespread adoption create opportunities for malicious actors to gain unauthorized access or compromise sensitive data stored on connected devices. To address these challenges, we propose a deep learning (DL)-based network intrusion detection system (NIDS) for Wi-Fi networks. Building on our previous work, we convert network traffic into two-dimensional data representations and use them to train DL models based on convolutional neural network (CNN) architectures. We implement five distinct techniques for generating the two-dimensional representations, and to ensure low detection latency, we adopt lightweight CNN architectures in our NIDS. The models are trained using the AWID3 dataset, a publicly available benchmark for Wi-Fi NIDS research, and are evaluated for both binary and multi-class classification tasks. Experimental results demonstrate that the proposed approach achieves competitive detection performance with low inference time, making it suitable…
+
+### scicode-widgets: Bringing Computational Experiments to the Classroom with Jupyter Widgets
+
+Alexander Goscinski, Taylor J. Baird, Dou Du, João Prado, Divya Suman, Tulga-Erdene Sodjargal, Sara Bonella, Giovanni Pizzi et al. · 2026-12-18 · Journal of Open Source Education
+
+DOI 10.21105/jose.00326 | openalex | License cc-by
+
+https://doi.org/10.21105/jose.00326
+
+"Computational experiments" use code and interactive visualizations to convey mathematical and physical concepts in an intuitive way, and are increasingly used to support ex cathedra lecturing in scientific and engineering disciplines. Jupyter notebooks are particularly well-suited to implement them, but involve large amounts of ancillary code to process data and generate illustrations, which can distract students from the core learning outcomes. For a more engaging learning experience that only exposes relevant code to students, allowing them to focus on the interplay between code, theory and physical insights, we developed scicode-widgets (released as scwidgets), a Python package to build Jupyter-based applications. The package facilitates the creation of interactive exercises and demonstrations for students in any discipline in science, technology and engineering. Students are asked to provide pedagogically meaningful contributions in terms of theoretical understanding, coding ability, and analytical skills. The library provides the tools to connect custom pre- and post-processing of students' code, which runs seamlessly "behind the scenes", with the ability to test and verify…
 
 ### KD4MT: A Survey of Knowledge Distillation for Machine Translation
 
@@ -80,15 +710,25 @@ https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.651/2629042/coli.a.65
 
 Abstract unavailable.
 
-### Sistem Presensi Pengenalan Wajah Berbasis Web Menggunakan Algoritma MTCNN dan FaceNet
+### Exploring Personality-Aware Explanations for Recommender Systems
 
-Pascal Aimar Fawwaz, Gilang Saputra, Andra Fishabegti, Rachmat Adi Purnama, Veti Apriana, Sujiliani Heristian · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
+Gabrielle Alves, Dietmar Jannach, Luan Soares de Souza, Marcelo Garcia Manzato · 2026-12-18 · ACM Transactions on Recommender Systems
 
-DOI 10.58602/jaiti.v4i4.444 | openalex | License cc-by-sa
+DOI 10.1145/3820894 | openalex | License cc-by
 
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/444/368
+https://dl.acm.org/doi/pdf/10.1145/3820894
 
-Abstract unavailable.
+Recommender systems guide users through vast amounts of data, yet recommendations can feel opaque and difficult to trust. Prior research shows that explanations help users become more confident and satisfied, and that explanation effectiveness depends not only on what is said but also on how it is communicated. This work investigates personality-aligned framings of explanations in a music recommender system. Using generative AI, we produce natural language explanations aligned with the Big Five personality traits alongside a feature-based baseline and examine whether linguistic framing shapes user perceptions beyond personalization. In a controlled study with N = 348 participants, users completed a Big Five inventory and evaluated music recommendations presented with six framing conditions. Results show that linguistic framing influences how users perceive recommendations, with some framings perceived as more persuasive, clearer, or more accurate than others. Effects vary across personality traits, but aligning framing with a user’s dominant trait does not consistently improve perceptions, while emotionally stable framings are broadly effective. These findings suggest that…
+
+### WaterSoftHack cybertraining: reproducible data science, machine learning, and cloud and edge computing training for collaborative water science research
+
+Krishna Panthi, Vidya S. Samadi, Nima Zafarmomen, Mostafa Saberian, Adarsha Neupane, Carlos Erazo Ramirez, Rares-Mihail Neagu, Bijaya Adhikari et al. · 2026-12-18 · Hydrology and earth system sciences
+
+DOI 10.5194/hess-30-7963-2026 | openalex | License cc-by
+
+https://doi.org/10.5194/hess-30-7963-2026
+
+The growing complexity and volume of water data demand advanced computational skills across water science, yet significant barriers hinder rapid acquisition of skills needed to analyze and interpret these data. To address this need, we present WaterSoftHack, a two-week cybertraining program designed to equip students, early-career professionals, and researchers with reproducible data science, machine learning, and cloud/edge computing skills for water science applications. The program combines open-access training resources, including the WaterSoft Python package, with cohort-based capstone projects. An inclusive selection process of interested candidates ensures diverse participation across academic levels, institutions, and backgrounds. The training integrates immersive, hands-on instruction with formal science communication, emphasizing reproducibility, scalability, and teamwork. Drawing on surveys and qualitative interviews conducted across three years of the program, we demonstrate notable skill advancement, collaborative synergy, and career advancement outcomes. WaterSoftHack highlights the importance of project-based, integrated cybertraining in building computational…
 
 ### Cops and Robber in Graphs with Bounded Vertex Cover Number
 
@@ -96,7 +736,7 @@ Prosenjit K. Bose, Louis Esperet, Jędrzej Hodor, Gwenaël Joret, Piotr Micek, C
 
 DOI 10.37236/15212 | openalex | License cc-by
 
-https://doi.org/10.37236/15212
+https://www.combinatorics.org/ojs/index.php/eljc/article/download/v33i4p58/pdf
 
 Meyniel's conjecture states that $n$-vertex connected graphs have cop number ${\mathcal{O}}(\sqrt{n})$. The current best known upper bound is $n/2^{(1-o(1))\sqrt{\log n}}$, proved independently by Lu and Peng (2011), and by Scott and Sudakov (2011). In this paper, we extend their result by showing that every connected graph with vertex cover number $k$ has cop number at most $k/2^{(1-o(1))\sqrt{\log k}}$. This is the first sublinear upper bound on the cop number in terms of the vertex cover number.
 
@@ -106,7 +746,7 @@ Simina Brânzei, Nicholas Recker · 2026-12-18 · The Electronic Journal of Comb
 
 DOI 10.37236/13592 | openalex | License cc-by
 
-https://doi.org/10.37236/13592
+https://www.combinatorics.org/ojs/index.php/eljc/article/download/v33i4p56/pdf
 
 Local search is a powerful heuristic in optimization and computer science, the complexity of which has been studied in the white box and black box models. In the black box model, we are given a graph $G = (V,E)$ and oracle access to a function $f : V \to \mathbb{R}$. The local search problem is to find a vertex $v$ that is a local minimum, i.e. with $f(v) \leq f(u)$ for all $(u,v) \in E$, using as few queries to the oracle as possible. We show that if a graph $G$ admits a lazy, irreducible, and reversible Markov chain with stationary distribution $\pi$, then the randomized query complexity of local search on $G$ is $\Omega\left( \frac{\sqrt{n}}{t_{mix} \cdot \exp(3\sigma)}\right)$, where \update{$t_{mix}=t_{mix}(\frac{\sigma}{2n})$ is the mixing time of the chain at accuracy $\frac{\sigma}{2n}$} and $\sigma = \max_{u,v \in V(G)} \frac{\pi(v)}{\pi(u)}.$ This theorem formally establishes a connection between the query complexity of local search and the mixing time of the fastest mixing Markov chain for the given graph. We also get several corollaries that lower bound the complexity as a function of the spectral gap, one of which improves a lower bound from prior work.
 
@@ -130,715 +770,25 @@ https://doi.org/10.1162/qss.a.525
 
 Research funding agencies increasingly require researchers to describe how they will manage and share research data, yet little is known about how such policy requirements are reflected in grant proposals. This paper examines how research data management (RDM) is documented in proposals submitted to the German Research Foundation’s (DFG) Individual Research Grants Program between 2017 and 2025, and how these descriptions evolve over time and across disciplines. To address this question, we combine Natural Language Processing (NLP), Machine Learning (ML), and repository linking to analyze a large corpus of proposal texts. This approach enables a systematic assessment of RDM sections and the identification of referenced repositories. The results show growing awareness of RDM, reflected in longer, more substantive statements and increasing repository references. We also find disciplinary differences in how RDM is articulated, pointing to varying levels of maturity across fields. A marked shift in proposal documentation following the introduction of a DFG checklist in 2021 suggests that policy instruments are associated with changes in how RDM is documented in proposals. Overall, the…
 
-### Adapting MedGemma for Emergency Case Prioritization: A Controlled Evaluation Across Review Capacities and Data Sources
+### From Solo Post to Shared Space: How a Public LLM Agent Reshapes Human-to-Human Conversation Structure on a Social Platform
 
-Cole C Peterson · 2026-12-18 · DigitalCommons - Kennesaw State University (Kennesaw State University)
+Dandan Liu, Lihu Pan, Aznul Qalid Md Sabri, G. F. Fan · 2026-12-18 · ACM Transactions on Social Computing
 
-DOI unavailable | openalex | License unknown
+DOI 10.1145/3844666 | openalex | License cc-by
 
-https://digitalcommons.kennesaw.edu/context/masterstheses/article/1179/viewcontent/Cole_Peterson_MSAI_Thesis_Final.pdf
+https://dl.acm.org/doi/pdf/10.1145/3844666
 
-Abstract unavailable.
+As large language model (LLM) agents become routine participants in public online conversation, understanding how their replies reshape human-to-human interaction structure is a central challenge for social computing and platform governance. Yet most post-deployment evaluations focus on toxicity or engagement volume, leaving thread-level conversational structure—a dimension critical to deliberative quality, social capital formation, and equality of voice—largely unmeasured. We address this gap through a large-scale structural evaluation of @CommentR, a production LLM agent serving millions of users on Weibo, China’s leading microblogging platform. Modeling each thread as a directed reply graph, we match over 216,000 real post-deployment threads on strictly pre-anchor covariates and estimate effects on human-only conversational structure using a doubly robust estimator. Because agent replies often arrive before any human-to-human interaction is observed, we introduce lifecycle-aware estimands that distinguish early-stage formation effects from mature-thread rewiring effects. Under conditional ignorability, agent replies reduce reciprocity, increase branching, and reduce geographic…
 
-### Governing Artificial Intelligence Under Economic Uncertainty: An Integrated AI Governance and Enterprise Risk Management Framework for Emerging Economies
+### SC-VUG: Fairness-Aware Cross-Domain Recommendation for Non-Overlapping Users via Sparsity-Calibrated Virtual User Generation
 
-Nubi Achebo · 2026-12-18 · IOASD Journal of Business and Management Studies
+Yuhan Zhao, Weixin Chen, Li Chen, Weike Pan · 2026-12-18 · ACM Transactions on Recommender Systems
 
-DOI 10.67224/ioasdjbms.2026.v03i04.016 | openalex | License cc-by-nc
+DOI 10.1145/3841183 | openalex | License cc-by
 
-https://doi.org/10.67224/ioasdjbms.2026.v03i04.016
+https://dl.acm.org/doi/pdf/10.1145/3841183
 
-Abstract unavailable.
-
-### Artificial Intelligence and Rural Cultural Revitalization under China’s 15th Five-Year Plan: Mechanisms, Constraints, and Policy Responses
-
-Zhaoming Chen · 2026-12-18 · Social Sciences and Humanities
-
-DOI 10.63313/ssh.9165 | openalex | License cc-by-sa
-
-https://doi.org/10.63313/ssh.9165
-
-Abstract unavailable.
-
-### Motorcycle Rider Face Detection: An Experiment with R-CNN and Faster R-CNN
-
-Muhaqiqin Muhaqiqin, Ridho Sholehurrohman, Agung Pambudi, Wartariyus Wartariyus, Igit Sabda Ilman, Muhammad Afdhaluddin, Zulkarnaini Zulkarnaini · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.471 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/471/366
-
-Abstract unavailable.
-
-### Evaluasi Dampak SMOTE dan Analisis Kebocoran Data pada Prediksi Cacat Perangkat Lunak Berbasis Extra Trees dan Random Forest Menggunakan Dataset NASA KC1
-
-Luvita Khairana Salwa, Akbar Rachim, M. Radja Nur Akbar, Ferly Ahmad Nabil, Heiza Rizki Pratama, Denny Mulia, M. Zaki Fahriansyah, Fahrul Agus · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.461 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/461/376
-
-Abstract unavailable.
-
-### Penerapan Algoritma C4.5 untuk Prediksi Keberlanjutan dan Risiko Ketidaklayakan Beasiswa Berbasis Data Akademik Mahasiswa
-
-Siti Chodijah, Ishak Husin, Widiyawati Widiyawati, Rina Fitriani · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.460 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/460/362
-
-Abstract unavailable.
-
-### Kidney Diseases Classification Based on CT-Radiography Image Using Convolutional Neural Network ResNet-50
-
-Icha Dwi Safira, Dian Candra Rini Novitasari · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.458 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/458/373
-
-Abstract unavailable.
-
-### Klasifikasi Citra Sampah Menggunakan Convolutional Neural Network dengan Arsitektur MobileNetV2
-
-Jubel K Aritonang, Jenly Imuly, Adit Maulana Ardiansyah, Rachmat Adi Purnama, Veti Apriana, Sujiliani Heristian · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.455 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/455/375
-
-Abstract unavailable.
-
-### Disentangling the Effects of Data Augmentation and Fine-Tuning in Herbal Plant Image Classification
-
-Titik Misriati, Riska Aryanti, Siti Marlina, Sarifah Agustiani, Henny Leidiyana · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.454 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/454/360
-
-Abstract unavailable.
-
-### Deteksi Postur Duduk Ergonomis Secara Real-Time Menggunakan Pendekatan Hibrida YOLO11n dan Pemetaan Sudut Biomekanik
-
-Faishal Faturrahman, Faiz Alfiansyah, Muhammad Zaidan Athallah Ar Rafif, Rachmat Adi Purnama, Veti Apriana, Sujiliani Heristian · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.447 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/447/371
-
-Abstract unavailable.
-
-### Design and Development of a Web-Based Library Information System at SMP Negeri 221 Jakarta
-
-Muhammad Aditya Firdaus, Tuti Haryanti · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.438 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/438/354
-
-Abstract unavailable.
-
-### Analisis Sentimen dan Perbandingan Kualitas Aplikasi E-Government Indonesia Menggunakan Multinomial Naive Bayes
-
-Fransisco Fransisco, Endang Wahyudi, Jimmi Jimmi · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.426 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/426/352
-
-Abstract unavailable.
-
-### Designing A Website-Based Transaction and Inventory Information System for Workshops (Case Study Sialogo Motor Workshop)
-
-Suhandri S, Benny Pinontoan, Wisard Widsli Kalengkongan · 2026-12-18 · Journal of Artificial Intelligence and Technology Information (JAITI)
-
-DOI 10.58602/jaiti.v4i4.415 | openalex | License cc-by-sa
-
-https://ejournal.techcart-press.com/index.php/jaiti/article/download/415/345
-
-Abstract unavailable.
-
-### The Architecture of Intelligent Succession: Artificial Intelligence and the Redistribution of Inherited Responsibilities
-
-Alexandra Cary · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363856 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363856
-
-Artificial intelligence systems increasingly depend on models whose developers may retire or replace them independently of the institutions that use them. A company relying on a particular model must then select a successor while preserving the services and obligations its customers have come to depend upon. The replacement may offer superior general capabilities without satisfying every requirement of the original arrangement. Conversely, a model that performs less well on some measures may form part of a more effective system when other components compensate for its limitations. This creates a problem distinct from selecting the highest-performing successor: how can the responsibilities entrusted to an intelligent system remain fulfilled when the components carrying them change? The Architecture of Intelligent Succession: Artificial Intelligence and the Redistribution of Inherited Responsibilities examines the relationship between technological replacement and the continuity of institutional responsibility. Its central proposition is that a successor need not inherit every capability of its predecessor if the new arrangement adequately preserves the legitimate functions those…
-
-### Template-First One-Photo AI Short-Form Video Generation &amp; Streamable HTTP MCP Architecture (Memeo 2026 Technical Note)
-
-双达 · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363426 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363426
-
-Memeo (https://memeo.app) is a template-first, one-photo, no-prompt AI meme and short-form video generator with synchronized audio. Instead of requiring complex prompt engineering, creators upload a single photo (or an empty-room snapshot) and select a curated motion-and-audio template to produce shareable vertical short-form clips. System Architecture Edge Web Runtime: Built on TanStack Start deployed to Cloudflare Workers for low-latency SSR, template routing, and edge API orchestration. Template-First One-Photo Pipeline: Deterministic template specifications bind camera motion, character/scene compositing, and audio synchronization directly to a single input image, eliminating fragile free-form text prompts. Flagship Public Workflows: Includes the Santa Cam AI Video Generator empty-room holiday workflow and GTA 6 AI Video Generator parody templates alongside trending meme formats. Public Streamable HTTP MCP Server: Exposes template discovery and generation tools to AI agents over a public Streamable HTTP Model Context Protocol endpoint at https://memeo.app/api/mcp (documented at https://memeo.app/mcp). This technical note accompanies the 2026 Memeo Architecture &amp; MCP…
-
-### File size, service hazards and channel order in scheduling indices
-
-Zixuan He · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363287 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363287
-
-Does a file served over an independent random channel have a price index, and how should such an index vary with service already received? Taboada et al., §IV.A, Conjecture 1 and further claims (i)–(ii) frame these questions for general file sizes. They involve three different comparisons. Write \(S_a=\Pr(X&gt;a)\) for survival after \(a\) bits of service, \(V_a\) for expected optimal discounted cost before the rate draw, and \(Y_a=S_a(c+\beta V_a)\), zero beyond support. An attempt costs \(v\) and holding costs \(c\) only if the file remains unfinished after the slot. At a negative price, serving every slot, even after completion, collects the subsidy while minimizing holding costs. For the recursion and all comparisons using \(Y\) below, take \(v\ge0\). Then \[Y_a=cS_a+\beta\mathbb E_r\min\{Y_a,vS_a+Y_{a+r}\}. \] In all examples take \(c=1\) and independent equiprobable rates one and two. Existence. For equiprobable file sizes one and five, \(\beta=19/20\), age zero and rate one, twice the advantage of serving is \(-5179/17640\) at \(v=19/2\) and \(1/40\) at \(v=39/4\). A higher charge requires service where a lower charge required waiting. This refutes universal discounted…
-
-### What a sketch retains for conformal calibration under covariate shift
-
-Zixuan He · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363278 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363278
-
-Under covariate shift let \(P,Q\) denote source and target, \(Z=T(X)\) the retained sketch, \(w=dQ_X/dP_X\) and \(W=\mathbb E_P[w\mid Z]\). The conditional response kernel given \(X\) is shared. The target in sketch space need not equal the reweighted source \(WP\). Write \(\Delta\) for their total variation distance on \((Z,Y)\). Pournaderi, §8, third question, asks for bounded control of the interference in Proposition 4.6. On a positive-weight fibre let \(r=w/W\) depend on \(U\) and each response-event probability on \(V\). Under the equal mixture \(M\) of source and target fibre laws, the output TV distance is at most \[\rho^*_M(U,V)\sqrt{\tfrac12\mathbb E_P[(r-1)^2/(1+r)]}\le1, \] where expectations here are conditional on the fibre and \(\rho^*\) denotes maximal correlation. Source correlation can vanish in the limit while TV tends to one. Given its cap \(c\) and the source ratio law, the sharp envelope over channels is \(\max\mathbb E_P[(r-1)g(r)]\) over \(0\le g\le1\) with \(\operatorname{Var}_P g\le c^2\mathbb E_P g(1-\mathbb E_P g)\). For question four define \(D_a(t)=\sup\{\mathbb E_P[af]:0\le f\le1,\ \mathbb E_P f^2\le t\}\) over covariate functions. With \(a=|w-W|\),…
-
-### Collective spectral reduction at singular local response blocks
-
-Zixuan He · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363202 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363202
-
-Nagarajan and Ashok, Lemma 1 and the end of Appendix B.1, ask how to reduce a block Jacobian without a common scalar response direction. For \(N\) real \(d\times d\) responses \(F_i=(\beta/\gamma)E_i\) and \(0\le\kappa\le1\), let \(L=-J\) act by \((Lh)_i=(1-\kappa)F_ih_i+\kappa\sum_jF_jh_j\). With \(D_i=zI-(1-\kappa)F_i\), the determinant lemma gives \[\det(zI-L)=\prod_i\det D_i\cdot\det(I-\kappa\sum_i F_iD_i^{-1}). \] Continue the product as a polynomial across poles. Strict stability requires every root inside the unit circle. Using generalised Schur elimination at any pole, choose \(G_i\) right-inverting \(D_i\) on its image, extended linearly. Put \(Y=\bigcap_i\operatorname{im}D_i\), \(Z=\sum_i\kappa F_i\ker D_i\) and \(K=I-\kappa\sum_i F_iG_i\). Solving for the common vector gives \[\dim\ker(zI-L)=\sum_i\dim\ker D_i-\dim Z+\dim\{y\in Y:Ky\in Z\}. \] Coincident local poles still use one \(d\)-dimensional consistency equation. At \(\kappa=1\) the nonzero spectrum comes from \(\sum_iF_i\). With only the realisable Frobenius Gram matrix \(Q_{ij}=\langle F_i,F_j\rangle_F\) fixed and \(d\ge2\), the attainable radii fill \([0,\sqrt{\mathbf1^\top Q\mathbf1}]\). A common orthogonal…
-
-### Choosing covariate weights for a downstream score without target labels
-
-Zixuan He · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363168 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363168
-
-Pournaderi, §5.1 and the penultimate question on p. 29, asks how to target an importance-weight fit at a downstream score. Suppose source \(P\) and target \(Q\) share the response law given \(X\). Fix the score and functions \(0\le\phi_j\le B_j\), \(P\phi_j&gt;0\), \(1\le j\le J\), including one, before fitting. Assume a convex mixture of \(\phi_j/P\phi_j\) approximates \(dQ_X/dP_X\) within a supplied total variation allowance \(\rho\). Fix finite covariate tests \(\mathcal H\subset[0,1]^{\mathcal X}\) including one. Use independent fitting averages \(P_n\) on labelled source points and \(Q_N\) on target covariates, then \(m\) fresh source calibration pairs. For \(0&lt;\delta&lt;1\), \(\eta=\delta/4\), set \(\hat\mu_j=P_n\phi_j\) and \[d_j=B_j\max\left(\sqrt{\frac{\log(2J|\mathcal H|/\eta)}{2n}},\frac4{\sqrt n}+\sqrt{\frac{\log(J/\eta)}{2n}}\right). \] If any \(\hat\mu_j\le d_j\) return the full set. For simplex coefficients \(b\) define \(\hat g_b=\sum b_j\phi_j/\hat\mu_j\), \(e(b)=\sum 2b_jd_j/\hat\mu_j\), \(H(b)=\sum b_j B_j/\hat\mu_j\) and \(\ell=\min_j(1-d_j/\hat\mu_j)\). Retain possible target mixtures \(a\) satisfying \[|P_n[\hat g_a h]-Q_Nh|\le\rho+\sqrt{\log(2|\mathcal…
-
-### Identifying and estimating radial mixtures under censoring
-
-Zixuan He · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363163 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363163
-
-Only the earlier of two times and its cause are observed. Write \(Y=\min(T,C)\), \(H_j(t)=\Pr(Y\le t,\Delta=j)\), \(G=H_1+H_2\) and \(F_j\) for the unobserved marginal distribution functions. Jimenez and Laverny, Discussion, pp. 30–31 ask how to select the radial model, reconstruct it directly, include covariates and obtain rates beyond finite mixtures. Fix the distribution or survival copula convention in advance. With integer \(d\ge2\) and radius \(R\in(0,1]\) normalised at the upper endpoint, write \[\psi(z)=\mathbb E(1-z/R)_+^{d-1},\qquad h(x)=\psi^{-1}(1-x),\quad h(1)=1. \] Selecting a finite model. For independent identically distributed observations and each margin specified as Weibull or log-normal with unknown parameters, the population identification in Corollary 1 can be used without a known bound on \(d\) or the number \(K\) of positive distinct atoms. At level \(j\) allow \(d,K\le j\), minimum radius, gaps and masses at least \(1/j\), largest radius one, and increasing compact boxes of marginal parameters. Through level \(n\), use finite meshes with parameter and observable error at most \(1/n\). Accept when the largest uniform distance from the two empirical cause…
-
-### Whittle indexability for entropy penalties under channel feedback
-
-Zixuan He · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363059 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363059
-
-A source evolves by transition matrix \(P\). At belief \(p\) it incurs Shannon entropy \(H(p)\) in bits before observation, plus charge \(c\) per attempt. An erased attempt and a passive slot both lead to \(pP\). A successful attempt reveals state \(i\) with probability \(p_i\) and leads to row \(P_i\). Chen and Liew, §I.A, p. 5 raise the general finite-state indexability question and single out binary sources with unreliable observations. The answers differ. For an irreducible aperiodic binary source and independent success probability \(0 0. \] The charge derivative of the value equals the discounted attempt count wherever differentiable. Comparing counts along the two possible orientations of the belief orbit makes the positive part of \(\Delta\) nonincreasing. The result extends to the average-cost Bellman equation with continuous differential value, unique up to constants for \(q&lt;1\), and a common limiting selection for \(q=1\). Chen, Liew and Shao studied the reliable binary average case. For a six-state counterexample, raise each entry of the following matrix to its ninth power and then normalise each row to sum to one. \[\begin{pmatrix}…
-
-### Shortest paths of length two in cage visibility and near-Moore graphs
-
-Zixuan He · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25363003 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25363003
-
-When a selected vertex is the middle of a shortest path of length two between selected endpoints, visibility requires an alternative midpoint outside the selection. In a graph of girth five this is impossible. In a regular graph of diameter two, repeated routes to the same destination can be counted against the defect from the Moore bound. Exact ordinary visibility in five cages A \((d,5)\)-cage has minimum order among \(d\)-regular graphs of girth five. Ordinary mutual visibility asks for a shortest path with unselected interior for each selected pair. Tonny K B, Table 1, p. 5 gives upper bounds 18 and 15 for the degree-six and degree-five rows respectively. The unique degree-six cage has order 40 and maximum 16. The four degree-five cages have order 30. Their maxima, in Meringer's Figure 2 reading order, can also be identified by the sixth trace of the adjacency matrix \(A\). \(\operatorname{tr}(A^6)\)Maximum2040612207301320610132043014 For the order-40 example label vertices \(a_{ix}=5i+x\) and \(b_{ix}=20+5i+x\), \(0\le i&lt;4\), \(x\) modulo five. Join consecutive positions on each \(a\)-cycle and positions two apart on each \(b\)-cycle. Join \(a_{ix}\) to…
-
-### Empty fibres and mutual visibility in strong prisms
-
-Zixuan He · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25362953 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25362953
-
-A selected set is mutually visible if each pair of its vertices has a shortest path avoiding selected internal vertices. Total visibility requires such a path for every pair of graph vertices. Write \(\mu\) and \(\mu_t\) for their maximum sizes. Cicerone, Di Stefano, Klavžar and Yero, concluding question after Theorem 5.4 ask whether equality of these two parameters suffices to determine ordinary visibility in the strong prism. For every finite connected graph \(G\) of order \(n\), \[\mu(G\boxtimes P_2)\le n+\mu(G),\qquad \mu(G\boxtimes P_2)=n+\mu(G)\ \Longleftrightarrow\ \mu(G)=\mu_t(G). \] The extra feasibility hypothesis in the source's Theorem 5.2 can be dropped. Replace each vertex \(v\) by a clique of size \(b_v\ge2\), joining two cliques completely precisely across base edges. Call the resulting graph \(X\). A shortest path between distinct fibres projects to a base geodesic. A fully selected fibre blocks an internal position, whereas even a single vacancy allows passage. An empty fibre also removes its vertex from the set of possible endpoints. Let \(F\) range over ordinary mutual visibility sets of \(G\). Join two base vertices in an obstruction graph when no shortest…
-
-### Optimal fragmentation of spatial scans with rectangular tiles
-
-Köksal Berkay Denktaş · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25362637 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25362637
-
-How many contiguous pieces of a spatial scan suffice to cover a ball without reading more than a constant multiple of its volume? This paper proves that the minimum possible number (the Arrwwid number) is d+1 in every dimension d ≥ 2 (in particular, 4 in three dimensions). The lower bound requires neither convex tiles nor even a tiling for volume-parameterized continuous curves, and extends to ordered recursive scans with jumps. The upper bound is attained by a continuous volume-parameterized scan on a finite-rule recursive tiling by axis-aligned boxes constructed via staggered ternary cuts and opposite-corner gates. In three dimensions, this resolves both questions posed by Haverkort (2010/2011, §§4.2 and 7; Dagstuhl 2013, §3.15). Includes the LaTeX source, Lean 4.36.0 formalization of the discrete and arithmetic core (ArrwwidCore.lean, 21 standard-axiom audits using only Init), and exact rational Python verification script (verify.py).
-
-### A Calibrated Proxy Is Not a Smaller Private Run: What Zero-Shot Hyperparameter Transfer Under Differential Privacy Holds Fixed, Why Width, Batch, Budget and Data-Size Rules Each Preserve a Different Noise Ratio, and the End-to-End Accounting a Transfer Claim Owes
-
-Pranay M. Mahendrakar · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25362251 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25362251
-
-(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research Tuning hyperparameters on a small model and reusing them on a large one is how most large networks are now configured, and differentially private training needs the shortcut more than most, because every private run is expensive in compute and every tuning run on private data is expensive in privacy. An October 2026 study argues that the maximal update parametrization, the standard route to such transfer, breaks under differentially private optimization because isotropic Gaussian noise and low-rank gradient signal scale differently with width, and it restores transfer by matching a layer-wise noise-to-signal ratio between proxy and target. In this analysis the author reviews and synthesises published results to show that the restored transfer and the rival rules for batch size, privacy budget and dataset size are each exact about one preserved ratio and silent about the rest. The study's own appendix runs its narrow proxy at a noise multiplier of about 6.9 so that it imitates a target trained at about 1.0, which makes the proxy a simulator of the target's noise regime, not a smaller private run; the…
-
-### Design and Implementation of a Phonetic Input System for Ethiopic Script Using TypeScript
-
-Tewodros Birhanu · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25362178 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25362178
-
-Author: Tewodros BirhanuAffiliation: Independent Software Developer and ResearcherProject: Geez InputSource Code: https://github.com/onesamket/geez-input Abstract Ethiopic script is widely used for writing languages such as Amharic and Tigrinya. However, typing Ethiopic characters using conventional Latin-based keyboards can be challenging when users do not have access to a dedicated Ethiopic keyboard layout or input method. This paper presents the design and implementation of Geez Input, an open-source phonetic input system that converts Latin character sequences into Ethiopic script in real time. The system uses a rule-based transformation engine implemented in TypeScript to map consonants, vowels, multi-character consonant sequences, and punctuation into their corresponding Ethiopic representations. The implementation follows a modular architecture that separates the core transformation engine from framework-specific user interface components. This enables integration into React applications and other JavaScript environments. The system also addresses cursor positioning, contextual character replacement, syllable formation, and labialized character transformations. The project…
-
-### BIOLOGENCE™: An Evidence-Qualified Framework for Representing, Testing and Governing Biologically Inspired Capabilities in Artificial Intelligence Systems
-
-Rashon Rahming · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25361933 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.5281/zenodo.25361933
-
-Abstract unavailable.
-
-### Shannon, Kolmogorov, and Aporia: Probabilistic and Algorithmic Approaches to Measuring Ignorance
-
-Alexander Yourievitch Kotelnikov · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25361783 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25361783
-
-The article provides a conceptual comparison of two fundamental approaches to measuring information: Claude Shannon's probabilistic theory and Andrey Kolmogorov's algorithmic complexity. Within the IDM ontological model, the rejection of the historical term "Shannon entropy" is substantiated in favor of a more rigorous concept — "probabilistic aporia" (\mathcal{A}_Ш). The author demonstrates that Shannon's formula measures the epistemic uncertainty of the recipient. It critically depends on the choice of alphabet and probability distribution (the level of description G). In contrast, Kolmogorov's algorithmic complexity (K(x)) requires no probabilities. Due to the invariance theorem, it is nearly independent of the chosen programming language, making it the closest analogue to objective structural complexity and the ontological limit of reality. The synthesis of both approaches is carried out through the general aporia formula: \mathcal{A} = |K(x) - K(P(G)x)|. This formula measures the algorithmic difference between the true structural complexity of an object and the complexity of its projection accessible to the observer. The author concludes that Shannon's theory is a powerful…
-
-### Binary and simultaneous ternary avoidance of grasshopper patterns
-
-Köksal Berkay Denktaş · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25361362 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25361362
-
-This preprint resolves Problem 23 and Conjecture 26 of Dębski, Pastwa, and Węsek (Electron. J. Combin., 2016) on grasshopper pattern avoidance, where a reader may jump forward by any distance from 1 to j. When the avoiding text may depend on the pattern, two symbols suffice for every pattern on at most k variables of length at least (12j(j+1))k (in particular, length 5184 for j = k = 2). When a single infinite text must avoid all sufficiently long two-variable patterns simultaneously, three symbols are necessary and sufficient: repeating each letter of an infinite square-free ternary word j times yields a single infinite ternary word avoiding every two-variable pattern of length at least 3j + 1 (sharp for the explicit Thue–Morse difference construction). The source archive includes the manuscript PDF, LaTeX source, two standalone Lean 4.36.0 formalizations (BinaryGrasshopper.lean and Grasshopper.lean, with 11 audited declarations verified using only standard Lean axioms and -DwarningAsError=true), verification reports, and a Python decoder demonstration.
-
-### Linear-Norm Exchange Operators and Schur-Reduced Weighted Frames in Symmetric-Power Spectral Height Presentations
-
-Ruslan Nazarov · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25349489 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25349489
-
-We prove two self-contained linear-algebraic refinements: linear operator-norm bounds for non-commuting additive-projective exchange chains across perturbed bases, and a Schur-complement reduction for star-shaped core-and-sink weighted frames with a uniform Gram-perturbation margin. Exact rational witnesses distinguish fixed-Gram sufficiency from minimax necessity. Applied to a spectral-height presentation, these results give candidate quantitative improvements under explicitly stated assumptions. The application budget is numerical, not a strict certified proof of the global estimate. No independent proof of the Beal conjecture, scientific priority, or peer review is claimed. Reproducible artifacts: https://github.com/Ruslan-Nazarov/papanda-research/tree/16d84f73cc2310ec966044bbde6f709b25b02675/publications/PUB-008
-
-### Reverse Proof Reconstruction with Mathematical Hooks: A Case Study of the Beal Conjecture
-
-Ruslan Nazarov · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25349414 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25349414
-
-We present reverse proof reconstruction with mathematical hooks, a four-graph conceptual framework applied analytically to the Beal conjecture proof corpus released by OpenAI and a Collatz control episode. A dependency audit refutes the initial 10–15% proof-graph compression hypothesis: 13.39% is local line coverage, not compression. The analysis identifies structural barriers, removable assembly artifacts, and explicit open dependencies, and proposes a provenance-backed protocol for AI-assisted proof auditing. The software prototype is distinguished from the conceptual methodology; a universal executable hook engine and independent proof of the Beal conjecture are not claimed. This is a preprint, not independently peer reviewed. Reproducible artifacts: https://github.com/Ruslan-Nazarov/papanda-research/tree/16d84f73cc2310ec966044bbde6f709b25b02675/publications/PUB-007
-
-### TAKEO Discrete Physical AI: A Complex-Valued Recurrent Model for Physical-State Prediction
-
-Takeo Yamamoto · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25339540 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25339540
-
-Abstract unavailable.
-
-### Certified Noise-Bound and Zero-Silent-Failure Verification for TFHE Programmable Bootstrapping Circuits via Affine Noise-Covariance Abstraction
-
-Wan Yiu David Liang · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25337101 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25337101
-
-Preprint (double-blind submission version; the PDF is anonymized). Code archive attached (MIT License). Fully Homomorphic Encryption over the Torus (TFHE) enables arbitrary nonlinear computation on encrypted data through Programmable Bootstrapping (PBS). However, compiling realistic TFHE circuits faces a sharp tension between cryptographic soundness and execution latency. Existing FHE compilers either (i) assume independent Gaussian noise across linear gates—an unsound heuristic that ignores positive noise covariance induced by ciphertext fan-out and reconvergence, causing silent decryption failures that violate target error budgets (pfail ≤ 2^-40 or 2^-64) and expose decryption-error side channels—or (ii) fall back to worst-case interval (L1-norm) arithmetic, which overestimates noise standard deviation by 1.7×–5.6× and forces excessive defensive PBS insertions. We present AFFCOV-CEGAR, a formal noise-verification and PBS-placement framework for TFHE circuits based on a bounded-support Affine Noise-Covariance Abstract Domain coupled with Z3-backed Counterexample-Guided Abstraction Refinement (CEGAR). AFFCOV-CEGAR separates provably non-reconvergent noise sources into exact…
-
-### NP-completeness of Andreev's problem
-
-Jiachen Ren · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25335480 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25335480
-
-Given an explicit subset of the square of a finite field, does it contain the entire graph of a polynomial of degree at most d? We prove that this problem is NP-complete. For d below the field size, counting the polynomials is #P-complete under parsimonious reductions. Over a field of order Q = p⁸ with p prime, hardness holds at d = p − 1 and, separately, at d = ⌊ρQ⌋ for every fixed rational 0 &lt; ρ &lt; 1. At the smaller degree at most 5p addresses restrict the polynomial. The construction starts with a known zero graph. Deleting one point leaves exactly one polynomial per satisfying assignment of a given three-CNF. Four reflections force consistency along the rows and columns of a grid. Interpolation on additional fixed points makes the extension unique. The supplement includes the Lean proofs of the finite reduction, exact counts and size bounds, the verification log, finite checks and source. The bit-cost analysis, general verifier translation and complexity-class conclusions are written arguments. The author supplied the main mathematical ideas. AI assisted with proofs, literature review, writing and computational checks. The author's text is licensed under CC BY 4.0. The…
-
-### Generative Structural Theory v3.75 — Three Wronskians Decide Degree-Thirty Completion
-
-Koji Okino · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25326113 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25326113
-
-Can ten prescribed sextics be completed to five binary forms of degree thirty? After the constant test, three Wronskians suffice. A completion requires at least 52 distinct projective roots among the ten sextics. If this bound holds, choose any squarefree sextic and use the three labels outside its pair. The greatest common divisor of the three residual Wronskians has degree eight exactly when completion is possible. The proof constructs five forms of degree ten by differentiating the Plücker identities. After a constant rescaling, these forms solve the equations for the five missing factors. Removing their common divisor gives a solution of least degree. In the completion case the five quotients are precisely the required quadratics up to common scale. We also give a root bound for arbitrary common input degree and a second characterization by a quartic polynomial relation. Whether any degree-thirty family exists remains open.
-
-### Generative Structural Theory v3.74 — One Global Rank Test for Degree-Thirty Completion
-
-Koji Okino · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25325990 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25325990
-
-Can the ten local rank checks in GST v3.73 be omitted? For ten pairwise coprime rational binary sextics that pass the constant test, the answer is yes. The 24-by-6 matrix has rank five or six. Rank five is equivalent to completion, and all forty local Hankel matrices then have rank two. The proof uses a quartic in five centered values. At each root of a prescribed sextic, the values agree within two classes of sizes two and three. The quartic vanishes to at least twice the root multiplicity. These lower bounds account for its entire degree. A common factor would force extra vanishing, so every nonzero quadratic solution passes all factor checks. The same argument gives a degree bound for pair factors of equal degree and a coprimality theorem for unequal degrees. Whether any degree-thirty family exists remains open.
-
-### Generative Structural Theory v3.72 — Recovering Two Quadratics from One Sextic Congruence
-
-Koji Okino · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25316039 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25316039
-
-Can one of the four sextic congruences determine the first two quadratics in a degree-thirty completion? If a completion exists, each congruence determines the same pair up to common scale. A three-by-three Hankel matrix for any one congruence must have rank two. Its kernel gives the first quadratic, and a remainder gives the second. For ten pairwise coprime rational binary sextics passing the constant test of GST v3.71, we reduce the 42-row matrix to 24 rows without changing its kernel. The four congruences combine into one modulo a form of degree 24. We determine the solution dimensions in every auxiliary degree from the least degree of a nonzero solution. After local recovery, exact divisibility and coprimality checks decide completion. Local rank two alone does not certify a completion. Whether any degree-thirty family exists remains open.
-
-### Rethinking Research: How AI Is Reshaping Scientific Inquiry and What Comes Next
-
-Shital Narayan Shekade, Rupali Ganesh Bankar · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302774 | openalex | License cc-by
-
-https://zenodo.org/records/25302775/files/45.%20Rethinking%20Research%20How%20AI%20Is%20Reshaping%20Scientific%20Inqui.pdf
-
-The integration of Artificial Intelligence (AI) into scientific workflows marks a structural transformation in the history of human inquiry, shifting research from hypothesis-driven, manual experimentation toward data-centric, closed-loop autonomous discovery. This unified study synthesizes four complementary analytical lenses—quantitative domain acceleration, cross-disciplinary research workflows, epistemological norms, and institutional governance—using exclusively secondary data from peer-reviewed literature, global bibliometric repositories, policy reports, and benchmark datasets published between 2018 and 2025. Quantitative synthesis indicates that AI-augmented pipelines reduce candidate screening times by up to 84% in materials discovery and structural biology while expanding AI-assisted global publications from 2.4% in 2018 to 11 .8% in 2025. However, accelerating upstream ideation and surrogate simulation shifts bottlenecks downstream toward dataset curation, physical laboratory validation, and peer scrutiny. Simultaneously, rapid adoption exposes severe vulnerabilities, including epistemic opacity ("link uncertainty"), cognitive monocultures, reproducibility deficits…
-
-### AI-Enabled Research Methodology: Transforming the Landscape of Academic Research Through Artificial Intelligence
-
-S. S. Patil, Krushnakumar Pramodrao Kulkarni · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302136 | openalex | License cc-by
-
-https://zenodo.org/records/25302137/files/23.%20AI-Enabled%20Research%20Methodology%20Transforming%20the%20Landsca.pdf
-
-Artificial Intelligence (AI) is transforming the landscape of academic and scientific research by introducing innovative approaches to research design, data collection, literature review, data processing, analysis, interpretation, and dissemination. Traditional research methodologies often involve time-consuming activities, extensive manual data processing, and limitations in handling large and complex datasets. AI-enabled research methodology provides opportunities to overcome several of these limitations through technologies such as Machine Learning (ML), Natural Language Processing (NLP), Deep Learning, Generative Artificial Intelligence, and predictive analytics. The present paper examines the emerging role of AI in transforming conventional research practices and developing an integrated framework for AI-enabled research methodology. It explores the applications of AI in literature review, identification of research gaps, formulation of research questions, data collection, quantitative and qualitative analysis, interpretation of findings, and academic writing. The paper also highlights challenges associated with AI adoption, including algorithmic bias, data privacy,…
-
-### चित्रपट आणि कृत्रिम बुद्धिमत्ता: परिवर्तन आणि आव्हाने
-
-डॉ. नम्रता देविदास ढाळे · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302132 | openalex | License cc-by
-
-https://zenodo.org/records/25302133/files/21.%20%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%9F%20%E0%A4%86%E0%A4%A3%E0%A4%BF%20%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE%20%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%A8%20%E0%A4%86%E0%A4%A3%E0%A4%BF%20%E0%A4%86%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A5%87.pdf
-
-एकविसाव्या शतकात विज्ञान आणि तंत्रज्ञानाच्या जलदगतीने झालेल्या विकासामुळे मानवी जीवनाच्या विविध क्षेत्रांमध्ये परिवर्तन घडून आले. या परिवर्तनामध्ये कृत्रिम बुद्धिमत्ता हे सर्वाधिक प्रभावशाली तंत्रज्ञान म्हणून उदयास आले आहे. शिक्षण, वैद्यकीय क्षेत्र, उद्योग, अर्थव्यवस्था, संवाद माध्यमे आणि मनोरंजन क्षेत्राप्रमाणेच चित्रपटसृष्टीवरही कृत्रिम बुद्धिमत्तेचा व्यापक प्रभाव पडत आहे. चित्रपट हे केवळ मनोरंजनाचे साधन नसून समाजाचे सामाजिक, राजकीय, सांस्कृतिक, आर्थिक, प्रतिबिंब आहे. चित्रपट निर्मितीमध्ये कथा आणि पटकथा लेखन, अभिनय, व्यक्तिरेखा निर्मिती, दिग्दर्शन, छायाचित्रण, दृश्य परिणाम, संगीतनिर्मिती, ध्वनिसंयोजन, संपादन आणि वितरण अशा विविध प्रक्रियांचा समावेश असतो. पारंपरिक पद्धतीने या सर्व प्रक्रिया मानवी कौशल्य, अनुभव, कल्पनाशक्ती आणि सर्जनशीलतेवर अवलंबून असते. मात्र, कृत्रिम बुद्धिमत्तेच्या आगमनामुळे या प्रक्रियांमध्ये तांत्रिक परिवर्तन घडत आहे. आज जनरेटिव्ह एआय, मशीन लर्निंग, डीप लर्निंग, नैसर्गिक भाषा प्रक्रिया, संगणकीय दृष्टी आणि जनरेटिव्ह व्हिडिओ तंत्रज्ञान यांच्या साहाय्याने चित्रपट निर्मितीच्या अनेक टप्प्यांमध्ये नवीन शक्यता निर्माण झाल्या आहेत. पटकथा लेखनासाठी कल्पना विकसित करणे, डिजिटल व्यक्तिरेखा तयार करणे, दृश्यांची निर्मिती करणे, भाषांतर आणि डबिंग करणे, आवाजाचे पुनर्निर्माण…
-
-### AI-Enabled Research Methodology: Transforming Traditional Research Through Artificial Intelligence
-
-Ganesh Gulabrao Pandhare · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302118 | openalex | License cc-by
-
-https://zenodo.org/records/25302119/files/16.%20AI-Enabled%20Research%20Methodology%20Transforming%20Traditional.pdf
-
-Artificial Intelligence (AI) is emerging as a transformative technology in the field of academic and scientific research. Traditional research methodologies often require considerable time, human effort and technical expertise for activities such as identifying research problems, reviewing literature, collecting data, analysing information and interpreting research findings. The integration of AI-enabled tools into research methodology has created new opportunities to improve research efficiency, accuracy, productivity and accessibility. The present research paper examines the role and significance of Artificial Intelligence in transforming traditional research methodology into an AI-enabled research framework. It explores the application of AI in research problem identification, literature review, research design, data collection, statistical analysis, interpretation and academic writing. It also discusses the advantages, limitations and ethical challenges associated with the use of AI in academic research. The study is based on a descriptive and analytical research approach using secondary information from academic publications, research articles and institutional guidelines.…
-
-### AI-Enabled Research Methodology: Rethinking Literature Review, Data Analysis, Academic Writing and Research Ethics
-
-Jyoti Vijay Yande, Anjali S. Khadatare, D. V. Madhavi Latha, Mahesh B. Kharat, S.G. Kandalkar, Yogesh B. Khollam · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302109 | openalex | License cc-by
-
-https://zenodo.org/records/25302110/files/13.%20AI-Enabled%20Research%20Methodology%20Rethinking%20Literature%20Re.pdf
-
-Research has always depended on tools, from the printing press to the statistical package, but few tools have reached so many parts of the research process in so short a time as machine learning and large language models. This paper presents a conceptual and integrative review of how artificial intelligence (AI) is changing the way scholars find literature, plan studies, analyse data, write manuscripts and safeguard integrity. Drawing on published methodological work and policy statements, it proposes a six-stage lifecycle framework in which AI assists but never owns each stage, and a governance layer that keeps accountability with the human researcher. The paper compares tool families, maps the practical fit of current AI across five disciplinary groups, weighs benefit against integrity risk for common research tasks, and offers a short responsible-use path that researchers can apply before adopting any tool. It argues that the central methodological question has shifted from whether to use AI to how its use can be made transparent, verifiable and reproducible. Open problems, including hallucinated citations, biased detectors, data protection, environmental cost and unequal…
-
-### Autonomous Prompt Optimization and Agentic Planning in Multi-Agent Systems Using Q-Learning
-
-Sujit Sawant, Pratiksha Kolekar, Sudarshan Lakhdive · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302107 | openalex | License cc-by
-
-https://zenodo.org/records/25302108/files/12.%20Autonomous%20Prompt%20Optimization%20and%20Agentic%20Planning%20in%20M.pdf
-
-This research paper presents an architecture that combines multi-agent reinforcement learning (MARL) with token optimization methods such as pruning, merging, distillation and hybrid (auto), together with planning algorithms. The multi-agent system is powered by the Gemini API and the Grok API. For decision-making, Q-learning is used to select the token optimization method on the basis of the Q-values stored in the Q-table. In addition, the concept of speculative decoding is applied to reduce the latency of communication between the agents. The project has been developed on the LangChain framework. The system consists of four agents (1-Month Roadmap, Interactive Concept, Socratic Tutor Workspace and Interactive Student Quiz), which help the user to understand a concept and provide a roadmap for mastering it.
-
-### Navigating the Future: AI Global Transformation and Emerging Challenges
-
-Ashlesha Ram Mungi · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302105 | openalex | License cc-by
-
-https://zenodo.org/records/25302106/files/11.%20Navigating%20the%20Future%20AI%20Global%20Transformation%20and%20Emerg.pdf
-
-Artificial Intelligence (AI) has emerged as one of the most transformative technologies of the modern era. It is significantly changing the way research is designed, conducted, anal used and communicated across various academic disciplines. AI-based tools and technologies provide researchers with opportunities to process large volumes of data, identify patterns, generate new ideas, conduct literature reviews and improve research efficiency. In the fields of commerce, management, banking, education, healthcare and social sciences, AI is creating new possibilities for innovation and knowledge development. The integration of Artificial Intelligence into research activities has made data analysis faster, improved decision-making and encouraged interdisciplinary research. However, the increasing use of AI also raises important concerns relating to data privacy, algorithmic bias, research authenticity, plagiarism and ethical responsibility. This paper examines the role of Artificial Intelligence in research innovation, explores its applications across different disciplines, identifies its major benefits and limitations, and discusses future opportunities. The study emphasizes that AI…
-
-### AI-Enabled Research Methodology in Commerce: Transforming Literature Review, Data Analysis, Academic Writing and Research Ethics
-
-Ashish Narsing Pawar, Chetan Anandrao Bhujbal · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302083 | openalex | License cc-by
-
-https://zenodo.org/records/25302084/files/2.%20AI-Enabled%20Research%20Methodology%20in%20Commerce%20Transforming.pdf
-
-Artificial Intelligence (AI), including generative AI, machine learning and natural language processing, is changing how academic research is conceived, carried out and communicated. In Commerce and Management, these technologies can support literature exploration, research design, questionnaire development, financial data analysis, qualitative interpretation and academic writing. They also raise concerns about accuracy, algorithmic bias, data privacy, plagiarism, authorship and accountability. This paper examines the applications, opportunities and limitations of AI across the research process, with emphasis on Commerce-related disciplines. It follows a conceptual approach based on a critical review of selected academic literature and institutional guidance. It proposes a five-stage Responsible AI-Enabled Research Framework: research planning, literature exploration, research execution, analysis and communication, and ethical review and dissemination. The framework treats AI as a research-support mechanism that complements human judgement and does not replace scholarly reasoning, methodological rigour or academic responsibility.
-
-### Artificial Intelligence (AI) Applications in Commerce and Management: Opportunities, Challenges and Future Prospects
-
-Santosh Y. Lande · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302068 | openalex | License cc-by
-
-https://zenodo.org/records/25302069/files/42.%20Artificial%20Intelligence%20(AI)%20Applications%20in%20Commerce%20an.pdf
-
-Artificial Intelligence (AI) is one of the most important technologies in the modern business world. It is changing the way businesses work, make decisions, communicate with customers and manage their activities. AI refers to the ability of computers and machines to perform tasks that normally require human intelligence, such as learning, problem-solving, decision-making and understanding language. In the fields of Commerce and Management, AI is used in accounting, banking, marketing, customer service, human resource management, financial planning, inventory management and business decision-making. It helps organizations save time, reduce costs, improve accuracy and increase productivity. However, AI also creates some challenges, such as unemployment risks, data privacy issues, high implementation costs and security problems. This research paper explains the meaning, importance and applications of Artificial Intelligence in Commerce and Management. It also discusses the benefits, challenges and future opportunities of AI in the business sector.
-
-### Artificial Intelligence, Regulatory Compliance and Consumer Trust: Perspectives on Sustainability of E-Commerce
-
-Nilesh Tatyaba Yadav, Prakash Eknath Humbad · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302062 | openalex | License cc-by
-
-https://zenodo.org/records/25302063/files/40.%20Artificial%20Intelligence,%20Regulatory%20Compliance%20and%20Consu.pdf
-
-The use of Artificial Intelligence (AI) by e-commerce platforms to personalize, price, address complaints, and manage consumer data creates several ethical concerns in respect of transparency and fairness in consumer interaction. This research investigates consumer's perception towards the regulations of e-commerce as well as trust on sustainability of the e-commerce business. Data was collected through a 20 item, five point Likert scale questionnaire, with a high reliability (overall Cronbach's alpha of 0.955) from 178 e-commerce consumers in Pune. Mean value for the five dimensions of the scale were 4.24 to 4.44 indicating high degree of agreement of the respondents. Transparency and mechanism of grievance redressal (B= 0.513) was the strongest driver of sustainable performance of the business, followed by perception of legal compliance (B=0.293) and trust and consumer protection (B=0.260). Overall variance explained by the model was 75.3%. Legal awareness of the consumers was weak and was not a predictor of performance of the business. Thus, for sustainability of AI enabled e-commerce businesses, use of transparent and legitimate practices is a pre requisite.
-
-### Challenges, Opportunities and Future Trends in AI-Driven Research
-
-Archana Chetan Suryawanshi, Kajal Balu Kamble · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302055 | openalex | License cc-by
-
-https://zenodo.org/records/25302056/files/37.%20Challenges,%20Opportunities%20and%20Future%20Trends%20in%20AI-Driven.pdf
-
-Artificial intelligence (AI) has moved from a supporting analytical tool to an active participant in the research process. Deep learning systems now predict protein structures, screen candidate antibiotics, propose new inorganic materials, model Earth-system dynamics and draft scientific text. This paper reviews the opportunities created by AI-driven research, the technical, methodological, ethical and institutional challenges that accompany it, and the trends likely to shape the next decade. Drawing on a structured reading of landmark studies and critical commentary, the paper argues that AI delivers its greatest value when it is embedded in transparent, reproducible and human-supervised workflows, and that the central risk is not AI itself but uncritical reliance on it. The paper concludes with recommendations for researchers, institutions and policymakers.
-
-### Traditional versus AI-Driven Research: A Critical Analysis of Emerging Trends and Methodological Transformations
-
-Ganesh Sudhakar Dahiwale (Researcher), Shivaji Karbhari Dhage · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302042 | openalex | License cc-by
-
-https://zenodo.org/records/25302043/files/33.%20Traditional%20versus%20AI-Driven%20Research%20A%20Critical%20Analysi.pdf
-
-Artificial Intelligence (AI) is changing the way academic research is conducted. It helps researchers in reviewing literature, collecting information, analysing data and preparing research papers. Traditional research mainly depends on manual work, personal knowledge and statistical methods. However, Generative AI, Machine Learning and Large Language Models have created new opportunities to make research easier and faster. At the same time, their use raises concerns about accuracy, data privacy, bias and academic honesty. The present study examines the shift from traditional research methods to AI-based research practices. It focuses on the applications, opportunities, challenges and future scope of AI in academic research. The study is based on secondary data and follows a descriptive and analytical approach. It concludes that AI can support researchers but cannot replace human knowledge, critical thinking and judgement. Responsible cooperation between humans and AI is essential for quality research.
-
-### AI-Driven Dynamic Emergency Route Planning Using Machine Learning and Dijkstra's Algorithm in Python
-
-Bhagyashri Piyush Mahajan · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302018 | openalex | License cc-by
-
-https://zenodo.org/records/25302019/files/26.%20AI-Driven%20Dynamic%20Emergency%20Route%20Planning%20Using%20Machine.pdf
-
-Emergency route planning is an important application of Graph Theory and Operations Research. During emergencies such as road accidents, fires and natural disasters, selecting an optimal route is essential to minimize travel time and improve emergency response. Dijkstra's algorithm is an efficient shortest-path algorithm used to determine the minimum distance between vertices in a weighted graph. In this paper, a transportation network is represented as a weighted graph, where vertices represent different locations and edges represent roads connecting these locations. A mathematical model is developed using weighted graphs, and Dijkstra's shortest-path algorithm is implemented using Python programming. A numerical example is considered to demonstrate the identification of an optimal emergency route. The computational results show that Python programming provides an effective way to implement graph algorithms for transportation network optimization.
-
-### AI-Driven Research Transformation: Emerging Opportunities, Challenges and Ethical Considerations in Academic Research
-
-Anil Vishwanath Chaughule · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302016 | openalex | License cc-by
-
-https://zenodo.org/records/25302017/files/25.%20AI-Driven%20Research%20Transformation%20Emerging%20Opportunities.pdf
-
-Artificial Intelligence (AI) is emerging as a transformative force in academic research by changing traditional research practices, methodologies and knowledge creation processes. The rapid development of generative AI, machine learning, natural language processing and data analytics has created new opportunities for researchers to improve the efficiency, accuracy and quality of academic investigations. AI-powered applications are increasingly being used for identifying research gaps, conducting literature reviews, collecting and analysing data, interpreting findings, preparing academic manuscripts and improving scholarly communication. These developments have opened new possibilities for interdisciplinary research and evidence-based decision-making. The present research paper examines the emerging role of AI in transforming academic research, with particular emphasis on its opportunities, applications, challenges and ethical considerations. It explores how AI-assisted technologies can simplify literature searching, facilitate systematic reviews, automate data processing, support statistical analysis and enhance academic writing. The paper also highlights the potential of AI to…
-
-### IT Project Management Practices and Project Success: An Integrated Theoretical Framework for Multidimensional Project Performance
-
-Madhuri Pankaj Dhavan · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25302004 | openalex | License cc-by
-
-https://zenodo.org/records/25302005/files/21.%20IT%20Project%20Management%20Practices%20and%20Project%20Success%20An%20I.pdf
-
-Information technology projects are key to innovation, digital change and how services are delivered. Yet predicting how well these projects will do is difficult. This is because of uncertainty, shifting requirements, many people involved and limits inside the organization. Success for these projects goes beyond finishing on time, within budget and scope. It also includes how good the product is, how satisfied users and stakeholders are, how well the project fits strategy, the benefits it brings and the skills it builds for the future. In this paper we combine well known research on IT project success and on project management. We create a theoretical picture. We look at six areas of practice: (1) planning and ensuring the right requirements are chosen; (2) handling risk and uncertainty; (3) keeping stakeholders involved; (4) talking and working together; (5) using agile ways to deliver; and (6) tracking, controlling and making sure benefits are achieved. The picture says that these practices directly affect parts of IT project success and they also do so through two organisational ways—team collaboration and project governance. How complex the project is, how uncertain the…
-
-### कृत्रिम बुद्धिमत्तेच्या युगातील संशोधन नैतिकता : बदलती मूल्ये
-
-दिपाली भागवत फड, डॉ. विनोद भोसकर · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301994 | openalex | License cc-by
-
-https://zenodo.org/records/25301995/files/19.%20%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE%20%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%87%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%AF%E0%A5%81%E0%A4%97%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2%20%E0%A4%B8%E0%A4%82%E0%A4%B6%E0%A5%8B%E0%A4%A7%E0%A4%A8%20%E0%A4%A8%E0%A5%88%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%BE%20%20%E0%A4%AC%E0%A4%A6%E0%A4%B2%E0%A4%A4%E0%A5%80%20%E0%A4%AE%E0%A5%82.pdf
-
-कृत्रिम बुद्धिमत्तेच्या (Artificial Intelligence – AI) वेगवान विकासामुळे संशोधन प्रक्रियेच्या स्वरूपात आमुलाग्र बदल घडून येत आहेत. साहित्य पुनरवलोकण, भाषांतर, माहितीचे वर्गीकरण, सांख्यिकीय विश्लेषण आणि लेखन संपादन अशा विविध टप्प्यांवर कृत्रिम बुद्धिमत्तेचा वापर मोठ्या प्रमाणात वाढत आहे. यामुळे संशोधनाचा वेग आणि कार्यक्षमता नक्कीच वाढली आहे, परंतु यासोबतच संशोधनातील मौलिकता, पारदर्शकता, गोपनीयता, बौद्धिक हक्क आणि जबाबदारी यांसंबंधी नवे नैतिक प्रश्न निर्माण झाले आहेत. परिणामी जनरेटिव्ह AI च्या साहाय्याने तयार होणाऱ्या मजकुराची विश्वासहर्ता, संदर्भांची सत्यता आणि संशोधकाचे स्वतंत्र बौद्धिक योगदान यांचे मूल्यमापन करणे अत्याआवश्यक झाले आहे. कृत्रिम बुद्धिमत्तेमुळे संशोधन नीतिमत्तेत कोणते बदल होत आहेत आणि संशोधकांसमोर कोणती नवी नैतिक आव्हाने उभी राहत आहेत, हे तपासणे हा या लेखाचा मुख्य हेतू आहे. या अभ्यासासाठी वर्णनात्मक आणि विश्लेषणात्मक पद्धतीचा वापर केला आहे. अभ्यासाची माहिती दुय्यम स्रोतांमधून संकलित केली असून त्यात राष्ट्रीय नियम, आंतरराष्ट्रीय मार्गदर्शक तत्त्वे, शैक्षणिक लेख आणि विविध संस्थांच्या अहवालांचा समावेश आहे. अभ्यासातून असे स्पष्ट होते की कृत्रिम बुद्धिमत्ता संशोधन प्रक्रियेला मदत करू शकते, परंतु संशोधनाची अंतिम जबा बदारी संशोधकाचीच राहते. AI चा जबाबदारीने, पारदर्शकपणे…
-
-### A Critical Review of AI-Driven Research and Its Future Path: Challenges, Opportunities, and Future Trends
-
-Varsha Dnyaneshwar Dhamale · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301968 | openalex | License cc-by
-
-https://zenodo.org/records/25301969/files/9.%20A%20Critical%20Review%20of%20AI-Driven%20Research%20and%20Its%20Future%20Pa.pdf
-
-Artificial intelligence (AI) has moved from a supporting computational tool to an active participant in the research process. Machine learning systems now predict protein structures, propose candidate materials and drugs, mine literature at scale, and, in early experiments, plan and execute laboratory work with limited human intervention. This paper presents a critical review of AI-driven research across the scientific life cycle: question formulation, literature synthesis, hypothesis generation, experimentation, analysis, and communication. We synthesize evidence on the opportunities AI creates, including acceleration, scale, cross-disciplinary reach, and democratization, and examine the technical, methodological, ethical, and institutional challenges that temper them. These include reproducibility failures, data leakage, hallucination, opacity, bias, environmental cost, concentration of resources, and the risk of epistemic narrowing. We argue that the central question is no longer whether AI can accelerate research, but under what conditions its outputs can be trusted as knowledge. We conclude with a forward-looking trajectory covering autonomous "self-driving" laboratories,…
-
-### Opportunities and Obstacles in AI-Powered Research: An Indian Perspective
-
-Nitin Somnath Rokade, Wavhal Subhash Sopan · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301962 | openalex | License cc-by
-
-https://zenodo.org/records/25301963/files/7.%20Opportunities%20and%20Obstacles%20in%20AI-Powered%20Research%20An%20Ind.pdf
-
-Artificial Intelligence (AI) is changing how research is planned, carried out and shared in India. AI tools can help with literature searches, organizing information, processing data, finding patterns and presenting results. They are used in education, healthcare, agriculture, business and public administration. Government efforts such as the National Strategy for Artificial Intelligence and the IndiaAI Mission show growing national interest in AI. But AI also brings worries about privacy, wrong or made-up answers, lack of skills, bias, unequal access and academic honesty. Using a descriptive review of secondary sources, this paper looks at the opportunities and challenges of AI-powered research in India, reviews related policies and suggests ways to use AI responsibly. It argues that AI should support human judgement, not replace it. Its value depends on reliable data, training, transparency, institutional support and careful checking of results.
-
-### AI Applications in Commerce, Management, Humanities, Social and Natural Sciences
-
-Ankita Tejendra Vhatkar · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301952 | openalex | License cc-by
-
-https://zenodo.org/records/25301953/files/4.%20AI%20Applications%20in%20Commerce,%20Management,%20Humanities,%20Soci.pdf
-
-Artificial Intelligence (AI) has evolved from a specialized subfield of computer science into a foundational general-purpose technology driving systemic transformation across academic and professional disciplines. This paper presents a comprehensive multidisciplinary examination of AI applications across five core domains: Commerce, Management, Humanities, Social Sciences, and Natural Sciences. Utilizing a qualitative, exploratory synthesis of peer-reviewed literature and contemporary industry frameworks, the study investigates how machine learning, natural language processing (NLP), predictive analytics, and generative AI are reshaping disciplinary paradigms. Findings indicate that while Commerce and Management leverage AI primarily for operational optimization, algorithmic trading, and strategic decision-making, Natural Sciences employ deep learning to accelerate scientific discovery, molecular modelling, and climate simulation. Simultaneously, the Humanities and Social Sciences are undergoing a computational turn—utilizing digital humanities tools and computational social science methods to analyse cultural corpora and macro-social behaviours while serving as critical lenses…
-
-### AI and the Changing Landscape of Management Research: Methodological Innovations and Ethical Considerations
-
-Abhay Vishwanath Patil · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301946 | openalex | License cc-by
-
-https://zenodo.org/records/25301947/files/3.%20AI%20and%20the%20Changing%20Landscape%20of%20Management%20Research%20Meth.pdf
-
-Artificial intelligence (AI), and generative large language models (LLMs) in particular, is moving from a writing aid to a core instrument of management research. Through a structured narrative review of twelve scholarly and policy sources retrieved on 28 November 2026, this paper asks how AI changes methods at each stage of the research process, which ethical risks follow, and what governance a responsible research community need. The evidence shows genuine methodological gains. LLMs can annotate text at scale, pretest instruments, support qualitative coding and simulate respondents. It also shows fragility: annotation results shift with prompt design, fabricated citations and quotations persist, and synthetic respondents can misportray and flatten identity groups. Ethical risk concentrates in five areas: research integrity, bias and representation, privacy and confidentiality, authorship and accountability, and transparency and replicability. The paper contributes a stage-by-stage map of AI-enabled methods with their risks and safeguards, an integrated analysis of the ethical issues, and the VALID framework (Validate, Accountable, Limit, Inform, Document) with a practical…
-
-### AI-Driven Financial Fraud Detection and Risk Scoring: A Comparative Analysis of Digital-Payment and Loan Frauds in Indian Banks, 2023-24 to 2025-26
-
-Subhash Wavhal · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301932 | openalex | License cc-by
-
-https://zenodo.org/records/25301933/files/43.%20AI-Driven%20Financial%20Fraud%20Detection%20and%20Risk%20Scoring%20A%20C.pdf
-
-Artificial Intelligence (AI) is increasingly proposed for financial fraud detection and risk scoring, yet the fraud it must address differs sharply across banking activities. Using secondary data from the Reserve Bank of India (RBI) Annual Report 2025-26, this paper compares card/internet (digital-payment) with loan (advances) frauds, and public with private sector banks, over 2023-24 to 2025-26, testing three directional hypotheses. In 2025-26 the average loan-fraud case involved ₹471.9 lakh against ₹9.9 lakh for a card/internet case. Reported cases fell by 57.4 per cent from 2024-25 while the amount rose by 46.4 per cent, and earlier-year cases reported afresh form 62.9 per cent of that amount. The paper recommends category-specific, risk-based use of AI with human review and data governance. Since the data do not record AI use, the study does not measure the effectiveness of AI.
-
-### Evaluating the Role of AI-Enabled Research Methodology in Advancing Literature Synthesis, Data Analysis, Academic Writing, and Ethical Integrity in Commerce
-
-Kushal Ramesh Pakhale · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301928 | openalex | License cc-by
-
-https://zenodo.org/records/25301929/files/42.%20Evaluating%20the%20Role%20of%20AI-Enabled%20Research%20Methodology%20i.pdf
-
-Artificial intelligence (AI) is quickly transforming the nature of academic research in the social sciences and commerce, economics and finance is among the most active of these fields. This study examines the capabilities of AI-powered research methodology in promoting four interconnected aspects of commerce scholarship—literature synthesis, data analysis, academic writing, and ethical integrity—based on a collection of secondary data gathered from top global researcher surveys, empirical citation-accuracy audits, bibliometric benchmarks, and international publication-ethics frameworks published between 2022 and 2026. Such a significant increase in uptake is illustrated in secondary data from Wiley (2025; n = 2,430) and Elsevier (2025; n &gt; 3,200): 84% of researchers say they use AI in their general research, while 62% say they use it in research and publication tasks, and 70% of business, economics, and finance scholars say they use AI directly in their research workflows. Although there are measurable savings in time for literature discovery (61%), systematic review support (51%) and data analysis (38%), significant reliability and governance issues remain. Empirical studies…
-
-### Artificial Intelligence in Research Methodology: Opportunities, Challenges and Ethical Considerations
-
-Wahengbam Nimai Singh, Mutum Indrakumar Meetei, Sanasam Bimol, Dnyaneshwar Jambhulkar · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301924 | openalex | License cc-by
-
-https://zenodo.org/records/25301925/files/40.%20Artificial%20Intelligence%20in%20Research%20Methodology%20Opportun.pdf
-
-These days, the emergence of artificial intelligence (AI) is changing the ways in which research is done. AI employs approaches that make a difference in the following processes: literature review; research design; data collection and data analysis; and academic writing. The existence of generative AI and large language models made AI an important tool for research which helps researchers with large data collections, trends identification, automated operations as well improved communication. However, at the same time, the introduction of AI tools in the research domain raises questions about reliability and validity, algorithm bias, data safety, plagiarism and academic honesty. In this paper we will examine the problems and benefits that have been brought by AI to the research process. The methodology of the research is based on conceptual and qualitative approaches. The paper concludes that AI may assist the researcher in conducting their research.
-
-### संशोधन क्षेत्रातील कृत्रिम बुद्धिमत्तेची संधी, आव्हाने आणि भविष्यातील संशोधनाची दिशा
-
-डॉ. देवकी निलेश राठोड · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301922 | openalex | License cc-by
-
-https://zenodo.org/records/25301923/files/39.%20%E0%A4%B8%E0%A4%82%E0%A4%B6%E0%A5%8B%E0%A4%A7%E0%A4%A8%20%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2%20%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE%20%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%87%E0%A4%9A%E0%A5%80%20%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A5%80,%20%E0%A4%86%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A5%87%20%E0%A4%86.pdf
-
-२१ व्या शतकात विज्ञान आणि तंत्रज्ञानाच्या क्षेत्रात कृत्रिम बुद्धिमत्तेने (Artificial Intelligence – AI) क्रांतिकारी परिवर्तन घडवून आणले आहे. शिक्षण, आरोग्य, उद्योग, व्यापार, अर्थव्यवस्था, कृषी, बँकिंग, प्रशासन आणि संशोधन अशा विविध क्षेत्रांमध्ये कृत्रिम बुद्धिमत्तेचा वापर झपाट्याने वाढत आहे. विशेषतः संशोधन क्षेत्रात माहितीचे संकलन, वर्गीकरण, विश्लेषण, निष्कर्ष काढणे, साहित्याचा आढावा घेणे आणि संशोधनातील नवीन संकल्पना विकसित करणे यासाठी AI महत्त्वाचे साधन बनले आहे.पारंपरिक संशोधन प्रक्रियेमध्ये मोठ्या प्रमाणावर वेळ, मनुष्यबळ आणि आर्थिक साधनांची आवश्यकता असते. कृत्रिम बुद्धिमत्तेमुळे या प्रक्रियेत गती, अचूकता आणि कार्यक्षमता वाढण्यास मदत होते. मशीन लर्निंग, डीप लर्निंग, नैसर्गिक भाषा प्रक्रिया (NLP), जनरेटिव्ह AI आणि बिग डेटा अॅनालिटिक्स यांसारख्या तंत्रज्ञानाच्या साहाय्याने संशोधकांना गुंतागुंतीच्या समस्यांचा अभ्यास करणे शक्य झाले आहे.तथापि, AI च्या वापरामुळे माहितीची विश्वासार्हता, डेटा गोपनीयता, बौद्धिक संपदा हक्क, संशोधनातील नैतिकता, अल्गोरिदममधील पक्षपात आणि मानवी सर्जनशीलतेवरील संभाव्य परिणाम यांसारखी आव्हानेही निर्माण झाली आहेत. त्यामुळे संशोधनामध्ये कृत्रिम बुद्धिमत्तेचा वापर करताना मानवी विवेक, वैज्ञानिक दृष्टिकोन आणि नैतिक मूल्यांचे पालन करणे आवश्यक आहे.प्रस्तुत संशोधन…
-
-### Challenges, Opportunities, and Future Trends in AI-Driven Research in Commerce and Management: A Global-to-Indian Perspective
-
-Pradnya Bharat Vhankate · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301910 | openalex | License cc-by
-
-https://zenodo.org/records/25301911/files/35.%20Challenges,%20Opportunities,%20and%20Future%20Trends%20in%20AI-Drive.pdf
-
-Artificial Intelligence is fundamentally changing the way businesses operate and managers make decisions. It enables organisations to collect and analyse large volumes of data, understand customer behaviour, improve operational efficiency, evaluate risks, and support strategic planning. This paper examines the opportunities, challenges, and emerging trends associated with AI-driven research in commerce and management, considering both global developments and the Indian context. The study adopts a descriptive and analytical approach based on secondary sources, including academic literature, government reports, industry publications, and corporate case studies. Globally, AI is widely used for personalised marketing, demand forecasting, supply-chain optimisation, financial-risk assessment, fraud detection, human-resource analytics, and customer relationship management. Recent evidence also indicates that generative AI is becoming an important productivity tool. In one widely cited study, AI assistance improved the productivity of customer-service workers by an average of 15%, while generative AI is estimated to support between 1% and 7% of total work hours. In India, AI adoption has…
-
-### Opportunities, Challenges, and Future Trends in AI-Driven Academic and Scientific Research
-
-Vasudha S. Nandanwar · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301902 | openalex | License cc-by
-
-https://zenodo.org/records/25301903/files/33.%20Opportunities,%20Challenges,%20and%20Future%20Trends%20in%20AI-Drive.pdf
-
-Artificial Intelligence (AI)—particularly machine learning, deep learning, and large language models (LLMs)—is fundamentally reshaping how academic and scientific research is conducted. From automated literature synthesis and hypothesis generation to protein structure prediction and autonomous experimentation, AI accelerates discovery across disciplines. However, rapid adoption has also exposed critical vulnerabilities, including fabricated citations (hallucinations), reproducibility barriers, algorithmic bias, intellectual property disputes, and an influx of AI-generated fraudulent manuscripts. This paper examines the primary opportunities enabled by AI across the research lifecycle, analyzes the technical, ethical, and methodological challenges threatening scientific rigor, and outlines emerging future trends such as autonomous AI scientists, self-driving laboratories, and verifiable domain-specific models. Finally, it proposes a governance and best-practice framework to ensure that AI augments human inquiry without compromising academic integrity.
-
-### A Study of Artificial Intelligence Tools Used in Research Design, Sampling, and Hypothesis Testing
-
-Ulhas Mohan Bansode, Manisha Changdeo Tryambake · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301898 | openalex | License cc-by
-
-https://zenodo.org/records/25301899/files/32.%20A%20Study%20of%20Artificial%20Intelligence%20Tools%20Used%20in%20Researc.pdf
-
-The rapid integration of Artificial Intelligence (AI) into academic workflows is fundamentally reshaping the methodological foundations of empirical research. Traditionally, phases such as research design formulation, sampling strategy execution, and statistical hypothesis testing have relied heavily on manual oversight, rigid software interfaces, and time-intensive human validation. This paper examines the emergence and application of modern AI-driven platforms across these three core methodological pillars. By analysing tools leveraging Large Language Models (LLMs), automated machine learning (Auto ML), and synthetic data generation, this study evaluates how AI enhances methodological rigor, mitigates selection bias, and accelerates statistical inference. Finally, the paper addresses critical challenges regarding algorithmic opacity, ethical governance, and reproducibility within the Indian and global academic ecosystems, proposing a balanced "human-in-the-loop" framework for contemporary researchers.
-
-### AI for Interdisciplinary Research and Innovation
-
-Shalini Parshuram Pawar, Pagare Prashant B · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301894 | openalex | License cc-by
-
-https://zenodo.org/records/25301895/files/30.%20AI%20for%20Interdisciplinary%20Research%20and%20Innovation.pdf
-
-Artificial intelligence (AI) offers researchers opportunities to investigate problems that extend beyond the boundaries of individual academic disciplines. Its ability to process diverse forms of information, identify patterns and support predictive modelling has potential applications in agriculture, healthcare, education, energy management and environmental protection. The present paper examines the relationship between AI, interdisciplinary research, innovation and sustainable development through a descriptive and analytical study of secondary sources published between 2014 and 2026. Published estimates concerning the Sustainable Development Goals and global data centre electricity consumption are used to illustrate both the opportunities and resource demands associated with AI. The analysis suggests that computational advances can support innovation when combined with disciplinary expertise, reliable data and institutional cooperation. However, technological performance alone is insufficient to establish sustainable outcomes. Concerns regarding unequal access, energy consumption, data privacy and the reliability of AI-generated information require attention. The paper…
-
-### Online Banking Sector Transactions Fraud Detection Using AI
-
-Dnyaneshwar Sadashiv Jambhulkar · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301888 | openalex | License cc-by
-
-https://zenodo.org/records/25301889/files/27.%20Online%20Banking%20Sector%20Transactions%20Fraud%20Detection%20Using.pdf
-
-As per current trends in Banking sector transaction is very risky. So AI is using for accuracy in transaction for detect frauds. Many types of fraud techniques, but prevent form fraud is very challenging task for manually. Many online transactions handle by third party. As online banking increases, old rule-based fraud systems struggle with evolving fraud tactics and high false-positive rates. Artificial intelligence (AI) and machine learning (ML) models—such as Random Forest, Support Vector Machines, and Long Short-Term Memory (LSTM) networks—analyse high-volume transactional data, device signals, and behavioural patterns in real time to spot non-linear anomalies and block unauthorized activity. Research indicates that hybrid and sequential models achieve strong detection accuracy while cutting unnecessary alerts, though challenges around class imbalance, model explainability, computational cost, and regulatory compliance remain key areas of focus. You can read the for a full empirical breakdown of LSTM and Random Forest performance
-
-### भारतीय राजकारणातील कृत्रिम बुद्धिमत्तेची (AI) भूमिका : संधी, आव्हाने आणि लोकशाहीवरील परिणाम
-
-डॉ. दिपक बाबुराव उजागरे · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301876 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25301876
-
-भारतातील राजकारणाचा विचार करता कृत्रिम बुद्धिमत्ता (Artificial Intelligence - AI) हि केवळ तांत्रिक प्रयोजन न राहता ती एक निवडनुकीतील प्रचार, मतदारांशी संपर्क व संवाद , धोरण निर्मिती तसेच प्रशासनाचा अविभाज्य भाग बनली आहेखऱ्या अर्थाने २०२४ च्या लोकसभा निवडणुकीपासून ते २०२५ च्या बिहार विधानसभा आणि २०२६ च्या राज्य निवडणुकांपर्यंत AI चा वापर पमोठ्या प्रमाणात वाढला आहेप्रस्तुत लेखात AI च्या सकारात्मक वापरासोबतच डीपफेक, व्हॉइस क्लोनिंग, चुकीची माहिती प्रसारित करणे यांसारख्या संभाव्य धोक्यांचा अभ्यास करण्यात आलेला आहेयाशिवाय निवडणूक आयोग, माहिती तंत्रज्ञान मंत्रालय आणि न्यायालय यांनी घातलेल्या नियमांचा आढावाथोडक्यात घेण्यात आला आहेमुख्य शब्द (Keywords): कृत्रिम बुद्धिमत्ता, भारतीय राजकारण,निवडणूक आयोग, लोकशाही,डीपफेक,भाषिनी, मतदार१. प्रस्तावनाभारत देश हा जगातील सर्वात मोठा लोकशाही असलेला देश आहे. जवळपास ९७ कोटी मतदार, २२ अधिकृत भाषा आणि ७८० हून अधिक बोलीभाषा असलेल्या देशात प्रत्येक मतदारापर्यंत पोहोचणे हे कोणत्याही राजकीय पक्षासाठी मोठे आव्हान असते. निवडणुकीत हे काम सभा, प्रचार ,पोस्टर, टेलिव्हिजन ,जाहिराती तसेच कार्यकर्त्यां मार्फत होत असे. परंतु अलीकडच्या डिजिटल युगात आता AI मुळे एकाच नेत्याचा आवाज, चेहरा आणि संदेश लाखो मतदारराजा पर्यंत त्यांच्या स्वतःच्या सोप्या भाषेत भाषेत, व्यक्तिगत…
-
-### AI Tools for Research Design, Sampling and Hypothesis Testing: A Human-in-the-Loop Framework for Responsible and Methodologically Sound Research
-
-Shailesh Waghu Suroshe · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301842 | openalex | License cc-by
-
-https://zenodo.org/records/25301843/files/13.%20AI%20Tools%20for%20Research%20Design,%20Sampling%20and%20Hypothesis%20Te.pdf
-
-Artificial Intelligence (AI), especially generative AI and machine learning tools, is becoming more common in helping with the early and analytical parts of research. This paper looks at how AI can help researchers in creating research plans, deciding on the population and sampling methods, calculating sample size, forming statistical hypotheses, and choosing the right tests to check those hypotheses. The paper uses a conceptual and methodological approach, based on a detailed review of recent discussions and established research design and statistical methods. It introduces a Human-in-the-Loop AI Research Framework that includes six stages: clarifying the research problem, planning the design, assessing sampling, making hypotheses measurable, choosing the right statistical tests, and validating and reporting the findings. Examples of prompts and a guide for making decisions are included to show how this can be used in practice. The paper argues that AI can make research more efficient, accessible, and thoughtful, but it can't replace expert knowledge, ethical checks, proper sampling, checking assumptions, or interpreting results. It also talks about risks like fake references,…
-
-### AI Applications in Commerce, Management, Humanities, Social Sciences and Natural Sciences: Transforming Research, Decision-Making and Knowledge Creation
-
-Pradnya V. Dhamankar · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301836 | openalex | License cc-by
-
-https://zenodo.org/records/25301837/files/11.%20AI%20Applications%20in%20Commerce,%20Management,%20Humanities,%20Soc.pdf
-
-Artificial Intelligence (AI) is reshaping knowledge production and professional practice through pattern recognition, prediction, language processing, automation and the generation of content. Its applications now extend across commerce, management, humanities, social sciences and natural sciences. This paper examines these applications through a multidisciplinary review of selected scholarly and policy literature. It considers AI-supported financial services, marketing and supply chains; organisational planning; textual and cultural research; social data analysis; and scientific discovery, environmental monitoring and precision agriculture. The analysis indicates that AI can improve research efficiency, analytical capability and access to information, but its benefits depend on data quality, domain expertise, transparency and human oversight. Risks include algorithmic bias, privacy violations, fabricated outputs, unequal access, intellectual-property concerns and overdependence on automated systems. The paper argues for responsible, context-sensitive adoption supported by AI literacy, validation, disclosure and institutional safeguards. AI should augment rather than replace…
-
-### Artificial Intelligence in Research Methodology and Innovation
-
-Rohit Popat Patole, Bharat Laxman Rathod · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301828 | openalex | License cc-by
-
-https://zenodo.org/records/25301829/files/9.%20Artificial%20Intelligence%20in%20Research%20Methodology%20and%20Innov.pdf
-
-Artificial intelligence (AI) has introduced new possibilities in academic research by changing the manner in which researchers collect information, review literature, analyse data, interpret findings and communicate research outcomes. Conventional research methods often involve considerable time and effort, particularly when dealing with large volumes of information and complex statistical procedures. AI-based applications help researchers perform several of these activities more efficiently while providing opportunities for interdisciplinary studies and methodological innovation. The present paper examines the application of artificial intelligence in research methodology, its contribution to research efficiency and its role in promoting innovation. It also discusses challenges including data privacy, algorithmic bias, academic integrity, reliability and excessive dependence on technology. The paper adopts a descriptive and analytical research design supported by published literature and an illustrative dataset of 100 researchers and academicians. Percentage analysis and statistical hypothesis testing demonstrate how the relationship between AI adoption, research efficiency and…
-
-### Artificial Intelligence for Sustainable and Inclusive Growth in India: Transforming Commerce, Management and Society
-
-Sushil Madanrao Gangane · 2026-12-18 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25301812 | openalex | License cc-by
-
-https://zenodo.org/records/25301813/files/2.%20Artificial%20Intelligence%20for%20Sustainable%20and%20Inclusive%20Gro.pdf
-
-Artificial Intelligence (AI) is shaping businesses, organisations and governments in India AI has great potential in India, but benefits are likely to vary based on disparities in terms of infrastructure, skills, income, institutional capacity and digital access. This paper presents how AI can be deployed to support inclusive and sustainable growth with regards to businesses, management and society. It takes an exploratory, qualitative approach based on secondary data from academic literature, reports and policy papers, compiled by national and international organisations. It focuses on examples of applications in business and management, as well as in areas such as health, education, agriculture, finance and public services. The examples illustrate how AI can increase productivity, foster innovation, enhance service delivery and lead to better resource management. Yet, achieving such benefits require not only advances in technology, but also inclusion in terms of access, the availability of skills, as well as mitigation of potential risks associated with privacy and security, bias and discrimination, job disruption, environmental costs, and a lack of institutional preparedness.…
+Cross-domain recommendation (CDR) leverages source domain knowledge to alleviate data sparsity in target domains. While existing methods have achieved significant success by utilizing overlapping users as bridges for knowledge transfer, they inadvertently introduce a critical fairness issue we term CDR Overlapping Bias: recommendation quality significantly improves for overlapping users but often stagnates or degrades for non-overlapping users. Furthermore, we observe that this disparity exacerbates as the ratio of overlapping users decreases, a common scenario in real-world applications. To address this inequity, we propose a novel model-agnostic framework named S parsity- C alibrated V irtual U ser G eneration (SC-VUG). SC-VUG synthesizes virtual source profiles for non-overlapping target users, effectively transforming them into virtual overlapping users to enable equitable knowledge transfer. Specifically, we design a Sparsity-Calibrated Generator that employs a dual-view attention mechanism to model virtual users as probabilistic distributions, where the variance explicitly captures generation uncertainty related to the overlapping ratio. To ensure the reliability of these…
 
 ### Beyond GDPR: The Architectural Challenge of Data Sovereignty and Confidential Computing in the Post-2024 Era
 
@@ -850,103 +800,143 @@ https://submission.erudexapublishing.com/index.php/ictsj/article/download/7/6
 
 As organizations migrate legacy datasets to cloud-native architectures, the tension between Big Data analytics and data privacy regulations has reached a critical inflection point. With the full operationalization of India’s Digital Personal Data Protection (DPDP) Act in 2025 and the tightening of GDPR enforcement, the concept of "Data Sovereignty" has evolved from a legal footnote to a primary architectural constraint. This paper reviews the limitations of traditional "encryption-at-rest" standards in the face of these new laws. We analyze emerging solutions, specifically Confidential Computing (using hardware-based Trusted Execution Environments) and Federated Learning, which promise to decouple data processing from data visibility. Market analysis suggests the Confidential Computing sector alone will expand to over USD 14 billion by late 2025. We argue that the future of software engineering lies not in centralized data lakes, but in decentralized, privacy-preserving compute fabrics.
 
-### KOMPARASI TABNET DAN DEEP NEURAL NETWORK BERBASIS SMOTE UNTUK DETEKSI DINI RISIKO PUTUS SEKOLAH
+### Entropy-Guided Boundary Supervision for Breast Ultrasound Segmentation: A Five-Seed Evaluation of Specificity and Calibration
 
-L. Bayu Alamsyah Pratama · 2026-12-18 · ACADEMIA: Jurnal Inovasi Riset Akademik
+Manar Alsaid, Mandip Shrestha, Mohammad Abbas · 2026-12-18 · Sensors
 
-DOI 10.51878/academia.v7i1.13434 | openalex | License cc-by-nc-sa
+DOI 10.3390/s26248031 | openalex | License cc-by
 
-https://doi.org/10.51878/academia.v7i1.13434
+https://doi.org/10.3390/s26248031
+
+Breast ultrasound segmentation must find lesions without flagging normal tissue. We weight contour supervision by per-pixel predictive entropy and compare this loss on BUSI with the same ResNet-34 U-Net trained without a boundary loss or with uniform boundary weighting, first in one training run and then in a five-seed replication. In the single run, the proposed loss left lesion Dice unchanged (0.7624 versus 0.7616; benign-lesion Dice 0.786 versus 0.796, not significant after Holm correction) and produced false positives on 5 of 20 normal images, against 14 and 19 for the baselines (McNemar p = 0.012 and 0.0005), and spatial temperature scaling lowered its expected calibration error (ECE) from 0.0201 to 0.0095. In the replication, with checkpoints selected by validation loss as in the single run, the proposed model had false positives on 11.0 of 20 normal images per seed, against 7.6 without a boundary loss and 12.6 with uniform weighting, and spatial scaling lowered its mean ECE by only 12% (0.0129 to 0.0113); with validation-Dice selection, all three models had 1.6 to 2.6 false positives. Lesion Dice and boundary distances were similar across models. Entropy weighting is…
+
+### RGB-D Visual SLAM for Indoor Scenarios with Weak Texture and Large Scale
+
+Dewei Liu, Wenbin Wang, Zhelun Ma, Jianyu Yang, Lina Hao, Tianbiao Yu · 2026-12-18 · Sensors
+
+DOI 10.3390/s26248014 | openalex | License cc-by
+
+https://doi.org/10.3390/s26248014
+
+Visual Simultaneous Localization and Mapping (SLAM) is a foundational technology for robotics, autonomous navigation, and augmented reality. However, indoor environments with weak texture or long viewing distances that exceed the depth-sensing range of consumer RGB-D cameras frequently cause pose drift and tracking failure. In this paper, we propose a CPU-only direct sparse RGB-D SLAM system to address these challenges. Building upon sliding-window photometric optimization and hybrid 2D–3D Sim(3) loop closure, we introduce adaptive weak-texture gradient point selection, scale-invariant bilateral relative depth consistency filtering, parameter-free proportional-variance multi-frame Gaussian depth fusion, and bidirectional mature/immature map-point transformation. Depth filtering rejects occluded and noisy measurements, multi-frame fusion refines reliable RGB-D depths, and bidirectional transformation preserves tracking continuity when distant depth readings are missing. Across 10 public noisy ICL-NUIM and low-texture TUM RGB-D benchmark sequences, our method achieves an average translational absolute trajectory error (ATE) RMSE of 0.0303 m—outperforming six baseline systems,…
+
+### Virtual Reality Versus Face-to-Face Initial Counseling: Multimethod Comparison of Acceptability and Engagement Using Subjective and Physiological Measures in Nonclinical Adults
+
+Shiva Pedram, Judy A. Pickard · 2026-12-18 · JMIR Human Factors
+
+DOI 10.2196/93212 | openalex | License cc-by
+
+https://doi.org/10.2196/93212
+
+Background The COVID-19 pandemic accelerated the adoption of technology-mediated mental health services. Virtual reality (VR) offers unique affordances beyond conventional telehealth by providing embodied presence and shared virtual spaces, potentially addressing limitations of video-based teletherapy. However, empirical evidence directly comparing VR-mediated therapy with in-person sessions using both subjective and objective measures remains scarce. Objective This study aimed to compare the acceptability, engagement, self-disclosure, and physiological arousal associated with VR-mediated and face-to-face initial counseling sessions in a nonclinical adult sample, using a multimethod approach combining self-report measures, qualitative participant feedback, and continuous physiological monitoring. Methods We conducted a within-participants experimental study with 30 adult participants (19 male, 11 female; mean age 32.5, SD 12.1 years) who each completed 1 VR-based and 1 face-to-face counseling session with licensed clinical psychologists. In the VR condition, the therapist was represented by a human-controlled avatar; no AI components were used at any point in the therapeutic…
+
+### Dynamic RAG: a framework for synergistic collaboration between large and small models in cloud-edge intelligence
+
+Xinlu Zhang, Jiayun Fang, Zhengchao Ding, Liqiang Tang, JianJun Jiang, Jun Yin, LiEn Qian · 2026-12-18 · Journal of Cloud Computing Advances Systems and Applications
+
+DOI 10.1186/s13677-026-01031-z | openalex | License cc-by-nc-nd
+
+https://doi.org/10.1186/s13677-026-01031-z
 
 Abstract unavailable.
 
-### Optimalisasi Layanan Cloud Computing Dalam Manajemen Data Penelitian Di Lingkungan Perguruan Tinggi
+### Event-specific generalisation of gait-event detectors: a sixteen-dataset benchmark with markerless-video validation across two pose-estimation algorithms
 
-Nafar Ja’far Ashidiqi, Noor Latifah · 2026-12-18 · Jurnal Rekayasa Infrastruktur Informatika dan Komputasi
+Frédéric Fer, Thomas Marques, Jean‐Yves Hogrel, Maxime Jacoupy, Romain Feigean · 2026-12-18 · Journal of NeuroEngineering and Rehabilitation
 
-DOI 10.36914/jriik.v1.i2.32 | openalex | License cc-by
+DOI 10.1186/s12984-026-02259-1 | openalex | License cc-by
 
-https://doi.org/10.36914/jriik.v1.i2.32
+https://doi.org/10.1186/s12984-026-02259-1
 
-Pengelolaan data penelitian pada Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM) di perguruan tinggi masih sering terkendala oleh fragmentasi sistem penyimpanan konvensional yang rentan terhadap kerusakan fisik, duplikasi berkas, dan lambatnya kolaborasi tim periset. Penelitian ini bertujuan untuk merumuskan strategi optimalisasi layanan komputasi awan dalam manajemen data penelitian di lingkungan perguruan tinggi guna meningkatkan efisiensi operasional dan keamanan aset intelektual. Metode penelitian menggabungkan studi literatur sistematis, perancangan arsitektur konseptual berbasis kerangka kerja Roadmap for Cloud Computing Adoption (ROCCA) dan Cloud Adoption Framework (CAF), serta simulasi komparatif efisiensi dan audit keamanan berbasis standar Cloud Security Alliance (CSA). Hasil penelitian menghasilkan rancangan arsitektur Hybrid Cloud yang memadukan Private Cloud berbasis Infrastructure as a Service (IaaS) serta OwnCloud/Nextcloud untuk pengamanan data sensitif paten dan laporan anggaran, dengan Public Cloud berbasis Platform as a Service (PaaS) serta Software as a Service (SaaS) untuk kolaborasi naskah waktu nyata dan komputasi model kecerdasan buatan.…
+Background Automated detection of heel strike (HS) and toe-off (TO) underpins clinical gait analysis, yet most detectors are validated on one dataset and rarely tested across unseen populations or markerless chains. It is unclear whether performance is set by algorithmic sophistication or by the transportability of the underlying kinematic features. Methods We assembled sixteen marker-based motion-capture datasets spanning healthy adults and seven clinical populations (724 unique individuals), split a priori into ten development and six held-out datasets, five of which are independent (the sixth shares its recordings with a development dataset and is reported separately). BIKE (Bayesian Inference for Kinematic Events) is an interpretable two-stage detector combining limb-crossing segmentation with composite-likelihood classification over biomechanics-informed kinematic features. BIKE and nine published comparators were evaluated at 50-ms tolerance, with macro-averaged F1 as the primary metric. Transfer to video was tested against marker-based reference through two monocular markerless human pose-estimation algorithms: MediaPipe (fourteen healthy participants, seven simulated…
 
-### Intelligent Learning in XR: Adaptive AI Tutoring and Neurofeedback to Enhance Cognitive Engagement
+### Playlist Generation from Titles: Transformers vs. Large Language Models
 
-Peter Varga · 2026-12-18 · New Vistas
+Enzo Charolois-Pasqua, Eléa Vellard, Youssra Rebboud, Pasquale Lisena, Raphaël Troncy · 2026-12-18 · ACM Transactions on Recommender Systems
 
-DOI 10.36828/newvistas.520 | openalex | License cc-by
+DOI 10.1145/3859880 | openalex | License cc-by
 
-https://doi.org/10.36828/newvistas.520
+https://dl.acm.org/doi/pdf/10.1145/3859880?download=true
 
-This is an accepted article with a DOI pre-assigned that is not yet published. This research aims to design, implement, and evaluate an adaptive extended reality (XR) learning environment that integrates conversational AI and real-time cognitive recognition to enhance student engagement and learning outcomes in higher education. The study is guided by three research questions: (RQ1) how immersive systems can deliver adaptive, personalised instruction using real-time cognitive data; (RQ2) how neurofeedback can dynamically inform AI tutor responses in XR environments; and (RQ3) how cognitive load in AI-driven XR environments compares to traditional XR settings.
+The title of a playlist often reflects an intended mood or theme, allowing creators to easily locate their content and enabling other users to discover music that matches specific situations and needs. This work presents a novel approach to playlist generation using language models to leverage the thematic coherence between a playlist title and its tracks. Our method consists of creating semantic clusters from text embeddings, followed by fine-tuning a transformer model on these thematic clusters. Playlists are then generated considering the cosine similarity scores between known and unknown titles and applying a ranking mechanism, for which we compare a voting system and an LLM-based ranker. Performance evaluation, combining quantitative and qualitative metrics, demonstrates that using the playlist title as a seed provides useful recommendations, even in a zero-shot scenario.
 
-### When Experts Disagree: Using Clinical Uncertainty to Build More Reliable AI for Heart Health
+### Reading Emotional Preferences in Adolescents: Emotion-Aware and Scalable Personalization for Book Recommendation
 
-Isreal Ufumaka · 2026-12-18 · New Vistas
+Claire Cate, Ella Griffioen, Anna Felix, Kendra Schoonmaker, Yiu‐Kai Ng · 2026-12-18 · ACM Transactions on Recommender Systems
 
-DOI 10.36828/newvistas.519 | openalex | License cc-by
+DOI 10.1145/3858623 | openalex | License cc-by
 
-https://doi.org/10.36828/newvistas.519
+https://dl.acm.org/doi/pdf/10.1145/3858623?download=true
 
-This is an accepted article with a DOI pre-assigned that is not yet published. Automated segmentation of the left ventricle (LV) is a cornerstone of echocardiography, used to calculate the ejection fraction and assess overall heart health. However, the accuracy of these AI models is often hindered by poor “acoustic windows,” which are ultrasound images with blurry or unclear boundaries. In these cases, even experienced clinicians often disagree on where the heart wall begins and ends. Most current AI models provide a single performance score that ignores variations in image quality, leading to overconfidence in unreliable results. This research proposes a new, label-free method for measuring image quality, called qdice. Instead of relying on subjective quality scores, qdice calculates the level of disagreement between 11 independent clinical experts.
+Reading engagement during adolescence is strongly associated with long-term academic and emotional outcomes, yet recent large-scale evidence shows a persistent decline in teenagers’ reading motivation and proficiency. Although personalized recommender systems offer a promising educational technology, most existing book recommenders rely on behavioral logs or demographic assumptions, which are often sparse, biased, and difficult to deploy in privacy-sensitive environments such as schools and libraries. We propose a personalized, emotion-aware book recommendation framework that models adolescents’ individualized preferences using lightweight and interpretable emotional representations derived from publicly available book descriptions. Leveraging the NRC Emotion Intensity Lexicon (NRC-EIL), we embed users and books in a shared affective space and construct personalized target emotion vectors from previously preferred books. We evaluate three ranking strategies: (i) similarity-based retrieval in the emotion space, (ii) a hybrid method that conditions large language model (LLM) ranking on structured emotion vectors, and (iii) an LLM-only baseline without explicit affective modeling.…
 
-### How Can Deep Learning Techniques Be Leveraged to Enhance ASR Systems for Dysarthric Speech Recognition?
+### From Auditing to (Re)designing: Recommender Systems for User Empowerment in Very Large Online Platforms Under the Digital Services Act
 
-Leon Starr · 2026-12-18 · New Vistas
+Matteo Fabbri, Ludovico Boratto · 2026-12-18 · ACM Transactions on Recommender Systems
 
-DOI 10.36828/newvistas.512 | openalex | License cc-by
+DOI 10.1145/3857280 | openalex | License cc-by
 
-https://doi.org/10.36828/newvistas.512
+https://dl.acm.org/doi/pdf/10.1145/3857280
 
-This is an accepted article with a DOI pre-assigned that is not yet published. Dysarthria is a neurological motor speech disorder that impacts an individual’s ability to control speech production muscles, leading to reduced speech intelligibility. Therefore, individuals with dysarthria often struggle with interacting and communicating with daily life communication. The current state of Automatic Speech Recognition (ASR) for dysarthric speech is limited, especially for severe cases of dysarthria. This research aims to expand the available data and explore novel approaches in developing robust ASR systems tailored for dysarthric speech.
+The governance of recommender systems (RSs) in very large online platforms (VLOPs) is expected to change significantly under the Digital Services Act (DSA), which imposes specific obligations on algorithmic transparency and user control. However, beyond legal compliance, a critical question remains: How can recommender systems be redesigned to genuinely empower users and foster meaningful personalization? This article addresses this question by analyzing how three major short-video platforms — Instagram, TikTok, and YouTube — have implemented the DSA requirements for RSs. By reviewing their audit reports, systemic risk assessments, and compliance strategies, we evaluate the extent to which current approaches enhance user autonomy and control over content exposure. Building on this analysis, we outline a perspective for the future of VLOPs’ RSs grounded in speculative design. We argue that meaningful personalization should integrate algorithmic choice, balancing proportionality and granularity in RS customization, and content curation, ensuring diversity and authoritativeness to mitigate systemic risks. Subsequently, we test this approach through a small-scale user study run on a…
 
-### Developing a Framework to Enhance Data Privacy and Sharing in Healthcare with Named Entity Recognition (NER), Generative Artificial Intelligence (GAI), Direct Preference Optimisation (DPO), and Federated Learning (FL)
+### Modality Fusion with Triplet Contrastive Learning and Cross-Attention for Multimodal Recommendation
 
-Dalya Radwan · 2026-12-18 · New Vistas
+Aaron Felix Opoku Boateng, Kaizhong Deng, Wei Zeng, Wisdom Xornam Ativi, Godfred Kumi Kwakye · 2026-12-18 · ACM Transactions on Recommender Systems
 
-DOI 10.36828/newvistas.504 | openalex | License cc-by
+DOI 10.1145/3856983 | openalex | License cc-by
 
-https://doi.org/10.36828/newvistas.504
+https://dl.acm.org/doi/pdf/10.1145/3856983
 
-This is an accepted article with a DOI pre-assigned that is not yet published. Healthcare data sharing is essential for advancing AI-driven decision-making and improving patient outcomes across interconnected health systems. However, sharing personal data across healthcare partners, AI agents, and institutions presents significant privacy challenges, particularly in unstructured patient narratives where personal identifiers are embedded within contextual text and are resistant to standard de-identification approaches. Existing techniques address these challenges in isolation: NER detects identifiers but leaves fragmented text and cannot prevent inferential re-identification; Federated Learning decentralises model training but does not govern model outputs; and no existing approach combines data-level and model-level privacy protection in a unified framework for unstructured healthcare text. This research addresses these gaps by developing an integrated, iterative privacy-preserving pipeline combining Named Entity Recognition (NER), Large Language Model (LLM), Direct Preference Optimisation (DPO), and Federated Learning (FL).
+Given the challenge of sparse user-item interactions, modern recommendation systems increasingly utilize the multimodal data (e.g., text and image) of items to enhance their performance. Features for modalities are first extracted independently using pre-trained models and subsequently integrated into graph-based models to learn node-level embeddings. The potential limitations of this method primarily manifest in its possible disruption of the semantic consistency of textual features and the integrity of visual features. Consequently, this may hinder recommendation systems from accurately retrieving items that match requirements for multimodal features based on node-level embeddings. To this end, this study proposes TriCAM, Triplet-based Cross-Attention Model with Multilayer Perceptron (MLP), consisting of a multimodal fusion module, an interest learning module and an interest matching module. The multimodal fusion module leverages an attention-based mechanism to align and integrate textual and visual modalities. The user interest learning module applies the triplet contrastive learning to make user representations closer to multimodal features of their preferred items. An…
 
-### Cyber Supply Chain Security and Threat Predictive Analytics Framework on IoT Medical Device Sensors and Actuators
+### Consistent Explainers or Unreliable Narrators: Systematic Differences in Consistency and Sensitivity Across Large Language Models for Group Recommendations
 
-Oyelakin Oyetunji · 2026-12-18 · New Vistas
+Cedric Waterschoot, Nava Tintarev, Francesco Barile · 2026-12-18 · ACM Transactions on Recommender Systems
 
-DOI 10.36828/newvistas.498 | openalex | License cc-by
+DOI 10.1145/3848640 | openalex | License cc-by
 
-https://doi.org/10.36828/newvistas.498
+https://dl.acm.org/doi/pdf/10.1145/3848640
 
-This is an accepted article with a DOI pre-assigned that is not yet published. Internet of Medical Things (IoMT) technologies such as ECG sensors, smart infusion pumps, and network-connected monitoring systems have enhanced clinical efficiency, patient monitoring, and real-time decision support as healthcare continues to digitise. This transition has also increased the healthcare infrastructure’s cyberattack surface, notably through interconnected vulnerabilities in the cyber supply chain. Limited device resources, weak native security, and dependencies on third-party vendors, firmware providers, cloud services, and shared communication infrastructures make healthcare IoMT ecosystems vulnerable to cascading cyber risks that could compromise service continuity, data confidentiality, and patient safety.
+Group Recommender Systems (GRS) face the challenge of combining conflicting individual preferences. While Large Language Models (LLMs) are increasingly integrated into GRS, they may introduce risks regarding output inconsistency or sensitivity to group characteristics. In this article, we analyze LLMs acting as both decision-makers and explanation generators for group recommendations. We contribute a novel dataset featuring fictitious group preferences, top-10 recommendations, and natural language explanations. Explanations are generated across multiple LLMs, testing differences between model families (GPT-OSS vs. Mistral) and model sizes. Our methodology evaluates recommendations and explanations against traditional social choice-based aggregation strategies across domains (abstract, low-stakes, and high-stakes) and group configurations (uniform, divergent, coalitional, or minority). Findings reveal that the choice of LLM backbone is the primary driver of variance in recommendation quality and recommendation procedures detailed in the explanations. We found a clear divergence across model families. GPT-OSS provided consistent rankings, while Mistral exhibited more sensitivity to…
 
-### Poster: Using Immersive Technology for the Visualisation and Communication of Data From Remote Sensing Monitoring of Civil Infrastructure and Environmental Assets
+### Algorithm 1063: ParU: A Parallel Task-Based Sparse Multifrontal Unsymmetric LU Factorization
 
-Delphina Naa darkoa Darko · 2026-12-18 · New Vistas
+Mohsen Mahmoudi Aznaveh, Timothy A. Davis, Wissam M. Sid-Lakhdar · 2026-12-18 · ACM Transactions on Mathematical Software
 
-DOI 10.36828/newvistas.456 | openalex | License cc-by
+DOI 10.1145/3848020 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.36828/newvistas.456
+https://dl.acm.org/doi/pdf/10.1145/3848020?download=true
 
-This is an accepted article with a DOI pre-assigned that is not yet published. Remote sensing technologies generate spectral, spatial and temporal data critical for monitoring civil infrastructure and environmental assets. Traditional visualisation methods include twodimensional maps, time series plots, and digital elevation models. Technical experts primarily understand these methods, while non-technical experts struggle.
+Abstract unavailable.
 
-### Algorithmic Bias in Artificial Intelligence Systems Applied to Criminal Justice: A Systematic Review with Cross-Domain Comparison and XAI Analysis
+### Measuring What Matters: Consistency and Compactness in Evaluation of Counterfactual Explanations
 
-Sabiqa Ashraf · 2026-12-18 · New Vistas
+Amir Reza Mohammadi, Andreas Peintner, Michael M. Müller, Eva Zangerle · 2026-12-18 · ACM Transactions on Recommender Systems
 
-DOI 10.36828/newvistas.443 | openalex | License cc-by
+DOI 10.1145/3839564 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.36828/newvistas.443
+https://dl.acm.org/doi/pdf/10.1145/3839564
 
-This is an accepted article with a DOI pre-assigned that is not yet published. Algorithmic bias has emerged as a critical challenge across high-stakes decision-making domains. It includes criminal justice, healthcare, hiring, credit, and education, where automated systems have been shown to produce systematically unfair outcomes for marginalised groups.
+Abstract unavailable.
 
-### Artificial intelligence for autoimmune gastritis: Endoscopic recognition, histologic differentiation, and neoplasia risk stratification
+### Data Citation for Large Language Models: A Challenge
 
-Ahmed Salman · 2026-12-18 · Artificial Intelligence in Gastroenterology
+Gianmaria Silvello · 2026-12-18 · Journal of Data and Information Quality
 
-DOI 10.35712/aig.127959 | openalex | License cc-by-nc
+DOI 10.1145/3838808 | openalex | License cc-by
 
-https://doi.org/10.35712/aig.127959
+https://dl.acm.org/doi/pdf/10.1145/3838808?download=true
+
+Motivation Large Language Models (LLMs) are rapidly becoming primary interfaces for information access, synthesis, and decision support. An LLM draws on many sources: the training corpora absorbed into its parameters and, at inference time, retrieved documents (as in Retrieval-Augmented Generation (RAG)), Knowledge Graphs (KGs) used for grounding, and tool-augmented or agentic worklows (database queries, search and KG-traversal APIs, code execution). The origin of an answer is therefore often a dynamic process spanning several sources rather than a single retrieved chunk. A growing body of work asks whether LLMs reliably cite the sources behind their outputs [7,12,30]; this line of research treats citation as a veriiability mechanism: Does the model point to a source that supports its claim? This framing relects only one aspect of a deeper issue. In scholarly work, citation has at least three functions: veriication (allowing readers to check claims), credit (acknowledging intellectual contributions), and provenance (tracing the origin of information) [2,24]. Current LLM citation eforts focus almost entirely on veriication for textual documents, largely neglecting data: training…
+
+### Integrated quantum-secured cryptographic memory in customizable single nanodiamonds
+
+Tongtong Zhang, Jiaqi Li, Zhiqin Chu · 2026-12-18 · Science Advances
+
+DOI 10.1126/sciadv.aeh7164 | openalex | License cc-by-nc
+
+https://doi.org/10.1126/sciadv.aeh7164
 
 Abstract unavailable.
 
@@ -960,6 +950,46 @@ https://doi.org/10.2139/ssrn.5195678
 
 Abstract unavailable.
 
+### Sparse Hierarchy Integration-Inspired Protocol (SHIP): Hierarchical Exploration of Sparse-Reward Spaces with GFlowNets
+
+Jeremy Lackman-Mincoff, Lena Simine · 2026-12-18 · Machine Learning: Science and Technology
+
+DOI 10.1088/2632-2153/aed107 | openalex | License cc-by
+
+https://doi.org/10.1088/2632-2153/aed107
+
+Generative modeling is a useful methodology for large-scale combinatorial problems involving many possible candidates. Such problems typically suffer from exponential scaling in complexity as the size of the system being studied is increased, and this impedes search space exploration and discovery. This work explores the parallel between the problem of generating high-value samples from a high-dimensional distribution and choosing a sparse set of grid points for high-dimensional integration. The proposed method, called Sparse Hierarchy Integration-Inspired Protocol(SHIP), is a Generative Flow Network (GFlowNet) based framework in which high value higher-dimensional samples are generated by extending up from high-value lower-dimensional samples sequentially and iteratively. This protocol is tested on a model problem of approximating path-integral solutions to open quantum dynamics using Small Matrix Path Integral for reward evaluation. We show that the capacity of this approach to circumvent problems related to poor reward connectivity is drastically improved when action space representation is updated based on interpretable features identified in solutions at intermediate steps.…
+
+### Federated graph transformer and clinical language modeling for multimodal depression analysis
+
+BalaKrishan N, Mukesh Krishnan MB, D Ganesh · 2026-12-18 · Scientific Reports
+
+DOI 10.1038/s41598-026-82496-5 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.1038/s41598-026-82496-5
+
+Abstract unavailable.
+
+### Enhancing semantic segmentation accuracy for small tumors by integrating structural properties
+
+Md Rakibul Islam, Riad Hassan, Abdullah Nazib, Feroza Naznin, MD Zahidul Islam, Clinton Fookes · 2026-12-18 · Scientific Reports
+
+DOI 10.1038/s41598-026-69012-5 | openalex | License cc-by
+
+https://doi.org/10.1038/s41598-026-69012-5
+
+Deep learning has led to significantly advanced in medical image segmentation, especially for large anatomical structures with well-defined boundaries. However, its effectiveness can be challenged by factors such as irregular object shapes, complex or non-smooth boundaries, and small target regions. These challenges make it difficult for neural networks to accurately capture the heterogeneous geometric properties of anatomical regions and lesions. To address these limitations, we propose an Adaptive Focal Loss (A-FL) that incorporates boundary complexity and object size into the optimization process. Specifically, the proposed A-FL employs three adaptive parameters: a voxel-wise class-balancing parameter derived from the foreground-background proportions, a normalized tumor-volume ratio, and a mask-gradient-based boundary descriptor. These parameters dynamically adjust the loss according to the boundary irregularity and relative size of the targeted region in the ground-truth mask, thereby increasing the model’s attention to small target regions and geometrically complex boundaries. The proposed loss function was evaluated on the PICAI 2022 and BraTS 2018 datasets. On the PICAI…
+
+### Evidence aware multimodal auditing of museum image metadata consistency
+
+Peng Yue, Jia Hou, Xiao Zhang, Qingfeng Zhang · 2026-12-18 · npj Heritage Science
+
+DOI 10.1038/s40494-026-03297-7 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.1038/s40494-026-03297-7
+
+Abstract unavailable.
+
 ### A novel square-expansion labeling method for arctic sea fog detection from satellite imagery
 
 Ruyun Niu, Jörg Bendix, Yuqin Fu, Xiaoyu Wang, Ge Liu, Yi Li · 2026-12-18 · International Journal of Applied Earth Observation and Geoinformation
@@ -968,34 +998,4 @@ DOI 10.1016/j.jag.2026.105738 | openalex | License cc-by
 
 https://doi.org/10.1016/j.jag.2026.105738
 
-Sea fog significantly reduces visibility and poses serious risks to maritime activities in the Arctic Ocean. Convolutional neural networks, such as fully convolutional networks (FCN), are widely used for sea fog detection due to their ability to capture textural features from satellite imagery. However, their practical performance remains constrained by the lack of objective and efficient labeling strategies capable of producing region-level labels that encode the spatial continuity of fog patches. We propose a square expansion labeling method designed for convolution-based architectures, which exploits the spatial homogeneity of sea fog to transform one-dimensional CALIPSO observations into two-dimensional labels. Using this method, we develop a comprehensive dataset (2010–2018), where labels are derived from Cloud–Aerosol Lidar and Infrared Pathfinder Satellite Observations (CALIPSO) classification data, and corresponding multispectral inputs are obtained from Moderate Resolution Imaging Spectroradiometer (MODIS) imagery. Based on these objectively generated labels, the FCN-based model achieves a Probability of Detection (POD) of 0.935 and an overall Critical Success Index…
-
-### Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation
-
-Arnav Mantro, Leslie Barrett · 2026-12-17 · arXiv
-
-DOI 10.18653/2026.aacl-long.24 | arxiv | License unknown
-
-https://arxiv.org/abs/2612.29410v1
-
-Abstract unavailable.
-
-### Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
-
-Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan, Fahad Khan · 2026-12-17 · arXiv
-
-DOI unavailable | arxiv | License unknown
-
-https://arxiv.org/abs/2612.29447v1
-
-Abstract unavailable.
-
-### Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
-
-Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan, Fahad Shahbaz Khan · 2026-12-17 · arXiv
-
-DOI unavailable | arxiv | License unknown
-
-https://arxiv.org/abs/2612.29444v1
-
-Abstract unavailable.
+Sea fog significantly reduces visibility and poses serious risks to maritime activities in the Arctic Ocean. Convolutional neural networks, such as fully convolutional networks (FCN), are widely used for sea fog detection due to their ability to capture textural features from satellite imagery. However, their practical performance remains constrained by the lack of objective and efficient labeling strategies capable of producing region-level labels that encode the spatial continuity of fog patches. We propose a square expansion labeling method designed for convolution-based architectures, which exploits the spatial homogeneity of sea fog to transform one-dimensional CALIPSO observations into two-dimensional labels. Using this method, we develop a comprehensive dataset (2010–2018), where labels are derived from Cloud–Aerosol Lidar and Infrared Pathfinder Satellite Observations (CALIPSO) classification data, and corresponding multispectral inputs are obtained from Moderate Resolution Imaging Spectroradiometer (MODIS) imagery. Based on these objectively generated labels, the FCN-based model achieves a Probability of Detection (POD) of 0.935 and a Critical Success Index (CSI) of…
