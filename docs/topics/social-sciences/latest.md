@@ -1,12 +1,532 @@
 # Social Sciences
 
-### Uganda Christian University Chaplaincy &amp; Church Relations Department: Pastoral Collaboration of the Two to Steer Local Church Poverty Alleviation Initiatives
+### The Functional Denial of Education: Legal and Policy Implications of Rescinding the Sensitive Locations Policy and the Case For Congressional Codification
 
-Israel Samson Musana · 2026-12-20 · African Multidisciplinary Journal of Research
+Karlee Beneventano · 2026-12-21 · FIU Law Review
 
-DOI 10.71064/spu.amjr.11.2.2026.634 | openalex | License unknown
+DOI 10.25148/lawrev.21.2.14 | openalex | License unknown
 
-https://journals.spu.ac.ke/index.php/amjr/article/download/634/564
+https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1815&amp;context=lawreview
+
+Abstract unavailable.
+
+### "With Fear for Our Democracy, I Dissent": Gender, Emotion, and Authority in the Judicial Voice of Justice Sotomayor
+
+Ashley Miranda · 2026-12-21 · FIU Law Review
+
+DOI 10.25148/lawrev.21.2.13 | openalex | License unknown
+
+https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1814&amp;context=lawreview
+
+Abstract unavailable.
+
+### Justice Harry Blackmun and His Indelible Impact on Commercial Speech
+
+David L. Hudson Jr. · 2026-12-21 · FIU Law Review
+
+DOI 10.25148/lawrev.21.2.11 | openalex | License unknown
+
+https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1812&amp;context=lawreview
+
+Abstract unavailable.
+
+### First Amendment Protection of Unlicensed Wellness Coaches
+
+Barbara J. Zabawa · 2026-12-21 · FIU Law Review
+
+DOI 10.25148/lawrev.21.2.10 | openalex | License unknown
+
+https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1811&amp;context=lawreview
+
+Abstract unavailable.
+
+### Urban Sustainability through Smart Technologies: A Review of Global Practices and Research Progress
+
+A. Surendar · 2026-12-21 · Journal of Smart Infrastructure and Environmental Sustainability
+
+DOI 10.17051/jsies/03.01.05 | openalex | License unknown
+
+https://aasrresearch.com/index.php/JSIES/article/download/447/468
+
+Abstract unavailable.
+
+### Studying Martyr Morteza Motahari's view of Islamic philosophy in order to develop an educational model for educating moderation and educating adolescents
+
+Elham Asiyabi soeini, Saeed Beheshti, Alireza Assareh · 2026-12-21 · Biannual Journal Islamic Approach in Education رویکرد های اسلامی در تعلیم و تربیت
+
+DOI 10.82197/bjiae.2026.1225553 | openalex | License cc-by
+
+https://doi.org/10.82197/bjiae.2026.1225553
+
+The purpose of the present study is to examine Martyr Morteza Motahari's perception of Islamic philosophy in order to develop an educational model for educating moderation and educating adolescents. The method of the present study is qualitative content analysis of the deductive type. In the present study, after specifying and finalizing the research problem, as well as the main and secondary objectives and questions, and also expressing the conceptual limits and gaps of educating adolescents, then the variables or sub-conceptual formats included under the general concept of education, Martyr Motahari's textual works were studied, and then all the examples and evidence in these works were identified and collated and arranged in the aforementioned conceptual formats using the deductive method, and finally a prescriptive and practical model was designed and developed. The present study shows that Martyr Motahari introduces Islamic philosophy as the basis for a correct understanding of existence and man. He believed that Islamic philosophy can be a solid foundation for moral and spiritual education by providing deep insights into the nature of existence, God, and the relationship of…
+
+### Representation of Lifestyle in Video Games from the Perspective of Iranian Adolescents, with Emphasis on Cultural Resistance
+
+مجتبی رضایی راد, Hosein Rahimi Vaskasi Rahimi Vaskasi · 2026-12-21 · Biannual Journal Islamic Approach in Education رویکرد های اسلامی در تعلیم و تربیت
+
+DOI 10.82197/bjiae.2026.1224278 | openalex | License cc-by
+
+https://doi.org/10.82197/bjiae.2026.1224278
+
+The present study aimed to analyze the representation of lifestyles in video games from the perspective of Iranian adolescents. This qualitative research, using thematic analysis, explored young people’s cultural resistance to game content. The sample included 45 teenagers aged 13 to 18 from Mazandaran province, purposefully selected through snowball sampling. Data were collected via semi-structured interviews and analyzed step by step. Findings indicated that dominant lifestyle representations (individualism, consumerism, and violence) influenced adolescents, yet they responded through cultural resistance strategies (selective content adoption, role redefinition, and critical interpretation). Additionally, reflections of indigenous lifestyles (solidarity, family-centeredness, and religiosity) were observed among participants. The results suggest that Iranian adolescents adopt a resistant, creative, and active approach toward game content. These findings are valuable for cultural policymakers and designers of local media in producing content aligned with national culture.
+
+### From Individual Capacity to Organizational Effectiveness: A Fuzzy Analytical Model of Managerial Empowerment in Education
+
+Koroush Fatehnezhad · 2026-12-21 · Biannual Journal Islamic Approach in Education رویکرد های اسلامی در تعلیم و تربیت
+
+DOI 10.82197/bjiae.2026.1219796 | openalex | License cc-by
+
+https://doi.org/10.82197/bjiae.2026.1219796
+
+The empowerment of education managers is increasingly recognized as a critical factor in enhancing organizational performance, leadership effectiveness, and sustainable development in education systems. The present study aimed to identify and prioritize the key dimensions of managerial empowerment using a fuzzy multi-criteria decision-making framework. Methodologically, the research is applied–developmental in purpose, descriptive in data collection, and employs a mixed-methods design. The study was conducted in two sequential phases. First, empowerment dimensions were extracted through a comprehensive literature review and thematic analysis. In the second phase, a fuzzy DEMATEL questionnaire was administered to 22 education experts, and the collected data were analyzed to determine the interrelationships and prioritization of dimensions. The results revealed five primary empowerment dimensions: individual, organizational, relational, performance, and evaluation. Prioritization indicated that the individual dimension holds the greatest significance, followed by evaluation, relational, performance, and organizational dimensions. These findings highlight the centrality of personal…
+
+### SERVICE DELIVERY OPERATIONS IN PUBLIC INSTITUTIONS: EVIDENCE FROM SIDAMA REGIONAL STATE, ETHIOPIA
+
+Ageretsion Abebe, Renny Thomas · 2026-12-21 · EPH - International Journal of Business &amp; Management Science
+
+DOI 10.69023/kmyhf188 | openalex | License cc-by
+
+https://eijbms.com/index.php/ms/article/download/594/588
+
+Effective public service delivery is essential for good governance, social equity and citizens' trust in the state, especially in the context of weak institutional capacity, as often found in the developing world. Rapid population growth coupled with scarce resources and changing administrative systems is increasing the stress on the public delivery of critical services in Ethiopia, particularly in the newly established Sidama Regional State. Although policy plans exist to enhance service delivery efforts, the service delivery issues remain a major constraint affecting performance in some critical areas including healthcare, education, infrastructure and many others. Hence, the focus of this study is on the practice of service delivery in public institutions in Sidama Regional State, Ethiopia. The study is based on the Service Delivery Operations Framework which emphasizes four key aspects of service delivery: efficiency, accessibility, quality, and responsiveness. Descriptive research design and quantitative research approach were used for capturing evidence. The data were collected by a survey which was administered to 200 service users who were selected from the social,…
+
+### Basis Ideologi Gerakan Sosial Keagamaan dalam Ayat Al-Qur’an(Tinjauan Teori Gerakan Sosial atas NU, Muhammadiyah, dan PKS)
+
+Anisatul Faizah, Aristophan Firdaus · 2026-12-21 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6258 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6258
+
+Abstract unavailable.
+
+### Penguasaan Konsep Lembaga Keuangan melalui Pembelajaran Berbantuan E-Modul Interaktif
+
+Rahmatia Rumatela, Amjad Salong, Silvia Manuhutu · 2026-12-21 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6247 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6247
+
+Abstract unavailable.
+
+### Implementasi Kurikulum Merdeka dean Pemanfaatan Buku Teks Kelas XI SMAN 8 Balikpapan
+
+Enisa Febriyani, Shabrina Shafaa Riawan, Nabila Apriliya, Sitti Rahmah, Maulia Maulia, Indah Ika Ratnawati · 2026-12-21 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6189 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6189
+
+Abstract unavailable.
+
+### Analisis Kualitas Buku Teks Cerdas Cergas Berbahasa Dan Bersastra Indonesia Kelas XI Edisi Revisi 2024 BerdasarkanStandar Mutu Buku Pendidikan
+
+Natasya Fibriyanti, Ummu Afifah, Wina Asmaranti, Marsha Aulia Aksanti Wibowo, Amalia Azzahra, Indah Ika Ratnawati · 2026-12-21 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6188 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6188
+
+Abstract unavailable.
+
+### Pendampingan Tata Kelola Organisasi dan Pelayanan Prima untuk Penguatan Kapasitas Kepemimpinan Himaprodi MPI Universitas Nurul Jadid
+
+Moh. Rofiki, Nurul Fadilah, Wardatun Nai’mah · 2026-12-21 · Aksi Kita: Jurnal Pengabdian kepada Masyarakat
+
+DOI 10.63822/aksikita.v2i6.6231 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/aksikita/article/view/6231
+
+Abstract unavailable.
+
+### Peran Pengabdian Peserta Didik dalam Meningkatkan Daya Tarik dan Kualitas Lingkungan Pendidikan
+
+Muhammad Ainul Yaqin, Imam Bulqayni, Maskur Ainul Yaqin, Husain Fuadi, Mitsalul Hafidz, Moh. Hafidul Furqon · 2026-12-21 · Aksi Kita: Jurnal Pengabdian kepada Masyarakat
+
+DOI 10.63822/aksikita.v2i6.6229 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/aksikita/article/view/6229
+
+Abstract unavailable.
+
+### Pendampingan Pemanfaatan NotebookLM untuk Penguatan Literasi Digital Melalui Perancangan Media Presentasi bagi Mahasiswa Himaprodi MPI Universitas Nurul Jadid
+
+Eka Diana, Nabila Nurhalimatus Nadia, Dyah Ayu Agustina, Farihatul Ma’unah · 2026-12-21 · Aksi Kita: Jurnal Pengabdian kepada Masyarakat
+
+DOI 10.63822/aksikita.v2i6.6228 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/aksikita/article/view/6228
+
+Abstract unavailable.
+
+### Resolusi Indonesia Terhadap Penanganan Pengungsi Etnis Muslim Rohingya
+
+Jakfar Jakfar, Muhammad Novis, Effendi Hasan, Ubaidullah Ubaidullah, Bustanul Arifin · 2026-12-21 · Kayee: Jurnal Pendidikan dan Ilmu Sosial
+
+DOI 10.63822/75t62a66 | openalex | License cc-by-nc-sa
+
+https://ejournal.rumohjurnal.org/index.php/kayee/article/view/124
+
+Abstract unavailable.
+
+### Analisis Kesulitan Belajar Siswa dalam Memahami Materi Bangun Ruang Balok pada Pembelajaran Matematika Kelas VI SD
+
+Abednego Wahyu Purnama, Ananda Praditya Widaya, Alfariq Reyhan Wisanggeni, Susan Ulfatur Rohmah, Rohmad Isnadi, Putri Zudhah Ferryka · 2026-12-21 · Educational Journal
+
+DOI 10.63822/4zv1f972 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/edu/article/view/6215
+
+Abstract unavailable.
+
+### Pergeseran Representasi Perempuan dalam Film Disney Princess: Analisis Semiotika Sosial pada Snow White, The Little Mermaid, dan Mulan
+
+Christania Gloria Tendean · 2026-12-21 · Jurnal Ilmu Sosial dan Humaniora
+
+DOI 10.63822/4yvkdy19 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jisoh/article/download/6250/5315
+
+Abstract unavailable.
+
+### Analisis Problematika Hambatan dalam Membaca Huruf Hijaiyah Jilid 1 Metode Ummi pada Siswa PAUD-IT Balikpapan Islamic School
+
+Dina Faadhila, Iskandar Yusuf · 2026-12-21 · Educational Journal
+
+DOI 10.63822/28jh3w43 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/edu/article/view/6236
+
+Abstract unavailable.
+
+### Tren Pertumbuhan dan Dinamika Penduduk Kota Padang Tahun 2000, 2010, dan 2020
+
+Shintya Sukma Putri, Paus Iskarni · 2026-12-21 · Jurnal Ilmu Sosial dan Humaniora
+
+DOI 10.63822/1ccyft75 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jisoh/article/download/6235/5311
+
+Abstract unavailable.
+
+### Efektivitas Pengelolaan Dana Desa: Analisis Data Panel 12 Desa di Kecamatan Brangsong, Kabupaten Kendal, Tahun Anggaran 2020–2023 dan 2025
+
+Lydia Maharani, Fiska Rianti Utami, Noperdi Marenza · 2026-12-21 · Jurnal Ilmiah Ekonomi dan Manajemen Indonesia
+
+DOI 10.63822/0skjan33 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jiemi/article/view/6238
+
+Abstract unavailable.
+
+### Research on Legal Issues Concerning the Prevention of Risks Arising from Defective Capital Contributions of Shareholders' Data Assets
+
+Yuqian Li · 2026-12-21 · Law and Humanities
+
+DOI 10.63313/lh.9057 | openalex | License cc-by-sa
+
+https://doi.org/10.63313/lh.9057
+
+Abstract unavailable.
+
+### Exploring Learners’ Concentration Issues in Online Japanese Language Classrooms
+
+Lifang Wang · 2026-12-21 · International Journal of Educational Development
+
+DOI 10.63313/ijed.9127 | openalex | License cc-by-sa
+
+https://doi.org/10.63313/ijed.9127
+
+Abstract unavailable.
+
+### Experiential-based learning as a tool in enhancing engagement in genetics subject of 2nd year BSED-Science students SY 2025-2026
+
+Ricky G. Baldenaro, Giselle L. Ballarbare, Laica P. Estrada, Lira D. Mandasoc, Angelica S. Rotoni, Richelle Trizh R. Umali · 2026-12-21 · International Journal of Research Studies in Education
+
+DOI 10.5861/ijrse.2026.26515 | openalex | License unknown
+
+https://consortiacademia.org/wp-content/uploads/2025/v15i27/26515_final.pdf
+
+Abstract unavailable.
+
+### Instructional technology in education: A thematic analysis of recent research trends, practices, and challenges (2022–2026)
+
+Melita F. Batacan, Rosen L. Pascua, Carlo F. Vadil · 2026-12-21 · International Journal of Research Studies in Education
+
+DOI 10.5861/ijrse.2026.26236 | openalex | License unknown
+
+https://consortiacademia.org/wp-content/uploads/2025/v15i27/26236_final.pdf
+
+Abstract unavailable.
+
+### The Impact of Sports Events on Sports Tourism
+
+ALPAMYS ALTYNBEKOV, Bagila Koldasbayeva, Baglan Yermakhanov · 2026-12-21 · ASES INTERNATIONAL JOURNAL OF HEALTH AND SPORTS SCIENCES
+
+DOI 10.5281/zenodo.24698132 | openalex | License cc-by-nc
+
+https://e-hssci.com/index.php/hssci/article/download/105/41
+
+Abstract unavailable.
+
+### Parent-Teacher Collaboration: A Strategy for Strengthening Students' Moral Values and Social Behavior
+
+Tayebeh Jafari Azar Sharbiani · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.23191388 | openalex | License cc-by
+
+https://zenodo.org/records/23191389/files/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C%20%D9%88%D8%A7%D9%84%D8%AF%DB%8C%D9%86%20%D9%88%20%D9%85%D8%B9%D9%84%D9%85%D8%A7%D9%86%D8%9B%20%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%DB%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%AA%D9%82%D9%88%DB%8C%D8%AA%20%D8%A7%D8%B1%D8%B2%D8%B4%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%A7%D8%AE%D9%84%D8%A7%D9%82%DB%8C%20%D9%88%20%D8%B1%D9%81%D8%AA%D8%A7%D8%B1%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C%20%D8%AF%D8%A7%D9%86%D8%B4%E2%80%8C%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86.pdf
+
+Constructive collaboration and interaction between parents and teachers are key factors in shaping students' character, fostering their moral development, and strengthening their social behavior. This article examines the role of parent-teacher collaboration as an effective strategy for reinforcing students' moral values and social behavior. In this framework, the family and the school—as the two primary educational institutions—can create a favorable environment for the internalization of values such as responsibility, respect, honesty, empathy, and regard for the rights of others by establishing continuous communication, exchanging information, and coordinating educational approaches. Furthermore, parent-teacher collaboration helps improve students' communication and social skills through the timely identification of behavioral issues, the provision of appropriate feedback, and the establishment of consistent educational models. An analysis of theoretical discussions and related research indicates that the more purposeful, continuous, and grounded in mutual trust and participation the relationship between family and school is, the greater the opportunities for students' moral…
+
+### Navigating the Trilingual Policy: Implementation Realities and Pedagogical Tensions in Cameroonian Primary Classrooms
+
+Aminata Ngo Bisseck, Emmanuel Nwana Tumasang, Chantal Mforteh Mbuh · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.19428314 | openalex | License cc-by
+
+https://zenodo.org/records/19428315/files/zenodo.19428315.pdf
+
+Cameroon's trilingual education policy mandates the use of English, French, and a national language as mediums of instruction in primary schools. This ambitious policy aims to foster national integration and enhance learning, yet its implementation occurs within a complex sociolinguistic landscape where practical classroom realities are often overlooked. This study investigates the on-the-ground enactment of the trilingual policy in primary classrooms. Its objectives are to analyse the pedagogical strategies teachers employ, identify the tensions that arise during implementation, and understand the factors that constrain or facilitate effective multilingual teaching. A qualitative, multi-site case study was conducted across six primary schools in two regions. Data were generated through non-participant classroom observations, in-depth interviews with teachers and headteachers, and documentary analysis of lesson plans and policy texts. A significant finding is the widespread practice of concurrent translation, where teachers frequently code-switch between the three languages within a single lesson, often prioritising English or French. This creates a pedagogical tension between…
+
+### Tribunal Constitucional y derecho parlamentario en 2025
+
+José Carlos Nieto Jiménez · 2026-12-21 · Legebiltzarreko Aldizkaria Revista del Parlamento Vasco
+
+DOI 10.47984/legal.2026.010 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.47984/legal.2026.010
+
+Abstract unavailable.
+
+### La (des)coordinación del calendario electoral y el galimatías del art. 42 LOREG
+
+Guillermo de Lázaro Redruello · 2026-12-21 · Legebiltzarreko Aldizkaria Revista del Parlamento Vasco
+
+DOI 10.47984/legal.2026.009 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.47984/legal.2026.009
+
+Abstract unavailable.
+
+### La reserva de ley orgánica como canon de constitucionalidad de la legislación autonómica en materia de derechos fundamentales: a propósito de la STC 133/2025, de 10 de junio
+
+Beñat Maiz Lourido · 2026-12-21 · Legebiltzarreko Aldizkaria Revista del Parlamento Vasco
+
+DOI 10.47984/legal.2026.008 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.47984/legal.2026.008
+
+Abstract unavailable.
+
+### In the Cocoon of Sport : What About the Human Being Behind Every Gaze upon the Body ?
+
+Jouini Nabil · 2026-12-21 · International Journal of Research and Innovation in Social Science
+
+DOI 10.47772/ijriss.2026.101200500 | openalex | License unknown
+
+https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg7469-7476-202612_pdf.pdf
+
+Abstract unavailable.
+
+### Two unwanted trends in the nature and roles of associate editors
+
+Gonzalo Nieto Feliner, Ricarda Riina, Marcial Escudero · 2026-12-21 · European Science Editing
+
+DOI 10.3897/ese.2026.e224582 | openalex | License cc-by
+
+https://ese.arphahub.com/article/224582/download/pdf/
+
+Not required for correspondence
+
+### From skepticism to critical disposition: A Bad News classroom experiment with Peruvian undergraduates ahead of a general election
+
+Julio-César Mateus, Manuel Etesse, Giancarlo Cappello, Enrique G. GORDILLO, Fernando Huamán, Fernanda Gómez-Alegría · 2026-12-21 · Harvard Kennedy School Misinformation Review
+
+DOI 10.37016/mr-2020-222 | openalex | License cc-by
+
+https://doi.org/10.37016/mr-2020-222
+
+In platformised information environments, brief media literacy interventions are often credited with two distinct outcomes that are not the same: improved discrimination between legitimate and manipulative content, and activation of a critical disposition toward information in general. A pretest–posttest experiment with 768 undergraduates in four main Peruvian cities, conducted as the country approached a general election with nearly seven million young voters—about 2.5 million voting for the first time—tested both. At posttest, students who played a 30-minute Bad News session rated misinformation as less reliable than control students (d = 0.55), a difference that held after adjusting for pretest scores. Across the full multi-site sample, they rated legitimate headlines as less reliable too, so discernment did not improve.
+
+### The Convention on the Rights of the Child in the Context of U.S. Federalism: Lessons from the COVID-19 School Masking Bans
+
+Shani King · 2026-12-21 · FIU Law Review
+
+DOI 10.25148/lawrev.21.2.8 | openalex | License unknown
+
+https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1809&amp;context=lawreview
+
+Abstract unavailable.
+
+### The Federal Tort Claims Act: From Family Separation to Trump 2.0
+
+Kirby Tyrrell · 2026-12-21 · FIU Law Review
+
+DOI 10.25148/lawrev.21.2.7 | openalex | License unknown
+
+https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1808&amp;context=lawreview
+
+Abstract unavailable.
+
+### Venue: The Defendant's Personal Privilege
+
+Jeffrey Anderson · 2026-12-21 · FIU Law Review
+
+DOI 10.25148/lawrev.21.2.5 | openalex | License unknown
+
+https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1806&amp;context=lawreview
+
+Abstract unavailable.
+
+### Vietnamese Lecturers’ Perspectives on Implementing English-Medium Instruction in a Software Engineering Program: An Exploratory Case Study
+
+Thanh-Hieu Le, Quyen Thi Thuc Bui, Ngoc Tai Huynh · 2026-12-21 · Arab World English Journal
+
+DOI 10.24093/awej/vs.9 | openalex | License unknown
+
+https://doi.org/10.24093/awej/vs.9
+
+Abstract unavailable.
+
+### A Multimodal Discourse Analysis of English-Vietnamese Bilingual Commercial Billboards
+
+Nguyen Thi Ngoc Diep, Huynh-An Tran, Thị Kim Loan Bùi · 2026-12-21 · Arab World English Journal
+
+DOI 10.24093/awej/vs.8 | openalex | License unknown
+
+https://doi.org/10.24093/awej/vs.8
+
+Abstract unavailable.
+
+### Rethinking Academic Integrity in the Age of Generative Artificial Intelligence: An Integrative Review of Assessment Practices and Policy Responses in English as a Foreign Language Contexts
+
+Xuan Hong Nguyen · 2026-12-21 · Arab World English Journal
+
+DOI 10.24093/awej/vs.7 | openalex | License unknown
+
+https://doi.org/10.24093/awej/vs.7
+
+Abstract unavailable.
+
+### Semantic Extension in the Polysemy Network of the English Verb GET: A Corpus-Based Cognitive Semantic Analysis
+
+Kim-Ngoc Nguyen, Nhon Dang · 2026-12-21 · Arab World English Journal
+
+DOI 10.24093/awej/vs.5 | openalex | License unknown
+
+https://doi.org/10.24093/awej/vs.5
+
+Abstract unavailable.
+
+### The Use of Artificial Intelligence in Research Proposal Writing among Vietnamese Undergraduate English Majors: Perceptions and Self-reported Practices
+
+The Phi Tran, Hoang Lan Thi Nguyen, Mai Hoàng Việt · 2026-12-21 · Arab World English Journal
+
+DOI 10.24093/awej/vs.3 | openalex | License unknown
+
+https://doi.org/10.24093/awej/vs.3
+
+Abstract unavailable.
+
+### Reshaping Academic Writing Workflows among Vietnamese EFL Postgraduates in the AI Era
+
+Nhon Dang, Nguyen Thanh Dien, Mai-Lam Nguyen, Nhan Ngo, Nguyen Minh Thien, Huan Dang · 2026-12-21 · Arab World English Journal
+
+DOI 10.24093/awej/vs.2 | openalex | License unknown
+
+https://doi.org/10.24093/awej/vs.2
+
+Abstract unavailable.
+
+### Metaphorical Identity Repertoires in Student Graduation Speeches in Elaborating Agency, Achievement, Belonging, and Future Orientation
+
+Nguyễn Vĩ Thông, Xuan-Trieu Nguyen-Vu, Lan Ngoc-Mi Che · 2026-12-21 · Arab World English Journal
+
+DOI 10.24093/awej/vs.11 | openalex | License unknown
+
+https://doi.org/10.24093/awej/vs.11
+
+Abstract unavailable.
+
+### Rich Get Richer or Brokerage Matters? Preferential Attachment versus Structural Holes in Coauthorship Impact Prediction
+
+Tingting Huang, Renhai Liang · 2026-12-21 · Journal of Data and Information Science
+
+DOI 10.1515/jdis-2026-0098 | openalex | License cc-by
+
+https://doi.org/10.1515/jdis-2026-0098
+
+Purpose The differentiation of academic impact in coauthorship networks is explained by preferential attachment as cumulative advantage and by structural holes as information bridges – a fundamental theoretical divergence. This study systematically compares their predictive power on academic impact through a competitive test, reveals Matthew effect amplification from their interaction, and identifies disciplinary boundary conditions. Design/methodology/approach A competitive hypothesis testing framework formalizes preferential attachment strength, personal network structural holes, cross-institutional structural holes, and knowledge integration. Using large-scale DBLP data, six nested logistic regression models(baseline, preferential attachment, structural holes, full, interaction, nonlinear) are estimated with AUC and 10-fold cross-validation. Three robustness analyses are added: alternative outcomes, Burt-type validation, and direct network-growth estimation of the preferential attachment exponent. Findings Results support conditional rich-get-richer logic: highly productive, not merely highly cited, scholars. First, publication volume predicts total and top-impact outcomes…
+
+### Sex differences in bibliometric productivity persist after adjustment for academic position among habilitated orthopedic and trauma surgery faculty in Germany: a cross-sectional bibliometric study
+
+Anna-Lena Hauser, Javier-Fernando Noriega Urena, Levan Saatashvili, Stella Oberberg, Samira Murad, Tobias J. Lange, Tobias Ludger Schulte, Maxi von Glinski et al. · 2026-12-21 · Innovative Surgical Sciences
+
+DOI 10.1515/iss-2026-0043 | openalex | License cc-by
+
+https://doi.org/10.1515/iss-2026-0043
+
+Objectives Women remain underrepresented in orthopedic and trauma surgery, particularly at advanced academic levels. We aimed to characterize bibliometric productivity among habilitated orthopedic and trauma surgery faculty in Germany and examine differences according to academic position and sex. Methods Habilitated faculty members at German university hospitals were identified through institutional websites, and bibliometric data were obtained from Scopus. Differences according to academic position and sex were assessed using nonparametric tests. Multiple linear regression examined associations between sex and cumulative bibliometric productivity after adjustment for academic position. Results Among 368 faculty members, 53 (14.4 %) were female. Department chairs had higher h-indices, publication and citation counts, and numbers of last- and coauthor publications than other positions, whereas differences in FWCI were less pronounced. Male faculty members had higher h-indices (17 vs. 11), publication counts (63 vs. 40), and citations (917 vs. 419; all p&lt;0.0001). First-author publication counts and impact metrics did not differ significantly between sexes, while women had a higher…
+
+### “But I kind of suffer from impostor syndrome, teaching a language is not my L1”: targeting language ideologies among student teachers of English
+
+Clara Molina · 2026-12-21 · International Journal of the Sociology of Language
+
+DOI 10.1515/ijsl-2025-0128 | openalex | License cc-by
+
+https://doi.org/10.1515/ijsl-2025-0128
+
+Language ideologies, which underpin both speaker models and language teacher models, tend to be perpetuated as common sense because they are naturalized from early childhood. To prevent them from being inadvertently reproduced, language ideologies should be explicitly addressed in teacher training programs, because of the multiplier effect of teacher beliefs on future generations. Along these lines, this paper presents an educational intervention tested among TESOL student teachers in Madrid, devised to problematize the beliefs that make them feel ashamed because their accent in English is not good enough. The paper includes testimonies collected at the end of the teaching program, which show that, in a short period of time, an awareness can be raised that mobilizes a desire for change among soon-to-be teachers. The results should be taken with caution, because a conceptual change in language ideologies (a combo of discourse, i.e., something linguistic, and power, i.e., something social) on its own, is not sufficient to alter the status quo. However, the potential of sociolinguistically-based interventions seems promising for critical language education.
+
+### From personal protective equipment to planet: interactive poster activities on polymers and plastics
+
+Marloes Peeters, Lydia Sosa Vargas, Ana Aguiar‐Ricardo, Jan H. Apotheker, Jan Merna, Graeme Moad, Tien Quach, Cassandra Lydon et al. · 2026-12-21 · Chemistry Teacher International
+
+DOI 10.1515/cti-2026-0096 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.1515/cti-2026-0096
+
+Abstract unavailable.
+
+### Moment ∞ movement: translanguaging practices and transcultur(ing) flows at a K-pop fandom concert in London
+
+Alfred W. T. Lo · 2026-12-21 · Applied Linguistics Review
+
+DOI 10.1515/applirev-2025-0142 | openalex | License cc-by
+
+https://doi.org/10.1515/applirev-2025-0142
+
+As cultural forms move across geographical boundaries and become embedded in local practices, they open up new possibilities for cultural production. The concept of transcultural flows traces the borrowing, blending, remaking and returning of cultural forms across contexts. More recently, transculturing foregrounds the human capacity to envision and realise new cultural possibilities in specific communicative moments. This paper proposes transcultur(ing) flows, connecting the macro movement of cultural forms with their situated transformation through the mobilisation of spatial repertoires. An hourglass model illustrates this ongoing and reversible relationship between global and transcultural flows, tracing how personal histories, circulating ideologies and social relations converge in moments of semiotic assemblage. The creative-critical ethos of translanguaging enables the agentive orchestration of multilingual, multimodal and multisensory resources, and the imaginative-productive ethos of transculturing enables the reimagining of cultural forms. Drawing on Nexus Analysis of a fan-organised K-pop concert in London, the paper examines how fans remake BLACKPINK’s How You Like…
+
+### Institutionalizing co-production in digital government: the proxy dilemma of the elderly in Macao
+
+Wai In Ho, Yifen Yin, Yuanyuan Yu, Haoqian Hu, Jingwen Cai, Chunning Wang · 2026-12-21 · Transforming Government: People, Process and Policy
+
+DOI 10.1108/tg-07-2026-0442 | openalex | License cc-by
+
+https://doi.org/10.1108/tg-07-2026-0442
+
+Purpose As public services pivot toward comprehensive digitalization, rigorous algorithmic verification inevitably imposes structural technological exclusion on the elderly. This study aims to explore the resulting “proxy dilemma,” where vulnerable groups are compelled to transfer privacy authorizations to frontline workers, a pattern associated with an involuntary form of co-production rooted in acquaintance trust that may paradoxically inhibit digital service delivery due to legal risks. Design/methodology/approach Employing a mixed-methods approach, this research deconstructs the generative mechanism of the proxy dilemma via a single case analysis of the Macao Special Administrative Region (SAR). The methodology triangulates multi-source data from 110 questionnaires, 22 in-depth interviews and 162 case archives. Findings Mitigating trust spillover risks hinges on agile institutional regulation under government meta-governance. By implementing “Technology-Institution-Society” (TIS) interventions – frontend algorithmic downgrading, cross-departmental data desensitization verification channels using Boolean feedback and retaining offline physical services – the SAR transitioned…
+
+### Mapping bibliometric research in health and medicine: intellectual structure and multidisciplinary implications
+
+Luciano Barcellos de Paula, José M. Merigó, Ana María Gil-Lafuente · 2026-12-21 · Journal of Science and Technology Policy Management
+
+DOI 10.1108/jstpm-10-2025-0500 | openalex | License cc-by
+
+https://www.emerald.com/jstpm/article-pdf/doi/10.1108/JSTPM-10-2025-0500/12045354/jstpm-10-2025-0500en.pdf
+
+Purpose Bibliometric research has expanded rapidly across health and medicine, yet existing studies have focused predominantly on specific clinical areas, diseases, technologies or research topics, providing a fragmented view of the broader field. This study aims to provide an integrated assessment of the development, intellectual structure, thematic patterns and multidisciplinary connections of bibliometric research in health and medicine (BRHM). Design/methodology/approach In this study, 8,764 articles and reviews indexed in the Web of Science (WoS) Core Collection from 1992 to 2024 are analyzed. Using the SPAR-4-SLR protocol, the performance analysis is combined with science mapping techniques, including co-citation, bibliographic coupling and keyword co-occurrence analyses, using VOSviewer and Bibliometrix. The publication and citation dynamics, influential publications, journals, institutions and countries, as well as the field’s intellectual and thematic structure are examined. Findings The results show substantial growth in BRHM, particularly since the early 2010s, with a strong concentration of scientific output in China, the USA and the UK. Beyond these productivity…
+
+### Science discussions of retracted articles on Bluesky: public scrutiny or misinformation spreading?
+
+Er‐Te Zheng, Hui‐Zhen Fu, Xiaorui Jiang, Zhichao Fang, Mike Thelwall · 2026-12-21 · Journal of Documentation
+
+DOI 10.1108/jd-05-2026-0255 | openalex | License cc-by-nc-nd
+
+https://arxiv.org/pdf/2605.04334
 
 Abstract unavailable.
 
@@ -19,46 +539,6 @@ DOI 10.69023/026c9779 | openalex | License cc-by
 https://eijbms.com/index.php/ms/article/download/593/587
 
 Can an outdoor learning experience deepen the way future managers understand leadership and environmental responsibility? This study examines nature-integrated, sustainability-driven outbound training (OBT) in Indian management education. Drawing on experiential-learning literature and selected institutional practices, the authors analyse two distinct empirical components: a survey of 24 students at LEAD College of Management, Palakkad, and an advanced study involving 42 participants assessed before OBT, immediately afterwards and one month later within a controlled-group design. In the initial survey, participants valued the physical setting (M = 4.71/5) and expressed intentions to adopt environmentally responsible habits (M = 4.83/5). In the advanced study, 95.2% positively assessed immediate learning in teamwork, communication and leadership. At the one-month assessment, 76.2% reported resource-conservation practices and 64.3% reported stronger academic collaboration. The qualitative accounts suggest that shared outdoor challenges make interpersonal and resource-related decisions tangible, while ordinary academic routines complicate sustained application. The authors develop a…
-
-### Relevansi Hadis tentang Adab Menuntut Ilmu dalam Pendidikan Modern
-
-Salsa Nabila Nst, Agus Faisal Asyha · 2026-12-20 · Sujud: Jurnal Agama, Sosial dan Budaya
-
-DOI 10.63822/p3wzqp18 | openalex | License cc-by-nc-sa
-
-https://ojs.indopublishing.or.id/index.php/sujud/article/view/1572
-
-Abstract unavailable.
-
-### Perencanaan Program Bermain dan Pengelolaan Sumber Daya Sekolah dalam Konsep Child Friendly School
-
-Siti Hairin M. Wawo, Evi Muliana A. Nduling, Jilda H. Sausambu, Kezia Toikene, Cahaya Putri Yunus · 2026-12-20 · Jejak digital: Jurnal Ilmiah Multidisiplin
-
-DOI 10.63822/jejakdigital.v3i1.6240 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jejakdigital/article/view/6240
-
-Abstract unavailable.
-
-### Child Custody in Indonesia under Indonesian Law and Islamic Law
-
-Muhammad Firman, Gathan Laudza Al Farisi, Muhammad Solehuddin Nur · 2026-12-20 · Jejak digital: Jurnal Ilmiah Multidisiplin
-
-DOI 10.63822/jejakdigital.v3i1.6207 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jejakdigital/article/view/6207
-
-Abstract unavailable.
-
-### Fenomena Fear of Missing Out (FoMO) dan Implikasinya terhadap Kesejahteraan Psikologis Generasi Z di Era Digital: Kajian Literatur
-
-Klara Innata Arishanti · 2026-12-20 · Jurnal Ilmu Sosial dan Humaniora
-
-DOI 10.63822/5kfmxs26 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jisoh/article/download/6175/5294
-
-Abstract unavailable.
 
 ### القلق من الاستبدال الوظيفي بالذكاء الاصطناعي في سياق سوق العمل وعلاقته بالقابلية للتكيف المهني لدى طلبة الصفوف الدراسية المنتهية في جامعة الكوفة
 
@@ -160,16 +640,6 @@ https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8212/4207
 
 Abstract unavailable.
 
-### تحليل أسئلة وانشطة كتاب أسس الجغرافية وتقنياتها للصف الرابع الاعدادي في ضوء مهارات التفكير المنطقي
-
-علي محسن جاسم الحار · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/jjje5t65 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8179/4186
-
-Abstract unavailable.
-
 ### الاتفاقية التكميلية كاس - كلشائيان 1949 دراسة تحليلية تاريخية
 
 م.م. محمد جواد عبد الكاظم جاسم · 2026-12-20 · مجلة الباحث
@@ -190,16 +660,6 @@ https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8069/4187
 
 Abstract unavailable.
 
-### الدور الجيوسياسي للمرجعية الدينية في مواجهة تنظيم داعش وتعزيز استقرار الدولة العراقية (2014–2018)
-
-ياسر رحيم كاظم حسين · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/b9qp8d74 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8269/4190
-
-Abstract unavailable.
-
 ### A Cognitive Linguistic Analysis of Container and Orientational Metaphors in Naguib Mahfouz’s The Cairo Trilogy and English
 
 حسين عواد ابراهيم, مها لفته مرزوك, زيد نجاح مرزة · 2026-12-20 · مجلة الباحث
@@ -207,36 +667,6 @@ Abstract unavailable.
 DOI 10.63797/9tzs8h78 | openalex | License cc-by-nc
 
 https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8089/4195
-
-Abstract unavailable.
-
-### موقف المستشرقين من تدوين التاريخ الإسلامي ونشأته
-
-حسام محمد نعيم · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/8k7z8f70 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8061/4173
-
-Abstract unavailable.
-
-### سيرة سعيد بن عبد الرحمن بن ابزى ومروياته التاريخية
-
-ثريا مهدي عابد صالح · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/8btk5b89 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8125/4178
-
-Abstract unavailable.
-
-### منهج مـدرسـة أهـل الـبـيـت (عـليهـم السـلام) فـي صـناعـة القـيـادات حـتـى سنة (148هـ/765م) دراسة تاريخية تحليلية
-
-عهد عبد الكريم محسن · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/7shgc453 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8068/4261
 
 Abstract unavailable.
 
@@ -280,166 +710,6 @@ https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8066/4179
 
 Abstract unavailable.
 
-### ظاهرة اطفال الشوارع في مدينة النجف الاشرف (الاسباب والحلول)
-
-كرار عبد الكاظم عطية الميالي · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/1tjqnp38 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8134/4233
-
-Abstract unavailable.
-
-### Hybrid instruction implementation and problem-solving skills of science major students at Central Bicol State University of Agriculture–Pasacao Campus
-
-Charlie V. Alburo, Peter Paul H. Delos Santos, Elcielo A. Noble, Just T. Tejares, Karyl Ashlee M. Terillano · 2026-12-20 · International Journal of Research Studies in Education
-
-DOI 10.5861/ijrse.2026.26231 | openalex | License unknown
-
-https://doi.org/10.5861/ijrse.2026.26231
-
-Abstract unavailable.
-
-### Artificial Intelligence utilization and perceived risk in study habits formation among pre-service science educators
-
-John Carlo N. Balingasa, Stephanie C. Belga, Ken Andrew B. Bustamante, Jasmine I. Reyes, Patricia Laine Sacramento, Mel Alvin S. Belbes, Michael N. Nolasco · 2026-12-20 · International Journal of Research Studies in Education
-
-DOI 10.5861/ijrse.2026.26228 | openalex | License unknown
-
-https://doi.org/10.5861/ijrse.2026.26228
-
-Abstract unavailable.
-
-### Beyond Traditional Instruction: Evaluating the Effects of Artificial Intelligence-Enhanced Pedagogy on English Language Proficiency among University Students in Nigeria
-
-Suleiman Balarabe, Halima Tosin Oladimedji, Haruna Abbas · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25379772 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25379772
-
-Generative artificial intelligence (AI) is entering university English Language classrooms, yet intervention-based evidence from Nigeria is scarce. This study evaluated a structured, lecturer-mediated AI-Enhanced English Language Pedagogy Intervention (AI-ELPI) against conventional instruction on writing proficiency, reading comprehension, grammatical accuracy and communicative competence. Within a sequential explanatory mixed-methods framework, a pretest–posttest non-equivalent control-group quasi-experiment was conducted with 300 first-year undergraduates (150 experimental, 150 control; intact classes) at Kaduna State University, Ahmadu Bello University, Zaria, and the Nigerian Defence Academy, selected purposively. The eleven-week cycle, with eight weeks of classroom intervention, combined a conversational AI, an AI writing assistant, a paraphrasing tool and grammar drills under explicit permitted-use rules. Outcomes were measured with the English Language Proficiency Test; interviews (30 students, 15 lecturers) and 20 classroom observation segments contextualised the results. Groups were equivalent at baseline. The experimental group outperformed the control group in writing…
-
-### Promising as A Political Practice: A Speech Act Study of Commitment in Nigerian Political Campaign Speeches
-
-David Ejiroghene JAGBORO, Kehinde Goodnews Obajemu · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25372695 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25372695
-
-Political campaign speeches run on promises, yet little research examines how those promises are linguistically built to appear binding or safely non-binding. This study analyzes commissive speech acts in the declaration speeches of two 2027 Nigerian presidential aspirants, Atiku Abubakar (African Democratic Congress) and Peter Obi (Nigeria Democratic Congress), using Speech Act Theory (Austin; Searle) as its guiding framework. The study pursues three aims: to identify the linguistic forms commissive acts take in the two speeches, to examine how each candidate modulates commitment strength through hedging, conditionality, and modality, and to assess how commitment strength relates to each candidate's power position and the resulting implications for political accountability. Working qualitatively from the full transcripts of both candidates' acceptance speeches, delivered days apart in May 2026, the study codes every commissive utterance against Searle's felicity conditions for promising and classifies each along a cline from strong, unconditional promises to hedged, conditional commitments. Findings show that Obi's speech contains a markedly higher proportion of specific,…
-
-### From Indigenous to Digital: The Evolution of Educational Administration in Nigeria and Lessons for Managing Twenty-First-Century Learning Systems
-
-Clement Ojodale MICHAEL, David Saidu Achile · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25349360 | openalex | License cc-by
-
-https://zenodo.org/records/25349361/files/d26-kwa20.pdf
-
-Objectives: This paper traces the evolution of educational administration in Nigeria from indigenous systems to the digital era and draws lessons for managing twenty-first-century learning systems, with attention to how authority, financing, accountability, and purpose have changed over time. Methods: The study adopted a qualitative historical-documentary design, analysing policy documents, commission reports, and scholarly literature thematically, and organising the evidence into five periods: indigenous, Islamic and missionary, colonial, post-independence, and digital. Distributed leadership served as the interpretive lens. Results: The analysis shows that Nigerian educational administration moved from community-owned, apprenticeship-based governance, through religious and colonial control marked by centralised inspection, to federal-state-local arrangements shaped by expansion and policy reform, and now to technology-mediated management. Persistent challenges include policy discontinuity, weak funding, uneven infrastructure, overlapping responsibilities across tiers of government, and limited digital competence among administrators. Enduring strengths of indigenous practice,…
-
-### The Use of Social Media for Social Reform in Delta State University, Abraka
-
-Lawrence Omowho Omophophu, Lucky Ogheneruemu Ojoboh · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25348980 | openalex | License cc-by
-
-https://zenodo.org/records/25348981/files/d26-kwa19.pdf
-
-Social media is now widely used and is thought to be beneficial to society. While there has been recent studies on the use of social media for social reform, little is known about the participation of students at Delta State University, Abraka. Social media's impact on individuals has been a significant problem that is getting worse every day. The use of social media for social transformation among students in the Abraka Community is the study's goal. 170 students from various departments who are doing their project work at the library unit on Campus 2 of Delta State University, Abraka, are the study's participants. In the academic year 2024–2025, the average age of the research's students is 22. The study's conclusions indicate that students played a useful role in gathering knowledge on social media, which led to successful learning and simple information sharing. Additionally, it has been shown that the knowledge that students gained from their groups enhanced their understanding of the information about lifestyle, fashion and language use and, when combined with other multimedia resources, this setting raised their motivation to change their attitude, knowledge and practices.…
-
-### Multi-Polar World Oder, New Technology and Implications for Nigeria Development
-
-Amadin Victor Idehen, Esohe Akomen OGBEIDE · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25345330 | openalex | License cc-by
-
-https://zenodo.org/records/25345331/files/d26-kwa17.pdf
-
-The study examined the implications of multi-polar world order and impact of new technologies on Nigeria Development. The multi-polar world will be managed by U.S and China and this has profound implication for Nigeria in terms of ideology and political re-orientation. The technological advancement of the world will certainly shape the geopolitics of the 21st century, Nigeria need to redefine their role in the new global world order. The main objective of the study is to create awareness and policy initiatives to enable Nigeria fit into the new world order. We examined extant and relevant literature on world order and technological advancement of the world after which conclusion was made. It was recommended that the Nigeria government should initiate policies and institutions that will enable her defend their interest and fairer representation in the new global world order and reskilled the youths to participate in the new world order. Keywords: Bipolar, Multipolar, Technology and Economy
-
-### Beyond Blood Ties: Reconstructing the Legal, Social and Human Rights Dimensions of Child–Parent Relationships, Family Integrity, Adoption, Foster and Alternative Child Care Systems in Nigeria
-
-Eric Efe Ughumiakpor, Flora Ejiro Aghogho · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25344939 | openalex | License cc-by
-
-https://zenodo.org/records/25344940/files/d26-kwa16.pdf
-
-The legal and social significance of childhood cannot be understood solely through biological parenthood. A child’s development is shaped by the quality of relationships, the security of the family environment, the availability of responsible caregiving and the extent to which public institutions protect the child from abuse, neglect, exploitation and arbitrary separation. This article critically examines child–parent and family relationships, adoption, foster care and alternative care systems through the lenses of Nigerian and international human rights standards. It argues that the best-interests principle must operate as a substantive right, an interpretative principle and a procedural obligation, rather than as a convenient formula for judicial or administrative discretion. The article analyses the tension between family preservation and child protection; the limits of parental authority; the legal and social consequences of adoption; the temporary and protective character of foster care; and the challenges associated with kinship and institutional care. The article contends that neither biological connection nor material wealth should be treated as conclusive evidence of…
-
-### Digital Pedagogical Competence and University Teaching Effectiveness in Northeast Nigeria: The Mediating Role of Pedagogical Innovation and the Moderating Role of Institutional Readiness
-
-Grema Ali Dapshima · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25343557 | openalex | License cc-by
-
-https://zenodo.org/records/25343558/files/d26-kwa13.pdf
-
-This study examines how digital pedagogical competence (DPC) influences university teaching effectiveness (UTE) in Northeast Nigeria, with pedagogical innovation (PI) as mediator and institutional readiness (IR) as moderator. It tested whether DPC affects PI and UTE (H1–H2), PI affects UTE (H3) and mediates the DPC–UTE link (H4), and whether IR moderates the DPC–PI path (H5) and the indirect effect (H6). A cross-sectional design used a proportionally stratified sample of 372 academic staff from a population of 3,200 across six states, analysed with PLS-SEM and 5,000 bootstrap resamples. DPC predicted PI (β = .431) and UTE (β = .276); PI predicted UTE (β = .346) and partially mediated the effect (indirect β = .149, about 35% of the total). IR strengthened the DPC–PI path (β = .143) and the indirect effect (.099 at low, .199 at high readiness; index = .050, 95% CI [.015, .090]), consistent with evidence that infrastructure and leadership conditions shape returns to digital skills. Competence improves teaching effectiveness mainly when converted into innovative teaching in ready institutions. Universities should shift training towards pedagogical redesign and strengthen readiness;…
-
-### Analysing National Security and the Security of the Nationals in Africa, with Particular Emphasis on the Challenges of Irredentism, Terrorism and Banditry in Somalia
-
-Akav Iorshe · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25342744 | openalex | License cc-by
-
-https://zenodo.org/records/25342745/files/d26-kwa11.pdf
-
-National security in Africa has increasingly become multidimensional, extending beyond the protection of territorial integrity to include the safety, livelihoods and wellbeing of nationals. Human Security Theory provides the theoretical framework, enabling the analysis to move beyond state survival towards the protection of individuals from violence, displacement, economic deprivation and other threats to their wellbeing. This study examines national security and the security of nationals in Africa, with particular emphasis on the challenges of irredentism, terrorism and banditry in Somalia. It adopts a qualitative case study design, drawing on secondary sources analysed through qualitative content analysis. It argues that Somalia's prolonged insecurity is rooted in the interaction of historical territorial aspirations, political fragmentation, weak state institutions and the activities of violent and criminal non-state actors. The paper examines the historical significance of Somali irredentism and its implications for territorial security, analyses the emergence and persistence of terrorism, particularly Al-Shabaab, and assesses the effects of banditry and armed criminality on…
-
-### The Role of Political Education in Enhancing Environmental Advocacy and Policy Awareness in Nigeria
-
-Edoghogho Omoregie, Collins Akahomhen · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25342337 | openalex | License cc-by
-
-https://zenodo.org/records/25342338/files/d26-kwa10.pdf
-
-This study explores the role of political education in enhancing environmental advocacy and policy awareness in Nigeria, using a qualitative methodology,. By examining the intersection of civic knowledge, environmental consciousness, and participatory engagement, the research investigates how structured political education initiatives can empower citizens to advocate for sustainable policies and hold leaders accountable. Through interviews with educators, environmental activists, and policymakers, the study uncovers the mechanisms by which political education fosters informed advocacy and policy literacy, ultimately contributing to more effective environmental governance in Nigeria. The research is anchored in the Civic Engagement theory, which posits that increased political knowledge and participatory skills lead to greater civic involvement and advocacy and complemented by Environmental Political Ecology theory, which emphasizes the interplay between political processes and environmental outcomes. Together, these theories provide a lens for understanding how political education can bridge gaps between environmental awareness and actionable policy engagement. Part of the…
-
-### Historical Pathways of Nelson Mandela and Nnamdi Kanu: A Comparative Study
-
-Okechukwu Christian Chidiobi, Johnson Madigwe Sambo · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25341427 | openalex | License cc-by
-
-https://zenodo.org/records/25341428/files/d26-kwa8.pdf
-
-This paper, titled “Historical Pathways of Nelson Mandela and Nnamdi Kanu: A Comparative Study,” examines the trajectories of two influential African figures whose political struggles emerged from different historical contexts but shared concerns for identity, justice, self-determination, and social transformation. Was a central figure in the anti-apartheid movement in South Africa, advocating liberation from racial segregation and later becoming a symbol of reconciliation and democratic transition. On the other hand, Kanu an indigenous rights activist and leader of the IPOB, whose activism revolves around questions of marginalization, ethnic identity, and the political future of the Igbo people within Nigeria. The study aims to comparatively analyze their ideological foundations, leadership styles, resistance strategies, and historical impacts. The research adopts a qualitative historical methodology, utilizing comparative historical analysis, archival materials, scholarly literature, and political narratives. Operationally, “historical pathways” refers to the processes, experiences, and struggles that shape political actors and movements, while “comparative study” denotes the…
-
-### Indigenous Belief Systems and Formal Education in Bayelsa State: Conflict, Coexistence, and Cultural Negotiations.
-
-Asueni Oyaba · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25340249 | openalex | License cc-by
-
-https://zenodo.org/records/25340250/files/d26-kwa7.pdf
-
-Bayelsa State, widely recognized as the heartbeat of the Ijaw nation in Nigeria’s Niger Delta, has long grappled with the tension between its indigenous epistemologies and western formal education. This paper examines how Ijaw cosmology anchored on Egbesu, water spirits, and the guiding presence of ancestors, communal ethics, has negotiated and coexisted with the missionary-inherited formal school system. Grounded on ethnographic accounts, the history of education, and lived fieldwork, this paper argues that the relationship did not unfold as one culture simply displacing another. Instead, it moved through three moments: conflict, coexistence, and an active negotiation of culture. It examines where formal education conflicts with local life: what is learned, how it is learned, when it is learned and who the moral authority is, and where the real negotiating occurs. At the same time, it documents how communities, teachers, adapt to keep indigenous knowledge alive, both within and alongside formal schooling. Lastly, it offers a model for education that reflects a genuine engagement with culture, lessons for Bayelsa and other indigenous contexts. Keywords: Bayelsa State, Ijaw,…
-
-### Fuel Subsidy Cost and Federation Account Disbursements in Nigeria: Empirical Evidence from 2010Q1 – 2026Q2
-
-Suleiman Sayo Muazu, Attah Samuel ADEJOH · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25321530 | openalex | License cc-by
-
-https://zenodo.org/records/25321531/files/d26-kwa3.pdf
-
-This study examines the historical impact of fuel subsidy cost on Federation Account Allocation Committee (FAAC) disbursements in Nigeria from 2010Q1 to 2026Q2. The removal of fuel subsidy in May 2023 doubled FAAC, but its implicit return since Q3 2024 due to exchange rate depreciation has reintroduced fiscal pressure at a time when presidential aspirants are promising explicit reinstatement. Using quarterly data from NEITI FAAC reports, NNPC audited statements, and CBN Statistical Bulletin, the study employs Autoregressive Distributed Lag (ARDL) bounds testing approach. The results show a significant negative long-run relationship between subsidy cost and FAAC. A 1% increase in subsidy cost reduces FAAC disbursements by 0.47% in the long-run (ρ&lt;0.01). Crude oil revenue and exchange rate show positive but lower impact. The Error Correction Model shows 68% adjustment to equilibrium per quarter. The study concludes that fuel subsidy is a major fiscal leakage to the Federation Account. Sustaining subsidy removal is critical for subnational fiscal sustainability. Keywords: Fuel Subsidy, FAAC, Fiscal Federalism, ARDL, Nigeria
-
-### Governing the Displaced School: AI-Augmented Distributed Leadership for Ethical Management of Climate-Induced Displacement, Learning Continuity, and Teacher Wellbeing in Post-Pandemic Africa
-
-Clement Ojodale MICHAEL · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25321074 | openalex | License cc-by
-
-https://zenodo.org/records/25321075/files/d26-kwa2.pdf
-
-Climate-induced displacement is now one of the most disruptive threats to schooling in Africa and across the Global South, yet educational leadership theory has not kept pace with this reality. Schools are increasingly forced to function without buildings, records, and stable staff, while principals must make rapid, high-stakes decisions under conditions of uncertainty, trauma, and data scarcity. This conceptual paper proposes a new model, AI-Augmented Distributed Leadership for Displacement (AADL-D), for the ethical management of climate-displaced schools. Drawing on distributed leadership theory, crisis management theory, and ethical AI governance, the paper argues that neither traditional bureaucratic leadership nor AI alone is sufficient: bureaucratic leadership is too slow for displacement crises, while unguided AI risks bias, exclusion, and dehumanisation. AADL-D integrates human distributed leadership with AI as a decision-support partner across four pillars: Predictive Governance, Distributed Human Leadership, Ethical Algorithmic Leadership, and Wellbeing-Centred Continuity. The model is illustrated through a scenario of a flood-displaced secondary school in Nigeria,…
-
 ### Professur zwischen Forschungsinteressen und Lehrdeputat an privaten HAW
 
 Ernst-Heinrich Haerter, Olivia Laska, Justus Henke · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
@@ -470,36 +740,6 @@ https://zenodo.org/records/18377059/files/%D1%88%D0%B8%D1%80%D0%B0%D0%B9.pdf
 
 Анотація: У дослідженні подана ретроспектива хокею з м'ячем з 1924 до 1960-х років, проаналізовані результати турнірів міського, обласного та республіканського рівнів за участі кременчуцьких команд та здійснена спроба створення цілісної картини історії розвитку хокею з м'ячем в Кременчуці. Автором розглянуті хронологія проведення змагань, склад команд та зайняті місця кременчуцькими командами, здійснено аналіз наявних друкованих газетних статей визначеного періоду та архівних матеріалів. Акцентується увага на досягненнях крюківської команди, на місцях проведення хокейних баталій. У поданій розвідці, за допомогою архівних матеріалів та газетних публікацій, викладено основні етапи розвитку хокею з м'ячем в Кременчуці та зроблена спроба підсумку і узагальнення досягнень кременчуцьких команд різних спортивних товариств і організацій.
 
-### Гуманітарна допомога та соціальний захист у просторі повоєнного відновлення
-
-Valentyna Pliushch, Oksana Rokytska · 2026-12-20 · InterConf
-
-DOI 10.51582/interconf.19-20.12.2026.014 | openalex | License cc-by-sa
-
-https://doi.org/10.51582/interconf.19-20.12.2026.014
-
-Abstract unavailable.
-
-### Роль і місце інноваційних аудіовізуальних засобів навчання у системі підготовки майбутніх офіцерів структур з психологічної підтримки персоналу
-
-Ірина Шумик, Євген Віднічук · 2026-12-20 · InterConf
-
-DOI 10.51582/interconf.19-20.12.2026.013 | openalex | License cc-by-sa
-
-https://doi.org/10.51582/interconf.19-20.12.2026.013
-
-Abstract unavailable.
-
-### Компетентнісний підхід у сучасній підготовці вчителів: можливості та проблеми переходу від теоретичних знань до практичних професійних навичок
-
-Камала Гулієва · 2026-12-20 · InterConf
-
-DOI 10.51582/interconf.19-20.12.2026.009 | openalex | License cc-by-sa
-
-https://doi.org/10.51582/interconf.19-20.12.2026.009
-
-Abstract unavailable.
-
 ### La configuración de lo gótico y la agencia feminista en Cometierra de Dolores Reyes
 
 Vedrana Lovrinović · 2026-12-20 · Colindancias - Revista de la Red de Hispanistas de Europa Central
@@ -529,176 +769,6 @@ DOI 10.33919/esnbu.26.2.2 | openalex | License cc-by
 https://esnbu.org/data/files/2026/esnbu.26.2.2.pdf
 
 This article examines the diplomatic career of Heinrich von Testa (1807-1876), a member of a prominent Ottoman dragoman family who rose to senior positions in the Habsburg diplomatic service. Drawing on archival correspondence, official reports, and administrative documents preserved in the Haus-, Hof- und Staatsarchiv in Vienna, the study investigates the professional competencies, family networks, and institutional circumstances that shaped his career. Particular attention is paid to Testa's service in Constantinople, Iași, Hamburg, and Athens, as well as to his 1850 instructions outlining the responsibilities of a senior dragoman. The analysis demonstrates that diplomatic mediation extended well beyond linguistic interpretation to encompass political communication, information gathering, administrative management, economic affairs, and the cultivation of influential networks. Testa's progression from dragoman to minister plenipotentiary illustrates the importance of inherited social capital, specialized education, and practical experience in nineteenth-century diplomatic service. The article contributes to the historical understanding of diplomatic interpreting by examining…
-
-### Ler histórias, pensar investigações: formas de participação da literatura infantil em atividades de Modelagem Matemática
-
-Emerson Tortola, Flávia Pollyany Teodoro · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12864 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12864
-
-Abstract unavailable.
-
-### A Modelagem Matemática nos Livros Didáticos do Ensino Médio: uma Análise Documental das Obras Aprovadas pelo PNLD 2026-2029
-
-Líviam Santana Fontes, Jair Dias de Abreu, Francisco de Paula Santos de Araujo Junior, Isnaldo Isaac Barbosa · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12863 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12863
-
-Abstract unavailable.
-
-### Ações dos professores na implementação de atividades de Modelagem Matemática: uma análise baseada em relatos de experiências
-
-Nagmar Ferreira de Souza, Rosangela Ramon, Tiago Emanuel Klüber · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12859 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12859
-
-Abstract unavailable.
-
-### Saberes docentes manifestos por futuro professores no planejamento de uma atividade de modelagem matemática
-
-Rosângela Maria Kowalek, Robson Aparecido Ramos Rocha, Flavio Lima de Souza · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12856 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12856
-
-Abstract unavailable.
-
-### O fazer Modelagem Matemática de uma professora: suas orientações e reflexões
-
-Michele Regiane Dias Veronez, Joelma Aparecida Medeiros do Nascimento · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12851 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12851
-
-Abstract unavailable.
-
-### De experiências com Modelagem Matemática na Licenciatura às vivências formativas: um pensar fenomenológico em produções acadêmicas
-
-Bruna Falleiro, Lilian Kato, Wellington Oliveira · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12850 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12850
-
-Abstract unavailable.
-
-### Modelagem Matemática e Pensamento Computacional na Formação Inicial de Professores de Matemática: um olhar para o Conhecimento Tecnológico do Conteúdo
-
-Jeferson Takeo Padoan Seki, Willian Damin · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12846 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12846
-
-Abstract unavailable.
-
-### Uma prática reflexiva de Modelagem Matemática na formação docente
-
-Vilma Gisele Karsburg, Sandro Azevedo Carvalho, Marilaine de Fraga Sant'Ana · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12842 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12842
-
-Abstract unavailable.
-
-### Modelagem Matemática e Saberes docentes na Educação Infantil: um estudo do conhecimento das pesquisas brasileiras
-
-Martha Rejane dos Santos, Marcos Francisco Borges · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12840 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12840
-
-Abstract unavailable.
-
-### Noticing docente de Professores em Formação Continuada em Modelagem Matemática
-
-Lourdes María Werle de Almeida, Bárbara Nivalda Palharini Alvim Sousa, Jeniffer Paula da Cruz · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12837 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12837
-
-Abstract unavailable.
-
-### Da investigação à criação: articulações entre modelagem matemática e cultura maker no ensino de matemática
-
-Josiane Silva dos Reis, Maria José Costa dos Santos, Jorge Carvalho Brandão · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12831 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12831
-
-Abstract unavailable.
-
-### Modelagem Matemática e Python na formação de professores: possibilidades para o ensino de Cálculo
-
-Daniele Negrão, Flaviana dos Santos Silva, Marlúbia Corrêa de Paula · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12828 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12828
-
-Abstract unavailable.
-
-### Modelización matemática en la formación inicial docente: percepciones de estudiantes desde un estudio mixto
-
-Roxana Auccahuallpa Fernández, Abdón Pari Condori · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12827 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12827
-
-Abstract unavailable.
-
-### Entre o vivido e o planejado: referências e limites das oportunidades de aprendizagem profissional em um componente curricular de Modelagem Matemática
-
-Adan Santos Martens, André Luís Trevisan, Fabio Santos · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12820 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12820
-
-Abstract unavailable.
-
-### A Modelagem Matemática na Formação Inicial de Professores: entre a empatia e a docência
-
-Emanueli Pereira · 2026-12-20 · Revista Ensino &amp; Pesquisa
-
-DOI 10.33871/23594381.2026.24.3.12813 | openalex | License unknown
-
-https://doi.org/10.33871/23594381.2026.24.3.12813
-
-Abstract unavailable.
-
-### Politics, Interactive Governance and Social Physics in a Network Society
-
-Ernani De Paula Contipelli · 2026-12-20 · MIMBAR: Jurnal Penelitian Sosial Dan Politik
-
-DOI 10.32663/ckg8dm28 | openalex | License cc-by-nc-sa
-
-https://journals.unihaz.ac.id/index.php/mimbar/article/view/5747
-
-Abstract unavailable.
-
-### Knowledge and Literacy of BPJS Ketenagakerjaan among Informal Coastal Workers in Malabero
-
-Iqbal Rahmat Gani, Abelia Riski Alifta, Tera Lionisa, Nia Zulaika · 2026-12-20 · MIMBAR: Jurnal Penelitian Sosial Dan Politik
-
-DOI 10.32663/8gae8951 | openalex | License cc-by-nc-sa
-
-https://journals.unihaz.ac.id/index.php/mimbar/article/view/5749
-
-Abstract unavailable.
 
 ### The Effect of the Geo Kids Educational Game on Geometric Shape Recognition Among Children Aged 5–6 Years: A Quasi-Experimental Study
 
@@ -806,7 +876,7 @@ Mohammed A. Sharaf-Addin, Sabah M. Al-Shehabi · 2026-12-20 · Arab World Englis
 
 DOI 10.24093/awej/vol17no4.27 | openalex | License unknown
 
-https://doi.org/10.24093/awej/vol17no4.27
+https://awej.org/wp-content/uploads/2026/12/27.pdf
 
 Abstract unavailable.
 
@@ -927,75 +997,5 @@ Alyssa Ayu Subandono, Hani Husnul Nuwa, Arul Setiawan, Ahmad Fauzi Sidiq, Falih 
 DOI 10.19109/tadwin.v7i2.32825 | openalex | License cc-by-sa
 
 https://doi.org/10.19109/tadwin.v7i2.32825
-
-Abstract unavailable.
-
-### Tracing Palestine through media and image: research pathways from Brazil
-
-Vitória Paschoal Baldin, Daniela Osvald Ramos · 2026-12-20 · Malala
-
-DOI 10.11606/issn.2446-5240.malala.2026.262577 | openalex | License cc-by-nc-sa
-
-https://revistas.usp.br/malala/article/download/262577/230697
-
-Abstract unavailable.
-
-### ‘La Belle et la Meute’ and the Tunisian revolution: reflections fifteen years on
-
-Leonardo Pagano Landucci · 2026-12-20 · Malala
-
-DOI 10.11606/issn.2446-5240.malala.2026.262576 | openalex | License cc-by-nc-sa
-
-https://revistas.usp.br/malala/article/download/262576/230695
-
-Abstract unavailable.
-
-### Pathways of memory: Mahmoud Darwish, Palestinian identity, the Nakba and the Holocaust
-
-Gabriel do Lago Loureiro · 2026-12-20 · Malala
-
-DOI 10.11606/issn.2446-5240.malala.2026.262575 | openalex | License cc-by-nc-sa
-
-https://revistas.usp.br/malala/article/download/262575/230694
-
-Abstract unavailable.
-
-### Palestine under the British Mandate: nationalism and colonialism
-
-Laura Vasconcellos Monteiro de Oliveira · 2026-12-20 · Malala
-
-DOI 10.11606/issn.2446-5240.malala.2026.262574 | openalex | License cc-by-nc-sa
-
-https://revistas.usp.br/malala/article/download/262574/230693
-
-Abstract unavailable.
-
-### Multidimensional poverty as an expression of the ongoing Nakba: insights from West bank refugee camps
-
-Lissa Marchesini dos Santos · 2026-12-20 · Malala
-
-DOI 10.11606/issn.2446-5240.malala.2026.262573 | openalex | License cc-by-nc-sa
-
-https://revistas.usp.br/malala/article/download/262573/230692
-
-Abstract unavailable.
-
-### Mapping institutions, narrating place: Arab and Islamic studies in Brazil and the case of mesquita Brasil in São Paulo
-
-Beatriz Simas Magalhães · 2026-12-20 · Malala
-
-DOI 10.11606/issn.2446-5240.malala.2026.262571 | openalex | License cc-by-nc-sa
-
-https://revistas.usp.br/malala/article/download/262571/230555
-
-Abstract unavailable.
-
-### Being able to connect with junior and senior colleagues in South America broadens my own understanding of what Islam means
-
-Philip Bockholt · 2026-12-20 · Malala
-
-DOI 10.11606/issn.2446-5240.malala.2026.262546 | openalex | License cc-by-nc-sa
-
-https://revistas.usp.br/malala/article/download/262546/230551
 
 Abstract unavailable.
