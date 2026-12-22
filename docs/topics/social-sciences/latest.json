@@ -1,5 +1,721 @@
 [
   {
+    "id": "doi:10.5281/zenodo.25130245",
+    "title": "« Recommencer à zéro » : pourquoi cette peur éloigne-t-elle les adultes de l'université ?",
+    "authors": [
+      "Hervé Boursiquot"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "abstract": "",
+    "doi": "10.5281/zenodo.25130245",
+    "open_access_url": "https://zenodo.org/records/25130246/files/Boursiquot_2026_Recommencer_a_zero.pdf",
+    "landing_url": "https://doi.org/10.5281/zenodo.25130245",
+    "cited_by_count": 1,
+    "license": "cc-by-nc-nd"
+  },
+  {
+    "id": "https://openalex.org/W7253808026",
+    "title": "APPRAISAL OF INNOVATIONS IN INSTRUCTION DELIVERY IN METALWORK TECHNOLOGY EDUCATION PROGRAMMES FOR SUSTAINABLE INDUSTRIAL DEVELOPMENT IN RIVERS STATE, NIGERIA",
+    "authors": [
+      "Prince Maduabuchukwu Ajie",
+      "E Orikoha"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9333",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9333",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253807143",
+    "title": "ADMINISTRATORS' RATING OF VIRTUAL PEDAGOGICAL PROFICIENCIES REQUIRED OF BUSINESS EDUCATORS FOR EFFECTIVE TEACHING IN COLLEGES OF EDUCATION IN SOUTH EAST NIGERIA",
+    "authors": [
+      "Constance I. Okoli",
+      "Chikodili Roseline Nwankwo"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9369",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9369",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253805530",
+    "title": "EVALUATION OF THE APPLICATION OF ARTIFICIAL INTELLIGENCE IN DELIVERING OFFICE TECHNOLOGY AND MANAGEMENT CURRICULUM CONTENT IN TERTIARY INSTITUTIONS, NIGERIA",
+    "authors": [
+      "Edna Ikwubiela Baba",
+      "David Danjuma Baba",
+      "Charity U. Iwuoha",
+      "David Inalegwu Onah"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9363",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9363",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253805306",
+    "title": "ALLEVIATING THE GLOBAL BURDEN OF POVERTY AND ECONOMIC INSTABILITY THROUGH ARTIFICIAL INTELLIGENCE: THE WORLD IN DIRE NEED OF BUSINESS EDUCATION IN SOUTH-WEST NIGERIA",
+    "authors": [
+      "Olatunji John Adeleye",
+      "Adewale Dare Kofoworade Kofoworade"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9343",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9343",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253804168",
+    "title": "ASSESSMENT OF ARTIFICIAL INTELLIGENCE ADOPTION IN OFFICE PRACTICES AND ETHICAL COMPLIANCE IN NIGERIAN PUBLIC UNIVERSITIES",
+    "authors": [
+      "Doris Tubokun AKINNODI"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9360",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9360",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253803673",
+    "title": "FINANCIAL AND HUMAN RESOURCE ALLOCATION PRACTICES AS PREDICTORS OF VOCATIONAL EDUCATION PROGRAMME SUSTAINABILITY IN PUBLIC UNIVERSITIES IN SOUTH EAST NIGERIA",
+    "authors": [
+      "Ogochukwu Gloria Nnonyelu",
+      "Chika Madu Ile"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9370",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9370",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253800266",
+    "title": "EXTENT OF UTILIZATION OF COMMUNICATION WEB-BASED TOOLS FOR EFFECTIVE RESEARCH PURPOSES AMONG BUSINESS EDUCATION POSTGRADUATE STUDENTS IN SOUTHEAST NIGERIA",
+    "authors": [
+      "Francisca Nebechi Nnajiofor",
+      "Chinwe Felicia Ezenwaji"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9341",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9341",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253799945",
+    "title": "ASSESSMENT OF BUSINESS EDUCATION STUDENTS’ ACQUISITION OF ONLINE COMMUNICATION SKILLS RELEVANT TO EMPLOYABILITY IN UNIVERSITIES IN KOGI STATE, NIGERIA",
+    "authors": [
+      "Chika Lilian George",
+      "Titus Amodu Umoru",
+      "Acharu Faith Tony-Okeme"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9358",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9358",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253796769",
+    "title": "PRINCIPALS' PERCEPTIONS OF ARTIFICIAL INTELLIGENCE IN SCHOOL LEADERSHIP IN OGUN EAST SENATORIAL DISTRICT, OGUN STATE, NIGERIA",
+    "authors": [
+      "Hakeem Jimoh Edun",
+      "Damilare Olalekan Olukoya",
+      "Muyiwa Adeyemi"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9364",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9364",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253795095",
+    "title": "PERCEIVED INFLUENCE OF AI-POWERED TOOLS ON THE IMPLEMENTATION OF BUSINESS EDUCATION PROGRAMMES IN TERTIARY INSTITUTIONS IN EBONYI STATE",
+    "authors": [
+      "Lazarus Nwagwu",
+      "Emmanuel Unya Otu",
+      "David E. Abaa"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9367",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9367",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253795049",
+    "title": "EDUCATIONAL POLICY IMPLEMENTATION AND THE QUALITY OF BUSINESS EDUCATION PROGRAMMES IN TERTIARY INSTITUTIONS IN DELTA STATE, NIGERIA",
+    "authors": [
+      "Emily Akpeghughu",
+      "Israel Nnamdi Okudaye",
+      "Omovigho Clever Igberaharha"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9320",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9320",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253792952",
+    "title": "BUSINESS EDUCATION STUDENTS’ AWARENESS OF GREEN SKILLS FOR SUSTAINABLE BUSINESS PRACTICES IN RIVERS STATE UNIVERSITIES",
+    "authors": [
+      "Peace T. Tuwale",
+      "Nyemaekile Wogboroma"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9327",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9327",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253792872",
+    "title": "CRITICAL THINKING SKILLS AS A PREDICTOR OF PERCEIVED EMPLOYABILITY AMONG BUSINESS EDUCATION UNDERGRADUATES IN OGUN STATE-OWNED UNIVERSITIES",
+    "authors": [
+      "Abdulahi A. Mojeed",
+      "Margaret M. Dosunmu Dosunmu",
+      "Sobowale Nuratu TEMITAYO"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9337",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9337",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253792436",
+    "title": "LECTURERS’ PROFESSIONAL DEVELOPMENT FUNDING AND BUSINESS EDUCATION STUDENTS’ ACADEMIC PERFORMANCE: LECTURERS’ PERCEPTION IN IMO STATE, NIGERIA",
+    "authors": [
+      "Blessing Kelechi Iwu",
+      "Joseph Odia",
+      "Jonah M. Ajeka"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9359",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9359",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253790407",
+    "title": "EDUCATIONAL MANAGEMENT AND INSTRUCTIONAL SUPERVISION IN AWKA SOUTH PUBLIC SECONDARY SCHOOLS",
+    "authors": [
+      "Ngozi J. Akata",
+      "Ifeanyi A. Chukwudebelu",
+      "Chizoba F. Umerah",
+      "Mary-Joe I. Udenyi",
+      "Ozioma Christabel Okoli"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9317",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9317",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253789923",
+    "title": "SCHOOL LOCATION AND GENDER AS CORRELATES OF STUDENTS’ ACADEMIC ACHIEVEMENT IN UPPER BASIC EDUCATION LEVEL MATHEMATICS IN AWKA EDUCATION ZONE OF ANAMBRA STATE",
+    "authors": [
+      "Chris Okwuchukwu Obialor",
+      "Chikeluo Valentine Edochie",
+      "Ada Blessing Ojukwu",
+      "Nkiruka Ogechukwu Ofoegbu"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9335",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9335",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253788562",
+    "title": "ASSESSMENT OF THE INFLUENCE OF CCMAS IN PREPARING BUSINESS EDUCATION STUDENTS FOR RELEVANT JOB SKILLS IN A DIGITAL ERA",
+    "authors": [
+      "Lucy Udoka Dikeocha"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9322",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9322",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7253788489",
+    "title": "ARTIFICIAL INTELLIGENCE CHATBOT USE, LEARNING MOTIVATION AND MATHEMATICS PROBLEM-SOLVING SKILLS AMONG SENIOR SECONDARY SCHOOL STUDENTS",
+    "authors": [
+      "Toyin Odofin"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "NAU Journal of Technology and Vocational Education",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://journals.unizik.edu.ng/naujtved/article/view/9325",
+    "landing_url": "https://journals.unizik.edu.ng/naujtved/article/view/9325",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.7764/eure.52.155.01",
+    "title": "Aproximaciones a algunas cartografías de las emociones en el Bajo Atrato, Colombia",
+    "authors": [
+      "Carolina Saldarriaga-Cardona"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "EURE (Santiago)",
+    "abstract": "Existe una relación ineludible entre emoción, cuerpo y territorio; entre quien habita y lo habitado. En un contexto como el colombiano, marcado por una violencia sistemática que ha transformado los territorios en cuerpos heridos que necesitan ser sanados, y con la implementación parcial del Acuerdo de Paz firmado en 2016, surge un escenario altamente sensible para examinar el papel de las emociones en las nuevas relaciones espaciales y afectivas que se están estableciendo con los territorios. Este artículo explora la relación entre emociones, cuerpos y territorios en cuatro lugares del Bajo Atrato: Carmen del Darién, Marriaga, Triganá y Santa María de la Antigua del Darién, utilizando el viaje como método de aproximación. A través de talleres, entrevistas semiestructuradas, conversaciones informales y observaciones participantes, los ejercicios cartográficos resultantes muestran que las emociones son performativas, son un sistema de acontecimientos y acciones vinculados a un espacio que se habita.",
+    "doi": "10.7764/eure.52.155.01",
+    "open_access_url": "https://eure.cl/index.php/eure/article/download/EURE.52.155.01/3789",
+    "landing_url": "https://doi.org/10.7764/eure.52.155.01",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.71633/jshsp.2026.1224161",
+    "title": "Analysis of urban neighborhood criteria in order to provide new neighborhood divisions (Case study: Lasht-e-Nasha city, Rasht county)",
+    "authors": [
+      "Akbari Hasan",
+      "Reza Hassanpour Laskokelaye"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی",
+    "abstract": "محله ها به عنوان يكي از عناصر اصلي مديريت شهري از گذشته تا امروز مورد توجـه برنامه‌ريزان قرار گرفته‌اند. امروزه به دلایل گوناگونی ضوابط جدید برای تقسیم بندی محلات مورد استفاده قرارگرفته که تا حد قابل توجهی متفاوت از تقسیم بندی‌های تاریخی این محلات است. هدف از پژوهش حاضر ارائه الگوی محله بندی برنامه‌ریزی و تهیه اطلس تقسیمات فضایی شهر لشت نشاء است که برای رسیدن به این هدف از مطالعات اسنادی، مشاهدات میدانی و مصاحبه استفاده شده است. این تحقیق به لحاظ هدف کاربردی و از منظر روش توصیفی – تحلیلی است. گردآوري اطلاعات با استفاده از توزیع پرسشنامه در میان شهروندان لشت نشاء انجام شده است. معیارهای پژوهش بر اساس معیارها و اصول دستورالعمل محله بندی ابلاغی وزارت کشور و همچنین از طریق مشاهده و مصاحبه حضــوری و تهیه پرسشــنامه در میان اهالی محله‌ها مشخص شده و با بهره گیری از روش خوشه بندی، به ارائه محله بندی شهر مبادرت شده است. جامعه هدف، ساکنین هر محله بودند که با اســتفاده از روش کوکران به تعداد 376 نفر تعیین گردید. اعتبارتحقیق با اســتفاده از نظرات اصــلاحی صــاحب‌نظران و کارشـناسـان و پایایی آن از طریق آزمون آلفای کرونباخ به میزان 86/0 بدست آمد. روایی محتوایی پرسشنامه نیز با تأیید گروهی از متخصصان حوزه جغرافیا و برنامه‌ریزی شهری احراز شد . برای تحلیل اطلاعات از آمار مکانی و با استفاد ه از…",
+    "doi": "10.71633/jshsp.2026.1224161",
+    "open_access_url": "https://doi.org/10.71633/jshsp.2026.1224161",
+    "landing_url": "https://doi.org/10.71633/jshsp.2026.1224161",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.71633/jshsp.2026.1217581",
+    "title": "Analysis of Factors Affecting the Commodification of Rural Lands (Case Study: Rural area of Tehrandasht, Savojbolagh County)",
+    "authors": [
+      "Milad Naserzaeim",
+      "Vahid Reiahi",
+      "Parasto Salehpour"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی",
+    "abstract": "امروزه نواحی روستایی در مناطق مختلف جهان و کشور ایران تحت تأثیر عوامل مختلف سیاسی، اقتصادی، اجتماعی و فرهنگی دچار تحولات زیادی شده ‌است. تحولات مذکور هم در زمینه اجتماعی - اقتصادی و هم در زمینه کالبدی -فضایی می‌باشد. این تحولات به گونه‌ای می‌باشد که در برخی موارد ماهیت روستاها را دگرگون می‌سازد و ویژگی‌های اساسی نواحی روستایی را تغییر می‌دهد یا حتی از بین می‌برد. تحولات یاد شده هم جنبه مثبت و مفید و هم جنبه منفی و زیان‌بار دارند، در نتیجه این تحولات مواهب طبیعی و فرهنگ نواحی روستایی به کالایی تبدیل شده که خریدوفروش می‌شود. بدین ترتیب زمین‌های روستایی کاربری اقتصادی خود را از دست داده و به اصطلاح «کالایی» شده ‌است. پدیده «کالایی شدن» در نواحی روستایی پیراشهری نسبت به روستاهایی که فاصله بیشتری تا شهر دارند پررنگ‌تر است؛ زیرا روستاهای پیراشهری تحت تأثیر شهرهای اطراف خود قرار دارند و در اینجا رابطه متقابل شهر و روستا موجب تحولات زیادی در نواحی روستایی می‌گردد. پژوهش حاضر با هدف شناسایی عوامل و سازوکارهای اثرگذار بر کالایی شدن زمین در ناحیه روستایی پیراشهری تهراندشت انجام شده است. این پژوهش با توجه به هدف آن کاربردی و از نظر روش، در راستای استراتژی استقرایی - قیاسی، کیفی بوده است. ابزار گردآوری داده‌ها با توجه به ماهیت پژوهش مصاحبه عمیق و روش نمونه‌گیری هدفمند بوده و برای تحلیل…",
+    "doi": "10.71633/jshsp.2026.1217581",
+    "open_access_url": "https://doi.org/10.71633/jshsp.2026.1217581",
+    "landing_url": "https://doi.org/10.71633/jshsp.2026.1217581",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.71633/jshsp.2026.1216795",
+    "title": "Analyzing the Role of Urban Third Places in Enhancing the Environmental Quality of Qazvin City",
+    "authors": [
+      "Ali Reza Rahmani",
+      "Saeid Mohamadpouri",
+      "Tarlan Zarneshaniasl",
+      "Marzieh Habibzadeh Meybodi"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی",
+    "abstract": "فضاهای شهری نقش مهمی در زندگی اجتماعی، اقتصادی، فرهنگی و حتی هویتی شهروندان ایفا می‌کنند و کیفیت محیطی این فضاها بر تعاملات اجتماعی، سلامت روانی و احساس تعلق افراد تأثیرگذار است. در این میان، مکان‌های سوم شهری—فضاهایی فراتر از خانه و محل کار که امکان تعامل، اجتماعی‌سازی، گذران اوقات فراغت و تجربه جمعی را فراهم می‌کنند—به عنوان عامل کلیدی ارتقای کیفیت محیطی و زندگی شهری شناخته می‌شوند. در شهر قزوین، با توجه به رشد سریع جمعیتی، محدودیت فضاهای عمومی و مسائل زیست‌محیطی، توجه به عملکرد و کارکرد این مکان‌ها اهمیت دوچندان دارد. هدف پژوهش حاضر، تحلیل نقش مکان‌های سوم در ارتقای کیفیت محیطی شهر قزوین و شناسایی مؤلفه‌های مؤثر بر این فرآیند پیچیده بود. این مطالعه از نوع کاربردی و توصیفی-تحلیلی با استفاده از روش‌های میدانی دقیق انجام شد. داده‌ها از طریق پرسشنامه محقق‌ساخته در میان ۳۹۰ نفر از ساکنان چهار منطقه شهرداری قزوین جمع‌آوری گردید و تحلیل آماری با استفاده از نرم‌افزارهای SPSS و Smart PLS انجام شد. نتایج تحلیل واریانس یک‌طرفه نشان داد که کیفیت محیطی در مناطق مختلف شهر تفاوت معناداری دارد و مناطق مرکزی و تاریخی شهر، از جمله سبزه‌میدان و سعدالسلطنه، بالاترین کیفیت محیطی را دارند. مدل معادلات ساختاری نیز بیانگر تأثیر مستقیم و معنادار مکان‌های سوم بر کیفیت محیطی (β=0.722, R²=0.755) بود.…",
+    "doi": "10.71633/jshsp.2026.1216795",
+    "open_access_url": "https://doi.org/10.71633/jshsp.2026.1216795",
+    "landing_url": "https://doi.org/10.71633/jshsp.2026.1216795",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.71633/jshsp.2026.1214751",
+    "title": "Pathology of the Housing Planning System for Low-Income Groups with a Livability Approach in Kermanshah City",
+    "authors": [
+      "Majid Sharifi",
+      "Akbar Abdollahzadeh Taraf",
+      "Dariush Sattarzadeh",
+      "Habib Shahhoseini"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی",
+    "abstract": "مسکن عنصری مرکزی است که قادر است توسعه اقتصادی، محیط زیست و رفاه اجتماعی را در دستیابی به جامعه و محیط زیست پایدار به یکدیگر پیوند دهد. پایداری با توسعه مسکن به دست می آید؛ به طوری که امکان ارتقای عدالت اجتماعی رشد تولیدات اقتصادی و ترویج حفاظت از محیط زیست، با برنامه ریزی ساخت، طراحی و مدیریت آن عملی شود . مسکن به‌عنوان یکی از ارکان اصلی توسعه پایدار شهری، نقشی اساسی در ارتقای کیفیت زندگی و تحقق عدالت اجتماعی دارد. گروه‌های کم‌درآمد به‌دلیل محدودیت‌های اقتصادی، ناپایداری درآمد، و دسترسی نابرابر به خدمات، بیش از دیگران در معرض آسیب‌های مسکونی و محرومیت شهری قرار دارند. پژوهش حاضر با هدف آسیب‌شناسی نظام برنامه‌ریزی مسکن گروه‌های کم‌درآمد با رویکرد زیست‌پذیری در شهر کرمانشاه انجام شده است. رویکرد تحقیق تطبیقی بوده و با بهره‌گیری از داده‌های پیمایشی، دو پروژه مسکن مهر این شهر به‌عنوان مطالعات موردی بررسی و مقایسه شدند. ابزار گردآوری داده‌ها پرسشنامه محقق‌ساخته بود که پایایی و روایی آن تأیید شد. داده‌ها با استفاده از نرم‌افزار SPSS و آزمون فریدمن تحلیل گردید. یافته‌ها نشان داد شاخص‌های کالبدی-فیزیکی در اولویت نخست آسیب‌پذیری قرار دارند، سپس شاخص‌های مدیریتی-نهادی، مطلوبیت و سازگاری، توسعه میان‌افزا و عدالت و تساوی به‌ترتیب در رتبه‌های بعدی قرار گرفتند. همچنین رعایت تراکم ساختمانی،…",
+    "doi": "10.71633/jshsp.2026.1214751",
+    "open_access_url": "https://doi.org/10.71633/jshsp.2026.1214751",
+    "landing_url": "https://doi.org/10.71633/jshsp.2026.1214751",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.71633/jshsp.2026.1214464",
+    "title": "Identifying factors affecting financing approaches and sustainable revenue sources of the municipality (Case study: NAZARABAD Municipality, Karaj)",
+    "authors": [
+      "Hosein Alizade",
+      "Hossein Mojtabazadeh",
+      "Ali Asghar Rezvani"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی",
+    "abstract": "شهرداری به‌عنوان یک نهاد عمومی عهده‌دار مدیریت شهری و تامین‌کننده خدمات و نیازهای اساسی شهروندان می‌باشد. بنابراین کسب درآمد، تامین و تبیین منابع مالی شهری به منظور ایجاد کالا و خدمات مورد نیاز شهروندان، ضمن اینکه یکی از اهداف اساسی هرجامعه شهری است، در شرایط کیفی زندگی شهروندان نیز تاثیر دارد. راه‌های درآمدی باید درجهت کاهش هزینه‌ها مورد توجه مدیران شهری باشد. بنابراين لزوم شناسايي عوامل موثر بر منابع درآمدي پايدار شهر نظرآباد و درآمد شهرداري اين شهر به سمت منابع پايدار و قابل وصول وجود دارد. پژوهش حاضر کاربردی و روش بررسی آن روش پیمایش یا توصیفی‌تحلیلی با پرسشنامه محقق‌ساخته، اسنادی یا کتابخانه‌ای، تحلیل طیف مطلوبیت ،تحلیل عاملی و همبستگی و رگرسیون است. متغیر مستقل: منابع درآمدی شهرداری و متغیر وابسته:توسعه پایدار شهری می‌باشند. این پژوهش شامل یک فرضیه اصلی و 9 فرضیه فرعی است. نتایج این پژوهش نشان می‌دهند که در واقع تامین و افزایش منابع درآمدی شهرداری شهر نظرآباد کرج می‌تواند باعث تحقق پایداری منابع در راستای توسعه شهری شود و درآمدهای ناشي از عوارض عمومي شهرداری، بهای خدمات و درآمد موسسات انتفاعي، درآمد حاصله از وجوه و اموال، اعانات و كمك‌هاي اعطايي دولت و سازمان‌ها به شهرداري در تحقق توسعه پایدار شهری موثر است. همچنین تفاوت معناداری در منابع درآمدی شهرداری در راستای تحقق توسعه…",
+    "doi": "10.71633/jshsp.2026.1214464",
+    "open_access_url": "https://doi.org/10.71633/jshsp.2026.1214464",
+    "landing_url": "https://doi.org/10.71633/jshsp.2026.1214464",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.71633/jshsp.2026.1204995",
+    "title": "An analysis of the requirements for realizing a smart city in Iranian metropolises (Case study: Kerman metropolis)",
+    "authors": [
+      "Ali Mohammad pouraghdam",
+      "علی پناهی",
+      "Ali Azar"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی",
+    "abstract": "مقدمه: یکی از مفاهیم جدید جهت مقابله با چالش‌های کنونی شهرها در عرصه‌ی برنامه‌ریزی شهری، توسعه‌ی شهر هوشمند است که در طول سال‌های اخیر توجه زیادی را به خود جلب کرده است. در این میان یکی از پایه‌های اساسی تحقق شهر هوشمند دسترسی به اطلاعات در زمان واقعی در زمینه‌ی الزامات برنامه‌ریزی این نوع شهر و تدوین اقدامات در این راستا می‌باشد. هدف : با توجه به ضرورت بررسی الزامات تحقق شهر هوشمند در راستای برنامه‌ریزی هوشمندسازی شهرها، پژوهش حاضر با هدف تحلیل الزامات تحقق شهر هوشمند در کلان‌شهر کرمان نگارش شده است. روش پژوهش: روش تحقیق در پژوهش حاضر آمیخته (کمی و کیفی) با هدف کاربردی و ماهیت آن تحلیلی-اکتشافی می‌باشد که در راستای تجزیه و تحلیل اطلاعات از مدل تحلیل عاملی اکتشافی در نرم‌افزار SPSS استفاده شده است. جامعه‌ی آماری تحقیق نیز شامل مدیران، مسئولان و نخبگان دانشگاهی کلان‌شهر کرمان می‌باشد که با توجه به مشخص نبودن تعداد جامعه‌ی آماری، حجم نمونه با استفاده از روش کوهن 100 نفر تعیین شده است. یافته‌ها: یافته‌های تحقیق نشان می‌دهد که الزامات تحقق شهر هوشمند کرمان در قالب 5 دسته‌ی اصلی مدیریتی–نهادی، زیست‌محیطی، اقتصادی، فناوری و خلاقیت و اجتماعی قابل تقسیم‌بندی بوده که به ترتیب ارزش ویژه‌ی آن‌ها 713/5، 420/3، 945/2، 531/2 و 724/1 می‌باشد. این 5 عامل مجموعاً 732/74 درصد واريانس كل متغيرها یا…",
+    "doi": "10.71633/jshsp.2026.1204995",
+    "open_access_url": "https://doi.org/10.71633/jshsp.2026.1204995",
+    "landing_url": "https://doi.org/10.71633/jshsp.2026.1204995",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.63822/x9gc6h52",
+    "title": "Pengalaman Hidup Siswa dalam Menghafal Surah-Surah Pendek Juz ‘Amma melalui Pembelajaran Al-Qur’an Metode Ummi di MTs Ibnu Khaldun Balikpapan",
+    "authors": [
+      "Amalia Alfajriani",
+      "Iskandar Yusuf"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Sujud: Jurnal Agama, Sosial dan Budaya",
+    "abstract": "",
+    "doi": "10.63822/x9gc6h52",
+    "open_access_url": "https://ojs.indopublishing.or.id/index.php/sujud/article/view/1583",
+    "landing_url": "https://ojs.indopublishing.or.id/index.php/sujud/article/view/1583",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.63822/shek4n83",
+    "title": "Safety Climate and Employee Safety Behavior: The Mediating Role of Safety Motivation in Upstream Oil and Gas Operations",
+    "authors": [
+      "Putri Yasmin Aurelia Ramadhani",
+      "Sugeng Raharjo"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Ekopedia: Jurnal Ilmiah Ekonomi",
+    "abstract": "",
+    "doi": "10.63822/shek4n83",
+    "open_access_url": "https://indojurnal.com/index.php/ekopedia/article/view/6274",
+    "landing_url": "https://indojurnal.com/index.php/ekopedia/article/view/6274",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.63822/jejakdigital.v3i1.6269",
+    "title": "Ngejalang Kubokh: Kearifan Lokal Masyarakat Lampung Saibatin Pesisir Barat",
+    "authors": [
+      "Sania Sania",
+      "Sinta Feby Susiana",
+      "Shafira Madaniah",
+      "Satrio Budi Utomo",
+      "Novriawan Syaputra",
+      "Alzhar Sihab"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Jejak digital: Jurnal Ilmiah Multidisiplin",
+    "abstract": "",
+    "doi": "10.63822/jejakdigital.v3i1.6269",
+    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6269",
+    "landing_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6269",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.63822/jejakdigital.v3i1.6266",
+    "title": "Pengalaman dan Tantangan Guru dalam Mengelola Pembelajaran Serta Menghadapi Keberagaman Karakteristik Peserta Didik di SMP Negeri 4 Padangsidimpuan",
+    "authors": [
+      "Dhafi Indara",
+      "Sazkya R Ramadhani Nasution",
+      "Ashari Harahap",
+      "Sultan Pasha Arridho Tanjung",
+      "Nur Salimah Harahap",
+      "Sitia Sari Rambe",
+      "Nurmalia Syahfitri",
+      "Syafnan Syafnan"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Jejak digital: Jurnal Ilmiah Multidisiplin",
+    "abstract": "",
+    "doi": "10.63822/jejakdigital.v3i1.6266",
+    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6266",
+    "landing_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6266",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.58764/j.im.2026.7.288",
+    "title": "Analisis Pengelolaan dan Kendala Pelaksanaan Pembelajaran Inklusif pada Sekolah Dasar di SDN 117 Pekanbaru",
+    "authors": [
+      "Liza Lestari",
+      "Erlisnawati Erlisnawati",
+      "Hendri Marhadi"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "AL-IMAM: Journal on Islamic Studies, Civilization and Learning Societies",
+    "abstract": "",
+    "doi": "10.58764/j.im.2026.7.288",
+    "open_access_url": "https://doi.org/10.58764/j.im.2026.7.288",
+    "landing_url": "https://doi.org/10.58764/j.im.2026.7.288",
+    "cited_by_count": 0,
+    "license": "cc-by-sa"
+  },
+  {
+    "id": "doi:10.48734/akofena.n022.vol.2.07.2026",
+    "title": "Conducta Identitaria y Sistema de Valores Generacionales en las Paremias Wolof",
+    "authors": [
+      "Mame Couna Mbaye"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Akofena revue scientifique des Sciences du Langage Lettres Langues & de la Communication",
+    "abstract": "Resumen: Senegal es un país multilingüe en el que conviven lenguas nacionales (wolof, serer, pular, joola, mandinga, soninke, etc.), oficial (francesa), extranjeras (árabe, española, inglesa, etc.). Esta diversidad lingüística hace que los senegaleses son mayoritariamente bilingües o multilingües con el wolof como lengua vehicular, es decir, la que sirve de lengua de comunicación para locutores de lenguas maternas diferentes. En efecto, el wolof es a la vez una lengua y una etnia. Como etnia, representa el 45% de la población senegalesa estimada a más de 19 millones de habitantes (cenco ANSD, 2025). Como lengua es la más hablada en el país con una tasa del 90% de la población total aunque no es el idioma oficial del país que es el francés. Ambos papeles que desempeña el wolof coinciden con la naturaleza de las paremias, esto es, reflejo de una lengua y una cultura. A partir de allí, estudiar paremias de una lengua es entrar de lleno en la cultura del grupo social creador de dichos enunciados sentenciosos. Basándonos en paremias wolof, la meta principal de este artículo es cuestionarnos sobre las relaciones generacionales que constituyen uno de los pilares que ha forjado al pueblo…",
+    "doi": "10.48734/akofena.n022.vol.2.07.2026",
+    "open_access_url": "https://www.revueakofena.com/wp-content/uploads/2026/12/07-D22v03-23-Mame-Couna-MBAYE_71-80.pdf",
+    "landing_url": "https://doi.org/10.48734/akofena.n022.vol.2.07.2026",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.32509/dinamika.v12i1.6828",
+    "title": "Strategi Kampanye Komunikasi Publik Satgas Covid-19 Nasional dalam Penanganan Covid-19",
+    "authors": [
+      "Sonta Frisca Manalu",
+      "Mediana Handayani"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Jurnal Dinamika Ilmu Komunikasi",
+    "abstract": "",
+    "doi": "10.32509/dinamika.v12i1.6828",
+    "open_access_url": "https://journal.moestopo.ac.id/index.php/dinamika/article/download/6828/2426",
+    "landing_url": "https://doi.org/10.32509/dinamika.v12i1.6828",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.31933/wb8ndc82",
+    "title": "Keadilan Restoratif dalam Penanganan Tindak Pidana Narkotika dalam rangka Mewujudkan Pemidanaan berbasis Kemanfaatan",
+    "authors": [
+      "Gabriel D. C Pekade",
+      "Christin Septina Basani"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "UNES Law Review",
+    "abstract": "Permasalahan penanganan tindak pidana narkotika di Indonesia masih menunjukkan dominannya pendekatan represif melalui pidana penjara terhadap penyalahguna narkotika. Dalam praktiknya, pengguna narkotika yang seharusnya dipandang sebagai korban penyalahgunaan sering kali diproses dan dipidana layaknya pelaku peredaran gelap narkotika. Kondisi ini menimbulkan berbagai persoalan, seperti overkapasitas lembaga pemasyarakatan, tidak optimalnya proses pemulihan bagi penyalahguna, serta tingginya potensi residivisme. Padahal, “Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika” telah memberikan ruang bagi rehabilitasi medis dan sosial, yang kemudian diperkuat melalui “Undang-Undang Nomor 1 Tahun 2023 tentang KUHP” dengan pendekatan double track system dan keadilan restoratif yang menitikberatkan pada pemulihan serta kemanfaatan hukum. Penelitian ini menggunakan metode yuridis normatif, yaitu metode penelitian hukum yang dilakukan melalui pengkajian terhadap norma-norma hukum positif dengan menelaah bahan hukum primer, sekunder, dan tersier. Pendekatan penelitian dilakukan dengan menganalisis ketentuan dalam “Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika”, “Undang-Undang Nomor 1…",
+    "doi": "10.31933/wb8ndc82",
+    "open_access_url": "https://review-unes.com/law/article/download/2711/2195",
+    "landing_url": "https://review-unes.com/law/article/view/2711",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.31933/n4ghwv52",
+    "title": "Perlindungan Hukum Bagi Nasabah Terhadap Penyalahgunaan Data Pribadi Dalam Transaksi Perbankan Digital",
+    "authors": [
+      "Andi Riady Saputra",
+      "Mulida Hayati",
+      "Syamhudian Noor",
+      "Kristian"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "UNES Law Review",
+    "abstract": "Penyalahgunaan data pribadi dalam transaksi perbankan digital merupakan isu strategis yang mengancam privasi dan kepercayaan nasabah di tengah pesatnya digitalisasi layanan keuangan. Fenomena ini tidak hanya menimbulkan kerugian materiil dan imateriil, tetapi juga menggerus kepercayaan masyarakat terhadap ekosistem perbankan digital. Kondisi ini diperburuk oleh belum adanya payung hukum yang komprehensif, lemahnya pengawasan, serta keterbatasan kapasitas sumber daya manusia dan literasi digital dalam industri perbankan. Meskipun studi terdahulu telah menyoroti kelemahan regulasi dan pengawasan internal, pendekatan yang ada masih bersifat parsial dan belum mengintegrasikan aspek hukum, teknologi, dan edukasi secara menyeluruh. Penelitian ini bertujuan untuk merumuskan model perlindungan hukum yang adaptif dan efektif bagi nasabah terhadap penyalahgunaan data pribadi. Melalui pendekatan perundang-undangan dan konseptual, penelitian ini menganalisis sinergi ideal antara otoritas pengawas, institusi perbankan, dan konsumen untuk menciptakan sistem pertahanan data yang kokoh. Signifikansi penelitian terletak pada penyediaan rekomendasi operasional yang dapat diimplementasikan untuk…",
+    "doi": "10.31933/n4ghwv52",
+    "open_access_url": "https://review-unes.com/law/article/download/2631/2193",
+    "landing_url": "https://review-unes.com/law/article/view/2631",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.30862/jri.v6i3.116",
+    "title": "Mapping the research gap in AI ethics in education: A bibliometric analysis 2010–2026",
+    "authors": [
+      "Alex Alex",
+      "Nesliani Paotonan",
+      "Ikrima Maulida",
+      "Muhammad Muslim Hidayatulloh",
+      "Prince Clinton Immanuel Christian Damanik",
+      "Yektie Nurprayoga LM.",
+      "Aslamiah Aslamiah",
+      "Dwi Eka Nuraini"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Journal of Research in Instructional",
+    "abstract": "",
+    "doi": "10.30862/jri.v6i3.116",
+    "open_access_url": "https://ejournal-fkip.unipa.ac.id/index.php/jri/article/download/116/131",
+    "landing_url": "https://doi.org/10.30862/jri.v6i3.116",
+    "cited_by_count": 0,
+    "license": "cc-by-sa"
+  },
+  {
+    "id": "doi:10.1108/sl-09-2026-0451",
+    "title": "The leadership honeymoon effect: leadership evaluations, performance signals, and rector survival",
+    "authors": [
+      "Cedric Bardowieck",
+      "Joachim Prinz"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Strategy and Leadership",
+    "abstract": "Purpose Leadership transitions invite expectations of organizational renewal, although institutional outcomes may take time to reflect new leadership. This study examines whether newly appointed university rectors receive more favorable evaluations, how observable performance signals vary across rector tenure, and whether evaluations are associated with subsequent turnover. Design/methodology/approach The authors analyze German universities from 2009–2026, using 832 leadership evaluations of 140 rectors linked to a broader panel of 1,476 university-year observations. They estimate rector and university fixed-effects models and discrete-time hazard models of subsequent rector turnover. Findings Leadership evaluations are more favorable during early rector tenure, particularly in the first two years. This association remains statistically significant after controlling for institutional prestige and performance indicators. They find no statistically significant contemporaneous honeymoon associations with university rankings or third-party funding. However, these estimates do not establish that performance effects are absent. Less favorable evaluations are associated with a higher…",
+    "doi": "10.1108/sl-09-2026-0451",
+    "open_access_url": "https://www.emerald.com/sl/article-pdf/doi/10.1108/SL-09-2026-0451/12045524/sl-09-2026-0451en.pdf",
+    "landing_url": "https://doi.org/10.1108/sl-09-2026-0451",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.1108/ijccsm-06-2025-0173",
+    "title": "Disenchantment and empowerment: discourse power struggles in global climate communication in the AI era",
+    "authors": [
+      "Mingxuan Li"
+    ],
+    "published_date": "2026-12-22",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "International Journal of Climate Change Strategies and Management",
+    "abstract": "Purpose As is shown, the dual roles of artificial intelligence (AI) technologies have become increasingly prominent with their penetration in the field of global climate governance. On the one hand, AI drives data-based solutions to unravel the complexities of the climate system, achieving cognitive “disenchantment.” On the other hand, AI technologies further exacerbate the technological divide and reshape the discourse power dynamics among countries in the realm of climate communication. The purpose of this research is to reveal the empowerment mechanisms of AI on climate communication discourse power and its effects on power restructuring, drawing on 632 news texts published on the official website of the United Nations Framework Convention on Climate Change (UNFCCC) from 2021 to 2025, Gephi network analysis and media philosophy theories. Design/methodology/approach The research reveals that: first, the technology-leading entities – China, the European Union and the United States – leverage their AI advantages to secure the core nodes of the network, thereby establishing a global climate discourse system characterized by a closed loop of “data–algorithm–power.” Second, AI…",
+    "doi": "10.1108/ijccsm-06-2025-0173",
+    "open_access_url": "https://www.emerald.com/ijccsm/article-pdf/doi/10.1108/IJCCSM-06-2025-0173/12045517/ijccsm-06-2025-0173en.pdf",
+    "landing_url": "https://doi.org/10.1108/ijccsm-06-2025-0173",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
     "id": "doi:10.25148/lawrev.21.2.14",
     "title": "The Functional Denial of Education: Legal and Policy Implications of Rescinding the Sensitive Locations Policy and the Case For Congressional Codification",
     "authors": [
@@ -169,7 +885,7 @@
     "venue": "Jejak digital: Jurnal Ilmiah Multidisiplin",
     "abstract": "",
     "doi": "10.63822/jejakdigital.v3i1.6258",
-    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6258",
+    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/download/6258/5327",
     "landing_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6258",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -188,14 +904,14 @@
     "venue": "Jejak digital: Jurnal Ilmiah Multidisiplin",
     "abstract": "",
     "doi": "10.63822/jejakdigital.v3i1.6247",
-    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6247",
+    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/download/6247/5324",
     "landing_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6247",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
   },
   {
     "id": "doi:10.63822/jejakdigital.v3i1.6189",
-    "title": "Implementasi Kurikulum Merdeka dean Pemanfaatan Buku Teks Kelas XI SMAN 8 Balikpapan",
+    "title": "Implementasi Kurikulum Merdeka dan Pemanfaatan Buku Teks Kelas XI SMAN 8 Balikpapan",
     "authors": [
       "Enisa Febriyani",
       "Shabrina Shafaa Riawan",
@@ -210,7 +926,7 @@
     "venue": "Jejak digital: Jurnal Ilmiah Multidisiplin",
     "abstract": "",
     "doi": "10.63822/jejakdigital.v3i1.6189",
-    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6189",
+    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/download/6189/5319",
     "landing_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6189",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -232,7 +948,7 @@
     "venue": "Jejak digital: Jurnal Ilmiah Multidisiplin",
     "abstract": "",
     "doi": "10.63822/jejakdigital.v3i1.6188",
-    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6188",
+    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/download/6188/5320",
     "landing_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6188",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -251,7 +967,7 @@
     "venue": "Aksi Kita: Jurnal Pengabdian kepada Masyarakat",
     "abstract": "",
     "doi": "10.63822/aksikita.v2i6.6231",
-    "open_access_url": "https://indojurnal.com/index.php/aksikita/article/view/6231",
+    "open_access_url": "https://indojurnal.com/index.php/aksikita/article/download/6231/5318",
     "landing_url": "https://indojurnal.com/index.php/aksikita/article/view/6231",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -273,7 +989,7 @@
     "venue": "Aksi Kita: Jurnal Pengabdian kepada Masyarakat",
     "abstract": "",
     "doi": "10.63822/aksikita.v2i6.6229",
-    "open_access_url": "https://indojurnal.com/index.php/aksikita/article/view/6229",
+    "open_access_url": "https://indojurnal.com/index.php/aksikita/article/download/6229/5317",
     "landing_url": "https://indojurnal.com/index.php/aksikita/article/view/6229",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -293,7 +1009,7 @@
     "venue": "Aksi Kita: Jurnal Pengabdian kepada Masyarakat",
     "abstract": "",
     "doi": "10.63822/aksikita.v2i6.6228",
-    "open_access_url": "https://indojurnal.com/index.php/aksikita/article/view/6228",
+    "open_access_url": "https://indojurnal.com/index.php/aksikita/article/download/6228/5316",
     "landing_url": "https://indojurnal.com/index.php/aksikita/article/view/6228",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -336,7 +1052,7 @@
     "venue": "Educational Journal",
     "abstract": "",
     "doi": "10.63822/4zv1f972",
-    "open_access_url": "https://indojurnal.com/index.php/edu/article/view/6215",
+    "open_access_url": "https://indojurnal.com/index.php/edu/article/download/6215/5325",
     "landing_url": "https://indojurnal.com/index.php/edu/article/view/6215",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -371,7 +1087,7 @@
     "venue": "Educational Journal",
     "abstract": "",
     "doi": "10.63822/28jh3w43",
-    "open_access_url": "https://indojurnal.com/index.php/edu/article/view/6236",
+    "open_access_url": "https://indojurnal.com/index.php/edu/article/download/6236/5312",
     "landing_url": "https://indojurnal.com/index.php/edu/article/view/6236",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -408,7 +1124,7 @@
     "venue": "Jurnal Ilmiah Ekonomi dan Manajemen Indonesia",
     "abstract": "",
     "doi": "10.63822/0skjan33",
-    "open_access_url": "https://indojurnal.com/index.php/jiemi/article/view/6238",
+    "open_access_url": "https://indojurnal.com/index.php/jiemi/article/download/6238/5313",
     "landing_url": "https://indojurnal.com/index.php/jiemi/article/view/6238",
     "cited_by_count": 0,
     "license": "cc-by-nc-sa"
@@ -444,6 +1160,26 @@
     "doi": "10.63313/ijed.9127",
     "open_access_url": "https://doi.org/10.63313/ijed.9127",
     "landing_url": "https://doi.org/10.63313/ijed.9127",
+    "cited_by_count": 0,
+    "license": "cc-by-sa"
+  },
+  {
+    "id": "doi:10.58764/j.im.2026.7.286",
+    "title": "Membangun Karakter Islami Melalui Penerapan Unggah-Ungguh Basa Jawa",
+    "authors": [
+      "Rustanto Rustanto",
+      "Arini Arini",
+      "Muhamad Fikri Aththoriq",
+      "Septiana Tentiasih"
+    ],
+    "published_date": "2026-12-21",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "AL-IMAM: Journal on Islamic Studies, Civilization and Learning Societies",
+    "abstract": "",
+    "doi": "10.58764/j.im.2026.7.286",
+    "open_access_url": "https://doi.org/10.58764/j.im.2026.7.286",
+    "landing_url": "https://doi.org/10.58764/j.im.2026.7.286",
     "cited_by_count": 0,
     "license": "cc-by-sa"
   },
@@ -487,6 +1223,60 @@
     "landing_url": "https://doi.org/10.5861/ijrse.2026.26236",
     "cited_by_count": 0,
     "license": null
+  },
+  {
+    "id": "doi:10.54629/jli.v23i4.1648",
+    "title": "Reformasi Politik Hukum Legislasi Daerah dalam Konteks Partisipasi Digital dan Kedangkalan Informasi",
+    "authors": [
+      "Hermawan Prasojo",
+      "Syarafina Dyah Amalia",
+      "Muhammad Ikhsan Lubis",
+      "Euodia Syafela Lumempow"
+    ],
+    "published_date": "2026-12-21",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Jurnal Legislasi Indonesia",
+    "abstract": "",
+    "doi": "10.54629/jli.v23i4.1648",
+    "open_access_url": "https://doi.org/10.54629/jli.v23i4.1648",
+    "landing_url": "https://doi.org/10.54629/jli.v23i4.1648",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.5281/zenodo.25464439",
+    "title": "Yapay Zekâ Çağında Dijital Diplomasi ve Devlet Egemenliği: Uluslararası Hukukta İsnat, Müdahale Yasağı ve Devletlerin Sorumluluğu",
+    "authors": [
+      "Bilal Tanrıverdi"
+    ],
+    "published_date": "2026-12-21",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "abstract": "",
+    "doi": "10.5281/zenodo.25464439",
+    "open_access_url": "https://doi.org/10.5281/zenodo.25464439",
+    "landing_url": "https://doi.org/10.5281/zenodo.25464439",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.5281/zenodo.25463489",
+    "title": "Umutlar ve Arzular da Kapitalizmle İlişkili mi? Çevirmenlerin Gözünden İşlerin Geleceği (II)",
+    "authors": [
+      "Azer Kılıç"
+    ],
+    "published_date": "2026-12-21",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "abstract": "Bazı çevirmenler teknolojik değişime uyum sağlayarak ayakta kalacaklarına inanıyor, bazıları ise otomasyonun insanları angaryadan kurtaracağı bir dünya hayal ediyor. Bu yazı, korku gibi umut ve arzuların da kapitalizm anlatılarıyla ilişkili olduğunu gösteriyor.",
+    "doi": "10.5281/zenodo.25463489",
+    "open_access_url": "https://doi.org/10.5281/zenodo.25463489",
+    "landing_url": "https://doi.org/10.5281/zenodo.25463489",
+    "cited_by_count": 0,
+    "license": "cc-by"
   },
   {
     "id": "doi:10.5281/zenodo.24698132",
@@ -651,6 +1441,57 @@
     "landing_url": "https://doi.org/10.37016/mr-2020-222",
     "cited_by_count": 0,
     "license": "cc-by"
+  },
+  {
+    "id": "doi:10.33189/v2i29.120",
+    "title": "ТЕОРЕТИКО-МЕТОДОЛОГІЧНІ ОСНОВИ ФОРМУВАННЯ ІНКЛЮЗИВНОГО ОСВІТНЬОГО СЕРЕДОВИЩА В КОНТЕКСТІ ЕРГОНОМІЧНОГО ПІДХОДУ",
+    "authors": [
+      "Юлія Шевченко"
+    ],
+    "published_date": "2026-12-21",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Освіта осіб з особливими потребами: шляхи розбудови",
+    "abstract": "",
+    "doi": "10.33189/v2i29.120",
+    "open_access_url": "https://doi.org/10.33189/v2i29.120",
+    "landing_url": "https://doi.org/10.33189/v2i29.120",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.33189/v2i29.108",
+    "title": "ІСТОРИКО-ПЕДАГОГІЧНІ ПЕРЕДУМОВИ СТАНОВЛЕННЯ ЛОГОПЕДИЧНОЇ ДОПОМОГИ В ГАЛИЧИНІ (1830–1918 РР.)",
+    "authors": [
+      "Kateryna Kostak"
+    ],
+    "published_date": "2026-12-21",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Освіта осіб з особливими потребами: шляхи розбудови",
+    "abstract": "",
+    "doi": "10.33189/v2i29.108",
+    "open_access_url": "https://doi.org/10.33189/v2i29.108",
+    "landing_url": "https://doi.org/10.33189/v2i29.108",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.33189/v2i29.107",
+    "title": "ПОЗАШКІЛЬНА ОСВІТА В СИСТЕМІ МІЖДИСЦИПЛІНАРНОГО СУПРОВОДУ ДІТЕЙ З ОСОБЛИВИМИ ОСВІТНІМИ ПОТРЕБАМИ: РЕГІОНАЛЬНІ ВИКЛИКИ ТА ПЕРСПЕКТИВИ",
+    "authors": [
+      "Вікторія Коваленко"
+    ],
+    "published_date": "2026-12-21",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Освіта осіб з особливими потребами: шляхи розбудови",
+    "abstract": "",
+    "doi": "10.33189/v2i29.107",
+    "open_access_url": "https://doi.org/10.33189/v2i29.107",
+    "landing_url": "https://doi.org/10.33189/v2i29.107",
+    "cited_by_count": 0,
+    "license": null
   },
   {
     "id": "doi:10.25148/lawrev.21.2.8",
@@ -818,6 +1659,25 @@
     "license": null
   },
   {
+    "id": "doi:10.24093/awej/vs.15",
+    "title": "Making an Institutionally Adopted Publisher Platform Work: Teacher Agency and Hidden Labor in Vietnamese EFL Higher Education",
+    "authors": [
+      "Nguyen Thien Duyen Ngo",
+      "Nguyễn Hà Thảo Mi",
+      "Tham My Duong"
+    ],
+    "published_date": "2026-12-21",
+    "domain": "social-sciences",
+    "source": "openalex",
+    "venue": "Arab World English Journal",
+    "abstract": "",
+    "doi": "10.24093/awej/vs.15",
+    "open_access_url": "https://doi.org/10.24093/awej/vs.15",
+    "landing_url": "https://doi.org/10.24093/awej/vs.15",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
     "id": "doi:10.24093/awej/vs.11",
     "title": "Metaphorical Identity Repertoires in Student Graduation Speeches in Elaborating Agency, Achievement, Belonging, and Future Orientation",
     "authors": [
@@ -907,7 +1767,7 @@
       "Jan Merna",
       "Graeme Moad",
       "Tien Quach",
-      "Cassandra Lydon",
+      "Cassandra K. Lydon",
       "Jane E. Wissinger",
       "Michael Walter"
     ],
@@ -1003,842 +1863,20 @@
     "license": "cc-by-nc-nd"
   },
   {
-    "id": "doi:10.69023/026c9779",
-    "title": "BEYOND THE CLASSROOM, WITHIN NATURE: EXPLORING LEADERSHIP, TEAM BUILDING AND MANAGERIAL DEVELOPMENT THROUGH SUSTAINABLE OUTBOUND TRAINING",
+    "id": "doi:10.1017/s0960777326102355",
+    "title": "A Welfare State in the Borderland: The Case of Western Ukraine, 1944–53",
     "authors": [
-      "Nanda Kishore Shetty",
-      "L. Gandhi"
+      "Iryna Sklokina"
     ],
-    "published_date": "2026-12-20",
+    "published_date": "2026-12-21",
     "domain": "social-sciences",
     "source": "openalex",
-    "venue": "EPH - International Journal of Business & Management Science",
-    "abstract": "Can an outdoor learning experience deepen the way future managers understand leadership and environmental responsibility? This study examines nature-integrated, sustainability-driven outbound training (OBT) in Indian management education. Drawing on experiential-learning literature and selected institutional practices, the authors analyse two distinct empirical components: a survey of 24 students at LEAD College of Management, Palakkad, and an advanced study involving 42 participants assessed before OBT, immediately afterwards and one month later within a controlled-group design. In the initial survey, participants valued the physical setting (M = 4.71/5) and expressed intentions to adopt environmentally responsible habits (M = 4.83/5). In the advanced study, 95.2% positively assessed immediate learning in teamwork, communication and leadership. At the one-month assessment, 76.2% reported resource-conservation practices and 64.3% reported stronger academic collaboration. The qualitative accounts suggest that shared outdoor challenges make interpersonal and resource-related decisions tangible, while ordinary academic routines complicate sustained application. The authors develop a…",
-    "doi": "10.69023/026c9779",
-    "open_access_url": "https://eijbms.com/index.php/ms/article/download/593/587",
-    "landing_url": "https://doi.org/10.69023/026c9779",
+    "venue": "Contemporary European History",
+    "abstract": "The article explores the Sovietisation of Western Ukraine in the first decade after the Second World War. It focuses specifically on welfare provision co-created ‘from above’ and ‘from below’ against the backdrop of the population exchange with Poland, the influx of new residents from the ‘old’ Soviet territories and the rapid industrialisation of the newly annexed region. The specific case study presented in the article is the Winniki/Vynnyky Tobacco Factory near Lwów/Lviv – an enterprise founded in the Habsburg period and which still exists today. Through examining several important forms of welfare (provision of vegetable gardens, breastfeeding breaks and factory kindergarten, women’s hygiene room), I show the interaction between pre-Soviet and Soviet norms and approaches, as well as the specific opportunities and conflicts that characterised this borderland area. As well as gender, age, work experience and record under the Nazi occupation, an individual’s status as a ‘local’ or an ‘easterner’ became crucial, too. Local (Ukrainian) working-class women were special subjects in the Soviet state’s affirmative action programmes, but at the same time found themselves under…",
+    "doi": "10.1017/s0960777326102355",
+    "open_access_url": "https://doi.org/10.1017/s0960777326102355",
+    "landing_url": "https://doi.org/10.1017/s0960777326102355",
     "cited_by_count": 0,
     "license": "cc-by"
-  },
-  {
-    "id": "doi:10.63797/zs48ym82",
-    "title": "القلق من الاستبدال الوظيفي بالذكاء الاصطناعي في سياق سوق العمل وعلاقته بالقابلية للتكيف المهني لدى طلبة الصفوف الدراسية المنتهية في جامعة الكوفة",
-    "authors": [
-      "صادق مطلب معدل الجاسمي"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/zs48ym82",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8087/4255",
-    "landing_url": "https://doi.org/10.63797/zs48ym82",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/vh4z6t23",
-    "title": "Manipulative Framing in Russian-Ukrainian Pre-War propaganda: A Corpus-assisted Critical Pragmatic Analysis",
-    "authors": [
-      "Zahraa Saad",
-      "Thulfiqar Hussein Muhi"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/vh4z6t23",
-    "open_access_url": "https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8072/4192",
-    "landing_url": "https://doi.org/10.63797/vh4z6t23",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/tyvm0w79",
-    "title": "مشروع الوحدة بين العراق وسورية واثره على الانقلابات العسكرية السورية 14/ آب /1949 – 29 / تشرين الثاني/1951",
-    "authors": [
-      "ياس خضير ابراهيم"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/tyvm0w79",
-    "open_access_url": "https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8141/4196",
-    "landing_url": "https://doi.org/10.63797/tyvm0w79",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/tm433k55",
-    "title": "مضامين الصحافة الالكترونية العراقية في المهجر: صحيفة البلاد إنموذجاً",
-    "authors": [
-      "نور خليل إبراهيم راشد"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/tm433k55",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8159/4260",
-    "landing_url": "https://doi.org/10.63797/tm433k55",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/s8p8ak46",
-    "title": "Constructing Refugees’ Empowerment and Social Integration: A Positive Discourse Analysis of Selected TED Talks",
-    "authors": [
-      "فرح حافظ"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/s8p8ak46",
-    "open_access_url": "https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8250/4194",
-    "landing_url": "https://doi.org/10.63797/s8p8ak46",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/q70hqq26",
-    "title": "دوافع الاستشراق الغربي تجاه الإسلام وتاريخه: دراسة تاريخية تحليلية",
-    "authors": [
-      "م.م. نورس فلاح حسن",
-      "م.م. ولاء لعيبي جلاب"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/q70hqq26",
-    "open_access_url": "https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8084/4218",
-    "landing_url": "https://doi.org/10.63797/q70hqq26",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/na67as42",
-    "title": "تحليل جغرافي لكثافة الحركة المروية للمركبات على شبكة نقل مدينة الحر",
-    "authors": [
-      "زهراء ياسر عبد السادة"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/na67as42",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8167/4236",
-    "landing_url": "https://doi.org/10.63797/na67as42",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/kwf8eh58",
-    "title": "العدول الدلالي في دعاء التوبة للإمام زين العابدين (عليه السلام): دراسة في البنية والسياق",
-    "authors": [
-      "نور غالب عبيس عبود"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/kwf8eh58",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8169/4242",
-    "landing_url": "https://doi.org/10.63797/kwf8eh58",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/jwpxes11",
-    "title": "أثر أساليب البرمجة اللغوية العصبية في اكتساب المفاهيم النحوية لدى طالبات الصف الرابع العلمي",
-    "authors": [
-      "سارة مزهر نزال محمد"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/jwpxes11",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8109/4219",
-    "landing_url": "https://doi.org/10.63797/jwpxes11",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/jtqay554",
-    "title": "تباين النزعة السياسية لدى شعراء العصر الفاطمي دراسة في قلق الهوية وتحول الانتماء -نصوص مختارة-",
-    "authors": [
-      "علي حميد شاكر عويز الموسوي"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/jtqay554",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8212/4207",
-    "landing_url": "https://doi.org/10.63797/jtqay554",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/h4asfa95",
-    "title": "الاتفاقية التكميلية كاس - كلشائيان 1949 دراسة تحليلية تاريخية",
-    "authors": [
-      "م.م. محمد جواد عبد الكاظم جاسم"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/h4asfa95",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8093/4289",
-    "landing_url": "https://doi.org/10.63797/h4asfa95",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/gz1f8d42",
-    "title": "التقابل الدلالي في ألفاظ المناسبات: دراسة نصية",
-    "authors": [
-      "إيمان سعد كاظم جواد"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/gz1f8d42",
-    "open_access_url": "https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8069/4187",
-    "landing_url": "https://doi.org/10.63797/gz1f8d42",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/9tzs8h78",
-    "title": "A Cognitive Linguistic Analysis of Container and Orientational Metaphors in Naguib Mahfouz’s The Cairo Trilogy and English",
-    "authors": [
-      "حسين عواد ابراهيم",
-      "مها لفته مرزوك",
-      "زيد نجاح مرزة"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/9tzs8h78",
-    "open_access_url": "https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8089/4195",
-    "landing_url": "https://doi.org/10.63797/9tzs8h78",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/76kf1m24",
-    "title": "الحكمة الإدارية وفق نظرية فكتور فروم و علاقته بإدارة الأمن الذاتي لدى مديري مدارس المتوسطة من وجهة أعضاء الهيئة التدرسية",
-    "authors": [
-      "حيدر علي عزيز فرحان"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/76kf1m24",
-    "open_access_url": "https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8201/4172",
-    "landing_url": "https://doi.org/10.63797/76kf1m24",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/5x65e977",
-    "title": "الأزمات الاقتصادية في العصر الراشدي (11-41هـ \\ 632-661م)",
-    "authors": [
-      "ليلى محمد جابر العامري"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/5x65e977",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8140/4287",
-    "landing_url": "https://doi.org/10.63797/5x65e977",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/52dww457",
-    "title": "بناء القصة الخبرية باستخدام الذكاء الاصطناعي.. دراسة مقارنة بين الكتابة الخوارزمية والكتابة الصحفية البشرية",
-    "authors": [
-      "رقية محمد صادق"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/52dww457",
-    "open_access_url": "https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8152/4264",
-    "landing_url": "https://doi.org/10.63797/52dww457",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.63797/27mv0376",
-    "title": "الصراع بين الولايات المتحدة الامريكية والاتحاد السوفيتي وأثره على المشكلة الكردية في العراق للمدة 1968-1973",
-    "authors": [
-      "الاء عبد الكاظم جبار"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "مجلة الباحث",
-    "abstract": "",
-    "doi": "10.63797/27mv0376",
-    "open_access_url": "https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8066/4179",
-    "landing_url": "https://doi.org/10.63797/27mv0376",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.5281/zenodo.23689545",
-    "title": "Professur zwischen Forschungsinteressen und Lehrdeputat an privaten HAW",
-    "authors": [
-      "Ernst-Heinrich Haerter",
-      "Olivia Laska",
-      "Justus Henke"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Restriktive Bedingungen an privaten Hochschulen für angewandte Wissenschaften können für forschungsaffines Personal eine Karrieresackgasse bedeuten. Befragungen loten aus, wie Karriere- und Forschungsinteressen zwischen professionellem Anspruch und Hochschulrealität ausgehandelt werden.",
-    "doi": "10.5281/zenodo.23689545",
-    "open_access_url": "https://zenodo.org/records/23689546/files/DNH_2026-6_Seite_26-29.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.23689545",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.19483876",
-    "title": "Розвиток концепції «Навички 21 століття» та програми «Освіта 4.0» у контексті потреби сільських регіонів у фахових ресурсах",
-    "authors": [
-      "Марія Коваль-Мазюта"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "У представленій на обговорення розвідці здійснено семантичний аналіз словосполучень «Навички 21 століття» та «Освіта 4.0» як сучасних концептів розбудови національної системи освіти. Наведено категоріально-змістовне тлумачення означених фразеологізмів та окреслено зіставно-логічну матрицю їх структурно-подібних та/або системно-відмінних вузлових характеристик. Позначено формат кореляційного зв’язку між лексемами «навички» та «освіта» за контекстом потреби сільських регіонів, в т.ч. й громад сільської місцевості, у професійних спеціалістах, навчанням яких у сьогоднішніх реаліях переймається системна зв’язка закладів середньої освіти, професійної освіти та вищої освіти. Розкрито природу синергетичного ефекту, що набуває прояву за умовами узгодженої та цілеспрямованої взаємодії, з одного боку, загальнокультурного контенту в наборі навчальних дисциплін, а з іншого боку, професійного аспекту в таких галузях знань, які стануть для здобувачів освіти підґрунтям у процесі набуття навичок та умінь для ефективного виконання майбутньої суспільно-значущої діяльності.",
-    "doi": "10.5281/zenodo.19483876",
-    "open_access_url": "https://zenodo.org/records/19483877/files/%D0%BA%D0%BE%D0%B2%D0%B0%D0%BB%D1%8C%20%D0%BC%D0%B0%D1%80%D1%96%D1%8F.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.19483876",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.18377058",
-    "title": "Аналіз особливостей становлення фізичної культури і спорту в Кременчуці на прикладі історії хокею з м'ячем – бенді",
-    "authors": [
-      "Ширай Вікторія",
-      "Tamara Loshytska",
-      "Хоменко Ірина"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Анотація: У дослідженні подана ретроспектива хокею з м'ячем з 1924 до 1960-х років, проаналізовані результати турнірів міського, обласного та республіканського рівнів за участі кременчуцьких команд та здійснена спроба створення цілісної картини історії розвитку хокею з м'ячем в Кременчуці. Автором розглянуті хронологія проведення змагань, склад команд та зайняті місця кременчуцькими командами, здійснено аналіз наявних друкованих газетних статей визначеного періоду та архівних матеріалів. Акцентується увага на досягненнях крюківської команди, на місцях проведення хокейних баталій. У поданій розвідці, за допомогою архівних матеріалів та газетних публікацій, викладено основні етапи розвитку хокею з м'ячем в Кременчуці та зроблена спроба підсумку і узагальнення досягнень кременчуцьких команд різних спортивних товариств і організацій.",
-    "doi": "10.5281/zenodo.18377058",
-    "open_access_url": "https://zenodo.org/records/18377059/files/%D1%88%D0%B8%D1%80%D0%B0%D0%B9.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.18377058",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.35923/colind.2025.16.04",
-    "title": "La configuración de lo gótico y la agencia feminista en Cometierra de Dolores Reyes",
-    "authors": [
-      "Vedrana Lovrinović"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Colindancias - Revista de la Red de Hispanistas de Europa Central",
-    "abstract": "El presente trabajo analiza cómo se configuran lo gótico y la agencia feminista en la novela Cometierra (2019) de la autora argentina Dolores Reyes. Sostenemos que la matriz gótica funciona como una herramienta para visibilizar crímenes como el femicidio y la violencia de género, al tiempo que denuncia la implicación de las estructuras estatales en el mantenimiento del statu quo frente a estas violencias. La realidad material de los conurbanos bonaerenses constituye el punto de partida para la construcción de una atmósfera gótica que pone en evidencia las consecuencias del capitalismo extremo y de la violencia sistemática. Siguiendo las teorías de Sara",
-    "doi": "10.35923/colind.2025.16.04",
-    "open_access_url": "https://colindancias.uvt.ro/dj/en/article/download/493/558/1634",
-    "landing_url": "https://doi.org/10.35923/colind.2025.16.04",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.33919/esnbu.26.2.3",
-    "title": "The MAGIC Kokutai: Ambiguity and Misunderstanding in Politics and Diplomacy",
-    "authors": [
-      "Brian P. Walsh"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "English Studies at NBU",
-    "abstract": "This article examines the role of translation and semantic ambiguity in the diplomatic negotiations surrounding Japan's surrender in August 1945. Focusing on kokutai, a politically contested concept central to Japanese national identity, it investigates how American translators and intelligence analysts interpreting intercepted Japanese diplomatic communications under the MAGIC program increasingly equated the preservation of kokutai with the continuation of the Imperial House. Drawing on Japanese diplomatic correspondence, government records, personal diaries, and American intelligence and archival sources, the study reconstructs the changing meanings of kokutai and their significance in Japan's internal debates over surrender. It argues that the concept's deliberate ambiguity enabled both military hardliners and advocates of peace to invoke it in support of opposing political objectives. At the same time, American interpretations obscured the ideological implications of preserving kokutai, creating an illusory convergence between Japanese surrender conditions and American proposals concerning the emperor. The article challenges retrospective claims that an earlier guarantee of…",
-    "doi": "10.33919/esnbu.26.2.3",
-    "open_access_url": "https://esnbu.org/data/files/2026/esnbu.26.2.3.pdf",
-    "landing_url": "https://doi.org/10.33919/esnbu.26.2.3",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.33919/esnbu.26.2.2",
-    "title": "From dragoman to diplomat: Heinrich von Testa (1807–1876) and the changing roles of diplomatic intermediaries",
-    "authors": [
-      "Donika Tsanovska-Schneeweiss"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "English Studies at NBU",
-    "abstract": "This article examines the diplomatic career of Heinrich von Testa (1807-1876), a member of a prominent Ottoman dragoman family who rose to senior positions in the Habsburg diplomatic service. Drawing on archival correspondence, official reports, and administrative documents preserved in the Haus-, Hof- und Staatsarchiv in Vienna, the study investigates the professional competencies, family networks, and institutional circumstances that shaped his career. Particular attention is paid to Testa's service in Constantinople, Iași, Hamburg, and Athens, as well as to his 1850 instructions outlining the responsibilities of a senior dragoman. The analysis demonstrates that diplomatic mediation extended well beyond linguistic interpretation to encompass political communication, information gathering, administrative management, economic affairs, and the cultivation of influential networks. Testa's progression from dragoman to minister plenipotentiary illustrates the importance of inherited social capital, specialized education, and practical experience in nineteenth-century diplomatic service. The article contributes to the historical understanding of diplomatic interpreting by examining…",
-    "doi": "10.33919/esnbu.26.2.2",
-    "open_access_url": "https://esnbu.org/data/files/2026/esnbu.26.2.2.pdf",
-    "landing_url": "https://doi.org/10.33919/esnbu.26.2.2",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.31958/ijecer.v5i2.18104",
-    "title": "The Effect of the Geo Kids Educational Game on Geometric Shape Recognition Among Children Aged 5–6 Years: A Quasi-Experimental Study",
-    "authors": [
-      "Husnul Khotimah",
-      "Serli Marlina"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Indonesian Journal of Early Childhood Educational Research (IJECER)",
-    "abstract": "",
-    "doi": "10.31958/ijecer.v5i2.18104",
-    "open_access_url": "https://ejournal.uinmybatusangkar.ac.id/ojs/index.php/ijecer/article/download/18104/6161",
-    "landing_url": "https://doi.org/10.31958/ijecer.v5i2.18104",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.31958/ijecer.v5i2.18103",
-    "title": "The Effect of Children’s Yoga on Self-Regulation in Children Aged 5–6 Years: A Quasi-Experimental Study",
-    "authors": [
-      "Fadia Rahayu Silvi",
-      "Nur Hazizah"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Indonesian Journal of Early Childhood Educational Research (IJECER)",
-    "abstract": "",
-    "doi": "10.31958/ijecer.v5i2.18103",
-    "open_access_url": "https://ejournal.uinmybatusangkar.ac.id/ojs/index.php/ijecer/article/download/18103/6162",
-    "landing_url": "https://doi.org/10.31958/ijecer.v5i2.18103",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.8",
-    "title": "Integrating Generative Artificial Intelligence into English Academic Writing Instruction: Student Perspectives on Pedagogical Value and Responsible Use in Kuwait",
-    "authors": [
-      "Abdullah Miteb Alazemi"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.8",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/8.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.8",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.4",
-    "title": "AI Use, Creative Writing, and Literary Competencies among English as a Foreign Language Students in the United Arab Emirates",
-    "authors": [
-      "Mohamed Jlassi",
-      "Bilal Mohammed Zakarneh"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.4",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/4.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.4",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.33",
-    "title": "Education in the Era of Artificial Intelligence: Exploring Teachers’ Perspectives Pedagogical Opportunities, Concerns, and Challenges among Moroccan EFL Teachers",
-    "authors": [
-      "Fatima Afilal",
-      "Fatima Zahra Aich",
-      "Ismail Benfilali"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.33",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/33.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.33",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.32",
-    "title": "Shifting Modalities, Evolving Relationships: A Qualitative Inquiry into Undergraduate ESL Learners’ Perceptions of Rapport in English Communication",
-    "authors": [
-      "Siti Nadhirah Abd Rahman",
-      "Abu Bakar Razali"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.32",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/32.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.32",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.31",
-    "title": "Beyond AI Detection: Evaluative Agency as a Dimension of Authenticity in Saudi EFL Higher Education",
-    "authors": [
-      "Tarak Dridi"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.31",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/31.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.31",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.3",
-    "title": "Human-AI Collaboration in Language Teacher Professional Development: A Scoping Review",
-    "authors": [
-      "Joel C. Meniado",
-      "Shaidatul Akma Adi Kasuma"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.3",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/3.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.3",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.29",
-    "title": "Technical Undergraduates’ Adoption and Perceptions of Large Language Models for Learning, Coding, and Professional Use in an Underrepresented Context",
-    "authors": [
-      "Mohammad Mahyoob",
-      "Jeehaan Algaraady",
-      "Hassan Alhuzali",
-      "Abdulaziz Alblwi"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.29",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/29.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.29",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.28",
-    "title": "Integrating ARCS and Technology Acceptance Model to Strengthen EFL Digital Reading Engagement",
-    "authors": [
-      "Wandi Syahfutra",
-      "Prih Febtiningsih",
-      "Siti Niah",
-      "Ardiya Ardiya"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.28",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/28.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.28",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.27",
-    "title": "EFL Learners’ Perceived Experiences with AI-Supported Learning: A Cross-Sectional Study of Digital Equity and Sustainability Orientation at Prince Sattam Bin Abdulaziz University",
-    "authors": [
-      "Mohammed A. Sharaf-Addin",
-      "Sabah M. Al-Shehabi"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.27",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/27.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.27",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.25",
-    "title": "Artificial Intelligence and Learner Autonomy in Second Language Acquisition: A Systematic and Bibliometric Review",
-    "authors": [
-      "Asmaa Said Mohammed Al Braiki",
-      "Melor Md Yunus",
-      "Nur Syafiqah Yaccob"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.25",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/25.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.25",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.21",
-    "title": "English Language Competence and Employability in the Age of Artificial Intelligence: Evidence from Saudi Higher Education",
-    "authors": [
-      "Mohammad Rezaul Karim"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.21",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/21.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.21",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.17",
-    "title": "The Impact of AI Revisions on Lexicogrammatical Features in ESP Student Writing",
-    "authors": [
-      "Abdulaziz Sanosi"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.17",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/17.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.17",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.14",
-    "title": "Infusing Critical Thinking Dispositions into Students’ ESL Composition Writing in Philippine E-Classroom: An Action Research",
-    "authors": [
-      "Marcos Y. Lopez",
-      "Ma. . Marietta C. Alvarez",
-      "Flordeliza E. Coquia"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.14",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/14.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.14",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.11",
-    "title": "Needs Analysis for AI Multimedia-Assisted Deep Learning Model in English Narrative Reading Comprehension",
-    "authors": [
-      "Ahmad Zaki Munibi",
-      "Ratna Dewanti",
-      "Fathiaty Murtadho"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.11",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/11.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.11",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.24093/awej/vol17no4.10",
-    "title": "Proficiency as a Missing Variable: Toward a Proficiency-Sensitive AI Literacy Framework for Pre-Service EFL Teachers",
-    "authors": [
-      "Hala Fawzi"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "Arab World English Journal",
-    "abstract": "",
-    "doi": "10.24093/awej/vol17no4.10",
-    "open_access_url": "https://awej.org/wp-content/uploads/2026/12/10.pdf",
-    "landing_url": "https://doi.org/10.24093/awej/vol17no4.10",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.19109/tadwin.v7i2.38687",
-    "title": "Early Development of Community Engagement ThroughChildren’s Educational Literacy Activitiesat the Cilengkrang Pintar Village Library",
-    "authors": [
-      "Dhiya Nurhaliza"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "TADWIN: Jurnal Ilmu Perpustakaan dan Informasi",
-    "abstract": "",
-    "doi": "10.19109/tadwin.v7i2.38687",
-    "open_access_url": "https://doi.org/10.19109/tadwin.v7i2.38687",
-    "landing_url": "https://doi.org/10.19109/tadwin.v7i2.38687",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.19109/tadwin.v7i2.38342",
-    "title": "Generation Z’s Awareness of Data Security: A Study of Library Science Students at UIN Malang",
-    "authors": [
-      "Anindya Gita Puspita",
-      "Ach. Nizam Rifqi"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "TADWIN: Jurnal Ilmu Perpustakaan dan Informasi",
-    "abstract": "",
-    "doi": "10.19109/tadwin.v7i2.38342",
-    "open_access_url": "https://doi.org/10.19109/tadwin.v7i2.38342",
-    "landing_url": "https://doi.org/10.19109/tadwin.v7i2.38342",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.19109/tadwin.v7i2.37775",
-    "title": "Transformasi Peran Pustakawan Sebagai Mitra Akademik: Kerangka Implementasi ACRL Dalam Menumbuhkan Kemandirian Informasi Mahasiswa Di Era Digital",
-    "authors": [
-      "Ayu Nuranti wulandari",
-      "Muhammad Rum",
-      "Nailul Husna"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "TADWIN: Jurnal Ilmu Perpustakaan dan Informasi",
-    "abstract": "",
-    "doi": "10.19109/tadwin.v7i2.37775",
-    "open_access_url": "https://doi.org/10.19109/tadwin.v7i2.37775",
-    "landing_url": "https://doi.org/10.19109/tadwin.v7i2.37775",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.19109/tadwin.v7i2.35469",
-    "title": "Bibliometric Analysis of Keywords in LibTech Journal of Universitas Islam Negeri Maulana Malik Ibrahim Malang, 2020–2024",
-    "authors": [
-      "Anisa",
-      "Ahmad Aryadi",
-      "Syariv Avrizal Timbang"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "TADWIN: Jurnal Ilmu Perpustakaan dan Informasi",
-    "abstract": "",
-    "doi": "10.19109/tadwin.v7i2.35469",
-    "open_access_url": "https://doi.org/10.19109/tadwin.v7i2.35469",
-    "landing_url": "https://doi.org/10.19109/tadwin.v7i2.35469",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.19109/tadwin.v7i2.33758",
-    "title": "Analysis of the Influence of Information Literacy andReading Interest on Library Use by Studentsat Pesantren Al-Ihsan in Riau",
-    "authors": [
-      "Fadilah Sari",
-      "Junaidi Junaidi",
-      "Zamzami"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "TADWIN: Jurnal Ilmu Perpustakaan dan Informasi",
-    "abstract": "",
-    "doi": "10.19109/tadwin.v7i2.33758",
-    "open_access_url": "https://doi.org/10.19109/tadwin.v7i2.33758",
-    "landing_url": "https://doi.org/10.19109/tadwin.v7i2.33758",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.19109/tadwin.v7i2.32825",
-    "title": "Analysis of the Library User Education Programme at the Library of UIN Sunan Gunung Djati Bandung",
-    "authors": [
-      "Alyssa Ayu Subandono",
-      "Hani Husnul Nuwa",
-      "Arul Setiawan",
-      "Ahmad Fauzi Sidiq",
-      "Falih Ijlal Septian"
-    ],
-    "published_date": "2026-12-20",
-    "domain": "social-sciences",
-    "source": "openalex",
-    "venue": "TADWIN: Jurnal Ilmu Perpustakaan dan Informasi",
-    "abstract": "",
-    "doi": "10.19109/tadwin.v7i2.32825",
-    "open_access_url": "https://doi.org/10.19109/tadwin.v7i2.32825",
-    "landing_url": "https://doi.org/10.19109/tadwin.v7i2.32825",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
   }
 ]

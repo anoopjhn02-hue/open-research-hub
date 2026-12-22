@@ -1,5 +1,385 @@
 # Social Sciences
 
+### « Recommencer à zéro » : pourquoi cette peur éloigne-t-elle les adultes de l'université ?
+
+Hervé Boursiquot · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25130245 | openalex | License cc-by-nc-nd
+
+https://zenodo.org/records/25130246/files/Boursiquot_2026_Recommencer_a_zero.pdf
+
+Abstract unavailable.
+
+### APPRAISAL OF INNOVATIONS IN INSTRUCTION DELIVERY IN METALWORK TECHNOLOGY EDUCATION PROGRAMMES FOR SUSTAINABLE INDUSTRIAL DEVELOPMENT IN RIVERS STATE, NIGERIA
+
+Prince Maduabuchukwu Ajie, E Orikoha · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9333
+
+Abstract unavailable.
+
+### ADMINISTRATORS' RATING OF VIRTUAL PEDAGOGICAL PROFICIENCIES REQUIRED OF BUSINESS EDUCATORS FOR EFFECTIVE TEACHING IN COLLEGES OF EDUCATION IN SOUTH EAST NIGERIA
+
+Constance I. Okoli, Chikodili Roseline Nwankwo · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9369
+
+Abstract unavailable.
+
+### EVALUATION OF THE APPLICATION OF ARTIFICIAL INTELLIGENCE IN DELIVERING OFFICE TECHNOLOGY AND MANAGEMENT CURRICULUM CONTENT IN TERTIARY INSTITUTIONS, NIGERIA
+
+Edna Ikwubiela Baba, David Danjuma Baba, Charity U. Iwuoha, David Inalegwu Onah · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9363
+
+Abstract unavailable.
+
+### ALLEVIATING THE GLOBAL BURDEN OF POVERTY AND ECONOMIC INSTABILITY THROUGH ARTIFICIAL INTELLIGENCE: THE WORLD IN DIRE NEED OF BUSINESS EDUCATION IN SOUTH-WEST NIGERIA
+
+Olatunji John Adeleye, Adewale Dare Kofoworade Kofoworade · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9343
+
+Abstract unavailable.
+
+### ASSESSMENT OF ARTIFICIAL INTELLIGENCE ADOPTION IN OFFICE PRACTICES AND ETHICAL COMPLIANCE IN NIGERIAN PUBLIC UNIVERSITIES
+
+Doris Tubokun AKINNODI · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9360
+
+Abstract unavailable.
+
+### FINANCIAL AND HUMAN RESOURCE ALLOCATION PRACTICES AS PREDICTORS OF VOCATIONAL EDUCATION PROGRAMME SUSTAINABILITY IN PUBLIC UNIVERSITIES IN SOUTH EAST NIGERIA
+
+Ogochukwu Gloria Nnonyelu, Chika Madu Ile · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9370
+
+Abstract unavailable.
+
+### EXTENT OF UTILIZATION OF COMMUNICATION WEB-BASED TOOLS FOR EFFECTIVE RESEARCH PURPOSES AMONG BUSINESS EDUCATION POSTGRADUATE STUDENTS IN SOUTHEAST NIGERIA
+
+Francisca Nebechi Nnajiofor, Chinwe Felicia Ezenwaji · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9341
+
+Abstract unavailable.
+
+### ASSESSMENT OF BUSINESS EDUCATION STUDENTS’ ACQUISITION OF ONLINE COMMUNICATION SKILLS RELEVANT TO EMPLOYABILITY IN UNIVERSITIES IN KOGI STATE, NIGERIA
+
+Chika Lilian George, Titus Amodu Umoru, Acharu Faith Tony-Okeme · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9358
+
+Abstract unavailable.
+
+### PRINCIPALS' PERCEPTIONS OF ARTIFICIAL INTELLIGENCE IN SCHOOL LEADERSHIP IN OGUN EAST SENATORIAL DISTRICT, OGUN STATE, NIGERIA
+
+Hakeem Jimoh Edun, Damilare Olalekan Olukoya, Muyiwa Adeyemi · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9364
+
+Abstract unavailable.
+
+### PERCEIVED INFLUENCE OF AI-POWERED TOOLS ON THE IMPLEMENTATION OF BUSINESS EDUCATION PROGRAMMES IN TERTIARY INSTITUTIONS IN EBONYI STATE
+
+Lazarus Nwagwu, Emmanuel Unya Otu, David E. Abaa · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9367
+
+Abstract unavailable.
+
+### EDUCATIONAL POLICY IMPLEMENTATION AND THE QUALITY OF BUSINESS EDUCATION PROGRAMMES IN TERTIARY INSTITUTIONS IN DELTA STATE, NIGERIA
+
+Emily Akpeghughu, Israel Nnamdi Okudaye, Omovigho Clever Igberaharha · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9320
+
+Abstract unavailable.
+
+### BUSINESS EDUCATION STUDENTS’ AWARENESS OF GREEN SKILLS FOR SUSTAINABLE BUSINESS PRACTICES IN RIVERS STATE UNIVERSITIES
+
+Peace T. Tuwale, Nyemaekile Wogboroma · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9327
+
+Abstract unavailable.
+
+### CRITICAL THINKING SKILLS AS A PREDICTOR OF PERCEIVED EMPLOYABILITY AMONG BUSINESS EDUCATION UNDERGRADUATES IN OGUN STATE-OWNED UNIVERSITIES
+
+Abdulahi A. Mojeed, Margaret M. Dosunmu Dosunmu, Sobowale Nuratu TEMITAYO · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9337
+
+Abstract unavailable.
+
+### LECTURERS’ PROFESSIONAL DEVELOPMENT FUNDING AND BUSINESS EDUCATION STUDENTS’ ACADEMIC PERFORMANCE: LECTURERS’ PERCEPTION IN IMO STATE, NIGERIA
+
+Blessing Kelechi Iwu, Joseph Odia, Jonah M. Ajeka · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9359
+
+Abstract unavailable.
+
+### EDUCATIONAL MANAGEMENT AND INSTRUCTIONAL SUPERVISION IN AWKA SOUTH PUBLIC SECONDARY SCHOOLS
+
+Ngozi J. Akata, Ifeanyi A. Chukwudebelu, Chizoba F. Umerah, Mary-Joe I. Udenyi, Ozioma Christabel Okoli · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9317
+
+Abstract unavailable.
+
+### SCHOOL LOCATION AND GENDER AS CORRELATES OF STUDENTS’ ACADEMIC ACHIEVEMENT IN UPPER BASIC EDUCATION LEVEL MATHEMATICS IN AWKA EDUCATION ZONE OF ANAMBRA STATE
+
+Chris Okwuchukwu Obialor, Chikeluo Valentine Edochie, Ada Blessing Ojukwu, Nkiruka Ogechukwu Ofoegbu · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9335
+
+Abstract unavailable.
+
+### ASSESSMENT OF THE INFLUENCE OF CCMAS IN PREPARING BUSINESS EDUCATION STUDENTS FOR RELEVANT JOB SKILLS IN A DIGITAL ERA
+
+Lucy Udoka Dikeocha · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9322
+
+Abstract unavailable.
+
+### ARTIFICIAL INTELLIGENCE CHATBOT USE, LEARNING MOTIVATION AND MATHEMATICS PROBLEM-SOLVING SKILLS AMONG SENIOR SECONDARY SCHOOL STUDENTS
+
+Toyin Odofin · 2026-12-22 · NAU Journal of Technology and Vocational Education
+
+DOI unavailable | openalex | License unknown
+
+https://journals.unizik.edu.ng/naujtved/article/view/9325
+
+Abstract unavailable.
+
+### Aproximaciones a algunas cartografías de las emociones en el Bajo Atrato, Colombia
+
+Carolina Saldarriaga-Cardona · 2026-12-22 · EURE (Santiago)
+
+DOI 10.7764/eure.52.155.01 | openalex | License cc-by
+
+https://eure.cl/index.php/eure/article/download/EURE.52.155.01/3789
+
+Existe una relación ineludible entre emoción, cuerpo y territorio; entre quien habita y lo habitado. En un contexto como el colombiano, marcado por una violencia sistemática que ha transformado los territorios en cuerpos heridos que necesitan ser sanados, y con la implementación parcial del Acuerdo de Paz firmado en 2016, surge un escenario altamente sensible para examinar el papel de las emociones en las nuevas relaciones espaciales y afectivas que se están estableciendo con los territorios. Este artículo explora la relación entre emociones, cuerpos y territorios en cuatro lugares del Bajo Atrato: Carmen del Darién, Marriaga, Triganá y Santa María de la Antigua del Darién, utilizando el viaje como método de aproximación. A través de talleres, entrevistas semiestructuradas, conversaciones informales y observaciones participantes, los ejercicios cartográficos resultantes muestran que las emociones son performativas, son un sistema de acontecimientos y acciones vinculados a un espacio que se habita.
+
+### Analysis of urban neighborhood criteria in order to provide new neighborhood divisions (Case study: Lasht-e-Nasha city, Rasht county)
+
+Akbari Hasan, Reza Hassanpour Laskokelaye · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
+
+DOI 10.71633/jshsp.2026.1224161 | openalex | License cc-by
+
+https://doi.org/10.71633/jshsp.2026.1224161
+
+محله ها به عنوان يكي از عناصر اصلي مديريت شهري از گذشته تا امروز مورد توجـه برنامه‌ريزان قرار گرفته‌اند. امروزه به دلایل گوناگونی ضوابط جدید برای تقسیم بندی محلات مورد استفاده قرارگرفته که تا حد قابل توجهی متفاوت از تقسیم بندی‌های تاریخی این محلات است. هدف از پژوهش حاضر ارائه الگوی محله بندی برنامه‌ریزی و تهیه اطلس تقسیمات فضایی شهر لشت نشاء است که برای رسیدن به این هدف از مطالعات اسنادی، مشاهدات میدانی و مصاحبه استفاده شده است. این تحقیق به لحاظ هدف کاربردی و از منظر روش توصیفی – تحلیلی است. گردآوري اطلاعات با استفاده از توزیع پرسشنامه در میان شهروندان لشت نشاء انجام شده است. معیارهای پژوهش بر اساس معیارها و اصول دستورالعمل محله بندی ابلاغی وزارت کشور و همچنین از طریق مشاهده و مصاحبه حضــوری و تهیه پرسشــنامه در میان اهالی محله‌ها مشخص شده و با بهره گیری از روش خوشه بندی، به ارائه محله بندی شهر مبادرت شده است. جامعه هدف، ساکنین هر محله بودند که با اســتفاده از روش کوکران به تعداد 376 نفر تعیین گردید. اعتبارتحقیق با اســتفاده از نظرات اصــلاحی صــاحب‌نظران و کارشـناسـان و پایایی آن از طریق آزمون آلفای کرونباخ به میزان 86/0 بدست آمد. روایی محتوایی پرسشنامه نیز با تأیید گروهی از متخصصان حوزه جغرافیا و برنامه‌ریزی شهری احراز شد . برای تحلیل اطلاعات از آمار مکانی و با استفاد ه از…
+
+### Analysis of Factors Affecting the Commodification of Rural Lands (Case Study: Rural area of Tehrandasht, Savojbolagh County)
+
+Milad Naserzaeim, Vahid Reiahi, Parasto Salehpour · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
+
+DOI 10.71633/jshsp.2026.1217581 | openalex | License cc-by
+
+https://doi.org/10.71633/jshsp.2026.1217581
+
+امروزه نواحی روستایی در مناطق مختلف جهان و کشور ایران تحت تأثیر عوامل مختلف سیاسی، اقتصادی، اجتماعی و فرهنگی دچار تحولات زیادی شده ‌است. تحولات مذکور هم در زمینه اجتماعی - اقتصادی و هم در زمینه کالبدی -فضایی می‌باشد. این تحولات به گونه‌ای می‌باشد که در برخی موارد ماهیت روستاها را دگرگون می‌سازد و ویژگی‌های اساسی نواحی روستایی را تغییر می‌دهد یا حتی از بین می‌برد. تحولات یاد شده هم جنبه مثبت و مفید و هم جنبه منفی و زیان‌بار دارند، در نتیجه این تحولات مواهب طبیعی و فرهنگ نواحی روستایی به کالایی تبدیل شده که خریدوفروش می‌شود. بدین ترتیب زمین‌های روستایی کاربری اقتصادی خود را از دست داده و به اصطلاح «کالایی» شده ‌است. پدیده «کالایی شدن» در نواحی روستایی پیراشهری نسبت به روستاهایی که فاصله بیشتری تا شهر دارند پررنگ‌تر است؛ زیرا روستاهای پیراشهری تحت تأثیر شهرهای اطراف خود قرار دارند و در اینجا رابطه متقابل شهر و روستا موجب تحولات زیادی در نواحی روستایی می‌گردد. پژوهش حاضر با هدف شناسایی عوامل و سازوکارهای اثرگذار بر کالایی شدن زمین در ناحیه روستایی پیراشهری تهراندشت انجام شده است. این پژوهش با توجه به هدف آن کاربردی و از نظر روش، در راستای استراتژی استقرایی - قیاسی، کیفی بوده است. ابزار گردآوری داده‌ها با توجه به ماهیت پژوهش مصاحبه عمیق و روش نمونه‌گیری هدفمند بوده و برای تحلیل…
+
+### Analyzing the Role of Urban Third Places in Enhancing the Environmental Quality of Qazvin City
+
+Ali Reza Rahmani, Saeid Mohamadpouri, Tarlan Zarneshaniasl, Marzieh Habibzadeh Meybodi · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
+
+DOI 10.71633/jshsp.2026.1216795 | openalex | License cc-by
+
+https://doi.org/10.71633/jshsp.2026.1216795
+
+فضاهای شهری نقش مهمی در زندگی اجتماعی، اقتصادی، فرهنگی و حتی هویتی شهروندان ایفا می‌کنند و کیفیت محیطی این فضاها بر تعاملات اجتماعی، سلامت روانی و احساس تعلق افراد تأثیرگذار است. در این میان، مکان‌های سوم شهری—فضاهایی فراتر از خانه و محل کار که امکان تعامل، اجتماعی‌سازی، گذران اوقات فراغت و تجربه جمعی را فراهم می‌کنند—به عنوان عامل کلیدی ارتقای کیفیت محیطی و زندگی شهری شناخته می‌شوند. در شهر قزوین، با توجه به رشد سریع جمعیتی، محدودیت فضاهای عمومی و مسائل زیست‌محیطی، توجه به عملکرد و کارکرد این مکان‌ها اهمیت دوچندان دارد. هدف پژوهش حاضر، تحلیل نقش مکان‌های سوم در ارتقای کیفیت محیطی شهر قزوین و شناسایی مؤلفه‌های مؤثر بر این فرآیند پیچیده بود. این مطالعه از نوع کاربردی و توصیفی-تحلیلی با استفاده از روش‌های میدانی دقیق انجام شد. داده‌ها از طریق پرسشنامه محقق‌ساخته در میان ۳۹۰ نفر از ساکنان چهار منطقه شهرداری قزوین جمع‌آوری گردید و تحلیل آماری با استفاده از نرم‌افزارهای SPSS و Smart PLS انجام شد. نتایج تحلیل واریانس یک‌طرفه نشان داد که کیفیت محیطی در مناطق مختلف شهر تفاوت معناداری دارد و مناطق مرکزی و تاریخی شهر، از جمله سبزه‌میدان و سعدالسلطنه، بالاترین کیفیت محیطی را دارند. مدل معادلات ساختاری نیز بیانگر تأثیر مستقیم و معنادار مکان‌های سوم بر کیفیت محیطی (β=0.722, R²=0.755) بود.…
+
+### Pathology of the Housing Planning System for Low-Income Groups with a Livability Approach in Kermanshah City
+
+Majid Sharifi, Akbar Abdollahzadeh Taraf, Dariush Sattarzadeh, Habib Shahhoseini · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
+
+DOI 10.71633/jshsp.2026.1214751 | openalex | License cc-by
+
+https://doi.org/10.71633/jshsp.2026.1214751
+
+مسکن عنصری مرکزی است که قادر است توسعه اقتصادی، محیط زیست و رفاه اجتماعی را در دستیابی به جامعه و محیط زیست پایدار به یکدیگر پیوند دهد. پایداری با توسعه مسکن به دست می آید؛ به طوری که امکان ارتقای عدالت اجتماعی رشد تولیدات اقتصادی و ترویج حفاظت از محیط زیست، با برنامه ریزی ساخت، طراحی و مدیریت آن عملی شود . مسکن به‌عنوان یکی از ارکان اصلی توسعه پایدار شهری، نقشی اساسی در ارتقای کیفیت زندگی و تحقق عدالت اجتماعی دارد. گروه‌های کم‌درآمد به‌دلیل محدودیت‌های اقتصادی، ناپایداری درآمد، و دسترسی نابرابر به خدمات، بیش از دیگران در معرض آسیب‌های مسکونی و محرومیت شهری قرار دارند. پژوهش حاضر با هدف آسیب‌شناسی نظام برنامه‌ریزی مسکن گروه‌های کم‌درآمد با رویکرد زیست‌پذیری در شهر کرمانشاه انجام شده است. رویکرد تحقیق تطبیقی بوده و با بهره‌گیری از داده‌های پیمایشی، دو پروژه مسکن مهر این شهر به‌عنوان مطالعات موردی بررسی و مقایسه شدند. ابزار گردآوری داده‌ها پرسشنامه محقق‌ساخته بود که پایایی و روایی آن تأیید شد. داده‌ها با استفاده از نرم‌افزار SPSS و آزمون فریدمن تحلیل گردید. یافته‌ها نشان داد شاخص‌های کالبدی-فیزیکی در اولویت نخست آسیب‌پذیری قرار دارند، سپس شاخص‌های مدیریتی-نهادی، مطلوبیت و سازگاری، توسعه میان‌افزا و عدالت و تساوی به‌ترتیب در رتبه‌های بعدی قرار گرفتند. همچنین رعایت تراکم ساختمانی،…
+
+### Identifying factors affecting financing approaches and sustainable revenue sources of the municipality (Case study: NAZARABAD Municipality, Karaj)
+
+Hosein Alizade, Hossein Mojtabazadeh, Ali Asghar Rezvani · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
+
+DOI 10.71633/jshsp.2026.1214464 | openalex | License cc-by
+
+https://doi.org/10.71633/jshsp.2026.1214464
+
+شهرداری به‌عنوان یک نهاد عمومی عهده‌دار مدیریت شهری و تامین‌کننده خدمات و نیازهای اساسی شهروندان می‌باشد. بنابراین کسب درآمد، تامین و تبیین منابع مالی شهری به منظور ایجاد کالا و خدمات مورد نیاز شهروندان، ضمن اینکه یکی از اهداف اساسی هرجامعه شهری است، در شرایط کیفی زندگی شهروندان نیز تاثیر دارد. راه‌های درآمدی باید درجهت کاهش هزینه‌ها مورد توجه مدیران شهری باشد. بنابراين لزوم شناسايي عوامل موثر بر منابع درآمدي پايدار شهر نظرآباد و درآمد شهرداري اين شهر به سمت منابع پايدار و قابل وصول وجود دارد. پژوهش حاضر کاربردی و روش بررسی آن روش پیمایش یا توصیفی‌تحلیلی با پرسشنامه محقق‌ساخته، اسنادی یا کتابخانه‌ای، تحلیل طیف مطلوبیت ،تحلیل عاملی و همبستگی و رگرسیون است. متغیر مستقل: منابع درآمدی شهرداری و متغیر وابسته:توسعه پایدار شهری می‌باشند. این پژوهش شامل یک فرضیه اصلی و 9 فرضیه فرعی است. نتایج این پژوهش نشان می‌دهند که در واقع تامین و افزایش منابع درآمدی شهرداری شهر نظرآباد کرج می‌تواند باعث تحقق پایداری منابع در راستای توسعه شهری شود و درآمدهای ناشي از عوارض عمومي شهرداری، بهای خدمات و درآمد موسسات انتفاعي، درآمد حاصله از وجوه و اموال، اعانات و كمك‌هاي اعطايي دولت و سازمان‌ها به شهرداري در تحقق توسعه پایدار شهری موثر است. همچنین تفاوت معناداری در منابع درآمدی شهرداری در راستای تحقق توسعه…
+
+### An analysis of the requirements for realizing a smart city in Iranian metropolises (Case study: Kerman metropolis)
+
+Ali Mohammad pouraghdam, علی پناهی, Ali Azar · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
+
+DOI 10.71633/jshsp.2026.1204995 | openalex | License cc-by
+
+https://doi.org/10.71633/jshsp.2026.1204995
+
+مقدمه: یکی از مفاهیم جدید جهت مقابله با چالش‌های کنونی شهرها در عرصه‌ی برنامه‌ریزی شهری، توسعه‌ی شهر هوشمند است که در طول سال‌های اخیر توجه زیادی را به خود جلب کرده است. در این میان یکی از پایه‌های اساسی تحقق شهر هوشمند دسترسی به اطلاعات در زمان واقعی در زمینه‌ی الزامات برنامه‌ریزی این نوع شهر و تدوین اقدامات در این راستا می‌باشد. هدف : با توجه به ضرورت بررسی الزامات تحقق شهر هوشمند در راستای برنامه‌ریزی هوشمندسازی شهرها، پژوهش حاضر با هدف تحلیل الزامات تحقق شهر هوشمند در کلان‌شهر کرمان نگارش شده است. روش پژوهش: روش تحقیق در پژوهش حاضر آمیخته (کمی و کیفی) با هدف کاربردی و ماهیت آن تحلیلی-اکتشافی می‌باشد که در راستای تجزیه و تحلیل اطلاعات از مدل تحلیل عاملی اکتشافی در نرم‌افزار SPSS استفاده شده است. جامعه‌ی آماری تحقیق نیز شامل مدیران، مسئولان و نخبگان دانشگاهی کلان‌شهر کرمان می‌باشد که با توجه به مشخص نبودن تعداد جامعه‌ی آماری، حجم نمونه با استفاده از روش کوهن 100 نفر تعیین شده است. یافته‌ها: یافته‌های تحقیق نشان می‌دهد که الزامات تحقق شهر هوشمند کرمان در قالب 5 دسته‌ی اصلی مدیریتی–نهادی، زیست‌محیطی، اقتصادی، فناوری و خلاقیت و اجتماعی قابل تقسیم‌بندی بوده که به ترتیب ارزش ویژه‌ی آن‌ها 713/5، 420/3، 945/2، 531/2 و 724/1 می‌باشد. این 5 عامل مجموعاً 732/74 درصد واريانس كل متغيرها یا…
+
+### Pengalaman Hidup Siswa dalam Menghafal Surah-Surah Pendek Juz ‘Amma melalui Pembelajaran Al-Qur’an Metode Ummi di MTs Ibnu Khaldun Balikpapan
+
+Amalia Alfajriani, Iskandar Yusuf · 2026-12-22 · Sujud: Jurnal Agama, Sosial dan Budaya
+
+DOI 10.63822/x9gc6h52 | openalex | License cc-by-nc-sa
+
+https://ojs.indopublishing.or.id/index.php/sujud/article/view/1583
+
+Abstract unavailable.
+
+### Safety Climate and Employee Safety Behavior: The Mediating Role of Safety Motivation in Upstream Oil and Gas Operations
+
+Putri Yasmin Aurelia Ramadhani, Sugeng Raharjo · 2026-12-22 · Ekopedia: Jurnal Ilmiah Ekonomi
+
+DOI 10.63822/shek4n83 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/ekopedia/article/view/6274
+
+Abstract unavailable.
+
+### Ngejalang Kubokh: Kearifan Lokal Masyarakat Lampung Saibatin Pesisir Barat
+
+Sania Sania, Sinta Feby Susiana, Shafira Madaniah, Satrio Budi Utomo, Novriawan Syaputra, Alzhar Sihab · 2026-12-22 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6269 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6269
+
+Abstract unavailable.
+
+### Pengalaman dan Tantangan Guru dalam Mengelola Pembelajaran Serta Menghadapi Keberagaman Karakteristik Peserta Didik di SMP Negeri 4 Padangsidimpuan
+
+Dhafi Indara, Sazkya R Ramadhani Nasution, Ashari Harahap, Sultan Pasha Arridho Tanjung, Nur Salimah Harahap, Sitia Sari Rambe, Nurmalia Syahfitri, Syafnan Syafnan · 2026-12-22 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6266 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6266
+
+Abstract unavailable.
+
+### Analisis Pengelolaan dan Kendala Pelaksanaan Pembelajaran Inklusif pada Sekolah Dasar di SDN 117 Pekanbaru
+
+Liza Lestari, Erlisnawati Erlisnawati, Hendri Marhadi · 2026-12-22 · AL-IMAM: Journal on Islamic Studies, Civilization and Learning Societies
+
+DOI 10.58764/j.im.2026.7.288 | openalex | License cc-by-sa
+
+https://doi.org/10.58764/j.im.2026.7.288
+
+Abstract unavailable.
+
+### Conducta Identitaria y Sistema de Valores Generacionales en las Paremias Wolof
+
+Mame Couna Mbaye · 2026-12-22 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+
+DOI 10.48734/akofena.n022.vol.2.07.2026 | openalex | License cc-by
+
+https://www.revueakofena.com/wp-content/uploads/2026/12/07-D22v03-23-Mame-Couna-MBAYE_71-80.pdf
+
+Resumen: Senegal es un país multilingüe en el que conviven lenguas nacionales (wolof, serer, pular, joola, mandinga, soninke, etc.), oficial (francesa), extranjeras (árabe, española, inglesa, etc.). Esta diversidad lingüística hace que los senegaleses son mayoritariamente bilingües o multilingües con el wolof como lengua vehicular, es decir, la que sirve de lengua de comunicación para locutores de lenguas maternas diferentes. En efecto, el wolof es a la vez una lengua y una etnia. Como etnia, representa el 45% de la población senegalesa estimada a más de 19 millones de habitantes (cenco ANSD, 2025). Como lengua es la más hablada en el país con una tasa del 90% de la población total aunque no es el idioma oficial del país que es el francés. Ambos papeles que desempeña el wolof coinciden con la naturaleza de las paremias, esto es, reflejo de una lengua y una cultura. A partir de allí, estudiar paremias de una lengua es entrar de lleno en la cultura del grupo social creador de dichos enunciados sentenciosos. Basándonos en paremias wolof, la meta principal de este artículo es cuestionarnos sobre las relaciones generacionales que constituyen uno de los pilares que ha forjado al pueblo…
+
+### Strategi Kampanye Komunikasi Publik Satgas Covid-19 Nasional dalam Penanganan Covid-19
+
+Sonta Frisca Manalu, Mediana Handayani · 2026-12-22 · Jurnal Dinamika Ilmu Komunikasi
+
+DOI 10.32509/dinamika.v12i1.6828 | openalex | License cc-by-nc-sa
+
+https://journal.moestopo.ac.id/index.php/dinamika/article/download/6828/2426
+
+Abstract unavailable.
+
+### Keadilan Restoratif dalam Penanganan Tindak Pidana Narkotika dalam rangka Mewujudkan Pemidanaan berbasis Kemanfaatan
+
+Gabriel D. C Pekade, Christin Septina Basani · 2026-12-22 · UNES Law Review
+
+DOI 10.31933/wb8ndc82 | openalex | License cc-by
+
+https://review-unes.com/law/article/download/2711/2195
+
+Permasalahan penanganan tindak pidana narkotika di Indonesia masih menunjukkan dominannya pendekatan represif melalui pidana penjara terhadap penyalahguna narkotika. Dalam praktiknya, pengguna narkotika yang seharusnya dipandang sebagai korban penyalahgunaan sering kali diproses dan dipidana layaknya pelaku peredaran gelap narkotika. Kondisi ini menimbulkan berbagai persoalan, seperti overkapasitas lembaga pemasyarakatan, tidak optimalnya proses pemulihan bagi penyalahguna, serta tingginya potensi residivisme. Padahal, “Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika” telah memberikan ruang bagi rehabilitasi medis dan sosial, yang kemudian diperkuat melalui “Undang-Undang Nomor 1 Tahun 2023 tentang KUHP” dengan pendekatan double track system dan keadilan restoratif yang menitikberatkan pada pemulihan serta kemanfaatan hukum. Penelitian ini menggunakan metode yuridis normatif, yaitu metode penelitian hukum yang dilakukan melalui pengkajian terhadap norma-norma hukum positif dengan menelaah bahan hukum primer, sekunder, dan tersier. Pendekatan penelitian dilakukan dengan menganalisis ketentuan dalam “Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika”, “Undang-Undang Nomor 1…
+
+### Perlindungan Hukum Bagi Nasabah Terhadap Penyalahgunaan Data Pribadi Dalam Transaksi Perbankan Digital
+
+Andi Riady Saputra, Mulida Hayati, Syamhudian Noor, Kristian · 2026-12-22 · UNES Law Review
+
+DOI 10.31933/n4ghwv52 | openalex | License cc-by
+
+https://review-unes.com/law/article/download/2631/2193
+
+Penyalahgunaan data pribadi dalam transaksi perbankan digital merupakan isu strategis yang mengancam privasi dan kepercayaan nasabah di tengah pesatnya digitalisasi layanan keuangan. Fenomena ini tidak hanya menimbulkan kerugian materiil dan imateriil, tetapi juga menggerus kepercayaan masyarakat terhadap ekosistem perbankan digital. Kondisi ini diperburuk oleh belum adanya payung hukum yang komprehensif, lemahnya pengawasan, serta keterbatasan kapasitas sumber daya manusia dan literasi digital dalam industri perbankan. Meskipun studi terdahulu telah menyoroti kelemahan regulasi dan pengawasan internal, pendekatan yang ada masih bersifat parsial dan belum mengintegrasikan aspek hukum, teknologi, dan edukasi secara menyeluruh. Penelitian ini bertujuan untuk merumuskan model perlindungan hukum yang adaptif dan efektif bagi nasabah terhadap penyalahgunaan data pribadi. Melalui pendekatan perundang-undangan dan konseptual, penelitian ini menganalisis sinergi ideal antara otoritas pengawas, institusi perbankan, dan konsumen untuk menciptakan sistem pertahanan data yang kokoh. Signifikansi penelitian terletak pada penyediaan rekomendasi operasional yang dapat diimplementasikan untuk…
+
+### Mapping the research gap in AI ethics in education: A bibliometric analysis 2010–2026
+
+Alex Alex, Nesliani Paotonan, Ikrima Maulida, Muhammad Muslim Hidayatulloh, Prince Clinton Immanuel Christian Damanik, Yektie Nurprayoga LM., Aslamiah Aslamiah, Dwi Eka Nuraini · 2026-12-22 · Journal of Research in Instructional
+
+DOI 10.30862/jri.v6i3.116 | openalex | License cc-by-sa
+
+https://ejournal-fkip.unipa.ac.id/index.php/jri/article/download/116/131
+
+Abstract unavailable.
+
+### The leadership honeymoon effect: leadership evaluations, performance signals, and rector survival
+
+Cedric Bardowieck, Joachim Prinz · 2026-12-22 · Strategy and Leadership
+
+DOI 10.1108/sl-09-2026-0451 | openalex | License cc-by
+
+https://www.emerald.com/sl/article-pdf/doi/10.1108/SL-09-2026-0451/12045524/sl-09-2026-0451en.pdf
+
+Purpose Leadership transitions invite expectations of organizational renewal, although institutional outcomes may take time to reflect new leadership. This study examines whether newly appointed university rectors receive more favorable evaluations, how observable performance signals vary across rector tenure, and whether evaluations are associated with subsequent turnover. Design/methodology/approach The authors analyze German universities from 2009–2026, using 832 leadership evaluations of 140 rectors linked to a broader panel of 1,476 university-year observations. They estimate rector and university fixed-effects models and discrete-time hazard models of subsequent rector turnover. Findings Leadership evaluations are more favorable during early rector tenure, particularly in the first two years. This association remains statistically significant after controlling for institutional prestige and performance indicators. They find no statistically significant contemporaneous honeymoon associations with university rankings or third-party funding. However, these estimates do not establish that performance effects are absent. Less favorable evaluations are associated with a higher…
+
+### Disenchantment and empowerment: discourse power struggles in global climate communication in the AI era
+
+Mingxuan Li · 2026-12-22 · International Journal of Climate Change Strategies and Management
+
+DOI 10.1108/ijccsm-06-2025-0173 | openalex | License cc-by
+
+https://www.emerald.com/ijccsm/article-pdf/doi/10.1108/IJCCSM-06-2025-0173/12045517/ijccsm-06-2025-0173en.pdf
+
+Purpose As is shown, the dual roles of artificial intelligence (AI) technologies have become increasingly prominent with their penetration in the field of global climate governance. On the one hand, AI drives data-based solutions to unravel the complexities of the climate system, achieving cognitive “disenchantment.” On the other hand, AI technologies further exacerbate the technological divide and reshape the discourse power dynamics among countries in the realm of climate communication. The purpose of this research is to reveal the empowerment mechanisms of AI on climate communication discourse power and its effects on power restructuring, drawing on 632 news texts published on the official website of the United Nations Framework Convention on Climate Change (UNFCCC) from 2021 to 2025, Gephi network analysis and media philosophy theories. Design/methodology/approach The research reveals that: first, the technology-leading entities – China, the European Union and the United States – leverage their AI advantages to secure the core nodes of the network, thereby establishing a global climate discourse system characterized by a closed loop of “data–algorithm–power.” Second, AI…
+
 ### The Functional Denial of Education: Legal and Policy Implications of Rescinding the Sensitive Locations Policy and the Case For Congressional Codification
 
 Karlee Beneventano · 2026-12-21 · FIU Law Review
@@ -96,7 +476,7 @@ Anisatul Faizah, Aristophan Firdaus · 2026-12-21 · Jejak digital: Jurnal Ilmia
 
 DOI 10.63822/jejakdigital.v3i1.6258 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6258
+https://indojurnal.com/index.php/jejakdigital/article/download/6258/5327
 
 Abstract unavailable.
 
@@ -106,17 +486,17 @@ Rahmatia Rumatela, Amjad Salong, Silvia Manuhutu · 2026-12-21 · Jejak digital:
 
 DOI 10.63822/jejakdigital.v3i1.6247 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6247
+https://indojurnal.com/index.php/jejakdigital/article/download/6247/5324
 
 Abstract unavailable.
 
-### Implementasi Kurikulum Merdeka dean Pemanfaatan Buku Teks Kelas XI SMAN 8 Balikpapan
+### Implementasi Kurikulum Merdeka dan Pemanfaatan Buku Teks Kelas XI SMAN 8 Balikpapan
 
 Enisa Febriyani, Shabrina Shafaa Riawan, Nabila Apriliya, Sitti Rahmah, Maulia Maulia, Indah Ika Ratnawati · 2026-12-21 · Jejak digital: Jurnal Ilmiah Multidisiplin
 
 DOI 10.63822/jejakdigital.v3i1.6189 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6189
+https://indojurnal.com/index.php/jejakdigital/article/download/6189/5319
 
 Abstract unavailable.
 
@@ -126,7 +506,7 @@ Natasya Fibriyanti, Ummu Afifah, Wina Asmaranti, Marsha Aulia Aksanti Wibowo, Am
 
 DOI 10.63822/jejakdigital.v3i1.6188 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6188
+https://indojurnal.com/index.php/jejakdigital/article/download/6188/5320
 
 Abstract unavailable.
 
@@ -136,7 +516,7 @@ Moh. Rofiki, Nurul Fadilah, Wardatun Nai’mah · 2026-12-21 · Aksi Kita: Jurna
 
 DOI 10.63822/aksikita.v2i6.6231 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/aksikita/article/view/6231
+https://indojurnal.com/index.php/aksikita/article/download/6231/5318
 
 Abstract unavailable.
 
@@ -146,7 +526,7 @@ Muhammad Ainul Yaqin, Imam Bulqayni, Maskur Ainul Yaqin, Husain Fuadi, Mitsalul 
 
 DOI 10.63822/aksikita.v2i6.6229 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/aksikita/article/view/6229
+https://indojurnal.com/index.php/aksikita/article/download/6229/5317
 
 Abstract unavailable.
 
@@ -156,7 +536,7 @@ Eka Diana, Nabila Nurhalimatus Nadia, Dyah Ayu Agustina, Farihatul Ma’unah · 
 
 DOI 10.63822/aksikita.v2i6.6228 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/aksikita/article/view/6228
+https://indojurnal.com/index.php/aksikita/article/download/6228/5316
 
 Abstract unavailable.
 
@@ -176,7 +556,7 @@ Abednego Wahyu Purnama, Ananda Praditya Widaya, Alfariq Reyhan Wisanggeni, Susan
 
 DOI 10.63822/4zv1f972 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/edu/article/view/6215
+https://indojurnal.com/index.php/edu/article/download/6215/5325
 
 Abstract unavailable.
 
@@ -196,7 +576,7 @@ Dina Faadhila, Iskandar Yusuf · 2026-12-21 · Educational Journal
 
 DOI 10.63822/28jh3w43 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/edu/article/view/6236
+https://indojurnal.com/index.php/edu/article/download/6236/5312
 
 Abstract unavailable.
 
@@ -216,7 +596,7 @@ Lydia Maharani, Fiska Rianti Utami, Noperdi Marenza · 2026-12-21 · Jurnal Ilmi
 
 DOI 10.63822/0skjan33 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jiemi/article/view/6238
+https://indojurnal.com/index.php/jiemi/article/download/6238/5313
 
 Abstract unavailable.
 
@@ -240,6 +620,16 @@ https://doi.org/10.63313/ijed.9127
 
 Abstract unavailable.
 
+### Membangun Karakter Islami Melalui Penerapan Unggah-Ungguh Basa Jawa
+
+Rustanto Rustanto, Arini Arini, Muhamad Fikri Aththoriq, Septiana Tentiasih · 2026-12-21 · AL-IMAM: Journal on Islamic Studies, Civilization and Learning Societies
+
+DOI 10.58764/j.im.2026.7.286 | openalex | License cc-by-sa
+
+https://doi.org/10.58764/j.im.2026.7.286
+
+Abstract unavailable.
+
 ### Experiential-based learning as a tool in enhancing engagement in genetics subject of 2nd year BSED-Science students SY 2025-2026
 
 Ricky G. Baldenaro, Giselle L. Ballarbare, Laica P. Estrada, Lira D. Mandasoc, Angelica S. Rotoni, Richelle Trizh R. Umali · 2026-12-21 · International Journal of Research Studies in Education
@@ -259,6 +649,36 @@ DOI 10.5861/ijrse.2026.26236 | openalex | License unknown
 https://consortiacademia.org/wp-content/uploads/2025/v15i27/26236_final.pdf
 
 Abstract unavailable.
+
+### Reformasi Politik Hukum Legislasi Daerah dalam Konteks Partisipasi Digital dan Kedangkalan Informasi
+
+Hermawan Prasojo, Syarafina Dyah Amalia, Muhammad Ikhsan Lubis, Euodia Syafela Lumempow · 2026-12-21 · Jurnal Legislasi Indonesia
+
+DOI 10.54629/jli.v23i4.1648 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.54629/jli.v23i4.1648
+
+Abstract unavailable.
+
+### Yapay Zekâ Çağında Dijital Diplomasi ve Devlet Egemenliği: Uluslararası Hukukta İsnat, Müdahale Yasağı ve Devletlerin Sorumluluğu
+
+Bilal Tanrıverdi · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25464439 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25464439
+
+Abstract unavailable.
+
+### Umutlar ve Arzular da Kapitalizmle İlişkili mi? Çevirmenlerin Gözünden İşlerin Geleceği (II)
+
+Azer Kılıç · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25463489 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25463489
+
+Bazı çevirmenler teknolojik değişime uyum sağlayarak ayakta kalacaklarına inanıyor, bazıları ise otomasyonun insanları angaryadan kurtaracağı bir dünya hayal ediyor. Bu yazı, korku gibi umut ve arzuların da kapitalizm anlatılarıyla ilişkili olduğunu gösteriyor.
 
 ### The Impact of Sports Events on Sports Tourism
 
@@ -350,6 +770,36 @@ https://doi.org/10.37016/mr-2020-222
 
 In platformised information environments, brief media literacy interventions are often credited with two distinct outcomes that are not the same: improved discrimination between legitimate and manipulative content, and activation of a critical disposition toward information in general. A pretest–posttest experiment with 768 undergraduates in four main Peruvian cities, conducted as the country approached a general election with nearly seven million young voters—about 2.5 million voting for the first time—tested both. At posttest, students who played a 30-minute Bad News session rated misinformation as less reliable than control students (d = 0.55), a difference that held after adjusting for pretest scores. Across the full multi-site sample, they rated legitimate headlines as less reliable too, so discernment did not improve.
 
+### ТЕОРЕТИКО-МЕТОДОЛОГІЧНІ ОСНОВИ ФОРМУВАННЯ ІНКЛЮЗИВНОГО ОСВІТНЬОГО СЕРЕДОВИЩА В КОНТЕКСТІ ЕРГОНОМІЧНОГО ПІДХОДУ
+
+Юлія Шевченко · 2026-12-21 · Освіта осіб з особливими потребами: шляхи розбудови
+
+DOI 10.33189/v2i29.120 | openalex | License unknown
+
+https://doi.org/10.33189/v2i29.120
+
+Abstract unavailable.
+
+### ІСТОРИКО-ПЕДАГОГІЧНІ ПЕРЕДУМОВИ СТАНОВЛЕННЯ ЛОГОПЕДИЧНОЇ ДОПОМОГИ В ГАЛИЧИНІ (1830–1918 РР.)
+
+Kateryna Kostak · 2026-12-21 · Освіта осіб з особливими потребами: шляхи розбудови
+
+DOI 10.33189/v2i29.108 | openalex | License unknown
+
+https://doi.org/10.33189/v2i29.108
+
+Abstract unavailable.
+
+### ПОЗАШКІЛЬНА ОСВІТА В СИСТЕМІ МІЖДИСЦИПЛІНАРНОГО СУПРОВОДУ ДІТЕЙ З ОСОБЛИВИМИ ОСВІТНІМИ ПОТРЕБАМИ: РЕГІОНАЛЬНІ ВИКЛИКИ ТА ПЕРСПЕКТИВИ
+
+Вікторія Коваленко · 2026-12-21 · Освіта осіб з особливими потребами: шляхи розбудови
+
+DOI 10.33189/v2i29.107 | openalex | License unknown
+
+https://doi.org/10.33189/v2i29.107
+
+Abstract unavailable.
+
 ### The Convention on the Rights of the Child in the Context of U.S. Federalism: Lessons from the COVID-19 School Masking Bans
 
 Shani King · 2026-12-21 · FIU Law Review
@@ -440,6 +890,16 @@ https://doi.org/10.24093/awej/vs.2
 
 Abstract unavailable.
 
+### Making an Institutionally Adopted Publisher Platform Work: Teacher Agency and Hidden Labor in Vietnamese EFL Higher Education
+
+Nguyen Thien Duyen Ngo, Nguyễn Hà Thảo Mi, Tham My Duong · 2026-12-21 · Arab World English Journal
+
+DOI 10.24093/awej/vs.15 | openalex | License unknown
+
+https://doi.org/10.24093/awej/vs.15
+
+Abstract unavailable.
+
 ### Metaphorical Identity Repertoires in Student Graduation Speeches in Elaborating Agency, Achievement, Belonging, and Future Orientation
 
 Nguyễn Vĩ Thông, Xuan-Trieu Nguyen-Vu, Lan Ngoc-Mi Che · 2026-12-21 · Arab World English Journal
@@ -482,7 +942,7 @@ Language ideologies, which underpin both speaker models and language teacher mod
 
 ### From personal protective equipment to planet: interactive poster activities on polymers and plastics
 
-Marloes Peeters, Lydia Sosa Vargas, Ana Aguiar‐Ricardo, Jan H. Apotheker, Jan Merna, Graeme Moad, Tien Quach, Cassandra Lydon et al. · 2026-12-21 · Chemistry Teacher International
+Marloes Peeters, Lydia Sosa Vargas, Ana Aguiar‐Ricardo, Jan H. Apotheker, Jan Merna, Graeme Moad, Tien Quach, Cassandra K. Lydon et al. · 2026-12-21 · Chemistry Teacher International
 
 DOI 10.1515/cti-2026-0096 | openalex | License cc-by-nc-nd
 
@@ -530,472 +990,12 @@ https://arxiv.org/pdf/2605.04334
 
 Abstract unavailable.
 
-### BEYOND THE CLASSROOM, WITHIN NATURE: EXPLORING LEADERSHIP, TEAM BUILDING AND MANAGERIAL DEVELOPMENT THROUGH SUSTAINABLE OUTBOUND TRAINING
+### A Welfare State in the Borderland: The Case of Western Ukraine, 1944–53
 
-Nanda Kishore Shetty, L. Gandhi · 2026-12-20 · EPH - International Journal of Business &amp; Management Science
+Iryna Sklokina · 2026-12-21 · Contemporary European History
 
-DOI 10.69023/026c9779 | openalex | License cc-by
+DOI 10.1017/s0960777326102355 | openalex | License cc-by
 
-https://eijbms.com/index.php/ms/article/download/593/587
+https://doi.org/10.1017/s0960777326102355
 
-Can an outdoor learning experience deepen the way future managers understand leadership and environmental responsibility? This study examines nature-integrated, sustainability-driven outbound training (OBT) in Indian management education. Drawing on experiential-learning literature and selected institutional practices, the authors analyse two distinct empirical components: a survey of 24 students at LEAD College of Management, Palakkad, and an advanced study involving 42 participants assessed before OBT, immediately afterwards and one month later within a controlled-group design. In the initial survey, participants valued the physical setting (M = 4.71/5) and expressed intentions to adopt environmentally responsible habits (M = 4.83/5). In the advanced study, 95.2% positively assessed immediate learning in teamwork, communication and leadership. At the one-month assessment, 76.2% reported resource-conservation practices and 64.3% reported stronger academic collaboration. The qualitative accounts suggest that shared outdoor challenges make interpersonal and resource-related decisions tangible, while ordinary academic routines complicate sustained application. The authors develop a…
-
-### القلق من الاستبدال الوظيفي بالذكاء الاصطناعي في سياق سوق العمل وعلاقته بالقابلية للتكيف المهني لدى طلبة الصفوف الدراسية المنتهية في جامعة الكوفة
-
-صادق مطلب معدل الجاسمي · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/zs48ym82 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8087/4255
-
-Abstract unavailable.
-
-### Manipulative Framing in Russian-Ukrainian Pre-War propaganda: A Corpus-assisted Critical Pragmatic Analysis
-
-Zahraa Saad, Thulfiqar Hussein Muhi · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/vh4z6t23 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8072/4192
-
-Abstract unavailable.
-
-### مشروع الوحدة بين العراق وسورية واثره على الانقلابات العسكرية السورية 14/ آب /1949 – 29 / تشرين الثاني/1951
-
-ياس خضير ابراهيم · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/tyvm0w79 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8141/4196
-
-Abstract unavailable.
-
-### مضامين الصحافة الالكترونية العراقية في المهجر: صحيفة البلاد إنموذجاً
-
-نور خليل إبراهيم راشد · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/tm433k55 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8159/4260
-
-Abstract unavailable.
-
-### Constructing Refugees’ Empowerment and Social Integration: A Positive Discourse Analysis of Selected TED Talks
-
-فرح حافظ · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/s8p8ak46 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8250/4194
-
-Abstract unavailable.
-
-### دوافع الاستشراق الغربي تجاه الإسلام وتاريخه: دراسة تاريخية تحليلية
-
-م.م. نورس فلاح حسن, م.م. ولاء لعيبي جلاب · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/q70hqq26 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8084/4218
-
-Abstract unavailable.
-
-### تحليل جغرافي لكثافة الحركة المروية للمركبات على شبكة نقل مدينة الحر
-
-زهراء ياسر عبد السادة · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/na67as42 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8167/4236
-
-Abstract unavailable.
-
-### العدول الدلالي في دعاء التوبة للإمام زين العابدين (عليه السلام): دراسة في البنية والسياق
-
-نور غالب عبيس عبود · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/kwf8eh58 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8169/4242
-
-Abstract unavailable.
-
-### أثر أساليب البرمجة اللغوية العصبية في اكتساب المفاهيم النحوية لدى طالبات الصف الرابع العلمي
-
-سارة مزهر نزال محمد · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/jwpxes11 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8109/4219
-
-Abstract unavailable.
-
-### تباين النزعة السياسية لدى شعراء العصر الفاطمي دراسة في قلق الهوية وتحول الانتماء -نصوص مختارة-
-
-علي حميد شاكر عويز الموسوي · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/jtqay554 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8212/4207
-
-Abstract unavailable.
-
-### الاتفاقية التكميلية كاس - كلشائيان 1949 دراسة تحليلية تاريخية
-
-م.م. محمد جواد عبد الكاظم جاسم · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/h4asfa95 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8093/4289
-
-Abstract unavailable.
-
-### التقابل الدلالي في ألفاظ المناسبات: دراسة نصية
-
-إيمان سعد كاظم جواد · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/gz1f8d42 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8069/4187
-
-Abstract unavailable.
-
-### A Cognitive Linguistic Analysis of Container and Orientational Metaphors in Naguib Mahfouz’s The Cairo Trilogy and English
-
-حسين عواد ابراهيم, مها لفته مرزوك, زيد نجاح مرزة · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/9tzs8h78 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8089/4195
-
-Abstract unavailable.
-
-### الحكمة الإدارية وفق نظرية فكتور فروم و علاقته بإدارة الأمن الذاتي لدى مديري مدارس المتوسطة من وجهة أعضاء الهيئة التدرسية
-
-حيدر علي عزيز فرحان · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/76kf1m24 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8201/4172
-
-Abstract unavailable.
-
-### الأزمات الاقتصادية في العصر الراشدي (11-41هـ \ 632-661م)
-
-ليلى محمد جابر العامري · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/5x65e977 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8140/4287
-
-Abstract unavailable.
-
-### بناء القصة الخبرية باستخدام الذكاء الاصطناعي.. دراسة مقارنة بين الكتابة الخوارزمية والكتابة الصحفية البشرية
-
-رقية محمد صادق · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/52dww457 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8152/4264
-
-Abstract unavailable.
-
-### الصراع بين الولايات المتحدة الامريكية والاتحاد السوفيتي وأثره على المشكلة الكردية في العراق للمدة 1968-1973
-
-الاء عبد الكاظم جبار · 2026-12-20 · مجلة الباحث
-
-DOI 10.63797/27mv0376 | openalex | License cc-by-nc
-
-https://journals.uokerbala.edu.iq/index.php/bjh/article/download/8066/4179
-
-Abstract unavailable.
-
-### Professur zwischen Forschungsinteressen und Lehrdeputat an privaten HAW
-
-Ernst-Heinrich Haerter, Olivia Laska, Justus Henke · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.23689545 | openalex | License cc-by
-
-https://zenodo.org/records/23689546/files/DNH_2026-6_Seite_26-29.pdf
-
-Restriktive Bedingungen an privaten Hochschulen für angewandte Wissenschaften können für forschungsaffines Personal eine Karrieresackgasse bedeuten. Befragungen loten aus, wie Karriere- und Forschungsinteressen zwischen professionellem Anspruch und Hochschulrealität ausgehandelt werden.
-
-### Розвиток концепції «Навички 21 століття» та програми «Освіта 4.0» у контексті потреби сільських регіонів у фахових ресурсах
-
-Марія Коваль-Мазюта · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.19483876 | openalex | License cc-by
-
-https://zenodo.org/records/19483877/files/%D0%BA%D0%BE%D0%B2%D0%B0%D0%BB%D1%8C%20%D0%BC%D0%B0%D1%80%D1%96%D1%8F.pdf
-
-У представленій на обговорення розвідці здійснено семантичний аналіз словосполучень «Навички 21 століття» та «Освіта 4.0» як сучасних концептів розбудови національної системи освіти. Наведено категоріально-змістовне тлумачення означених фразеологізмів та окреслено зіставно-логічну матрицю їх структурно-подібних та/або системно-відмінних вузлових характеристик. Позначено формат кореляційного зв’язку між лексемами «навички» та «освіта» за контекстом потреби сільських регіонів, в т.ч. й громад сільської місцевості, у професійних спеціалістах, навчанням яких у сьогоднішніх реаліях переймається системна зв’язка закладів середньої освіти, професійної освіти та вищої освіти. Розкрито природу синергетичного ефекту, що набуває прояву за умовами узгодженої та цілеспрямованої взаємодії, з одного боку, загальнокультурного контенту в наборі навчальних дисциплін, а з іншого боку, професійного аспекту в таких галузях знань, які стануть для здобувачів освіти підґрунтям у процесі набуття навичок та умінь для ефективного виконання майбутньої суспільно-значущої діяльності.
-
-### Аналіз особливостей становлення фізичної культури і спорту в Кременчуці на прикладі історії хокею з м'ячем – бенді
-
-Ширай Вікторія, Tamara Loshytska, Хоменко Ірина · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.18377058 | openalex | License cc-by
-
-https://zenodo.org/records/18377059/files/%D1%88%D0%B8%D1%80%D0%B0%D0%B9.pdf
-
-Анотація: У дослідженні подана ретроспектива хокею з м'ячем з 1924 до 1960-х років, проаналізовані результати турнірів міського, обласного та республіканського рівнів за участі кременчуцьких команд та здійснена спроба створення цілісної картини історії розвитку хокею з м'ячем в Кременчуці. Автором розглянуті хронологія проведення змагань, склад команд та зайняті місця кременчуцькими командами, здійснено аналіз наявних друкованих газетних статей визначеного періоду та архівних матеріалів. Акцентується увага на досягненнях крюківської команди, на місцях проведення хокейних баталій. У поданій розвідці, за допомогою архівних матеріалів та газетних публікацій, викладено основні етапи розвитку хокею з м'ячем в Кременчуці та зроблена спроба підсумку і узагальнення досягнень кременчуцьких команд різних спортивних товариств і організацій.
-
-### La configuración de lo gótico y la agencia feminista en Cometierra de Dolores Reyes
-
-Vedrana Lovrinović · 2026-12-20 · Colindancias - Revista de la Red de Hispanistas de Europa Central
-
-DOI 10.35923/colind.2025.16.04 | openalex | License cc-by
-
-https://colindancias.uvt.ro/dj/en/article/download/493/558/1634
-
-El presente trabajo analiza cómo se configuran lo gótico y la agencia feminista en la novela Cometierra (2019) de la autora argentina Dolores Reyes. Sostenemos que la matriz gótica funciona como una herramienta para visibilizar crímenes como el femicidio y la violencia de género, al tiempo que denuncia la implicación de las estructuras estatales en el mantenimiento del statu quo frente a estas violencias. La realidad material de los conurbanos bonaerenses constituye el punto de partida para la construcción de una atmósfera gótica que pone en evidencia las consecuencias del capitalismo extremo y de la violencia sistemática. Siguiendo las teorías de Sara
-
-### The MAGIC Kokutai: Ambiguity and Misunderstanding in Politics and Diplomacy
-
-Brian P. Walsh · 2026-12-20 · English Studies at NBU
-
-DOI 10.33919/esnbu.26.2.3 | openalex | License cc-by
-
-https://esnbu.org/data/files/2026/esnbu.26.2.3.pdf
-
-This article examines the role of translation and semantic ambiguity in the diplomatic negotiations surrounding Japan's surrender in August 1945. Focusing on kokutai, a politically contested concept central to Japanese national identity, it investigates how American translators and intelligence analysts interpreting intercepted Japanese diplomatic communications under the MAGIC program increasingly equated the preservation of kokutai with the continuation of the Imperial House. Drawing on Japanese diplomatic correspondence, government records, personal diaries, and American intelligence and archival sources, the study reconstructs the changing meanings of kokutai and their significance in Japan's internal debates over surrender. It argues that the concept's deliberate ambiguity enabled both military hardliners and advocates of peace to invoke it in support of opposing political objectives. At the same time, American interpretations obscured the ideological implications of preserving kokutai, creating an illusory convergence between Japanese surrender conditions and American proposals concerning the emperor. The article challenges retrospective claims that an earlier guarantee of…
-
-### From dragoman to diplomat: Heinrich von Testa (1807–1876) and the changing roles of diplomatic intermediaries
-
-Donika Tsanovska-Schneeweiss · 2026-12-20 · English Studies at NBU
-
-DOI 10.33919/esnbu.26.2.2 | openalex | License cc-by
-
-https://esnbu.org/data/files/2026/esnbu.26.2.2.pdf
-
-This article examines the diplomatic career of Heinrich von Testa (1807-1876), a member of a prominent Ottoman dragoman family who rose to senior positions in the Habsburg diplomatic service. Drawing on archival correspondence, official reports, and administrative documents preserved in the Haus-, Hof- und Staatsarchiv in Vienna, the study investigates the professional competencies, family networks, and institutional circumstances that shaped his career. Particular attention is paid to Testa's service in Constantinople, Iași, Hamburg, and Athens, as well as to his 1850 instructions outlining the responsibilities of a senior dragoman. The analysis demonstrates that diplomatic mediation extended well beyond linguistic interpretation to encompass political communication, information gathering, administrative management, economic affairs, and the cultivation of influential networks. Testa's progression from dragoman to minister plenipotentiary illustrates the importance of inherited social capital, specialized education, and practical experience in nineteenth-century diplomatic service. The article contributes to the historical understanding of diplomatic interpreting by examining…
-
-### The Effect of the Geo Kids Educational Game on Geometric Shape Recognition Among Children Aged 5–6 Years: A Quasi-Experimental Study
-
-Husnul Khotimah, Serli Marlina · 2026-12-20 · Indonesian Journal of Early Childhood Educational Research (IJECER)
-
-DOI 10.31958/ijecer.v5i2.18104 | openalex | License cc-by-sa
-
-https://ejournal.uinmybatusangkar.ac.id/ojs/index.php/ijecer/article/download/18104/6161
-
-Abstract unavailable.
-
-### The Effect of Children’s Yoga on Self-Regulation in Children Aged 5–6 Years: A Quasi-Experimental Study
-
-Fadia Rahayu Silvi, Nur Hazizah · 2026-12-20 · Indonesian Journal of Early Childhood Educational Research (IJECER)
-
-DOI 10.31958/ijecer.v5i2.18103 | openalex | License cc-by-sa
-
-https://ejournal.uinmybatusangkar.ac.id/ojs/index.php/ijecer/article/download/18103/6162
-
-Abstract unavailable.
-
-### Integrating Generative Artificial Intelligence into English Academic Writing Instruction: Student Perspectives on Pedagogical Value and Responsible Use in Kuwait
-
-Abdullah Miteb Alazemi · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.8 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/8.pdf
-
-Abstract unavailable.
-
-### AI Use, Creative Writing, and Literary Competencies among English as a Foreign Language Students in the United Arab Emirates
-
-Mohamed Jlassi, Bilal Mohammed Zakarneh · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.4 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/4.pdf
-
-Abstract unavailable.
-
-### Education in the Era of Artificial Intelligence: Exploring Teachers’ Perspectives Pedagogical Opportunities, Concerns, and Challenges among Moroccan EFL Teachers
-
-Fatima Afilal, Fatima Zahra Aich, Ismail Benfilali · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.33 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/33.pdf
-
-Abstract unavailable.
-
-### Shifting Modalities, Evolving Relationships: A Qualitative Inquiry into Undergraduate ESL Learners’ Perceptions of Rapport in English Communication
-
-Siti Nadhirah Abd Rahman, Abu Bakar Razali · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.32 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/32.pdf
-
-Abstract unavailable.
-
-### Beyond AI Detection: Evaluative Agency as a Dimension of Authenticity in Saudi EFL Higher Education
-
-Tarak Dridi · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.31 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/31.pdf
-
-Abstract unavailable.
-
-### Human-AI Collaboration in Language Teacher Professional Development: A Scoping Review
-
-Joel C. Meniado, Shaidatul Akma Adi Kasuma · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.3 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/3.pdf
-
-Abstract unavailable.
-
-### Technical Undergraduates’ Adoption and Perceptions of Large Language Models for Learning, Coding, and Professional Use in an Underrepresented Context
-
-Mohammad Mahyoob, Jeehaan Algaraady, Hassan Alhuzali, Abdulaziz Alblwi · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.29 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/29.pdf
-
-Abstract unavailable.
-
-### Integrating ARCS and Technology Acceptance Model to Strengthen EFL Digital Reading Engagement
-
-Wandi Syahfutra, Prih Febtiningsih, Siti Niah, Ardiya Ardiya · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.28 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/28.pdf
-
-Abstract unavailable.
-
-### EFL Learners’ Perceived Experiences with AI-Supported Learning: A Cross-Sectional Study of Digital Equity and Sustainability Orientation at Prince Sattam Bin Abdulaziz University
-
-Mohammed A. Sharaf-Addin, Sabah M. Al-Shehabi · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.27 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/27.pdf
-
-Abstract unavailable.
-
-### Artificial Intelligence and Learner Autonomy in Second Language Acquisition: A Systematic and Bibliometric Review
-
-Asmaa Said Mohammed Al Braiki, Melor Md Yunus, Nur Syafiqah Yaccob · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.25 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/25.pdf
-
-Abstract unavailable.
-
-### English Language Competence and Employability in the Age of Artificial Intelligence: Evidence from Saudi Higher Education
-
-Mohammad Rezaul Karim · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.21 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/21.pdf
-
-Abstract unavailable.
-
-### The Impact of AI Revisions on Lexicogrammatical Features in ESP Student Writing
-
-Abdulaziz Sanosi · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.17 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/17.pdf
-
-Abstract unavailable.
-
-### Infusing Critical Thinking Dispositions into Students’ ESL Composition Writing in Philippine E-Classroom: An Action Research
-
-Marcos Y. Lopez, Ma. . Marietta C. Alvarez, Flordeliza E. Coquia · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.14 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/14.pdf
-
-Abstract unavailable.
-
-### Needs Analysis for AI Multimedia-Assisted Deep Learning Model in English Narrative Reading Comprehension
-
-Ahmad Zaki Munibi, Ratna Dewanti, Fathiaty Murtadho · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.11 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/11.pdf
-
-Abstract unavailable.
-
-### Proficiency as a Missing Variable: Toward a Proficiency-Sensitive AI Literacy Framework for Pre-Service EFL Teachers
-
-Hala Fawzi · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.10 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/10.pdf
-
-Abstract unavailable.
-
-### Early Development of Community Engagement ThroughChildren’s Educational Literacy Activitiesat the Cilengkrang Pintar Village Library
-
-Dhiya Nurhaliza · 2026-12-20 · TADWIN: Jurnal Ilmu Perpustakaan dan Informasi
-
-DOI 10.19109/tadwin.v7i2.38687 | openalex | License cc-by-sa
-
-https://doi.org/10.19109/tadwin.v7i2.38687
-
-Abstract unavailable.
-
-### Generation Z’s Awareness of Data Security: A Study of Library Science Students at UIN Malang
-
-Anindya Gita Puspita, Ach. Nizam Rifqi · 2026-12-20 · TADWIN: Jurnal Ilmu Perpustakaan dan Informasi
-
-DOI 10.19109/tadwin.v7i2.38342 | openalex | License cc-by-sa
-
-https://doi.org/10.19109/tadwin.v7i2.38342
-
-Abstract unavailable.
-
-### Transformasi Peran Pustakawan Sebagai Mitra Akademik: Kerangka Implementasi ACRL Dalam Menumbuhkan Kemandirian Informasi Mahasiswa Di Era Digital
-
-Ayu Nuranti wulandari, Muhammad Rum, Nailul Husna · 2026-12-20 · TADWIN: Jurnal Ilmu Perpustakaan dan Informasi
-
-DOI 10.19109/tadwin.v7i2.37775 | openalex | License cc-by-sa
-
-https://doi.org/10.19109/tadwin.v7i2.37775
-
-Abstract unavailable.
-
-### Bibliometric Analysis of Keywords in LibTech Journal of Universitas Islam Negeri Maulana Malik Ibrahim Malang, 2020–2024
-
-Anisa, Ahmad Aryadi, Syariv Avrizal Timbang · 2026-12-20 · TADWIN: Jurnal Ilmu Perpustakaan dan Informasi
-
-DOI 10.19109/tadwin.v7i2.35469 | openalex | License cc-by-sa
-
-https://doi.org/10.19109/tadwin.v7i2.35469
-
-Abstract unavailable.
-
-### Analysis of the Influence of Information Literacy andReading Interest on Library Use by Studentsat Pesantren Al-Ihsan in Riau
-
-Fadilah Sari, Junaidi Junaidi, Zamzami · 2026-12-20 · TADWIN: Jurnal Ilmu Perpustakaan dan Informasi
-
-DOI 10.19109/tadwin.v7i2.33758 | openalex | License cc-by-sa
-
-https://doi.org/10.19109/tadwin.v7i2.33758
-
-Abstract unavailable.
-
-### Analysis of the Library User Education Programme at the Library of UIN Sunan Gunung Djati Bandung
-
-Alyssa Ayu Subandono, Hani Husnul Nuwa, Arul Setiawan, Ahmad Fauzi Sidiq, Falih Ijlal Septian · 2026-12-20 · TADWIN: Jurnal Ilmu Perpustakaan dan Informasi
-
-DOI 10.19109/tadwin.v7i2.32825 | openalex | License cc-by-sa
-
-https://doi.org/10.19109/tadwin.v7i2.32825
-
-Abstract unavailable.
+The article explores the Sovietisation of Western Ukraine in the first decade after the Second World War. It focuses specifically on welfare provision co-created ‘from above’ and ‘from below’ against the backdrop of the population exchange with Poland, the influx of new residents from the ‘old’ Soviet territories and the rapid industrialisation of the newly annexed region. The specific case study presented in the article is the Winniki/Vynnyky Tobacco Factory near Lwów/Lviv – an enterprise founded in the Habsburg period and which still exists today. Through examining several important forms of welfare (provision of vegetable gardens, breastfeeding breaks and factory kindergarten, women’s hygiene room), I show the interaction between pre-Soviet and Soviet norms and approaches, as well as the specific opportunities and conflicts that characterised this borderland area. As well as gender, age, work experience and record under the Nazi occupation, an individual’s status as a ‘local’ or an ‘easterner’ became crucial, too. Local (Ukrainian) working-class women were special subjects in the Soviet state’s affirmative action programmes, but at the same time found themselves under…

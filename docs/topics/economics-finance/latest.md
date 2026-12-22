@@ -1,5 +1,55 @@
 # Economics Finance
 
+### Segmentación de las provincias del Ecuador según las condiciones del mercado laboral mediante el algoritmo K-means
+
+Gustavo David Robalino Muñiz, Viviana González-Barona, Rosa Claudiana Robalino Muñiz · 2026-12-22 · Research Club Scientia
+
+DOI 10.65415/0hd17k88 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.65415/0hd17k88
+
+Abstract unavailable.
+
+### Analysis of Economic Growth and Deforestation in Indonesia: A System GMM Approach
+
+Sarah Hapsari Zufar, Maal Naylah, Ariyo Dharma Pahla Irhamna · 2026-12-22 · Jurnal Wasian
+
+DOI 10.62142/f7v7db75 | openalex | License cc-by
+
+https://doi.org/10.62142/f7v7db75
+
+Driven by a fundamental trade-off between socio-economic expansion and environmental sustainability, Indonesia faces significant challenges regarding its high rate of tropical forest degradation. This study investigates the dynamic relationship between economic growth and annual tree cover loss (Global Forest Watch, 30% canopy threshold) within the framework of the Environmental Kuznets Curve (EKC) hypothesis. Utilizing a balanced panel dataset of 33 harmonised provinces in Indonesia spanning the period 2011–2024 (N = 429 dynamic observations), the empirical model is estimated using the Two-Step System Generalized Method of Moments (GMM) approach with Windmeijer-corrected standard errors and restricted internal instruments (j = 32 &lt; 33 provinces). This dynamic methodology is explicitly selected to control for unobserved individual heterogeneity, resolve potential endogeneity biases and capture the structural state dependence of tree cover loss through a lagged dependent variable. The empirical results reveal a significant non-linear, inverted U-shaped relationship between per capita GRDP and tree cover loss (turning point at IDR 37.48 million per capita, with 69.7% of…
+
+### TIJORAT BANKLARI TOMONIDAN INVESTITSION LOYIHALARNI MOLIYALASHTIRISHNI TAKOMILLASHTIRISH
+
+Yuldashev Fozil Turapovich · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.18194578 | openalex | License cc-by
+
+https://zenodo.org/records/18194579/files/F.Yuldashev%20-%20MPK%20-%202025,%20%E2%84%962%20-%20268-275%20b.%20(6).pdf
+
+Ushbu maqolada tijorat banklari tomonidan investitsion loyihalarni moliyalashtirish jarayonlarini takomillashtirishning nazariy va amaliy jihatlari tahlil etiladi. Shuningdek, tijorat banklarining loyihaviy moliyalashtirishdagi ishtirokini kuchaytirish, kredit portfelining sifatini oshirish va cash-flow asosidagi moliyalashtirish modeliga o‘tishni kengaytirish orqali iqtisodiyotning barqaror va innovatsion rivojlanishini ta’minlash bo‘yicha taklif va tavsiyalar ishlab chiqiladi.
+
+### EXAMINING SME OWNERS' WILLINGNESS TO SUBMIT PERSONAL AND BUSINESS DOCUMENTS AS A PROXY FOR TRUST AND CREDITWORTHINESS: THE PSYCHOLOGICAL COLLATERAL PARADIGM
+
+Taiwo Adewale Muritala · 2026-12-22 · International Journal of Social and Educational Innovation
+
+DOI 10.5281/zenodo.18163524 | openalex | License cc-by-sa
+
+https://journals.aseiacademic.org/index.php/ijsei/article/download/584/431
+
+Abstract unavailable.
+
+### DOES MILITARY SPENDING STIMULATE ENERGY CONSUMPTION IN NIGERIA?
+
+Ahmed Oluwatobi Adekunle · 2026-12-22 · International Journal of Social and Educational Innovation
+
+DOI 10.5281/zenodo.18163143 | openalex | License cc-by-sa
+
+https://journals.aseiacademic.org/index.php/ijsei/article/download/583/430
+
+Abstract unavailable.
+
 ### The Problems of Artificially Perfect and Nonmeasurable Tailoring
 
 R. George Wright · 2026-12-21 · FIU Law Review
@@ -9,6 +59,26 @@ DOI 10.25148/lawrev.21.2.12 | openalex | License unknown
 https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1813&amp;context=lawreview
 
 Abstract unavailable.
+
+### Customer and Supplier Concentration and Firm Operating Revenue Growth
+
+程旭炉 · 2026-12-21 · Financial Economics Research
+
+DOI 10.70267/fer.v3n9.3747 | openalex | License cc-by
+
+https://doi.org/10.70267/fer.v3n9.3747
+
+This paper uses 27,427 firm-year observations of 4,364 A-share listed companies from 2015 to 2024 as the sample, controls for six firm characteristics, and employs a model with firm and year fixed effects to analyze the relationship between customer and supplier concentration and annual operating revenue growth. The results show that both customer and supplier concentration are positively correlated with revenue growth in the current year; in the joint model, a 10-percentage-point difference in customer or supplier concentration corresponds to a difference in revenue growth of 2.07 or 1.27 percentage points, respectively. Using alternative revenue measures, absorbing industry-year shocks, and estimating the model using the sample with balanced covariates all yield positive relationships. Estimates based on the original values are relatively sensitive to observations with extremely low base-period values, and the difference between the two coefficients is not statistically significant. This study reveals the connection between transaction concentration and annual revenue performance from the perspectives of order sources and input supply, providing a basis for enterprises to…
+
+### Research on Carbon Accounting Information Disclosure and Green Credit Allocation Efficiency under the “Dual Carbon” Goals
+
+Congyi Wang · 2026-12-21 · Environment, Social and Governance
+
+DOI 10.70267/esg.v3n5.102109 | openalex | License cc-by
+
+https://doi.org/10.70267/esg.v3n5.102109
+
+Under the “Dual Carbon” goals, the construction of ecological civilization cannot be separated from the high-quality development of green finance. Green finance cannot be separated from the financial support provided by the efficient allocation of green credit, and the disclosure of carbon accounting information is a key factor affecting the targeted allocation of green credit by financial institutions. Starting from the importance of carbon accounting information disclosure, this article systematically analyzes the problems of inconsistent standards, an insufficient verification mechanism, insufficient information integration, lack of information sharing and other problems in the quality of carbon accounting information disclosure in China, and puts forward targeted solutions to improve the quality of carbon accounting information disclosure, provide theoretical and practical support for financial institutions to optimize the efficiency of green credit allocation and serve the “dual carbon” goal.
 
 ### FINANCIAL DEVELOPMENT, INTERNATIONAL TRADE AND ECONOMIC GROWTH: A BIBLIOMETRIC EXPLORATION OF RESEARCH TRENDS AND THEMATIC EVOLUTION
 
@@ -20,13 +90,143 @@ https://eijbms.com/index.php/ms/article/download/597/591
 
 Financial development and international trade are widely viewed as important foundations of economic growth. The literature connecting them has expanded across several economic, institutional and environmental research streams, creating a need for an integrated assessment of its development. This study examines publication growth, influential scholarly contributions, conceptual structure and thematic evolution in this field. The SPAR-4-SLR protocol was applied to conduct a systematic bibliometric review of 542 English-language journal articles indexed in Scopus between 1991 and 19 August 2026. Performance analysis and science mapping were conducted using Microsoft Excel, VOSviewer and the Bibliometrix R package. Publication activity remained limited during the early years, increased gradually after 2010 and accelerated from 2019 onward, with approximately 75% of the articles published since 2019. Highly cited studies predominantly examine the environmental consequences of financial development, trade and economic growth, while publication output is dispersed across authors and journals in economics, finance, energy, natural resources and sustainability. Keyword co-occurrence…
 
+### Literature Study: The Role of Tax Accounting Understanding and Financial Reporting Transparency on Corporate Taxpayer Compliance
+
+Cathleen Angelina Sartana, Christian Emanuel, Yobela · 2026-12-21 · Al Urwah : Sharia Economics Journal
+
+DOI 10.61536/alurwah.v3i4.1063 | openalex | License cc-by-sa
+
+https://doi.org/10.61536/alurwah.v3i4.1063
+
+Abstract unavailable.
+
+### FHAT Technical Note #095: Pivot Point Bounce Strategy: A Case Study of SOXL and SOXS on December 18, 2026
+
+韩英善 · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25467175 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25467175
+
+A bilingual case study combining price structure, pivot levels, and the Money Flow Ratio (MFR) to assess intraday rebounds and reversals. Eight trades—seven wins, one loss, and $1.64 total profit—illustrate why win rate alone is not enough. MFR direction matters alongside its level and price reaction. Educational research only. KeywordsFHAT, SOXL, SOXS, pivot points, bounce trading, money flow ratio, MFR, market microstructure, resistance aversion, resistance rejection, intraday trading, risk management, leveraged ETFs
+
+### Martingale extrema, finite barrier prices and complete record histories
+
+Zhouding Liu · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25467083 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25467083
+
+The article is human-written.
+
+### حوكمة الإدارة الضريبية: المعايير ومداخل الإصلاح المؤسسي | Tax Administration Governance: Principles and Institutional Reform
+
+Faiz Saleh Mohammed Alkoli · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466914 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.5281/zenodo.25466914
+
+Abstract unavailable.
+
+### الثقافة الضريبية: الثقة والعدالة والمسؤولية المشتركة | Tax Culture: Trust, Fairness and Shared Responsibility
+
+Faiz Saleh Mohammed Alkoli · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466774 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.5281/zenodo.25466774
+
+Abstract unavailable.
+
+### Maximin Shares When Teams Pool Goods
+
+Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466286 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25466286
+
+A person's maximin share is the value she can guarantee by dividing the goods into one bundle per person and choosing last. Suppose the goods are stored in advance. When a team meets, its members can divide only what they bring. Each meeting starts from the same placement. If every pair can give both members their maximin shares, can everyone receive a share at once? For additive values the answer is yes, even with an odd number of people. The conclusion can fail for triples with just four people. We give a finite test for which families of teams admit such a failure, and construct examples in which every proper majority can meet but serving everyone requires one extra copy. We also ask what it costs to give each person at least one successful meeting. For additive values, everyone can have a partner without extra copies. For general monotone values, we determine the worst-case number of copies per original good by optimizing over rooted trees. Requiring every team to succeed has the same worst-case cost as serving everyone at once.
+
+### Neighbor Cancellation, Non-Neighbor Collapse, and Mutual Neighbor Veto in Multi-Hub Clusters under avg-EQ
+
+Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466266 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25466266
+
+In the complete join P₃ + C₄ under the average-neighborhood egalitarian (avg-EQ) hedonic game, a single heavy rim hub v₀ (p_(v₀) = 20 pendant leaves) enjoys universal local-star immunity (σ₀ = 3 &gt; 0). Adding a second heavy hub (p = 10) at an adjacent rim vertex v₁ strictly boosts that immunity, whereas placing the same 10-leaf hub at the non-adjacent opposite vertex v₂ flips v₀'s slope to σ_(rim)(v₀) = 3 − 9 = −6 0). Theorem 1 establishes the exact Neighbor-Cancellation and Non-Neighbor Collapse Law for any core graph C (|V(C)| = m) with arbitrary pendant leaf profile {p_(w) ≥ 1}_(w ∈ V(C)): neighbor excess leaves P_(nbr)(w) = ∑_(z ∈ N_(C)(w))(p_(z) − 1) cancel identically from the local-star slope σ(w) = σ₀(w) − P_(out)(w) and add purely positive shielding, whereas non-neighbor excess leaves P_(out)(w) = ∑_(z ∉ N_(C)[w])(p_(z) − 1) subtract linearly from σ(w), breaking even complete-join immunity once P_(out)(w) &gt; σ₀(w). Theorem 2 characterizes multi-hub competition: when two non-adjacent hubs share common neighbors at equal weight p, mutual neighbor veto blocks coalition capture even after both hubs cross their self-gain thresholds (p = 13 and p = 17 in P₃ + P₄), whereas in…
+
+### الوعي الضريبي: فهم الحقوق والواجبات وتحسين الممارسة | Tax Awareness: Understanding Rights and Duties and Improving Practice
+
+Faiz Saleh Mohammed Alkoli · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466252 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.5281/zenodo.25466252
+
+Abstract unavailable.
+
+### Degree-Variance Stabilization, Hub Splitting, and Local Invariance Rescue in Irregular Interface Clusters G(Hk, Br; I) under avg-EQ
+
+Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466209 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25466209
+
+Two 16-vertex all-P₁ clusters on H₄ = C₄, B₄ = C₄ with identical interface edge count E_(I) = 8 (mean degrees d̄₁ = d̄₂ = 2) exhibit opposite stability under the average-neighborhood egalitarian (avg-EQ) hedonic game: the biregular join I(2, 2) is blocked by its 8-vertex naked core (V ∉ SC(G)), whereas redistributing those same 8 edges into the irregular profile d₂ = (4, 2, 2, 0) eliminates every blocking coalition (V ∈ SC(G)); under heavy-rim leaves, the same graph simultaneously exhibits hub splitting (σ_(rim)(v₀) &gt; 0 at d₂(v₀) = 4 vs. σ_(rim)(v₃) = −2 0 universal H₄-invariant immunity) and characterizing intra-graph hub splitting. All 1,300 checks (1,034 Theorem 1 identity/variance/threshold checks and 266 Theorem 2, contrast, and exhaustive SC(G) checks) are verified in exact rational arithmetic.
+
+### Interface-Density Thresholds for Bilateral Invariance Breaking and Local-Star Collapse in Biregular Clusters G(H_k, B_r; d_1, d_2) under avg-EQ
+
+Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466152 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25466152
+
+Two 35-vertex heavy-rim biregular clusters at k = 4, r = 4, B_(r) = C₄, d₁ = d₂ = 1, and p_(v) = 20 pendant leaves share identical rim and interface degrees yet behave oppositely under the average-neighborhood egalitarian (avg-EQ) hedonic game: (4K₁, C₄; I(1, 1)) has slope σ_(rim) = −4 and scaled payoff gap −12 0 at p_(v) = 20 (remaining immune until p_(v) = 51, where it flips to −2 0 and immunity for all p_(v) ≥ 1. Theorem 1 establishes the exact naked-core apex and rim payoff-gap identities for any biregular interface G(H_(k), B_(r); d₁, d₂) (k ≥ 3, r ≥ 4), proving that the hub-veto threshold scales linearly with interface density c = d₁/r = d₂/k as δ_min(k,r,d_1,d_2) = √(2 d_1 d_2) + O(1) = c√(2rk) + O(1) (stepping 12 → 9 → 6 → 4 on k = 16, r = 4, C₄). Theorem 2 derives exact heavy-rim and heavy-apex local-star identities in terms of the graph cut ∂_(H_(k))(N_(I)(v₀)) and local interface overlap E_(I)(v₀), proving that universal H_(k)-invariance holds iff d₂ = k, universal B_(r)-invariance holds iff d₁ = r, and local-star immunity collapses into strict SC(G) blocking whenever σ_(rim) &lt; 0 (yielding an O(1/√(k)) threshold d ≈ 2√(k) on k = r). All 2,943 checks (2,679 Theorem 1…
+
+### Re-Entrant sqrt(k) Collapse Islands and Unconditional Local-Star Immunity in Star-Apex Wheel Clusters under avg-EQ
+
+Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466068 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25466068
+
+In regular-apex wheel clusters R_(k, d) + C_(r), the naked-core collapse regime under the average-neighborhood egalitarian (avg-EQ) hedonic game always forms a single contiguous interval of rim lengths r ≥ 3 bounded above by r^(*)(k, d). Replacing R_(k, d) by a star apex backbone K_(1, k − 1) (S_(k, r) = K_(1, k − 1) + C_(r), k ≥ 3, r = m − k ≥ 3) breaks that contiguity at k = 8: at k = 8, r = 3 (N = 22), the degree-(m − 1) hub apex a^(*) vetoes naked-core collapse (+20 &gt; 0), yet at k = 8, r = 4 (N = 24) collapse re-emerges (−122 &lt; 0) before vanishing again at r ≥ 16. Theorem 1 derives exact closed-form payoff-gap identities for all three core classes (hub apex a^(*), leaf apex a_(leaf), and rim v) at general branch order N = (ℓ + 1)m. Because the −kr cross-term cancels identically in a^(*)'s numerator k² − k + r² − r + 2, the minimal-order (N = 2m) cubic leading term factors as (1 + c)(c − 1)²k³ with a double root at r = k, splitting the collapse band for every k ≥ 8 into a re-entrant √(k)-width collapse island r = k ± √(5k) + O(1) while leaf apexes retain the upper threshold r/k → 2. Theorem 2 proves that heavy-rim local-star immunity is invariant to any apex graph H_(k), and…
+
+### Apex-Density Interpolation of Naked-Core Collapse and Triangle-Sensitive Local-Star Stability in Regular-Apex Wheel Clusters under avg-EQ
+
+Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466035 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25466035
+
+Two 16-vertex all-P₁ hub-cluster networks with identical 5-apex, 3-cycle cores behave oppositely under the average-neighborhood egalitarian (avg-EQ) hedonic game: the independent-apex wheel I_5,8 = K_5 + C_3 is strictly core-stable (SC(G)), whereas adding a 5-cycle among the apexes (C₅ + C₃) triggers immediate collapse to the 8-vertex naked core. Conversely, at k = 2, r = 6 (N = 16), adding a single edge between the two apexes flips I_2,8 = K_2 + C_6 from naked-core collapse to SC(G)-stability in W_(2, 8) = K₂ + C₆. To explain both opposite shifts within a single framework, we analyze the d-regular apex wheel family G_(k, d, r) = R_(k, d) + C_(r) (k ≥ 2, 0 ≤ d ≤ k − 1 with kd even, r = m − k ≥ 3), which continuously interpolates between I_(k, m) (d = 0) and W_(k, m) (d = k − 1). Theorem 1 establishes exact closed-form payoff-gap identities for both apex and rim vertices at general branch order N = (ℓ + 1)m. At minimal order N = 2m, increasing d erodes the r = 3 rim veto linearly via P_(rim)(k, d, 3) = k³ − (2d + 1)k² − (7d + 14)k + 6 (pushing the veto threshold from k ≥ 5 at d = 0 to k ≥ 8 at d = 1 and k ≥ 9 at d = 2), while on the upper apex boundary (r = ck, d = αk), the cubic…
+
+### FROM DEMERGER TO STOCK EXCHANGE LISTING: THE CASE OF J.K. SHAH COMMERCE EDUCATION LIMITED
+
+Bhavesh Mandhyani · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25460082 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25460082
+
+The listing of J.K. Shah Commerce Education Limited on the Bombay Stock Exchange and the National Stock Exchange in November 2026 illustrates how corporate restructuring can result in the creation of a separately listed company without a conventional Initial Public Offering (IPO). Following its demerger from Veranda Learning Solutions Limited, the resulting company became independently listed through a scheme of arrangement. This article examines the background of the transaction, the legal framework under Sections 230 to 232 of the Companies Act, 2013, the role of the National Company Law Tribunal (NCLT), and the process leading to the company's stock exchange listing. It also considers the distinction between an IPO and a listing pursuant to a scheme of arrangement, including the relevance of the securities market regulatory framework. The transaction demonstrates the interaction between corporate restructuring, shareholder entitlements and securities market regulation.
+
 ### Boletín RED No. 15: ¿Protegerse ayuda a vender? En el Perú, la seguridad va con el tamaño de la empresa, no con su rentabilidad
 
 Jorge Aníbal Restrepo-Morales, Eduar Antonio Rodríguez Flores, Marianella Suárez-Pizzarello, Freddy Zea Restrepo, Emerson Andrés Giraldo Betancur · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
 
 DOI 10.5281/zenodo.25420864 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25420864
+https://zenodo.org/records/25420865/files/Boletin_RED_No15_2026-12-21.pdf
 
 Boletín RED No. 15: ¿Protegerse ayuda a vender? En el Perú, la seguridad va con el tamaño de la empresa, no con su rentabilidad. Producto de divulgación pública de la ciencia del Grupo de Investigación RED (Research and Enterprise Development), Facultad de Ciencias Administrativas y Económicas, Tecnológico de Antioquia – Institución Universitaria, Medellín. Con datos de 9.966 empresas formales del Perú (Encuesta Económica Anual 2024, INEI), 15,3 % fue víctima de algún delito en 2023 y solo 44,9 % tiene internet. De nueve medidas de seguridad, ocho protegen locales, bienes y personas; la más común es la vigilancia por video (59,4 %) y la seguridad informática la tiene 22,1 %. Las empresas con más equipos adoptan más medidas, y 17,7 % de la relación entre equipos y tamaño pasa por la seguridad. Esa seguridad va con vender más; entre las grandes no se asocia con su rentabilidad. Es un corte de un año: muestra relación, no causa. Público objetivo: estudiantes de pregrado y posgrado de ciencias económicas y administrativas, empresarios y público general interesado en la economía. Contenido del depósito: el boletín en PDF; el boletín en HTML de un solo archivo (se abre sin conexión); y…
 
@@ -50,6 +250,26 @@ https://zenodo.org/records/19536901/files/zenodo.19536901.pdf
 
 This article examines The Resource Curse and Institutional Quality: Does Governance Mediate Natural Resource Effects: Beyond the Liberal Peace Framework with a focused emphasis on Somalia within the field of Law. It is structured as a qualitative study that organises the problem, the strongest verified scholarship, and the main analytical implications in a concise publication-ready format. The paper foregrounds the most relevant institutional, policy, or theoretical dynamics for the African context and closes with a practical conclusion linked to the core argument.
 
+### Labor Absorption as a Mediator Between Local Own-Source Revenue, Government Expenditure, and Economic Output
+
+Budi Santoso, Ratih Juwita · 2026-12-21 · Jurnal Ilmiah Akuntansi Kesatuan
+
+DOI 10.37641/jiakes.v14i6.5447 | openalex | License unknown
+
+https://doi.org/10.37641/jiakes.v14i6.5447
+
+Abstract unavailable.
+
+### Market Liquidity and Trading Volume Relate to Returns of Major Cryptocurrencies: Random-Effects Panel Evidence for 2021–2024
+
+Andriani Andriani, Bambang Hermantoro, Fajri Akbar · 2026-12-21 · Jurnal Ilmiah Akuntansi Kesatuan
+
+DOI 10.37641/jiakes.v14i6.5344 | openalex | License unknown
+
+https://doi.org/10.37641/jiakes.v14i6.5344
+
+Abstract unavailable.
+
 ### Predictive Modeling of Dividend Behavior in High-Volatility Emerging Markets
 
 Adedayo Ojo, Espoir Adjei · 2026-12-21 · Global Academic Journal of Economics and Business
@@ -57,6 +277,16 @@ Adedayo Ojo, Espoir Adjei · 2026-12-21 · Global Academic Journal of Economics 
 DOI 10.36348/gajeb.2023.v05i06.006 | openalex | License unknown
 
 https://www.gajrc.com/media/articles/GAJEB_56_187-200_j1gRVMM.pdf
+
+Abstract unavailable.
+
+### Analisis Hubungan Kausalitas antara Jumlah Uang Beredar, BI Rate dan Inflasi di Indonesia
+
+Eka Naufal Daffa, Agung Rizki Putra, Muhammad Faisal Akbar · 2026-12-21 · LANCAH: Jurnal Inovasi dan Tren
+
+DOI 10.35870/ljit.v5i1.10021 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.35870/ljit.v5i1.10021
 
 Abstract unavailable.
 
@@ -80,6 +310,36 @@ https://www.emerald.com/jilt/article-pdf/doi/10.1108/JILT-08-2026-0119/12044973/
 
 Purpose This study develops a framework for interpreting semiconductor trade when production capability is partly visible. It distinguishes reported trade change from evidence of capability establishment, geographic spread and relocation. Design/methodology/approach Official trade records are examined using Herfindahl–Hirschman index intervals, bilateral corridor values, destination shares and partner influence. A total of 20 partner distributions provide precision benchmarks, and facility evidence covers Taiwan Semiconductor Manufacturing Company (TSMC) Arizona and Dresden. Findings Across the cases examined, data on the 10 largest trading partners are sufficient to closely assess how heavily trade depends on a small number of partners. However, growing trade flows and changing partner shares do not by themselves show that production has moved. The facility assessments show why this distinction matters: a new plant can add production in another location without demonstrating a transfer from an existing plant. Establishing relocation requires information linking the new activity to changes at its original location. Originality/value The study addresses the tendency to interpret…
 
+### Cordyceps: A Machine-Verified Formalization of Self-Reproducing Social Control
+
+Marina Karlova · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25433627 | openalex | License cc-by
+
+https://zenodo.org/records/25434574/files/Cordyceps-Karlova-v1.1.pdf
+
+Why would someone pay to keep a rule that made their own life worse, even after the reason for introducing it has disappeared? This preprint develops a formal model of self-reproducing social control from Marina Karlova’s Cordyceps framework. A visitor works to avoid a delay. The same person later decides whether to pay to preserve the rule. When work performed under pressure counts as evidence for renewal, a costly rule can persist across complete turnover without anyone planning its long-term survival. The main theorem gives necessary and sufficient conditions for this cycle under the stated assumptions. The paper also shows why willingness to pay alone can fail to identify direct benefit. It examines how distinguishing one constrained decision from multiple independent choices can change the outcome. The proofs establish conditional results in constructed models. Their applicability to specific institutions remains an empirical question. Version 1.1 makes the entire companion archive available in English. The study notes have been translated and edited for concision, with links to the source files. The 17 interactive examples, 83 entries in the book map, review, spreadsheet…
+
+### Matching Pairwise Error Laws Can Require Different Three-Person Organizations in MEGUMI
+
+Wu Sun · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25433444 | openalex | License cc-by
+
+https://zenodo.org/records/25433445/files/MEGUMI-N30.pdf
+
+Two synthetic mechanisms produce identical individual and pairwise error distributions, yet their optimal three-person organizations choose different leaders and reach opposite verdicts on the same signals. An exact enumeration of 25,992 plans certifies this example. In 4,096 paired environments, 24.51% have no common organization within 0.001 of both optima, and 3.10% have none within 0.005. At the latter tolerance, allowing lotteries over organizations with subsequent law-specific policies reduces the rate to 0.93%. When the law remains hidden and each lottery commits to complete plans, the rate is 36.13%. The accompanying code reproduces the counterexample, a matched-moment control and a separate 512-environment replication. The results concern a finite model with honest replies and at most two queries. Text and data are licensed under CC BY 4.0, Python code under MIT.
+
+### Assessment of Budgetary Allocation on Education in Delta State
+
+Daniel Ajabor Nkeonye, Kingsley Ichazu · 2026-12-20 · UMYU Journal of Educational Research
+
+DOI 10.70886/ujer.26142.013 | openalex | License cc-by-nc
+
+https://doi.org/10.70886/ujer.26142.013
+
+Abstract unavailable.
+
 ### FINANCIAL RISK MANAGEMENT STRATEGIES AND FIRM PERFORMANCE: EVIDENCE FROM EMERGING ECONOMIES
 
 Sumant Kaushik, Anurag Agarwal, Rohini Gupta, Mriganka Chakraborty · 2026-12-20 · EPH - International Journal of Business &amp; Management Science
@@ -89,6 +349,26 @@ DOI 10.69023/w3w31t94 | openalex | License cc-by
 https://eijbms.com/index.php/ms/article/download/596/590
 
 The environment surrounding emerging-market companies is typified by the existing lack of financing and increasing uncertainty; the management of financial risk remains at the core of performance results. This study looks at the relationship between firm performance and observable financial risk management strategies, including liquidity management, leverage decisions, and cash-holding practices, in emerging economies. Using a cross-sectional design, the analysis draws on firm-level data from 2,505 publicly listed firms operating in six emerging economies: India, China, Indonesia, Brazil, Turkey, and Poland. Firm performance was measured using return on assets, while current ratio, quick ratio, total debt-to-equity, and cash per share serve as proxies for financial policy choices. The results indicate substantial heterogeneity in profitability across firms. Leverage shows a generally negative association with firm performance, particularly at higher levels of indebtedness, while liquidity measures display weaker but positive relationships with profitability. Cash-holding policies appear to play a supporting role rather than acting as a primary driver of performance. The findings…
+
+### Analisis Peran Kebijakan Dividen sebagai Pertimbangan Investor dalam Pengambilan Keputusan Investasi Saham
+
+Zahidah, Muammar Khadafi, Suci Ikramina, Rabitah Islamyah · 2026-12-20 · Scientific Journal for Nation Building
+
+DOI 10.66155/qh1rv779 | openalex | License cc-by
+
+https://ejournal.ynam.or.id/index.php/jn/article/view/154
+
+Dividend policy constitutes an important financial consideration in stock investment decision-making, particularly in balancing investors’ expectations of current income and long-term capital appreciation. However, its relative importance remains debatable because investors have different investment objectives, risk preferences, and assessments of corporate financial performance. This study aims to analyze the role of dividend policy as a consideration in stock investment decision-making and its relationship with investors’ perceptions of corporate financial conditions and prospects. This study employs a qualitative approach through library research, drawing on scholarly journals, academic books, corporate annual reports, and relevant official publications. The findings suggest that dividend policy serves as an indicator of corporate financial stability and provides signals regarding future business prospects. Consistent dividend payments may strengthen investor confidence, although their significance varies according to investment objectives, company fundamentals, and macroeconomic conditions. The study concludes that dividend policy should be understood as an integral component…
+
+### Japan’s Infrastructure Diplomacy in the Philippines: Cooperation in the Transport and Logistics Sector
+
+Иван Николаевич ЗОЛОТУХИН, Andrey Lepua · 2026-12-20 · Ойкумена. Регионоведческие исследования
+
+DOI 10.63973/1998-6785/2026-4/141-152 | openalex | License unknown
+
+https://doi.org/10.63973/1998-6785/2026-4/141-152
+
+Abstract unavailable.
 
 ### المقومات الجغرافية البشرية والاقتصادية للصناعات الانشائية ومصفى النفط في محافظة كربلاء
 
@@ -100,25 +380,265 @@ https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8184/4230
 
 Abstract unavailable.
 
-### Cordyceps: A Machine-Verified Formalization of Self-Reproducing Social Control
+### Predicting Carbon Credit Trade Direction from Operational and Market Features: An Exploratory and Machine-Learning Analysis of 5,000 Transactions
 
-Marina Karlova · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+Sareena Bilal · 2026-12-20 · Figshare
 
-DOI 10.5281/zenodo.25433627 | openalex | License cc-by
+DOI 10.6084/m9.figshare.35443759 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25433627
+https://doi.org/10.6084/m9.figshare.35443759
 
-Why would someone pay to keep a rule that made their own life worse, even after the reason for introducing it has disappeared? This preprint develops a formal model of self-reproducing social control from Marina Karlova’s Cordyceps framework. A visitor works to avoid a delay. The same person later decides whether to pay to preserve the rule. When work performed under pressure counts as evidence for renewal, a costly rule can persist across complete turnover without anyone planning its long-term survival. The main theorem gives necessary and sufficient conditions for this cycle under the stated assumptions. The paper also shows why willingness to pay alone can fail to identify direct benefit. It examines how distinguishing one constrained decision from multiple independent choices can change the outcome. The proofs establish conditional results in constructed models. Their applicability to specific institutions remains an empirical question. The accompanying archive contains 17 formal studies, Lean 4.37.1 source files, a dependency audit covering 796 theorem declarations including auxiliary results and counterexamples, interactive examples and reproduction instructions. Start with…
+Carbon markets allow emitters to buy or sell credits to reconcile their emissions with their allowances. This study analyses a dataset of 5,000 carbon trading records from 100 companies in four industries (Cement, Energy, Manufacturing and Steel) and asks whether the direction of a trade (buy = 1, sell = 0) can be predicted from energy demand, emissions, allowances, carbon price, compliance cost, fuel type, verification status and market scenario. We combine descriptive statistics, hypothesis tests and two supervised classifiers (logistic regression and random forest). Three findings stand out. First, the class label is perfectly duplicated by the Transaction_Type column, so any model that uses it is trivially “perfect” and uninformative. Second, once this leakage is removed, no numeric variable is meaningfully related to trade direction (all absolute correlations are at most 0.015), and neither classifier beats chance (accuracy 0.511 to 0.514; test AUC 0.498 to 0.510). Third, small but statistically detectable differences in buy rates exist across industries (47.8% to 54.1%) and market scenarios (47.1% to 53.8%), yet these effects are too weak to support prediction. Several…
 
-### Matching Pairwise Error Laws Can Require Different Three-Person Organizations in MEGUMI
+### Risk, Return and Volatility Regimes in Goldman Sachs Stock, 1999–2026: A Visual Exploratory Analysis
 
-Wu Sun · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+Sareena Bilal · 2026-12-20 · Figshare
 
-DOI 10.5281/zenodo.25433444 | openalex | License cc-by
+DOI 10.6084/m9.figshare.35443747 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25433444
+https://doi.org/10.6084/m9.figshare.35443747
 
-Two synthetic mechanisms produce identical individual and pairwise error distributions, yet their optimal three-person organizations choose different leaders and reach opposite verdicts on the same signals. An exact enumeration of 25,992 plans certifies this example. In 4,096 paired environments, 24.51% have no common organization within 0.001 of both optima, and 3.10% have none within 0.005. At the latter tolerance, allowing lotteries over organizations with subsequent law-specific policies reduces the rate to 0.93%. When the law remains hidden and each lottery commits to complete plans, the rate is 36.13%. The accompanying code reproduces the counterexample, a matched-moment control and a separate 512-environment replication. The results concern a finite model with honest replies and at most two queries. Text and data are licensed under CC BY 4.0, Python code under MIT.
+This paper presents a visual exploratory analysis of the complete daily price history of The Goldman Sachs Group, Inc. (NYSE: GS), covering 6,709 trading sessions from May 1999 to January 2026. Using nine complementary visualizations, we examine long-run trend, calendar-year and seasonal returns, the distribution of daily returns, volatility regimes, drawdowns, volume behavior, and a simple trend-following rule. Dividend-adjusted, the stock compounded at 11.6% per year (18.8 times the starting value), but with annualized volatility of 36.1% and a maximum drawdown of 78.8%. Daily returns are strongly leptokurtic (excess kurtosis 13.3), their signs are almost serially uncorrelated, yet their magnitudes are persistently correlated across all 40 lags tested, the signature of volatility clustering. Weekday effects are statistically indistinguishable from zero, and monthly seasonality is not significant once its small sample is considered. A 200-day moving-average rule lowered risk and drawdown but also reduced compound growth. We also document a column-label misalignment in the source file and the correction applied.
+
+### Aksiyadorlik jamiyatlarida dividend siyosatini optimallashtirishning investitsion jozibadorlikka ta'siri
+
+Yo'ldasheva Sevara · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466505 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25466505
+
+Maqolada aksiyadorlik jamiyatlarida dividend siyosatini optimallashtirish va uning investitsion jozibadorlikka ta'siri tahlil etilgan. Dividend siyosatining nazariy asoslari (Modilyani–Miller, Lintner, Gordon, signalizatsiya va agentlik nazariyalari) tahlil qilinib, dividend toʻlash koeffitsiyenti, qayta investitsiyalash va aksiya qiymati oʻrtasidagi bogʻliqlik Gordon modeli asosida ochib berilgan. Tadqiqot natijalari shuni koʻrsatadiki, optimal dividend siyosati yagona koʻrsatkichga ega emas: u kompaniyaning kapital rentabelligi (ROE) bilan investorlar talab qiladigan daromadlilik darajasi oʻrtasidagi nisbatga asoslanadi. Mamlakatimizda aksiyadorlik jamiyatlari uchun dividend siyosatini takomillashtirish boʻyicha takliflar ishlab chiqiladi.
+
+### Compensação Multilateral em Redes Arbitrárias sob Liquidez Endógena, Congestionamento Jurídico e Válvula de Solvência: Tratamento Axiomático-Dedutivo e Verificação Formal (Artigo 1B)
+
+Dorismar Ferreira Soares · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25466061 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25466061
+
+Este artigo estende a arquitetura modular do Artigo 1A em formato axiomático-dedutivo para redes direcionadas arbitrárias com choques múltiplos correlacionados, feedback endógeno do custo de coordenação sobre o caixa, falha jurídica residual e garantias colaterais com deságio. Demonstra-se o Teorema da Dominância Geral sob Liquidez Endógena e quantifica-se via Monte Carlo o Paradoxo do Caixa Endógeno. Na segunda parte, demonstra-se o Teorema da Válvula de Solvência em κ, mecanismo ex ante que elimina falências induzidas por custo de coordenação. Todas as proposições centrais acompanham prova formal verificável em Lean 4.
+
+### How Much of the Earlier Rise in Relative Food Prices Did the Dominican Republic Reverse in 2024?
+
+Sein Lee · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25465629 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25465629
+
+Between December 2020 and December 2023, food and non-alcoholic beverage prices in the Dominican Republic rose 6.34 percent more than the overall consumer price index (CPI). In 2024, food inflation (3.09 percent) ran slightly below headline inflation (3.35 percent). Using national indices from the Banco Central de la República Dominicana (BCRD), we measure how much of the accumulated relative price gap this reversed. By December 2024, only 4.02 percent of the gap had closed (2.85 to 4.49 percent across three baselines). A larger reversal in the spring, 25.7 percent of the gap by May, did not last: relative food prices rose between May and December in every year from 2021 to 2025, and the spring 2024 decline was the largest of those five years. In 2025, the gap widened to 9.36 percent, about 47 percent above its December 2023 level. In three of five earlier Dominican windows and in 39 of 52 comparable windows in Mexico, Chile, Colombia and Costa Rica, a gap of this size widened rather than closed in the following year; among the windows that did close, most closed by more than the Dominican Republic did in 2024. One year of slightly lower food inflation did little to undo the…
+
+### Can playing fewer tournaments yield more ATP points? A break-even analysis of hypothetical schedules for Jannik Sinner
+
+Rodolfo Lisi · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25464660 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25464660
+
+Would one more win at Wimbledon offset the points forgone by skipping Halle or Queen’s Club? I use the 2026 ATP singles scale to compare hypothetical schedules for Jannik Sinner. In my model, he plays his chosen grass event after a first- or second-round loss at Roland Garros and skips it after a title. I examine both options for other results. In the 17-tournament season, Sinner wins in Paris and loses in the Wimbledon semi-finals. He earns 1,000 points at the five events omitted from the shortest schedule, including 200 at the grass tournament. With other shared results unchanged, finishing runner-up at Wimbledon adds 500 points. Skipping only the grass event leaves him 300 points ahead with 16 starts. Skipping all five leaves him 500 behind. A Wimbledon title instead of a semi-final defeat adds 1,200 points, enough to cover all five omissions with 200 to spare. Gross totals exclude ranking adjustments. The 12- and 13-tournament schedules do not meet standard ATP commitments. Skipping the warm-up may allow more uninterrupted practice but removes a chance to test adjustments in competition. Whether that continuity improves his chances at Wimbledon remains unknown.
+
+### A 0.74 Welfare Guarantee for Bilateral Trade with Money Burning
+
+Anonymous · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25461402 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25461402
+
+For independent values a lottery or posted price guarantees 0.74 of efficient welfare with truthfulness in expectation and ex-post individual rationality and weak budget balance. The stronger universal truthfulness constraint is distinct. Anonymous independent preprint. OpenAI GPT-6.3 Astra agents developed the arguments, wrote the manuscript and performed mathematical and computational checks. The paper has not undergone human peer review. No conference acceptance is claimed.
+
+### Preparing the Pre-IND Meeting Package for a Reformulated Statin Under the 505(b)(2) Pathway: Best Practices, Recommendations, and Future Trends for the Specialized Regulatory Documents
+
+Mounika Battula, Peivand Pirouzi · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25460455 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25460455
+
+A new oral formulation of an established statin does not require the full nonclinical program of a new molecular entity, but it does require a documented bridge to the reference product. This article uses reformulated HMG-CoA reductase inhibitors as an illustrative class for a pre-IND meeting package under the 505(b)(2) pathway. It explains how a drug selection rationale, a gap-based nonclinical plan, a toxicokinetic and bioanalytical strategy, a procurement framework, and a Phase 1 relative bioavailability synopsis can be assembled into one package under the August 2026 FDA final guidance on formal meetings. It shows how decision gates can avoid unnecessary animal studies, how impurity and excipient gaps drive study need, and how the question list can be used to confirm the bridging approach before money is spent. Tables present a question structure, best practices, future trends, and recommendations. Keywords: pre-IND meeting; statins; 505(b)(2); reformulation; nonclinical bridging; toxicokinetics; regulatory documents
+
+### The Impact of Artificial Intelligence on Workforce Transformation and Skill Development in India (2021–2026)
+
+Parth Shaileshkumar Limbachiya · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25459625 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25459625
+
+Since late 2022, generative AI has spread quickly through Indian firms, raising the question of whether it is destroying jobs or changing what workers do. This paper synthesises official and industry data for 2021 to 2026 across five sectors: manufacturing, information technology (IT), banking, healthcare and education. The data show no collapse in formal-sector employment. Registered factory employment rose 5.9% to 19.6 million in 2023–24, and school teacher numbers rose about 6.7% to 10.12 million in 2024–25. IT employment also grew, but more slowly than revenue: NASSCOM estimates 6.1% revenue growth against 2.3% job growth in 2025–26. In public sector banks, the lowest clerical grade (sub-staff) shrank 6.7% in a year. These patterns are consistent with AI reducing demand for routine work, though the data cannot isolate AI from other causes. Only 20% of Indian youth aged 15–29 have taken part in AI upskilling. The paper concludes that the main near-term risk is weaker hiring of new graduates and a skills gap, not mass unemployment, and it proposes five policy responses, including portable unemployment insurance for contract workers.
+
+### YOSH MUTAXASSISLARNI MEHNAT BOZORIGA JALB QILISH VA ULARNING RAQOBATBARDOSHLIGINI OSHIRISH
+
+Umar Dilmurod o'g'li Boboqulov · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25458582 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25458582
+
+Mazkur loyiha ishida yosh mutaxassislarni mehnat bozoriga jalb qilishning tashkiliy, iqtisodiy va huquqiy mexanizmlari tahlil qilingan. "Yoshlarga oid davlat siyosati to'g'risida"gi Qonun, Mehnat kodeksining 129–130-moddalari, Prezidentning PF-61 va PF-22 sonli farmonlari ko'rib chiqilgan. Milliy statistika qo'mitasi, Xalqaro mehnat tashkiloti va boshqa manbalar ma'lumotlari asosida yoshlar bandligi, NEET ko'rsatkichi va yoshlar ishsizligi darajasi o'rganilgan. Yoshlarning ishga joylashishidagi asosiy muammolar aniqlangan: amaliy tajriba yetishmasligi, ta'lim va mehnat bozori talablarining mos kelmasligi, hududlar o'rtasidagi tafovut, yangi ishga moslashishdagi qiyinchiliklar va mehnat huquqlarining buzilishi. Germaniyaning dual ta'lim tizimi tajribasi tahlil qilinib, mentorlik tizimi, kasbiy rivojlanish rejasi, universitet va ish beruvchilar hamkorligi hamda Karyera elektron platformasidan foydalanish kabi takliflar berilgan.
+
+### Nifty500 Low Volatility 50 versus BSE 500 Low Volatility 50 – a comparative study
+
+Joshi Ajay · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25458393 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25458393
+
+Purpose of this research note To compare the historical Low Volatility exposures offered by NSE and BSE using their own broad parent indices. The study combines trailing and rolling compounding, daily risk, monthly SIP outcomes, calendar-year returns and differences in index construction. It separates live from backtested evidence and asks whether one provider can be shortlisted before the next portfolio comparison.
+
+### YOŞLAR IŞSIZLIGINING TUZILMAVIY OMILLARI VA KASBIY TAYYORGARLIK TIZIMI BILAN UYĞUNLIGI
+
+Ажинияз Абатович Зарекеев · 2026-12-20 · YASHIL IQTISODIYOT VA TARAQQIYOT
+
+DOI 10.5281/zenodo.25458180 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25458180
+
+Mazkur maqolada Özbekistonda yoşlar işsizligining tuzilmaviy omillari va ularning kasbiy tayyorgarlik tizimi bilan uyğunlik darajasi tahlil qilinadi. Tadqiqotda 2020–2025-yillar uçun Xalqaro mehnat taşkiloti (ILO) modellaştirilgan baholari, Markaziy bankning mehnat bozori şarhlari hamda Yevropa ta'lim fondi va Jahon banki hisobotlari ma'lumotlari qiyosiy va indikatorlarga asoslangan tahlil usullari bilan örganildi. Natijalar şuni körsatadiki, 15–24 yoşdagi yoşlar işsizligi 2020-yildagi 12,8 foizdan 2025-yilda 11,4 foizgaça pasaygan bölsa-da, uning umumiy işsizlik darajasiga nisbati taxminan 2,4–2,5 baravar darajasida saqlanib qolmoqda. Bu muammoning davriy emas, tuzilmaviy tabiatga ega ekanini bildiradi. Omillar tört guruhga (mehnatga talab, könikmalar, institutsional-axborot hamda demografik-ijtimoiy omillar) ajratilib, kasbiy tayyorgarlik tizimi bilan uyğunlikni baholaş uçun indikatorlar tizimi taklif etilgan. Maqola yakunida ta'lim muassasalari va iş beruvçilar hamkorligini çuqurlaştiriş, bitiruvçilarni kuzatiş tizimini joriy etiş va faol mehnat bozori çoralarining samaradorligini muntazam baholaş böyiça takliflar berilgan.
+
+### How far can efficient housing allocations disagree?
+
+Ronak Patel · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25457482 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25457482
+
+The [13-page manuscript](main.pdf) presents a finite housing model, a proof of the strict-core characterization, and sharp rank and blocking results. Its [source](main.tex) includes two TikZ diagrams, a PGFPlots chart and links to the original literature. See the [assumption ledger](assumptions.tsv) for the exact scope. For n owners and d changed assignments, 2 ≤ d ≤ n, write G = (d−1)(2n−d)/2 − 1. Either top trading cycles (TTC) or serial dictatorship (SD) can cost exactly G more total rank than the other. The maximum one-based rank-sum ratio is 1 + G/(n+1). The same market attains both maxima in each direction. Reversing the direction may change the endowments. At unrestricted distance the ratio is n/2. That endpoint has prior literature, discussed in the manuscript. The distance-dependent frontier is the refinement. With positive Borda points n through 1 the maximum unrestricted welfare ratio is 2(n−1)/n. No interpersonal cardinal utilities are assumed.
+
+### When do merger gains coincide?
+
+Ronak Patel · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25457466 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25457466
+
+[Read the 13-page paper](main.pdf) or inspect the [assumptions](assumptions.tsv), [clean build record](RECEIPT.txt), [axiom reports](axioms.txt) and [exact checks](verification.txt). With m insiders, r outsiders and h = r + 1, a merger without cost savings is strictly profitable exactly when m &gt; h². With savings the joint cutoff is the larger of the private and social roots in Theorem 5. Theorem 6 compares the roots with integer operations. Theorem 7 constructs an unbounded sequence of exact double ties starting at 16 insiders and five outsiders. Both tests require strict gains. The paper identifies earlier results and the extension studied here. It makes no exhaustive priority claim. Run ./build.sh in this directory. It builds twice in fresh directories, checks every theorem report, runs the standard-library verifier, and typesets the paper in deterministic mode. It compares both copies of each generated file and the SHA-256 manifest. Run sha256sum --check SHA256SUMS.txt separately to verify the delivered files without regeneration. Keep a copy of the original manifest when comparing builds across machines.
+
+### QUANTITATIVE METHODS FOR INVESTMENT PROJECT APPRAISAL: LINEAR SYSTEMS, BREAK-EVEN ANALYSIS AND DISCOUNTED CASH FLOW
+
+Foziljon Begimqulov, Yoqubxon Fayzullayev · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25457290 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25457290
+
+The paper shows how three tools of quantitative methods and applied mathematics combine into one appraisal of an investment project: a system of linear equations for the market price, break-even analysis for the minimum sales volume, and discounted cash flow for the value of the project over time. The method is applied to a hypothetical Uzbek manufacturing project with an investment of 600 million UZS. Solving the supply-demand system in matrix form gives an equilibrium price of 75 thousand UZS per unit; at this price the firm breaks even at 12,000 units, or 900 million UZS of sales a year. The project has a net present value of 44.4 million UZS at a 16% discount rate, an internal rate of return of 18.9% and a discounted payback period of 4.61 years. Sensitivity analysis shows that the decision reverses if the cost of capital rises by about three percentage points or if annual sales fall by 1,000 units. The paper argues that the value of these methods lies in their combination: each answers a different question that a single indicator cannot.
+
+### Comprare o affittare casa a Roma? Costo d'uso e anni di pareggio per zona OMI nel 2026
+
+Manuel Sorrentino · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25456248 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25456248
+
+Lo studio confronta, per 211 zone OMI del Comune di Roma, il costo di acquistare la propria abitazione con quello di prenderla in affitto, con le quotazioni del primo semestre 2026 e le condizioni finanziarie di fine 2026 (mutuo al 3,67%, BTP decennale al 3,55% netto). Il rapporto mediano prezzo/canone è di 19,8 anni: 24,9 in fascia centrale e 18,2 in fascia suburbana. Un modello patrimoniale con costi d’acquisto, agevolazioni prima casa, manutenzione e costi di vendita stima dopo quanti anni chi compra supera chi affitta e investe la differenza. Con prezzi in crescita del 2% annuo il pareggio mediano arriva in 4 anni; con prezzi nominali fermi in 9 anni, e 8 zone non pareggiano in 30 anni; in uno scenario sfavorevole la mediana è di 19 anni. Il paper include due mappe, l’analisi di sensibilità e il codice di replica. Fonte dati: Agenzia Entrate - OMI. Classificazione JEL: R21, R31, G51. The paper compares the cost of owning and renting a home across 211 OMI zones of Rome, using first-half 2026 quotations and late-2026 financial conditions. The median price-to-rent ratio is 19.8 years. With 2% annual price growth the median break-even horizon between buying and renting is 4…
+
+### The Opening-Range Breakout on Stocks in Play: The Edge Is Real, the Profits Are Not
+
+Shanmugam Elangovan · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25454711 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25454711
+
+Zarattini, Barbon and Aziz (2024) report that a five-minute opening-range breakout traded on the 20 US stocks with the highest opening relative volume ("stocks in play") returned over 1,600% in 2016–2023 with a Sharpe ratio of 2.81. We re-test their rules as written, fixed in advance, on 2016–2023 and on 2024–2026, which the authors had not seen, using the full US stock list, including delisted names. The pattern is real: before costs the average trade gains +0.083% in 2016–2023 and +0.094% in 2024–2026, positive in all 11 years (monthly t-statistics 6.6 and 3.6). Settling the order of prices inside the entry minute from individual trades and, like the paper, charging commission only, our code reproduces the scale of the published profits: +2,670% over 2016–2023, Sharpe ratio 1.86. The profits do not survive real costs. With spreads measured from quotes, the average trade loses −0.200% and −0.235%, every year is negative, and the strategy as sized in the paper loses nearly all its capital in both periods. Entering with limit orders instead halves the cost but the orders fill mainly on breakouts that fail, which removes the pre-cost edge (−0.016% and −0.014%). The gap between the…
+
+### Mirny's Notes (M-157): The Mirny Ruler — A Practical Investor's Guide to Reversal Point Diagnostics and Risk Geometry
+
+Borodin Oleg BORODIN O.A. · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25452961 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25452961
+
+This paper presents an operational investor’s guide to applying the Mirny Ruler methodology (DOI: 10.5281/zenodo.25450937) in practical portfolio management and systemic risk assessment. We introduce the primary operational indicator of the framework—the dimensionless Tension Index τ_M(t) = Δ(t) / γ, which normalizes the logarithmic memory gap Δ(t) = ln(P(t)/P₀) − r_cp·t against the Euler–Mascheroni constant (γ ≈ 0.5772). A four-step decision algorithm is formulated to evaluate potential market reversal points, distinguishing self-funded organic trends (τ_M ≤ 1.0, narrow steep hysteresis loops preserving productive physical residuals) from debt-fueled or speculative pumping (τ_M &gt; 1.0, wide viscous loops resulting in irreversible capital lock-in during cooling phases). Empirical backtesting and S-loop geometry calibration are demonstrated across four distinct market regimes: the NASDAQ dot-com bubble (1995–2002, max τ_M = 2.81, loop area A = 2.03), the lithium commodity shock (2020–2024, max τ_M = 3.59, A = 1.80), the NVIDIA AI infrastructure cycle (2022–2026, max τ_M = 1.56, A = 0.72), and post-IPO price action of Anthropic / ANT (Nov–Dec 2026, A = 0.28). Package Contents:…
+
+### From Transaction Conservation to Discrete Noether Dynamics: The Cognitive Evolution of Four Consecutive Discussions Between the Paper's Author and Grok
+
+Sailes Wang · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25448743 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25448743
+
+This record documents the complete transcripts of four consecutive dialogues between Sailes Wang and Grok (December 13–14, 16–17, 2026), together with an editor’s preface tracing how an AI shifts from habitual skepticism to structural calibration when confronting an unfamiliar theoretical program. Centering on the NoetherFinance framework, the dialogues treat settlement conservation of executed bilateral transactions as a physical constraint prior to bookkeeping, deriving a 4 × 4 propagation structure reduced to 9 independent internal variables, 3 dependent column-sum quantities, and 4 invariants, with asset prices acting as a downstream weighted projection. Across Stops 1–6, the exchange examines historical parallels, audits Financial Transaction Evolution Dynamics: Symmetry and Discrete Noether Theory under Settlement Conservation Constraints via the admissible process set P_adm, and aligns the three-paper closure—structural necessity (Paper 1), methodological positioning and 19-trading-day empirical audits (Paper 2), and discrete Noether dynamics (Paper 3)—leaving empirical estimation and symmetry interpretation as internal extensions rather than foundational objections.
+
+### The Cash Flow Recovery Strategy: Exploiting Investment Asymmetry Through Deep Relative Price Dislocations and Positive Free Cash Flow
+
+Teodor Minchev · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25447973 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25447973
+
+This paper documents Cash Flow Recovery (CFR), a two-condition equity selection hypothesis: a stockunderperforms the S&amp;P 500 proxy (SPY) by at least 40 percentage points over the preceding 12 monthsand generates positive trailing-12-month free cash flow (FCF). The working interpretation is that severeprice dislocation offers recovery optionality, whereas cash generation may reduce exposure to financiallydistressed firms. Exploratory portfolio tests in a survivor-based U.S. large- and mid-cap sample report amedian 36-month return of 168.2% for a 20-stock configuration, compared with 44.0% for SPY. Aseparate failure-risk analysis estimates 24-month irreversible-loss incidence of 1.99% with the FCF screenversus 4.19% without it at the matched nominal 40-point threshold. These estimates are not populationprobabilities: the historical price universe omits failed securities, failure classifications and proxymeasurements are imperfect, test windows overlap, and none of 40 statistical comparisons survivesadjustment for multiple testing. The strongest returns depend on a small number of winners. The originalfour-condition hypothesis, adding small size and low price-to-sales, is rejected…
+
+### לקנות דירה חדשה בנתניה: התהליך המלא לקונה שמגיע מחו״ל
+
+Israel Start · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25447432 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25447432
+
+Practical guide in Hebrew on buying a new apartment in Netanya for buyers from abroad: full process, Mas Rechisha purchase tax, legal fees, bank guarantees and financing for non-residents up to 50 percent.https://israelstart.com/he/cataloghttps://israelstart.com/he/simulator/taxes-feeshttps://israelstart.com/he/legal-guide/mas-rechisha
+
+### BRANDED VERSUS GENERIC COST VARIATION AMONG ANTIDIABETIC AND ANTIHYPERTENSIVE DRUGS IN INDIA'S NATIONAL LIST OF ESSENTIAL MEDICINES: A CROSS-SECTIONAL STUDY
+
+Aarti, Mithilesh Kumar, Piyush Verma, Ram Singh Verma · 2026-12-20 · Advances in Clinical Medical Research
+
+DOI 10.5281/zenodo.25441310 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25441310
+
+Background: Diabetes mellitus and hypertension are major chronic diseases requiring long-term pharmacotherapy. Theavailability of multiple generic and branded formulations in the Indian pharmaceutical market can result in substantialdifferences in medicine prices, potentially affecting treatment affordability and medication access. The National List ofEssential Medicines (NLEM) provides an important framework for identifying medicines of public-health importance in India. The objective is to assess and describe the cost variation between generic and branded antidiabetic and antihypertensivemedicines included in the National List of Essential Medicines (NLEM) 2022 and to evaluate the potential economicimplications of such variation for long-term treatment. Materials and Methods: A pharmacoeconomic cost-variation analysiswas designed using publicly available medicine-price information from NLEM 2022, National Pharmaceutical PricingAuthority (NPPA) sources, and published Indian literature. Prices were considered after standardization according to activeingredient, strength, dosage form, and unit quantity. Cost variation was assessed using the difference between the maximumand…
+
+### O'zbekistonning xalqaro moliyaviy integratsiyasi: imkoniyatlar va muammolar
+
+Tojiyev Jaxongir · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25441268 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25441268
+
+Maqolada O'zbekiston bank-moliya sektorining xalqaro moliya bozorlariga qo'shilish jarayoni ko'rib chiqiladi. Tahlil Markaziy bankning to'lov balansi, xalqaro investitsiya pozitsiyasi va tashqi qarz bo'yicha ma'lumotlariga, vazirlik va reyting agentligi e'lon qilgan ko'rsatkichlarga tayanadi. Tashqi majburiyatlarning tarkibi 2025-yil boshi bilan 2026-yil 1-iyul holatida solishtirildi. Natijada portfel investitsiyalari ulushi o'sgani, korporativ va bank sektorining tashqi qarzi davlat sektorinikidan ko'proq ekani, kreditlarda dollarlashuv esa hali yuqoriligi aniqlandi. Valyuta va likvidlik xatarlarini kamaytirish yo'llari bo'yicha takliflar berilgan.
+
+### La rendita fondiaria come rapporto di proporzioni esatte: geometria posizionale, analisi dei classici, reddito di base incondizionato e intelligenza artificiale come lavoro cooperativo
+
+Stefano Turi · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25440745 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25440745
+
+Abstract unavailable.
+
+### Insuring Residents at the Municipal Level: A Study of Rationale, Legal Authority and Budgetary Feasibility
+
+Boris Kriger, Denys Halushko, Leonid Matvijenko · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25440541 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25440541
+
+A household that faces a one-in-three-hundred yearly chance of a grave loss will, with probability 0.97, live ten years without seeing it; a town of eight thousand households sees such a loss about twenty-seven times a year. This paper asks at what level the insurance decision should be taken, and whether a town could insure its residents as an employer insures its staff: for the home, belongings, life and critical illness. The sample on which a town judges independent losses grows with its population, while for shared perils such as flood it soon stops growing. The decisive reason for common purchase is the fixed cost of turning available knowledge into a sound decision, which can exceed the benefit for each household and be trivial for all of them together. Individual collection adds a further failure: the poorest tenants lose cover they wanted when a small monthly payment is returned by the bank, so those least able to bear a loss are the least insured. The paper gives the condition under which common cover beats separate purchase, with weights for hardship, and shows that an opt-out pool with a single price is exposed to the departure of its best risks. Precedents from Korea,…
+
+### Artificial Intelligence Investment Boom and Its Financing Risk
+
+Karthik Udayakumar · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25438536 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25438536
+
+Many companies are spending huge amounts of money to build the computers and buildings that run artificial intelligence, and a good part of that money is borrowed. This paper collects what recognised public institutions and published reports say about how that spending is paid for. It covers the size of the spending, the ways it is financed and the places where the International Monetary Fund and the Bank for International Settlements see risk building up. The paper uses published figures only. It makes no forecast and builds no model. Every figure is graded from A (institution or peer reviewed) to D (the author's own arithmetic) and traced to a listed source.
 
 ### FHAT Technical Note 093: SOXL Christmas-Week Outlook: Breakout or Resistance?
 
@@ -126,7 +646,7 @@ Two synthetic mechanisms produce identical individual and pairwise error distrib
 
 DOI 10.5281/zenodo.25432576 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25432576
+https://zenodo.org/records/25432577/files/FHAT_TN_093.pdf
 
 FHAT Technical Note 093 examines SOXL’s daily moving-average reclaim and the September 18 analog. It maps conditional paths for Christmas week, focusing on resistance at 47.04 and 48.67–48.80, pullback support, and the Money Flow Ratio. Historical similarity guides preparation, not prediction. KeywordsFHAT, SOXL, Christmas week, resistance breakout, resistance aversion, historical analog, market structure, moving averages, pivot levels, Money Flow Ratio, conditional paths, risk management
 
@@ -136,7 +656,7 @@ Anonymous · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Resear
 
 DOI 10.5281/zenodo.25432328 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25432328
+https://zenodo.org/records/25432668/files/pricing-bcf33be1b671c426.pdf
 
 Version 2 proves an explicit welfare guarantee of 0.73815 for independent bilateral trade with dominant-strategy truthfulness in expectation, ex-post individual rationality and weak budget balance. The earlier finite-list improvement remains existential. The optimal guarantee is unknown. Anonymous independent preprint. OpenAI GPT-6.3 Astra agents developed the arguments, wrote the manuscript and performed mathematical and computational checks. The paper has not undergone human peer review. No conference acceptance is claimed.
 
@@ -146,9 +666,19 @@ Henry Chan Jung · 2026-12-20 · Zenodo (CERN European Organization for Nuclear 
 
 DOI 10.5281/zenodo.25425143 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25425143
+https://zenodo.org/records/25425144/files/Jung_2026_uniqueness-4-player-osborne-kats-sequential.pdf
 
 In the 4-player Osborne–Kats sequential electoral competition game Γ(F, 4), Correa and Osborne (2026, arXiv:2612.23214v1) proved that the median outcome (m, out, out, m) is always a subgame perfect equilibrium (SPE) outcome (Proposition 3) and refuted uniqueness via an asymmetric unimodal distribution (Proposition 4). Here we prove a sharp positive counterpart identifying the exact structural barrier behind that counterexample: (i) for every nonatomic interval-supported distribution F, any non-median SPE of Γ(F, 4) must take the two-entrant timing (a, b, out, out) with F((a + b)/2) = 1/2; (ii) for every symmetric distribution F around m = 0 (without unimodality or log-concavity), no (a, −a, out, out) with F(a) &gt; 1/4 can be an SPE; (iii) every symmetric log-concave density obeys the sharp quartile–mode inequality f(m) ≤ 2f(q_(1/4)) (equality iff f is Laplace), and for every symmetric unimodal distribution satisfying f(m) ≤ 2f(q_(1/4))—hence every symmetric log-concave distribution, including Uniform, Gaussian, Laplace, Logistic, Triangular, Beta(α, α) (α ≥ 1), Semicircle, and Raised Cosine—(m, out, out, m) is the unique SPE outcome of Γ(F, 4); and (iv) an explicit exact-rational…
+
+### Airport Scale, Labor Intensity, and Passenger Airline Cost per Enplanement: A Cross-Sectional Analysis of U.S. FAA Airport Data in 2025
+
+Nil Konyalılar · 2026-12-20 · International Journal of Contemporary Economics and Administrative Sciences
+
+DOI 10.5281/zenodo.25424023 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25424023
+
+Background: Airports operate under high fixed-cost conditions, yet airport-level evidence on how traffic scale, labor intensity, and operational activity are associated with passenger airline cost per enplanement (CPE) remains limited. In addition, FAA datasets contain zero-value operating profiles that can alter estimated associations when inactive or structurally different airports are pooled with active passenger airports. Objective: To examine the association of airport scale, aircraft operations, and full-time equivalent employment with passenger airline CPE—calculated as total passenger airline aeronautical revenues divided by total enplanements and expressed in U.S. dollars per enplanement—using 2025 U.S. FAA airport data, and to test whether this association is sensitive to how zero-value and structurally mixed airport records are treated in sample construction. Methods: A cross-sectional dataset of 260 airports was assembled from FAA sources. After profiling zero-value observations, a restricted primary sample of 181 airports with positive enplanements, positive full-time equivalent employees, and positive passenger airline CPE was defined. HC3-robust ordinary least…
 
 ### Impact of Crude Oil Theft and Pipeline Vandalism on Crude Oil Production in Nigeria: Evidence from VECM (2000Q1 – 2026Q2)
 
@@ -240,6 +770,136 @@ https://interconf.openpubarchive.com/index.php/2709-4685/article/download/610/60
 
 Abstract unavailable.
 
+### Analisis Pengaruh Tenaga Kerja, Indeks Pembangunan Manusia dan PDRB terhadap Perkembangan Teknologi Informasi dan Komunikasi sebagai Pendorong Pembangunan Ekonomi Daerah di Pulau Sumatera
+
+Kamil Habibi, Arya Dewantara Arya, Anna Yulianita Anna, Azwardi Azwardi, Sukanto Sukanto, Mukhlis Mukhlis · 2026-12-20 · Jurnal Ekonomi Manajemen Sistem Informasi
+
+DOI 10.38035/jemsi.v8i2.10444 | openalex | License cc-by
+
+https://doi.org/10.38035/jemsi.v8i2.10444
+
+Penelitian ini menganalisis pengaruh tenaga kerja, Indeks Pembangunan Manusia (IPM), dan Produk Domestik Regional Bruto (PDRB) terhadap perkembangan Teknologi Informasi dan Komunikasi (TIK) di provinsi-provinsi Pulau Sumatera periode 2013–2024. Menggunakan metode regresi data panel dengan model Fixed Effect Model (FEM), hasil penelitian menunjukkan bahwa ketiga variabel independen berpengaruh positif dan signifikan terhadap perkembangan TIK. Nilai R² sebesar 0,997 menunjukkan bahwa variasi TIK sebagian besar dijelaskan oleh tenaga kerja, IPM, dan PDRB. Temuan ini menegaskan bahwa peningkatan kualitas tenaga kerja, pembangunan manusia, dan pertumbuhan ekonomi daerah berperan penting dalam mempercepat transformasi digital serta mendukung pembangunan ekonomi di Pulau Sumatera.
+
+### اثر النصوص غير الموازنية على الامن القانوني المالي
+
+Omar W. Jassim, Raed Naji Ahmed Al-Jumaili · 2026-12-20 · Researcher Journal of Legal Sciences
+
+DOI 10.37940/jrls.2026.7.2.6 | openalex | License cc-by
+
+https://doi.org/10.37940/jrls.2026.7.2.6
+
+لقد جاءت قوانين الموازنة العامة في العراق بعد عام ( 2003)، محملةً بظاهرة النصوص غير الموازنية والتي أُقحمت في ثنايا الموازنة السنوية لتتعارض مع نصوص تشريعية مستقرة وقائمة مسبقاً، لا سيما في مجالي الضرائب والرسوم، وإن هذا المسلك التشريعي قد أفضى إلى إخلالٍ جسيم بمبدأ الأمن القانوني المالي من زوايا متعددة؛ إذ انتهكت هذه النصوص عنصر الوضوح القانوني جراء افتقارها لآليات الصياغة القانونية المحكمة، فضلاً عن اضطراب مضمونها وعدم استقراره، علاوةً على ذلك، فقد اتسمت هذه التعديلات بعنصر المباغتة التشريعية للمخاطبين بأحكامها، مما أدى إلى اضعاف مبدأ الثقة المشروعة لدى المكلفين الذين رسموا مراكزهم وخططهم المالية في ضوء القوانين الدائمة المستقرة. وبناءً على ما تقدم، فقد خلص بحثنا إلى جملة من النتائج الجوهرية، كان من أبرزها عدم تضمين النصوص غير الموازنية في قوانين الموازنات العامة العراقية لما لها من اثار سلبية على الامن القانوني المالي.
+
+### Early retirement of coal power plants through voluntary carbon credits? The case of ACEN in the Philippines
+
+Cristoph Scherrer · 2026-12-20 · The Philippine Review of Economics
+
+DOI 10.37907/6erp6202d | openalex | License unknown
+
+https://pre.econ.upd.edu.ph/index.php/pre/article/download/1095/1043
+
+Abstract unavailable.
+
+### An open economy neoclassical model of growth and income distribution
+
+Delano Villanueva · 2026-12-20 · The Philippine Review of Economics
+
+DOI 10.37907/4erp6202d | openalex | License unknown
+
+https://pre.econ.upd.edu.ph/index.php/pre/article/download/1093/1041
+
+Abstract unavailable.
+
+### Tetap Berkinerja di Tengah Defisit Anggaran: Pergeseran Pagu, Tunjangan Kinerja, dan Capaian Indikator Kinerja Utama Biro Organisasi Sekretariat Daerah Provinsi Sumatera Utara Tahun Anggaran 2025
+
+Aqiilah Abiyyi Rafli, Decky Dwi Utomo · 2026-12-20 · Community Engagement and Emergence Journal (CEEJ)
+
+DOI 10.37385/ceej.v7i6.12492 | openalex | License unknown
+
+https://journal.yrpipku.com/index.php/ceej/article/view/12492
+
+Abstract unavailable.
+
+### Commercial Fish Species on the Kazan Market in the Second Half of the 19th Century (Based on Advertising Materials)
+
+Галанин С. Ф., Галанин И. Ф. · 2026-12-20 · Problems of fisheries
+
+DOI 10.36038/0234-2774-2026-27-4-153-168 | openalex | License cc-by
+
+https://doi.org/10.36038/0234-2774-2026-27-4-153-168
+
+An analysis was conducted of the market for fish products in the medium and especially the high-price segments in Kazan, a large city in the Volga region of Russia, in the second half of the 19th century, based on printed advertising materials in the form of newspaper advertisements, price lists, and guidebooks. The article provides a description of the range of fish products, the seasonality of the fish trade, and the geography of the supply of fishing products. The research results provide information about the use of resources from different species of fish and can be used to study changes in the state of fish resources up to the present time.
+
+### Digitalisation bancaire et réduction des coûts opérationnels : étude de cas dans le contexte marocain
+
+Ouadie El Bouaami · 2026-12-20 · مجلة العلوم القانونية
+
+DOI 10.34874/prsm.jls-vol13iss19.18324 | openalex | License cc-by-nc-nd
+
+https://journals.imist.ma/index.php/LegalSciences/article/view/18324
+
+Abstract unavailable.
+
+### What Drove CO2 Emissions in Central Asia, and Does Renewable Electricity Displace Fossil Power? A Kaya–LMDI Decomposition and Allocation Analysis, 1992–2024
+
+Farkhod Abdullaev, Dilmurod Nasimov, Shakhriyor Kholbayev, Umid Fozilov, Jasurbek Eshtemirov · 2026-12-20 · Sustainability
+
+DOI 10.3390/su182413050 | openalex | License cc-by
+
+https://doi.org/10.3390/su182413050
+
+Regressions of emissions on income, energy use and renewable shares, common in the regional literature, partly restate an accounting identity. This study decomposes changes in per capita CO2 emissions in the five Central Asian republics over 1992–2023 using a chained Kaya–LMDI method. For 2000–2024, it relates annual changes in renewable electricity to changes in fossil generation, net imports and domestic supply (including losses). Falling energy intensity, reflecting both structural change and efficiency, fully offset the income effect in four countries and about half of it in Turkmenistan. In the baseline analysis, the carbon-content effect was the smallest in every country; it raised emissions in Kazakhstan and, since 2010, in Tajikistan. In the Kyrgyz Republic and Tajikistan, hydropower changes showed no detectable association with fossil generation and were matched, in both data compilations, by lower net imports and higher domestic supply in roughly equal, imprecisely estimated parts. For Uzbekistan, a coefficient near −1 cannot be separated from a data artefact before 2013; for 2014–2024, it is negative but imprecise. No conclusion is possible for Kazakhstan or for solar…
+
+### Internet Penetration, E-Commerce Adoption, and High-Revenue Business Shares Across Indonesian Provinces
+
+Eso Hernawan, Rina Aprilyanti · 2026-12-20 · eCo-Buss
+
+DOI 10.32877/eb.v9i2.4419 | openalex | License cc-by-sa
+
+https://doi.org/10.32877/eb.v9i2.4419
+
+Abstract unavailable.
+
+### ОРГАНІЗАЦІЙНО-ЕКОНОМІЧНЕ ЗАБЕЗПЕЧЕННЯ ВІДТВОРЕННЯ ЕКОНОМІЧНОГО ПОТЕНЦІАЛУ ПІДПРИЄМСТВ В УМОВАХ ЄВРОІНТЕГРАЦІЇ
+
+Svitlana Tulchynska, Олена Костюнік, Тетяна Щепіна · 2026-12-20 · Herald of Khmelnytskyi National University Economic sciences
+
+DOI 10.31891/2307-5740-2026-360-61 | openalex | License cc-by
+
+https://doi.org/10.31891/2307-5740-2026-360-61
+
+The article examines how Ukrainian enterprises can renew their economic potential as trade integration with the European Union deepens and wartime constraints continue to affect production, logistics and financing. Its purpose is to clarify how decisions on restoring production capacity, meeting applicable EU market requirements and financing modernization can be coordinated at the enterprise level. The analysis draws on research publications, official documentation on the EU–Ukraine trade regime and common transit, and publicly available descriptions of investment and risk-sharing programmes. The approach distinguishes the restoration of disrupted operations, the recurring renewal of resources and competencies, and the expansion of capabilities through investment. For manufacturing firms considering a specific product and destination market, the article outlines a sequence that links a product-level review of requirements with project selection, financing, implementation and evidence of operational performance. Legal conditions for placing a product on the market, preferential origin and transit formalities are examined separately because each requires different documents and…
+
+### СТЕЙКХОЛДЕРСЬКА МОДЕЛЬ ФОРМУВАННЯ ІНКЛЮЗИВНИХ ІНСТИТУТІВ СІЛЬСЬКОГО РОЗВИТКУ
+
+Oleksandra Kychkailo · 2026-12-20 · Herald of Khmelnytskyi National University Economic sciences
+
+DOI 10.31891/2307-5740-2026-360-48 | openalex | License cc-by
+
+https://doi.org/10.31891/2307-5740-2026-360-48
+
+This article examines the stakeholder model for the development of inclusive rural development institutions in the context of Ukraine’s current socio-economic transformations, decentralisation and post-war recovery. It is argued that the inclusive development of rural areas must be based on coordinated interaction between the state, local authorities, the agribusiness sector, small and family farms, civil society organisations, educational and research institutions, and the rural population. It is established that the decline in the proportion of the rural population, the reduction in the number of agricultural enterprises, the destruction of local agrarian ecosystems because of military actions, and the insufficient institutional capacity of communities heighten the need for the formation of effective inclusive institutions of rural development. Attention is paid to characterising the role of key stakeholders in the process of establishing institutions for the inclusive development of rural areas. It is demonstrated that the state and local authorities perform leading regulatory and coordinating functions, agricultural companies provide the economic basis for development, small…
+
+### ІНСТИТУЦІЙНІ МЕХАНІЗМИ ЗАБЕЗПЕЧЕННЯ РОЗВИТКУ ФІНАНСОВОЇ СИСТЕМИ ДЕРЖАВИ В УМОВАХ ЕКОНОМІЧНИХ ТРАНСФОРМАЦІЙ
+
+Tetiana Fedorenko · 2026-12-20 · Herald of Khmelnytskyi National University Economic sciences
+
+DOI 10.31891/2307-5740-2026-360-43 | openalex | License cc-by
+
+https://doi.org/10.31891/2307-5740-2026-360-43
+
+The ability of the state to govern the development of its financial system is determined by the quality of the institutions that apply regulatory instruments rather than by the set of instruments alone. The same regulatory measure produces different outcomes depending on how clearly powers are distributed among bodies, how predictable the procedures are, and how consistently those bodies act together. For Ukraine the question has acquired practical content, since the financial system operates under martial law, prepares for large-scale reconstruction and adapts to the requirements of the accession negotiations with the European Union, and each of these processes reshapes the configuration of regulatory powers. The purpose of the article is to reveal the functional structure of the institutional mechanisms that ensure the development of the state financial system, to assess the effectiveness of the existing mechanisms in Ukraine on the basis of official data, and to identify the typical institutional dysfunctions that reduce the quality of regulation. The study rests on the institutional approach, the structural and functional method, statistical analysis of official indicators of…
+
+### МЕХАНІЗМ JESSICA ЯК ІНСТРУМЕНТ ІМПАКТ-ІНВЕСТУВАННЯ В ПУБЛІЧНОМУ УПРАВЛІННІ: ЄВРОПЕЙСЬКИЙ ДОСВІД ТА ПЕРСПЕКТИВИ ДЛЯ УКРАЇНИ
+
+Наталія ПРОХОРОВА · 2026-12-20 · Herald of Khmelnytskyi National University Economic sciences
+
+DOI 10.31891/2307-5740-2026-360-1 | openalex | License cc-by
+
+https://doi.org/10.31891/2307-5740-2026-360-1
+
+The article examines the JESSICA mechanism (Joint European Support for Sustainable Investment in City Areas) as an impact investment tool within the system of public administration. The study substantiates the relevance of applying this mechanism to finance sustainable urban development under conditions of limited budgetary resources and the growing needs of Ukraine’s post-war recovery. Based on an analysis of European experience, particularly the cases of Poland and Lithuania, the institutional architecture of the JESSICA mechanism, the principles of revolving urban development funds, and the leverage effect of public investments are explored. Special attention is paid to the integration of impact investing approaches into public finance, taking into account budgetary constraints, political risks, and transparency requirements. The paper proposes alternative scenarios for the implementation of the JESSICA mechanism in Ukraine and identifies a decentralized scenario as the most institutionally consistent with the decentralization reform and European standards of public investment management. The scientific novelty of the research lies in the development of a structural and…
+
 ### Shapley-Anchored Pricing with a Purchase-Rate Discount: A Six-Asset Data-Market Benchmark
 
 Janardan Behera, Azadeh Shemshad, Bardia Khalilian · 2026-12-20 · Systemic Analytics
@@ -249,6 +909,56 @@ DOI 10.31181/sa44202699 | openalex | License cc-by
 https://www.sa-journal.org/index.php/systemic/article/download/99/162
 
 Data-asset attribution and posted-price revenue are related but distinct decisions. We specify a conditional cooperative-allocation architecture and report a six-asset pricing benchmark built from the red Wine Quality dataset. A fixed table of 64 cross-validated ridge-regression utilities supplies valuation anchors; simulated myopic buyers then purchase missing assets according to noisy marginal utilities. Across ten paired streams of 2,000 arrivals, the reported TrPS policy has a fixed-grid hindsight revenue difference of 354.9 ± 11.4 price units, versus 415.3 ± 12.4 for UCB1 and 363.2 ± 12.0 for static Shapley pricing. Removing its purchase-rate discount increases that difference to 369.1 ± 15.1; this tests a demand heuristic, not coalition stability. Variance-targeted sampling has no detectable revenue advantage in the reported summary. Truncated anchors have an efficiency excess of approximately 0.113, whose mechanism requires the original normalization and stopping records. Core projection, adaptive utility retraining and strategic seller behavior are not evaluated. The results describe one simulator and a restricted hindsight comparator; original code and seed-level records…
+
+### HUMAN RESOURCE POTENTIAL IN THE SERVICE SECTOR AND ITS STRENGTHENING IN LINE WITH THE REQUIREMENTS OF THE MODERN ERA
+
+Məhəmməd Vədadi oğlu Bayramov · 2026-12-20 · Journal of Science and Innovative Technologies
+
+DOI 10.30546/2707-2037.053.3.2026.792 | openalex | License unknown
+
+https://doi.org/10.30546/2707-2037.053.3.2026.792
+
+Abstract unavailable.
+
+### SOCIO-ECONOMIC RISKS AND EMPLOYMENT CHALLENGES IN THE CONTEXT OF AZERBAIJAN’S ACCESSION TO THE WORLD TRADE ORGANIZATION
+
+Elshan Zohrab Orujov · 2026-12-20 · Journal of Science and Innovative Technologies
+
+DOI 10.30546/2707-2037.053.3.2026.717 | openalex | License unknown
+
+https://doi.org/10.30546/2707-2037.053.3.2026.717
+
+Abstract unavailable.
+
+### CHARACTERISTIC FEATURES OF STRUCTURAL TRANSFORMATION IN THE ECONOMY OF AZERBAIJAN
+
+Mustafayev Asif Mirlazım oğlu · 2026-12-20 · Journal of Science and Innovative Technologies
+
+DOI 10.30546/2707-2037.053.3.2026.608 | openalex | License unknown
+
+https://doi.org/10.30546/2707-2037.053.3.2026.608
+
+Abstract unavailable.
+
+### DIRECTIONS FOR THE DEVELOPMENT OF ENTREPRENEURSHIP IN THE FOOD PROCESSING INDUSTRY
+
+Məmmədli Xanım Fərəməz qızı · 2026-12-20 · Journal of Science and Innovative Technologies
+
+DOI 10.30546/2707-2037.053.3.2026.1123 | openalex | License unknown
+
+https://doi.org/10.30546/2707-2037.053.3.2026.1123
+
+Abstract unavailable.
+
+### TAXPAYER TRUST AS A MEDIATOR IN THE RELATIONSHIP BETWEEN DIGITALIZATION AND TAX COMPLIANCE
+
+Muliani Mangngalla’, Haliah, Darmawati · 2026-12-20 · International Journal of Economics, Business and Accounting Research (IJEBAR)
+
+DOI 10.29040/ijebar.v10i4.21019 | openalex | License cc-by-sa
+
+https://jurnal.stie-aas.ac.id/index.php/IJEBAR/article/download/21019/9104
+
+Abstract unavailable.
 
 ### The The Regulation of Multiple Voting Shares in Strengthening Legal Protection for Minority Shareholders (A Study of the Prospectus and Annual Report of PT GoTo Tbk)
 
@@ -260,6 +970,16 @@ https://doi.org/10.25139/lex.v10is3.13201
 
 Abstract unavailable.
 
+### Is procalcitonin worth its cost in febrile infants? A cost-utility analysis of six risk-stratification strategies for infants aged 29–60 days in Colombia
+
+Jefferson Antonio Buendía · 2026-12-20 · Research Square
+
+DOI 10.21203/rs.3.rs-12078967/v1 | openalex | License cc-by
+
+https://doi.org/10.21203/rs.3.rs-12078967/v1
+
+Introduction Procalcitonin (PCT) improves risk stratification of febrile young infants but costs about twice as much as C-reactive protein (CRP) in Colombia, and no economic evaluation has compared current PCT-based and CRP-based pathways. We estimated the cost-utility of six strategies for well-appearing febrile infants aged 29–60 days in Colombia. Methods A decision tree linked to a lifetime annual Markov model was built from the health system perspective, using accuracy from an updated meta-analysis and costs from micro-costing with 2026 tariffs (2026 US$). We compared Step-by-Step, PECARN, the American Academy of Pediatrics (AAP) pathway with PCT, the AAP pathway with CRP, the Rochester criteria and treating all infants, at a threshold of US$8654 per quality-adjusted life-year (QALY), with 5% discounting. Results The AAP pathway with PCT was the least costly strategy (US$554 per infant). Step-by-Step and Rochester were dominated. PECARN and the AAP pathway with CRP cost US$91 951 and US$118 700 per QALY gained. The AAP pathway with PCT was optimal in 32 of 36 scenarios and in 85.2% of 3000 simulations, remained preferred up to 2.1 times the current PCT price, and dominated…
+
 ### Political history of Brazil in 1948: Oswaldo Aranha and Brazil's role in the partition of Palestine
 
 Aminah Bárbara Martins Hamid Haman · 2026-12-20 · Malala
@@ -270,732 +990,12 @@ https://revistas.usp.br/malala/article/download/262579/230699
 
 Abstract unavailable.
 
-### Nota Técnica: o Relatório de Política Monetária do Banco Central de dezembro de 2026
+### Navigating digitalization and climate readiness in reshaping Indonesian banking stability
 
-Pedro Paulo Henrichs Neto · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
+Trisninik Ratih Wulandari, Bimo Saktiawan, Tarysha Aulya Putri Rany, Erfan Rachmadi, Besse Nur Fatimah Hefri · 2026-12-20 · Discover Sustainability
 
-DOI 10.5281/zenodo.25423715 | openalex | License cc-by
+DOI 10.1007/s43621-026-05696-z | openalex | License cc-by-nc-nd
 
-https://doi.org/10.5281/zenodo.25423715
-
-Análise do Relatório de Política Monetária do Banco Central do Brasil de dezembro de 2026, publicado em 17/12/2026. Trata da manutenção da Selic em 13,75% até agosto de 2027, das projeções de inflação acima do teto da meta ao longo de 2027, da revisão do PIB de 2027 para 0,7%, do crédito e do endividamento recorde das famílias, do cenário fiscal antes e depois da EC 143/2026 e da Lei 15.588/2026, e da distância entre os parâmetros do Orçamento de 2027 e as projeções do Banco Central.
-
-### Türkiye de Konut Fiyat Endeksi ile Döviz Kuru, ÜFE, Kira ve Maliyetlerin İlişkis
-
-Ali ÇİLİNGİR, Rukiye Dağalp, Sedat Yenice · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2025.2133 | openalex | License unknown
-
-https://isarder.org/index.php/isarder/article/download/2458/2435/2385
-
-Abstract unavailable.
-
-### Nota Técnica: juros altos por mais tempo, quem perde e quem ganha. O Banco Central, os trabalhadores do ramo financeiro, o gasto público e os bancos
-
-Pedro Paulo Henrichs Neto · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25423719 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25423719
-
-A partir do Relatório de Política Monetária do Banco Central de dezembro de 2026, a nota analisa três efeitos da Selic em 13,75% até agosto de 2027: onde os juros altos prejudicam os trabalhadores do ramo financeiro (emprego, metas, salário entre reajustes e PLR); onde atrapalham o governo a reduzir gastos (custo da dívida, gatilho da EC 143/2026, equalização do Plano Safra, receita e garantias públicas); onde os bancos ganham e onde perdem (títulos públicos, tesouraria, spread, equalização, provisões e CSLL).
-
-### BIST Sürdürülebilirlik Endeksinin Statik ve Dinamik Bağlantılılığı: Diebold–Yılmaz Yaklaşımı
-
-Fatmanur Oral · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2025.2166 | openalex | License unknown
-
-https://isarder.org/index.php/isarder/article/download/2496/2468/2418
-
-Abstract unavailable.
-
-### Borsa İstanbul da Halka Arzların Fiyat Performansının Analizi (2021-2023)
-
-Murat KUTLAR, Sıtkı Sönmezer · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2025.2140 | openalex | License unknown
-
-https://isarder.org/index.php/isarder/article/download/2465/2442/2392
-
-Abstract unavailable.
-
-### Borsa İstanbul Banka Hisse Senedi Fiyatlarında Spekülatif Balonlar: 2014-2024 Dönemi Analiz
-
-Hatice Elanur Kaplan, Hilal AYDIN, Melikşah Aydın · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2025.2120 | openalex | License unknown
-
-https://isarder.org/index.php/isarder/article/download/2445/2422/2372
-
-Abstract unavailable.
-
-### OS IMPACTOS DA REFORMA TRIBUTÁRIA NO SIMPLES NACIONAL: DESAFIOS E OPORTUNIDADES PARA MICRO E PEQUENAS EMPRESAS
-
-Edson Caldeira Sena, J. F. V. Silva · 2026-12-19 · Revista Tópicos
-
-DOI 10.70773/revistatopicos/797568894 | openalex | License cc-by
-
-https://revistatopicos.com.br/generate/pdf_zenodo/pub_797568894.pdf
-
-A Emenda Constitucional nº 132/2023 estabeleceu uma nova estrutura para a tributação do consumo no Brasil, posteriormente regulamentada pela Lei Complementar nº 214/2025, com destaque para a instituição do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). Nesse contexto, o presente estudo tem como objetivo analisar os impactos da Reforma Tributária sobre o Simples Nacional. A pesquisa caracteriza-se como qualitativa e descritiva, desenvolvida por meio de procedimentos bibliográficos e documentais, com fundamento na legislação tributária, doutrina especializada e produção científica relacionada ao tema. A análise contempla aspectos como não cumulatividade, creditamento, formação de preços, custos de conformidade, adaptação tecnológica e possibilidade de apuração regular do IBS e da CBS pelos optantes do Simples Nacional. Os resultados demonstram que os efeitos da Reforma não serão uniformes, pois dependem do setor de atuação, da estrutura de custos, do perfil dos clientes e da posição ocupada pela empresa na cadeia econômica. Entre os principais desafios destacam-se a necessidade de adequação dos controles fiscais, os custos de adaptação e o…
-
-### TECHNOLOGICAL SUPERIORITY IN THE DEFENSE SECTOR ARISING FROM STRATEGIC AND CRITICAL MINERALS: AN ANALYSIS FROM THE PERSPECTIVE OF GEOPOLITICS, STRATEGY, AND NATIONAL POWER
-
-Márcio Carneiro Barbosa · 2026-12-19 · Revista Tópicos
-
-DOI 10.70773/revistatopicos/797394681 | openalex | License cc-by
-
-https://revistatopicos.com.br/generate/pdf_zenodo/pub_797394681.pdf
-
-Este trabalho aborda a superioridade tecnológica de um país fruto do fortalecimento do setor de defesa e mineral à luz da atual conjuntura geopolítica global e da estratégia e do poder nacional de uma nação. A pesquisa incluiu uma avaliação da conjuntura da geopolítica global neste século XXI; explicou os principais conceitos de Política Nacional, Estratégia Nacional e Poder Nacional; descreveu o panorama mundial dos minerais estratégicos e críticos; e caracterizou a superioridade tecnológica do setor de defesa decorrente da industrialização dos minerais estratégicos e críticos. O procedimento utilizado foi a revisão da literatura e documental, que envolveu a consulta a fontes classificadas em quatro categorias: (1) fontes que proporcionassem uma avaliação da atual conjuntura da geopolítica global neste século XXI; (2) fontes que explicassem os conceitos de Política e Estratégia como instrumentos do Poder Nacional de uma nação; (3) que descrevessem o panorama dos minerais estratégicos e críticos no atual cenário internacional; e (4) fontes que caracterizassem a superioridade tecnológica do setor de defesa resultante da industrialização e da aplicação de minerais estratégicos e…
-
-### EFFECT OF DEBT BURDEN ON PUBLIC REVENUE IN NIGERIA
-
-ABDULLAHI YUSUF, LUKMAN LAWAL, Musa Adeiza Farouk · 2026-12-19 · ANUK College of Private Sector Accounting Journal
-
-DOI 10.65922/6qt0dj16 | openalex | License cc-by-nc
-
-https://doi.org/10.65922/6qt0dj16
-
-Abstract unavailable.
-
-### Pengaruh Kebijakan Fiskal Ekspansif dan Persepsi Akuntabilitas Pelaporan Keuangan Pemerintah Daerah terhadap Keberlanjutan UMKM di Kota Lubuklinggau: Perspektif Teori Institusional
-
-Noperdi Marenza, Dian Wulan Sari · 2026-12-19 · Jurnal Ilmiah Ekonomi dan Manajemen Indonesia
-
-DOI 10.63822/fjsn5w61 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jiemi/article/download/6202/5284
-
-Abstract unavailable.
-
-### Analisis Pengaruh World Bank Terhadap Tata Kelola Carbon Trading Di Indonesia: Studi Kasus Partnership For Market Implementation Tahun 2023-2025
-
-Nuria Sanjana, Nataza Nataza, Muhamad Mushawwir Al-Farabi, Arneta Luvena Zayya · 2026-12-19 · Jurnal Ilmu Sosial dan Humaniora
-
-DOI 10.63822/8x3bwj15 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jisoh/article/download/6019/5269
-
-Abstract unavailable.
-
-### Independent Directors, Promoter Control and the Case for a Business Judgment Rule in Indian Company Law
-
-Garima Yadav, Pushpanjali Rashmi · 2026-12-19 · International Journal of Law Management &amp; Humanities
-
-DOI 10.63108/ijlmh.13407 | openalex | License cc-by-nc
-
-https://doi.org/10.63108/ijlmh.13407
-
-Abstract unavailable.
-
-### From Administrative Oversight to Governance Assurance: Repositioning the OJK Supervisory Board
-
-I Made Satyaguna, Nonni Yap · 2026-12-19 · Equivalent: Journal Of Economic, Accounting and Management
-
-DOI 10.61994/equivalent.v4i2.2633 | openalex | License cc-by-nc
-
-https://doi.org/10.61994/equivalent.v4i2.2633
-
-Abstract unavailable.
-
-### Pengaruh Modal Manusia dan Kemajuan Teknologi Terhadap Pertumbuhan Ekonomi Indonesia
-
-Ernawati Ernawati · 2026-12-19 · Jurnal Riset Multidisiplin dan Inovasi Teknologi
-
-DOI 10.59653/jimat.v4i03.3009 | openalex | License cc-by-sa
-
-https://doi.org/10.59653/jimat.v4i03.3009
-
-Abstract unavailable.
-
-### Cubic scaling and the exact leading coefficient for near-optimal random matchings
-
-Ian D'Ambrosio · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25431798 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25431798
-
-For exponential random-link matching in pseudo-dimension one and bipartite random assignment, we prove the typical-instance deterministic limit and cubic scaling law studied by Aldous and Percus (2003) in PNAS (also studied in 2003 by Pagnani, Parisi, and Ratiéville, and formulated in expected-overlap form by Aldous and Bandyopadhyay in 2005), and determine its exact leading coefficient. Minimizing excess cost per matched edge subject to changing at least a fraction t of the optimal edges on each input, the excess converges almost surely and in L1, uniformly on [0,1], to the same convex function E as in the expected-overlap problem (Theorem A). Taking the graph size N → ∞ first and then t ↓ 0, we prove E(t) ∼ κt3 with κ = 2/(9J2), where J = ∫0∞ P(v)Q(v) dv for the unique admissible solution of a four-variable differential system, and establish the rational enclosure 0.53283123540 &lt; κ &lt; 0.53283123543 (Theorem B). In the per-vertex Aldous–Bandyopadhyay normalization, ε(δ) ∼ 4κδ3 as δ ↓ 0; reversing the order of limits gives +∞ at every fixed graph size. The reproducibility archive contains the LaTeX source and fourteen standard-library Python verification scripts with reference…
-
-### FUNDAMENTACIÓN PRAXEOLÓGICA, APROPIACIÓN ORIGINARIA LOCKEANA-ROTHBARDIANA, TEORÍA AUSTRÍACA DEL CAPITAL DE DEPRECIACIÓN NEGATIVA (𝛅 &lt; 𝟎) Y ORDEN ESPONTÁNEO DE LEY PRIVADA EN ALTA MAR PARA CORREDORES INTERCONTINENTALES HIDROLITIO-Ω-R
-
-Fermin Ulaneo · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25431139 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25431139
-
-TRATADO CIENTÍFICO DE PRAXEOLOGÍA, TEORÍA DEL CAPITAL INTERTEMPORAL Y DERECHO PRIVADO MARÍTIMO DESDE LA ESCUELA AUSTRÍACA DE ECONOMÍA TÍTULO FUNDAMENTACIÓN PRAXEOLÓGICA, APROPIACIÓN ORIGINARIA LOCKEANA-ROTHBARDIANA, TEORÍA AUSTRÍACA DEL CAPITAL DE DEPRECIACIÓN NEGATIVA (𝛅 &lt; 𝟎) Y ORDEN ESPONTÁNEO DE LEY PRIVADA EN ALTA MAR PARA CORREDORES INTERCONTINENTALES HIDROLITIO-Ω-R SUBTÍTULO Análisis económico-jurídico austrolibertario de la creación de nueva tierra habitable sin expropiación estatal: valoración subjetiva, preferencia temporal, cálculo económico en mercados libres de carbono y transporte hipersónico, competencia jurisdiccional (Seasteading y Ciudades Privadas) y resolución policéntrica de externalidades mediante derechos de propiedad estrictos. SECCIÓN 0: METADATOS FILOSÓFICO-ECONÓMICOS, MARCO EPISTEMOLÓGICO Y COHERENCIA SISTÉMICA 0.1. Objetivo del Tratado X El objetivo primario de este décimo tratado es fundamentar la legitimidad jurídica, la superioridad asignativa y la viabilidad institucional de los corredores intercontinentales HidroLitio-Ω-R desde el marco riguroso de la Escuela Austríaca de Economía (Mises, Hayek, Rothbard, Hoppe, Huerta de Soto) y la filosofía…
-
-### Growth economic sustainable and resilience economic territorial: a bibliometric analysis of global scientific trends
-
-Flores Vela, Heber Alfonso · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25430997 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25430997
-
-This study aimed to analyze scientific production on sustainable economic growth and territorial economic resilience from a bibliometric perspective. A quantitative, descriptive, and science-mapping design was employed. The corpus was retrieved from OpenAlex and, after excluding records from 2026 and removing duplicates, consisted of 560 documents published between 2015 and 2025, distributed across 407 sources and authored by 1,613 researchers. The results show a marked expansion of production, particularly after 2020, and a geographical concentration in China and Indonesia, followed by Ukraine, Italy, Russia, and the United States. Sustainability was the most productive source, with 39 documents. The dominant keywords were regional resilience, territorial resilience, sustainable development, and regional economic resilience. International collaboration was limited, as only 67 documents involved authors from two or more countries. The field is undergoing consolidation, although thematic dispersion, geographical concentration, and only partial integration between sustainable growth and territorial resilience persist.
-
-### Dinamika Kependudukan dan Kemiskinan di Kabupaten Merauke, Papua Selatan, 2023–2025
-
-Muhammad Saputra · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25427558 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25427558
-
-Artikel ini membahas dinamika kependudukan dan perubahan tingkat kemiskinan di Kabupaten Merauke, Provinsi Papua Selatan, selama periode 2023–2025. Penelitian menggunakan pendekatan deskriptif kuantitatif dengan memanfaatkan data sekunder dari Badan Pusat Statistik (BPS), khususnya publikasi Kabupaten Merauke Dalam Angka 2026 dan berita resmi statistik kemiskinan, serta kajian literatur ilmiah terbitan 2024–2025. Variabel yang dianalisis meliputi proyeksi jumlah penduduk, jumlah dan persentase penduduk miskin, garis kemiskinan, pertumbuhan ekonomi, serta Indeks Pembangunan Manusia (IPM). Hasil penelitian menunjukkan bahwa proyeksi jumlah penduduk meningkat dari 237,20 ribu jiwa pada 2023 menjadi 241,54 ribu jiwa pada 2025. Pada periode yang sama, jumlah penduduk miskin meningkat dari 24,03 ribu menjadi 27,72 ribu orang, sedangkan persentase kemiskinan naik dari 10,01% menjadi 11,31%. Garis kemiskinan juga meningkat dari Rp434.596 menjadi Rp517.764 per kapita per bulan. Penelitian ini diharapkan dapat menjadi bahan referensi akademik dan sumber informasi dalam memahami dinamika kependudukan serta tantangan pengentasan kemiskinan di Kabupaten Merauke. Jenis dokumen: Artikel ilmiah…
-
-### Структурные диспропорции и региональная дифференциация инвестиций в основной капитал в регионах России
-
-А. А. Никонова, Elena Anatol’evna Krasil’nikova · 2026-12-19 · Journal of Applied Research
-
-DOI 10.5281/zenodo.25427166 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25427166
-
-В статье представлены особенности инвестирования в регионах России, выделены факторы, сдерживающие инвестиционную активность, определены условия, вызывающие снижение инвестиций. Методологической основой выступает системноэкономическая парадигма, представляющая систему в виде тетрады: государство – социум – экономика – бизнес, позволяющая обосновать разрывы взаимосвязей между подсистемами, в частности возникающую проблему недоинвестирования. На основе статистических данных показано, что основные сдерживающие инвестиционную деятельность факторы сохраняются и в 2020 г., и в 2024 г. В региональном разрезе выявлено, что в большинстве федеральных округов России экономическая ситуация и инвестиционные риски являются основными препятствиями, тогда как в СКФО и ДФО – экономическая ситуация в стране и спрос на продукцию. Кластеризация регионов по ограничениям инвестиционной активности, видовой структуре инвестиций и использованию результатов интеллектуальной деятельности позволила выявить структурную диспропорцию между регионами: в отстающих регионах инвестиции направлены преимущественно на строительство зданий, а не в оборудование и интеллектуальную собственность. Результаты расширяют…
-
-### ANALYTICAL FOUNDATIONS AND INSTRUMENTS OF THE SINGULARITY ECONOMY
-
-Bobojonova Zarnigor · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25426735 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25426735
-
-The thesis systematises the theoretical foundations for studying the singularity economy and compares six instruments for its analysis: growth accounting, the elasticity of substitution, task-based assessment, the structural change model, singularity tests and scenario analysis. Each instrument is described by the question it answers, its main indicator and its limitation. Systems analysis, comparative analysis and modelling were used. According to the author’s calculation, if 80% of the economy grows by 20% a year and the rest by 2%, and their outputs cannot replace each other, overall growth slows from 15.9% to 4.1% within twenty years. The probability of singularity is therefore determined not by the fastest sector but by the slowest one and by the possibility of substitution. A three-stage procedure for applying the instruments is proposed: diagnosis, assessment of the effect and development of scenarios.
-
-### When can an extra claim lower a family's bill?
-
-S. M. Abdulla Al Mamun · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25425954 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25425954
-
-Abstract unavailable.
-
-### Nota Técnica: o Orçamento de 2027 votado pelo Congresso e as manobras do texto
-
-Pedro Paulo Henrichs Neto · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25423726 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25423726
-
-Análise da Lei de Diretrizes Orçamentárias de 2027 (PLN 2/2026) e da Lei Orçamentária Anual de 2027 (PLN 24/2026), aprovadas pelo Congresso Nacional em 17/12/2026. A nota descreve oito escolhas de cálculo e de redação que fecham a conta no papel e deixam o ajuste para a execução: o limite de gastos calculado pela regra de 2,5%, e não pelo limite de 1,8% da EC 143/2026; o corte de 10% das emendas fora dos números; as indicações parlamentares dentro das despesas dos ministérios; a receita revista com crescimento otimista; a economia presumida com combate a fraudes; o Bolsa Família condicionado a crédito futuro; o superávit dependente de exclusões; o corte linear no Executivo para pagar emendas. Estima que cerca de R$ 84 bilhões do Orçamento dependem de fatos ainda não ocorridos. Analisa também as emendas parlamentares, o orçamento do Legislativo, a comparação com as projeções do Banco Central e quem ganha e quem perde com o texto aprovado.
-
-### The ordinary assignment LP attains the matching threshold under weak Gaussian correlations
-
-Amund S. Erichsen · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25421806 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25421806
-
-Abstract unavailable.
-
-### ARTIFICIAL INTELLIGENCE IN FINANCIAL TECHNOLOGY: TRANSFORMING DIGITAL BANKING, CREDIT ASSESSMENT, AND FINANCIAL SERVICES IN THE ASIAN ECONOMY
-
-Kim Min-jun · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25421624 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25421624
-
-Artificial intelligence is increasingly transforming the financial technology industry by introducing new approaches to banking operations, credit assessment, fraud detection, and customer relationship management. The integration of machine learning, predictive analytics, and automated decision-making systems has created opportunities for improving financial efficiency and developing more personalized financial services. This paper investigates the economic implications of artificial intelligence in digital banking and FinTech, focusing on its potential to transform financial services in South Korea and the wider Asian economy. Particular attention is given to AI-driven credit assessment, automated financial advisory services, fraud prevention, and the development of intelligent banking platforms. The study employs a qualitative analytical methodology based on academic literature and institutional research. It examines the opportunities associated with financial automation while considering the risks related to algorithmic bias, data privacy, cybersecurity, and unequal access to digital financial services. The analysis suggests that artificial intelligence can strengthen…
-
-### Vega on the Unified Diwakar's Plate: Thermal sensitivity across strikes and portfolio volatility shocks
-
-Diwakar Mishra · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25420845 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25420845
-
-We use stylized NIFTY 50 inputs to test two spot-centered approximations of Black–Scholes–Merton (BSM) vega on the Unified Diwakar’s Plate (UDP). Across three maturities, the inverse-distance fit has an RMSE of 14.65–16.08% of peak BSM vega, versus 1.82–11.12% for a fittedGaussian in log-strike on the same grid. At fixed spot and maturity, a bull call spread loses 0.2222index points when both implied volatilities rise by one percentage point. It gains 56.8948 pointsin an illustrative stress with the lower-strike volatility up one percentage point and the higher-strike volatility down one percentage point. The Plate locates the legs, and the accompanyingbars show how their repriced contributions offset in the first scenario and reinforce each otherin the second.
-
-### Effect of Public Debt and Tax Revenue Performance in Kenya
-
-DOUGLAS Ngugi Mbugua, Robert Mukoswa Odunga, Joel Kiplagat Tuwey · 2026-12-19 · Journal of Economics Finance and Management Studies
-
-DOI 10.5281/zenodo.25420339 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25420339
-
-Tax revenue mobilization remains a persistent challenge in many Sub-Saharan African countries because of structural and macroeconomic constraints. In Kenya, despite several reforms, revenue collection has consistently fallen short of targets, limiting the government’s ability to finance development. This study determined the effect of public debt on tax revenue performance in Kenya. The study was guided by Ability to Pay Theory and Tax Buoyancy Theory. An explanatory research design was employed, using secondary data from the Kenya Revenue Authority and the Central Bank of Kenya for 1995 to 2025, a period of ongoing economic reforms. A multivariate time series ARDL regression analysis model was used to analyze the data. The study ARDL model concluded that Public debt had a negative unlagged effect (β = −2.90E-09, p&lt;0.05) and a positive first lag (β = 3.68E-09, p &lt;0.05), and negative effect in the second lag(β = -1.47E-09, p &lt;0.05) showing non reversal of between short run and long run effects. it is recommended that the National Treasury should adopt a more conservative debt management strategy that prioritizes concessional borrowing and aligns debt accumulation with the…
-
-### Negative and Positive Liberty: A Study of Citizens' Attitudes towards State Intervention in Mumbai
-
-Darshan Roul · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25419604 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25419604
-
-This study examines and analyzes how residents of Mumbai Metropolitan Region (MMR) view the role of the State in various policy situations. It uses Isaiah Berlin's “Two Concepts of Liberty” which gives the distinction between negative liberty, understood as freedom from interference, and positive liberty, understood as the conditions that help individuals exercise meaningful freedom, as a theoretical starting point. Since it might be very complex to ask respondents to identify with either concept, this study presents fourteen clear and concrete policy statements covering personal autonomy, civil liberties, privacy, welfare, healthcare, accessibility and regulation. These responses were collected through a five-point Likert scale. The dataset contains 103 valid responses, all from respondents who reported living in Mumbai. The strict limitation is followed by screening non-residents of the region. A second, shorter form was also shared with the same group of Mumbai (MMR) residents to collect extra demographic details such as religion, caste, household income and marital status. It received a small number of responses, that is 21 form responses due to time and logistical…
-
-### DOCTRINAL MODULE XX. STRATEGY FOR MINIMIZING RISKS WHEN TRANSITIONING TO THE NEW BEHG CARBON ALLOWANCES FROM 2027.
-
-Tsyganov Aleksandr · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25418590 | openalex | License cc-by-nd
-
-https://doi.org/10.5281/zenodo.25418590
-
-Abstract unavailable.
-
-### Fadiga Decisória ou Artefato de Lote? Auditoria Metodológica e Evidência Empírica em Julgamentos do TRF4 via DataJud
-
-Raul Lima Alves · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25418569 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25418569
-
-Este working paper (v2.0) realiza uma auditoria forense da API Pública do DataJud (CNJ) e avalia empiricamente a hipótese de fadiga decisória no Tribunal Regional Federal da 4ª Região (TRF4, 2015-2026), utilizando 10.471 decisões (6.475 acórdãos colegiados de 2º grau em 42 gabinetes e 3.996 sentenças de 1º grau em 175 códigos de órgão julgador, filtradas de 4.112 registros brutos). A contribuição central é metodológica: documentamos quatro armadilhas estruturais que geram falsos positivos em estudos ingênuos com o DataJud: (i) fechamento automatizado em bloco (61,9% a 73,5% do 2º grau em &lt;= 60s, com 64,6% entre 16h e 17h); (ii) heterogeneidade extrema de unidades de massificação (CDA e Núcleos 4.0); (iii) viés de recência em consultas ordenadas por @timestamp desc (79,3% em 2025-2026); e (iv) falha de restrição de exclusão em IVs de congestão (leave-one-out e peer-judge). Na frente substantiva, não encontramos evidência consistente de fadiga horária ou de sexta-feira nos registros do DataJud, qualificando os resultados nulos em função do viés de atenuação por erro de medida em dataHora, poder estatístico em classes homogêneas e inferência por wild cluster bootstrap em subamostras…
-
-### XIZMAT KÖRSATIŞ SOHASINI BARQAROR RIVOJLANTIRIŞDA HUDUDIY TAFOVUTLARNI KAMAYTIRIŞNING TAŞKILIY-IQTISODIY MEXANIZMLARINI TAKOMILLAŞTIRIŞ
-
-Ravşanov Artikoviç Xurşid · 2026-12-19 · YASHIL IQTISODIYOT VA TARAQQIYOT
-
-DOI 10.5281/zenodo.25416269 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25416269
-
-В статье исследована территориальная дифференциация объёма рыночных услуг на душу населения в Узбекистане за 2020–2025 годы. Оценены относительные уровни, вариация и темпы роста с отдельным учётом влияния столицы. Предложены адресные организационно-экономические меры и порядок финансирования.
-
-### OʻZBEKISTON RESPUBLIKASI SUGʻURTA BOZORINING TAHLILI: RIVOJLANISH TENDENSIYALARI, MUAMMOLAR VA ISTIQBOLLAR
-
-Mavrulova Nilufar Abduxalilovna · 2026-12-19 · Ŭzbekiston suġurta bozori
-
-DOI 10.5281/zenodo.25415297 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25415297
-
-Mazkur maqolada Oʻzbekiston Respublikasi sugʻurta bozorining 2023–2025-yillardagi rivojlanish tendensiyalari, asosiy moliyaviy koʻrsatkichlari, institutsional tarkibi va iqtisodiyotdagi oʻrni kompleks tahlil qilinadi. Sugʻurta mukofotlari va toʻlovlari dinamikasi, sugʻurta tashkilotlarining kapitali, investitsion faoliyati, majburiy va ixtiyoriy sugʻurta turlarining tarkibiy nisbati hamda hayot sugʻurtasi segmentining rivojlanish holati oʻrganiladi. Tahlil jarayonida Oʻzbekiston Respublikasi Istiqbolli loyihalar milliy agentligi va Markaziy bankining rasmiy statistik ma'lumotlaridan foydalanilgan. Tadqiqot natijalari sugʻurta bozorining miqdoriy jihatdan oʻsib borayotganini, shu bilan birga sugʻurta xizmatlarining iqtisodiyot va aholi hayotidagi qamrovi yetarli darajada keng emasligini koʻrsatadi. Bozor rivojlanishining muhim muammolari sifatida sugʻurta savodxonligining pastligi, hayot sugʻurtasi segmentining cheklanganligi, tabiiy ofatlar bilan bogʻliq risklarni qoplash mexanizmlarining takomillashmaganligi hamda qayta sugʻurtalashga boʻlgan ehtiyojning ortishi aniqlangan. Maqolada sugʻurta bozorini rivojlantirish, raqamlashtirish, risklarni boshqarish va iste'molchilar…
-
-### A Stitch in Time? The Whole-Government Cost of Allowing External Price Shocks to Become Domestic Inflation
-
-Paul Hume, Michael Hall · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25412372 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25412372
-
-A Stitch in Time? The Economic and Fiscal Consequences of External Price Shocks This independent research paper examines the economic and fiscal consequences of external price shocks, with particular emphasis on energy-driven inflation and the limitations of relying predominantly on monetary policy responses. It explores whether timely, targeted government intervention could mitigate the transmission of initial price increases throughout the wider economy, reducing subsequent inflationary pressures and their associated costs to households, businesses and the public finances. The paper considers the interaction between fiscal and monetary policy and proposes a framework for closer, structured cooperation between HM Treasury and the Bank of England in identifying emerging external shocks, evaluating preventative measures and assessing their potential economic consequences. Drawing on economic analysis and retrospective examination, the research seeks to contribute to wider discussion about inflation management, economic resilience and the potential benefits of coordinated preventative intervention. Author: Paul Hume Research status: Independent research paper Keywords: Inflation;…
-
-### De la Adrianopol la primele asigurări moderne în Principatele Române (1829–1835)
-
-M Voiculescu · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25411711 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25411711
-
-This study examines the economic transformations of the Romanian Principalities between 1829 and 1835, from the Treaty of Adrianople to the establishment of the Assicurazioni Generali agency in Galați. It explores the relationship between the liberalization of foreign trade, the development of Danube navigation, and the emergence of European financial institutions in the Romanian territories. Particular attention is given to the role of marine and commercial insurance in protecting capital and facilitating the integration of the Romanian Principalities into the European economy. The study proposes an interpretation of insurance not merely as a consequence of economic modernization, but also as an instrument contributing to this process prior to the establishment of the modern Romanian state. De la Adrianopol la primele asigurări moderne în Principatele Române (1829–1835) Considerații privind integrarea Principatelor Române în circuitul economic european Autor: Mihai Voiculescu Contextul istoric și economic Primele decenii ale secolului al XIX-lea au reprezentat pentru Moldova și Țara Românească o perioadă de profunde transformări politice, economice și instituționale, care aveau…
-
-### Holdout Prediction Cannot Beat the Cap Honestly
-
-Chase Westwind Posey · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25409754 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25409754
-
-Gate Audit Hilbert-Modular. Holdout Prediction Cannot Beat the Cap Honestly by Chase Westwind Posey. This record contains the paper (HoldoutPrediction_2026-12-19.pdf), literature sweep (Literature_Sweep_2026-12-19.md), holdout model code (holdout_models.py), and output (output.txt). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
-
-### Decoupling Take-Profit, Reset Rules, and Reinvestment Anchors in Long-Horizon ETF Dollar-Cost Averaging
-
-Cheng-An Chen · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25409579 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25409579
-
-This paper answers a practical question faced by everyday long-term investors: if you put NT$10,000 every month into Yuanta Taiwan 50 (0050.TW) or high-volatility technology ETFs (0052.TW, 00830.TW, 00881.TW, 00891.TW, and 00892.TW), after paying real Taiwan brokerage fees and ETF transaction taxes, do you end up wealthier by buying and holding, or by taking profits on rallies and waiting to buy back on dips? Testing real dividend-adjusted daily prices from 2007 through 2026 (covering the 2008 crash, the 2020 COVID shock, the 2022 rate-hike bear market, and the 2026 high-level pullback) points to four clear conclusions: • 1. Selling 50% or 100% at +30% profit lost to pure buy-and-hold across the board: Out of 24 dynamic tests across six ETFs, 0/24 beat their own pure monthly dollar-cost averaging (DCA) benchmark. For 0050.TW over 20 years (NT$2.40 million contributed), pure DCA finished at NT$15.69 million, whereas selling 100% at +30% left just NT$6.54 million — NT$9.15 million less (a 58.3% drop in ending wealth). Trading fees explained only 0.54% of that shortfall; the real damage came from sitting in cash while prices kept climbing (in the 2025-2026 cycle, rebuy prices ended…
-
-### A COMPOSITE INDEX OF LABOUR MARKET PERFORMANCE EXCLUDING DEMOGRAPHIC INDICATORS: A METHODOLOGY FOR AVOIDING SPURIOUS CORRELATION IN THE REGIONAL ANALYSIS OF UZBEKISTAN
-
-Hamrokulov Mirabbos Ortikovich, Muhabbat Asqarova · 2026-12-19 · ECONOSCITECH INTEGRATION
-
-DOI 10.5281/zenodo.25409230 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25409230
-
-This article proposes a methodology for constructing a composite index of labour market performance that reflects labour attraction, absorption, reallocation, and employment quality while excluding demographic indicators. It is formally demonstrated that incorporating demographic indicators into the index generates a mechanical, or spurious, relationship when the index is subsequently regressed on those indicators. The methodology is applied to data covering 14 regions of Uzbekistan over the period 2010–2025. The findings demonstrate satisfactory internal consistency (Cronbach's α = 0.80), robustness across twelve alternative specifications (Spearman's ρ = 0.982–1.000), and external validity based on the association with the poverty rate (ρ = −0.69). The average index across regions increased from 0.375 to 0.547, with the employment quality component serving as the principal driver of growth. Recommendations are developed for integrating the index into regional monitoring systems and expanding regional labour market statistics.
-
-### PRIORITIES FOR IMPROVING INSURANCE COVERAGE FOR SMALL BUSINESSES IN UZBEKISTAN
-
-Mirsaid Azmiddin ugli Shamsitdinov · 2026-12-19 · ECONOSCITECH INTEGRATION
-
-DOI 10.5281/zenodo.25409147 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25409147
-
-This study examines which obstacles faced by small businesses in Uzbekistan can be addressed through insurance. It classifies 15 obstacles reported in the 2019 and 2024 World Bank Enterprise Surveys. Among small firms that identified a single biggest obstacle, 67.4% in 2019 and 67.3% in 2024 reported constraints beyond the scope of insurance. The proportion of firms identifying an insurable risk decreased from 20.1% to 14.9%, while the proportion identifying a partially insurable risk increased from 12.5% to 17.8%. Logit model estimates indicate no statistically significant difference between small and large firms in the probability of identifying either type of risk. The findings highlight the potential role of credit insurance, legal expenses insurance, and export insurance, alongside institutional reforms aimed at addressing existing constraints.
-
-### 定期定額有「Lucky Day」嗎?以ETF0050為例檢驗扣款日期與報酬率差異之實證研究
-
-Cheng-An Chen · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25409103 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25409103
-
-定期定額(Dollar-Cost Averaging, DCA)是個人投資人長期參與大盤市值型 ETF 的核心配置方式。近年財經社群與券商行銷常流傳「每月特定日期扣款可創造顯著較高報酬」之「幸運扣款日(Lucky Day)」說法。本研究以台灣最具代表性之市值型 ETF——元大台灣50(0050.TW)為實證對象,採用 Yahoo Finance 公開資料庫自 2009 年 1 月 2 日至 2026 年 12 月 17 日共 4,396 個交易日之還原股價(Adjusted Close),系統性檢驗每月 1 日至 31 日共 31 組固定扣款日期的長期績效差異。 實證結果顯示,在資金加權年化報酬率(XIRR)基準下,全期間 31 個扣款日之平均 XIRR 為 14.2067%(標準差僅 0.0048%),表現最高者為每月 23 日(14.2188%),最低者為每月 1 日(14.1994%),最佳與最差之年化報酬全距僅 0.0194 個百分點(約 1.94 個基點),經濟意義幾近於零。單日報酬率之單因子變異數分析(F = 0.9028, p = 0.6187)、Kruskal-Wallis 檢定(H = 31.3209, p = 0.3998)及月初效應(Turn-of-the-Month Effect, TOTM)檢定(Welch t = -0.2227, p = 0.8239)均未達統計顯著水準,顯示 0050 單日報酬率不存在顯著的日內日曆異常。在 156 個滾動 5 年期窗口中,雖因「月初較早進場」之現金流曝險時間優勢,使 Friedman 重複量數檢定達高度統計顯著(Chi-square = 224.1007, p = 1.40 x 10-31),但各日平均滾動 5 年 XIRR 之全距僅 0.2536 個百分點(最高 2 日 6.7417% vs. 最低 31 日 6.4881%),跨窗口合併變異數分析亦完全不顯著(F = 0.0020, p = 1.0000)。整體而言,定期定額並不存在具備經濟顯著性與跨期預測力的「Lucky Day」,投資人應將扣款日直接對齊發薪日,以降低現金閒置成本並最大化長期投資紀律。 關鍵字:定期定額(Dollar-Cost Averaging)、扣款日期效應(Debit Date Effect)、ETF0050、月初效應(Turn-of-the-Month Effect)、年化內部報酬率(XIRR)
-
-### 漲了就賣、跌了再買真的比較賺嗎?ETF 0050單筆投資二十年再平衡策略實證
-
-Cheng-An Chen · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25408384 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25408384
-
-多數散戶投資人在單筆投入市值型 ETF 後,常抱持「漲多先落袋為安、跌下來再低接」的直覺操作觀念。本研究以台灣最具代表性的元大台灣 50 ETF(0050.TW)為實證標的,模擬自 2007 年 1 月 2 日至 2026 年 12 月 17 日(共 4,892 個交易日,近 20 年)單筆投入新台幣 100 萬元的還原權息績效,系統性比較「買進持有(Buy &amp; Hold)」、「漲跌停利再平衡(部分獲利了結與全額波段進出)」以及「固定比例股現再平衡(90/10 至 50/50)」之長期報酬與風險表現,並進一步透過 330 組參數網格搜尋與 2007 至 2020 年共 14 個不同進場年份之滾動回測,檢驗歷史最佳參數是否屬於過度擬合(Overfitting)。實證結果呈現三項核心發現:第一,在常見的 +10% 停利 / -10% 買回規則下,買進持有期末資產達 963.4 萬元(年化報酬 12.02%),遠勝賣獲利再平衡(767.5 萬元、10.75%)、整筆賣/高點回檔買回(283.5 萬元、5.36%)與整筆賣/絕對價跌回買回(135.2 萬元、1.52%);第二,在 330 組漲跌幅網格搜尋中,僅 5.15%(17 組)擊敗買進持有,且所有對稱門檻(漲 X% 賣、跌 X% 買)全數落敗;第三,多起點防過度擬合檢驗拆穿了單一起點冠軍的假象,2007 年冠軍「整筆絕對 (+100%/-20%)」換至 14 個年份進場後勝率驟降至 28.6%(平均年化 12.49%,遠低於買進持有的 18.59%),而「固定比例半年定期再平衡(如 80/20 搭配 1.5% 至 3.0% 現金生息)」能穩定壓低最大回撤、將累積交易成本降至漲跌停利策略的七分之一,並提供更佳的單位風險報酬(夏普與卡瑪比率)。關鍵字:ETF0050、單筆投資、再平衡策略、買進持有、過度擬合檢驗
-
-### Prosperity for All, Fewer Risks: Gradido in the Age of AI
-
-Bernd Hückstädt · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25408054 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25408054
-
-Artificial intelligence can take a great deal of work off people's hands. What happens if the economy grows by a third and the sum of all wages does not grow with it? And what if the wage bill even shrinks? People's income and government revenue depend on the same point, paid employment. Using the USA as its example, this study calculates what Gradido can do in this situation, and under which conditions. Gradido is a complementary currency alongside the national currency. It arises per capita, in three components of money creation: as an Active Basic Income for common-good-oriented activity (unconditional for children, the sick and the elderly), as a contribution to the public budget alongside tax and debt, and as a Balancing and Environmental Fund. Transience keeps the quantity in a steady state: every account balance shrinks continuously, and new creation flows in. Exchange remains tax-free. The result is a what-if calculation. Government gains to the extent that Gradido carries new activity and replaces support payments. Without new activity, government forgoes more than is created for it. If the Balancing and Environmental Fund takes over today's government costs to this…
-
-### Wohlstand für alle, weniger Risiken: der Gradido im Zeitalter der KI
-
-Bernd Hückstädt · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25405861 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25405861
-
-Die künstliche Intelligenz kann den Menschen viel Arbeit abnehmen. Was geschieht, wenn die Wirtschaft um ein Drittel wächst und die Summe aller Löhne nicht mitwächst? Und was, wenn die Lohnsumme sogar schrumpft? Das Einkommen der Menschen und die Einnahmen des Staates hängen an derselben Stelle, der Erwerbsarbeit. Diese Studie rechnet am Beispiel der USA durch, was der Gradido in dieser Lage leisten kann und unter welchen Bedingungen. Der Gradido ist eine Komplementärwährung neben der Landeswährung. Er entsteht pro Kopf, in drei Geldschöpfungs-Komponenten: als Aktives Grundeinkommen für gemeinwohlorientierte Tätigkeit (für Kinder, Kranke und Alte bedingungslos), als Beitrag zum Staatshaushalt neben Steuer und Schuld und als Ausgleichs- und Umweltfonds. Die Vergänglichkeit hält die Menge im Fließgleichgewicht: Jeder Kontostand schwindet stetig, und die Schöpfung fließt nach. Der Austausch bleibt steuerfrei. Das Ergebnis ist eine Was-wäre-wenn-Rechnung. Der Staat gewinnt in dem Maß, in dem der Gradido neue Tätigkeit trägt und Unterstützungen ersetzt. Ohne neue Tätigkeit entgeht ihm mehr, als für ihn entsteht. Übernimmt der Ausgleichs- und Umweltfonds in dieser Höhe heutige Kosten…
-
-### Modeling Supply Dynamics and Structural Breaks in Cherry Production: A Distributed Lag and Koyck Approach for Burdur Province, Türkiye (2005–2025)
-
-Çelik Şenol · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25405624 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25405624
-
-Understanding the dynamic response of perennial fruit production to price signals and structural shifts is essential for agricultural planning and supply stabilization. This study investigates the short- and long-run supply dynamics of cherry (Prunus avium L.) production in Burdur province, Türkiye, over the 2005–2025 period using finite Distributed Lag Models (DLM) and the Koyck geometric lag specification. Because perennial tree crops exhibit delayed biological and investment adjustments, logarithmic specifications were estimated alongside structural break dummy variables capturing the persistent capacity expansion after 2019 (D2019–2025) and the severe supply shock in 2025 (D2025). Among finite lag specifications, DLM(2) achieved the best information criteria (AIC = 3.639, BIC = 8.981). Incorporating structural breaks into the Koyck model substantially improved goodness-of-fit (R² = 0.9570, Adjusted R² = 0.9455, AIC = -26.129) and resolved residual non-normality (Shapiro–Wilk W = 0.9613, p = 0.5707), serial correlation (Breusch–Godfrey p = 0.9932), and heteroscedasticity (Breusch–Pagan p = 0.2072). The estimated lag parameter (λ = 0.3769, p = 0.0018) indicates an annual…
-
-### Transport et coût desdenrées alimentaires dans la sous-préfecture de Divo (Centre-Sud de la Côte d'Ivoire)
-
-François N'GUESSAN Kacou · 2026-12-19 · International Journal of Humanities and Social Science Invention
-
-DOI 10.5281/zenodo.25405241 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25405241
-
-Le prix des denrées alimentaires influencé par le coût du transport fait l’objet d’un intérêt particulier dans les localités ivoiriennes dont la sous-préfecture de Divo. Selon l’agence nationale de statistiques (ANStat), la Côte d’Ivoire produit 21 millions de tonnes de vivriers dont 11%pour la région du Lôh-Djiboua en 2024. La sous-préfecture de Divo enregistre 515 000 tonnes de vivriers dont 350 000 tonnes pour la seule culture du manioc soit 62% de la production de la région. Cependant, sur les marchés, les prix des denrées alimentaires sont élevés, influencés par le coût dutransport lié notamment au mauvais état des routes, aux tracasseries routières, à la hausse du prix du carburant et à la présence de nombreux intermédiaires. Cette étude a pourobjectif de montrer comment le coût du transport influence le prix des denrées alimentaires sur les différents marchés de la sous-préfecture de Divo. Pour atteindre cet objectif, la méthodologie de collecte des données s’est reposée essentiellement sur la recherche documentaire et l’administration d’un questionnaire auprès de 272 acteurs sous forme d’interviews dans 17 localités sur les 33 que compte la sous-préfecture de Divo sur la…
-
-### Article 12 The Impact Of El Niño In The Economy Of The Philippines Case Study By Group 1
-
-Jahara Kim Bantilan · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25404057 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25404057
-
-This paper will tackle and discuss the impact of the El Niño in the economy of the Philippines using macroeconomic theories such as Cobb-Douglas Function and the AD-AS Model.
-
-### FHAT Technical Note 091: Blitz vs. Whipsaw—When Static MFR Misleads
-
-韩英善 · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25401190 | openalex | License cc-by
-
-https://zenodo.org/records/25401191/files/FHAT_TN_091.pdf
-
-When can the Money Flow Ratio mislead? This December 18, 2026 SOXL/SOXS case study shows why a reading above 1.0 is not a buy signal. Eight trades, seven wins and one loss produced just $1.64 gross before costs. The review examines MFR trends, price structure, stop execution and when to step away. Educational research only—not investment advice. KeywordsFHAT, SOXL, SOXS, Money Flow Ratio, MFR, static MFR, price structure, money flow divergence, whipsaw, blitz trading, stop-loss, stop-limit orders, risk management, overtrading, day trading, leveraged ETFs
-
-### Open Questions Across Mathematics, Physics, Biology, and Chemistry Alongside Refined Law 49 Extensions &amp; Computational Verification (v3.0)
-
-Sayandeep Das · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25398252 | openalex | License cc-by
-
-https://zenodo.org/records/25398253/files/Das_2026_Open_Questions_Four_Sciences_EN_v3%20(1).pdf
-
-Open-access synthesis preprint (Version v3.0, December 19, 2026; CC BY 4.0) extending Version v2.0 (https://doi.org/10.5281/zenodo.25396462) with reproducible computational verification of the B1 IAAFT surrogate pipeline, 3 h persistence filtering, numerical sensitivity analysis of Appendix A equations, and dual SHA-256 schema validation across protocols B1-B4. All verification outputs in v3.0 are explicitly labeled as synthetic benchmarks, numerical simulations, or format-rehearsal demos (SYNTHETIC_BENCHMARK, SYNTHETIC_LOG_DEMO, NUMERICAL_SIMULATION, and EXTERNAL_PUBLIC_DEMO). No wet-lab measurements are claimed. Changelog (v2.0 to v3.0): - Added Stage 1 IAAFT surrogate benchmark (M = 99, seed = 42) comparing AR(1) colored noise (p = 0.460) against the nonlinear logistic map (r = 3.9, p = 0.010). - Verified Stage 2 thermal log bounds (Theta_strict = 38.0 C), 3 h persistence window (S_alert(tau) = 3 across [t - 3 h, t]), and SHA-256 logging (detrended IAAFT p = 0.420, VALID / FAIL). - Added Stage 3 numerical sensitivity figures for periodic S1(t), delayed response S1(t - tau_d) (tau_d = 1.5, 4.0), and the non-negative max(0, 1 - ||F_net,i|| / F0) clamp on H49_ext. - Verified…
-
-### Exact Cut-Bridge Density Thresholds for Pure-Module Peeling in Average-Degree-Equalized Coalition Games
-
-Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25397620 | openalex | License cc-by
-
-https://zenodo.org/records/25397621/files/Jung_2026_exact-cut-bridge-density-thresholds-pure.pdf
-
-Answer. Under the average-degree-equalized coalition payoff u_i(S) = (N+1)/(d_S(i)+1)(∑_j ∈ N_S(i) d_S(j) - 1) + (N - |S|) on an N-vertex graph G = (V, E), a t-clique pure module M = K_(t) attached to a connected core C by k cut-bridges cannot peel off via its unattached vertices if and only if the cut-bridge density satisfies (k)/(t) ≥ (N-t)/(N+1), equivalently k ≥ ⌈t(N − t)/(N + 1)⌉. Because t(N − t) is symmetric in t and N − t, two cliques K_(N − t) and K_(t) joined by k bridges share the exact same threshold k^(*) = ⌈t(N − t)/(N + 1)⌉ regardless of whether the bridges share one core hub or spread across distinct core hubs. Method. We establish a universal k-bridge pure-module peeling identity expressing (d_(M)(u) + 1)(d_(V)(u) + 1)(u_(u)(M) − u_(u)(V)) in purely local cut invariants (b^(ext), S^(ext), B^(nbr), Σ^(in)). Verification. Exact rational verification in Python (fractions.Fraction, zero floating-point arithmetic) confirms 504 instances of the universal identity, 297 grid points of the K_(t) threshold and k = t core-degree boundary, 14 exhaustive 2^(N) − 1 coalition scans on N ∈ {12, 13} (including the internal sub-cut boundary (K₄–K₃) + K₅), and 2 negative controls…
-
-### Loan Origination Software: 5 Things to Check Before You Choose. A Buyer's Checklist for Lenders
-
-Cloud Maven Inc · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25396366 | openalex | License cc-by
-
-https://zenodo.org/records/25396367/files/loan-origination-software-5-checks-buyers-checklist.pdf
-
-What should you check before choosing loan origination software? This two-page checklist gives lenders five questions to put to any vendor, each with a plain test to run in a demo: scalability, integration and API depth, configuration over custom code, compliance and audit trail, and total cost of ownership over three to five years. It also answers three common questions, including what a Salesforce-native loan origination system is. Published by Cloud Maven Inc, maker of cmLending, a Salesforce-native lending suite for loan origination, servicing and syndication. More: https://cloudmaveninc.com/blogs/how-to-evaluate-loan-origination-software-vendors and https://cloudmaveninc.com/products/loan-origination. Video version: https://youtu.be/PKN0au-_Vbo
-
-### Attached-Vertex Vetoes, Core-Degree Bottlenecks, and Exact ILP Optimality in Multi-Bridge Coalition Games
-
-Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25395703 | openalex | License cc-by
-
-https://zenodo.org/records/25395704/files/Jung_2026_attached-vertex-vetoes-core-degree-bottlenecks.pdf
-
-Answer. For any d-regular module M of size t in an N-vertex average-degree-equalized coalition game (V = C ⊔ M), attached-vertex vetoes can never lower the minimum stabilizing bridge count k_(min)^(multi)(M, C) below the unattached-vertex integer linear programming optimum k_(ILP)(M, N):= min {∑_(u ∈ M)b(u): B^(nbr)(y) ≥ b^(*)(N, t, d) for all y ∉ supp(b)}. Every unattached vertex y ∉ supp(b) has zero external core degree sum, so k_(min)^(multi)(M, C) ≥ k_(ILP)(M, N) holds universally for every core C. Conversely, on sparse cores, attached vertices can fail to veto peeling and force k_(min)^(multi)(M, C) &gt; k_(ILP)(M, N) (e.g. k_(min)^(multi)(K_(2, 2, 2), P₇) = 4 &gt; 3 = k_(ILP)), whereas cores with sufficiently large vertex degrees (K_(1, 6) or K₇) veto all attached vertices and achieve exact equality k_(min)^(multi)(M, C) = k_(ILP)(M, N) = 3. Method. We derive a unified payoff-gap identity valid for both attached and unattached vertices of M and pair it with exhaustive ILP and core-wiring enumeration. Verification. Exact rational verification in Python (fractions.Fraction, zero floating-point arithmetic, zero division operators) confirms 36 identity checks, 248 exhaustive ILP and…
-
-### Root-Neighbor Cycle Excess and Pure-Module Peeling Collapse in Average-Degree-Equalized Coalition Games
-
-Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25395665 | openalex | License cc-by
-
-https://zenodo.org/records/25395666/files/Jung_2026_root-neighbor-cycle-excess-pure-module.pdf
-
-In average-degree-equalized coalition games on connected base cores C where each core vertex w ∈ V(C) carries b_(w) ≥ 1 vertex-disjoint connected cyclic pendant modules M_(w, 1), …, M_(w, b_(w)) via single bridges wx_(w, j), every core-star payoff, neighbor veto, and hub-included peeling payoff is identically invariant under arbitrary internal edges preserving module order t_(w, j) and root degree r_(w, j), yet pure-module peeling M_(z, j) (without core hub z) can still collapse the grand coalition V. On K₄ with b = (1, 1, 1, 1) and t = (1, 5, 1, 1) (N = 12), adding a single chord to K_(1, 4) leaves every core-star and hub-included payoff unchanged yet flips u_(x₁)(M₁) − u_(x₁)(V) from −11/30 to +1/2 and breaks V ∈ SC(G) (0 → 1 blocker). On K₄ with b = (2, 1, 1, 1) and t = (2, 6, 1, 1) (N = 14, r₁ = 3), a distant triangle (c₁ = 1) keeps u_(x₁)(M₁) − u_(x₁)(V) = −1 0. We prove three exact results: (i) cycle-blindness of all core-star and hub-included coalitions; (ii) an exact pure-module peeling identity and dual-threshold criterion governed by the root-neighbor internal degree sum Σ_(z, j)^(in) = ∑_(y ∈ N_(M_(z, j))(x_(z, j)))deg_(M_(z, j))(y) and minimum root-neighbor degree…
-
-### Root-Branching Vetoes and Goldilocks Core Stability in Average-Degree-Equalized Coalition Games with Pendant Trees
-
-Henry Chan Jung · 2026-12-19 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25395630 | openalex | License cc-by
-
-https://zenodo.org/records/25395631/files/Jung_2026_root-branching-vetoes-goldilocks-core-stability.pdf
-
-In average-degree-equalized coalition games on connected base cores C with single-bridge pendant trees T_(w) of order t_(w) = |V(T_(w))| ≥ 1 and root branching degree r_(w) = deg_(T_(w))(x_(w, 1)), replacing serial pendant paths (Δ_(tree) ≤ 2) by high-branching trees leaves every hub's own local-star payoff gap (d_(C) + 2)(u_(w)(V) − u_(w)(H_(w))) invariant to Δ_(tree) yet drives two opposite coalition transitions through r_(z). On K₄ with t = (1, 8, 1, 1) (N = 15), serial P₈ (r₁ = 1) admits 31 strict SC(G) blockers of V (including H₀, H₂, H₃), binary BinTree₈ (r₁ = 2) admits 11, near-star T₁^(near) (r₁ = 6) restores V ∈ SC(G) with 0 blockers, and star K_(1, 7) (r₁ = 7) flips T₁⁺ = V(T₁) ∪ {1} into the unique strict blocker. We prove three exact closed-form identities: (i) full-tree local stars H_(w) = N_(C)[w] ∪ V(T_(w)) depend solely on vertex counts t_(z), preserving the universal hub threshold Δ_(D)⁽⁰⁾(w) ≥ d_(C) + 2; (ii) a neighbor z ∈ N_(C)(w) strictly vetoes H_(w) (u_(z)(V) &gt; u_(z)(H_(w))) once r_(z) exceeds an exact linear threshold (r₁ ≥ 3 on K₄, N = 15); and (iii) the pendant-tree-plus-hub coalition T_(z)⁺ = V(T_(z)) ∪ {z} strictly blocks V once r_(z) crosses a second…
-
-### Microfoundations of Macroeconomic Stabilisation: A Critical Review of the Work of Robert E. Hall and Michael Woodford
-
-Łukasz Goczek · 2026-12-19 · Ekonomista
-
-DOI 10.52335/ekon/243101 | openalex | License cc-by
-
-https://doi.org/10.52335/ekon/243101
-
-Nagrodę Banku Szwecji im. Alfreda Nobla w dziedzinie nauk ekonomicznych za 2026 r. otrzymali R. E. Hall i M. Woodford za mikroekonomiczne podstawy stabilizacji makroekonomicznej. Celem artykułu jest ocena, czy mikropodstawy uzasadniają mechanizmy domykające model nowokeynesowski i czy są one niezmienne względem polityki. Opracowanie stanowi krytyczny przegląd literatury obejmujący prace laureatów, uzasadnienie Komitetu oraz badania teoretyczne i empiryczne nad ustalaniem cen; nie wykorzystano w nim własnych danych. Pokazano, że równanie Eulera Halla stało się u Woodforda krzywą IS, natomiast moment zmiany cen (mechanizm Calvo), wybór równowagi i część źródeł uporczywości inflacji wymagają założeń wykraczających poza warunki optymalności. Mechanizm Calvo kształtuje zarówno dynamikę inflacji, jak i funkcję straty. Wzrost częstości zmian cen w latach 2021–2023 podważa stałość jego parametru przy dużych szokach. Jeżeli częstość ta zależy od otoczenia inflacyjnego kształtowanego przez politykę, krytyka Lucasa dotyczy także modelu nowokeynesowskiego. Późniejsze prace laureatów wskazują na podobne ograniczenia.
-
-### Robustness of cost-effectiveness outcomes for escitalopram and milnacipran: A sensitivity analysis study
-
-Meghna Shinde, Anjali Kushwah · 2026-12-19 · Indian Journal of Pharmacology
-
-DOI 10.4103/ijp.ijp_408_26 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.4103/ijp.ijp_408_26
-
-Abstract unavailable.
-
-### The insured bank portfolio structure and liquid asset management in Nigeria
-
-Adeoye Amuda Afolabi, Babatunde Moses Ololade, Lourens Jacobus Erasmus, Junior Adu-Ampomah Yaw, Richard Wamalwa Wanzala · 2026-12-19 · South African Journal of Economic and Management Sciences
-
-DOI 10.4102/sajems.v29i1.6921 | openalex | License cc-by
-
-https://doi.org/10.4102/sajems.v29i1.6921
-
-Background: Liquidity management is critical to banking stability because financial institutions must balance profitability, risk exposure and regulatory compliance while maintaining adequate liquid assets. Aim: This study examined the effect of portfolio structure on liquid asset management among insured banks in Nigeria, comprising Deposit Money Banks (DMBs), Primary Mortgage Banks (PMBs) and Microfinance Banks, over the period 1992–2022. Setting: The study was anchored on Modern Portfolio Theory, Financial Intermediation Theory, Liquidity Preference Theory and the Buffer Stock Theory of Liquidity Management. Method: Secondary data were obtained from the Central Bank of Nigeria (CBN), Nigeria Deposit Insurance Corporation (NDIC) and annual reports of insured banks. Multiple regression, covariance analysis, unit root tests, cointegration analysis and dynamic ordinary least squares techniques were employed. Results: The results revealed that portfolio structure significantly influences liquid asset management, although the effects vary across banking categories. Specifically, reserves, deposits and investments generally exerted positive and significant effects on liquid assets,…
-
-### The Impact of Bank Credit Granted to the Private Sector on Domestic Investment in Iraq (2004–2024): An Econometric Study Using the Autoregressive Distributed Lag (ARDL) Model
-
-Duha Alwan Kazem, Murtadha R ashid Salih, Sarmad Jaafar Naser · 2026-12-19 · Al-Ghary Journal of Economic and Administrative Sciences
-
-DOI 10.36325/ghjec.v22i3.25995. | openalex | License cc-by
-
-https://doi.org/10.36325/ghjec.v22i3.25995.
-
-Background: The banking sector mobilizes savings an channels financial resources into productive activity, making private-sector bank credit an important potential financing source for enterprises in Iraq amid structural challenges, heavy oil dependence, and the need to diversify the productive base and strengthen private-sector participation. Objectives: The aim of this paper is to examine the short and long run effect of bank lending to the private sector on investment in Iraq during 2004 – 2024 and to assess the contribution of bank finance and other important monetary and macroeconomic factors towards economic growth through investment. Methods: Descriptive analytical method is used along with Autoregressive Distributed Lag (ARDL) bounds test and Unrestricted Error Correction Model (UECM) with annual data (T=21; Neff=20 for 2005 – 2024) where domestic investment (INV) is the dependent variable, bank credit to the private sector (PCR) is the main independent variable and bank deposits (DEP), gross domestic product (GDP), interest rate (INT) and inflation (INF) are the control variables after performing unit root test, correlation and multicollinearity tests, diagnostic tests…
-
-### Resilience and sustainable development: is there an integrated regional development strategy?
-
-Krzysztof Malik, Karina Bedrunka · 2026-12-19 · Economics and Environment
-
-DOI 10.34659/eis.2026.99.4.1444 | openalex | License cc-by-sa
-
-https://doi.org/10.34659/eis.2026.99.4.1444
-
-Abstract unavailable.
-
-### Analisis Faktor Pengaruh Kesediaan Membayar Layanan Air Minum Perpipaan Zona Pelayanan III SPAM Kabupaten Bekasi
-
-Ryo Teguh Sukarto, Yuniati, Suci Wulandari · 2026-12-19 · Jurnal Serambi Engineering
-
-DOI 10.32672/jse.v12i1.2231 | openalex | License cc-by
-
-https://jse.serambimekkah.id/index.php/jse/article/download/2231/1502
-
-The expansion of piped water services depends not only on infrastructure availability but also on households’ willingness to connect and pay for the service. This study analyzes the factors influencing households’ willingness to pay (WTP) for piped drinking water services in Service Zone III of the Bekasi Regency water supply system. Data from 178 households selected through proportional stratified random sampling were collected using the payment card format of the Contingent Valuation Method (CVM), analyzed with interval regression, and tested for robustness against a reduced model and OLS regression. Overall, 61.0% of respondents were willing to connect to or upgrade their service, while 91.3% of unwilling respondents considered their current water source adequate. The mean WTP among willing respondents was IDR 208,571 per month, with existing customers expressing substantially higher WTP than non-customers. Customer status, home ownership, building floor area, and service satisfaction positively affected WTP, whereas employment as a civil servant, military, or police officer had a negative effect. Satisfaction with the existing water source reduced non-customers’ willingness…
-
-### Feasibility Analysis of Freezer Box Procurement for Fish Steamers at PT. Laut Berkah Sikakap
-
-Rizkan Thohari, Khairul Anshar, Trisna · 2026-12-19 · Jurnal Serambi Engineering
-
-DOI 10.32672/jse.v12i1.2186 | openalex | License cc-by
-
-https://jse.serambimekkah.id/index.php/jse/article/download/2186/1518
-
-PT. Laut Berkah Sikakap currently still depends on local ice suppliers to support the fulfillment of ice needs, which triggers an ice shortage of up to 10% of the operational needs and a decrease in fish quality of approximately 20% of the total fish distributed each month. This study aims to analyze the feasibility of procuring five 500-Liter capacity freezer boxes for independent ice production and to project future ice needs. Forecasting was conducted using the time series method using single moving average and weighted moving average, while investment feasibility analysis used NPV, IRR, PP, BCR, and BEP. The forecasting results showed that the single moving average (MA-3) method produced the smallest error rate with a MAD of 1,066.59, MSE of 1,237,026.22, and MAPE of 7.16%, with a total forecast of future ice needs of 179,813. The initial procurement cost was Rp 38,207,150 and the monthly operational cost was Rp 7,217,150. With a discount factor of 6% per year, the first-year NPV obtained was positive at Rp 23,152,245, the IRR was 8.97% per month and greater than the specified discount factor, the PP was 7 months and 7 days, the Gross B/C was greater than 1, namely 1.1779,…
-
-### Individual leverage in collective action
-
-Adile Yasar, Chandan Relekar, Christian Hilbe · 2026-12-19 · Venue unspecified
-
-DOI 10.31234/b6mc3_v1 | openalex | License cc-by
-
-https://doi.org/10.31234/b6mc3_v1
-
-In collective action, one individual's behavior may shift group dynamics toward or away from cooperation, potentially influencing the group's success. Yet we know relatively little about how much influence one person can exert, or how this influence depends on others' social preferences. Here, we combine theoretical modeling and experiments to investigate how one individual's strategy affects contributions in a repeated public goods game. Our model predicts that even a single prosocial individual can substantially increase cooperation. This positive effect is particularly strong when other group members are inequity averse. We test these predictions in an economic experiment with 1,285 participants. In each group, we replace one group member with a bot, while systematically varying the bot's strategy and group size. Our experimental results confirm the positive impact of prosocial behavior, especially in smaller groups. Conversely, antisocial bots reduce cooperation, resulting in low payoffs for both the bot and the group. These findings illustrate how individual behavior can shape cooperation in groups without explicit leaders.
-
-### Improving Interregional Product Flows and Supply Chains in the Food Market of Namangan Region
-
-Mirtoyev Axrorbek Abdulpattoyevich · 2026-12-19 · American Journal of Economics and Business Management
-
-DOI 10.31150/ajebm.v9i12.6040 | openalex | License cc-by
-
-https://www.globalresearchnetwork.us/index.php/ajebm/article/view/6040
-
-This article examines patterns in the formation of interregional product flows in the food market of Namangan Region and the efficiency of agri-food supply chains using empirical and systems approaches. Based on official statistical data for 2017–2025, it analyzes a three-stage logical chain: production (supply nodes), sales in the domestic market, and export flows to other regions and foreign markets. The article offers practical recommendations for establishing interregional agrologistics hubs, expanding cold-chain infrastructure, and developing transparent sales channels.
-
-### DIRECTIONS FOR IMPROVING THE FINANCIAL SUPPORT OF NON-OIL SECTOR DEVELOPMENT IN AZERBAIJAN
-
-Emin İlqar oğlu İsgəndərov · 2026-12-19 · Journal of Science and Innovative Technologies
-
-DOI 10.30546/2707-2037.053.3.2026.493 | openalex | License unknown
-
-https://doi.org/10.30546/2707-2037.053.3.2026.493
-
-Abstract unavailable.
-
-### THE IMPACT OF GREEN FINANCING MECHANISMS ON AZERBAIJAN’S SUSTAINABLE ECONOMIC DEVELOPMENT
-
-İsmayıl Cəfər oğlu Həsənov · 2026-12-19 · Journal of Science and Innovative Technologies
-
-DOI 10.30546/2707-2037.053.3.2026.473 | openalex | License unknown
-
-https://doi.org/10.30546/2707-2037.053.3.2026.473
-
-Abstract unavailable.
-
-### İstanbul, Ankara ve İzmir Büyükşehir Belediyelerine İlişkin Sayıştay Denetim Raporlarının Karşılaştırmalı Analizi (2019–2023 Dönemi)
-
-Serpil SAYILIKAN, Servet Önal, Süleyman Eraslan · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2026.2336 | openalex | License cc-by-nc
-
-https://doi.org/10.20491/isarder.2026.2336
-
-Abstract unavailable.
-
-### Financial Stability of BIST Banks Using the Laeven and Levine Z-Score
-
-Sinan Gülençer · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2026.2328 | openalex | License cc-by-nc
-
-https://doi.org/10.20491/isarder.2026.2328
-
-Abstract unavailable.
-
-### Ankara daki İnşaat Firmalarının Bina Tamamlama Sigortası Uygulamalarına Yönelik Tutumları ve Karşılaşılan Zorluklar
-
-Engin Can Beyazıt, Muharrem UMUT · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2025.2156 | openalex | License unknown
-
-https://isarder.org/index.php/isarder/article/download/2484/2458/2408
-
-Abstract unavailable.
-
-### Halka Arz Yapan İşletmelerde Beklenti Yönetimi: Fiyat Tespit Raporları Vaka Analizi
-
-Halil ARSLAN, Temur Kayhan · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2025.2138 | openalex | License unknown
-
-https://isarder.org/index.php/isarder/article/download/2463/2440/2390
-
-Abstract unavailable.
-
-### BRICS-T Ekonomilerinde Büyümenin Dinamikleri: Ekonomik Karmaşıklık ve Dışa Açıklığın Yapısal Dönüşümdeki Rolü
-
-Ömer Yılmaz · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2025.2131 | openalex | License unknown
-
-https://isarder.org/index.php/isarder/article/download/2456/2433/2383
-
-Abstract unavailable.
-
-### Pay Senedi Fiyatını Etkileyen Makroekonomik Değişkenlerin Analizi:BİST Banka Endeksi Örneğ
-
-Ersan Özgür, Kemal Taysı · 2026-12-19 · Journal of Business Research - Turk
-
-DOI 10.20491/isarder.2025.2121 | openalex | License unknown
-
-https://isarder.org/index.php/isarder/article/download/2446/2423/2373
-
-Abstract unavailable.
-
-### Digital financial inclusion under capitalism, socialism, communism, mixed economy and democracy: which one works better
-
-Peterson Kitakogelu Ozili · 2026-12-19 · International Journal of Financial Innovation in Banking
-
-DOI 10.1504/ijfib.2027.158252 | openalex | License unknown
-
-https://doi.org/10.1504/ijfib.2027.158252
-
-Abstract unavailable.
-
-### Classical Tensor Train and Quantum Fourier Transform Approaches for Large-Scale Carr-Madan Option Pricing
-
-Sascha H. Hauck, Ivica Turkalj · 2026-12-19 · Quantum Economics and Finance
-
-DOI 10.1177/29767032261517424 | openalex | License cc-by-nc
-
-https://doi.org/10.1177/29767032261517424
-
-Abstract unavailable.
-
-### The trulli of Alberobello: Accounting visualisation of a world heritage in the feudal regime
-
-Rossella Leopizzi, Laura Maran, Stefano Coronella, Fabio Caputo · 2026-12-19 · Accounting History
-
-DOI 10.1177/10323732261512313 | openalex | License cc-by
-
-https://doi.org/10.1177/10323732261512313
-
-The trulli are typical rural buildings of Southern Italy, made of dry-stone walls. This study argues that the construction method of the trulli enhanced their accounting ‘invisibility’ for tax purposes from 1481 to 1797, thereby creating an ingenious basis for potential tax evasion by feudal lords vis-à-vis the kingdom. Only when the local population, weary of feudal oppression, reclaimed the ‘visibility’ of the trulli as accounting (and tax) objects of the kingdom did recognition of this population occur. This analysis sheds light on the intricacies of feudal relationships in Southern Italy, while demonstrating the powerful role of the ‘invisibility’ or ‘visibility’ of accounting objects in tax relationships among the kingdom, its feudal lords, and the tax-paying population. The study contributes to the literature on tax avoidance by highlighting the relevance of the lack of accounting visualisation within a tax system, and it is based on primary sources from the kingdom's archives.
-
-### Cursed elections
-
-Federico Vaccari · 2026-12-19 · Economics Letters
-
-DOI 10.1016/j.econlet.2026.113412 | openalex | License cc-by
-
-https://www.sciencedirect.com/science/article/pii/S0165176526006087/pdf
-
-I study electoral discipline and selection when voters are cursed, meaning that they underinfer from an incumbent politician’s actions. A misaligned incumbent can imitate an aligned one by taking actions that voters value. Greater cursedness reduces imitation and discipline. Electoral selection is single-peaked. As cursedness increases, it improves while the misaligned incumbent mixes, and deteriorates after behavior fully separates types. Its unique maximum occurs when imitation disappears. When mixing, the incumbent’s indifference condition fixes the electoral reward to imitation, so reduced imitation improves selection despite weaker inference. This characterization holds for general valence distributions under similar restrictions.
-
-### Dynamic interlinkages between bank capital, liquidity creation, and risk transformation in Indian commercial banks using system GMM in panel VAR framework
-
-Seba Mohanty, Suman Chakraborty, Sugyanta Priyadarshini, Sukanta Chandra Swain · 2026-12-19 · Discover Global Society
-
-DOI 10.1007/s44282-026-00654-6 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1007/s44282-026-00654-6
+https://doi.org/10.1007/s43621-026-05696-z
 
 Abstract unavailable.
