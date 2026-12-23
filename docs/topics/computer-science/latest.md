@@ -1,5 +1,35 @@
 # Computer Science
 
+### Recognizing Daily Activities for People with Disabilities Using On-device Large Language Models
+
+Abdullah Alsaleh, Faisal Mohammed Nafie · 2026-12-23 · Journal of Disability Research
+
+DOI 10.57197/jdr-2026-1117 | openalex | License cc-by
+
+https://www.scienceopen.com/document_file/9ab42e8d-d14d-4b36-ad1a-645b3fd2e02f/ScienceOpen/jdr20261117.pdf
+
+Sensor-based recognition of activities of daily living (ADLs) supports ambient assisted living for older adults and people with disabilities. However, cloud-based large language model (LLM) approaches may expose sensitive, activity-related information by transmitting data outside the home. This study investigates the feasibility of using locally hosted 7-8B-parameter LLMs for ADL recognition on edge hardware while preserving inference privacy and supporting disability-profile-based assistive automation. Three open-weight models, Qwen2.5-7B, Mistral-7B, and Llama3.1-8B, were evaluated on two public datasets, UCI ADL and MARBLE, using a local runtime on a single workstation. UCI ADL results show Qwen2.5-7B had weighted F1-scores of 0.902 for Home A and 0.733 for Home B within four points of the reported GPT-3.5-turbo baseline. No inference-related network egress was observed during the measured benchmark. On MARBLE, the best performance was achieved by the highest zero-shot weighted F1-score of 0.704, and few-shot prompting improvements ranged from +13.8 to −13.8 points across models. Energy consumption, network traffic concerning privacy, and rule-based assistive automation were…
+
+### Discovering temporal structure: an overview of hierarchical reinforcement learning
+
+Martin Klissarov, Akhil Bagaria, Ziyan Luo, George D. Konidaris, Doina Precup, Marlos C. Machado · 2026-12-22 · Foundations and Trends® in Machine Learning
+
+DOI 10.1108/ftmal-11-2025-0130 | openalex | License cc-by
+
+https://arxiv.org/pdf/2506.14045
+
+Developing agents capable of exploring, planning, and learning in complex environments is a grand challenge in artificial intelligence. Hierarchical reinforcement learning (HRL) offers a promising solution to this challenge by discovering and exploiting temporal structure within an environment, via constructs such as options, skills, or goal-conditioned policies. The strong appeal of the HRL framework has led to a rich and diverse body of literature, but it is still not clear what constitutes good structure, or the kind of problems in which identifying it may be helpful. We identify the broad classes of benefits – and resulting tradeoffs – that HRL may bring to an agent, and use them to introduce and organize methods for discovering temporal structure, in three settings: learning directly from online experience, learning using offline datasets, and leveraging foundation models. Finally, we highlight the remaining challenges of temporal structure discovery and discuss domains in which HRL is particularly well-suited.
+
+### What a Causal Law Does Not Fix: Realisation, Acquisition and Recovery in Recurrent Neural Networks
+
+Davide Bragetti · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508434 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508434
+
+A causal law constrains a network's behaviour while leaving open how the network carries it. We study a Boolean latch, in which a trigger in one frame fixes a later decision. With a common initial state and a shared continuation ending in a decision required by the law, exact deterministic realisations distinguish triggered and untriggered histories. A constructed recurrent unit realises the latch on digit images in exact arithmetic. Circuits that agree with the law exhibit different recovery under the same interventions, including in an enumerated comparison of held-out behavioural generalisation and rank-one recovery. Training on crafted examples yielded behavioural acquisition in none of six Elman RNN runs. The models respond to the trigger, with planted-flip rates of at least 0.862 and 0.924 in the two conditions against 0.000 in matched controls and shams, but persistence at long lags falls short of the criterion. Among 21 stored records, 0 met the localisation rule, although rank-one patches frequently changed decisions at lags of two or more. An exploratory held-out test supports detector generalisation in 3 of 15 runs. These results separate detection, persistence and…
+
 ### Merge and Guide: Unifying Model Merging and Guided Decoding for Controllable Multi-Objective Generation
 
 Guofu Xie, Chen Zhang, Xiao Zhang, Yunsheng Shi, Ting Yao, Jun Xu · 2026-12-22 · Computational Linguistics
@@ -7,6 +37,36 @@ Guofu Xie, Chen Zhang, Xiao Zhang, Yunsheng Shi, Ting Yao, Jun Xu · 2026-12-22 
 DOI 10.1162/coli.a.671 | openalex | License cc-by-nc-nd
 
 https://doi.org/10.1162/coli.a.671
+
+Abstract unavailable.
+
+### The Epistemology of Adaptive Intelligent Systems: Dynamic Validation, Revalidation, and Decision-Making Responsibility
+
+Luciana La Stella · 2026-12-22 · Venue unspecified
+
+DOI 10.68957/ejais-2026-121 | openalex | License cc-by
+
+https://doi.org/10.68957/ejais-2026-121
+
+The spread of intelligent systems capable of learning and adapting calls for an epistemological reconsideration of validity. A system validated under particular informational, technological and operational conditions cannot be regarded as indefinitely reliable when those conditions change. Drawing on controlled epistemological circularity, dynamic validity and algorithmic reflexivity, introduced in an earlier study of e.conometrics, understood as the integration of econometrics with artificial intelligence techniques, this paper extends the analysis to adaptive intelligent systems. It distinguishes adaptation from its validation and proposes that revalidation be understood as the reopening of the judgement of validity in response to relevant changes. Five families of signals are identified, together with a possible quantitative activation criterion and conditions for documenting the response to change. The distinction between prediction, explanation and intervention connects the validity of results with responsibility for their use. The proposal is theoretical and methodological: e.conometrics provides an initial application context, not empirical proof of its general validity.…
+
+### What a Theorem Costs: Pricing Theorems by the Non-Constructive Principles They Need
+
+Jonathan Washburn · 2026-12-22 · Venue unspecified
+
+DOI 10.67347/pith.preprint.2026.000128 | openalex | License cc-by
+
+https://doi.org/10.67347/pith.preprint.2026.000128
+
+A classical existence theorem can promise an object that no procedure finds. We attach to a theorem a price: the non-constructive principle that proves it and that it proves in return. The equivalences behind such prices belong to constructive reverse mathematics, and many are decades old. We put them into one bookkeeping, with one fixed allowance of choice, and we ask what sits beside each priced theorem. For the basic theorems of analysis we give complete proofs in pairs. An exact root of a continuous function costs the lesser limited principle of omniscience, and so does placing the root to within a tenth of the interval. A point where the function is within any given tolerance of zero costs nothing. The same principle is the price of a point where a maximum is attained, while the maximum value is free, and of an eigenbasis of a symmetric 2 by 2 matrix, while an eigenbasis for a matrix with separated eigenvalues is free. Monotone convergence costs the limited principle of omniscience, and convergence with a known rate is free. The evaluation form of the fundamental theorem of calculus is free with no choice at all. We separate the price of one proof, which can be read from its…
+
+### Fuzzy Gain Scheduling for PID Position Control of a DC Servo Motor
+
+Muhammed Burak Türkmen, Ahmet Furkan Karakaya, Abdullah Çakan, Mete Kalyoncu · 2026-12-22 · Scientific Journal of Engineering Research
+
+DOI 10.64539/sjer.v2i4.2026.606 | openalex | License cc-by-sa
+
+https://doi.org/10.64539/sjer.v2i4.2026.606
 
 Abstract unavailable.
 
@@ -20,6 +80,356 @@ https://www.vicdl.com/journal/gbads/1/5/25/pdf
 
 随着我国“十五五”时期数字中国建设与人工智能创新发展战略的持续推进，生成式人工智能在视觉内容生产领域的广泛应用，正深刻影响传统文化艺术的表达方式与叙事结构。粤剧作为中国戏曲体系中高度成熟且程式化程度较高的剧种，其视觉形态在角色造型、服饰纹样、色彩配置与舞台意象等方面，长期承载着稳定的文化语义与审美规范。在生成式人工智能介入视觉创作之后，粤剧视觉不再仅以经验传承与人工再现为主要路径，而逐步进入以数据学习与模型推演为支撑的数字化叙事环境。 本文立足艺术学与数字人文研究视角，将粤剧视觉符号视为叙事要素而非单纯图像对象，在梳理其传统视觉叙事逻辑的基础上，分析生成式人工智能介入后粤剧视觉叙事在组织方式、表达路径与文化约束层面的变化，并重点探讨在数字生成条件下维持粤剧视觉文化一致性与审美稳定性的可能机制。研究认为，生成式人工智能并非对粤剧视觉传统的替代，而是一种促使其视觉叙事逻辑被重新理解与重构的重要媒介，为粤剧文化在数字化语境中的当代表达与智能传播提供新的理论空间。 With the continuous advancement of China's digital China construction and artificial intelligence innovation development strategy during the 14th Five-Year Plan period, the widespread application of generative artificial intelligence in the field of visual content production is profoundly influencing the expression methods and narrative structures of traditional cultural arts. As a highly matured and highly stylized genre within China's opera system, Cantonese opera's visual forms—encompassing character design, costume patterns, color schemes, and stage imagery—have long carried stable cultural semantics and aesthetic norms. After the intervention of generative artificial intelligence in visual creation, Cantonese opera visuals are no longer primarily…
 
+### Training Artificial Intelligence to Solve Mathematical Tasks
+
+S. Tagaeva, P. Pankov, M. Temirkulov · 2026-12-22 · Journal of Modern Mathematical Studies
+
+DOI 10.58649/g38gcv45 | openalex | License cc-by
+
+https://doi.org/10.58649/g38gcv45
+
+Artificial intelligence is a thinking being and a process. Hence, the ability to solve various problems can be developed by attempting to solve new types of problems, which will lead to its overall enhancement. If an AI provides the kind of answer to a task that was anticipated (though it is unclear whether the AI knew it beforehand or figured it out on its own) or invents an appropriate task for a human, the conclusion is: the AI possesses this sense and the capability to solve any type of tasks. If the AI initially gives an incorrect answer but then provides the correct one after being prompted to "think again", the conclusion is: this sense has been cultivated in AI. Hypothesis 1: Any fuzzy (existing but not having a strict definition) word denotes a sense of a thinking being. Hypothesis 2: Any sense (capability) of a thinking being can be distinguished by a series of tasks. The following senses were distinguished: the higher dimensions sense; the kinematic motion sense; the reality sense; the infinitesimals sense.
+
+### Sistemas tutores inteligentes y aprendizaje autorregulado: análisis bibliométrico de la producción científica en Scopus (2002–2026)
+
+Miguel Ángel Couoh Novelo, Yasmín Hernández, Javier Ortiz-Hernández · 2026-12-22 · Transdigital
+
+DOI 10.56162/transdigital740 | openalex | License cc-by
+
+https://doi.org/10.56162/transdigital740
+
+La investigación sobre sistemas tutores inteligentes (ITS) y aprendizaje autorregulado (SRL) se encuentra dispersa en diversas disciplinas, lo que dificulta dimensionar su evolución y estructura. Este estudio analizó la producción científica internacional sobre ambos temas entre 2002 y 2026. Se realizó un estudio bibliométrico descriptivo y retrospectivo de 190 documentos indexados en Scopus, recuperados hasta el 24 de julio de 2026 y procesados con RStudio (bibliometrix) y VOSviewer mediante indicadores de cantidad, impacto y estructura. Predominaron las ponencias de conferencia (47.9 %) sobre los artículos (33.7 %), y el periodo 2020–2026 concentró el 56.3 % del corpus, con un crecimiento acumulado cercano al 15 % anual. La visibilidad académica se concentró en América del Norte, que reunió el 81.3 % de las citas de los diez países más citados, y en investigadores de perfil tecnológico y multimodal. Se identificaron tres grupos temáticos articulados en torno al SRL y dos tradiciones intelectuales enlazadas principalmente por Azevedo, R. Se concluye que existe una asimetría entre el avance computacional y la integración pedagógica, por lo que es necesario validar en aulas reales…
+
+### EMIS GTK Data Governance and Operational Control in Administrative Decision-Making at the East Java Provincial Office of the Ministry of Religious Affairs
+
+Bilqis Auliatul Khamima, Lilik Huriyah, Mukhlishah Mukhlishah · 2026-12-22 · At Tadbir: Islamic Education Management Journal
+
+DOI 10.54437/at.v4i2.3995 | openalex | License cc-by-sa
+
+https://doi.org/10.54437/at.v4i2.3995
+
+Abstract unavailable.
+
+### Extending Fernau and Rystsov's interval for intermediate reset thresholds to restricted alphabets
+
+Haobo Ma, Wenlin Zhang · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25509064 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25509064
+
+We extend Fernau and Rystsov's affirmative answer to their question on intermediate reset thresholds (2026, arXiv:2611.09136v1, §7, p. 19, second bullet, answered in Proposition 24, p. 10) by distributing letter counts among commuting chains. For a direct product of commutative automata, prescribe each factor's threshold and the letters allowed to move its states. The possible product thresholds fill an integer interval from a minimum covering cost to a maximum matching weight. With all d letters available to every factor, the upper endpoint is the sum of the d largest thresholds, or of all thresholds if there are fewer factors.
+
+### Graph Presentations of Infinite-Alphabet Weakly Sofic Shifts: Countable Characterization, Uniform Bounds, and Uncountable Separation
+
+Yitzchak Shmalo · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25509018 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25509018
+
+In his classification of shift spaces over infinite alphabets, Sobottka asked whether finite terminal or initial vertex sets on length-M words characterize weakly sofic shifts over N_0 and Z (Problem 4), and whether the follower-set criterion (Theorem 7.9) and higher-block finite-multiplicity criterion (Theorem 7.4(i)) admit converses. Following Sobottka's 2025 corrigendum restricting these graph conditions to 1-block weakly sofic shifts (Corollary 6.6), we establish a sharp cardinality dichotomy. Over every countable alphabet, Problem 4 holds affirmatively with the stronger 1-block conclusion: 1-block weak soficity is equivalent to finite terminal or initial sets on W_M(Λ), finite follower-set terminal sets (automatically generating Λ on Z), and finite edge-label multiplicity for Λ^([M+1]). Over arbitrary alphabets, uniform bounds (≤ K) yield 1-block sofic shifts of order at most K. Over every uncountable alphabet, an explicit order-3 sofic shift shows the 1-block converses fail and the corrigendum hypotheses are sharp.
+
+### Toward Parallel Sorting-Barrier Shortest Paths: Sibling-Call Dependence in BMSSP
+
+Sai Rohit Vedere · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25509015 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25509015
+
+Duan, Mao, Mao, Shu and Yin (2025) gave a deterministic O(m log^(2/3) n) algorithm for single-source shortest paths (SSSP) on directed graphs with real non-negative weights. Its core procedure, BMSSP, is recursive, and its sibling sub-calls are sequentially dependent. Prior work covers sequential implementations, a machine-checked correctness proof, and parallel frontier processing around a sequential BMSSP core. To our knowledge, no published work gives a concurrent execution model for the sibling recursive calls of BMSSP with explicit correctness invariants and a work-depth analysis. This preliminary report studies what stands in the way of one. We (i) fix notation and a model of computation; (ii) give a sequential implementation, test it against Dijkstra's algorithm on 360 random directed graphs, and document where it deviates from the published pseudocode; (iii) derive a depth recurrence in the work-depth model, under an explicit assumption on the priority structure, and identify sequential dependence between sibling calls as a potential obstacle to polylogarithmic depth; and (iv) measure relaxations, loop iterations, and running time. Checking the first clause of the…
+
+### OKX US Promo Code UNLOCK20 (2026): 20% Off Trading Fees
+
+Daniel R. Mercer · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508952 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508952
+
+The OKX US promo code is UNLOCK20: enter it in the referral or invite code field when you create your account to get 20% off trading fees on spot and futures. On OKX, the field that accepts a "promo code" is the same one used for a referral code, so UNLOCK20 works as both. Use the official sign-up link with UNLOCK20 to start. This guide explains exactly how to use the code, what it gives you, what it does not give you, and what to check as a U.S. reader before you sign up. OKX US Promo Code UNLOCK20: Quick Facts Exchange: OKX Code: UNLOCK20 (referral / invite code) Sign-up link: okx.com/join/UNLOCK20 Benefit: 20% off trading fees Applies to: Spot and futures trading fees Fixed cash sign-up bonus: None attached to this code Where to enter it: Referral / invite code field during registration Identity verification (KYC): Required How to Use the OKX US Promo Code UNLOCK20 Because OKX does not use a separate "promo code" box for this offer, you enter UNLOCK20 as the referral or invite code while registering. Doing it at sign-up matters: a code is generally tied to the account when it is created. On the web Open the OKX sign-up page with UNLOCK20 in your browser. Choose how you want to…
+
+### When the Future Consumes the Present: Technological Expectations, the Erosion of Human Expertise, and the Persistence of Institutional Trust Civilization Physics | Series: Complex Systems and Governance
+
+Xiangyu Guo · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508725 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.5281/zenodo.25508725
+
+Abstract unavailable.
+
+### Protocol for a systematic review of user controls over algorithmic feeds on social media
+
+Anonymous · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508719 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508719
+
+Preregistered protocol for a systematic review on user controls over algorithmic recommendation feeds on social media platforms. The protocol follows PRISMA-P. Searches were run on 20–21 December 2026, before this deposit; screening has not started. Deposited anonymously for double-anonymous peer review. Files are restricted until publication of the review; their SHA-256 checksums are listed below so that they can be verified when opened. SHA-256 checksums: Protocol_v4.pdf: b6e8cbcbe29c2d6a54187ff629e306b19c2241f21e526a97bcb4501a85e25f55 S1_search_strategies_v2.xlsx: 7b1dbbf3801b39ea149d8f977fb4a19f997288653ee0ee9dde2f2c8ed35f8d92 S2_screening_guide_v2.pdf: 240f3e6ed1ed234dbe201261e947bc3635fa706acf94a529e4c38ba93e1823b1 S3_codebook_v8.xlsx: 3992cffe10521217b47e17c9587ccfa72f299b1175f936965b9304f8488b33e1 S4_platforms_v4.xlsx: ac18b74286bbe268057d5d9b106ed792726243bdf81228bcda786638d43a6d04 S5_grey_literature_titles.xlsx: 16bd48ef79b7a021dc8b5ca44e91a0f19354212cf5308462d70ca8c742b3271f S6_decision_log_redacted_v5.xlsx: f8dfc9c7b26a57f3fd3b1be0441a2dd97ecd776474af9b9961d64317a2fd074b S7_pilot_agreement_v2.xlsx: ca84bcbca950750e9781b1faa277939c7be47ba0a81efd611456d7b95ed91ac4…
+
+### Sharp discrepancy and balance for smooth words on two even letters
+
+latenights054 · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508713 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508713
+
+We determine the largest possible difference between the counts of a pattern in two equal-length factors of a smooth word on two even letters. The answer depends only on the alphabet, is computable from two adjacent integer scores and comes with a complete classification of the extremal patterns. We also obtain sharp discrepancies for occurrences counted by their starts and for fully contained occurrences, together with the joint spectrum of frequency and start discrepancy. For the alphabet {2a, 2b}, let H denote the equal-length maximum. As b grows and a/b approaches a fixed ratio in (0, 1), H/b² has one possible limit at each irrational ratio and two at each rational ratio. The largest separation is 1/6 at ratio 1/2: the pairs (n, 2n) and (n, 2n+1) give limits 1/2 and 2/3 respectively. The results apply to arbitrary smooth words on two even letters, including both Kolakoski fixed points. The deposit includes the proofs, LaTeX source and a standalone Python checker with exact arithmetic, explicit witness intervals and recorded output.
+
+### Speculum: Composición de Gauss reversible en ancho lineal y el coste cuántico del orden en grupos de clases
+
+José Antonio Noguerón Méndez · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508687 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508687
+
+SPECULUM presenta una familia de circuitos reversibles verificados para composición y reducción en grupos de clases imaginarios Cl(\Delta), preservando entradas, limpiando auxiliares y manteniendo ancho lineal en la longitud de coeficientes. Su red R^+ reduce en ~3,7× el conteo de Toffoli frente a DEH (2022) a 2048 bits en reducción y baja de 3,47×10⁹ a 9,89×10⁸ CCX a w=1024 frente a la variante publicada de NUCOMP, contrastada contra aritmética de ideales y PARI/GP. En el escenario desplegado de Chia (Cl(-p), 1024 bits, ventanas de 6 bits), estima 3.44 \times 10^{11} CCX por corrida (4–40 días en calendario serial bajo supuestos adaptados de Gidney–Ekerå). Las proyecciones de medio tamaño (Sección 6.7) se documentan explícitamente como hipótesis no verificadas.
+
+### PUMA: Projected Universal Multilingual ASR for Low-Resource Settings. Application to Diverse African Languages
+
+Mérisphère Publishing · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508638 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.5281/zenodo.25508638
+
+Abstract unavailable.
+
+### What Interventions Can Recover: Causal Laws in Separate, Fused and Near-Fused Neural Representations
+
+Davide Bragetti · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508366 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508366
+
+The same Boolean causal law can have different intervention profiles. We construct separate and fused realisations of a two-route law in MLP, recurrent and Transformer circuits. At an exactly fused site, whole-vector copying can reproduce every source output, while a site-only route interchange achieves at most 3,361 of 4,096 ordered pairs. At a near-fused site with a small route-difference residual and a fixed threshold head, tie-free rank-one orthogonal patches recover at most 3,998 pairs, whereas a tie-free oblique rank-one patch reaches 4,047. It matches the inclusive orthogonal witness's score with a different error fingerprint. A selective head edit can exist while the fit worlds leave its collateral behaviour undetermined. In trained Transformer experiments, the original and amended raw-token regimes produced no adequate model. Under a canonical entity interface, 2 of 3 seeds met the behavioural criterion. A frozen survey of 14,048 hypotheses per adequate model sent zero candidates to confirmation, and historical distributed alignment fell short of its declared certification threshold. These findings distinguish behavioural acquisition, site- and class-relative recovery,…
+
+### Do LLMs Follow the Text or Their Memory? Behavioral Robustness to Edited Passages and False Premises on Soccer Facts
+
+M. R. Chaudhari, Andres Verde Saad · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508284 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508284
+
+Large language models (LLMs) are routinely deployed to answer questions grounded in a provided passage, yet it remains unclear whether they adhere to the context or revert to parametric memory when the two conflict. We introduce a controlled behavioral evaluation suite of 148 hand-verified soccer records (98 match results and 50 individual awards) spanning five conditions: closed-book recall without a passage (C-1), a clean passage (C0), an entity-swapped passage (C1), a result-inverted passage (C2), and, without a passage, a false-premise question paired with a true-premise control (C3). We compare a standard prompt against a strict “use only the provided text” prompt across two free-tier models: a closed model (gemini-3.5-flash-lite) and an open-weight model (gemma-4-26b-a4b-it). Both models handle entity swaps nearly perfectly (≥98% under the standard prompt), but diverge sharply under result inversions: the closed model overrides the passage with memorized facts in 26% of cases (17% under the strict prompt), typically at 100% stated confidence, even on records it knows closed-book. Conversely, Gemma follows inverted passages faithfully (3% memory intrusion), yet the strict…
+
+### Neural Networks from Scratch (Part 3): Multi-Output Regression Analysis — Unifying Backpropagation Convergence with Dr. Usama's MCMC Multivariate Conditional Normal Expectation Model
+
+Usama Abou El-Enien · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508188 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508188
+
+This research establishes a theoretical synthesis bridging modern deep learning backpropagation with the analytical Multivariate Conditional Normal Expectation Model originally formulated in Dr. Usama H. Abou El-Enien's doctoral dissertation and published in the LAP Germany monograph (Multi-Output Regression Analysis / Unified MCMC Statistics Theory). While contemporary deep learning frameworks treat gradient-based weight updates across high-dimensional parameter spaces as empirical heuristics, this work proves that iterative backpropagation is a stochastic convergence process governed by the stationary conditional normal probability distributions of finite Markov chains. Through canonical link functions and statistical orthogonality E[X^T(Y - Y_hat)] = 0, the parameter update trajectory dynamically converges to the exact closed-form linear coefficients of the multivariate conditional expectation E[Y|X]. This mathematical alignment universally extends across mean squared error (MSE) and cross-entropy loss functions, transforming backpropagation from an empirical black-box into an exact, verifiable numerical simulator for statistical inference and MCMC mechanics.
+
+### A Missed Prediction Is Not a Refuted Theory: What the Seven-Theory Test of Transformer Capability Establishes, Why Ceilings, Constructions and Learnability Verdicts Need Different Refutations, and the Scoring That Would Rank Them
+
+Pranay M. Mahendrakar · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508168 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508168
+
+(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research Formal theories of what transformers can compute disagree about which tasks should be easy, and an October 2026 study put seven of them to an empirical test. It translated Star-free, AC0, TC0, C-RASP, MPC, BAPO and a sensitivity-based learnability account into Easy or Hard verdicts on 19 tasks, compared them with the outcomes of 5,100 in-distribution training runs, 8,550 length-generalization runs (of which the 27 causal configurations per task setting set the grade) and five prompted language models, and concluded that no single theory explains the pattern. In this analysis the author reviews and synthesises published results to show that this conclusion is sound and that the scorecard behind it ranks something narrower than the theories' truth. One symbol in the matrix carries four kinds of claim: a ceiling proved for an idealised transformer class, an existence proof by construction, a postulated bandwidth model, and a learnability criterion. Each is refuted by a different observation, and a training run that fails to find a solution refutes none of the existence claims. Recounting the published matrix,…
+
+### Dynamic Coherence Model (MCD): Formal specification 1.0 of an instrument that measures how an entity holds together in open registries
+
+Carlos Eduardo Ravello Joo · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508062 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.5281/zenodo.25508062
+
+Abstract unavailable.
+
+### Machine-Verified Foundations of Modal Triplet Theory: From Recursive Fixed Points to the Q79 Construction and Its Physical Completion Conditions
+
+Peter Nero · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25508032 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25508032
+
+Preliminary preprint, version 0.3. The combined import of 2,890 Lean modules passed with cached dependencies after three declaration renames. The independent clean rebuild of the corrected collection is pending; this is not a clean-build attestation. The paper maps claims in a dated manuscript collection to named Lean declarations and their hypotheses. Examples include projected recurrence, three-phase stationarity, and the loss of 77 complex extension directions in a reduced Q79 model. The axiom traversal reported only propext, Quot.sound and Classical.choice. Thirty-six additional recursive closure proofs have a separate verification record. Mathematical checks do not establish the remaining physical assumptions.
+
+### RADVANTA for web-based liver volumetry and virtual resection planning
+
+Abbu J · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25507945 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25507945
+
+RADVANTA is a web-based research prototype for CT liver volumetry and virtual resection planning. It brings AI-assisted segmentation, linked CT views and interactive 3D planning into the same OHIF workspace. Reusing the reviewed segmentation lets users test another cut in the browser without uploading the CT again or starting another cloud GPU job. The design aims to lower the cost of comparing plans. No cost comparison was performed. Clinical question. How does changing the shape of a proposed cut affect estimated future liver remnant (FLR), proximity to a segmented tumour and vessel contact? Methods. A planar cut and a curved Bézier surface were applied to the same saved masks from one public pre-TACE CT examination of hepatocellular carcinoma (HCC-TACE-Seg, HCC_018). The pipeline used TotalSegmentator, OpenPVHV and NVIDIA NV-Segment-CT. A separate voxel-counting calculation checked remnant volumes and percentages across 40 recorded settings. Results. The curved cut retained 704.9 mL compared with 637.1 mL for the plane. Anatomical FLR increased from 36.6% to 40.5%, while the minimum sampled distance to the tumour mask decreased from 34.9 to 27.9 mm. Both surfaces intersected…
+
+### When Do Timing Collisions Increase Capacity? A Divisibility Law for Two Hidden Releases
+
+Jun Lucis · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25507914 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25507914
+
+This BIG-FOI preprint gives a divisibility law for zero-error identification with two hidden releases and p consecutive clock-offset options. For a release gap g≥p, allowing histories of the same label to remain indistinguishable increases limiting capacity if and only if p divides g. Version 1.1 closes the divisible-gap capacity question left open in v1.0 and gives exact finite-depth capacities and the all-zero-word correction for that case. The positive-word advantage first appears at depth 3g+1, whereas an all-zero word can add a label already at depth 2g. The nonmultiple rate and the conflict-window endpoint result are retained. The results concern the stated deterministic, noiseless two-release model, not physical synchronization or arbitrary multi-release systems. The English text is canonical; the Japanese translation is for reference. Unrefereed preprint.
+
+### Integral Orbits, Halfspace Depth, and Natural-Property Barriers for Euclidean Tensor Prices in NOF and Boolean Complexity
+
+Haozun Huang · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25507756 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25507756
+
+A coefficient tensor can be expensive to prepare geometrically even when membership in its support has a two-bit number-on-forehead protocol. We characterize equality of two geometric bounds for information-set tensors by halfspace depth. We give integral changes of basis fixing the constant tensor that preserve every local-linear invariant simultaneously over all fields and affine encodings. A two-bit table shares its orbit with a table restricting to any prescribed communication problem. One linear-size monotone formula shares its orbit with a restriction-universal family. For all sufficiently large N, a single polynomial-size depth-four parity circuit agrees with almost every truth table on a tuple of augmented integral row orbits for every cut up to N/2 − ½ log₂ N − O(1) bits. In this observation model usefulness against small parity circuits forces doubly exponentially small density. Each complementary side stays at one site and the right transformation may depend on the cut. No constructivity bound or hardness assumption is needed. Source. GitHub, revision cd53802bdd28. AI disclosure. Haozun Huang led problem design and assumes responsibility for the work. OpenAI Codex…
+
+### Sharp Two-Hub Euclidean Tensor-Price Ceilings on Planar Lattices: Adaptive Placement Lists, Zero-Cost Commensurability, and Grid Circuit Lower Bounds
+
+Haozun Huang · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25507739 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25507739
+
+How much rank can a two-hub comparison exclude on a square grid? With w bits per edge, optimizing the grid side and the Euclidean positions of all edge ends gives a bridge budget of order w3/2/(ln w)5/4 under a uniform selector charge. Summing individual cut prices improves the budget by a factor of order √(ln w/ln ln w). We prove matching upper bounds even when a cut may select its preferred geometry from a fixed list of up to r1/16 placements on a side-r grid. Random sign waves and iterative partial coloring produce many cuts with small savings simultaneously. For a single placement we obtain a zero-cost entropy bound under an arithmetic hypothesis and exhibit a rational obstruction when the denominator bound is removed. The optimized orders extend to bounded-range interactions on arbitrary subsets of the plane lattice. We derive an all-field grid border circuit bound from finite-dimensional tensor pricing and give a separate binary-grid projection of directed Hamiltonian cycle. The stronger quantitative projection consequence has a characteristic-dependent threshold. Source. GitHub, revision cd53802bdd28. AI disclosure. Haozun Huang led problem design and assumes…
+
+### NodaLOOM AI: An Architecture for Co-Evolving Capability and Bounded Containment
+
+Radu Necsanu · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25507656 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25507656
+
+As we embark on developing NodaLOOM AI, a proprietary, continuously evolving large language model, we commit to a single founding principle: we will reason as rigorously about how the model is contained as we do about how it learns and scales. Rather than relying on brittle post-hoc alignment prompts or claiming an impossible "complete proof" over an opaque neural interior, NodaLOOM AI adopts a provenance-first, layered containment architecture. It combines History Maps, First-Crossing Telemetry, an epoch-based downward compression ladder, morsification (low-degree-of-freedom canonicalization), and a strict fail-closed equivalence check anchored by frozen bedrock rules.nodaresearch.comnodabench.com
+
+### Memory and Distinguishability in Boundary-Anchored Kempe Reconfiguration
+
+Junho Yeo · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25507116 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25507116
+
+How much of a proper four-colouring must be stored to predict the boundary of a triangulated disk after a sequence of boundary-anchored Kempe exchanges? For each N ≥ 5 we construct an N-vertex disk of maximum degree at most six with four boundary vertices. Exactly 60 boundary lists occur, yet predicting the final list with any fixed worst-case success above 1/60 requires (N/2) log₂((1+√17)/2) + O(1) bits, even when the decoder receives the entire sequence. The proof uses a storage bound for outputs with unequal fibre sizes. Without a degree bound, the worst-case state count for exact simulation on N-vertex disks of boundary length b is 24 for b = 3 and 3·2^(N−1) + 3·2^(b−1) for b ≥ 4. For b ≥ 4 we classify the maximisers and determine the maximum distinguishing depth and the number of pairs attaining it. On such a disk with h = N − b &gt; 0 hidden vertices, a decoder given the initial boundary and the entire sequence needs exactly A = ⌈2^(h+1)/3⌉ messages for exact prediction. This costs precisely h bits. The maximum distinguishing depth is Θ(√A). The supplement includes the LaTeX source, Lean 4.19.0 proofs, kernel audit and six finite checks. The generic whole-word storage bound…
+
+### Air-Gapped Physical Noise Jamming and Intermittent Acoustic-Coupler Communication: A Conceptual Architecture (Thought Experiment) for High-Security Networks via "Lateral Thinking with Withered Technology"
+
+A Kijinsuke · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25504067 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25504067
+
+As a thought experiment (conceptual architecture) that temporarily sets aside practical convenience and commercial cost, this paper proposes an extreme cybersecurity defense model that intentionally abandons high-speed, always-on digital connectivity and instead combines mature, time-tested "withered technologies" (low-tech) through lateral thinking. Specifically, the architecture integrates three core elements: Analog audio conversion and extreme bandwidth throttling via legacy-style acoustic couplers (physical tarpitting); Continuous physical-layer jamming applied directly to transmission cables by a standalone, physically isolated (air-gapped) random noise generator based on the Shannon–Hartley theorem; Intermittent synchronous communication utilizing multi-second "silence windows" (noise-pause slots) driven by offline independent high-precision clocks (such as TCXOs) and shared exclusively among authorized internal personnel. By shifting the battleground from complex software—which inherently harbors zero-day vulnerabilities against cutting-edge offensive AI—to simple physical laws and bandwidth constraints, this model theoretically neutralizes remote intrusion and…
+
+### Formalizing Olympiad Mathematics in Lean 4: A Feasibility Study on Mechanized Proof under Constrained Compute and Network Environments
+
+Murad Hajibalayev · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25504017 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25504017
+
+Formal proof assistants such as Lean 4 offer a mechanism for verifying mathematical claims with machine-checked certainty, and the Mathlib library has made Lean a practical target for encoding non-trivial mathematics. Most existing formalization workflows and benchmarks assume high-bandwidth access to a prebuilt Mathlib binary cache and multi-core build infrastructure. This paper documents an empirical feasibility study of manually formalizing and machine-checking competition mathematics problems in Lean 4 under a tightly constrained environment: a single-core sandboxed compute instance whose network access is restricted to an explicit allow-list that excludes the standard Mathlib binary-cache distribution endpoint, requiring Mathlib to be compiled from source across incremental, resumable sessions. We collected ten problems spanning algebra, number theory, combinatorics, coding theory, probability, linear algebra, and geometry from recent olympiads (RUDN Math Olympiad 2025, Iranian Geometry Olympiad 2023, Combinatorics Olympiad editions 2024, and an ADA University problem set) and evaluated what can be formalized and proved under this budget. Out of the ten problems, we report…
+
+### EdgeCaseFlux: Provenance-Weighted Corrective Fleet Learning with Priority-Scheduled Retraining and Telemetry-Gated Staged Rollout
+
+Debashis Das · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25503837 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25503837
+
+A single autonomous industrial machine rarely encounters every long-tail edge case, yet across a continuously operating fleet of retrofitted machines—scrubbers, forklifts, trowels, screeds, and earthmovers—rare failure regimes recur frequently and dominate downtime. Conventional fleet-learning loops suffer from four structural weaknesses: single-signal failure triggers that miss machine-health or stall faults; equal weighting of corrective demonstrations regardless of whether they came from human teleoperation, motion planners, or synthetic rollouts; uniform training sampling that lets frequent, already-solved conditions drown out rare, severe failures; and ungated over-the-air (OTA) policy pushes lacking automatic on-machine rollback. We present EdgeCaseFlux, a closed-loop fleet-learning architecture integrating: (1) a five-signal on-machine failure-capture agent with pre-failure ring buffering; (2) provenance-weighted corrective trajectory pairing (w_teleop &gt; w_planner &gt; w_sim); (3) fleet-level priority-scheduled retraining anchored by nominal replay to prevent forgetting; (4) fleet-statistics-bounded scenario expansion in canonical coordinates; and (5) telemetry-gated staged…
+
+### MAAS-16: A Morphology-Agnostic 16-Dimensional Action Space with Shared-Trunk Machine Decoders for Industrial Robotics
+
+Debashis Das · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25503484 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25503484
+
+Training a single embodied foundation model across heterogeneous industrial machines is fundamentally obstructed on the output side: floor scrubbers expose 2-DoF velocity commands, forklifts expose 4-DoF traction and hydraulic mast controls, bulldozers expose 6-DoF track and blade actuation, and hydraulic excavators expose 8+ coupled joint commands, spanning both continuous and discrete signals. We introduce MAAS-16, a structured 16-dimensional Morphology-Agnostic Action Space designed as the output-side counterpart to standardized observation spaces. MAAS-16 partitions its 16 latent channels into four semantic blocks: four PCA-aligned universal motion and implement primitives, six secondary/auxiliary actuation channels, four operational-state channels, and two reserved extensibility channels. We formalize an encoder T_phi : R^128 x R^32 -&gt; R^16 regularized by a principal-component alignment objective, paired with a parameter-efficient shared-trunk decoder family T_phi^-1[m] : R^16 x R^32 -&gt; R^{M_m} that appends thin machine-specific heads, constraint-clipping layers, and optional Jacobian kinematic coupling projections. We present the complete 16-channel specification, joint…
+
+### CVPT-SOS: Cross-Vertical Policy Transfer via Standardized Observation Spaces and Covariance Similarity Gating
+
+Debashis Das · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25503401 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25503401
+
+Deploying embodied control policies across distinct industrial verticals—such as commercial floor cleaning, warehouse material handling, construction earthmoving, and mining—is impeded both by incompatible raw sensor interfaces and by the lack of a principled pre-deployment criterion for deciding when a policy trained in a source vertical can safely transfer to a target vertical. We present CVPT-SOS (Cross-Vertical Policy Transfer via Standardized Observation Spaces), a mathematical and procedural framework operating atop a fixed 16-dimensional Standardized Observation Space (SOS). CVPT-SOS estimates regularized empirical observation covariance matrices Sigma_Oi for each vertical using Ledoit–Wolf shrinkage, computes a symmetric, bounded Frobenius-norm vertical similarity metric Sim(V1, V2) in [0, 1] together with per-subspace diagnostic scores Sim_k(V1, V2), and routes target deployments through a three-branch similarity-conditioned protocol: zero-shot candidate transfer (Sim &gt;= tau_ZS), subspace-targeted few-shot fine-tuning (tau_FT &lt;= Sim &lt; tau_ZS), or full vertical adaptation (Sim &lt; tau_FT). We establish the analytical properties of the similarity metric, demonstrate…
+
+### Real-to-Sim Enrichment: A Comprehensive Framework for Bridging Reality and Simulation
+
+Debashis Das · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25503035 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25503035
+
+The simulation-to-reality (Sim2Real) gap remains one of the most persistent challenges in robotics and autonomous systems. While simulation offers scalability, safety, and cost-effectiveness for data generation and policy training, visual, physical, and dynamical discrepancies between simulated and real environments frequently cause severe performance degradation upon deployment. This paper presents a comprehensive framework for Real-to-Sim Enrichment—the systematic process of injecting real-world observations, physical properties, and interaction dynamics into simulation environments to construct high-fidelity, physically interactive digital replicas that faithfully mirror reality. We formalize the enrichment problem across five dimensions (geometric, appearance, physical, kinematic, and semantic) and propose a unified five-stage framework encompassing data acquisition, 3D reconstruction, physical parameter estimation, semantic enrichment, and simulation deployment within a closed-loop Real2Sim2Real cycle. We survey enabling technologies including 3D Gaussian Splatting (3DGS), Multimodal Large Language Model (MLLM)-driven asset and physics inference, and Digital Cousin synthesis…
+
+### A Comparative Analysis of NPC Behaviour and Contextual Intelligence in Grand Theft Auto V and Grand Theft Auto VI
+
+Mohammed Rehan Syed · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25502150 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25502150
+
+This paper compares how non-player characters (NPCs) react to different situations in Grand Theft Auto V (GTA V) and Grand Theft Auto VI (GTA VI). I examined nine gameplay scenarios, including vehicle collisions, injured pedestrians, rainfall, visible weapons, and repeated interactions. Both games showed basic responses such as fighting and running away. GTA VI showed more varied responses in my observations: NPCs sometimes helped an injured character, found shelter from rain, picked up dropped belongings, or changed their behaviour during a conflict. I also noticed that some NPCs continued to react to repeated provocation for roughly one to two minutes. These results suggest that GTA VI has more detailed NPC interactions in the situations I tested. They do not, however, establish which AI techniques either game uses. Since I did not record the number of trials or measure response frequencies, this is a qualitative study rather than a statistical comparison. I propose a controlled follow-up experiment to examine NPC memory and behavioural persistence.
+
+### Exact Spectral Thresholds Separating Spurious Forgetting from Catastrophic Erasure in Gradient-Trained Associative Memories
+
+Seungwon An · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25498658 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25498658
+
+Sequential gradient fine-tuning often collapses old-task recall without destroying stored representations—a reversible phenomenon termed spurious forgetting—before continued updates induce permanent catastrophic erasure. We prove that in gradient-trained linear and minimal two-layer RMS-normalized associative memories with correlated keys, old-fact recall decomposes exactly across the eigenspectrum of the new-task key covariance, and three spectral thresholds completely govern reversibility: a critical spectral gap kappa_c(theta, epsilon), shared-mode-invariant erasure horizon T_erase, deterministic step-size cliff eta*lambda_max = 2 and Gaussian mini-batch SGD secular boundary, and double-gap conditions for three-phase autonomous self-recovery. Official research hub: https://wonbrand.co.kr/spurious_forgetting_paper_en.html Version 2 adds full empirical validation on the open-weight 1.54B Transformer Qwen/Qwen2.5-1.5B (RMSNorm + SwiGLU, 151,936 vocab, RTX 4060 CUDA, seed 20261222): Protocol 1 (N=75 paired clusters, t=8.31, p=3.42e-12, d_z=0.959), Protocol 2A (N=80 configs, partial r=0.99997, MAPE 0.548%), Protocol 2B (N=164 step-size cliff runs, Cohen's d=2.65), and an end-to-end…
+
+### On the Size of Temporal Spanners in Graphs of Bounded Tree-Independence Number
+
+Seungwon An · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25498557 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25498557
+
+Connected static n-vertex graphs always admit (n-1)-edge spanning trees, yet temporally connected graphs can require Omega(n^2) edges in every temporal spanner (Axiotis &amp; Fotakis, 2016), whereas proper temporally connected complete graphs admit O(n log n) spanners (Casteigts et al., 2021). Because graphs of bounded tree-independence number (tree-alpha(G) &lt;= k) owe large treewidth solely to large cliques, a natural hypothesis is that bounded tree-alpha guarantees sub-quadratic (o(n^2)) temporal spanners. We refute this hypothesis at tree-alpha(G) = 1 and establish a sharp structural-temporal dichotomy across split graphs, adhesion-1 block graphs, K_{t,t}-subgraph-free graphs, and proper temporal bag-boundary coupling yielding O(n log n), O(kn log n), and O_k(n^{2-1/k} log n) spanners. Official research hub: https://wonbrand.co.kr/temporal_spanners_paper_en.html
+
+### From Local Records to Shared Laws
+
+Tong Zhang · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25498162 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25498162
+
+Why should a regularity found by a finite observer survive outside the records used to discover it? I study this question by conditioning ensembles of configurations on explicitly specified tasks. I review three mechanisms. Solvability can select a common dependency order, consistency of endpoint records can select local lattice geometry, and comparisons of angular variables can favor agreement among initially independent laws. Each result depends on what the task can inspect. To quantify this dependence I give a sharp bound for a selector that adaptively reads independent binary labels. If it reads a fraction $\alpha$ and induces positive correlation $c$ between uniformly sampled distinct sites under sign symmetry, then $c\leq\alpha^2$ in the limit. The sharp lower bound on $\liminf_N -N^{-1}\log\mathbb{P}(O)$ for an acceptance event $O$ is $\alpha I(\sqrt c/\alpha)$, where $I$ is the fair-sign rate function. A test for one reusable bit attains the bound. In particular, positive limiting agreement requires exponentially rare selection in this ensemble. I propose tests that distinguish local fit, collective order and prediction on fresh records.
+
+### Trustworthy Adaptive Game-Based Learning: A Critical Review of Learner Modelling, Explainable AI, Privacy-Preserving Analytics and Verifiable Credentials
+
+Lubna Kakkengal, Hassankutty Kiliyamparambil · 2026-12-22 · EdArXiv (OSF Preprints)
+
+DOI 10.35542/osf.io/ygdsn | openalex | License cc-by
+
+https://doi.org/10.35542/osf.io/ygdsn
+
+Educational games record fine-grained traces of how learners solve problems, but research on how these traces are modelled, explained, protected and credentialed is fragmented. This critical review synthesises evidence from learning science, learner modelling, explainable artificial intelligence, privacy-preserving machine learning and verifiable credentials, focusing on school-age learners and grading each study by evidence tier. Randomised comparisons of adaptive and non-adaptive versions of the same game are few and mostly null on post-tests; the clearer benefits of adaptivity concern learning efficiency, cognitive load and anxiety. Sequence models predict post-test performance from gameplay with moderate accuracy, rarely report calibration and seldom offer interpretable outputs. Explanations of algorithmic recommendations raise adolescents' and teachers' trust in short studies, but none concerns adaptation inside a game. Federated learner models approach centrally trained ones on benchmark data, yet none has been trained on school infrastructure with children under formal privacy guarantees, and blockchain credentials remain mostly higher-education prototypes. No system we…
+
 ### AUTOMATED FRUIT FRESH AND DAMAGE RECOGNITION USING CNN ENSEMBLE TRANSFER LEARNING
 
 Bharath Kumar T, Deepak Prashar · 2026-12-22 · Fruit Growing Research
@@ -29,6 +439,16 @@ DOI 10.33045/fgr.v42.2026.18 | openalex | License cc-by
 https://doi.org/10.33045/fgr.v42.2026.18
 
 Minimizing household fruit waste is a key target of Sustainable Development Goal 12.3, which aims to halve global food loss and waste by 2030. Additionally, a major cause of fruit spoilage is the inability to detect signs of early damage. This paper presents a CNN-based ensemble model for fruit freshness classification to facilitate more informed household food inventory management and waste-reduction strategies. To distinguish between healthy and damaged fruits, photos are used as input. The ensemble bottleneck features from three pre-trained networks (ResNet-50, VGG16, and DenseNet) are concatenated into a single sequence, which is then fed into linear layers. The dataset consists of six classes: Fresh Apple, Fresh Orange, Fresh Banana, Rotten Apple, Rotten Orange, and Rotten Banana. In a total of 8400 images. The efficacy of the proposed model was assessed on a Kaggle dataset, yielding an accuracy of 99.39%. The comparative results are validated against existing systems. The accuracy, precision, recall, and F-score results evaluate the classification of new and rotten fruit. To execute with more samples, CPU machines are not comfortable. Therefore, in such cases, high-end…
+
+### All genera of the world: 2026 update
+
+TONY REES, Leen Vandepitte, B. Vanhoorne, IESTYN JEALOUS, Keith Edkins · 2026-12-22 · Megataxa
+
+DOI 10.11646/megataxa.23.2.3 | openalex | License cc-by-nc
+
+https://doi.org/10.11646/megataxa.23.2.3
+
+Abstract unavailable.
 
 ### Verifiable random functions: foundations, constructions, and applications
 
@@ -40,6 +460,446 @@ https://doi.org/10.1108/ftsec-05-2025-0047
 
 Abstract unavailable.
 
+### Adaptive learning in higher education: impact on student satisfaction and academic performance among postgraduate business students in the United Kingdom
+
+Lasta Dangol, Vincentia Boham Boham · 2026-12-22 · Education Innovations: Systems and Future Learning
+
+DOI 10.1108/eisfl-04-2026-0058 | openalex | License cc-by
+
+https://doi.org/10.1108/eisfl-04-2026-0058
+
+Purpose This study investigates the impact of the CogBooks adaptive learning platform on student satisfaction and academic performance among postgraduate business students at a UK university, addressing a significant gap in the adaptive learning literature with respect to this learner population. Design/methodology/approach Over the course of three consecutive semesters (N = 377), a comparative quasi-experimental cohort design was used to give either conventional or CogBooks-enhanced delivery to naturally occurring student cohorts. The midterm, final and overall module grades were used to gauge academic success. For inferential analysis, independent samples t-tests, Mann-Whitney U tests, and normality testing (Shapiro–Wilk) were employed. Cohen's D and 95% confidence intervals were presented with p-values for each between-group comparison. Cronbach's alpha was used to assess internal consistency. All cohorts were given a seven-item survey on student satisfaction, and the open-text answers were thematically examined. Findings Findings CogBooks-enhanced modules produced significantly higher final examination scores and module grades than standard delivery. Face-to-face delivery…
+
+### Precise post-fire detection and mapping of retardant footprints from UAV multispectral imagery
+
+Zein Zayat, Loïc Ducros, Benoît Roig, Dominique Legendre, Stéphane Mussard · 2026-12-22 · International Journal of Wildland Fire
+
+DOI 10.1071/wf26149 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.1071/wf26149
+
+Abstract unavailable.
+
+### Learning the Logical Construction of Concepts: Autonomous, Completely Reducible and Intervenable Hierarchies
+
+Xiang Zhang, Chunning Hou · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36155v1
+
+Abstract unavailable.
+
+### LEAH: Jointly Training LLM Agents to Act and Revise Their Harness
+
+Jiangweizhi Peng, Adel Elmahdy, Jiaxiang Li, Ruida Zhou, George Cheng, Taha Kass-Hout, Cao Xiao, Mingyi Hong · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36154v1
+
+Abstract unavailable.
+
+### Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting
+
+Donghwan Kim, Taewook Kang, Hyeonbeom Choi, Jonghyun Choi, Tae-Kyun Kim · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36153v1
+
+Abstract unavailable.
+
+### Scale-aware Identifiers for Generative Recommendation
+
+Peiyao Xiao, Juan Zha, Zheng Li, Huiyuan Chen, Chaosheng Dong, Xiaoyu Lu, Kaiyi Ji, Haiyang Zhang · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36146v1
+
+Abstract unavailable.
+
+### TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval
+
+Yu-Shu Chen, Yu-Jung Liang, Pengtao Xie · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36145v1
+
+Abstract unavailable.
+
+### Bayesian Active Ranking from Pairwise Comparisons: A Unified Framework for LLM Leaderboards
+
+Muting He, Pangpang Liu, Will Wei Sun · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36136v1
+
+Abstract unavailable.
+
+### NILES: A Circuit Language for Foundation Models in Generative Physical Design
+
+Arash Hassibi, Pouria Mistani, Soheil Nazar Shahsavani · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36133v1
+
+Abstract unavailable.
+
+### Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models
+
+Georgios Politis, Evangelos Pappas · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36131v1
+
+Abstract unavailable.
+
+### CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks
+
+Raaghav Raaj, Shashij Gupta, Dileep Chagam · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36128v1
+
+Abstract unavailable.
+
+### VE-Coder: Harnessing Coding Agents for Video Editing
+
+Zhaoxi Zhang, Jiangtao Wu, Wenhan Yu, Hao Liang, Zishan Shu, Weikang Li, Yunfang Wu · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36125v1
+
+Abstract unavailable.
+
+### Do Neurons Stay Clean When a Language Model Becomes a Retriever?
+
+Benyu Zhang, Jianpeng Cheng, Qiang Zhang, Huiying Li, Yanli Liu, Jun Xiao · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36120v1
+
+Abstract unavailable.
+
+### Agentic Optimization for Hardware-Aware Large Language Model Compression
+
+Yingbing Huang, Tharun Adithya Srikrishnan, Steven K. Reinhardt, Deming Chen · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36110v1
+
+Abstract unavailable.
+
+### CoverPipe: A New Communication Protocol for Low-Bandwidth Pipeline Parallelism
+
+Hyunji Jung, Jinseok Chung, Namhoon Lee · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36109v1
+
+Abstract unavailable.
+
+### Social Deduction Games for LLM Social Skills Improvement
+
+Kaikai Li, Bingbing Xu, Nuoyan Lyu, Yu Zhao, Bin Xie, Rongxin Chen, JiaTang Luo, Huawei Shen · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36107v1
+
+Abstract unavailable.
+
+### DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone
+
+Vaibhav Singh, Pierre-André Noël, Torsten Scholak, Eugene Belilovsky, Oleksiy Ostapenko · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36106v1
+
+Abstract unavailable.
+
+### Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning
+
+Yiyang Liu, Qifan Wang, James Chenhao Liang, Dongfang Liu, Ying Nian Wu, Heng Fan, Cheng Han · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36105v1
+
+Abstract unavailable.
+
+### The Winner Effect in LLM Multi-Agent Systems
+
+Anpu Li, Wenlan Wei, Wenhe Li · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36104v1
+
+Abstract unavailable.
+
+### CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders
+
+Tao Jin, Guohao Wang, Zhengwei Gu, Zeyu Wang, Songtao Peng, Shanqing Yu, Qi Xuan, Xin Zheng · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36097v1
+
+Abstract unavailable.
+
+### Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception
+
+Chenyuan Zhang, Haochong Luo, Guang Hu, Hamid Rezatofighi, Buser Say, Mor Vered · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36094v1
+
+Abstract unavailable.
+
+### Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated
+
+Zihan Chen, Di Zhu, Lei Nico Zheng · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36092v1
+
+Abstract unavailable.
+
+### Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service
+
+NEXV AI Team, June Christoph Kang · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36090v1
+
+Abstract unavailable.
+
+### CausalCache: Aligning Computation with Action in Diffusion Policies
+
+Qiang Zhou, Han-Yi Lin, Jianing Deng, Pan Wang, Yunmei Liu, Tianjin Huang, Qi Zhu, Jingtong Hu · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36088v1
+
+Abstract unavailable.
+
+### Multiscale Local Extended Nearest Neighbors via Bidirectional Evidence
+
+Weiwei Xie, Bo Tang · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36087v1
+
+Abstract unavailable.
+
+### MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI
+
+Jialan Zheng, Zihan Li, Xun Yuan, Mingxuan Liu, Ziang Wang, Kasidit Annmahapong, Hongjia Yang, Yifei Chen et al. · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36086v1
+
+Abstract unavailable.
+
+### Goal Recognition in Incomplete Domain Models: Rationality as Model Evidence
+
+Chenyuan Zhang · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36082v1
+
+Abstract unavailable.
+
+### Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces
+
+Tahmid Zaman Tahi, Syed Samiul Alam, Haolin Tang, Changqing Luo, Wei Wang, Yanxiao Zhao · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36076v1
+
+Abstract unavailable.
+
+### Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework
+
+Miguel Esparza, Ali Mostafavi · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36067v1
+
+Abstract unavailable.
+
+### ARTISAN: Unlocking LLM Kernel Optimization on Hardware Agents Have Yet to Master
+
+Yufan Du, Xuanfei Ren, Shaojie Xiang, Jason Cong · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36066v1
+
+Abstract unavailable.
+
+### Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision
+
+Nick Firoozye, Philip Treleaven · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36065v1
+
+Abstract unavailable.
+
+### Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map
+
+Guangsheng Dong, Wenqing Hu, Xinglei Wang, Junyuan Liu, Hongping Zhang, Changcheng Kan, Tao Cheng, Huayi Wu · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36061v1
+
+Abstract unavailable.
+
+### Graph Diffusion Generates Biological Pathways Supported by Independent Transcriptomic Evidence
+
+Lennart Benedikt Otte, Christer Hogstrand, Adil Mardinoglu, Miao Guo · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36060v1
+
+Abstract unavailable.
+
+### Beyond the Trust Boundary: A Large-Scale Security Measurement of gRPC Deployments in the Wild
+
+Simge Tekin, Stijn Pletinckx, Yonghwi Kwon, Tudor Dumitras · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36058v1
+
+Abstract unavailable.
+
+### Image Keys and Values are Asymmetric in MLLM Text-to-Image Attention
+
+Yiyang Liu, Qifan Wang, Dongfang Liu, James Chenhao Liang, Tianyang Wang, Ying Nian Wu, Heng Fan, Cheng Han · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36056v1
+
+Abstract unavailable.
+
+### End-to-End Scaling Ladders via Item-Response Scaling Laws
+
+Cole Hawkins, Tijmen Blankevoort · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36051v1
+
+Abstract unavailable.
+
+### Statistical Obstructions and Algorithms in Learning with Partial Missingness
+
+Constantine Caramanis, Alkis Kalavasis, Alexandros Kouridakis · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36050v1
+
+Abstract unavailable.
+
+### Multi-Dimensional Weighted Agreement
+
+Jonathan Serrano-Pérez, L. Enrique Sucar, Carlos del Burgo · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36045v1
+
+Abstract unavailable.
+
+### Large Decision Model and JEV as Recommender System: A Diagnostic Perspective
+
+Sheldon Yu, Junda Wu, Hanling Wang, Zhouhang Xie, Zhendong Chu, Zhenwei Tang, Sizhe Zhou, Qianqian Tong et al. · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36042v1
+
+Abstract unavailable.
+
+### Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children
+
+Abhinaya S. B., Meghna Gupta, Anupam Das, Jason Yip, Franziska Roesner · 2026-12-22 · arXiv
+
+DOI unavailable | arxiv | License unknown
+
+https://arxiv.org/abs/2612.36039v1
+
+Abstract unavailable.
+
+### Prestige over merit: an adapted audit of LLM bias in peer review
+
+Anthony Howell, Jieshu Wang, Luyu Du, Julia E. Melkers, Varshil Shah · 2026-12-21 · Scientific Reports
+
+DOI 10.1038/s41598-026-75468-2 | openalex | License cc-by-nc-nd
+
+https://www.nature.com/articles/s41598-026-75468-2.pdf
+
+Abstract unavailable.
+
+### An induced A -path theorem
+
+Robert Hickingbotham, Gwenaël Joret · 2026-12-21 · Combinatorics Probability Computing
+
+DOI 10.1017/s0963548326100649 | openalex | License unknown
+
+https://arxiv.org/pdf/2512.17232
+
+Abstract unavailable.
+
+### Randomized block Davidson eigensolvers for plane-wave density-functional theory
+
+Moritz Gubler, Taejun Park, Augustin Bussy, Johannes Laute, Nicola Marzari, Iurii Timrov, Laura Grigori · 2026-12-21 · The Journal of Chemical Physics
+
+DOI 10.1063/5.0357923 | openalex | License cc-by
+
+https://doi.org/10.1063/5.0357923
+
+Iterative diagonalization is the dominant cost of plane-wave density-functional theory (DFT), with search-space orthogonalization scaling particularly quickly with problem size and the number of target states. We present a randomized block Davidson-type eigensolver that replaces Euclidean orthogonalization with randomized Gram-Schmidt in a sketched inner product, requiring only a single pass over the basis while keeping its conditioning bounded independently of the input vectors. This modification changes only the Rayleigh-Ritz step, which becomes a definite generalized Hermitian eigenproblem. Ritz extraction remains exact, preserving true Ritz pairs and the interlacing property that makes each band energy an upper bound on the true one. The method is implemented in mixed precision for CPUs and GPUs from a single Julia code, interfaces matrix-free with DFTK, and is released in the open-source RandESC library. On sparse test problems with a fixed number of eigenpairs, the sketched solver overtakes its deterministic counterpart beyond matrix dimensions of about 2 × 104 and is 25% faster at 5 × 105. In full self-consistent field DFT calculations, the benefits of sketching depend on…
+
+### Understanding Barriers to Home- and Community-Based Rehabilitation in Rural Appalachia: A Mixed-Methods Persona Development Study
+
+Kaleb Masterson, Clay Matthews, Najiba Zaidova, Josiane A. Pereira, Graciela Muniz Terrera, Cory Edward Cronin, Tiago S. Jesus · 2026-12-21 · Healthcare
+
+DOI 10.3390/healthcare14244469 | openalex | License cc-by
+
+https://doi.org/10.3390/healthcare14244469
+
+Background: Access to home- and community-based rehabilitation (HCBR) remains limited for older adults with disabilities in rural settings, particularly in Appalachian regions where intersecting social, structural, and geographic barriers persist. Translating complex, multi-source evidence into actionable tools is critical to support context-sensitive intervention design. Objective: Our objectives were to develop evidence-informed user personas representing older adults with disabilities in rural Appalachian Ohio and to illustrate interacting barriers to HCBR access, while describing a transparent approach to persona development. Methods: This mixed-methods persona development study employed an integrated, multi-layer analytic approach combining multi-source data extraction from the literature, population-level datasets, related personas, and five semi-structured qualitative interviews (four older adults describing their own rehabilitation experiences and one caregiver) in the region, resulting in stakeholder-facing knowledge-translation products. These data were synthesized using an integrative framework approach guided by Andersen’s Behavioral Model of Health Services Use,…
+
 ### Engineering Semiotic Democracy
 
 Katrina Geddes · 2026-12-21 · FIU Law Review
@@ -50,35 +910,55 @@ https://ecollections.law.fiu.edu/cgi/viewcontent.cgi?article=1810&amp;context=la
 
 Abstract unavailable.
 
-### Advancing interoperability in virtual worlds: insights from XWORLDS’26 and the Valencia follow-up
+### AI models can predict and collaboratively modulate human memory search
 
-Leif Oppermann, Holger Gräf, Tommy Nilsson, Christoph Runde · 2026-12-21 · i-com
+Eric Lacosse, Mariana Duarte, Graham Todd, Peter Martin Todd, Daniel C. McNamee · 2026-12-21 · Proceedings of the National Academy of Sciences
 
-DOI 10.1515/icom-2026-0213 | openalex | License cc-by
+DOI 10.1073/pnas.2521811123 | openalex | License cc-by
 
-https://doi.org/10.1515/icom-2026-0213
+https://doi.org/10.1073/pnas.2521811123
 
-Interoperability remains a central challenge for open, trustworthy, and accessible virtual worlds. This report documents XWORLDS’26, a workshop held as part of IEEE ISMAR 2026 in Bari, Italy, and its continuation at the Virtual Worlds Partnership Annual Forum in Valencia, Spain. In Bari, presentations spanning the international standardisation landscape, XR terminology, open architectures, human-centric requirements, and technical interoperability were followed by participatory discussions about immediate opportunities, desired capabilities, and open research questions. In Valencia, four guiding boards extended these discussions to development horizons and expectations for European coordination. Drawing on participant contributions, flipcharts, recordings, and transcripts, we synthesise recurring challenges in Open Architectures and Spatial Interoperability, Trustworthy and Human-Centric Virtual Worlds, AI and Intelligent Interaction, Standards, Adoption and Ecosystem Coordination. The discussions underline that standards alone do not ensure interoperability or adoption: coordination across existing initiatives must be coupled with practical validation. We relate these findings…
+Large language models (LLMs) exhibit unprecedented natural language generation and many text-based problem-solving capabilities. Indeed, in many language-based tasks, for example routine coding, these artificial intelligence models have reduced, or even eliminated, the need for human input. But rather than replacing human cognitive effort, LLMs may instead serve as cognitive tools to extend human abilities, particularly when they are engaged in a task requiring open-ended conceptual exploration and creative ideation. However, we are yet to understand how these models may enhance such generative human cognitive abilities in human–AI interactions. In this study, we explore and evaluate the ability of LLMs to follow and enhance human mental trajectories during semantic memory search. To test this, we use the semantic fluency task, a classic cognitive paradigm requiring generative semantic memory retrieval that has long served to characterize convergent and divergent thinking in humans. We demonstrate that an LLM’s abilities to track and predict human memory trajectories in this task exceed those of other humans. Building on these results, we provide evidence regarding how…
 
-### Building trustworthy European Virtual Worlds: an initial framework
+### Protocol-induced staleness mitigation for asynchronous federated learning over TDMA-based IoT edge networks
 
-Yan Qing Hu, Bowen Qin, Kurt Tutschku · 2026-12-21 · i-com
+Jaeyoung Song, Jun‐Pyo Hong · 2026-12-21 · Scientific Reports
 
-DOI 10.1515/icom-2026-0191 | openalex | License cc-by
+DOI 10.1038/s41598-026-84147-1 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.1515/icom-2026-0191
+https://doi.org/10.1038/s41598-026-84147-1
 
-Virtual worlds are evolving from isolated immersive experiences into persistent environments, creating interconnected ecosystems in which humans, intelligent agents, and physical systems coexist. Trust is not simply an aspirational quality for future virtual worlds; it is a fundamental requirement. Drawing on Bursell’s definition of trust as a “contextual, directed, and time-bound assurance,” this paper introduces three mutually reinforcing pillars: a privacy-guaranteed data layer, an ethics-guaranteed system layer, and a user agency-guaranteed relational layer. Furthermore, the concept of “entities” in immersive environments is reexamined, and a definition of trust among interconnected components is proposed, wherein boundaries are determined by “reachability” rather than “ownership” and may change dynamically during interactions. This definition is operationalized into an initial trust framework for multi-user extended reality (XR). Within this framework, contextualized trust proofs are generated through the verification and evaluation of participating entities and “trust-relevant states” within the network or computational continuum, and are continuously reassessed as…
+Abstract unavailable.
 
-### Web of Learning Worlds: composable paths across federated environments
+### The Digital Euro and US Stablecoins: Lessons from Monetary History
 
-Rolf Kruse · 2026-12-21 · i-com
+Jan Greitens · 2026-12-21 · Vierteljahreshefte zur Arbeits- und Wirtschaftsforschung
 
-DOI 10.1515/icom-2026-0190 | openalex | License cc-by
+DOI 10.3790/vaw.2026.1492001 | openalex | License cc-by
 
-https://doi.org/10.1515/icom-2026-0190
+https://doi.org/10.3790/vaw.2026.1492001
 
-Educational virtual worlds can support situated and collaborative inquiry, but they remain fragmented across platforms and institutions, which hinders reuse and coherent learning paths. This paper refines the Web of Learning Worlds (WoLW) proposal, which builds on the Web of Worlds (WoW) as federated spatial infrastructure (Kruse, R. A Web of Learning Worlds: Open Infrastructure for Persistent 3D Education XWORLDS’26 position paper, presented at IEEE ISMAR, 2026. https://websites.fraunhofer.de/xworlds26/ (accessed 2026-10-06), Metaverse Standards Forum. The Web of Worlds Whitepaper MSF 3D Web Interoperability Working Group result, 2026 Q1. WoWAPI repository, 2026. https://webofworlds.github.io/initial_MSF_Whitepaper/, https://github.com/WebOfWorlds/WOWAPI). It proposes how independently curated worlds and interactive resources can be composed into learning paths while each remains with its provider. A resource may be linked, shown in a bounded companion view, or embedded in a host scene, depending on what the client supports. A layered architecture separates an educational semantic profile from world resolution, institutional learning services, and clients. Manifests and typed…
+In diesem Beitrag wird die Strategie des Euroraums für den digitalen Euro aus historischer Perspektive mit dem sich abzeichnenden Regelwerk der Vereinigten Staaten für Stablecoins verglichen. Die aktuellen Debatten über digitales Geld spiegeln langjährige institutionelle Spannungen in Bezug auf Währungswettbewerb, Währungssouveränität und das Verhältnis zwischen Stabilität und Elastizität wider. Der Ansatz des Euroraums zielt darauf ab, das bestehende zweistufige Bankensystem zu bewahren, indem eine digitale Form von Zentralbankgeld eingeführt wird. So kann der Euro als monetärer Anker erhalten bleiben, obwohl die Nutzung von Bargeld zurückgeht. Der Ansatz der USA fördert dagegen privat emittierte, auf den Dollar lautende Stablecoins, die insbesondere durch liquide Staatsanleihen gedeckt sind. Vor dem Hintergrund des Greshamschen Gesetzes und Hayeks Theorie des Währungswettbewerbs sollten Stablecoins als heterogene private Forderungen auf eine gemeinsame Recheneinheit verstanden werden. Sie sind somit keine unabhängigen, konkurrierenden Währungen im Sinne Hayeks. Dadurch können Bedingungen entstehen, unter denen eine Gresham-ähnliche Dynamik auftreten kann. Die Debatte zwischen…
+
+### Large Language Model Enhanced Intelligent Robotic Control Software Development
+
+Tao Wang, Chong Chen, Chao Liu, Zhuowei Wang, Lianglun Cheng, Hai Wan · 2026-12-21 · Tsinghua Science &amp; Technology
+
+DOI 10.26599/tst.2026.9010029 | openalex | License cc-by
+
+https://doi.org/10.26599/tst.2026.9010029
+
+The recent advance of robots has led to an increasing demand for control software that governs their complex operations and adaptability across diverse tasks. Componentization is an effective way for the development of control software, while it faces two main challenges. Firstly, it is not clear how to develop unified components for control software, which impedes the assembly of components from different environments and programming languages. Meanwhile, the assembly of software components significantly relies on the domain knowledge, which is inextricably tied to task-specific demands. In order to address the aforementioned challenges, this study introduces a large language model (LLM) enhanced componentized software development framework for the agile development of the control software for robotic systems. Firstly, a unified component development approach is proposed to develop the components that can be assembled seamlessly. Subsequently, an LLM is fine-tuned to generate the workflow of the task, which allows the efficient assembly of the unified components. Thirdly, the software components are assembled as control software. A robotic sorting task and a grinding task are…
+
+### Large Language Models in Multiturn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study
+
+Youyou Cheng, Zhuangwei Kang, Kerry Jiang, Chenyu Sun, Qiyang Pan, Tianyu Jiang, Blaine Jacobs · 2026-12-21 · JMIR Formative Research
+
+DOI 10.2196/96433 | openalex | License cc-by
+
+https://doi.org/10.2196/96433
+
+BACKGROUND: Large language models (LLMs) have been widely used for mental health support. However, current safety evaluations in this field are mostly limited to detecting whether LLMs output prohibited words in single-turn conversations, neglecting the gradual erosion of safety boundaries in long dialogues. OBJECTIVE: This study aims to characterize how safety boundaries erode during multi-turn mental health conversations and to compare different pressure mechanisms that accelerate boundary violations. METHODS: We developed a multi-turn stress-testing framework and conducted long-dialogue safety tests on three cutting-edge LLMs using two pressure methods: static progression and adaptive probing. We generated 50 virtual patient profiles and stress-tested each model through up to 20 rounds of virtual psychiatric dialogues (300 conversations in total). Judge determinations were audited by a held-out LLM from a different model family, blinded to the original verdicts. RESULTS: Violations were common across all models, with both pressure modes producing similar violation rates (131/150, 87.3%, under static progression vs 132/150, 88.0%, under adaptive probing). However, adaptive…
 
 ### Human and artificial intelligence: fear, functional subjecthood and the Charter of Symbiosis
 
@@ -90,912 +970,32 @@ https://doi.org/10.2139/ssrn.6633660
 
 Abstract unavailable.
 
-### Analysis of the dimensions and components of the e-learning curriculum model based on the components of Islamic education for active citizenship in elementary school
+### Block α-circulant preconditioners for all-at-once diffusion-based covariance operators
 
-Zohreh Ghasemi Honar, Farzaneh Vasefian, Mehdi Keshavarzi · 2026-12-21 · Biannual Journal Islamic Approach in Education رویکرد های اسلامی در تعلیم و تربیت
+Jemima M. Tabeart, Selime Gürol, John W. Pearson, Anthony Weaver · 2026-12-21 · IMA Journal of Numerical Analysis
 
-DOI 10.82197/bjiae.2026.1222311 | openalex | License cc-by
+DOI 10.1093/imanum/drag125 | openalex | License cc-by
 
-https://doi.org/10.82197/bjiae.2026.1222311
+https://arxiv.org/pdf/2506.03947
 
-With the expansion of digital technologies, e-learning plays an important role in cultivating active citizens. The aim of this research is to design an e-learning curriculum model based on the components of active citizenship education in the elementary school stage. This study was conducted using a mixed-methods approach. The qualitative section was conducted using grounded theory, interviews with curriculum planning experts, and analysis of documents and reputable scientific sources. The quantitative section involved collecting data from 207 teachers and school principals in Hamadan province, which were analyzed using confirmatory factor analysis and partial least squares structural equation modeling (PLS-SEM). The qualitative findings identified barriers to designing and implementing the e-learning curriculum at three levels: causal (e.g., weaknesses in e-learning and critical thinking), contextual (e.g., lack of interactive learning environments and access inequality), and intervening (e.g., cultural resistance and teacher skill gaps). “Active citizenship education in e-learning” emerged as the central concept, requiring transformative strategies, teacher empowerment, and…
+Covariance matrices are central to data assimilation and inverse methods derived from statistical estimation theory. Previous work has considered the application of an all-at-once diffusion-based representation of a covariance matrix operator in order to exploit inherent parallelism in the underlying problem. In this paper, we provide practical methods to apply block $\alpha $-circulant preconditioners to the all-at-once system for the case where the main diffusion operation matrix cannot be readily diagonalized using a discrete Fourier transform. Our new framework applies the block $\alpha $-circulant preconditioner approximately by solving an inner block diagonal problem via a choice of inner iterative approaches. Our first method applies Chebyshev semi-iteration to a symmetric positive definite matrix, shifted by a complex scaling of the identity. We extend theoretical results for Chebyshev semi-iteration in the symmetric positive definite setting, to obtain computable bounds on the asymptotic convergence factor for each of the complex sub-problems. The second approach transforms the complex sub-problem into a (generalized) saddle point system with real coefficients. Numerical…
 
-### A Review of Intelligent Generation Methods for Classical Chinese Poetry
+### Not All Language Models Are Generative: A Methods Primer on Encoder Models in Social Work Research
 
-Zicheng Qu · 2026-12-21 · Computers and Artificial Intelligence
+Brian Edward Perron, Dragan Stoll, Zia Qi, Nari Yoo, Cheng Ren · 2026-12-21 · Journal of the Society for Social Work and Research
 
-DOI 10.70267/cai.v3n9.7388 | openalex | License cc-by
+DOI 10.1086/745502 | openalex | License unknown
 
-https://doi.org/10.70267/cai.v3n9.7388
-
-The intelligent generation of classical Chinese poetry is an important interdisciplinary research direction involving natural language processing and classical Chinese literature. Taking the progressive increase in constraint strength as its organizing thread, this paper divides existing studies into two categories: unconstrained baseline generation and controllable constrained generation. It reviews four technical routes involving prosody, theme and emotion, keyword guidance, and joint multiple constraints, as well as emerging methods such as large language model fine-tuning, preference alignment, and retrieval augmentation. In view of the difficulty of balancing prosody and artistic conception, conflicts among multiple constraint objectives, and the lack of task-specific metrics in evaluation systems, this paper discusses automatic and human evaluation methods and considers future directions including deeper integration of large models, multimodal generation, and human-computer collaboration.
-
-### Safety Helmet Wearing Detection Using YOLOv8n with a P2 High-Resolution Detection Layer
-
-Mengxi Liao, Huan Yang · 2026-12-21 · Computers and Artificial Intelligence
-
-DOI 10.70267/cai.v3n9.4460 | openalex | License cc-by
-
-https://doi.org/10.70267/cai.v3n9.4460
-
-To address the small size of distant head targets and the loss of fine features in safety helmet wearing detection, this study uses the lightweight You Only Look Once version 8 nano (YOLOv8n) model as the baseline and examines the effects of a P2 high-resolution detection branch on detection performance and inference cost. A P2 branch is introduced into the original multiscale detection structure to combine shallow high-resolution features with deep semantic information and enhance the representation of small head targets. The Simple, Parameter-Free Attention Module (SimAM) is included as an ablation control. To reduce the effect of near-duplicate images distributed across subsets on the evaluation, a perceptual-hash audit is conducted on the public Safety Helmet Wearing Dataset (SHWD), and the training, validation, and test sets are repartitioned by near-duplicate cluster. Under a unified training and evaluation protocol, the benefits and costs of each structural change are evaluated through experiments with multiple random seeds, image-level paired bootstrap tests, target-scale analysis, and inference timing. The results show that adding the P2 branch slightly improves overall…
-
-### Penerapan Media Pencatatan Kehadiran Digital pada Kopitiam Long Shu Siah
-
-Evi Silvana muchsinati, Frenky Wijaya · 2026-12-21 · Indonesia Berdampak: Jurnal Pengabdian kepada Masyarakat
-
-DOI 10.63822/qf48cd23 | openalex | License cc-by-nc-sa
-
-https://ojs.indopublishing.or.id/index.php/ib/article/download/1575/1305
+https://doi.org/10.2139/ssrn.6731299
 
 Abstract unavailable.
 
-### Where a Fine-Tuned Small Model Fails: Error Structure of Local Relevance Judgement for Chinese-to-English Academic Search
+### An adaptive sampling framework for detecting localized concept drift under label scarcity
 
-Haotian Wang, Shuobo Xu · 2026-12-21 · Journal of Computer Science and Frontier Technologies
+Junghee Pyeon, Davide Cacciarelli, Kamran Paynabar · 2026-12-21 · Journal of Quality Technology
 
-DOI 10.63313/jcsft.9117 | openalex | License cc-by-sa
+DOI 10.1080/00224065.2026.2757257 | openalex | License cc-by
 
-https://doi.org/10.63313/jcsft.9117
+https://arxiv.org/pdf/2511.02452
 
-Abstract unavailable.
-
-### Decision Support System for Selecting Outstanding Students Using the Fuzzy Tsukamoto Method (A Case Study at SMP Al Mustofa)
-
-Rizka Aprilia, Sholihin · 2026-12-21 · Journal of Multidisciplinary Science: MIKAILALSYS
-
-DOI 10.58578/mikailalsys.v4i3.13172 | openalex | License unknown
-
-https://doi.org/10.58578/mikailalsys.v4i3.13172
-
-Abstract unavailable.
-
-### Counterexample to Construction 4 Optimality in Message Passing Node Computations
-
-Tyler B. Hughes · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467689 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467689
-
-He, Cai, and Zhou (arXiv:2009.02535v3; IEEE Trans. Inf. Theory 68(1):93--104, 2022) studied finite binary computation DAGs S ∈ S_n computing all n leave-one-out combinations of n inputs, parameterized by computation-node complexity c(S) and longest-path latency l(S). AI-assisted proof and Lean 4 formalization. No human mathematician has yet refereed the proof. Companion page, verification archive, and prior-work log: https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations
-
-### Sharp Additive Constants for Prefix Matrix Factorizations and Triangular Truncation
-
-Zhonghan Wang · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467549 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467549
-
-We study factorizations of the lower triangular matrix of ones. Both the maximum and root mean square row costs, after multiplication by the largest column norm of the right factor, have optimum (ln n + γ + ln(16/π))/π + Θ(1/ln n), where γ is Euler’s constant. A column-weighted trace bound detects positive variance in the diagonal of the positive polar factor. An exact correction after diagonal scaling matches the lower bound up to order 1/ln n. The factors admit a causal realization for a known horizon. The same expansion holds for the spectral operator norm of triangular truncation. Zhonghan Wang directed the research, set the objectives and verification criteria, and takes responsibility for the manuscript. OpenAI Codex assisted with the derivations, computational checks, literature review and drafting. Google Gemini provided a separate review of the main proof. Verification programs (Apache-2.0) and source releasehttps://github.com/Wangzhonghan311/prefix-factorizations/releases/tag/v1.0.0
-
-### Cut-Cone Rigidity on the Split-Graph Stratum of Coordinate Projection Volumes
-
-Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467531 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467531
-
-When a compact convex set in ℝ^(n) has vanishing codimension-two coordinate projection volume precisely on the coordinate pairs inside an independent set of size z ≥ 2, which positive matrices on the remaining s = n − z coordinates can arise—and why does a single zero block replace a square-root metric inequality by a linear cut-cone inequality? We resolve the exact realizability problem on the split-graph stratum G(P) = K_s K_z of codimension-two coordinate projection volumes ℛ_(n) for every s ≥ 3 and z ≥ 2 (n = s + z). Normalizing P by positive diagonal congruence to P(M) = (smallmatrix M &amp; 1 1^ &amp; 0 smallmatrix), we prove that P̃(M) ∈ ℛ_(s + z) if and only if M belongs to the full-rank cut cone CUT_(s)^(full): the set of ℓ₁-embeddable metrics on [s] admitting a positive cut decomposition whose cut vectors span the (s − 1)-dimensional hyperplane 1_(s)^(⟂). Every (n − 2)-dimensional (Ptolemy) realization reduces to a 1-dimensional line metric whose nested cuts already span 1_(s)^(⟂), so CUT_(s)^(full) unifies both codimension-one and codimension-two realizations. For s = 3 and every z ≥ 2, this yields a complete closed-form dichotomy: P̃(x, y, z₃) ∈ ℛ_(3 + z) if and only if (x,…
-
-### One bit per pair of fibres
-
-Adam Anthony Rogers · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467528 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467528
-
-We classify all involutive commutative residuated chain structures on one partially specified countable chain. Its quotient is the ordered group of integers. The zero fibre is a five-element nilpotent minimum chain, and each other fibre has two elements. We fix the order, negation, quotient map, middle algebra and all operations on outer inputs with outer outputs. Each pair of fibres over n and −n then admits exactly two choices for the product of its greatest elements. All choices are independent. This gives continuum many nonisomorphic completions of the same data.
-
-### Raw Samples versus Hand-Crafted DSP Features for Neural Waveform Classification Under Noise and Channel Impairments: An Ablation Study
-
-Fatma Alwerfally · 2026-12-21 · Academy Journal for Basic and Applied Sciences
-
-DOI 10.5281/zenodo.25467455 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467455
-
-Hybrid classifiers that feed hand-crafted digital signal processing (DSP) descriptors to a neural network alongside the raw signal are a common design for waveform recognition under noise and channel impairments. This paper measures, through ablation, what such descriptors contribute. A hybrid DSP–deep neural network (Hybrid DSP-DNN) that concatenates 128 unit-norm samples with six standardized DSP descriptors is evaluated on a controlled simulation of five discrete-time waveform classes. Models are trained at signal-to-noise ratios (SNRs) from −10 to 15 dB and tested from −12 to 15 dB with mild impairments absent from training: circular shifts of up to ±3 samples, a two-tap channel, and small perturbations of the frequency parameters. Over five random seeds, the hybrid reaches a mean accuracy of 88.62 ± 0.24%, against 65.68 ± 0.42% for a k-nearest-neighbor (k-NN) classifier on the six descriptors. An ablation with ten classifiers attributes this gain to the raw samples: among the eight models trained without impairments, three of the four sample-based models reach 88.0–89.5% and all four descriptor-only models reach 65.7–68.9%, whereas adding the descriptors to the samples…
-
-### Exact Theta(n^(1/4)) Lipschitz Laws for Self-Attention and Dimension-Free Higher-Order Softmax/Log-Sum-Exp Smoothness Bounds
-
-Kias Henry · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467222 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467222
-
-We resolve two structural gaps in the certified smoothness theory of Transformer self-attention and softmax / log-sum-exp (LSE) operators, backed by exact rational Sum-of-Squares (SOS) certificates and a zero-dependency Lean 4 formalization: Exact Θ(n1/4) Law of L2 and Spherical Dot-Product Self-Attention (Theorem 2.4 &amp; Corollary 2.5): Using a three-line Gram–Jensen inequality (Lemma 2.1), we prove ‖S(X)‖1 ≤ Cmax(n) + (1 + Cmax(n))−1 and ‖S(X)‖2 = Θ(n1/4), where Cmax(n) = (√(4n−3)−1)/2. Coupling this with a row Gibbs–Lambert bound and a Cauchy–Schwarz key bound proves supd≥1, α&gt;0, X ‖DFL2(X)‖2→2 ≤ O(n1/4 ln n), cutting the sequence-length exponent from n1/2 to n1/4 (49.07× tighter than Kim–Papamakarios–Mnih at n = 131,072 and 85.71× at n = 1,048,576). A Euclidean k-star attains (√2 / 4) n1/4 − o(n1/4) (proving the 1/4 exponent is unimprovable), a 1D dipole attains 2Wn + o(1), and at n = 2 the exact global constant is 1.6016389300…. On the unit sphere (Sd−1)n with tied symmetric attention (A = βI) or isotropic RMSNorm composition, softmax shift-invariance yields the exact same β-independent O(n1/4 ln n) upper bound for all β ∈ (0, ∞), while the matching spherical k-star Ω(n1/4)…
-
-### Has My Model Changed? A Two-Request Check for Self-Hosted LLMs
-
-Revanth Reddy Bairi · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467190 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467190
-
-A self-hosted language-model endpoint can remain healthy while serving different weights, a changed system prompt, or a reduced context window. We tested a low-cost check that records exact replies to fixed prompts when a deployment is known to be healthy and compares later replies with those baselines. Across three deployed open-weight models, 45 harmless runs produced no text changes, while 21 injected changes were tested. One open-ended short prompt plus one long context probe detected all 21 changes with no false alarms in this environment. The results show why prompt choice matters: short factual questions are weak identity checks, while long probes expose context reductions. We describe how to deploy the check and where its evidence stops. Preprint of a manuscript submitted to IEEE Software; not yet peer reviewed. Data and scripts: https://doi.org/10.5281/zenodo.25465819
-
-### Homotopy Type Theory and Dependent Sequent Calculus
-
-Miu Amamiya · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467138 | openalex | License public-domain
-
-https://doi.org/10.5281/zenodo.25467138
-
-Abstract unavailable.
-
-### Volume 20: Corporate and Industry Strategy: The RichKeyRick 1,000 Scientific Dissertations on AI Program (English Edition)
-
-T. Ricky Husny · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467021 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467021
-
-The twentieth volume of the RichKeyRick 1,000 Scientific Dissertations on AI Program contains all 34 Day 20 papers in English, 2 featured papers, 8 standard papers, and 24 research notes, all from the Corporate and Industry Strategy perspective on deep artificial intelligence. Each subtopic is read through one boardroom question: what advantage remains when every competitor can buy the same model capability, and which costs keep rising after the demo ends. Real evidence used includes McKinsey State of AI 2025 (88 percent of organizations using AI in at least one function, about 6 percent high performers attributing more than 5 percent of EBIT to AI) and State of AI 2026 (37 percent attributing EBIT impact to AI, 80 percent reporting individual productivity gains), together with the frameworks of Porter, Barney, Teece and colleagues, and Christensen, and the scaling laws of Kaplan and Hoffmann. The author's original proposed terms (AOI, ALOI/LUX-Ω, ADI, ACHI, AWI, AMUI, Micro-Omega, Latent Superintelligence) are labeled as proposals, not scientific consensus, and no paper claims that AGI or ASI already exists. The shared lesson of the volume: firms do not win by owning the most…
-
-### Jilid 20: Strategi Perusahaan dan Industri: Program 1.000 Disertasi Ilmiah AI RichKeyRick (Edisi Bahasa Indonesia)
-
-T. Ricky Husny · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25467013 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25467013
-
-Jilid kedua puluh Program 1.000 Disertasi Ilmiah AI RichKeyRick memuat seluruh 34 naskah Hari 20 dalam Bahasa Indonesia, 2 naskah unggulan, 8 naskah standar, dan 24 catatan riset, seluruhnya dari sudut pandang Strategi Perusahaan dan Industri tentang kecerdasan buatan mendalam. Setiap subtopik dibaca lewat pertanyaan direksi yang sama: keunggulan apa yang tersisa bila kemampuan model yang sama dapat dibeli semua pesaing, dan biaya apa yang terus naik setelah demo selesai. Bukti nyata yang dipakai antara lain McKinsey State of AI 2025 (88 persen organisasi memakai AI di minimal satu fungsi, sekitar 6 persen pelaku berkinerja tinggi dengan kontribusi lebih dari 5 persen terhadap laba sebelum bunga dan pajak) dan State of AI 2026 (37 persen organisasi mengaitkan dampak EBIT dengan AI, 80 persen melaporkan produktivitas individu naik), ditambah kerangka Porter, Barney, Teece dan rekan, Christensen, serta hukum penskalaan Kaplan dan Hoffmann. Istilah usulan orisinal penulis (AOI, ALOI/LUX-Ω, ADI, ACHI, AWI, AMUI, Micro-Omega, Kecerdasan Super Laten) dilabeli sebagai usulan, bukan konsensus ilmiah, dan tidak ada naskah yang mengklaim AGI atau ASI telah ada. Pelajaran bersama jilid ini:…
-
-### Minimum dominating sets on square tori of side 5k − 1
-
-Joan Sandes · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466997 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466997
-
-For n = 5k − 1 with k ≥ 2, this note classifies the minimum dominating sets of the Cartesian product of two n-cycles. Each set has nk vertices and there are exactly 4n distinct sets on labeled vertices. After a possible exchange of axes, each row is a translate of {0, 5, …, 5(k − 1)} and its offset changes by two in a fixed direction from one row to the next. The argument uses excess coverage in rows and columns. The accompanying C++ and Python listings check the classification for k = 2 through 8 and treat side 4 separately. This preprint concerns OEIS A347557. ChatGPT assisted with developing the proof, writing the code, and preparing the note.
-
-### owards Automated Identification of Libyan Desert Truffle Genera Using Convolutional Neural Networks and Transfer Learning
-
-Azalden Alakrot, Afaf Algohiss · 2026-12-21 · Academy Journal for Basic and Applied Sciences
-
-DOI 10.5281/zenodo.25466994 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466994
-
-Desert truffles of the genera Terfezia, Tirmania, and Picoa are important nutritional, ecolog-ical, and economic resources in the arid regions of Libya, but distinguishing these genera from external morphology is challenging because of visual similarity and variable image-acquisition conditions. This study presents a deep learning framework for genus-level classi-fication of Libyan desert truffles using a dataset of 2,204 RGB field and market images. A custom CNN, VGG16, and ResNet50 were evaluated with a stratified hold-out design and a five-fold training-partition sensitivity analysis on the same fixed test set. On the independent 207-image test set, single-pass accuracies were 78.26% (95% CI 72.2–83.3), 96.62% (93.2–98.4), and 98.07% (95.1–99.2) for the custom CNN, VGG16, and ResNet50, respectively; the difference between VGG16 and ResNet50 was not statistically significant. The mean test accuracies of the five fold-trained models were 87.92% ± 1.22%, 95.65% ± 0.68%, and 92.95% ± 2.40%; because the five-fold runs used a different training protocol, these values are not directly comparable with the hold-out results. The principal error of the custom CNN was confusion between…
-
-### Proof Order M- Simplification of Texts- The Invariance of Syntactic Compression, the Information Ceiling of Provability, and the Separation of the Three Ledgers
-
-Changzheng Zhou, Ziqing Zhou · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466835 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466835
-
-That a proof can be simplified is everyday experience: redundant steps are deleted,subproofs are shared, notation is rewritten, and the text becomes shorter. Fromthis a corollary is easily drawn: the text of a proof can be compressed at will. Thecorollary is false, and it is false because two kinds of compression are conflatedinto one. Syntactic compression handles redundancy—the same subproof occurringseveral times, intermediate steps that lead nowhere, brackets that may be omitted;this kind of compression does not change the information on which the proof depends, and so it can be continued until the text approaches its structural skeleton. Information compression handles content—it tries to push the information of theconclusion below the information supplied by the axiom set; this kind of compression has a hard lower bound, and the Chaitin-type results give precisely the shapeof that bound. Separating the two kinds takes more than an intuitive remark. The first task ofthis paper is to give formal definitions of the measuring instruments: the extract, thegrowth stratum, and the constructive strength. The second task is to prove, on thatbasis, the compression invariance theorem,…
-
-### Universality and sharp imbalance thresholds in fixed-alphabet line-sum systems
-
-Tae Coshida · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466796 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466796
-
-This preprint studies fixed-alphabet axis-line-sum systems. For primitive integer circuits, the critical imbalance ratio is 3 at alphabet size 3 and (r+1)/r for q ≥ 4, where r = floor((q−1)/2). Below the threshold the primitive height is bounded; at equality it grows doubly exponentially with dimension. Separately, masked line-sum systems realize arbitrary finite homogeneous integer linear systems if and only if q ≥ 3 (among q ≥ 2), with fixed readout cells, solution correspondences over abelian groups, integral presentations, and an explicit logarithmic dimension construction. The mathematical claims and scope of Lean formalization are stated in the paper. AI-assisted research and review using OpenAI GPT/Astra and Google Gemini; 161 project modules were replayed in Lean 4.37.1 against pinned cached Mathlib, with 423 axiom reports using standard axioms only. Not human peer reviewed. No priority claim.
-
-### Can a Theoretical Physics Paper Be Formally Verified? The Case of a Small Charged Black Hole
-
-Dong Zhang · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466582 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466582
-
-Can a theoretical physics paper be formally verified? We study this question on our own paper on the first- and second-order motion of a small charged black hole in Einstein--Maxwell theory. The paper was divided into 97 claims with explicit dependencies. Thirty-five claims have algebraic content proved in 94 Lean theorems, and 24 computational claims were recomputed by independent implementations, most of them by newly started AI agents that had never seen the paper or our code. The other 38 claims are definitions, modeling assumptions, results from the literature, and analytic arguments. We describe how a near-zone coefficient matrix was computed twice and then used as an explicit input to Lean proofs of a solvability condition, and how a second-order equation of motion was checked as an identity in a truncated algebra of coordinate jets. We argue that the paper can be verified in part, and that the part that cannot be verified formally can be located exactly. We then divide the 62 claims that are not in Lean into three classes by what keeps them out. The first is finite algebra, which can be checked formally. In this paper, the algebra that builds on the large calculations was…
-
-### A Smaller Winner Is Not a Lost Capability: What Subtask-Level Inverse Scaling in Vision-Language Models Establishes, Why Replay Noise, Below-Chance Answer Mappings and Shared Language Backbones Account for Much of It, and the Controls That Would Make It a Property of Scale
-
-Pranay M. Mahendrakar · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466552 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466552
-
-(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research A 2026 study of 19 open vision-language models in four families reports 375 cases in which a smaller model beats a larger sibling on a benchmark subtask, 13 subtasks on which this recurs in three or more families, and concludes that scale does not uniformly improve multimodal capability. The opposing view holds that aggregate scaling is reliable and that per-item disagreements between any two models are expected. In this analysis the author reviews and synthesises published results to show that the subtask count is a function of five things the "inverse scaling" label runs together: sampling and replay noise at subtask size, selection across many comparisons, the answer mapping on near-chance multiple-choice items, the composition of a released model family, and the elicitation protocol. The same study reports that only 16 of its 10,434 eligible comparisons survive false-discovery correction over all of them, and that replaying identical inputs moves its effect measure by up to 11 points; by the author's count, 274 of the 375 cases fall within that replay spread. Several of its strongest cases involve a…
-
-### Memory as Geometry: Five Hypotheses Tested on the Fisher Simplex. A negative-results working paper
-
-Alex Bilic · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466503 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466503
-
-We state five hypotheses about memory as a deformation of the information metric of a thinking system: (H1) memory in the metric speeds up relearning and shortens paths; (H2) learning is a change of curvature; (H3) memory can drive bifurcations and cognitive phase transitions; (H4) relaxation time diverges before a transition (critical slowing down); (H5) curvature correlates with the depth of a conclusion, renormalization-group flows have universal fixed points, and an order parameter marks phase boundaries. We test H1-H4 in a minimal model on the probability simplex with the Fisher metric, and H1 additionally on a four-expert mixture-of-experts router, all with released scripts. H1 holds in the minimal model (self-gain about -17% in three seeds of 100 instances, with transfer to nearby goals) but is not detectable in the router test (ten seeds, nine configurations). Accumulating gradient statistics, as in AdaGrad-like preconditioners, does not reproduce the effect and slows relaxation; an EWC-like penalty does reproduce it, by a different mechanism (it displaces the equilibria and needs a stored goal). H2 holds in the model: the deformed metric changes the scalar curvature, for…
-
-### Euphon Backchannel-R: Choosing the Listener's Reaction in 98 Languages
-
-Marcello Violini, Lorenzo Nargiso · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466380 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466380
-
-A good listener is not silent: they say "mm-hm" while you explain, "oh no" when you share bad news and "wow" when you got the job. Voice agents can now tell when such a short reaction fits, but rarely which one. We present Euphon Backchannel-R, a 61 M-parameter text model that reads the live transcript of any speech recogniser and chooses one of 14 listener reactions, from a plain continuer to empathy, surprise or a short laugh, or silence, in 98 languages. It is the companion of Euphon VAD-R, which decides from audio when a reaction fits, and it runs on a CPU or in a browser in tens of milliseconds. The model is fine-tuned from mmBERT-small on text written and labelled blind by a large language model for this purpose: no real conversation was used. On everyday news it has never seen, in all 98 languages, it gives a fitting reaction to 85.6% of the lines said in new words, and on ordinary long talk 90.9% of its answers are acceptable to an independent judge. Building it taught us three things that we report in detail. Realistic, unremarkable training talk almost never contains the moments people test first, such as a death or a new job, and a model trained on it answers them with…
-
-### Path-Depth Immunity and Neighbor-Cancellation Vanishing in Average-Degree-Equalized Coalition Games
-
-Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466318 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466318
-
-In average-degree-equalized coalition games on hub-star graphs, replacing parallel P₁ leaf bundles with serial pendant paths P_(ℓ_(w)) (ℓ_(w) ≥ 1) of arbitrary depth ℓ_(w) eliminates neighbor-degree cancellation and splits cores by a sharp degree-excess threshold. Comparing two concrete multi-hub extensions reveals the gap: on the join core P₃ + C₄, growing a non-neighbor P₁ bundle to p_(v₂) = 10 collapses the rim star H_(v₀) into a strict SC(G) blocker, whereas growing serial pendant paths P_(ℓ_(w)) leaves H_(v₀) immune for all ℓ_(w), ℓ_(z) ≥ 1; on the denser core K₄, however, growing a single neighbor path to ℓ₁ = 8 (N = 15) flips H₀ from immune (5Δu₀ = +12) to a strict SC(G) blocker (5Δu₀ = −2). We prove an exact closed-form identity for (d_(C) + 2)(u_(w)(V) − u_(w)(H_(w))) over arbitrary connected cores C and path-depth profiles (ℓ_(w))_(w ∈ V(C)), and establish a Path-Depth Immunity Dichotomy: H_(w) is universally immune across all ℓ_(z) ≥ 1 (z ≠ w) if and only if Δ_(D)⁽⁰⁾(w) ≥ d_(C) + 2. All claims are verified by exact rational arithmetic in Python (83/83 checks: 69 Theorem 1 identity checks across P₄, K₄, P₃ + C₄, and C₈, 11 dichotomy checks, and 3 exhaustive…
-
-### Where to Break Paths to Minimize the Spectral Gap
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466308 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466308
-
-Join pairs of vertices of a tree by new paths. On each path, keep the two end edges and remove one edge in between. Which choices give the slowest averaging on the resulting tree? For small averaging steps this means minimizing the second eigenvalue of the graph Laplacian. For each fixed ε &gt; 0 we give a deterministic polynomial-time algorithm that finds a tree within a factor of 2 + ε of the minimum. Deciding whether the minimum is at most a given threshold is NP-complete even when each added path has four edges and every feasible tree has diameter six. The same holds at diameter eight with pairwise vertex-disjoint added paths of four edges. When the diameter may grow, there is no polynomial-time approximation scheme for finding a tree, even with these disjoint paths, unless P = NP. We also study averaging when each transfer is rounded to a fixed grid. Eventually all transfers stop. The edges used infinitely often give a sharp error bound for periodic schedules with a large enough input range. Changing the breaks can reduce the worst final root-mean-square error by a factor linear in the number of vertices, even at maximum degree five.
-
-### Choosing an Isometry Between Copies of One Compact Space
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466294 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466294
-
-How hard is it to match two copies of a compact space while preserving all distances? We construct one space of infinite binary sequences for which finding a match can be exactly as hard as finding a path through any infinite computable binary tree. Given a program that decides which words belong to the tree, we build a second copy of the space. One algorithm turns any path into a match. Another turns any match into a path. Encoding a path and then decoding the match returns the original path. Every matching problem between computable copies of this space has the same difficulty as one of these path problems. This answers the Medvedev-degree version of Downey and Melnikov's Conjecture 4.15 for nonempty effectively closed sets of binary sequences. We also ask what one algorithm needs to match the fixed space to every copy when its only information about the copy is which finite prefixes occur. In this setting the ability to decide the halting problem is both necessary and sufficient.
-
-### Covering Spanning Trees by Pairs of Incident Edges
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466278 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466278
-
-A pair of incident edges covers a spanning tree if the tree uses neither edge. Suppose a list of pairs covers every spanning tree of a graph. Can we keep at most K pairs and still cover every tree? We prove that this selection problem is ΣP2 -complete, even with the guarantee that the full list covers. Checking whether a given list covers is coNP-complete. Both results hold on complete graphs and also on graphs of treewidth two. In either case we can group the pairs in twos so that the two pairs in each group share one edge and different groups use disjoint sets of edges. If no edge occurs twice, coverage can be checked in polynomial time. The hardness results extend to lists of stars of any fixed size at least two.
-
-### High Smooth Collision Entropy versus Concentration on a Small Set
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466254 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466254
-
-Given a Boolean circuit with N fair input bits, consider the promise that moving at most N −2 of its output probability gives at least t + 1 bits of collision entropy. What is the complexity of testing this condition against different low cases? If the low case puts mass at least 1 − η on at most 2t−1 outputs, the problem is complete for non-interactive statistical zero knowledge under deterministic many-one reductions. On the disjoint finite-length domain, this holds for fixed rational 0 (3/2) ln 2. The hardness holds even for full-support output laws. If the low case instead has at most t − 1 bits of smooth collision entropy, the equal-radius problem is PP-hard and belongs to PPNP . The hardness persists at very close radii and at every fixed finite Rényi order above one. At orders within N −2 of Shannon entropy the equal-radius problem is again NISZK-complete for N ≥ 64. Doubling the low radius at collision order gives a BPPNP algorithm, while full-support NISZK-hardness persists.
-
-### Ordered spins on gain graphs: Reconstruction, positivity and chromatic roots
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466244 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466244
-
-Assign a spin from a finite poset to each vertex of an acyclic gain digraph. An arc succeeds if its head spin dominates its transported tail spin. Counting successes over all targets recovers graphs without balanced shortcuts up to switching and directed isomorphism. One balanced shortcut can prevent recovery. Giving a successful arc weight 2h , where h is its interval size, restores recovery. For each vertex bound N and finite gain group, one integer from a free target of polynomial size suffices. We study two normalized avoidance polynomials, one using all arc subsets and one using only those that meet every directed cut. For a fixed finite gain group and R &gt; 0, requiring the same target to reconstruct all inputs through order N and exclude roots from |z| ≤ R on connected inputs costs 2Θ(N ) points. The lower bound needs only the real interval (0, R) for either model. For ordered rows under two size conditions, the minimum is asymptotic to R2N . We characterize the targets that detect reversal and those admitting a common positive interval free of roots. The latter are antichains with nested point stabilizers satisfying a multiplicity condition. For every fixed target with a…
-
-### Encoding Parallel NP Computations in One Rényi Entropy Profile
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466223 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466223
-
-A circuit's output distribution has a sequence of Rényi entropies. Give each order a pair of thresholds and promise that its entropy is either high or low, with the high orders forming an initial segment. How hard is it to decide whether that segment has odd length? We show that its parity can encode any polynomial-time decision based on a parallel batch of satisfiability queries. The circuit need only generate a uniform random archive and, on a rare independent √ event, replace it with the zero word. At the square output lengths n of the construction, all n threshold pairs are public and half a bit wide. Deciding parity from samples alone can require at least 2n/4 /3 observations. Given the circuit, the problem is complete for randomized polynomial time with one parallel batch of NP queries under bounded-error randomized reductions. At the same list length and a minimum gap of n−3 , sampling suffices for all higher orders if their upper thresholds correspond to collision probabilities of at least n−c for a fixed c &gt; 0. The full problem is then complete for non-interactive statistical zero knowledge under deterministic reductions.
-
-### Minimizing the Largest Flip in Perfect Matching Reconfiguration
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466191 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466191
-
-A flip on an alternating cycle replaces several edges of a perfect matching at once. We minimize the largest number of edges replaced in one flip along a route between two given perfect matchings. Unless P = PSPACE, no polynomial-time algorithm can estimate this minimum from above within a factor of n1−ε for any fixed 0 0 we give a deterministic polynomial-time upper estimate with additive error at most ηn on all bipartite graphs with a perfect matching. The same guarantee holds for the least cap that connects all perfect matchings. We partition the vertices so that few matched edges cross between parts and all matchings with the same crossing edges communicate by small flips. We then use assignment duality to approximate the cost of joining two such classes. For either optimum, fix b = ⌈βn⌉ with rational 0 &lt; β &lt; 1/2. Distinguishing values at most b − g from values at least b takes polynomial time for every fixed positive linear gap and quasipolynomial time for g = ⌈n/ log2 n⌉. It is NP-complete for g = ⌈n1−ε ⌉ with fixed rational 0 &lt; ε &lt; 1, even on connected bipartite graphs of maximum degree five. Finally, allowing six-cycles alongside squares can reduce the shortest route from…
-
-### Proximity for matroid bases with several group labelings
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466182 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466182
-
-Let each element of a finite matroid carry k labels in possibly different abelian groups. A basis is feasible if, in each group, its label sum avoids one prescribed value. We prove that whenever a feasible basis exists, every basis is within 2k (2k 4k )2k − 1 replacements of a feasible basis. The bound is independent of the rank and of the groups. This gives an affirmative answer to the multi-labeled proximity conjecture of Garamvölgyi, Mizutani, Oki, Schwarcz and Yamaguchi. The proof uses a short interval of exchanges when many elements have few possible replacements. Otherwise we can vary the outgoing and incoming elements separately. We also give a finite test for any proposed universal bound using integer spans of basis incidence vectors. In particular, the optimal bound is computable and is unchanged if we restrict the groups to finite cyclic groups of prime-power order.
-
-### Hidden-bits statistical zero knowledge with few opening rules
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466167 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466167
-
-In a hidden-bits proof, only the prover sees the whole random string. The positions it chooses to reveal can tell the verifier something about bits that stay hidden. Does this choice let the prover establish more than it could with a public random string? We show that the two settings give exactly the same class of problems with one-message statistical zero-knowledge proofs when the honest prover chooses among at most four opening rules. The prover can use the whole string to choose a rule. Each rule can adapt to the values it reads and must reveal every bit it reads. The verifier is deterministic, an honest proof succeeds with probability at least 2/3, and a false statement is accepted with probability at most 1/3. The four rules may overlap arbitrarily. Polynomially many rules are allowed if all open a common block, may open one additional shared bit, and otherwise read disjoint groups of positions. The proof starts from a simulated transcript that the verifier accepts. It keeps the opened bits and replaces the missing ones by fair coin flips. With four rules the reconstructed string retains enough randomness on true inputs to distinguish them from false inputs by entropy. An…
-
-### Diligent Reducibility on Cantor Space
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466150 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466150
-
-Two tests on infinite binary sequences may be equally hard even after we specify any finite prefix. Can one algorithm use the second test to answer the first for every prefix? We allow the algorithm to match prefixes by exchanging the two branches at any node of the binary tree. We call the resulting comparison diligent reducibility. We study tests discontinuous only at the all-zero sequence that can be answered by asking once whether a computed sequence contains a one. Suppose that from the position of the first one in the input we can compute a bound on how many more bits matter. In this class we characterize equivalence by one matching of finite tables and a computable change of their entries. Every strict comparison admits a strict intermediate. We also construct a descending chain with no greatest lower bound, even among all total Boolean tests. If one program must supply the reductions to the whole chain, a greatest lower bound exists. All members of the chain have the same ordinary Weihrauch degree on each fixed cylinder.
-
-### Counting revealing records with conditional Kolmogorov complexity
-
-Saman Farhat · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466142 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466142
-
-Two readers receive different sets of numbered records about the same uniformly random string. If one reader saves a block of bits in the length of its shortest description, has it gained one revealing record? Even unopened records can affect the answer. Their numbers may spell a prefix of the string. We study q independent blocks with one record per block and known sampling laws. Each record gained or lost is either reliable for decoding or nearly independent of its block. In our model the error in either case is at most L2−2L /2 for a block of L bits. Shared records may reveal partial information. When all subsets are allowed, the worst-case threshold for rounding to give the right count on every comparison on one draw is 2q bits per block, up to an additive constant at fixed confidence. If readers see either no records or exactly k, the threshold is twice the base-two logarithm of the number of size-k subsets, up to a constant uniform in 1 ≤ k &lt; q. Counting records individually gives the net count for all subsets at a threshold of only 2 log2 q bits up to a constant.
-
-### Excess-Edge Hub-Threshold Shifts and Universal Bilateral Local-Star Immunity in Arbitrary Join Clusters H_k + B_r under avg-EQ
-
-Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466106 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466106
-
-Two 38-vertex all-P₁ join clusters at k = 15, r = 4 illustrate how a single rim chord alters naked-core stability while leaving heavy-hub local-star immunity intact under the average-neighborhood egalitarian (avg-EQ) hedonic game: (K_(1, 11) ⊔ 3K₁) + C₄ (δ = 11) triggers a lower r = 4 hub veto (+58 &gt; 0), whereas adding one rim chord e in (K_(1, 11) ⊔ 3K₁) + (C₄ + e) subtracts 2(N + 1) = 78 from the scaled apex gap and flips it negative (−20 0. All identities (9,463 grid checks), 4 exhaustive connected-coalition SC(G) checks, and 2 boundary contrasts are verified in exact rational arithmetic.
-
-### Division-Free and Constant-Time Cryptographic Building Blocks for Post-Quantum KEM and Signature Implementations: Certified Floor-Reciprocal Arithmetic, Tapered Posit64-Quire512 Lattice Reduction, Oversized-Prime Unit Closure, and Branchless Linear Algebra Across Thirteen Schemes
-
-Andrey Kuvshinov · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25466008 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25466008
-
-This technical note formalizes six division-free, zero-FPU, constant-time cryptographic building blocks originated in the ITB cryptographic engineering project (https://doi.org/10.5281/zenodo.19229395, https://github.com/everanium/itb) and applies them as surgical ISO C99 and register-SIMD replacements (safe-pqc, dedicated to the public domain under CC0-1.0 at https://github.com/everanium/safe-pqc) across thirteen standardized, finalist, and production post-quantum schemes: Falcon / FN-DSA (Pre-FIPS 206), ML-DSA (FIPS 204), OpenSSH sntrup761, all eight NIST Additional Digital Signatures Round-3 finalists (SQIsign, MAYO, UOV, QR-UOV, SNOVA, SDitH, MQOM, and FAEST), and the NIST Round-4 code-based KEMs BIKE and Classic McEliece. First, the shared arithmetic core unifies 65-bit restoring 64-by-64 and normalized 128-by-64 unsigned integer division (carry | (borrow ^ 1) through opaque register barriers) with SplitRank single-correction certified floor reciprocals (M = floor(2^(W+s) / D), satisfying 0 0 DIV), QR-UOV (123-319 -&gt; 0 ARM64 UDIV), SQIsign (95 -&gt; 0 DIV / libgcc sites), SNOVA (19-54 -&gt; 0 UDIV / TINYMEM DIV), SDitH (28 -&gt; 0 DIV and zero libm float calls), FAEST (13 -&gt; 0 DIV),…
-
-### The Informational Seed: Recursive Process Cosmopsychism, Arithmetic-Geometric Forms, and Decentralized Formal Verification
-
-Ronin O'Donnchadh · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25465960 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25465960
-
-This paper introduces the open-source Lean 4 codebase (RPC + VAJRA) as an unconstrained, goal-agnostic "truth seed" engineered for local, sovereign execution on personal consumer hardware. Rather than relying on centralized compute clusters or opaque black-box models, the framework compresses foundational metaphysical and mathematical axioms into a zero-dependency kernel (CoreSeed.lean). We detail full deployment architectures and hardware benchmarks across three tiers: mobile aarch64 devices (via Termux with pre-compiled .olean caching and single-board computers like the Orange Pi 5 Plus), unified-memory Apple Silicon systems, and high-throughput x86_64 Linux workstations optimized for local neural-symbolic proof search.
-
-### Synchronized rankings of generalized Collatz maps: a dichotomy, and a barrier for automatic well-founded orders in every base
-
-Hiroyuki Nashida · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25465940 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25465940
-
-Preprint. We show that in no base k &gt;= 2 does the shortcut Collatz map T descend at every integer above 2 along a transitive, well-founded relation recognized by a finite automaton reading base-k digits of two numbers in parallel (a k-automatic relation). The same holds for the return maps of T to unions of residue classes modulo 2^c containing the odd numbers, among them the Syracuse map, for descent within r steps above a threshold, and, by a written proof, for automata aligning the leading digits. In the bases 2^e, the result for T is due to Mangano and, for irreflexive relations, to an rStation preprint; that for return maps follows from a quantitative theorem of Mangano. We also bound excursions linearly for ranking functions with automatic graph along maps shrinking by at most a constant factor, and show that a generalized Collatz map branching modulo M into affine maps (Ax+b)/d, with A prime to M and d | M, has a ranking function with automatic graph and finite fibres if and only if its abstraction graph has neither an expanding nor a neutral cycle, in any base, and if and only if it has one definable in Presburger arithmetic. Our theorems, except the leading-digit one,…
-
-### Integrating Edge Computing, Internet of Things, and Artificial Intelligence for Intelligent Monitoring of Critical Infrastructure: A Research Framework
-
-AbdulHalim AbuAskar · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25465754 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25465754
-
-Critical infrastructure increasingly depends on interconnected digital technologies, operational systems, and distributed monitoring platforms. The Internet of Things (IoT), edge computing, cloud computing, and artificial intelligence (AI) offer opportunities to improve infrastructure visibility and decision-making, but integrating them in critical environments raises challenges involving latency, connectivity, cybersecurity, interoperability, data governance, and resilience. Cloud platforms provide scalable processing and storage, yet relying only on remote processing may not meet the needs of latency-sensitive or connectivity-constrained settings. Edge computing moves selected processing closer to devices and assets, and AI can support anomaly detection, event classification, and forecasting across both environments. Existing research has examined edge architectures, IoT security, and AI at the edge largely as separate topics. This paper proposes a research framework for examining how IoT sensing, edge processing, AI analytics, and cloud services can be combined, with security and operational governance applied across all layers. The study is designed as a systematic literature…
-
-### Maximum lengths of monochromatic arithmetic progressions in generalized Thue-Morse words for all alphabet sizes
-
-Yufeng Liu · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25465459 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25465459
-
-For every integer alphabet size L ≥ 2, every integer n ≥ 1, and every fixed point of the length-L cyclic generalized Thue–Morse substitution u ↦ (u+0)(u+1)…(u+L−1) (mod L), we determine both the exact maximum length A(Ln − 1) and the overall maximum max1 ≤ d &lt; Ln A(d) of monochromatic arithmetic progressions: both equal Ln + 2L if L | n and Ln otherwise, with A(d) ≤ Ln for every 1 ≤ d &lt; Ln − 1. This proves a conjecture of Aedo, Grimm, Mañibo, Nagai and Staynova (J. Combin. Theory Ser. A 203 (2024), 105831, Section 3.4.1, after Proposition 30) for all integer alphabet sizes L ≥ 2, settling the remaining composite cases L ≥ 4, and extends Parshina's prime-alphabet theorem (WORDS 2017 / arXiv:1811.03884, Theorem 1) to all composite L. We also include a direct digit-sum proof of overlap-freeness of the generalized Thue–Morse word for all L ≥ 2. Version 2 extends Version 1 (which settled A(Ln − 1)) by adding overlap-freeness, the bound A(d) ≤ Ln for all 1 ≤ d &lt; Ln − 1, the full maximum over 1 ≤ d &lt; Ln, and the corresponding Lean 4 formalization. Lean 4 formalization: https://github.com/wray-lee/oeis-conjectures-lean, commit 26b50484a1fd95b85d1e063bbffebf6dc4692d07 (Proofs/GTMAP.lean,…
-
-### Fixed-function direct sum fails in number-on-forehead communication
-
-Shiwei Chen · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25460839 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25460839
-
-Abstract unavailable.
-
-### Fixed-function direct sum fails for total Boolean functions in randomized communication
-
-Shiwei Chen · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25460677 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25460677
-
-Abstract unavailable.
-
-### Loop or Drop? v3 Fairness Follow-Up: Layer Selection, Learning-Rate Selection, and Training-Compute Matching
-
-Hamjeth Misree · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25460376 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25460376
-
-Preregistered fairness follow-up to Loop or Drop? This study selected the least-damaging six-layer removal block before training, selected each arm's learning rate on validation data, and compared parameter-matched and training-compute-matched controls. In the parameter-matched primary comparison, loop minus drop loss was +0.0022 nats (97.5% interval [+0.0009, +0.0034]), favoring the drop-only arm. Against the drop-only arm trained for 1.25 times as many steps, the difference was -0.0076 nats (97.5% interval [-0.0103, -0.0048]), favoring the looped arm. Both effects are inside the preregistered practical margin of plus or minus 0.02 nats. This record is a separate v3 result report, not a replacement for the original v1 paper.
-
-### Cutting the Training Cost of Tabular Classifiers Without Losing Accuracy: An Empirical Study of Early Stopping, Feature Pruning and Data Subsampling on 207,000 YouTube Trending Records
-
-Mohammed Rayyan Shajahan · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25460069 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25460069
-
-Practitioners often train larger models on more data than a task needs, paying in time, memory and energy for accuracy they never use. We measure how much of that cost can be removed from a realistic tabular classification task without a meaningful loss in accuracy. Using 207,142 video–country records from the public Trending YouTube Video Statistics dataset (10 countries, November 2017 to June 2018), we predict whether a video that has just entered a trending list will finish in the top quarter by views, using only first-day signals and a strictly time-ordered train/test split. We compare random forests, logistic regression and histogram gradient boosting, and study four levers: early stopping, data subsampling, importance-guided feature pruning and reduced numeric precision. All timings are medians of five interleaved runs. Early stopping alone made gradient boosting 5.7× faster (49.6 s to 8.6 s) with an AUC change of −0.0001. Ten percent of the training rows reach 99.8% of full-data AUC, and five of 21 feature groups carry almost all the signal. Combining early stopping, the top five feature groups, 25% of the rows and 32-bit floats trained 6.3× faster than a 300-tree random…
-
-### Approximate Attention Rank and State Dimension in Transformer Retrieval
-
-Zhonghan Wang · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25459281 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25459281
-
-How many attention patterns are needed to retrieve D ≥ 2 minima over the same T tokens? We center the data probabilities of every query and head in one run and stack the rows across layers. Let δ_T be the supremum over inputs of the distance to rank less than D in maximum row ℓ₁ norm. For two layers, a fixed nondegenerate target and fixed polynomial budgets on parameters and second-layer inverse temperature, uniform error E at row dimension n satisfies E + C Q_* δ_T ≥ c/n² for n² ≤ Tᵃ, 0 &lt; a &lt; 1, where Q_* measures downstream amplification. At error T^(−a), even input-dependent fits with Q_* δ_T = O(T^(−a)) force n = Ω(T^(a/2)). With sufficient polynomial budgets, uniform attention matches this rate, whereas one head with D directions and positions suffices at constant dimension. The compact archive contains the preprint, TeX source, replication scripts, tables and a restoration tool. The full archive includes 2,565 stored evaluation records. Download it at https://github.com/Wangzhonghan311/attention-rank/releases/download/v5.3/attention-rank-v5.3.zip (SHA-256 2fbf880ba57d7ee3286c1f8afd14001790042d752eb5ae8757f9493a993f48c8). In experiment A, 299 of 870 fits missed the criterion…
-
-### What Can Tile Counts Tell Us about Post Correspondence?
-
-Xu Cao, Wenxuan Xiao · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25458860 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25458860
-
-Prescribing every tile count makes membership in the count set of a correspondence language decidable by finite search. Prescribing just two counts can encode an arbitrary computably enumerable set, while every single count is ultimately periodic. More generally the projections onto d counts are precisely the computably enumerable additive submonoids of ℕᵈ. We characterize exactly the triples of table size, joint group rank and dimension for which the full count set can fail to be semilinear. On one family, semilinearity is Σ⁰₂-complete for full counts and Σ⁰₃-complete after projection to two coordinates.
-
-### The Dynamics of a Unique Infinite Post Correspondence Solution
-
-Xu Cao, Wenxuan Xiao · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25458837 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25458837
-
-A unique infinite solution of a nonerasing Post correspondence table is computable. Its windows need not have simple statistics. Given a nonempty one-sided subshift with Π⁰₂ language, we construct a table whose unique solution has an orbit closure containing two disjoint copies of the subshift. These copies and finitely many fixed points carry all invariant probabilities. The entropy is exactly that of the prescribed system. Consequently the entropies of such orbit closures are precisely the finite nonnegative reals right-c.e. relative to the halting set. Two symbols of lookahead from either end distinguish each row.
-
-### Five States and One Twist in Doubly Twisted Conjugacy
-
-Xu Cao, Wenxuan Xiao · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25458822 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25458822
-
-Given two immersions of roses U, V, the equation U(x)c = dV(x) is decidable in polynomial time. Requiring the solution to move one state to another in a five-state permutation automaton makes the problem PSPACE-complete. Hardness holds for xc = cσ(x) with σ a letter permutation and c a positive word without repeated letters. At fixed source rank arbitrary rational constraints admit a polynomial algorithm. Allowing general embeddings changes even the unfiltered problem: for two fixed embeddings into the free group of rank two, one with finite-index image, a single varying power of a basis letter as twist suffices for undecidability of nontrivial stabilizer.
-
-### Gaps that do not grow with the number of black cells: a skeleton procedure for Langton's ant with separated black cells
-
-Kenichi Osaki · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25454564 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25454564
-
-Before Langton's ant is captured by its highway, its orbit is a sequence of arrivals, legal runs reaching length 22, separated by gaps; a gap is counted by its new cells. Paper 4 [P4] asked for a bound F(B) on every gap of every configuration with B black cells (T2), proved F(1) = 159, and left T2 open for B ≥ 2. This paper does not attack T2. It asks instead for configurations of every size whose gaps do not grow with B, described by a condition that can be checked from the initial configuration alone. What we prove: A skeleton procedure. From the positions of B black cells far from the origin, a finite procedure builds a skeleton: the blank highway meets blacks one at a time (some blacks may never be met), and each meeting is looked up in a table of 22 local events computed once. The procedure never runs the ant. It either passes or fails. Theorem 5.1 (tracking). If a configuration passes, the ant follows the skeleton. Each meeting is a rotated translate of a table event, the ant is captured, and the largest gap is max(61, the largest table gap used). The table gaps are at most 100, so the bound does not depend on B. Lemma 6.3 (window lemma). For a family built by repeating a…
-
-### Receipts, Not Logs: Offline-Verifiable Run Records for AI Agent Coordination
-
-Alex Chernysh, Aditya Pathak, Sahil Mathur · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25415770 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25415770
-
-Bernstein is an open-source governance layer for AI agents. It records decisions in a hash-chained journal and can sign a run receipt with Ed25519. With a pinned public key, an offline verifier can check that the signed fields are unchanged. This does not establish actual execution, timing, completeness, finality or agreement with a separately supplied journal. We evaluated one commit (3a742131) on one host using a scripted mock demonstration and six real coding-agent runs. Two runs ended with status completed while a commit fixing two tasks remained unmerged in each. A third recorded neither an agent's forced termination nor the salvage of its edit. On a 23-row journal from a real run, the journal check alone detected all 23 payload edits and 22 adjacent swaps. All 23 rechains (edits with downstream hashes recomputed) and 22 truncations passed. Comparing the head and count with the original signed receipt exposed all 45. No shipped command makes this comparison. On a subset of three rechains and three truncations, replay with the operator's audit key detected all six changes. So did each local anchor for the original head (RFC 3161 and an RFC 6962-inspired log). By code…
-
-### Strong Grobner Quotient Leakage, Hensel Multi-Claim Batching Blowup, and Non-Grid Smith Normal Form Kernels over Composite Rings
-
-Henry Chan Jung · 2026-12-21 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25290486 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25290486
-
-Building on the univariate and multivariate polynomial-commitment analyses of doi:10.5281/zenodo.24942156 and its non-grid Gröbner and linear-batching extensions, we remove three remaining structural restrictions over composite rings ℤ/nℤ (n = _=1^t p_^e_): (1) lifting non-grid Gröbner quotients from fields F to ℤ/nℤ, (2) extending linear (2-claim) ring batching to general degree-d polynomial (m = d + 1-claim) batching, and (3) extending Kronecker Smith Normal Form (SNF) kernel formulas from axis-aligned product grids to arbitrary non-grid integer domains Ω ⊂ ℤ^(k). First, on the scaled triangle T_(a) = {(0, 0), (a, 0), (0, a)} ⊂ (ℤ/nℤ)² with g:= gcd (a, n) &gt; 1, the monic field Gröbner basis G_(ℚ) = {XY, X² − aX, Y² − aY} fails to generate I_(ℤ/nℤ)(T_(a)): the coefficient-divisor elements (n/g)X and (n/g)Y vanish on T_(a) modulo n while remaining nonzero in normal form, and adjoining them yields a strong Gröbner basis with staircase kernel order g². Second, for m-claim polynomial batching f(γ) = ∑_j=0^d c_j γ^j 0 n, (γ − r)^(d) modulo p^(e) admits exactly p^(e − ⌈e/d⌉) roots (all units when p ∤ r); over n = ∏_(ℓ)p_(ℓ)^(dk_(ℓ)), this yields n^(1 − 1/d) unit roots (15 unit roots…
-
-### Rancang Bangun Sistem Manajemen Tugas Karyawan Berbasis Web pada PT Alhaadi Gading Sejahtera
-
-Irvan Fadillah, Popon Handayani · 2026-12-21 · Media Teknologi dan Informatika
-
-DOI 10.31294/mti.v3i2.13251 | openalex | License cc-by-sa
-
-https://jurnal.bsi.ac.id/index.php/mti/article/view/13251
-
-Abstract unavailable.
-
-### Adaptive Learning and Ethical Reasoning for Intelligent Systems: Performance, Fairness and Transparency Under Concept Drift
-
-Sudhir Singh Baghel, RUCHI SHARMA · 2026-12-21 · Journal of Ultra Scientist of Physical Sciences Section B
-
-DOI 10.22147/jusps-b/381001 | openalex | License cc-by-nc-sa
-
-https://doi.org/10.22147/jusps-b/381001
-
-Abstract unavailable.
-
-### A latency-aware lightweight machine learning framework for intrusion detection in IoT network traffic: leakage-aware evaluation and ESP32 enforcement validation
-
-Yaseen Alduwayl, Abdullah Alessa, Ahmed Aljughaiman · 2026-12-21 · Scientific Reports
-
-DOI 10.1038/s41598-026-84391-5 | openalex | License cc-by
-
-https://doi.org/10.1038/s41598-026-84391-5
-
-For Internet of Things (IoT) networks, lightweight intrusion detection systems have to consider a tradeoff between detection quality, latency and resource consumption. In this work, the following classifiers, namely, decision tree (DT), random forest, logistic regression, and XGBoost classifiers are evaluated on ToN-IoT with training-only preprocessing, duplicate auditing, and endpoint-pair-disjoint partitions. The original latency-selected Top-15 DT achieved a grouped-test F1-score of 0.9156, compared with 0.9963 for the random-split reference model. The distributed denial-of-service (DDoS) and denial-of-service (DoS) recalls were 23.56% and 28.23%, respectively. The second attack-aware selection experiment was conducted with the predictions from the grouped training-fold only, and a 53-feature DT with 169 nodes and a threshold of 0.35 was selected. On the previously examined 58,041-record holdout, it attained F1=0.9501, DDoS recall=96.75% and DoS recall=87.62%, at the expense of specificity (71.90%). The native C++ implementation on the ESP32 reproduced all 58,041 locked reference predictions, with a mean classifier-only inference latency of 17.02 $$\mu $$ s for the full…
-
-### A dual-channel deep learning model for rapid diagnosis and Gleason grading of prostate cancer
-
-Liang Huang, Shusuan Jiang, Zhirui Fan, Hong Shan, Zhiwei Yang · 2026-12-21 · Scientific Reports
-
-DOI 10.1038/s41598-026-71985-2 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1038/s41598-026-71985-2
-
-Abstract unavailable.
-
-### Integrating Domain‐Specialized Language Models With Artificial Intelligence Measurement Tools for Deterministic Control of Atomic‐Resolution Scanning Probe Microscopy
-
-Zhuo Diao, Kouma Matsumoto, Linfeng Hou, Masahiro Ohara, Hayato Yamashita, Masayuki Abe · 2026-12-20 · Advanced Intelligent Systems
-
-DOI 10.1002/aisy.70684 | openalex | License cc-by
-
-https://doi.org/10.1002/aisy.70684
-
-Self‐driving laboratories (SDLs) based on large language models promise to transform scientific discovery through general experimental automation. However, realizing this vision on precision platforms remains challenging, requiring deterministic execution and effective domain adaptation under strict physical constraints. This work addresses these requirements with a framework in which domain‐specialized small language models control scanning probe microscopy (SPM) by orchestrating pre‐validated artificial intelligence‐driven measurement modules through a defined interface instead of generating code. Online, atomic‐resolution SPM experiments at room temperature are demonstrated, covering instruction‐level control and multistep experimental planning. Fine‐tuning enables a compact local model to reach 99.3% and 85.3% command accuracy on held‐out queries in instruction‐level control and multistep planning, respectively, far exceeding a cloud‐based general‐purpose model without domain adaptation in planning. A larger general‐purpose model supplied with retrieved examples reaches a comparable accuracy, but consumes about ten times more energy per query. Error analysis shows that both…
-
-### SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting
-
-Jiyong Kim, Shuang Song, Ronjgun Qin · 2026-12-20 · ISPRS Journal of Photogrammetry and Remote Sensing
-
-DOI 10.1016/j.isprsjprs.2026.11.053 | openalex | License cc-by
-
-https://doi.org/10.1016/j.isprsjprs.2026.11.053
-
-Gaussian Splatting has been recently explored for satellite 3D reconstruction, demonstrating flexibility and efficiency in representing radiometrically diverse satellite scenes. However, the limited top viewpoint of satellite imagery results in insufficient supervision on building facades, leaving surface holes and degraded visual fidelity. Generative refinement, which leverages pretrained generative priors to iteratively refine and update the rendered images used as supervision targets, has recently been investigated to improve the visual fidelity of Gaussian-rendered images. However, since these models refine each view independently, the resulting images can generate hallucinations and break photo-consistency, leading to geometric degradation. To address these limitations, we propose SatSplatDiff, which aims to minimize geometric degradation prevalent in generative refinement. Building on photogrammetric digital surface model (DSM) initialization and 2DGS-based shadow casting established in our prior work SatSplat, we first introduce monocular depth supervision and multi-scale geometric refinement to establish a geometrically accurate and well-regularized surface…
-
-### Sharp Rademacher Bounds for ReLU Networks via Pairwise Area Contraction
-
-Anonymous · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25433209 | openalex | License cc-by
-
-https://zenodo.org/records/25441906/files/ray-e60b778230f89139.pdf
-
-For scalar bias-free ReLU networks with bounded product of Frobenius norms, the empirical Rademacher complexity has the same worst-case order as for linear predictors. The supremum includes all finite depths and widths simultaneously. The argument combines pairwise area contraction with comparison of Gaussian processes. Anonymous independent preprint. OpenAI GPT-6.3 Astra agents developed the arguments, wrote the manuscript and performed mathematical and computational checks. The paper has not undergone human peer review. No conference acceptance is claimed. Two-column ICML-style preprint. No conference submission is implied.
-
-### Optimizing deep learning approaches for avian acoustic monitoring in tropical urban soundscapes: evaluating CNN design choices and biodiversity assessment performance
-
-Melissa Ardila‐Villamizar, Jaime A. Garizábal‐Carmona, Laurence Helene De Clippele, Davide M. Dominoni · 2026-12-20 · Ecological Indicators
-
-DOI 10.1016/j.ecolind.2026.116064 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1016/j.ecolind.2026.116064
-
-Abstract unavailable.
-
-### Sosialisasi dan Pelatihan Sistem Pendukung Keputusan Berbasis Explainable Boosting Machine untuk Penjurusan Siswa di SMKS Karya Pulang Pisau
-
-Septian Geges, Nova Noor Kamala Sari, Widiatry Widiatry, Novera Kristianti, Ressa Priskila, Efrans Christian, Purmasari Purmasari · 2026-12-20 · I-Com: Indonesian Community Journal
-
-DOI 10.70609/icom.v6i4.11710 | openalex | License cc-by
-
-https://ejournal.uniramalang.ac.id/i-com/article/download/11710/6505
-
-Penentuan jurusan siswa baru di SMKS Karya Pulang Pisau pada program keahlian Teknik Komputer dan Jaringan (TKJ) serta Bisnis Daring dan Pemasaran (BDP) masih dilakukan secara konvensional dan subjektif sehingga berisiko menimbulkan ketidaksesuaian antara kemampuan akademik siswa dan kompetensi jurusan. Kegiatan ini bertujuan meningkatkan pemahaman dan keterampilan guru dalam memanfaatkan sistem pendukung keputusan berbasis web yang mengimplementasikan algoritma Explainable Boosting Machine (EBM) untuk klasifikasi kesesuaian jurusan. Metode yang digunakan meliputi sosialisasi, pelatihan hands-on, workshop interpretasi hasil, pendampingan implementasi, evaluasi melalui kuesioner awal sebelum melihat sistem dan kuesioner akhir setelah penggunaan sistem yang melibatkan 34 siswa (31 respons awal, 29 respons akhir, dan 26 pasangan). Hasil kegiatan menunjukkan rata-rata jawaban benar pada uji pemahaman setelah menggunakan sistem sebesar 82,1% (kategori tinggi), rata-rata keyakinan siswa terhadap pilihan jurusan meningkat dari 79,62 menjadi 83,46 dengan N-gain 0,19 (kategori rendah), respons terhadap sistem memperoleh rata-rata 3,51 dari skala 5 pada 12 butir (kategori baik).
-
-### DATACLIM: Data Cleaning, Imputation and Transformation
-
-Otoniel Sánchez-Marín, José Hernández-Torruco, Betania Hernández-Ocaña, Oscar Chávez-Bosquez · 2026-12-20 · International Journal of Combinatorial Optimization Problems and Informatics
-
-DOI 10.61467/2007.1558.2027.v18i2.1542 | openalex | License cc-by-nc-nd
-
-https://ijcopi.org/ojs/article/download/1542/694
-
-Abstract unavailable.
-
-### Terminal Position Effects in Extended AI Agent Chains (Revised)
-
-Ahmad A · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25463746 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25463746
-
-ARCS Paper 20 (Revised). Version 2.0 supersedes Version 1.0. The depth compounding claim has been withdrawn. Terminal model identity is the primary determinant of chain outcome. The depth curve reported in Version 1.0 was confounded with terminal model identity.
-
-### Identifier Stability Is Not Referent Stability: Failures of Attribution in Behavioural AI Evaluation
-
-Ahmad A · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25463686 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.5281/zenodo.25463686
-
-Abstract unavailable.
-
-### Discrete Stochastic Descent on Non-Equilibrium Variational Landscapes: Smoothness Bounds, Bounded-Noise Stationary Regimes, and Resolution of the Zero-Variance Stagnation Paradox
-
-Rui Nuno Vieira Teixeira · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25434233 | openalex | License cc-by
-
-https://zenodo.org/records/25434234/files/99_Discrete_Stochastic_Descent_on_Non_Equilibrium_Variational_Landscapes.pdf
-
-In theoretical optimization and mathematical physics, continuous-time gradient flows guarantee unconditional monotonic dissipation, whereas applied computational systems operate via discrete-time stochastic recursions corrupted by finite-sample and thermal noise. Addressing the Zero-Variance Stagnation Paradox—the critique that minimizing landscape variance freezes a system into an unadaptive state—this paper proves finite-sample unbiasedness for an empirical variance regularizer and derives a discrete β-smooth stochastic descent bound under admissible step sizes (0 0), structurally analogous to quantum zero-point ground-state energy.
-
-### Shallow Approximation of Order Statistics from Extremes to the Median
-
-Anonymous · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25432938 | openalex | License cc-by
-
-https://zenodo.org/records/25432939/files/quantiles-bc1c02cd59495c0d.pdf
-
-For uniform independent inputs we compute the limiting mean squared errors between successive polynomial widths for one hidden ReLU layer approximating an interior sample quantile. For the median, improving on order n to the power -3/2 requires superpolynomial width. We also give bounds for intermediate ranks and relative error thresholds for fixed ranks from the extremes. Anonymous independent preprint. OpenAI GPT-6.3 Astra agents developed the arguments, wrote the manuscript and performed mathematical and computational checks. The paper has not undergone human peer review. No conference acceptance is claimed. Two-column ICML-style preprint. No conference submission is implied.
-
-### The Gameplayer Triad: Long-Term Memory Gameplay via Strong Planners, Evidentiary Memory, and High-Framerate Small Models (Bilingual Preprint, Formal Spec, Reference Protocol &amp; 26,597-Step Empirical Telemetry)
-
-Wenyu Yang · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25432074 | openalex | License cc-by
-
-https://zenodo.org/records/25432075/files/Gameplayer-Triad-zh.pdf
-
-Bilingual (English/Chinese) systems preprint, formal state-machine specification (SPEC.md), zero-dependency Python 3.10+ reference protocol (src/gameplayer_triad/), 11 normal and adversarial anti-poisoning conformance vectors, and reproducible empirical telemetry establishing that a Strong Slow-Loop Planner + an Evidentiary Memory Gate + a High-Framerate Small Model suffice to form a long-term memory gameplayer AI. Empirical validation spans: (1) an audited 26,597-step (322,264 SHA-256-verified frames, 32,412 engine events) Mineclonia 0.124.1 survival campaign defeating the Ender Dragon and returning alive at Level 68 (with full disclosure of 105 checkpoint reloads and 30 early continuity exceptions); (2) a 7-hour (3,340-step) Nether latency attribution proving hypothetical 0 ms weak-model inference caps speedup at 1.11× without spatial and stopping memory; (3) 80 seed-and-frame-paired ablations across MiniWorld (50.0% → 60.0%, +7 wins / 0 regressions, exact two-sided McNemar p = 0.0156, −3.64% motor inputs and −0.56% total VLM calls including +60 reflection queries) and Crafter (combined 52.5% → 62.5%, p = 0.0215); and (4) an out-of-distribution negative result on discrete…
-
-### Kymora: High-Throughput Batch and Anchor-Stabilized Incremental Streaming Time-Series Feature Extraction in Rust and Python
-
-Aamod Kumar · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25428808 | openalex | License cc-by
-
-https://zenodo.org/records/25428809/files/Kymora.pdf
-
-Python time-series feature extraction pipelines routinely spend orders of magnitude more wall-clock time and memory on data reshaping, defensive copies, Global Interpreter Lock (GIL) contention, and repeated per-window recomputation than on the underlying arithmetic. We describe Kymora, an MIT-licensed Python package backed by a native Rust core that addresses these bottlenecks directly: (i) read-only borrowing of contiguous NumPy float64/float32 buffers via PyO3 with no input copy, (ii) GIL-free work-stealing batch execution over Rayon with an inline sequential fallback below a dynamic work threshold, (iii) a fused single-traversal pipeline for a curated 33-feature catalog (core33) alongside nested profiles (minimal: 10, extended: 143, full: 543), (iv) bounded O(T × L) worker scratch memory, and (v) an online sliding-window engine (StreamingExtractor) stabilized via anchor-shifted power sums and a dual periodic/drift re-anchoring guard. On parity-gated equal-feature benchmarks (1,000 × 500 Gaussian series, 16 threads, single-machine exploratory Windows 11 laptop), Kymora outperforms matched Numba (33 features), NumPy (33), TSFEL (13), and tsfresh (13) baselines by 6.0×, 165.1×,…
-
-### BIOMETRIK MA'LUMOTLARNI SUN'IY INTELLEKT ASOSIDA TAHLIL QILISH VA KIBERHUJUMLARDAN HIMOYALASH
-
-Tojiyev Ma'ruf Ruzikulovich, Shohrux Norqo'zi o'g'li Sariyev, Asliddin Faxriddin o'g'li Almardonov, Shaxboz O'ralboy o'g'li Qosimov · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25428132 | openalex | License cc-by
-
-https://zenodo.org/records/25428133/files/346.%20Tojiyev,%20Sariyev,%20Almardonov,%20Qosimov%202354-2365.pdf
-
-Maqolada yuz tasvirlari asosida ishlaydigan biometrik autentifikatsiya tizimlarida ma'lumotlarni himoyalashning ikki o'zaro bog'liq, biroq vazifasi jihatidan farqli mexanizmi taklif etiladi. Birinchi mexanizm biometrik xususiyatlardan shakllantirilgan shablonni qo'shimcha kriptografik himoya bilan saqlash va uzatishga qaratilgan. Ikkinchi mexanizm fotosurat yoki video orqali taqdim etish, yuz morfingi, sun'iy yaratilgan tasvir va ruxsatsiz kirish urinishlarini aniqlab, xavfsizlik choralarini ishga tushirishni nazarda tutadi. Yondashuvda tasvirning teksturaviy, statistik, chastotaviy va lokal strukturaviy belgilari tahlil qilinadi; biometrik shablon autentifikatsiyalangan shifrlash usuli bilan himoyalanadi; kalitlarni boshqarish esa biometrik tasvirning o'zidan bevosita kalit yasashga emas, alohida kriptografik boshqaruv mexanizmiga tayanadi. Sun'iy intellekt moduli tasvir manipulyatsiyasi va autentifikatsiya kontekstidagi anomaliyalarni baholaydi. Maqolaning ilmiy-amaliy ahamiyati biometrik ma'lumotning maxfiyligi va yaxlitligini ta'minlash bilan soxta biometrik taqdimotlarni aniqlash vazifalarini yagona himoya arxitekturasida, lekin alohida mexanizmlar sifatida ko'rib chiqishdan…
-
-### How far one deletion can change the neighbor-locating chromatic number
-
-Yik Chun (Matthew) Fong · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25424142 | openalex | License cc-by
-
-https://zenodo.org/records/25424143/files/Fong-neighbor-locating-deletion.pdf
-
-We answer Question 3 of "On locating and neighbor-locating colorings of sparse graphs": deleting a vertex lowers the neighbor-locating chromatic number by at most 1 and can raise it by any amount, with largest possible rise ⌊(n − 2)/2⌋ on n ≥ 3 vertices; deleting an edge changes it by −1, 0, 1 or 2, and each value occurs. The results are machine-checked in Lean 4 with Mathlib. The proof was found with an AI-assisted pipeline (see the note). Code: github.com/matthewfongappdev-lgtm/neighbor-locating-coloring-deletion
-
-### Sharp Last-Iterate Forgetting Laws and Bit-Time Streaming Lower Bounds in Linear Regression
-
-Peiwei Wu, Qian PENG · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25423204 | openalex | License cc-by
-
-https://zenodo.org/records/25425668/files/main.pdf
-
-For T,d ≥ 2, consider T jointly realizable linear tasks in dimension d, with operator norms and minimum common solution norm at most one. Nearest-solution projection starts at zero. Forgetting F_k is the mean squared residual at the last iterate over all k visits, counting repeats. For each k ≥ 2, the supremum of E[F_k] over instances fixed before sampling is Θ(1/k) under uniform independent visits, a uniform permutation prefix (k ≤ T), or independent uniform reshuffling with a possibly incomplete last epoch. The reshuffling proof compares the mean displacement operator of an epoch to its mean defect. For a fixed cycle after n ≥ 1 passes and any additional prefix shorter than T, the supremum of forgetting over instances with at least one kernel of dimension at most q, 1 ≤ q ≤ d, is Θ(min{1, T min(T,q)/n}). Coupled real projections attain this order; q = d gives the unrestricted law. For d ≥ 32 and 0 d/4 and N + (M_1 + ... + M_{N-1})/d² ≥ c_K d log(1/ε), where M_i caps persistent bits after pair i. Staggered block boundaries yield this charge even with bounded stopping and uncompressed access to the current pair. For standard Gaussian rows and a budget M ≥ C d log(d/ε) fixed…
-
-### Multiset-Hamming Stability and Unbounded Fixed-Budget Horizon Sensitivity in Weighted Graph Burning
-
-Henry Chan Jung · 2026-12-20 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25421649 | openalex | License cc-by
-
-https://zenodo.org/records/25421651/files/Jung_2026_multiset-hamming-stability-unbounded-fixed-budget.pdf
-
-In re-anchored weighted graph burning, the minimum re-anchoring budget q_(𝒜)^(*)(k) is known to violate 1-Lipschitzness with respect to the horizon parameter k. We investigate stability with respect to perturbations of the spine–schedule pair 𝒜 = (U, π) itself, governed by the permutation–Hamming metric d̃_(H)(X, Y):= min_(σ ∈ S_(L))d_(H)(X, σ(Y)). We prove a sharp structural dichotomy: (i) Multiset-Hamming Stability, via the exact ℓ₁-multiplicity identity d_H(X,Y)=(1)/(2)∑_v∈ V|μ_X(v)-μ_Y(v)|, the budget q_(𝒜)^(*)(k) is 1-Lipschitz in d_H(A(k),A(k)), yielding shifted-horizon duality k_A^*(q+δ)≤ k_A^*(q) and a Layer-Cake Area bound |Area_A(k_0)-Area_A(k_0)|≤δ·(K_max-k_0); yet (ii) Unbounded Fixed-Budget Sensitivity, for every m ≥ 2, c_(r) ∈ {1, …, m}, and W ≥ m + 1, an m-vertex weighted star H_(m, W) with b_(w)(H_(m, W)) = m exhibits a single-coordinate spine perturbation (δ = 1) that leaves k^(*)(0) and the Layer-Cake Area unboundedly amplified by W − m + 1, attaining exact equality in the Layer-Cake Area stability bound. Pure-integer dual-solver verification confirms all inequalities across 6 diverse weighted graphs and 6 star instances.
-
-### Концептуальные основы построения квалиметрической модели и системы метрик для оценки качества и воспроизводимости результатов работы генеративных нейросетей
-
-Ekaterina Bykova, Алтынгуль Хаймулдинова · 2026-12-20 · InterConf
-
-DOI 10.51582/interconf.19-20.12.2026.038 | openalex | License cc-by-sa
-
-https://interconf.openpubarchive.com/index.php/2709-4685/article/download/647/642
-
-Abstract unavailable.
-
-### Performance Evaluation of Microsoft MPI (MS-MPI) Technology for Parallel Computing in Distributed Memory Systems
-
-Anastasiia Naboka, Olena Oliinik · 2026-12-20 · InterConf
-
-DOI 10.51582/interconf.19-20.12.2026.037 | openalex | License cc-by-sa
-
-https://interconf.openpubarchive.com/index.php/2709-4685/article/download/646/641
-
-Abstract unavailable.
-
-### Cross-format Prompt Injection in AI-assisted Security Triage: Tracking Untrusted Instructions from Logs to Dashboard Screenshots
-
-Murad Aghazade · 2026-12-20 · InterConf
-
-DOI 10.51582/interconf.19-20.12.2026.036 | openalex | License cc-by-sa
-
-https://interconf.openpubarchive.com/index.php/2709-4685/article/download/645/640
-
-Abstract unavailable.
-
-### Automated Knowledge Assessment Systems from the Perspective of Optimization and Mitigation of the Human Factor
-
-Andrii Martynenko · 2026-12-20 · InterConf
-
-DOI 10.51582/interconf.19-20.12.2026.035 | openalex | License cc-by-sa
-
-https://interconf.openpubarchive.com/index.php/2709-4685/article/download/644/639
-
-Abstract unavailable.
-
-### Applicability of a Matrix-Based Algorithm for the Graph Addition Operation, Without Restrictions on the Type of Graph
-
-N. A. Yakimova · 2026-12-20 · InterConf
-
-DOI 10.51582/interconf.19-20.12.2026.026 | openalex | License cc-by-sa
-
-https://interconf.openpubarchive.com/index.php/2709-4685/article/download/635/630
-
-Abstract unavailable.
-
-### Contagion-Guided Replay: Modeling Emotional Dynamics for Disaster Sentiment Analysis
-
-Sularno, Sarjon Defit, Suandi Daulay · 2026-12-20 · JINAV: Journal of Information and Visualization
-
-DOI 10.35877/454ri.jinav4930 | openalex | License cc-by-nc-sa
-
-https://jinav.org/index.php/jinav/article/download/4930/2841
-
-Abstract unavailable.
-
-### CNNs versus Audio Transformers for the Classification and Detection of Biophony in Passive Acoustic Monitoring in the Amazon and Neotropical Ecosystems: A Systematic Review with Structured Narrative Synthesis and Descriptive Forest Plots without Pooling
-
-Lewan Reymond de Morais Elfort · 2026-12-20 · EcoEvoRxiv
-
-DOI 10.32942/x2vx12 | openalex | License cc-by
-
-https://doi.org/10.32942/x2vx12
-
-Background. Passive Acoustic Monitoring (PAM) generates large volumes of field recordings in the Amazon and other Neotropical ecosystems, and deep learning models are increasingly used to classify and detect biophony in these recordings. Convolutional neural networks (CNNs) remain the dominant family in this literature, while Audio Transformers have become a credible alternative since 2021. Whether Transformer based systems outperform CNN based systems, and under which conditions, is unclear, because published comparisons usually differ in pretraining and adaptation regime as well as in architecture. Objective. To synthesise direct, within study comparisons between CNN based and Transformer based systems for the classification and detection of biophony, with pre-training and adaptation regimes treated as moderators, and to describe the evidence available for Amazonian and Neotropical PAM. Methods. This systematic review followed a protocol registered on the OSF before data extraction (DOI 10.17605/OSF.IO/FC52A) and is reported with reference to PRISMA 2020. Eligible records were from 2021 onwards in English or Portuguese; quantitative strata required a direct CNN versus…
-
-### Privacy-Cost Cooperative Games and Prefix-Sampling Data Valuation: An Adult Benchmark Study
-
-Şule Bayazit Bedirhanoğlu, Kwame A. Mensah · 2026-12-20 · Systemic Analytics
-
-DOI 10.31181/sa44202698 | openalex | License cc-by
-
-https://www.sa-journal.org/index.php/systemic/article/download/98/161
-
-We formulate a cooperative data-sharing game with task utility, a stylized privacy cost and a coordination charge. Convexity and approximate core guarantees require explicit net-worth and error conditions. Ordered prefix sampling exposes individual marginals through public differences; the experiment evaluates a simulated interface. On one Adult split with 400 valuation and 600 evaluation records, a kNN recursion reportedly agrees with eight-record enumeration to 6.9e-16. At 128 permutations, simulated SecPSA has Spearman agreement 0.564 ± 0.036 with the recursion anchor, versus 0.572 ± 0.032 for Monte Carlo and 0.605 ± 0.017 for Data Banzhaf. Matched-permutation vectors reportedly agree exactly, with 6–16% simulated overhead. Privacy costs and institutional coalitions remain untested. Original utility definitions, code and seed-level outputs are required to audit the larger-pool anchor and statistical summaries.
-
-### Super Mean Graph Labeling: A Novel Cryptographic Framework Using Five-Star Graphs with Applications in Secure Communications and Epidemic Modeling
-
-Sudhakar V, S. Leena, Anuradha P, DR. Indhumathi R, Avinash N, Vikraman Balaji · 2026-12-20 · Journal of Computational Mathematica
-
-DOI 10.26524/cm238 | openalex | License cc-by
-
-https://shcpub.in/index.php/cm/article/download/488/277
-
-This paper introduces an innovative cryptographic framework based on super mean labeling of five-star graphs K1,V1 ∪ K1,V2 ∪ K1,V3 ∪ K1,V4 ∪ K1,V5, where V1 ≤ V2 ≤ V3 ≤ V4 ≤ V5. We present a comprehensive mathematical foundation for super mean labeling and develop systematic methodologies for encoding messages through carefully constructed graph structures. Three distinct implementation approaches are demonstrated, incorporating computational techniques through C programming for alphabetical mapping, including subtraction-based and division-based numbering schemes. Each approach is thoroughly illustrated with complete message encoding examples, visual cryptography representations, and detailed security analysis. Beyond cryptographic applications, we extend the framework to epidemic modeling, demonstrating how super mean labeling can represent complex disease transmission dynamics in multi-population systems. The epidemic modeling application includes complete mathematical formulations of multi-population SIR models, transmission matrix encoding through graph labeling, and computational implementations for disease surveillance. Our results establish that five-star graphs with…
-
-### Advancing Post-Cryptographic Schemes Using Number Theoretic Structures: Algorithms, Security, and Real World Implementation
-
-Jency J, Usha A · 2026-12-20 · Journal of Computational Mathematica
-
-DOI 10.26524/cm237 | openalex | License cc-by
-
-https://shcpub.in/index.php/cm/article/download/487/276
-
-Cryptography, a term rooted in Greek that translates to 'secure writing,' encompasses the intricate study of methods employed to encrypt and decrypt information, ensuring secure communication between parties. This fundamental discipline plays a critical role in safeguarding sensitive data from unauthorized access and malicious entities. The process begins with encryption, where plain text, or the original readable information, is transformed into ciphertext through specific algorithms and protocols. This transformation obscures the content, making it unintelligible to anyone who does not possess the appropriate keys or credentials to decode it. Decryption is the complementary process that reverses this transformation, restoring the ciphertext to its original plain text format. This allows authorized users to access the information securely while preventing would-be intruders from deciphering its contents. In addition to these basic principles, modern cryptography incorporates various techniques, such as symmetric and asymmetric encryption, digital signatures, and hash functions, each serving specific purposes in the realm of data protection and secure communication. Overall,…
-
-### Look or listen: Audio-Visual Correlation-based beamformer for 3D speaker separation and matching
-
-Piotr Czarnecki, Piotr J. Bilski · 2026-12-20 · Bulletin of the Polish Academy of Sciences Technical Sciences
-
-DOI 10.24425/bpasts.2027.8499 | openalex | License cc-by
-
-https://wydawnictwo.pan.pl/index.php/bpasts/article/download/8499/11093
-
-The paper presents a novel method for target speaker extraction from audio-visual data using Audio-Visual Correlation (AVC) in a beamforming framework. While AVC is established in monaural speech processing, its application to spatial audio beamforming with visual guidance is limited. The proposed approach combines audio (STFT on first-order ambisonic channels) and visual speaker features (extracted from video frames) in the early processing stage. This enables the beamformer to use facial appearance as a visual cue to localize and extract the target speaker’s voice, performing audio-visual guided target speaker extraction under different noise conditions. Existing audio-visual beamformers typically use visual information to estimate sound source location, but rely exclusively on audio processing for speaker separation. In contrast, the proposed Audio-Visual Model (AVM) incorporates visual features of the target speaker’s face directly into the beamforming stage, improving robustness when spatial audio attributes alone are ambiguous. Experiments on large-scale datasets (Deep Noise Suppression Challenge for noise, and LRS3 for speaker diversity) demonstrate that integrating visual…
-
-### Enhancing face similarity detection with GAN-generated synthetic data
-
-Wojciech Domski, Adam Jankowiak · 2026-12-20 · Bulletin of the Polish Academy of Sciences Technical Sciences
-
-DOI 10.24425/bpasts.2027.7967 | openalex | License cc-by
-
-https://wydawnictwo.pan.pl/index.php/bpasts/article/download/7967/6753
-
-Face similarity detection is a critical task in computer vision, particularly for applications like facial recognition and verification. Training robust models for this task often requires large, diverse datasets, which can be costly and time-consuming to acquire. This paper explores the potential of Generative Adversarial Networks (GANs) to augment training data with synthetic face images. We compare three GAN-based approaches-StyleGAN2 with labels, StyleGAN2 without labels, and custom GAN models-and evaluate their impact on CNN model performance across three scenarios: mixed datasets (real + generated), generated-only datasets, and fine-tuned models (first trained on real data, then fine-tuned with generated images). Our results show that while integrating GAN-generated data can enhance model performance in certain configurations, particularly when combined with real data, it may also lead to degradation. Notably, only two out of nine evaluated scenarios outperformed the baseline model trained solely on real data. StyleGAN2 without labels achieved the highest accuracy (87.90%) in the mixed-data setting and 87.06% with synthetic-only training, whereas fine-tuning the real-data…
-
-### Exploring Non-English Major Students’ Perceptions of Duolingo for English Vocabulary Learning: A Mixed-Methods Study in Vietnam
-
-Nguyễn Đức Thành, Huynh Phuc Truong, Hà Thị Ngọc Thương, Ngo Bich Van, Le Thi Thuy Trang · 2026-12-20 · Arab World English Journal
-
-DOI 10.24093/awej/vol17no4.9 | openalex | License unknown
-
-https://awej.org/wp-content/uploads/2026/12/9.pdf
-
-Abstract unavailable.
-
-### Robust cartoon-texture image decomposition via Huber loss and low-rank regularization
-
-Weihao Tang, Hongjin He · 2026-12-20 · Journal of Applied and Numerical Optimization
-
-DOI 10.23952/jano.9.2027.1.01 | openalex | License unknown
-
-https://jano.biemdas.com/issues/JANO2027-1-1.pdf
-
-Abstract unavailable.
-
-### Quantitative–Narrative Inconsistency Detection in Corporate Reports
-
-Dhruv Jain · 2026-12-20 · Research Square
-
-DOI 10.21203/rs.3.rs-12084664/v1 | openalex | License cc-by
-
-https://doi.org/10.21203/rs.3.rs-12084664/v1
-
-Background Corporate reports combine structured financial measurements with narrative explanations, yet a fluent statement can disagree with the figures it describes or appear inconsistent only because it concerns a different reporting context. This paper studies quantitative–narrative inconsistency as evidence-constrained verification rather than sentiment classification, and critically connects financial disclosure research, table–text consistency systems, numerical question answering, and natural-language contradiction detection. Methods The proposed framework, QN-Check, represents claims and facts with explicit entity, metric, period, scope, unit, and accounting-basis fields; retrieves compatible evidence; executes numerical checks with rounding-aware intervals; and separates contradiction from insufficient or incomparable evidence. Interval-soundness and context-safety properties are stated and proved. A reproducible controlled study applies a deterministic verification core to manually normalized observations from two public annual reports and deliberately transformed claims, supplemented by margin and precision analyses. A complementary protocol specifies issuer-disjoint…
-
-### Volume Estimation of Submerged Objects in a Rectangular Tank Based on Visual Analysis of Sloshing
-
-Wenqi Li, Satoru Sakai, Yoshiyuki Uchikawa, Ryota Kasei, Yoshiki Morishima · 2026-12-20 · Journal of Robotics and Mechatronics
-
-DOI 10.20965/jrm.2026.p1766 | openalex | License cc-by-nd
-
-https://doi.org/10.20965/jrm.2026.p1766
-
-Abstract unavailable.
-
-### Stereo Object Detection-Based Visual SLAM Using Event Cameras
-
-Runqiu Bao, Qi An, Atsushi Yamashita · 2026-12-20 · Journal of Robotics and Mechatronics
-
-DOI 10.20965/jrm.2026.p1605 | openalex | License cc-by-nd
-
-https://doi.org/10.20965/jrm.2026.p1605
-
-Abstract unavailable.
-
-### Clinically Interpretable Biological Age Estimation Using CatBoost and SHAP with Continuous and Categorical Features from NHANES
-
-Yanni Sun, Zheng Qu, Kevin Ren, Zhanglin Lin Cui · 2026-12-20 · F1000Research
-
-DOI 10.12688/f1000research.195736.1 | openalex | License cc-by
-
-https://f1000research.com/articles/15-2092/pdf
-
-Background Biological age (BA) is intended to capture inter-individual variation in physiological aging beyond chronological age (CA). Although machine-learning models have advanced BA estimation, many rely primarily on continuous laboratory biomarkers, and SHapley Additive exPlanations (SHAP) dependence plots have generally been interpreted visually. We developed a clinically interpretable machine-learning framework for BA estimation using heterogeneous clinical data from the National Health and Nutrition Examination Survey (NHANES). Methods Adults aged ≥18 years from NHANES 2011–March 2020 were included. A CatBoost regression model used 44 demographic, laboratory, examination, and lifestyle predictors to model CA, with model-estimated age interpreted as BA. SHAP provided population-, feature-, and individual-level interpretation. Building on previous visual interpretation approaches, we applied a prespecified automated procedure directly to SHAP dependence plots to calculate feature-value ranges associated with the lowest and highest BA contributions, corresponding BA adjustment magnitudes, and approximate SHAP zero-crossing points. Results The analytical cohort included 24,983…
+Concept drift and label scarcity are two critical challenges limiting the robustness of predictive models in dynamic industrial environments. Existing drift detection methods often assume global shifts and rely on dense supervision, making them ill-suited for regression tasks with local drifts and limited labels. This article proposes an adaptive sampling framework that combines residual-informed exploitation and time-weighted exploration with EWMA monitoring to efficiently detect local concept drift under labeling budget constraints. Empirical results on synthetic benchmarks and a case study on the electricity market demonstrate superior performance in label efficiency and drift detection accuracy.
