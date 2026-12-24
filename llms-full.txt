@@ -4,6 +4,96 @@
 
 ## Computer Science
 
+### Penguatan Kompetensi AI Generatif dan Sistem Kreatif melalui Pembelajaran Desain Berbasis Komputasi pada Program Prakerja di Jerman
+
+Romeo Romeo · 2026-12-24 · Aksi Kita: Jurnal Pengabdian kepada Masyarakat
+
+DOI 10.63822/aksikita.v2i6.6289 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/aksikita/article/view/6289
+
+Abstract unavailable.
+
+### Designing Protispedia: An Augmented Reality-Integrated Module for Technological Literacy in Algae Learning
+
+Noviansyah Kusmahardhika, Rizky Agassy Sihombing · 2026-12-24 · Biosaintifika: Journal of Biology &amp; Biology Education
+
+DOI 10.15294/biosaintifika.v18i3.59548 | openalex | License cc-by
+
+https://doi.org/10.15294/biosaintifika.v18i3.59548
+
+Technological literacy (TL) is increasingly important in higher education as digital technologies become integral to scientific learning and practice. In biology education, however, students often encounter difficulties when learning microscopic structures and complex biological processes that are not readily observable through conventional instructional approaches. This study aimed to develop and evaluate Protispedia, an Augmented Reality (AR)-integrated instructional module designed to foster TL in undergraduate algae learning. A Design-Based Research (DBR) approach was employed through three phases: design investigation, development and validation, and implementation and evaluation. The design investigation identified students’ learning needs, instructional challenges, and TL requirements, which informed the development of Protispedia. The module integrated AR-based visualization with Reading–Questioning–Answering (RQA), technology-supported inquiry, and reflective learning activities. Expert validation was conducted to evaluate the module’s content, pedagogical, and technological quality, followed by classroom implementation with undergraduate biology students. TL was…
+
+### Optimal Covering Ratio 1 + 1/sqrt(2), Asymmetric Filtering, and Zero-Float Concave Duality for Half-Stars Partial Match and Subset Sum
+
+Kias Henry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25531163 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25531163
+
+We strengthen the exact integer depth-2 linear circuit (EXACTZ) construction for the half-stars partial match matrix Pn,1/2 and the resulting Subset Sum via Partial Match algorithm of Li and Ye (arXiv:2610.10446v2, November 2026). Generalizing Li and Ye's construction from covering ratio λ=2 and balanced outside bits (a0=a1) to arbitrary λ &gt; 1 and asymmetric filtering (a0, a1), we discover an exact variable-separating concave-duality decomposition of the colored-volume rebalancing objective. Solving the τ=1/2 saddle point yields the closed-form optimal covering ratio λ* = 1 + 1/√2 ≈ 1.7071 (collapsing 2Ms(1/2; λ*) to −log2(1 + √2)). At short-denominator rational witnesses (λ=683/400, a0=71/125000, a1=709/1000000, b=246873/250000), direct two-point tangent certification gives admissible EXACTZ exponents l ≤ 0.0099596542, r ≤ 0.4899675739, l+r ≤ 0.4999272281 &lt; 0.49992723, and ξ ≥ 3.638598 × 10−5 — an exact 1.8161× (+81.61%) enlargement of circuit savings over Li and Ye — improving Subset Sum via Partial Match from O(2(1/2 − 1/450000)n) to O(2(1/2 − 1/247350)n). Dual-Kernel Verification: Every inequality is certified in under 0.3 s with zero floating-point arithmetic in pure Python…
+
+### Stacked Polynomial-Variational Analysis and Windowed Prefix Lifting for Original PPSZ on 3-SAT
+
+Kias Henry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25531137 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25531137
+
+We improve the worst-case randomized running time of the original, unmodified PPSZ algorithm on both Unique-3-SAT and General 3-SAT, strengthening Jiang and Cai (arXiv:2607.10697, October 2026) and Scheder (FOCS 2021 / TheoretiCS 2024). Unique-3-SAT: Certified finite-strength bonus γnew = 0.00008191 (+19.09% over Jiang &amp; Cai, +24.65% over Scheder), giving randomized time O*(1.3069577022n). Achieved by stacking six structural upgrades: (1) pure-polynomial α=2 variational bias family with exact p + q ln 2 integrals and O(1/d3) forcing-loss decay; (2) positive-cone integral-ratio forcing loss with low-density depth exclusion (k=1..4 excluded since I4 &gt; Thr), resolving Scheder's explicit integration bottleneck; (3) pointwise conditional denominators and pointwise biased-node multipliers; (4) retained negative cubic entropy with endpoint-sharp quartic remainder C(z0); (5) component-adaptive deletion and correlation schedule covering all paths and cycles to infinity; and (6) exact depth-separated high-edge reward with Chebyshev-Beta tail (coef_high ≥ 0.922562). General 3-SAT (Windowed Prefix Lifting Theorem): An elementary six-line strengthening of Scheder-Steinberger (2017) relaxing…
+
+### Two necessary reorderings in graceful leaf deletion
+
+Xuchen Zhang · 2026-12-23 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.06295
+
+Start with three paths of length at least two meeting at one endpoint. Extend their tips by three auxiliary tails. Remove the auxiliary vertices one leaf at a time, keeping a graceful vertex order at every step. A deletion costs one if the relative order of the survivors changes, regardless of how many vertices move. We prove that the minimum total cost is exactly two when the tail lengths satisfy C ≥ 40, B ≥ 1860 + 18C and A ≥ 3612 + 4(B + C + 1). The deletion schedule and both endpoint orders are free. For the lower bound we reverse time and prove that a sequence of order-preserving insertions with arm counts a, b, c satisfying a ≥ 1805 + 2(b + c + 1) has both b and c at most 19.
+
+### Power-free words from lists
+
+Michał Basiura · 2026-12-23 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.06314
+
+A word is cube-free if no block stands three times in a row. Suppose that letters are offered in lists of $q$ letters, which may depend on everything written so far, and that every next letter must come from its list. We show that for $q\ge3$ and every length no lists leave fewer cube-free words than the same $q$ letters offered every time. The same holds for every exponent above 2 in place of cubes, so also for overlap-free words and for all higher powers, and from exponent 4 on also for $q=2$. Consequences concern growth rates, random letters, repetition thresholds for lists and circular words. Below exponent 2 the statement fails for several classes. Lean has checked the theorem for all $k$-th powers with $k\ge3$ and $q\ge3$, for overlap-free words with $q\ge4$ and for some ranges of exponents. The case $q=3$ with exponents between 2 and 3 uses a computer check, and the remaining cases are proved by hand.
+
+### Rank-Two Matrix Completion: Field Arithmetic from Six-Cycles and NP-Completeness over the Integers
+
+David Ganz · 2026-12-23 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.06308
+
+Over every fixed field, completing a partial matrix to rank at most two is polynomial-time equivalent to deciding the existential theory of the field. This holds with only zeros and ones prescribed, at most four observations per row and column, and an independent unknown in each blank. In particular the real problem is $\exists\mathbb R$-complete. The zeros form disjoint paths. The ones form disjoint edges and six-cycles. Replacing six-cycles by squares gives an NP-complete problem over every field. With a forest of ones the criterion is graph coloring by the projective line. The six-cycle construction realizes every affine scheme of finite type over the integers up to a smooth surjective projection. With five observations per row and column we realize every finite scheme over the rationals exactly. We also preserve rational solutions bijectively while requiring a smooth geometrically integral completion scheme with points over every completion of the rationals. Using the Diophantine definition of the integers in the rationals by Bhargava and Burungale, rational feasibility remains undecidable even under these geometric promises and a constant bandwidth bound on the observation…
+
+### Strategi Penguatan Ketahanan Siber Guna Melindungi Data Pelayanan Publik Digital Pada Pemerintah Daerah: Sebuah Tinjauan Literatur
+
+Eva Putra Jaya Zai, Finatun Finatun, Dody Subagia · 2026-12-23 · Indonesian Journal of Government Studies and Research
+
+DOI 10.66052/j5qqzc52 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.66052/j5qqzc52
+
+Abstract unavailable.
+
+### Deepfake Detection Using Deep Learning Techniques and Future Perspectives
+
+Samdurai Ruban, Irash A, Narmadha, D. Levin · 2026-12-23 · Journal of Human-Centered Design for Manufacturing
+
+DOI 10.65927/9253xd84 | openalex | License cc-by
+
+https://doi.org/10.65927/9253xd84
+
+Deep Learning (DL) has driven extensive progress in Artificial Intelligence (AI) and data analysis in areas such as communication and computer vision but this progress also increased misuse. A significant example is deepfake technology, which produces highly realistic fake videos, images, and audio. Such content is deceptive and risks privacy, trust, and national security. Deepfake attacks are now common in multimedia processing and are spreading to Internet of Things (IoT) edge devices. As IoT systems handle large amounts of on-demand multimedia traffic in innovative applications, they are vulnerable to deepfake threats. Hence, automatic detection is essential to ensure authenticity in communication. This work surveys deepfake generation and detection methods. The survey focuses on recent studies. It examines research directions and applications in IoT systems. The survey draws on publications from 2018 to 2025. It highlights the use of DL and neural networks in comparing detection strategies across computing and IoT systems. The rapid development of artificial intelligence has made it possible to generate highly realistic images, videos and audio that can imitate real people…
+
 ### Recognizing Daily Activities for People with Disabilities Using On-device Large Language Models
 
 Abdullah Alsaleh, Faisal Mohammed Nafie · 2026-12-23 · Journal of Disability Research
@@ -14,299 +104,329 @@ https://www.scienceopen.com/document_file/9ab42e8d-d14d-4b36-ad1a-645b3fd2e02f/S
 
 Sensor-based recognition of activities of daily living (ADLs) supports ambient assisted living for older adults and people with disabilities. However, cloud-based large language model (LLM) approaches may expose sensitive, activity-related information by transmitting data outside the home. This study investigates the feasibility of using locally hosted 7-8B-parameter LLMs for ADL recognition on edge hardware while preserving inference privacy and supporting disability-profile-based assistive automation. Three open-weight models, Qwen2.5-7B, Mistral-7B, and Llama3.1-8B, were evaluated on two public datasets, UCI ADL and MARBLE, using a local runtime on a single workstation. UCI ADL results show Qwen2.5-7B had weighted F1-scores of 0.902 for Home A and 0.733 for Home B within four points of the reported GPT-3.5-turbo baseline. No inference-related network egress was observed during the measured benchmark. On MARBLE, the best performance was achieved by the highest zero-shot weighted F1-score of 0.704, and few-shot prompting improvements ranged from +13.8 to −13.8 points across models. Energy consumption, network traffic concerning privacy, and rule-based assistive automation were…
 
-### Discovering temporal structure: an overview of hierarchical reinforcement learning
+### Managing Digital Administration in Islamic Educational Institutions: Work System Adaptation and the Need for Procedural Standardisation
 
-Martin Klissarov, Akhil Bagaria, Ziyan Luo, George D. Konidaris, Doina Precup, Marlos C. Machado · 2026-12-22 · Foundations and Trends® in Machine Learning
+Siti Nur Latifatul Qolbiyah, Mulyawan Safwandy Nugraha · 2026-12-23 · At Tadbir: Islamic Education Management Journal
 
-DOI 10.1108/ftmal-11-2025-0130 | openalex | License cc-by
+DOI 10.54437/at.v4i2.4131 | openalex | License cc-by-sa
 
-https://arxiv.org/pdf/2506.14045
-
-Developing agents capable of exploring, planning, and learning in complex environments is a grand challenge in artificial intelligence. Hierarchical reinforcement learning (HRL) offers a promising solution to this challenge by discovering and exploiting temporal structure within an environment, via constructs such as options, skills, or goal-conditioned policies. The strong appeal of the HRL framework has led to a rich and diverse body of literature, but it is still not clear what constitutes good structure, or the kind of problems in which identifying it may be helpful. We identify the broad classes of benefits – and resulting tradeoffs – that HRL may bring to an agent, and use them to introduce and organize methods for discovering temporal structure, in three settings: learning directly from online experience, learning using offline datasets, and leveraging foundation models. Finally, we highlight the remaining challenges of temporal structure discovery and discuss domains in which HRL is particularly well-suited.
-
-### What a Causal Law Does Not Fix: Realisation, Acquisition and Recovery in Recurrent Neural Networks
-
-Davide Bragetti · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25508434 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25508434
-
-A causal law constrains a network's behaviour while leaving open how the network carries it. We study a Boolean latch, in which a trigger in one frame fixes a later decision. With a common initial state and a shared continuation ending in a decision required by the law, exact deterministic realisations distinguish triggered and untriggered histories. A constructed recurrent unit realises the latch on digit images in exact arithmetic. Circuits that agree with the law exhibit different recovery under the same interventions, including in an enumerated comparison of held-out behavioural generalisation and rank-one recovery. Training on crafted examples yielded behavioural acquisition in none of six Elman RNN runs. The models respond to the trigger, with planted-flip rates of at least 0.862 and 0.924 in the two conditions against 0.000 in matched controls and shams, but persistence at long lags falls short of the criterion. Among 21 stored records, 0 met the localisation rule, although rank-one patches frequently changed decisions at lags of two or more. An exploratory held-out test supports detector generalisation in 3 of 15 runs. These results separate detection, persistence and…
-
-### Merge and Guide: Unifying Model Merging and Guided Decoding for Controllable Multi-Objective Generation
-
-Guofu Xie, Chen Zhang, Xiao Zhang, Yunsheng Shi, Ting Yao, Jun Xu · 2026-12-22 · Computational Linguistics
-
-DOI 10.1162/coli.a.671 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1162/coli.a.671
+https://doi.org/10.54437/at.v4i2.4131
 
 Abstract unavailable.
 
-### The Epistemology of Adaptive Intelligent Systems: Dynamic Validation, Revalidation, and Decision-Making Responsibility
+### Finite certificates for all orthoarguesian laws and a balanced trade of orthogonal triples
 
-Luciana La Stella · 2026-12-22 · Venue unspecified
+Joaquim Reizi Higuchi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.68957/ejais-2026-121 | openalex | License cc-by
+DOI 10.5281/zenodo.25548201 | openalex | License cc-by
 
-https://doi.org/10.68957/ejais-2026-121
+https://doi.org/10.5281/zenodo.25548201
 
-The spread of intelligent systems capable of learning and adapting calls for an epistemological reconsideration of validity. A system validated under particular informational, technological and operational conditions cannot be regarded as indefinitely reliable when those conditions change. Drawing on controlled epistemological circularity, dynamic validity and algorithmic reflexivity, introduced in an earlier study of e.conometrics, understood as the integration of econometrics with artificial intelligence techniques, this paper extends the analysis to adaptive intelligent systems. It distinguishes adaptation from its validation and proposes that revalidation be understood as the reopening of the judgement of validity in response to relevant changes. Five families of signals are identified, together with a possible quantitative activation criterion and conditions for documenting the response to change. The distinction between prediction, explanation and intervention connects the validity of results with responsibility for their use. The proposal is theoretical and methodological: e.conometrics provides an initial application context, not empirical proof of its general validity.…
+抄録 Closure of finite tables certifies every generalized orthoarguesian law on a given finite orthomodular lattice. A published 34-element example passes all orders but fails a three-term Godowski law. A second lattice on 82 elements passes every generalized orthoarguesian and every Godowski law but fails an explicit Mayet–Godowski equation and a geometric inequality obtained by adding orthogonal decompositions. Whether the geometric inequality belongs to Mayet's specific family E_A is not established. 検証範囲(Lean で形式検証した範囲と未検証部分) The finite lattice and closure certificates are supplied with executable checks. No Lean formalization, minimality proof, priority claim, or exact membership in Mayet's specific geometric family is asserted.
 
-### What a Theorem Costs: Pricing Theorems by the Non-Constructive Principles They Need
+### A relative arity obstruction for natural Hilbert-lattice identities
 
-Jonathan Washburn · 2026-12-22 · Venue unspecified
+Joaquim Reizi Higuchi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.67347/pith.preprint.2026.000128 | openalex | License cc-by
+DOI 10.5281/zenodo.25548170 | openalex | License cc-by
 
-https://doi.org/10.67347/pith.preprint.2026.000128
+https://doi.org/10.5281/zenodo.25548170
 
-A classical existence theorem can promise an object that no procedure finds. We attach to a theorem a price: the non-constructive principle that proves it and that it proves in return. The equivalences behind such prices belong to constructive reverse mathematics, and many are decades old. We put them into one bookkeeping, with one fixed allowance of choice, and we ask what sits beside each priced theorem. For the basic theorems of analysis we give complete proofs in pairs. An exact root of a continuous function costs the lesser limited principle of omniscience, and so does placing the root to within a tenth of the interval. A point where the function is within any given tolerance of zero costs nothing. The same principle is the price of a point where a maximum is attained, while the maximum value is free, and of an eigenbasis of a symmetric 2 by 2 matrix, while an eigenbasis for a matrix with separated eigenvalues is free. Monotone convergence costs the limited principle of omniscience, and convergence with a known rate is free. The evaluation form of the fundamental theorem of calculus is free with no choice at all. We separate the price of one proof, which can be read from its…
+抄録 Even after imposing every generalized orthoarguesian law, every Mayet–Godowski equation, and every identity valid on orthomodular lattices with strong real-Hilbert-space-valued states, no bounded-variable family of additional valid identities axiomatizes the variety of an infinite-dimensional complex Hilbert lattice. The countermodels are the published critical fans. If the standard five natural families are complete, the remaining geometric family has finite all-orthoarguesian countermodels of unbounded minimal failure arity. We give an orthogonality-guarded modular-lattice normal form for the separating fan identities. Completeness of the full five-family list is not established. 検証範囲(Lean で形式検証した範囲と未検証部分) The mathematical argument has not been formally verified in Lean.
 
-### Fuzzy Gain Scheduling for PID Position Control of a DC Servo Motor
+### Finite-palette visibility and bounded facial reduction at meet-depth three
 
-Muhammed Burak Türkmen, Ahmet Furkan Karakaya, Abdullah Çakan, Mete Kalyoncu · 2026-12-22 · Scientific Journal of Engineering Research
+Joaquim Reizi Higuchi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.64539/sjer.v2i4.2026.606 | openalex | License cc-by-sa
+DOI 10.5281/zenodo.25548164 | openalex | License cc-by
 
-https://doi.org/10.64539/sjer.v2i4.2026.606
+https://doi.org/10.5281/zenodo.25548164
 
-Abstract unavailable.
+抄録 We bound the singularity degree of the initial root PSD section of a binary Hilbert-lattice term with at most three meets on any root-to-leaf path. The alphabet, join nesting and number of occurrences are unrestricted. At every fixed meet-depth, valuations that use at most k distinct closed subspaces detect a bounded-dimensional quotient of the controlled interface, even in infinite dimension. At depth two a single absolute k suffices to detect the entire interface. The key replacement preserves not just nonzero outputs but the controlled linear actions on all the old output vectors. The bound is not claimed sharp. Whether the degree is unbounded at some larger fixed depth remains open. 検証範囲(Lean で形式検証した範囲と未検証部分) The mathematical argument has not been formally verified in Lean.
 
-### 生成式人工智能语境下粤剧视觉叙事重构机制研究
+### Generative Boundary H- Minimum Description Length as a Candidate for Generative Order- A Falsification Structure
 
-桂兰 冯, 赵玲莉 · 2026-12-22 · Journal of Greater Bay Area Development Studies 大湾区发展研究
+Changzheng Zhou, Ziqing Zhou · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.64155/gbads.v1i5.100001 | openalex | License cc-by
+DOI 10.5281/zenodo.25548141 | openalex | License cc-by
 
-https://www.vicdl.com/journal/gbads/1/5/25/pdf
+https://doi.org/10.5281/zenodo.25548141
 
-随着我国“十五五”时期数字中国建设与人工智能创新发展战略的持续推进，生成式人工智能在视觉内容生产领域的广泛应用，正深刻影响传统文化艺术的表达方式与叙事结构。粤剧作为中国戏曲体系中高度成熟且程式化程度较高的剧种，其视觉形态在角色造型、服饰纹样、色彩配置与舞台意象等方面，长期承载着稳定的文化语义与审美规范。在生成式人工智能介入视觉创作之后，粤剧视觉不再仅以经验传承与人工再现为主要路径，而逐步进入以数据学习与模型推演为支撑的数字化叙事环境。 本文立足艺术学与数字人文研究视角，将粤剧视觉符号视为叙事要素而非单纯图像对象，在梳理其传统视觉叙事逻辑的基础上，分析生成式人工智能介入后粤剧视觉叙事在组织方式、表达路径与文化约束层面的变化，并重点探讨在数字生成条件下维持粤剧视觉文化一致性与审美稳定性的可能机制。研究认为，生成式人工智能并非对粤剧视觉传统的替代，而是一种促使其视觉叙事逻辑被重新理解与重构的重要媒介，为粤剧文化在数字化语境中的当代表达与智能传播提供新的理论空间。 With the continuous advancement of China's digital China construction and artificial intelligence innovation development strategy during the 14th Five-Year Plan period, the widespread application of generative artificial intelligence in the field of visual content production is profoundly influencing the expression methods and narrative structures of traditional cultural arts. As a highly matured and highly stylized genre within China's opera system, Cantonese opera's visual forms—encompassing character design, costume patterns, color schemes, and stage imagery—have long carried stable cultural semantics and aesthetic norms. After the intervention of generative artificial intelligence in visual creation, Cantonese opera visuals are no longer primarily…
-
-### Training Artificial Intelligence to Solve Mathematical Tasks
-
-S. Tagaeva, P. Pankov, M. Temirkulov · 2026-12-22 · Journal of Modern Mathematical Studies
-
-DOI 10.58649/g38gcv45 | openalex | License cc-by
-
-https://doi.org/10.58649/g38gcv45
-
-Artificial intelligence is a thinking being and a process. Hence, the ability to solve various problems can be developed by attempting to solve new types of problems, which will lead to its overall enhancement. If an AI provides the kind of answer to a task that was anticipated (though it is unclear whether the AI knew it beforehand or figured it out on its own) or invents an appropriate task for a human, the conclusion is: the AI possesses this sense and the capability to solve any type of tasks. If the AI initially gives an incorrect answer but then provides the correct one after being prompted to "think again", the conclusion is: this sense has been cultivated in AI. Hypothesis 1: Any fuzzy (existing but not having a strict definition) word denotes a sense of a thinking being. Hypothesis 2: Any sense (capability) of a thinking being can be distinguished by a series of tasks. The following senses were distinguished: the higher dimensions sense; the kinematic motion sense; the reality sense; the infinitesimals sense.
-
-### Sistemas tutores inteligentes y aprendizaje autorregulado: análisis bibliométrico de la producción científica en Scopus (2002–2026)
-
-Miguel Ángel Couoh Novelo, Yasmín Hernández, Javier Ortiz-Hernández · 2026-12-22 · Transdigital
-
-DOI 10.56162/transdigital740 | openalex | License cc-by
-
-https://doi.org/10.56162/transdigital740
-
-La investigación sobre sistemas tutores inteligentes (ITS) y aprendizaje autorregulado (SRL) se encuentra dispersa en diversas disciplinas, lo que dificulta dimensionar su evolución y estructura. Este estudio analizó la producción científica internacional sobre ambos temas entre 2002 y 2026. Se realizó un estudio bibliométrico descriptivo y retrospectivo de 190 documentos indexados en Scopus, recuperados hasta el 24 de julio de 2026 y procesados con RStudio (bibliometrix) y VOSviewer mediante indicadores de cantidad, impacto y estructura. Predominaron las ponencias de conferencia (47.9 %) sobre los artículos (33.7 %), y el periodo 2020–2026 concentró el 56.3 % del corpus, con un crecimiento acumulado cercano al 15 % anual. La visibilidad académica se concentró en América del Norte, que reunió el 81.3 % de las citas de los diez países más citados, y en investigadores de perfil tecnológico y multimodal. Se identificaron tres grupos temáticos articulados en torno al SRL y dos tradiciones intelectuales enlazadas principalmente por Azevedo, R. Se concluye que existe una asimetría entre el avance computacional y la integración pedagógica, por lo que es necesario validar en aulas reales…
-
-### EMIS GTK Data Governance and Operational Control in Administrative Decision-Making at the East Java Provincial Office of the Ministry of Religious Affairs
-
-Bilqis Auliatul Khamima, Lilik Huriyah, Mukhlishah Mukhlishah · 2026-12-22 · At Tadbir: Islamic Education Management Journal
-
-DOI 10.54437/at.v4i2.3995 | openalex | License cc-by-sa
-
-https://doi.org/10.54437/at.v4i2.3995
-
-Abstract unavailable.
-
-### Extending Fernau and Rystsov's interval for intermediate reset thresholds to restricted alphabets
-
-Haobo Ma, Wenlin Zhang · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25509064 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25509064
-
-We extend Fernau and Rystsov's affirmative answer to their question on intermediate reset thresholds (2026, arXiv:2611.09136v1, §7, p. 19, second bullet, answered in Proposition 24, p. 10) by distributing letter counts among commuting chains. For a direct product of commutative automata, prescribe each factor's threshold and the letters allowed to move its states. The possible product thresholds fill an integer interval from a minimum covering cost to a maximum matching weight. With all d letters available to every factor, the upper endpoint is the sum of the d largest thresholds, or of all thresholds if there are fewer factors.
-
-### Graph Presentations of Infinite-Alphabet Weakly Sofic Shifts: Countable Characterization, Uniform Bounds, and Uncountable Separation
-
-Yitzchak Shmalo · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25509018 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25509018
-
-In his classification of shift spaces over infinite alphabets, Sobottka asked whether finite terminal or initial vertex sets on length-M words characterize weakly sofic shifts over N_0 and Z (Problem 4), and whether the follower-set criterion (Theorem 7.9) and higher-block finite-multiplicity criterion (Theorem 7.4(i)) admit converses. Following Sobottka's 2025 corrigendum restricting these graph conditions to 1-block weakly sofic shifts (Corollary 6.6), we establish a sharp cardinality dichotomy. Over every countable alphabet, Problem 4 holds affirmatively with the stronger 1-block conclusion: 1-block weak soficity is equivalent to finite terminal or initial sets on W_M(Λ), finite follower-set terminal sets (automatically generating Λ on Z), and finite edge-label multiplicity for Λ^([M+1]). Over arbitrary alphabets, uniform bounds (≤ K) yield 1-block sofic shifts of order at most K. Over every uncountable alphabet, an explicit order-3 sofic shift shows the 1-block converses fail and the corrigendum hypotheses are sharp.
-
-### Toward Parallel Sorting-Barrier Shortest Paths: Sibling-Call Dependence in BMSSP
-
-Sai Rohit Vedere · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25509015 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25509015
-
-Duan, Mao, Mao, Shu and Yin (2025) gave a deterministic O(m log^(2/3) n) algorithm for single-source shortest paths (SSSP) on directed graphs with real non-negative weights. Its core procedure, BMSSP, is recursive, and its sibling sub-calls are sequentially dependent. Prior work covers sequential implementations, a machine-checked correctness proof, and parallel frontier processing around a sequential BMSSP core. To our knowledge, no published work gives a concurrent execution model for the sibling recursive calls of BMSSP with explicit correctness invariants and a work-depth analysis. This preliminary report studies what stands in the way of one. We (i) fix notation and a model of computation; (ii) give a sequential implementation, test it against Dijkstra's algorithm on 360 random directed graphs, and document where it deviates from the published pseudocode; (iii) derive a depth recurrence in the work-depth model, under an explicit assumption on the priority structure, and identify sequential dependence between sibling calls as a potential obstacle to polylogarithmic depth; and (iv) measure relaxations, loop iterations, and running time. Checking the first clause of the…
-
-### OKX US Promo Code UNLOCK20 (2026): 20% Off Trading Fees
-
-Daniel R. Mercer · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25508952 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25508952
-
-The OKX US promo code is UNLOCK20: enter it in the referral or invite code field when you create your account to get 20% off trading fees on spot and futures. On OKX, the field that accepts a "promo code" is the same one used for a referral code, so UNLOCK20 works as both. Use the official sign-up link with UNLOCK20 to start. This guide explains exactly how to use the code, what it gives you, what it does not give you, and what to check as a U.S. reader before you sign up. OKX US Promo Code UNLOCK20: Quick Facts Exchange: OKX Code: UNLOCK20 (referral / invite code) Sign-up link: okx.com/join/UNLOCK20 Benefit: 20% off trading fees Applies to: Spot and futures trading fees Fixed cash sign-up bonus: None attached to this code Where to enter it: Referral / invite code field during registration Identity verification (KYC): Required How to Use the OKX US Promo Code UNLOCK20 Because OKX does not use a separate "promo code" box for this offer, you enter UNLOCK20 as the referral or invite code while registering. Doing it at sign-up matters: a code is generally tied to the account when it is created. On the web Open the OKX sign-up page with UNLOCK20 in your browser. Choose how you want to…
+This paper takes “minimum description length” (MDL) as one candidate for the notation “generative order”, and examines which quantitative constraints it can bearand at which points it can be refuted by external tests. The paper does not discussthe epistemological reasonableness of the principle; it answers a harder question:how far this route can be pushed in each of the three directions of coding, uncomputability and priors, and where its failure lies when it is pushed to the end. The paper is organised around seven theorems, all with proofs that can bechecked line by line. Theorem 1 (Kraft–McMillan inequality) gives an exact characterisation of the code-length families of prefix codes. Theorem 2 (two-sided boundon expected code length) uses Gibbs’ inequality to prove that every prefix code satisfies ¯ L ≥ H, and constructs a code with ¯ L m” with m &gt; c.Theorem 5 (MDL equals MAP) proves that under Kraft normalisation, minimisingL(h)−logP(D|h) is equivalent to maximising the posterior p(h)P(D|h). Theorem6 (NML minimax regret) proves that on a finite model class the minimax regret ofthe normalised maximum likelihood is exactly log CM. Theorem 7 (finite exact formof no free lunch)…
 
 ## Health Medicine
 
-### Design and Evaluation of a Polyherbal Emulgel Containing Vigna radiata and Aloe barbadensis Extracts for Acne Vulgaris: A 32 Factorial-Design Optimization Study
+### Tumor-draining lymph nodes and tertiary lymphoid structures: Stage-dependent roles in antitumor T-cell immunity
 
-Muddasir Naushad Patel, Gajanan Sanap · 2026-12-23 · Universal Journal of Pharmaceutical Sciences and Research
+Peng-Fei Wang, Si-Yu Wu, Song Feng-qing · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.61114/ujpsr.10.2.2026.29-42 | openalex | License cc-by-nc
+DOI 10.5306/wjco.129962 | openalex | License cc-by-nc
 
-https://ujpsr.in/index.php/journal/article/download/111/29
-
-Abstract unavailable.
-
-### A Multi-Class Weights and Structure Determination (WASD) Neural Network for Frame-Level Gait-State Classification on Freezing-of-Gait Data
-
-Rubayyi T. Alqahtani, Theodore E. Simos, Spyridon D. Mourtas, Vasilios N. Katsikis · 2026-12-23 · Journal of Disability Research
-
-DOI 10.57197/jdr-2026-1154 | openalex | License cc-by
-
-https://www.scienceopen.com/document_file/b8af41ea-66fe-4d32-a984-3ba11d6e14b6/ScienceOpen/jdr20261154.pdf
-
-The automatic identification of freezing of gait (FoG) in assistive wearable technologies is crucial for restoring autonomous mobility and preventing fall-induced injuries among individuals with Parkinson’s disease. Nevertheless, conventional feed-forward networks trained via iterative gradient back-propagation often suffer from sluggish convergence, hyperparameter sensitivity, and susceptibility to local minima. To overcome these optimization drawbacks, this paper presents a novel Swish-activated WASD (weights and structure determination) multi-class neural network (SWM) tailored for assistive gait monitoring. The proposed framework couples an adaptive structural growth routine with an analytical direct weight-determination process, simultaneously selecting the hidden-layer neuron cardinality and the power activation exponents through a validation-driven search. For each candidate structure, as well as for the final network, the output-layer weights are computed in one step with the Moore–Penrose pseudoinverse, so no iterative gradient-descent optimization is needed. The computational performance and cross-recording generalization of the SWM model are evaluated on the benchmark…
-
-### From Gut to Brain—Linking Microbial Dysbiosis, Immune Signaling, and Disability in Multiple Sclerosis: A Secondary Transcriptomic Analysis
-
-Ahmed M. Kabrah · 2026-12-23 · Journal of Disability Research
-
-DOI 10.57197/jdr-2026-1150 | openalex | License cc-by
-
-https://www.scienceopen.com/document_file/3d696bf5-d2f3-40dc-8e06-e16b558c8fdc/ScienceOpen/jdr20261150.pdf
-
-Multiple sclerosis (MS) is a chronic disease in which the protective covering of nerve fibers in the brain and spinal cord is damaged. Growing evidence suggests that gut microbes and immune dysfunction both contribute to MS, but how these factors connect to each other and to patient disability remains poorly understood. The objective of this study is to integrate published gut-microbiome findings with a de novo re-analysis of public gene-expression datasets and to construct a network linking gut microbes, immune genes, and disability measured by the Expanded Disability Status Scale (EDSS). This work is a secondary transcriptomic analysis integrated with published microbiome literature. Two public gene-expression datasets were re-analyzed: GSE61240 (whole blood from 550 patients with relapsing-remitting MS untreated at baseline; per-gene association with EDSS) and GSE190847 [sorted B cells from 13 primary progressive MS (PPMS) patients, 80 relapsing-remitting MS (RRMS) patients, and 28 healthy controls; differential expression with Benjamini–Hochberg false discovery rate (FDR) correction]. Models were adjusted for available covariates (age, sex, and disease duration). Significant…
-
-### Assistive Artificial Intelligence Technologies for Safe Mobility of Individuals with Visual Impairments
-
-Ala Abdulsalam Alarood, Ahmed Omar Salem Alzahrani, Yahya Ali Alamri · 2026-12-23 · Journal of Disability Research
-
-DOI 10.57197/jdr-2026-1044 | openalex | License cc-by
-
-https://www.scienceopen.com/document_file/5697879a-5c8a-4c21-a6b3-b6138987f3f3/ScienceOpen/jdr20261044.pdf
-
-Dynamic environments and the requirement for real-time navigation decision-making are significant challenges for individuals with visual impairments in safe mobility. The current assistive systems struggle to combine spatial obstacles and temporal movements, impeding the reliability of navigation in complex situations. The authors present a structured navigation-action classification framework with a model based on attentive interpretable tabular learning (TabNet) and the temporal fusion transformer (TFT) that classifies four navigation actions: Move Right, Move Forward, Move Left, and Stop, with high accuracy. Data preprocessing is done using the framework of missing-value imputation, interquartile range (IQR)-based outlier removal, robust scaling, and categorical feature encoding. TabNet extracts spatial features, and TFT learns temporal dependencies. The extracted representations are combined in a cross-attention network (CA-Net), and the four navigation actions are predicted by a fully connected (FC) layer trained with a weighted cross-entropy loss to address the dataset’s class imbalance. The proposed model is tested on the Mendeley Navigation Assistance (MNA) database,…
-
-### Evaluación tomográfica de la variabilidad anatómica interna y externa de premolares superiores
-
-Ignacio Javier Zarate, Matías E. Martel, Pablo Ensinas · 2026-12-23 · Rev. Asoc. Odontol. Argent
-
-DOI 10.52979/raoa.1141216.1405 | openalex | License cc-by-nc
-
-https://doi.org/10.52979/raoa.1141216.1405
+https://doi.org/10.5306/wjco.129962
 
 Abstract unavailable.
 
-### Approche ethnographique de l’acceptabilité du statut sérologique et de l’expérience du suivi thérapeutique chez les adolescents et les enfants
+### Role and efficacy of open and minimally invasive techniques in pancreatic cancer surgery: Review of the literature
 
-Bienvenu MUKOSO NZO, Symphorien Lubanza, Vermeille ATILINGI MICHA · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Davit Tevdoradze, Merab Kiladze, Dimitri Kordzaia, Eli Kakiashvili · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.48734/akofena.n022.vol.2.14.2026 | openalex | License cc-by
+DOI 10.5306/wjco.128409 | openalex | License cc-by-nc
 
-https://www.revueakofena.com/wp-content/uploads/2026/12/04-D22v04-19-Muwawa-MAKINDUNDA_35-46.pdf
+https://doi.org/10.5306/wjco.128409
 
-Résumé : Chez les enfants, les jeunes et les adolescents vivant avec le VIH, l’efficacité biomédicale du traitement antirétroviral ne suffit pas à garantir l’adhésion aux soins. La divulgation du statut sérologique, la stigmatisation, les relations familiales, la confidentialité, le soutien psychosocial et les contraintes économiques participent à l’expérience du traitement. Objectif : analyser, dans une perspective ethnographique, les conditions sociales et culturelles qui influencent l’acceptabilité du statut sérologique chez les adolescents et l’acceptabilité et le suivi d’un traitement antirétroviral pédiatrique chez les jeunes enfants. L’étude repose sur les matériaux qualitatifs issus d’un travail de terrain mené à Kinshasa ainsi que dans les provinces du Sud-Ubangi et du Nord-Ubangi. Les données rapportées dans le manuscrit initial proviennent d’entretiens individuels, de focus groups, d’observations et d’échanges avec des adolescents, des mères/tutrices, des prestataires et des tradipraticiens. Une analyse thématique interprétative a été retenue afin de mettre en relation les expériences individuelles avec leur environnement familial, communautaire et institutionnel.…
+Abstract unavailable.
 
-### Développer les compétences interculturelles par la simulation dans la formation en profession de sante : articulation de la méthode des chocs culturels et du modèle de Byram
+### Optimal neoadjuvant radiotherapy for resectable esophageal squamous cell carcinoma in the era of immunotherapy
 
-Asmae Lahbabi · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Zhen Zhang, Wen-Quan Yu, Shi-Yu Hu, Guo-Dong Shi, Yu Liu, Ren-An Wan, Yu-Cheng Wei, Huijiang Gao · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.48734/akofena.n022.vol.1.12.2026 | openalex | License cc-by
+DOI 10.5306/wjco.128306 | openalex | License cc-by-nc
 
-https://www.has-sante.fr/upload/docs/application/pdf/2019-02/outil_11_debriefing_en_simulation.pdf
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128306&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3FE10A32E89A0D407917A3B499FFED8EEB8FDCDAA85439C3F
 
-Références Bélisle, M. &amp; al. (2021). A conceptual framework of student professionalization for health professional education and research. International Journal of Nursing Education Scholarship, 18(1), Article 20200104. DOI : 10.1515/ijnes-2020-0104 Byram, M. (2020). Teaching and assessing intercultural communicative competence: Revisited (2e éd.). Multilingual Matters. Byram, M. &amp; al. (2002). Développer la dimension interculturelle de l’enseignement des langues : Une introduction pratique à l’usage des enseignants. Conseil de l’Europe. https://rm.coe.int/16802fc3aa. Cohen-Emerique, M. &amp; Rothberg, A. (2015). La méthode des chocs culturels : Manuel de formation en travail social et humanitaire. Presses de l’EHESP. https://shs.cairn.info/la-methode-des-chocs-culturels--9782810903467. Cordeiro, T. L. R. &amp; al. (2025). Metacognition in clinical simulation: Metacognitive events during briefing, simulated practice, and debriefing. Revista Brasileira de Educação Médica, 49(3), Article e081. DOI : 10.1590/1981-5271v49.3-2024-0174.ING. Cristol, D. (2023). La mésologie : contribution aux sciences de la formation (Document de travail). HAL open science. https://hal.science/hal-04181986v1.…
+Abstract unavailable.
 
-### RETHINKING OCCUPATIONAL DISEASE: FROM CAUSALITY TO OCCUPATIONAL CONTRIBUTION
+### Time-varying survival differences in non-small-cell lung cancer by human immunodeficiency virus status: A cohort study, 2016-2026
 
-В.А. Капустник · 2026-12-23 · Environment &amp; Health
+Zhen-Yu Lin, Jie Ma · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.32402/dovkil2026.04.161 | openalex | License cc-by
+DOI 10.5306/wjco.127674 | openalex | License cc-by-nc
 
-https://doi.org/10.32402/dovkil2026.04.161
+https://doi.org/10.5306/wjco.127674
 
-OBJECTIVE. To substantiate a conceptual shift from a predominantly binary model of occupational disease causality toward assessment of occupational contribution and to propose a framework for characterizing the nature and relative significance of occupational factors in multifactorial diseases. MATERIALS AND METHODS. A conceptual narrative review of literature on occupational disease causation, work-related disease, multiple occupational exposures, occupational burden, exposure assessment, and individual causal attribution was conducted using PubMed/MEDLINE, Scopus, Web of Science Core Collection, and Google Scholar. Priority was given to publications from 2020–2026 and relevant international methodological and normative documents. Comparative, analytical, and conceptual synthesis was applied. RESULTS. A predominantly binary occupational/non-occupational classification has limitations in multifactorial diseases. Contemporary workplaces involve interacting chemical, physical, biological, biomechanical, psychosocial, and organizational exposures. Occupational factors may initiate disease, modify its expression or severity, accelerate progression, or interact with non-occupational…
+Abstract unavailable.
 
-### PREVENTION OF CARDIOMETABOLIC COMPLICATIONS IN METABOLIC SYNDROME AND TYPE 2 DIABETES DURING THE WAR IN UKRAINE
+### Outcomes of cytoreductive surgery for octogenarian patients with high-grade serous ovarian cancer: A Single-center experience
 
-О.Ю. Михайленко, В.В. Башинська · 2026-12-23 · Environment &amp; Health
+Samantha Taylor, Gabriel Levin, Lucy Gilbert, Xing Zeng, Shuk On Annie Leung, Laurence Bernard, Reitan Ribeiro · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.32402/dovkil2026.04.147 | openalex | License cc-by
+DOI 10.5306/wjco.127502 | openalex | License cc-by-nc
 
-https://doi.org/10.32402/dovkil2026.04.147
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127502&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E32FB674E7CBB24771FC5A85EF2EF44FE8FEB300671D0695AE
 
-OBJECTIVE. To summarize current evidence on the relationship between metabolic syndrome, type 2 diabetes mellitus, and cardiovascular diseases; to identify approaches to the prevention of cardiometabolic complications and the specific features of their implementation during the war in Ukraine. MATERIALS AND METHODS. A narrative review of clinical guidelines, systematic reviews, meta-analyses, randomized controlled trials, and official documents, predominantly published between 2021 and 2026, was conducted. The literature search was performed in PubMed/MEDLINE and on the official websites of leading international professional organizations. Data on the impact of the war on cardiometabolic risk and access to healthcare in Ukraine were analyzed separately. RESULTS. Metabolic syndrome is a component of the cardiometabolic continuum, in which obesity, insulin resistance, dyslipidemia, arterial hypertension, type 2 diabetes mellitus, and chronic kidney disease mutually increase the risk of cardiovascular events. Genetic predisposition contributes to the non-modifiable component of risk, whereas prevention requires simultaneous management of modifiable risk factors and personalized…
+Abstract unavailable.
 
-### CONCEPTUAL MODEL FOR POSTWAR POPULATION HEALTH RECOVERY IN UKRAINE
+### Cancer immunotherapy through the ages: Historical development, current role and future perspectives in triple-negative breast cancer
 
-K.V. Pozhevilova, A.A. Pozhevilova, L.M. Slobodian · 2026-12-23 · Environment &amp; Health
+Adam Afife, Bahaaeldin Baraka · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.32402/dovkil2026.04.143 | openalex | License cc-by
+DOI 10.5306/wjco.127473 | openalex | License cc-by-nc
 
-https://doi.org/10.32402/dovkil2026.04.143
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127473&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E32E683F073B06D2578F33784D458A7325521AE8511B6ED8AA
 
-OBJECTIVE. To substantiate public health priorities and propose a conceptual model for postwar population health recovery in Ukraine, specifying its components, implementation conditions, and evaluation indicators. MATERIALS AND METHODS. A targeted analytical review of scientific publications, population needs assessments, and international reports from 2022–2026 was conducted. Thematic synthesis, descriptive comparison, and conceptual modelling covered healthcare access, mental health, noncommunicable diseases, rehabilitation, displacement, and health system resilience. RESULTS. Evidence indicated deteriorating population health, growing rehabilitation needs, and territorial disparities. Seven priorities were identified: service continuity, mental health, rehabilitation, noncommunicable disease control, epidemiological security, workforce capacity, and reduced inequalities. The model links needs and risk assessment, territorial planning, resource allocation, coordinated service delivery, and monitoring. Implementation requires intersectoral coordination, workforce and financial resources, and information exchange. Proposed indicators address access, continuity, population…
+Abstract unavailable.
 
-### EPIDEMIC CHALLENGES AS A SECURITY CONCERN UNDER MARTIAL LAW
+### Artificial intelligence in colorectal cancer screening: Enhancing diagnostic modalities and predicting patient adherence
 
-I.M. Khomenko, O.P. Ivakhno, А.Б. Віленський · 2026-12-23 · Environment &amp; Health
+Spyridon Lainas, Alexandros Leroutsos, Eirini Krikelli, Ardian-Andreas Spyrou, Γεώργιος Μεταξάς · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.32402/dovkil2026.04.135 | openalex | License cc-by
+DOI 10.5306/wjco.127309 | openalex | License cc-by-nc
 
-https://doi.org/10.32402/dovkil2026.04.135
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127309&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3C19ACA4E006EE324AF00AF292194BAF7A45597D3FDDD6BE0
 
-OBJECTIVE. To provide a scientific rationale and develop practical recommendations for strengthening the resilience of Ukraine’s public health system by improving mechanisms of intersectoral coordination and rapid response to epidemic challenges under martial law. MATERIALS AND METHODS. An analytical review of national and international scientific, regulatory, legal, and methodological sources on intersectoral interaction and coordination within the public health system was conducted, with a focus on the conditions of martial law during 2022–2025. Bibliographic, comparative-analytical, and systems analysis methods were applied. Published aggregated results of a survey of local self-government bodies and healthcare institutions were analyzed separately [20]. Based on the synthesis of the reviewed sources, a conceptual model of intersectoral coordination was developed. RESULTS. The analysis of intersectoral interaction practices under martial law and the synthesis of international experience indicate potential advantages of integrated coordination models, the digitalization of management processes, a clear delineation of responsibilities with a strengthened role for local…
+Abstract unavailable.
 
-### METHODOLOGICAL ASPECTS OF STUDYING THE OPINION OF PUBLIC HEALTH MANAGERS REGARDING MANAGERIAL PROBLEMS AND DETERMINING OPTIMIZATION DIRECTIONS
+### Evolving concept of targeting cancer stem-like cells in thyroid cancer
 
-T.S. Gruzieva, N.V. Hrechyshkina · 2026-12-23 · Environment &amp; Health
+Kruthika Prakash, Prakash Gangadaran, Janani Balaji, Ramya Lakshmi Rajendran, Raksa Arun, Kandasamy Nagarajan ArulJothi, Byeong‐Cheol Ahn · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.32402/dovkil2026.04.111 | openalex | License cc-by
+DOI 10.5306/wjco.126902 | openalex | License cc-by-nc
 
-https://doi.org/10.32402/dovkil2026.04.111
+https://doi.org/10.5306/wjco.126902
 
-OBJECTIVE. To substantiate the methodology and toolkit for studying the opinion of public health managers regarding professional performance issues and identifying directions for optimization. MATERIALS AND METHODS. A comprehensive set of scientific methods was applied to achieve the aim: bibliographic and information-analytical methods, as well as content analysis. The information base comprised publications in specialized scientific journals, regulatory and legal acts of Ukraine governing the operation of the public health system, as well as strategic and policy documents of the WHO and the WHO Regional Office for Europe. RESULTS. Based on an analysis of the scientific literature, the national regulatory framework, and guidelines issued by international organizations, a methodology and a five-component toolkit for the comprehensive diagnostics of managerial activities in the public health system were substantiated and developed. The methodology ensures a consistent transition from establishing a manager’s professional profile to identifying managerial disruptions, measuring core competencies (hard and soft skills), mapping performance optimization pathways, and gathering…
+Abstract unavailable.
 
-### FORMALIZING TRANSITIONS BETWEEN FUNCTIONS OF A REGIONAL CENTER FOR DISEASE CONTROL AND PREVENTION
+### Integrative multi-omics characterization of integrin alpha 11 in gastric cancer and identification of candidate therapeutic compounds
 
-S.I. Valchuk, V.I. Morhachova, A.V. Shavkun · 2026-12-23 · Environment &amp; Health
+Pu He, Xiao-Mei Li, Long Ma, Peng Zhang, Yumin Li · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.32402/dovkil2026.04.104 | openalex | License cc-by
+DOI 10.5306/wjco.126778 | openalex | License cc-by-nc
 
-https://doi.org/10.32402/dovkil2026.04.104
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126778&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3DA139FAB406A4A011C20C8A01084E2E4559A8DA8F3944BBE
 
-OBJECTIVE. To conduct an organizational and functional analysis of key transitions between the functions of a regional center for disease control and prevention (CDC) and to substantiate approaches to formalizing these transitions to ensure continuity of the Center’s activities. MATERIALS AND METHODS. Regulatory-analytical and organizational-functional approaches were applied. The sources included Ukrainian public health legislation, international scientific and methodological publications, and the operational experience of the SI “Dnipropetrovsk Regional Center for Disease Control and Prevention of the Ministry of Health of Ukraine”. The unit of analysis was a transition between functions, characterized by its trigger, responsible party, documented output, transfer arrangements, and feedback. Integrated data analysis was distinguished from risk analysis, which comprises risk assessment, risk management, and risk communication. RESULTS. The integrity of the Center’s activities was shown to depend not merely on a list of functions but on the organizational transitions through which the output of one stage becomes the input of the next. Five transitions forming three interrelated…
+Abstract unavailable.
 
-### THE PREVENTIVE COMPONENT AS AN INTEGRAL PART OF MEDICAL CARE FOR INTERNALLY DISPLACED PERSONS IN UKRAINE
+### Psychological processes and concurrent anxiety or depression screening status in cervical cancer: An exploratory cross-sectional study
 
-З.В. Повч, С.В. Осауленко, І.А. Лурін, Н.В. Медведовська, Є.М. Малишевська · 2026-12-23 · Environment &amp; Health
+Yan-Fei Di, Xiu-Xiu Tang, Jiao Ma, Qin Chen, Xin-Ying He, Hai-Xiang Wang · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.32402/dovkil2026.04.083 | openalex | License cc-by
+DOI 10.5306/wjco.126437 | openalex | License cc-by-nc
 
-https://doi.org/10.32402/dovkil2026.04.083
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126437&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E32057774C0B64A407314EB4AEE5318F09E0395771676948D1
 
-OBJECTIVE. To investigate the accessibility of preventive healthcare services for internally displaced persons (IDPs) and their expectations regarding the effective implementation of preventive healthcare for IDPs at the level of amalgamated territorial communities (ATCs). MATERIALS AND METHODS. A sociological survey was conducted using voluntary and anonymous questionnaires completed by 1,012 internally displaced persons from almost all regions of Ukraine. Sociological research methods, content analysis, and medical-statistical methods were employed. Data were analyzed using descriptive statistical methods. RESULTS. It was established that 89.1 ± 0.98% of respondents had taken advantage of the opportunity to undergo free preventive medical examinations, whereas 10.9 ± 0.98% declined, considering them unnecessary at the time. The most frequently reported procedures included blood pressure monitoring (51.6 ± 2.18%), dental examinations (42.5 ± 2.15%), fluorography (42.1 ± 2.15%), electrocardiography (38.0 ± 2.11%), and blood glucose testing (33.8 ± 2.06%). Among those who underwent examinations, 98.7 ± 0.81% expressed satisfaction with the opportunity to receive them free of…
+Abstract unavailable.
 
-### TRENDS IN THE PREVALENCE OF DIGESTIVE SYSTEM DISEASES AMONG THE POPULATION OF THE RIVNE REGION (2011–2024) AND SELECTED BEHAVIORAL CHARACTERISTICS OF HIGH SCHOOL STUDENTS IN THE OSTROH TERRITORIAL COMMUNITY
+### Immune-cell source in patient-derived tumor organoid co-cultures: Methodological choices and clinical interpretation in precision immuno-oncology
 
-І. В. Гущук, I.S. Khoronzhevska, A.V. Mokiienko, A.V. Berezhna · 2026-12-23 · Environment &amp; Health
+Yi-Rong Wang, Ye Zhang, Shi-Qin Yang, Ting-Ting Zhang, Yao-Qi Lu · 2026-12-24 · World Journal of Clinical Oncology
 
-DOI 10.32402/dovkil2026.04.075 | openalex | License cc-by
+DOI 10.5306/wjco.125850 | openalex | License cc-by-nc
 
-https://doi.org/10.32402/dovkil2026.04.075
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125850&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3189191CB8A6E9CA67D8BA13C0AA7E2B92E2F000D40BE43CA
 
-This article examines the prevalence of digestive system diseases among the population of the Rivne region, Ukraine, from 2011 to 2024. It was found that during the period of the full-scale Russian military invasion of Ukraine (2022–2023), the prevalence of digestive system diseases among the population of the Rivne region showed an upward trend. OBJECTIVE. To analyze and study the prevalence of digestive system diseases among the population of the Rivne region from 2011 to 2024, assess mortality rates associated with these diseases, and investigate the dietary behaviors of young people through an anonymous questionnaire-based survey. MATERIALS AND METHODS. The study utilized operational data on the incidence of non-communicable diseases from healthcare facilities in the Rivne region for the period 2011–2024, sourced from the Municipal Enterprise "Regional Information and Analytical Center for Medical Statistics" of the Rivne Regional Council, as well as the "Compendium of Population Health Indicators and Activities of Medical Facilities in the Rivne Region (2023–2024)." An anonymous questionnaire-based survey regarding dietary behavior was conducted among 248 high school…
+Abstract unavailable.
+
+### Temporal Hematological Dynamics in Streptozotocin-Induced Diabetic Rats Treated with Topical Lantana camara Ethanolic Extract Ointment
+
+Anita Rosanty, Theosobia Grace Orno, Ratih Feraritra Danu Atmaja, Zulfikar Ali Hasan, Tuty Yuniarty, Ahmat Rediansya Putra, Platon S. Papageorgiou · 2026-12-24 · Biosaintifika: Journal of Biology &amp; Biology Education
+
+DOI 10.15294/biosaintifika.v18i3.63661 | openalex | License cc-by
+
+https://doi.org/10.15294/biosaintifika.v18i3.63661
+
+Diabetic wounds are characterized by prolonged inflammation and impaired tissue repair, reflected in peripheral blood cell changes. However, temporal hematological data in diabetic wound models are limited. This study descriptively evaluated erythrocyte, leukocyte, and platelet profiles during diabetic wound healing in rats treated with topical Lantana camara ethanolic extract ointment. Thirty streptozotocin-induced diabetic male Wistar rats with incision wounds were assigned to negative control, positive control (10% povidone-iodine), or 5%, 10%, and 15% extract ointments. Hematological parameters were measured cross-sectionally on days 7, 14, and 21 using a 5-diff analyzer. Erythrocyte parameters remained within normal ranges, with nominal variations in MCH on day 7 (17.30 ± 0.70 to 19.80 ± 0.84 pg; p = 0.037) and MCHC on day 14 (29.85 ± 0.21 to 32.95 ± 0.91 g/dL; p = 0.034). On day 14, nominal fluctuations occurred in monocytes (4.85 ± 2.19% to 11.45 ± 0.77%; p = 0.035), platelets (418.00 ± 65.05 to 931.50 ± 62.93 × 10³/µL; p = 0.029), plateletcrit (0.28 ± 0.05% to 0.69 ± 0.01%; p = 0.017), and immature platelet fraction (0.90 ± 0.00% to 2.35 ± 0.07%; p = 0.002). Topical L.…
+
+### Nanoliposome Vitamin D3–β-Glucan as a Dual-Target Strategy Colorectal Cancer
+
+Sri Puji Astuti Wahyuningsih, Jauharotus Shobahah, Firli Rahmah Primula Dewi, Dwi Winarni, Lukiteswari Dyah Tri Hapsari, Baskara Wiku Adi Kusuma, Lionel Lian Aun In, Vivi Kasim · 2026-12-24 · Biosaintifika: Journal of Biology &amp; Biology Education
+
+DOI 10.15294/biosaintifika.v18i3.59067 | openalex | License cc-by
+
+https://doi.org/10.15294/biosaintifika.v18i3.59067
+
+Colorectal cancer involves interconnected inflammatory, hypoxia-related, angiogenic, and tumor-associated processes. This study evaluated the effects of β-glucan-coated vitamin D3-loaded nanoliposomes (DNB) on TNF-α, NF-κB p50/NFKB1, and vascular endothelial growth factor (VEGF) expression in HCT 116 cells and on serum hypoxia-inducible factor-1α (HIF-1α), VEGF, and carcinoembryonic antigen (CEA) levels in an N-methyl-N-nitrosourea-induced rat model. HCT 116 cells were treated for 48 h with standard vitamin D3, vitamin D3-loaded nanoliposomes, or DNB; gene expression was quantified by quantitative PCR. Thirty-six female rats were allocated to six groups (n = 6/group), exposed to N-methyl-N-nitrosourea for 5 weeks where applicable, and treated orally for 2 months; serum biomarkers were measured by ELISA. DNB increased TNF-α expression to 1.425 ± 0.078 relative units versus 1.002 ± 0.083 in controls, while reducing NF-κB p50 expression to 0.491 ± 0.009 versus 1.002 ± 0.069 in controls and VEGF expression to 1.069 ± 0.100 versus 3.160 ± 0.159 with standard vitamin D3. In rats, DNB produced the lowest HIF-1α and VEGF concentrations, at 1.152 ± 0.078 and 269.254 ± 13.263 ng/mL,…
+
+### Development of a Rapid TB Diagnostic Based on Molecular Characterization of MPT64 Antigen Clinical Isolates of Mycobacterium tuberculosis
+
+Dina Ferdiani, Fransisca Probo Setyoningrum, Annisa Nur Hasanah, زكريا بن اسماعيل, Sri Ratna Rahayu, Umun Rusmana, Gita Bela Pertiwi, Githa Agripina Barokah et al. · 2026-12-24 · Biosaintifika: Journal of Biology &amp; Biology Education
+
+DOI 10.15294/biosaintifika.v18i3.36664 | openalex | License cc-by
+
+https://doi.org/10.15294/biosaintifika.v18i3.36664
+
+Tuberculosis (TB) remains a major global health challenge, with Indonesia ranked second worldwide in new TB cases, highlighting the urgent need for rapid, accessible diagnostic tools. This study aimed to identify and characterize the MPT64 antigen from clinical isolates of Mycobacterium tuberculosis as a foundational step toward developing a rapid immunochromatographic test (ICT). Clinical sputum samples confirmed positive for acid-fast bacilli were cultured using the MGIT 960 system, followed by DNA extraction, PCR amplification of the MPT64 gene, Sanger sequencing, and bioinformatic analysis using ProtParam, Protscale, PSIPRED, SOPMA, and SWISS-MODEL. MGIT cultures demonstrated successful bacterial growth, while DNA extraction produced usable concentrations (10.4–11.5 ng/µL). PCR generated clear amplicons of approximately 201 bp for MPT64, whereas ESAT-6 amplification was unsuccessful. Sequencing confirmed a 275-amino-acid MPT64 protein with a molecular weight of 29.9 kDa, an acidic isoelectric point(pI), a stable instability index, a high aliphatic index, and hydrophilic properties, with secondary structures dominated by random coils. This research supports Sustainable…
+
+### A lipid-driven mechanism of acne-like follicular inflammation involving Lrig1-expressing follicular progenitor cells
+
+Takashi Sugihira, Masakazu Tamai, Kohei Takagi, Sawa Yamashiro-Tanimoto, Yuriko Yamazaki, Barbora Salcman, Tetsuro Kobayashi, Alison J. Hobro et al. · 2026-12-23 · Cell Reports
+
+DOI 10.1016/j.celrep.2026.118495 | openalex | License cc-by
+
+https://doi.org/10.1016/j.celrep.2026.118495
+
+Long-chain saturated fatty acids (lcSFAs) are abundant in the skin, but their pathogenic roles in acne remain unclear. In human sebum profiling, C16:0, the most abundant lcSFA, was the only fatty acid significantly elevated in acne and correlated with inflammatory comedone counts. We then established a mouse model that faithfully recapitulates human acne phenotypes, in which topical C16:0 penetrated the epidermis and induced sebocyte hyperplasia, comedogenesis, and follicular inflammation. Mechanistically, C16:0 activated keratinization and inflammatory pathways and drove sebocyte-lineage differentiation from Lrig1 + progenitor cells, which function as cutaneous lipid sensors. These effects persisted in germ-free mice and were unaffected by fatty acid transporter modulation, while MyD88 signaling was partially required for inflammatory cell recruitment. Together, our findings identified C16:0 as a human acne-associated lipid that recapitulates disease hallmarks through a microbe-independent, lipid-driven pathway, highlighting Lrig1 + cells as central hubs in remodeling of the pilosebaceous unit.
 
 ## Economics Finance
+
+### Transparansi dan Akuntabilitas Pengelolaan Anggaran Publikasi Media dalam Keuangan Daerah: Studi Kasus Kabupaten Rokan Hilir Tahun 2026
+
+Angella Rahmani Hazlin · 2026-12-24 · Jurnal Ilmu Sosial dan Humaniora
+
+DOI 10.63822/zawx5c88 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jisoh/article/view/6300
+
+Abstract unavailable.
+
+### Identity and disciplinary gaps in professional football: evidence from refereeing decisions
+
+Desirè De Luca, Donato Ferrari, Pasquale Giacobbe, Andrea Mosca · 2026-12-24 · Journal of Economic Studies
+
+DOI 10.1108/jes-05-2026-0488 | openalex | License cc-by
+
+https://www.researchsquare.com/article/rs-9414598/latest.pdf
+
+Purpose We examine whether the probability of receiving yellow and red cards differs between Black and non-Black players in Union of European Football Associations (UEFA) competitions and whether the gap varies with some contextual characteristics. Design/methodology/approach We assemble a dataset of 92,022 player match observations from UEFA competitions. We estimate linear probability models with match-by-team fixed effects, comparing Black and non-Black teammates in the same match. Findings In the main model, the estimated gap is 0.83 percentage points for yellow cards and 0.18 for red cards. Black players record more fouls committed and more fouls suffered, while net fouls are similar. The gap in yellow cards is larger among players whose country of birth experienced a civil war when they were between 7 and 14 years old; the corresponding evidence for red cards is less precise. We find no clear variation in the gap associated with playing at home. Originality/value The study documents conditional differences in sanctions and examines their heterogeneity.
+
+### Systematic risk control under realistic frictions in multi-asset allocation
+
+Xufeng Zhang, Han Li, Jiawei Liao · 2026-12-24 · Journal of Derivatives and Quantitative Studies 선물연구
+
+DOI 10.1108/jdqs-07-2026-0055 | openalex | License cc-by
+
+https://doi.org/10.1108/jdqs-07-2026-0055
+
+This study examines the economic trade-offs of systematic risk control in multi-asset portfolios under realistic execution frictions. The trend-gated strategic budget (TGSB) and its drawdown-scaled variant (D-TGSB) are compared with ten established allocation and risk-control rules under common data, execution and accounting conventions. In the four-asset setting, D-TGSB reduces maximum drawdown from 16.42% to 12.74% relative to TGSB, but at the cost of lower returns, higher turnover, more frequent exposure reversals and delayed recovery. The findings highlight the importance of assessing loss protection jointly with portfolio growth, trading costs and recovery dynamics.
+
+### Assessing the Effectiveness of Commercial Bank Capital Financing on Business Expansion: A Case Study of Selected SMEs in Lusaka, Zambia
+
+Herve Muhindo, Peter Silwimba · 2026-12-23 · Journal of Economics, Business, and Commerce
+
+DOI 10.69739/jebc.v3i2.2671 | openalex | License cc-by
+
+https://doi.org/10.69739/jebc.v3i2.2671
+
+This study examined the effectiveness of commercial bank capital financing in supporting business expansion among selected SMEs in Lusaka. It specifically assessed how commercial bank financing affects the availability of financial resources, influences operational growth, and contributes to business expansion. The study adopted a descriptive research design and a quantitative approach. A purposive sampling technique was used to select 80 respondents from SMEs operating in Lusaka. Data were collected using structured questionnaires and analysed using Megastat through descriptive statistics, tables, graphs, and one-sample t-tests. The findings showed that 87.5% of respondents had applied for commercial bank loans, while 12% had never applied. The first hypothesis test examining the proportion of business capital financed through bank loans showed a statistically significant difference between the mean and the hypothesized value (t= -3.63, p= 0.0005). The second finding on examining the effects of bank loans on business revenue using a one-sample t-test showed a significant difference between the mean and hypothesized value (t= -2.09, p= 0.0403). Furthermore, 87.5% reported that…
+
+### Evaluating the Effects of Tax Policies on the Financial Performance of SMEs in Selected Areas of Lusaka, Zambia
+
+Ellen Nondo Chibwe, Peter Silwimba · 2026-12-23 · Journal of Economics, Business, and Commerce
+
+DOI 10.69739/jebc.v3i2.2656 | openalex | License cc-by
+
+https://doi.org/10.69739/jebc.v3i2.2656
+
+This study evaluated respondents’ perceptions of how tax policies relate to the financial performance of small and medium-sized enterprises (SMEs) in selected areas of Lusaka, Zambia. It examined three dimensions: cost of doing business, business sustainability, and profitability. The study used a quantitative, descriptive cross-sectional survey of 100 SMEs. Data were analysed in SPSS using descriptive statistics, one-sample t-tests and a chi-square goodness-of-fit test. For cost structure, 17.0% of respondents reported a significant influence and 26.0% a decisive influence, giving a combined 43.0%; when moderate responses were included, 75.0% reported at least a moderate influence. The mean score was 3.44 (SD = 1.13), above the scale midpoint (t(99) = 3.89, p &lt; 0.001). The most frequently reported response to tax burden was moving towards informal operation (30.0%), although the overall response distribution did not differ significantly from an equal distribution (χ²(4) = 8.50, p = 0.075). For profitability, 70.0% reported at least a moderate reduction, while 49.0% reported a significant or very significant reduction. The mean score for the perceived constraint on reinvestment…
+
+### The Ontological Genealogies and Self-Transcendence of Economics and Physics ― The Crystallization of the World in Modern Science, the Ontological Transformation of Capital-Based Standards of Value, the Divergence of Optimization from Generative Processes, and Interdisciplinary Reconstruction through Generative-Resonance Theory
+
+Kazunori Ohumi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25547688 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25547688
+
+1. Short Description This study reconstructs the ontological genealogies of economics and physics through Generative-Resonance Theory, examining how scientific rationality, capital-based valuation, and growth-dependent institutions have shaped modern civilization. Although relativity, quantum mechanics, nonequilibrium thermodynamics, and complexity economics have challenged fixed representations of reality, civilizational institutions continue to prioritize measurable achievements, accumulation, and optimization. The study conceptualizes this contradiction as the persistence of an \(E\equiv S\) ontology and proposes its transformation toward \(E=\Phi R\), where existence is understood as generative relational becoming. It establishes an interdisciplinary framework connecting scientific inquiry, economic activity, artificial intelligence, and ethics with the conditions sustaining the movement of living. 2. Extended Description Modern economics and physics have developed through successive transformations in humanity's understanding of matter, motion, uncertainty, value, equilibrium, and order. However, despite significant scientific advances that have relativized classical…
+
+### 업비트 원화마켓 가상자산의 시간대 효과: 오전 8시 상승과 9시 하락, 그리고 "새벽 급등 후 9시 붕괴" 가설의 검증 (보완판)
+
+Moogeon Lee · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25547291 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25547291
+
+Revised working paper (v2.0, 23 December 2026) — Korean and English editions, appendix data and verification script. [한국어]업비트 원화마켓에 상장된 298개 종목(스테이블코인 제외)의 1시간봉 1,536개(2026.10.20~12.23)를 이용해 시간대별 수익률·거래대금·변동성을 분석하였다. 일원분산분석 F(23,1512)=1.73, p=0.017로 시간대별 평균 수익률이 모두 같다는 귀무가설은 5%에서 기각되었고, 가장 뚜렷한 모양은 오전 8시대 상승(+0.124%, t=2.01) 뒤 9시대(−0.150%)·10시대(−0.183%) 하락이었다. 오전 9시(KST)에는 하루 거래대금의 8.5%와 최대 변동성이 집중되었다(업비트 일봉 전환 시각, 해외 무기한 선물 펀딩비 정산 시각). “새벽에 많이 오른 종목이 9시에 더 크게 무너진다”는 가설은 지지되지 않았다. Bonferroni 및 Benjamini–Hochberg FDR 보정으로는 어느 시간대도 5% 수준에서 유의하지 않았고, 8시대 상승분은 왕복 수수료 0.10%를 차감하면 0.024%p가 남는다. 약 두 달·하락장 표본의 탐색적 결과다. [English] Using 1,536 hourly candles (20 Oct–23 Dec 2026) for 298 KRW-quoted tokens on Upbit, we test for time-of-day regularities in returns, trading value and volatility. Equality of hourly mean returns is rejected (F(23,1512)=1.73, p=0.017). The clearest pattern is a rise at 8 a.m. KST (+0.124%) followed by declines at 9 a.m. (−0.150%) and 10 a.m. (−0.183%). 9 a.m. KST coincides with Upbit’s daily-candle reset and global perpetual-futures funding at 00:00 UTC and concentrates 8.5% of daily trading value. The practitioner claim that overnight winners crash harder at 9…
+
+### Analysis plan: Armed conflict at home and home purchases abroad
+
+Anonymous · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25546286 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25546286
+
+Dated analysis plan for a study of how home purchases in Türkiye, recorded by the nationality of the buyer, change after armed conflict breaks out or escalates sharply in the buyers' country of origin. The plan fixes the rule for conflict starts, the comparison origins, the estimator, the placebo inference, three primary tests and the rules for reading the results. It was written before any purchase count of a nationality at or after the start of its conflict was used in this study; Section 11 lists what had been seen. This is a dated plan, not a formal registration, and the study is reported as exploratory with fixed rules.
+
+### Path-dependent pricing rules and uniqueness of equilibrium in the Kyle-Back model
+
+Bogdan Rubtsov · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25545670 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25545670
+
+In the continuous-time Kyle-Back model, an insider who knows the value of an asset trades against market makers who see only the total order flow and set the price to the conditional mean of the value. Whether the equilibrium is unique when prices may depend on the whole past order flow was called unclear by Qiao and Zhang (2025). We prove that the price, the joint law of value and order flow, and the insider's profit are unique, for several assets and every law of the value that has finite variance and is not supported in a hyperplane. Trading is absolutely continuous and may be randomised. Let K be the value of an optimal transport problem between the laws of the value and the total noise trade. Any pricing rule concedes a mean profit of at least K, and only the Kyle-Back rule concedes no more; a strategy for which prices are rational earns at most K on average. For a normal value these bounds are due to Liu (2026). We split the excess over K into two terms, explicit for decaying price impact. Approximate equilibria are not unique. We describe their limiting profits and bound the excess profit in numerical solutions.
+
+### On a conjecture of Stein about the screening effect in Gaussian process prediction
+
+Bogdan Rubtsov · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25545345 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25545345
+
+When a stationary Gaussian process is predicted at a point, the nearest observations often carry almost all information. Stein conjectured in 2011 that this screening effect holds asymptotically if the spectral density changes slowly at high frequencies and the near observations predict all mean square derivatives in the directions in which they lie. We show that the conjecture needs two corrections. If mixed derivatives are left out, distant data can keep a fixed share of the information in space–time models smoother in space than in time. When the distant data fill the complement of a ball, slow change is not enough, but a growth condition suffices. For slowly changing densities and finitely many near points, screening against finite distant sets holds if and only if no bounded set of frequencies carries a fixed share of the prediction error. For Stein's class of space–time models, with different smoothness in space and time, we give the exact order of the mean squared error for every set of near points at distances of order ε, and a criterion for screening. Outside a discrete set of smoothness parameters the order is ε2μ, and screening holds if and only if μ is not an integer.…
+
+### Beat the Drift, Not Zero: A Catalogue of Null Results for End-of-Day Trading Signals on the National Stock Exchange of India
+
+Abhishek Lalwani · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25542745 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25542745
+
+We report a research programme that tested popular end-of-day (EOD) trading signals on Indian equities and index derivatives between July and December 2026 under one set of rules: entries decided at the close and filled at the next open (or at a pre-known close), realistic costs, a date-matched equal-weight universe return as the null, random-basket bootstraps, month-clustered inference and false-discovery-rate control. Across eleven pre-registered families comprising more than 600 test cells — participant positioning, open interest, volatility gauges, expiry timing, trend following, delivery squeezes, momentum, post-earnings drift, calendar and global lead-lag effects, chart and candlestick patterns, and twelve widely promoted retail rules — we find almost no entry signal that beats the drifting average stock after costs. The single in-sample survivor of the derivatives programme, cross-sectional momentum, failed its one-shot frozen test (−27.3 bps a month). Our own false positives came mostly from benchmarks: a scanner batch with a 72% win rate and a post-earnings drift of +0.87% per trade disappeared once returns were compared with the same-date average stock instead of zero…
+
+### Scheduled Retail Flows and Index Returns: The SIP-Date Effect on the NIFTY 50, 2016–2026
+
+Abhishek Lalwani · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25542725 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25542725
+
+Indian retail investors now contribute more than ₹30,000 crore a month to equity mutual funds through Systematic Investment Plans (SIPs), and instalments are thought to cluster on a few calendar dates. We ask whether these scheduled flows leave a footprint in index returns. Mapping the four most common instalment dates (the 1st, 5th, 10th and 15th) to the first NSE trading session on or after each date, we find that from January 2023 to July 2026 NIFTY 50 close-to-close returns averaged +21.5 basis points on these 172 sessions against −0.7 bps on the other 700 sessions (month-clustered p = 0.007). In 2016–2022, with smaller flows, the contrast is zero. The effect carries over to sessions where the instalment date fell on a holiday or weekend, is absent on placebo dates, beats 1,000 of 1,000 random date sets, and is broad across the cross-section (share of stocks rising +6.3 percentage points). In a forward window that was specified before the data existed (August–December 2026, 20 sessions) the point estimate was +23.6 bps but not statistically significant, and it depends on a few large days. The evidence is consistent with price pressure from scheduled retail flows, with clear…
 
 ### Industrial Policy and Economic Diversification in Sub-Saharan Africa: Evidence and Prospects: Community-Based Perspectives
 
@@ -338,127 +458,117 @@ https://www.revueakofena.com/wp-content/uploads/2026/12/03-D22v04-29-Fingbe-Ghis
 
 Résumé : Cet article montre comment les étudiants des universités publiques de Côte d’Ivoire deviennent des acteurs économiques de leur propre parcours universitaire․ Comme les apprenants du système universitaire en afrique occidentale, les étudiants ivoiriens subissent une pression économique croissante à mesure que l’enseignement supérieur se développe et que les aides publiques et privées diminuent․ Nombre d’entre eux travaillent à temps partiel ou à plein temps pendant les semestres et entre deux semestres‚ dans divers emplois informels : vente ambulante‚ petit commerce‚ apprentissage ou microentreprise․ À partir d’une enquête qualitative menée à Abidjan et à Bouaké‚ l’article avance que ces étudiants considèrent leurs études comme un investissement et adoptent une démarche entrepreneuriale‚ voire‚ dans une certaine mesure‚ capitaliste‚ à l’égard de leur formation․ Au lieu de simplement accepter le poids de l’endettement‚ ils cherchent à « composer » avec lui․ Le travail informel leur permet d’éviter les dettes et de ne pas dépendre de leur famille‚ tout en les préparant à leur future vie professionnelle․ L’article examine les raisons qui les poussent à travailler‚ leur…
 
-### Les comités provisoires de gestion des 5% des revenus pétroliers (CPGRP) au Tchad et les défis de la communication
-
-Jean-Pierre Kila Roskem · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
-
-DOI 10.48734/akofena.n022.vol.2.15.2026 | openalex | License cc-by
-
-https://www.revueakofena.com/wp-content/uploads/2026/12/15-D22v03-01-Jean-Pierre-KILA-ROSKEM_153-166.pdf
-
-Résumé : Depuis 2003, le Tchad fait partie des pays exportateurs du pétrole. Les revenus tirés de cette exploitation varient selon les années par rapport au coût du baril sur le marché mondial. Il est établi que les revenus pétroliers ont permis d’augmenter le budget de l’État de 40 à 50 %. L’industrie pétrolière représente jusqu’à 75 % des revenus des exportations du pays. Le pétrole représentait 37% des recettes de l’État en 2019. Dans le cadre d’une gestion censée transparente et efficace des ressources, le gouvernement a mis en place des mécanismes et outils. La création des Comités Provisoires de Gestion des 5% de Revenus Pétroliers (CPGRP) en fait partie. Ces comités gèrent ces revenus en vue d’apporter un changement socio-économique de la population à travers le financement des microprojets communautaires jugés pertinents. Cependant, les constats sur le terrain révèlent des pratiques d’une gestion controversée et entachée de critiques en termes de déficit de transparence et d’informations, ce qui suscite la méfiance des populations et ternit l’image de cet outil de développement local au sein de ces populations. L’intérêt de cet article est d’analyser, à travers la…
-
-### Financial Technology and Profitability of Commercial Banks in Nigeria
-
-Biliqees Ayoola Abdulmumin · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
-
-DOI 10.48734/akofena.n022.vol.1.19.2026 | openalex | License cc-by
-
-https://www.revueakofena.com/wp-content/uploads/2026/11/19-D22v03-13-Biliqees-Ayoola-ABDULMUMIN_221-234.pdf
-
-Financial technology has fundamentally transformed Nigeria’s banking sector, yet considerable uncertainty remains regarding its actual impact on commercial bank profitability. This Study analyze the impact of financial technology on the profitability of commercial banks in Nigeria from the p[eriod of 2012 to 2025. Focusing on ATM, POS, internet banking (INB), and mobile banking transaction (MB) values individually effect on EPS. The study employs Autoregressive Distributed Lag (ARDL) model. The finding reveal that ATM have a negative and statistically significant effect on EPS in both short and long run, MB, POS and bank size exert a positive and statistically significant effect on EPS in both short and long run however, INB exhibits a positive but statistically insignificant effect on EPS in a long run but statistical significance in short run The study concludes that fintech has a significant impact on the profitability of commercial banks in Nigeria. It was recommended that Commercial banks should strengthen the integration and coordination of their digital service channel in Nigeria. Keywords: Financial technology; bank profitability; commercial banks; digital banking…
-
-### Financial Resilience in Geopolitical Shocks: A historical analysis with special reference to India, 1929-2026
-
-Hetal S. Solanki, Komal D. Mistry · 2026-12-23 · International Journal of Research and Innovation in Social Science
-
-DOI 10.47772/ijriss.2026.101100850 | openalex | License unknown
-
-https://rsisinternational.org/journals/ijriss/uploads/vol10-iss11-pg12315-12326-202612_pdf.pdf
-
-Abstract unavailable.
-
-### Segmentación de las provincias del Ecuador según las condiciones del mercado laboral mediante el algoritmo K-means
-
-Gustavo David Robalino Muñiz, Viviana González-Barona, Rosa Claudiana Robalino Muñiz · 2026-12-22 · Research Club Scientia
-
-DOI 10.65415/0hd17k88 | openalex | License cc-by-nc-sa
-
-https://researchclubscientia.com/index.php/files/article/download/496/586
-
-Abstract unavailable.
-
-### Analysis of Economic Growth and Deforestation in Indonesia: A System GMM Approach
-
-Sarah Hapsari Zufar, Maal Naylah, Ariyo Dharma Pahla Irhamna · 2026-12-22 · Jurnal Wasian
-
-DOI 10.62142/f7v7db75 | openalex | License cc-by
-
-https://pub.kehutanan.unismuh.ac.id/index.php/wasian/article/download/255/242
-
-Driven by a fundamental trade-off between socio-economic expansion and environmental sustainability, Indonesia faces significant challenges regarding its high rate of tropical forest degradation. This study investigates the dynamic relationship between economic growth and annual tree cover loss (Global Forest Watch, 30% canopy threshold) within the framework of the Environmental Kuznets Curve (EKC) hypothesis. Utilizing a balanced panel dataset of 33 harmonised provinces in Indonesia spanning the period 2011–2024 (N = 429 dynamic observations), the empirical model is estimated using the Two-Step System Generalized Method of Moments (GMM) approach with Windmeijer-corrected standard errors and restricted internal instruments (j = 32 &lt; 33 provinces). This dynamic methodology is explicitly selected to control for unobserved individual heterogeneity, resolve potential endogeneity biases and capture the structural state dependence of tree cover loss through a lagged dependent variable. The empirical results reveal a significant non-linear, inverted U-shaped relationship between per capita GRDP and tree cover loss (turning point at IDR 37.48 million per capita, with 69.7% of…
-
-### Burn the Cash, Freeze the Works: High-Frequency Fiscal and Contractual Disruptions Around Close Municipal Elections in Brazil
-
-Raul Lima Alves · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25509099 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25509099
-
-Using a sharp regression discontinuity design across 5,950 Brazilian municipal incumbent re-election races (2020 and 2024) linked to bimonthly National Treasury accounting records (SICONFI/RREO, 2020-2025), this paper documents a two-act fiscal and contractual disruption around close electoral defeats. Under Article 42 of Brazil's Fiscal Responsibility Law, narrowly defeated incumbents do not accumulate unpaid bills during the November-December lame-duck transition. Instead, they accelerate contract liquidation and drain municipal cash reserves by 4.54 percentage points of annual revenue (p = 0.014, CCT bias-corrected rdrobust with municipality-clustered standard errors), confirmed by year-end cash levels conditioning on pre-election cash (-3.31 pp, p = 0.011; local linear BW=10 pp level -3.40 pp, p &lt; 0.001). Immediately after inauguration (January-April of year t+1), incoming rivals cut liquidated public works by 0.99 to 1.15 percentage points of full-year t+1 revenue (p &lt;= 0.008; equivalently -2.76 to -3.42 pp of January-April revenue, p &lt;= 0.003), with zero May-December catch-up and a net first-year ANCOVA loss of 1.87 pp of annual revenue (p = 0.045). The same collapse occurs…
-
-### Do Popular Day-Trading Strategies Work
-
-Taylor-Casamayor · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25508780 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25508780
-
-I tested popular day trading strategies by coding the strategies into python and put them into a back tester with real data. My tested strategies ranged from ICT, strategies from TikTok and YouTube traders, strategies described in trading related books, free trading bots, strategies from an online “encyclopedia of day trading strategies”, TradingView indicators and strategies described in academic papers. In total I tested around 3 million variations of these strategies on 1 minute Nasdaq futures data from September 2011 to September 2026. Almost all of the strategies I tested made losses once you take trading costs into account. I pre-registered all of my tests. To control for getting lucky with my sample I developed strategies using data from 2011-2020 and tested them on data from 2021-2026. I also compared the performance of each strategy to 200 randomly generated versions of itself that determined whether to buy or sell using a coin flip. Strategies that involve trading against recent moves or at particular price levels, as well as those with a high percentage of winning trades all made losses net of costs. The handful of strategies that did make money net of costs were all…
-
-### Financer les économies africaines de l'intérieur
-
-Mérisphère Publishing · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25508613 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.5281/zenodo.25508613
-
-Abstract unavailable.
-
-### Sociology of Thievery, The appropriation of the capacity for correction and the conditions for limiting it
-
-Leszek Smyrski · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25508503 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25508503
-
-This article proposes a research programme that studies appropriation as a property of the organization of relations, not merely as an individual act. Its central concept is second-order appropriation: taking over the ability to set and correct the rules by which resources are distributed. Using a simple model of transitions between organizational states, we show that two actions, each admissible on its own, can together eliminate the possibility of correction. We formulate hypotheses with conditions for their rejection and outline a simulation study. Category theory serves here as an auxiliary descriptive language; we do not claim that at this stage it yields results unattainable by other methods.
-
-### Working manuscript in empirical finance
-
-Yi Yu · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25508475 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25508475
-
-Abstract unavailable.
-
-### TIJORAT BANKLARI TOMONIDAN INVESTITSION LOYIHALARNI MOLIYALASHTIRISHNI TAKOMILLASHTIRISH
-
-Yuldashev Fozil Turapovich · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.18194578 | openalex | License cc-by
-
-https://zenodo.org/records/18194579/files/F.Yuldashev%20-%20MPK%20-%202025,%20%E2%84%962%20-%20268-275%20b.%20(6).pdf
-
-Ushbu maqolada tijorat banklari tomonidan investitsion loyihalarni moliyalashtirish jarayonlarini takomillashtirishning nazariy va amaliy jihatlari tahlil etiladi. Shuningdek, tijorat banklarining loyihaviy moliyalashtirishdagi ishtirokini kuchaytirish, kredit portfelining sifatini oshirish va cash-flow asosidagi moliyalashtirish modeliga o‘tishni kengaytirish orqali iqtisodiyotning barqaror va innovatsion rivojlanishini ta’minlash bo‘yicha taklif va tavsiyalar ishlab chiqiladi.
-
-### EXAMINING SME OWNERS' WILLINGNESS TO SUBMIT PERSONAL AND BUSINESS DOCUMENTS AS A PROXY FOR TRUST AND CREDITWORTHINESS: THE PSYCHOLOGICAL COLLATERAL PARADIGM
-
-Taiwo Adewale Muritala · 2026-12-22 · International Journal of Social and Educational Innovation
-
-DOI 10.5281/zenodo.18163524 | openalex | License cc-by-sa
-
-https://journals.aseiacademic.org/index.php/ijsei/article/download/584/431
-
-Abstract unavailable.
-
 ## Physics Math
+
+### The engine and its flows: Little red dot spectra are shaped by the column densities of their gas envelopes
+
+Jorryt J Matthee, Alberto Torralba, Gabriele Pezzulli, Rohan P. Naidu, John Chisholm, Sara Mascia, Jenny E. Greene, Yuzo Ishikawa et al. · 2026-12-23 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202659938 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202659938
+
+JWST data have enabled the identification of an abundance of compact broad Balmer line sources nicknamed the little red dots. While they share broad lines with active galactic nuclei, they are unusually X-ray and infrared weak. We investigated the origin of the Balmer line profiles based on an empirical analysis of 18 broad Hα-selected sources with high quality spectra at z The Hα line profiles vary systematically with Balmer break strength: sources with blue ultraviolet to optical colors show a narrow core profile, redder sources with Balmer breaks a blue shifted absorption (P Cygni shape), and the reddest sources display absorption-dominated cores. All Hα line profiles are well described by symmetric exponential wings, which are more dominant and slightly broader in red sources. Balmer absorption is present in sim60 % of the sample, with Hβ showing stronger absorption than Hα. Drawing upon empirical analogies with stellar phenomena, we interpret these trends as being due to radiative processes that depend on variations in the optical depth, ionization state, and column density of a clumpy, partially ionized envelope. We unveil a tentative correlation between the absorber…
+
+### Fourier multipliers of bounded s-variation: necessity of the decay condition
+
+Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25546655 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25546655
+
+Abstract unavailable.
+
+### The IRIS project. I. XUE: ProDiMo models of internally and externally irradiated planet-forming disks around 0.3 -- 4.0 M_⊙ stars
+
+Jenny Frediani, Konstantin V. Getman, Peter Woitke, Bayron Portilla-Revelo, Eric D. Feigelson, Christian Rab, Arjan Bik, María Claudia Ramírez-Tannus et al. · 2026-12-23 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202662964 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202662964
+
+Most stars and planets form in massive star-forming regions, where protoplanetary disks are exposed to external far-ultraviolet (FUV) radiation from nearby O- and B-type stars. Remaining largely unknown, however, is the combined effect of internal stellar irradiation and external FUV fields on the terrestrial planet-forming disk region (łesssim,10 au). We modeled the effect of internal UV and X-ray and external FUV irradiation on mid-infrared gas-phase emission, disk midplane chemistry, and the carbon-to-oxygen (C/O) ratio measurable in the warm atmosphere of solar-like T,Tauri disks and Herbig Ae/Be disks, the progenitors of most giant planets. We simulated disk structures with the ProDiMo code and processed their mid-IR spectra with the FLiTs ray tracing code, convolved to the typical resolution of the JWST MIRI in medium resolution spectroscopy mode. (1) We built the Internal and External Radiation of Planet-forming Disks (IRIS) grid, comprising four sets of models spanning stellar masses of 0.3--4.0 M_⊙, including a stellar X-ray superflare (łog(E_ ̊m X / ) of ,∼,34--35) and an external FUV field of 10^4 G_0 (in Habing units). (2) External FUV irradiation enhances CH_3^+ and…
+
+### Built to rest: The evolving star-forming main sequence requires episodic quiescence or late assembly
+
+Lucas C. Kimmig, Jesse van de Sande, Rhea–Silvia Remus, Klaus Dolag, Rebecca Davies, Deanne Fisher · 2026-12-23 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202660782 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202660782
+
+The star-forming main sequence of galaxies has now been observed out to a redshift of z /M_⊙) = 11.43 - 0.36⋅ . Each gigayear of delay thus lowers the final mass by approx0.36,dex. Consequently, low-mass progenitors present at z &gt; 3 grow to at least Milky Way-mass today, and to M_* _⊙ if present at z ≥ 5, while galaxies of M_*=10^ and beyond. However, it remains unclear how long typical galaxies remain on or near it as they evolve, and how frequently they return after departing from it. To determine the expected star formation histories, we constructed an analytical model to evolve galaxy properties along the star-forming main sequence over time. At fixed present-day stellar mass, the modeled star formation histories and mean ages agree well with those reconstructed from observations, with older and more peaked histories arising naturally for more massive galaxies. However, this agreement holds only if each galaxy emerges at a specific time: a M_* _⊙ progenitor emerging at cosmic time t that remains on the main sequence reaches a final mass łog(M_ 8 M *,z=0 (t/Gyr) 11 M 10 M _⊙ must either have emerged late (z łeq 1.6) or have undergone extended phases (T &gt; 1,Gyr) of suppressed…
+
+### 4D astrology: the aspects as separations in spacetime
+
+Ivan Petrov Ivanov · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25547399 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25547399
+
+Abstract unavailable.
+
+### The optimal exponent for local and global fractional integrals with matrix weights
+
+Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25546588 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25546588
+
+Abstract unavailable.
+
+### Sharp exponents for Calderón–Zygmund operators with local matrix weights
+
+Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25546535 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25546535
+
+Abstract unavailable.
+
+### Metallic Contact Contributions in Thermal Hall Conductivity Measurements
+
+Hongyu Ma, Xuesong Hu, Junren Shi · 2026-12-23 · Chinese Physics B
+
+DOI 10.1088/1674-1056/aed2af | openalex | License unknown
+
+https://arxiv.org/pdf/2508.11240
+
+Abstract unavailable.
+
+### TransitNet: A compact attention-augmented deep learning framework for low-S/N transit blind searches
+
+XingChen Yan, Jian Ge, Qingtian Liu, Kevin Willis, Quanquan Hu, Jiapeng Zhu · 2026-12-23 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202661576 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202661576
+
+The observational incompleteness of intermediate-to-long-period Earth-size planets motivates the development of more sensitive transit-search methods for low signal-to-noise ratio ( ) regimes. We present a compact attention-augmented deep-learning framework for low- transit blind searches, and evaluate its performance in recovering Earth-size and sub-Earth-size planetary transits. To enable realistic method development and objective threshold calibration under blind-search conditions, we developed a unified framework for dataset construction, benchmarking, and threshold selection, with an additional capability for transit midpoint estimation. We evaluated targets and compared its performance with the transit least squares ( on recovery benchmarks constructed from unseen Kepler and box-fitting least squares ( targets. algorithms. Additional validation was performed on selected real Kepler On recovery benchmarks, =6--8 regime, with an area under the receiver operating characteristic curve (ROC-AUC) of 0.974 and a precision--recall average precision (PR-AP) of 0.982, exceeding the performance of both observations, it recovered all 34 selected confirmed planets with transit-midpoint…
+
+### The Formation of the Universe from Recognition: Minimal-Distinction Origin, Clockless Causal Time, Exchange Dynamics, and the Gap to the Hot Universe
+
+Jonathan Washburn · 2026-12-23 · Venue unspecified
+
+DOI 10.67347/pith.preprint.2026.000141 | openalex | License cc-by
+
+https://doi.org/10.67347/pith.preprint.2026.000141
+
+What was the first state of the universe, what put its first events in order, and how much of the hot expanding universe can be derived from them? This book starts from recognition: a comparison between two accounts, entered at both ends. The empty record is the one state with no distinctions in it. It has a single arrangement, so its entropy is zero, and it is an origin of time. That the universe opened there is a premise, and we prove that no law blind to a common shift of the books can supply it. From a reversible exchange between two complex accounts we derive the group SL(2,C), the round light cone of three space dimensions and one of time, spin one-half, and a lossless turning by the angle 2 arctan(sinh(E/2)). Requiring that outcome weights add to the same total in every basis gives the square rule of quantum mechanics; correlations then reach 2 sqrt 2 and carry no signal. Time is the order of exchanges that share an account. There is no common clock, every balance is conserved, and the record grows. From an empty start and reversible steps we prove exact coldness ratios, the flow of heat from hot to cold and the growth of entropy in the parts of a web, while every owned…
+
+### Black Holes and the Recognition Ledger: Fixed-Lattice Obstructions, Horizon Area-Entropy Laws, and Exchange-Physics Thermodynamics
+
+Jonathan Washburn · 2026-12-23 · Venue unspecified
+
+DOI 10.67347/pith.preprint.2026.000140 | openalex | License cc-by
+
+https://doi.org/10.67347/pith.preprint.2026.000140
+
+A black hole of horizon area A carries the entropy A/(4 G hbar), radiates at a temperature set by its surface gravity, and, if quantum mechanics holds, gives back the information that fell in. We separate what is exact in these statements from what a microscopic account still owes. In the continuum we derive the thermal occupation from the exponential map at the horizon and the entropy per area along the whole Kerr family from the first law, and we show that an entropy density equal in every direction is what Einstein's equations require. A fixed lattice of records with Regge's action then serves as a test model, and it fails in ways that can be proved. Its order of postings holds no black hole. Neither do the configurations its path sum integrates over, whose time diagonal is timelike by construction. Weak fields trap nothing, and sampled weak vacuum fields meet an obstruction one order past Einstein's equations. One bit per crossing gives 0.108, 0.325 or 0.1875 by orientation where the law needs 1/4. We also prove Schläfli's identity with boosts on spacelike triangles, and that flat simplices close up around every triangle. The lattice has growing modes, and a damped weight…
 
 ### Model-building strategies in response surface analysis: A general framework for investigating congruence processes
 
@@ -470,147 +580,67 @@ https://doi.org/10.5964/qcmb.13951
 
 Research into congruence processes investigates how the combinatory effects of two variables predict variations in an outcome variable. Response surface analysis (RSA) offers an optimal approach to identify various types of congruence processes, by estimating polynomial models of the congruence and interpreting the resulting response surface. To date, the capabilities of RSA are limited to the analysis of few congruence processes (10 families), and the method lacks a general framework for generating and testing hypotheses about congruence processes. The present research addresses these limitations gap. Conceptually, we develop a systematic model-building framework based on components of the cubic function, rationales for their combination and an expanded typology of 37 polynomial families encompassing over 2200 hypotheses (94% new). Procedurally, we propose a three-step identification strategy that guides researchers in selecting and validating best-fitting hypotheses using multiple criteria. We illustrate the functioning of this framework by means of simulation data and the R package RSAtools. The supplementary materials A, B and C are available in the OSF repository at…
 
-### A Systematic Review of Quasi-Experimental Methodologies for Cost-Effectiveness Analysis in Rwandan District Health Systems
+### A finite rational alphabet for bounded-degree Hilbert projection charts
 
-Jean de Dieu Uwimana, Marie Claire Mukamana · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Joaquim Reizi Higuchi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.18948632 | openalex | License cc-by
+DOI 10.5281/zenodo.25548174 | openalex | License cc-by
 
-https://zenodo.org/records/18948633/files/zenodo.18948633.pdf
+https://doi.org/10.5281/zenodo.25548174
 
-{ "background": "Cost-effectiveness analysis (CEA) is crucial for evidence-based resource allocation in district health systems. In Rwanda, where health system strengthening is a priority, rigorous yet pragmatic evaluation methodologies are required. Quasi-experimental designs (QEDs) offer a viable alternative to randomised controlled trials in real-world settings, but their methodological application and robustness in this context require systematic assessment.", "purpose and objectives": "This systematic review aims to critically evaluate the application, rigour, and reporting of quasi-experimental methodologies used for CEA in Rwandan district hospital systems, identifying methodological strengths, limitations, and best practices.", "methodology": "A systematic search of multiple electronic databases was conducted following PRISMA guidelines. Studies employing QEDs (e.g., difference-in-differences, regression discontinuity, interrupted time series) for CEA within the specified context were included. Data were extracted on study design, identification strategies, outcome measures, cost estimation, and analytical techniques. Methodological quality was appraised using a bespoke…
+抄録 A single triple of orthogonal projections with a finite rational matrix alphabet and uniformly bounded column supports contains, on joint reducing subspaces, all finite real algebraic ternary projection charts of any prescribed support bound, independently of their dimensions. Every raw lattice identity failure in a finite chart of that support bound is consequently detected, including failures confined to exceptional strata. Two ingredients are an exact half-line unitary with any prescribed point eigenphase and a bounded-depth geometric dilation of a sparse orthogonal involution. For countable infinite charts we can remove dependence on the particular finite input palette, even when that palette contains transcendental numbers. This identifies a precise non-effective residual condition for the relatively free marked triple. Neither universal bounded sparsification of counterexamples nor effective relative freeness is obtained. 検証範囲(Lean で形式検証した範囲と未検証部分) The mathematical argument has not been formally verified in Lean. The supplied Python controls check finite examples only, not the general result.
 
-### PREDICTIVE ASSESSMENT OF NOISE EXPOSURE IN CARDIAC INTENSIVE CARE UNITS AND ITS HYGIENIC INTERPRETATION
+### Finite-dimensional separation for projection partitions at four times the forbidden degree
 
-P.V. Semashko, С.С. Галак, A.P. Bezverkha, O.V. Gots, Є.А. Сердюк · 2026-12-23 · Environment &amp; Health
+Joaquim Reizi Higuchi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.32402/dovkil2026.04.038 | openalex | License cc-by
+DOI 10.5281/zenodo.25548158 | openalex | License cc-by
 
-https://doi.org/10.32402/dovkil2026.04.038
+https://doi.org/10.5281/zenodo.25548158
 
-Sound exposure in cardiac intensive care units (ICUs) results from continuously operating medical devices, intermittent alarms and healthcare activities. Source-specific estimates may support environmental hygiene measures and acoustic risk management. OBJECTIVE. To develop and illustrate a calculation-based approach for predicting cumulative noise exposure at the patient’s hearing position using sound exposure level (SEL/LAE) and equivalent continuous sound level (LAeq,T). MATERIALS AND METHODS. Eleven types of acoustic events associated with equipment operation and alarms were modeled using scenario-based bedside sound levels, operating durations, source-to-patient distances, and an assumed mean surface absorption coefficient of 0.07. Sound exposure levels were combined on an energy basis for a 14-hour daytime and a 10-hour nighttime scenario. Predicted levels were compared with Ukrainian sanitary limits adopted by Ministry of Health Order No. 463 of 22 February 2019. No in situ measurements were performed. RESULTS. Based on the retained bedside sound-level inputs, the calculated LAeq,T was approximately 60.0 dBA during daytime and 60.5 dBA at night. These estimates were…
+抄録 Consider the full real or complex algebra of two projection partitions, with a bipartite graph of forbidden products of maximum degree d. If both sides have at least 4d labels, we prove residual finite-dimensionality for every d ≤ 6 and, with no degree bound, for every disconnected forbidden graph. Coupled donor maps give exact finite repairs of weighted cuts. For small degrees we prescribe all locally admissible marginal values and prove that connectivity fails only on a four-crown blow-up, treated separately. For disconnected graphs we use a component as a supply of donors or fold a complete component to a single forbidden pair. A separate asymmetric bound covers side-size thresholds (4d,14d) and (5d,8d); a simultaneous vector Gram also suffices. The unrestricted connected case in higher degree remains open. 検証範囲(Lean で形式検証した範囲と未検証部分) The mathematical argument has not been formally verified in Lean.
 
-### Magnetic Weyl Semimetals: Interplay of Band Topology and Magnetism
+### Working notes on phase-space distributions
 
-Akihiro Ozawa, Yasufumi Araki, Koji Kobayashi, Kentaro Nomura · 2026-12-22 · Journal of the Physical Society of Japan
+Yi Yu · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.7566/jpsj.96.012001 | openalex | License unknown
+DOI 10.5281/zenodo.25548078 | openalex | License unknown
 
-https://arxiv.org/pdf/2603.22568
+https://doi.org/10.5281/zenodo.25548078
 
 Abstract unavailable.
 
-### Primordial binary stars, mass segregation, and fractality effects on the early evolution of young open clusters
-
-Vahid Amiri, Francesco Flammini Dotti, Xiaoying Pang, A. W. H. Kamlah, Peter Berczik, Bekdaulet Shukirgaliyev, Rainer Spurzem · 2026-12-22 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202659380 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202659380
-
-Star clusters form with substructures and a considerable number of primordial binaries. Primordial mass segregation has been proposed to explain observations of extremely young clusters. Numerical simulations interpreted with observations can disentangle the effects of primordial binary systems, mass segregation, and fractality on the evolution of star clusters. We investigate how primordial substructure, mass segregation, and binaries jointly affect cluster evolution and determine which properties best reproduce observations. We used to simulate the dynamics of star clusters with primordial substructure, mass segregation, and binaries. The initial models were generated by and we compared our results with observational data on open clusters. NBody6++GPU McLuster Initially fractal models undergo early contraction in their inner regions, with subsequent expansion delayed until approximately 30 Myr, even when primordial mass segregation is present. Over the first several million years, these models also exhibit higher inner mean stellar masses than their initially smooth counterparts, indicating that the evolution and merging of substructures enhance dynamical mass segregation.…
-
-### Magnetar formation from the accretion-induced collapse of white dwarfs
-
-Luís Felipe Longo Micchi, Patrick Chi-Kit Cheong, David Radice · 2026-12-22 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202661803 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202661803
-
-We aim to characterise the post-collapse evolution of accretion-induced collapse (AIC) remnants of rapidly rotating, magnetised white dwarfs, focusing on their rotational, magnetic, and thermal structure, as well as the development of instabilities and their energy content. We performed nine axisymmetric general-relativistic neutrino magnetohydrodynamic (MHD) simulations of collapsing, rapidly rotating, magnetised white dwarfs. The simulations followed the system from collapse through bounce and up to ∼1 s post-bounce. The simulations were performed with the conformally flat general relativistic neutrino MHD code . Gmunu The collapse produces a rapidly rotating proto-magnetar surrounded by a persistent accretion disc lasting at least ∼ 1 s after bounce. The remnant mass and spin span 1.15--1.45 M_⊙ and 2.5--4.7 kHz, respectively, with stronger initial magnetic fields generally leading to lower rotation rates. During the first ∼ 10 ms, the proto-magnetar exhibits global oscillations that drive both gravitational-wave emission and coherent modulation of the poloidal magnetic field energy. The magnetic energy evolution, normalised to its bounce value, follows an approximately…
-
-### Mach &gt;3 shocks at the tips of both eROSITA bubbles
-
-Uri Keshet, Arka Ghosh · 2026-12-22 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202660503 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202660503
-
-eROSITA substantiated earlier indications that Loop-I is the northern part of an extended bipolar Galactic-bubble structure. Yet the southern bubble was not established in nonthermal emission and the shock strength was not robustly measured in either bubble. After using eROSITA data to map the bubble edges, we analyzed edge-adjacent radio and γ-ray data to remove foregrounds, test if the southern bubble can be detected in nonthermal emission, and measure the corresponding high-latitude spectra of both bubbles. Data were stacked parallel to the eROSITA bubble edges traced by an edge detector, with the same method used previously to pick up weak signals in the smaller, nested Fermi bubbles. The detected brightness jumps were then used to measure the spectrum. We detected ($&gt;5σ$) both bubble tips in both radio and γ-rays and found a radio spectrum corresponding to high Mach 3--5 shocks. The southern bubble is about an order of magnitude fainter in radio and expands into a medium roughly half as dense. These results indicate that these eROSITA bubbles are older, evolved counterparts of the Fermi bubbles, arising from an earlier collimated high-energy outburst from the Galactic center.
-
-### Recursive Closure Consistency in Modal Triplet Theory: Testing Recursive Reuse and the Origin of the Einstein-Hilbert Term
-
-Peter Nero · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25507594 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25507594
-
-Does an incomplete repair change the conditions for the next repair? We distinguish this dynamical hypothesis in Modal Triplet Theory (MTT) from a consistency rule for regrouping a single calculation. Under explicit axioms the latter selects the log-determinant Jensen gap up to scale. It does not imply the former. In a nine-mode sector of Full Q79, two evolutions agree on all one-step observations of a specified kind but disagree after reuse. We give tests for each hypothesis and ask whether a common microscopic action can support both. A demanding consequence would be the Einstein–Hilbert term with independently fixed coupling. We calculate a conditional coefficient and show how the choice of gauge measure can alter or cancel it. Physical recursion and the origin of gravity remain open.
-
-### The Q79 Construction in Modal Triplet Theory
-
-Peter Nero · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25507468 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25507468
-
-Can the same geometric data that organize finite particle representations also determine their dynamics? We follow the full q = 79 construction from a cyclic arithmetic selection and a K3 spectral surface to the finite weak links, gauge traces and a protected worldsheet calculation. The common weak orbit singles out a real four-dimensional space, but a variation invisible to its quadratic trace changes the quartic energy. A second example exhibits two identical link readings with different future readings. On the geometric side a compact surface distinguishes a virtual negative characteristic class from the curvature of an ordinary projective gauge sector. In a split model the graded extension space drops from 92 to 15 dimensions along a zero of a conditional energy. These tests specify which identifications a physical realization would have to justify. We report the inputs and scope of ten calculation replays, including a fixed-quartic inverse mass calculation. The results constrain a common realization without establishing a global holomorphic matching, an interacting worldsheet or a unique physical action.
-
-### The Exact Limiting Rate for Three Hidden Releases
-
-Jun Lucis · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25496452 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25496452
-
-This unrefereed technical preprint continues the BIG-FOI Hidden Deadlines series. It moves from earlier fixed-word composition tests (10.5281/zenodo.25488923) to freely designed binary words. For nominal releases 0, 3, and 6, an unknown offset in {0,1}, and a zero-error deadline, the normalized label capacity converges to 14/27 even when indistinguishable runs of the same label may collide. A finite-state fixed point proves the upper bound; mixtures of three collision-free subtree profiles achieve the lower bound. The result does not give the exact balanced capacity at each finite depth. The English text is authoritative; the Japanese translation and a JavaScript replay package are included.
-
-### Selectively Versions of τ-finally Paracompactness and τ-screenability
-
-Ulukbek A. Saktanov · 2026-12-22 · Journal of Modern Mathematical Studies
-
-DOI 10.58649/qvzp5b63 | openalex | License cc-by
-
-https://doi.org/10.58649/qvzp5b63
-
-In this article we introduce a new selection principle for topological spaces and its connection with the others selection principles are being studied.
-
-### Compactification of exponential uniform spaces
-
-Elnura Zhusupbekova · 2026-12-22 · Journal of Modern Mathematical Studies
-
-DOI 10.58649/jzjs9265 | openalex | License cc-by
-
-https://doi.org/10.58649/jzjs9265
-
-This paper constructs the Samuel compactification and the Hewitt realcompactification of exponential uniform spaces of closed and compact subsets.
-
-### Analytical Solution to the First Initial-Boundary Value Problem for a Modified Moisture Transfer Equation with a Fractional Time Derivative
-
-Baktybai Saparbekovich Ablabekov, Ainura Kudaibergenovna Kurmanbaeva, G.K. Oroskulova G.K. Oroskulova, Zh.S. Asanaliev · 2026-12-22 · Journal of Modern Mathematical Studies
-
-DOI 10.58649/jd799e23 | openalex | License cc-by
-
-https://doi.org/10.58649/jd799e23
-
-This paper examines the second boundary value problem for the Aller moisture transport equation, which incorporates a Caputo fractional derivative with respect to the time variable. The equation under study is a generalization of the classical Aller equation, based on the introduction of a fractal rate of moisture change; this allows for the description of flows directed against the gradient of the moisture potential. The existence of a solution to the first boundary value problem is established using the Fourier method. By employing the method of energy inequalities, an a priori estimate—expressed in terms of the Caputo fractional derivative—is derived for the solution of the problem. This estimate makes it possible to prove the uniqueness of the solution.
-
-### Spectral Properties of Volterra Integro-Differential Operators with a Singular Point
-
-A.B. Baizakov, A.T. Bekturova · 2026-12-22 · Journal of Modern Mathematical Studies
-
-DOI 10.58649/h4yqje35 | openalex | License cc-by
-
-https://doi.org/10.58649/h4yqje35
-
-We investigate the spectral properties of homogeneous Volterra integro-differential operators degenerating at the fixed singular point t = 0. The differential part is a polynomial in the Euler operator ϑ = t d/dt, whereas the integral part is a homogeneous Volterra operator commuting with argument dilations. In weighted spaces, a natural operator domain is specified, the integral part is proved bounded, and the full operator is proved closed. The characteristic function Δ(ρ) = P(ρ) + Mₖ(ρ) combines the differential characteristic polynomial with the Mellin transform of the kernel. Admissible roots of Δ(ρ) = μ generate power eigenfunctions. Distinct and multiple characteristic exponents, power-logarithmic eigenfunctions, and associated functions are studied. Characteristic, geometric, and operator-theoretic algebraic multiplicities are rigorously distinguished. Two integro-differential examples are presented; in one of them, an error in the original solution is corrected. The resulting theory unifies the spectral theory of homogeneous Volterra integral operators and the classical theory of Euler differential equations.
-
-### Periodic Solutions of a System of Functional Fractional Integro-Differential Equations with Variable Deviations and Supremum in a Fréchet Lattice Algebra
-
-T. K. Yuldashev, Жылдыз Артыкова · 2026-12-22 · Journal of Modern Mathematical Studies
-
-DOI 10.58649/dpvzcy18 | openalex | License cc-by
-
-https://doi.org/10.58649/dpvzcy18
-
-We study periodic solutions of a nonlinear functional fractional integro-differential equation with variable deviations, a supremum construction, and an integral term with infinite memory in a Fréchet setting. Since the equation contains both products of nonlinear terms and lattice supremum, the state space is chosen to be a complete Hausdorff locally multiplicatively convex Fréchet lattice algebra. Its topology is generated by a countable increasing family of continuous monotone submultiplicative seminorms. The norm estimates of the classical Banach-space formulation are replaced by seminormwise estimates in a Fréchet analogue of the space BD. A functional-integral equation is obtained from the periodic boundary condition. Under seminormwise boundedness and Lipschitz assumptions on q, g, f, and the memory kernel K, together with a supremum estimate and a contraction factor uniform over all defining seminorms, the method of successive approximations converges to a unique solution for each prescribed initial value. A discrepancy mapping is then introduced, and its zeros generate periodic solutions of the original problem. In the final continuation argument, the finite-dimensional…
-
 ## Engineering Climate
+
+### Tariff Restructuring and University Electricity Bills: The Effect of Malaysia's July 2025 RP4 Tariff on Public Universities
+
+N.H. Aziz, A. F. A. Kadir, M. Azri, A. Khamis, Adrianti · 2026-12-24 · International Journal of Research and Innovation in Social Science
+
+DOI 10.47772/ijriss.2026.101200543 | openalex | License unknown
+
+https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg8117-8131-202612_pdf.pdf
+
+Abstract unavailable.
+
+### Polyethylene Terephthalate (PET) Hydrolase Enzymes from Marine Invertebrates-Associated Bacteria as Aquatic Bioremediation Agents
+
+Diah Ayuningrum, Mohd Yunus Shukor, Muslim Muslim, Pujiono Wahyu Purnomo, Oktavianto Eko Jati · 2026-12-24 · Biosaintifika: Journal of Biology &amp; Biology Education
+
+DOI 10.15294/biosaintifika.v18i3.62758 | openalex | License cc-by
+
+https://doi.org/10.15294/biosaintifika.v18i3.62758
+
+Microplastics (MP) in the ocean are a serious threat to aquatic biota as well as humans. Biological efforts are needed to catalyze this degradation process, one of which is utilizing PET hydrolase enzymes from bacterial symbionts of filter feeder invertebrates, such as sponges and ascidians. The objectives of this research are (i) to explore the potential of PET MP biodegradation agents from bacterial symbionts of sponges and ascidians from Jepara and Madura, (ii) to test the efficiency of crude enzyme extracts in degrading microplastics in vitro, and (iii) to molecularly identify the type of bacteria with the highest ability to produce PET hydrolase enzyme using the 16S rRNA gene. The research results reported that from a total of 6 invertebrate hosts consisting of 2 sponge samples (Tethya seychellensis) and 4 Ascidians (Lissoclinum sp, Botrylloides sp, Didemnum molle, and Aplidium sp), a total of 13 bacterial isolates were successfully isolated. These bacterial isolates have the potential to produce the PETase enzyme, with activity ranging from a low of 0.047 ± 0.010 IU/ml in isolate L2-1 to a high of 0.075 ± 0.07 in isolate PP25-11/3 (1) IU/ml. The bacterial species producing…
+
+### Definition and realization of the International Lunar Reference Frame
+
+Krzysztof Sośnica, Agnès Fienga, Dmitry A. Pavlov, Nicolas Rambaux, Radosław Zajdel · 2026-12-23 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202557684 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202557684
+
+All future lunar missions require a definition of the lunar reference system and a realization in the form of the lunar reference frame to ensure consistent products for positioning, navigation, cartography, and timing. Although different lunar reference frame realizations based on Mean Earth (ME) and Principal Axis (PA) systems exist, no internationally agreed solution has yet been established that integrates results from independent lunar rotation models and ephemerides. This paper defines the origin, orientation, and scale of the Lunar Reference System (ILuRS), as well as provides numerical solutions for the first combined realization of the International Lunar Reference Frame (ILuRF). The ILuRF is a PA frame that is fixed to the lunar surface, corotating with the Moon, and has its origin at the lunar center-of-mass (lunocenter). A transformation procedure from the ILuRF to the ME frame of DE421 is provided for compatibility with cartography data. The ILuRF realization is based on the combination of three lunar ephemeris solutions -- INPOP21a, DE430, and EPM2021 -- for the series of the position of the lunar center-of-mass and rotation Euler angles – precession, nutation, and…
 
 ### Digital Twin–Driven Urban Flood Prediction and Mitigation Using Multi-Modal Environmental Data
 
@@ -622,15 +652,45 @@ https://aasrresearch.com/index.php/JSIES/article/download/448/469
 
 Abstract unavailable.
 
+### Low-Cost Renewal Strategies for Urban Park Landscapes
+
+Limin Yang, Zirong Shi, Jingfei Wu, 吳意停, Qinglin Wu · 2026-12-23 · Urban Geospatial Planning and Sustainability
+
+DOI 10.70267/ugps.v3n1.6874 | openalex | License cc-by
+
+https://doi.org/10.70267/ugps.v3n1.6874
+
+With ongoing urbanization, urban park development is increasingly shifting from new park construction and expansion toward the regeneration of existing parks. Meanwhile, issues such as large-scale vegetation replacement, redundant facility construction, and increasing maintenance demands have become increasingly prominent, highlighting the need for low-cost and low-maintenance approaches to urban park renewal. This study proposes an integrated framework comprising four strategies: (1) optimizing plant community structure based on ecological community principles; (2) renewing facilities through functional integration and resource-sharing approaches; (3) enhancing spatial vitality through urban acupuncture-based interventions; (4) promoting long-term landscape operation and maintenance guided by low-maintenance principles. Collectively, these strategies advocate a transition from vegetation replacement to structural optimization, from facility expansion to resource sharing, from large-scale reconstruction to micro-intervention, and from intensive maintenance to low-maintenance management. This framework aims to provide a theoretical reference for the cost-effective renewal and…
+
+### SkyGuard: An Edge-Oriented Cyber-Physical Framework for Real-Time ADS-B Anomaly Detection
+
+Ananya Deep, Shaik Yasmin, Naveen Sundar G, D. Levin · 2026-12-23 · Journal of Human-Centered Design for Manufacturing
+
+DOI 10.65927/ysb5jx28 | openalex | License cc-by
+
+https://doi.org/10.65927/ysb5jx28
+
+Automatic Dependent Surveillance-Broadcast (ADS-B) plays a key role in modern air traffic management (ATM), but since its transmissions are not encrypted or authenticated, it is possible to carry out message injection, alter trajectories, and spoof identity. Although machine learning provides a solution that can be retrofitted, the complexity of such models goes beyond what the edge devices can handle given the strict 50 ms latency requirements. The present paper introduces SkyGuard, a two-stage cyber-physical approach which incorporates a deterministic spatial screening gate (Layer 1, Dk ≤ Dmax) together with an unsupervised Isolation Forest scoring mechanism (Layer 2) over eight kinematic dimensions. When tested on the OpenSky/OpenScope-sec composite benchmark using 107,261 held-out test pairs covering 228 call signs with no partition leakage, SkyGuard obtained a precision of 77.82%, a recall of 14.89%, an F1-score of 25.00%, and a false positive rate of 5.10%, thereby detecting 39.57% of the ghost injections and 19.72% of the trajectory modifications. On an AMD Ryzen 7 7840HS host, SkyGuard reached an amortized stream service time of 6.24 μs per observation (160,281…
+
 ### Optimasi Rute Penjemputan Minyak Jelantah di Wilayah Bandung Raya Menggunakan Pendekatan Traveling Salesman Problem (TSP) dan Metode Branch and Bound
 
 Fathurrahim Mecca Firdausi, Salsabiila Asbiana, Jordy Geraldy Krisfia Embeng, Nadhita Aprilia · 2026-12-23 · Jurnal Ilmiah Ekonomi dan Manajemen Indonesia
 
 DOI 10.63822/5be36109 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jiemi/article/view/6280
+https://indojurnal.com/index.php/jiemi/article/download/6280/5343
 
 Abstract unavailable.
+
+### Mainstreaming flood resilience in residential buildings design: a strategy for climate change mitigation in coastal communities in Anambra state
+
+Winnie Nneka Ilo, Esther Ejenavwovwe Hwabejire · 2026-12-23 · Figshare
+
+DOI 10.6084/m9.figshare.35471155 | openalex | License cc-by
+
+https://doi.org/10.6084/m9.figshare.35471155
+
+Floods are the most frequent type of natural disaster and occur when an overflow of water submerges land that is usually dry. Floods are one of the most devastating natural disaster in Nigeria and the world at large in contemporary times as they result in damages of various kinds and loss of life. This study assessed the extent to which flood-resilient design measures are incorporated into residential buildings in selected flood-prone communities of Anambra State, Nigeria. Five communities—Eziagulu Otu Aguleri, Mmiata Anam, Umuoba Abegbu Anam, Iyiora Anam and Umueze Anam—were selected from Anambra East and Anambra West Local Government Areas. A structured questionnaire and building assessment checklist were used. Two hundred questionnaires were administered, of which 195 were valid for analysis, representing a 97.5% valid response rate. Findings showed that flooding occurs annually, particularly during the peak rainy season between August and October. Household property was affected in 99.5% of cases, while sanitation (88.2%), walls (87.2%), floors (85.6%) and foundations and finishes (84.6% each) were also substantially affected. Assessment of 12 flood-resilient design measures…
 
 ### A Comprehensive Review of Biomechanics, Composite Materials, and Computational Design in Running-specific Prostheses
 
@@ -642,274 +702,214 @@ https://www.scienceopen.com/document_file/598d36e3-9d04-405b-b5c8-286189aecd7e/S
 
 This narrative review examines how running-specific prosthesis (RSP) geometry, composite layup, and alignment influence mechanical response, and how bench tests and models relate to athlete outcomes. The evidence is synthesized by study design and test conditions. In small treadmill studies of athletes with unilateral or bilateral transtibial amputations, two tested J-shaped commercial models supported higher maximum speeds than the tested C-shaped model. Shape and commercial model changed together. Submaximal metabolic cost also differed by model, and these findings cannot be inferred from blade energy return measured on a bench. Carbon-fiber-reinforced polymers permit directional stiffness tuning. Thermoplastic hybrids, printed composites, and adaptive systems remain candidates for investigation, with validation ranging from coupon tests and simulations to device and on-track measurements. Small athlete samples, differing loading protocols, and limited repeated sprint-load data constrain generalization. An evidence-linked design framework connects athlete and event requirements to geometry and laminate choices, model verification, bench testing, and athlete evaluation.
 
-### Evoluția spațiilor verzi în cadrul orașului Bistrița (Bistrița-Năsăud)
+### Branched Cell-Component Lattice Boltzmann Method for Zero-Thickness Walls and Compressor Reed-Valve Fluid-Structure Interaction
 
-Ioan Bîcă, Adrian Onofreiu, Ciprian Samoilă, Doru-Marian RUȘTI · 2026-12-23 · Revista Bistriţei
+Guilherme Henrique Silva, Arcanjo Lenzi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.23558957 | openalex | License cc-by
+DOI 10.5281/zenodo.25547966 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.23558957
+https://doi.org/10.5281/zenodo.25547966
 
-In recent years, the city of Bistrița has experienced a rapid pace of urban development, which has affected, to some extent, the areas occupied by green spaces, generating dissatisfaction among local residents and environmental organizations, as well as a decline in environmental quality. In order to clarify this situation, at the end of 2025, Bistrița City Hall introduced regulations concerning the operation and management of the city’s green spaces and declared its intention to transform the city into a “City of Flowers.” Against this background, the idea emerged to trace the evolution of Bistrița’s green spaces over time, in relation to the successive development and transformations of the urban structure. The reconstruction of their evolution, based on historical documents and cartographic information, highlights the transition from predominantly peripheral and functional spaces to organized forms of urban vegetation intended for recreation, promenades, and the improvement of the living environment. An important landmark was the development of the Municipal Park at the end of the 19th century, followed by the emergence and expansion of other public and institutional green…
+Preprint and companion zero-dependency Rust/Python reproducibility package for sparse branched cell-component Lattice Boltzmann modeling of zero-thickness walls, component-restricted 2:1 AMR, same-component Grad fresh-cell refill, and two-way hermetic compressor reed-valve fluid-structure interaction with consistent-mass Moreau-Jean unilateral contact (Computers &amp; Fluids submission).
 
-### Modalités et procédure d’acquisition du permis d’exploitation par le fait de la cession, de la transmission ou de la réalisation de l’hypothèque : une analyse exhaustive du cadre juridique et pratique en droit minier congolais
+### Global stability of three-dimensional shear flows beyond the energy limit
 
-Dieu Merci WUTSHU WA WUTSHU · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Dave Goel · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.48734/akofena.n022.vol.4.18.2026 | openalex | License cc-by
+DOI 10.5281/zenodo.25547909 | openalex | License unknown
 
-https://www.revueakofena.com/wp-content/uploads/2026/12/18-D22v05-30-Dieu-Merci-WUTSHU-WA-WUTSHU_197-204.pdf
-
-Résumé : Le présent article analyse de manière approfondie les modalités et la procédure d’acquisition d’un permis d’exploitation minière en droit congolais, à travers trois mécanismes juridiques particuliers : la cession, la transmission et la réalisation de l’hypothèque. Il examine le cadre légal et réglementaire applicable à ces opérations, les conditions de leur validité, les formalités administratives requises ainsi que les effets juridiques qui en découlent. Une attention particulière est accordée aux exigences encadrant le transfert des droits miniers, au rôle des autorités compétentes, aux obligations des parties et aux garanties destinées à assurer la sécurité juridique des opérations. L’étude met également en évidence les difficultés d’interprétation et d’application des dispositions pertinentes, notamment en ce qui concerne la distinction entre transfert conventionnel, transmission des droits et réalisation des sûretés constituées sur les titres miniers. Elle vise ainsi à apprécier la cohérence du dispositif juridique congolais et son efficacité dans la sécurisation des transactions minières. Enfin, elle formule des observations et des pistes d'amélioration…
-
-### Services écosystémiques et multifonctionnalité territoriale d’une forêt urbaine sahélienne: le cas de la forêt classée du barrage de Ouagadougou (Burkina Faso)
-
-Patindsaongo Zéphirin KAGAMBEGA · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
-
-DOI 10.48734/akofena.n022.vol.4.04.2026 | openalex | License cc-by
-
-https://www.revueakofena.com/wp-content/uploads/2026/12/04-D22v04-02-Patindsaongo-Zephirin-KAGAMBEGA_39-48.pdf
-
-Résumé: À Ouagadougou, la Forêt Classée du Barrage (FCBO) rassemble des milieux dont les fonctions ne se superposent pas toujours. Cette étude examine la manière dont ses unités paysagères contribuent à la conservation, à la régulation environnementale et aux usages sociaux. Sept unités ont été comparées à partir d’une matrice habitats–services, d’une lecture qualitative des synergies et des arbitrages, puis d’un indice exploratoire de multifonctionnalité territoriale (IMT) combinant cinq dimensions à poids égaux. La savane arborée obtient le score le plus élevé (0,775), devant la forêt claire (0,725) et la forêt-galerie (0,675). La savane arbustive obtient 0,375. Ces valeurs synthétisent des appréciations relatives, et non des volumes de services mesurés. Les forêts-galeries et les prairies marécageuses gardent notamment une importance hydrologique que le score global ne suffit pas à traduire. Les résultats suggèrent de protéger les habitats sensibles, d’encadrer la fréquentation et d’adapter les usages aux fonctions de chaque secteur. La FCBO apparaît ainsi comme un élément de l’aménagement écologique de Ouagadougou. Mots-clés : forêt urbaine ; services écosystémiques ;…
-
-### Évaluation de l’efficacité des études d’impact environnemental et social dans la prévention des risques lies à l’exploitation minière : cas de Tenke Fungurume Mining SA
-
-Augustin KABAKA KWETUKWENDA · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
-
-DOI 10.48734/akofena.n022.vol.3.16.2026 | openalex | License cc-by
-
-https://www.revueakofena.com/wp-content/uploads/2026/12/16-D22v05-20-Augustin-KABAKA-KWETUKWENDA_177-188.pdf
-
-Résumé : L’exploitation minière constitue l’un des principaux moteurs de l’économie de la République démocratique du Congo (RDC). Toutefois, les avantages économiques qu’elle procure s’accompagnent de risques considérables pour l’environnement, la santé humaine et les conditions de vie des communautés locales. Dans ce contexte, les études d’impact environnemental et social (EIES) représentent un instrument juridique et technique destiné à anticiper, prévenir et atténuer les conséquences négatives des activités extractives. La présente étude évalue l’efficacité de cet instrument dans la prévention des risques miniers, en prenant pour cadre d’analyse les activités de Tenke Fungurume Mining SA (TFM), entreprise spécialisée dans l’exploitation du cuivre et du cobalt dans la province du Lualaba. Il repose sur une démarche juridico-analytique complétée par une analyse documentaire des textes législatifs, des travaux doctrinaux, des études environnementales accessibles ainsi que de rapports institutionnels et indépendants. L’analyse montre que le droit congolais a progressivement renforcé les exigences relatives à l’évaluation environnementale, notamment à travers la loi n° 11/009 du 9…
-
-### L’étude d’impact environnemental et social, socle de la justice climatique dans le secteur minier en République Démocratique du Congo : enjeux, défis d’effectivité et perspectives
-
-Macaire MUHENU DINHE, Isaac NDAYA TSHIPATA, Fils KEBE MAZIO, Jean-Jacques MUNGANGA NGONGO · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
-
-DOI 10.48734/akofena.n022.vol.3.10.2026 | openalex | License cc-by
-
-https://www.revueakofena.com/wp-content/uploads/2026/12/10-D22v05-21-Macaire-MUHENU-DINHE-Isaac-NDAYA-TSHIPATA-Fils-KEBE-MAZIO-Jean-Jacques-MUNGANGA-NGONGO_103-114.pdf
-
-Résumé : La République démocratique du Congo (RDC) occupe une place stratégique dans l’industrie minière mondiale grâce à l’importance de ses ressources naturelles, notamment le cuivre, le cobalt, l’or et le coltan. Si leur exploitation peut soutenir la croissance économique et la transition énergétique, elle soulève des préoccupations environnementales, sociales et climatiques. La pollution des eaux et des sols, la dégradation des écosystèmes, les déplacements des communautés et la fragilisation des moyens de subsistance interrogent la capacité du droit congolais à concilier les intérêts économiques et la protection des droits fondamentaux. Cet article examine l’étude d’impact environnemental et social (EIES) comme instrument de prévention des dommages, de participation citoyenne et de responsabilité des exploitants. Fondée sur une méthode juridique, documentaire et analytique, la recherche mobilise les textes constitutionnels et législatifs congolais, les normes internationales pertinentes et des travaux scientifiques relatifs aux risques miniers. L’analyse montre que l’EIES constitue un socle nécessaire de la justice climatique grâce à ses fonctions préventive, participative…
-
-### Repenser le rapport à la nature : l’apport de la sagesse antique et stoïcienne
-
-Marcel GUIGMA · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
-
-DOI 10.48734/akofena.n022.vol.1.30.2026 | openalex | License cc-by
-
-https://www.revueakofena.com/wp-content/uploads/2026/11/30-D22v03-26-Marcel-GUIGMA_353-360.pdf
-
-Résumé Le développement des sciences et des techniques a profondément modifié la façon dont les hommes se rapportent à la nature. En donnant aux sociétés modernes des moyens d’agir sur leur environnement, il a contribué à l’amélioration des conditions d’existence, tout en favorisant une conception de la nature comme réalité disponible, destinée à être transformée et exploitée. Les conséquences écologiques de cette orientation soulèvent aujourd’hui une question fondamentale : Comment poursuivre le progrès sans compromettre les conditions naturelles dont dépend la vie humaine ? C’est à cette interrogation que cet article entend apporter un éclairage philosophique, en s’appuyant sur les ressources de la sagesse antique, notamment celle du stoïcisme. L’analyse des pensées de Francis Bacon, de Hans Jonas et d’Aristote permet d’abord d’examiner les rapports entre la puissance technologique, la responsabilité humaine et la dynamique propre de la nature. Elle conduit ensuite à interroger la conception stoïcienne du monde ordonné, au sein duquel l’homme occupe une place particulière tout en demeurant une partie intégrante du tout naturel. Une telle conception donne des moyens pour…
-
-### Analisis Tingkat Kerusakan Infrastruktur Jalan Menurut Bina Marga Studi Kasus Jalan Nasional Desa Mawu Kec. Ambalawi Kab. Bima
-
-Muh. Apriansyah, Jihad · 2026-12-23 · Civilium: Journal Of Engineering
-
-DOI 10.34304/joc.v2i2.658 | openalex | License unknown
-
-https://ejurnal.umbima.ac.id/index.php/joc/article/download/658/333
+https://doi.org/10.5281/zenodo.25547909
 
 Abstract unavailable.
 
-### ENVIRONMENTAL OBJECTS: A SOURCE OF ANTIMICROBIAL-RESISTANT BACTERIA (a literature review)
+### Flared gas and the gas demand of planned data-centre power plants in US shale basins: data, results and scripts
 
-О.В. Молчанець, О.В. Сурмашева, О.О. Полька · 2026-12-23 · Environment &amp; Health
+Bernard Che Ngu · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.32402/dovkil2026.04.166 | openalex | License cc-by
+DOI 10.5281/zenodo.25547670 | openalex | License cc-by
 
-https://doi.org/10.32402/dovkil2026.04.166
+https://doi.org/10.5281/zenodo.25547670
 
-OBJECTIVE. The aim of this study was to conduct a systematic analysis of the scientific literature on antimicrobial resistance in microorganisms and the role of the environment in its development. MATERIALS AND METHODS. The study employed literature search, bibliographic and semantic analysis, historical, analytical, and descriptive methods. The review included studies published between 2020 and 2025 and retrieved from the World Health Organization (WHO) medical information resources, the U.S. National Library of Medicine (NLM), the U.S. National Institutes of Health (NIH), the Directory of Open Access Journals (DOAJ), PubMed, and Google Scholar. RESULTS. Scientific evidence concerning antibiotic use in various sectors, including human medicine, animal husbandry, and agriculture, was reviewed, synthesized, and analyzed. Numerous scientific publications have reported the presence of clinically significant antibiotic-resistant bacteria and antibiotic resistance genes in the environment. These findings suggest that the environment may serve as a source or reservoir of resistant pathogens and resistance genes. Environmental bacteria may also acquire resistance genes from human- or…
+This dataset compares the gas flared in the Permian Basin (Texas and New Mexico) with the gas demand of power plants planned for data centres, and repeats the test for the Bakken, the Eagle Ford and other countries. The scripts match satellite estimates of flaring at each site to each planned plant by distance, and estimate the share of plant demand that flares could meet. They also test how this share changes with the search distance, the reliability of the gas and the main assumptions, how long flaring persists at the same places, and how much of the plants' emissions would be offset. Contents:- data: flare volumes by site for 2012–2025, the list of planned plants with sources, and every numerical assumption with its source- results: share of demand met, sensitivity tests, persistence of flaring, avoided emissions, and the capacity that flares could run in other regions- scripts: Python code for the analysis and the figures- figures: four figures made from the results The flare volumes are unmodified copies of the VIIRS Nightfire data of the Earth Observation Group, Colorado School of Mines (https://doi.org/10.5281/zenodo.23091822), licensed CC BY-NC 4.0. The plant list was…
 
-### SHORT-TERM CHANGES IN AIR POLLUTION CAUSED BY MISSILE STRIKES ON INFRASTRUCTURE TARGETS
+### When One Sensor Breaks: Reliability-Aware RGB + 3D Anomaly Detection, a Corruption Benchmark and Calibrated Alarms
 
-О.І. Турос, А.А. Петросян, Т.П. Маремуха, Н.В. Брезіцька, Л.І. Михіна, В.В. Моргульова, Т.В. Кулинич, І.В. Кобзаренко et al. · 2026-12-23 · Environment &amp; Health
+Bora Ilban Bayrakci · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.32402/dovkil2026.04.053 | openalex | License cc-by
+DOI 10.5281/zenodo.25547663 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.32402/dovkil2026.04.053
+https://doi.org/10.5281/zenodo.25547663
 
-OBJECTIVE. To analyse the dynamics of episodic peaks in air pollution caused by PM10, PM2.5, NO2, CO, and SO2 emissions associated with massive missile attacks. MATERIALS AND METHODS. The analysis of 1-hour concentrations of PM10, PM2.5, NO2, CO, and SO2 in conjunction with meteorological data was based on measurements from seven stationary automated air quality monitoring stations in Kyiv, Ukraine. Air quality measurements and data analysis were conducted in accordance with the requirements of Cabinet of Ministers of Ukraine Resolution No. 827 of 14 August 2019, EU Directive 2024/2881, Ministry of Health of Ukraine Order No. 813, and WHO recommendations. Statistical analysis was performed using StatSoft STATISTICA 10.0 Portable software. RESULTS. A comparative analysis of 1-hour average mass concentrations of air pollutants before and after the missile attack revealed a sharp increase in CO and SO2 concentrations to 2.1 and 4.3 times their respective pre-attack levels, respectively. These findings indicate a substantial intensification of local ambient air pollution associated with emissions from explosions, combustion, and the destruction of infrastructure, potentially…
+Abstract unavailable.
 
-### DYNAMICS OF THE HEALTH STATUS OF THE POPULATION OF UKRAINE AFFECTED BY THE CHERNOBYL ACCIDENT, 2020–2025
+### Exact observability, transfer from the half-line, and square function estimates
 
-L.O. Lytvynova, O.M. Donik · 2026-12-23 · Environment &amp; Health
+Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.32402/dovkil2026.04.032 | openalex | License cc-by
+DOI 10.5281/zenodo.25547453 | openalex | License unknown
 
-https://doi.org/10.32402/dovkil2026.04.032
+https://doi.org/10.5281/zenodo.25547453
 
-OBJECTIVE. To assess changes in health indicators among the population of Ukraine affected by the Chornobyl accident before and after the full-scale invasion of Russia into Ukraine during 2020–2025. MATERIALS AND METHODS. The study was based on official statistical data from the Public Health Center of the Ministry of Health of Ukraine, namely Statistical Forms No. 15 and No. 16 (Reports on diseases and causes of disability and death, as well as on medical care provided to the population subject to inclusion in the State Register of Ukraine of Persons Affected by the Accident at the Chornobyl Nuclear Power Plant). Bibliographic and analytical methods were used in the study. RESULTS. Analysis of health indicators among the affected population demonstrated an overall downward trend in disease prevalence and the rate of primary disability. At the same time, an increase in primary morbidity due to diseases of the circulatory system, digestive system, and endocrine system was observed. A decrease in the proportion of persons recognized as healthy was noted against a background of increasing mortality in virtually all primary registration groups. The decline in the size of the affected…
+Abstract unavailable.
 
-### Scenario-Based Hybrid Differential Evolution for Local Energy Community Scheduling: A Multi-Objective Synthetic Benchmark with Shared Storage
+### 为什么一块块石头单放是散的、砌成拱券就跨得过大河——神科学 结构学 结构决定功能篇 | 林小黑 Lin Xiaohei | 2026-12-23
 
-Nadia Ghasemabadi, Mingyue Wang, Omar Mar Cornelio, Victoria Nozick · 2026-12-23 · Systemic Analytics
+Xiaohei Lin · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.31181/sa442026100 | openalex | License cc-by
+DOI 10.5281/zenodo.25546965 | openalex | License cc-by
 
-https://sa-journal.org/index.php/systemic/article/download/100/163
+https://doi.org/10.5281/zenodo.25546965
 
-This study compares multi-objective search configurations for day-ahead scheduling of photovoltaic generation, shiftable loads, and a shared battery in a synthetic local energy community. The objectives are mean scenario cost, mean cost in the worst 10% of scenarios (empirical Conditional Value-at-Risk (CvaR) at confidence 0.90), and relative dispersion of a source-defined household score. That score credits exported net load at both retail and feed-in prices; it is a proxy, not household billing or an allocation of battery benefits. Scenario-based Hybrid Differential Evolution (S-HDE) combines Generalized Differential Evolution 3 (GDE3)-style selection, a scenario curriculum, and periodic battery pattern search. Ten 20-household instances, each with 30 scenarios, are compared across six configurations and five seeds (300 reported runs), with a common ceiling of 4,400 schedule evaluations but unequal attained counts. Non-dominated Sorting Genetic Algorithm II (NSGA-II) has the best reported mean Hypervolume (HV) (0.2407 ± 0.0382; mean rank 1.30), followed by S-HDE (0.2298 ± 0.0261; rank 2.80). Printed per-instance means reproduce the Friedman result (χ² = 41.257, p = 8.32 ×…
-
-### Occupants as climate responders: thermal comfort, socio-economic vulnerability, and data-driven adaptation in low-income residential buildings in Abuja, Nigeria
-
-Michael U. Adaji, Timothy Oluseun Adekunle · 2026-12-23 · Urbanization, Sustainability and Society
-
-DOI 10.1108/uss-06-2026-0043 | openalex | License cc-by
-
-https://doi.org/10.1108/uss-06-2026-0043
-
-Purpose This study aims to examine how socioeconomic status shapes thermal comfort in low-income housing in Abuja, using digital indoor environmental quality (IEQ) monitoring to generate data-driven evidence for SDG-aligned policy (SDGs 1, 3, 7, 11 and 13). Design/methodology/approach Post-occupancy evaluations were administered to 127 households; 120 structured point-in-time comfort surveys were collected from occupants of six monitored dwellings during continuous IEQ recording using HOBO UX100-003 loggers. Chi-square tests, Spearman correlations and logistic regression (SPSS v27) were combined with ISO 7730 predicted mean vote (PMV)/PPD from the measured data. Findings Mean PMV during occupied hours was + 2.5 in the monitored NV homes and + 1.6 to + 2.7 in AC homes, where unreliable electricity limited cooling. Overall, 74.8% fell within the thermal discomfort zone. Residence in Dutse Alhaji (OR = 11.03) and NV dwelling type (OR = 4.85) were the strongest independent predictors of dissatisfaction, with income acting mainly through neighbourhood and dwelling type. Research limitations/implications Limited to the dry season; rainy-season monitoring is recommended. IEQ monitoring…
+我确信这就是事实:石头单放是散的,砌成拱券就跨得过大河。结构决定功能:扛不扛得住,不由石头多硬定,由砌没砌成拱定。第一发现人:林小黑(Lin Xiaohei),神科学第一发现者(结构认知是其来时路/骨)。
 
 ## Social Sciences
 
-### ORGANIZATIONAL CULTURE AND THE GROWTH OF WOMEN INTO LEADERSHIP IN INDIAN CENTRAL PUBLIC SECTOR ENTERPRISES: AN EMPIRICAL STUDY OF CULTURAL DOMAINS, PROCEDURAL ACCESS AND WORK–FAMILY INFRASTRUCTURE
+### Etika Profesi Keguruan Sebagai Landasan Profesionalisme Guru: Analisis Ciri-Ciri Guru Profesional dan Penerapannya di SD200503 Kodim Sihitang Padangsidimpuan
 
-Shweta Aggarwal, Niraj Gupta · 2026-12-23 · EPH - International Journal of Business &amp; Management Science
+Nur Holijah Harahap, Rizki Hidayah Pulungan, Dinda Silviani, Ardia Trifa Harahap, Rojana Rojana, Nadila Syahyono, Aminuh Salih Siregar, Syafnan Syafnan · 2026-12-24 · Jejak digital: Jurnal Ilmiah Multidisiplin
 
-DOI 10.69023/6fgq5t33 | openalex | License cc-by
+DOI 10.63822/jejakdigital.v3i1.6308 | openalex | License cc-by-nc-sa
 
-https://eijbms.com/index.php/ms/article/download/599/592
-
-This study examines the role of organizational culture in promoting women's career growth and leadership participation in India's Central Public Sector Enterprises (CPSEs). Using a descriptive, analytical and cross-sectional mixed-method approach, data were collected from 250 women leaders across 15 CPSEs through a structured questionnaire based on a five-point Likert scale. Statistical analysis included one-sample t-tests and chi-square tests. The findings reveal that organizational culture significantly influences women's leadership development. Inclusivity (4.24) and rejection of gender stereotypes (3.89) emerged as the strongest cultural dimensions, whereas promotion transparency (3.52), leadership support and mentorship (3.49), and networking opportunities (3.18) received moderate scores. Work-family support recorded the lowest mean (2.98), highlighting inadequate organizational infrastructure for balancing professional and family responsibilities. The findings also indicate a gap between organizational beliefs and actual progress, as 80% of respondents agreed that a positive culture facilitates women's advancement, while 36% disagreed that women's representation in senior…
-
-### Pendidikan Islam pada Masa Reformasi di Indonesia: Kebijakan, Kelembagaan, Kurikulum, dan Strategi Pembelajaran
-
-Ardan Firdiancana, Febriana Anggita, Irawan Irawan · 2026-12-23 · Educational Journal
-
-DOI 10.63822/5d297v22 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/edu/article/view/6282
+https://indojurnal.com/index.php/jejakdigital/article/view/6308
 
 Abstract unavailable.
 
-### Why teaching demonstrations must be reframed as formative practice
+### Perbedaan Kebebasan Antara Anak Laki-Laki Dan Perempuan Dalam Membentuk Stereotip Gender
 
-Juman Jay S. Calumpag · 2026-12-23 · Dan-ag: Journal of Educational Studies
+Nabilah Dwi Qurratu’ain · 2026-12-24 · Jurnal Ilmu Sosial dan Humaniora
 
-DOI 10.5281/zenodo.25501117 | openalex | License cc-by
+DOI 10.63822/c93qr542 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.5281/zenodo.25501117
+https://indojurnal.com/index.php/jisoh/article/view/6288
 
-Teaching demonstrations are a widely used feature of preservice teacher education, yet they are predominantly framed as summative assessment events which are high-stakes performances that certify readiness rather than develop competence. This framing is not merely limiting but fundamentally misaligned with how professionals actually learn to teach. Drawing on practice-based teacher education, reflective practice theory, and formative feedback research, this paper proposes that demonstration be reconceptualized as a formative learning cycle. These three frameworks converge on a single implication: demonstration should be repeated, structured around feedback, expect revision, and treat the preservice teacher as a developing professional. The paper argues that this reframing addresses a persistent theory–practice divide in teacher education, where preservice teachers acquire substantial theoretical knowledge but struggle to translate it into instructional practice. EduXpo, an instructional model developed at St. Peter’s College–Ormoc, is presented as one illustration of what this reconceptualization looks like in practice. The model organizes demonstration into a structured cycle of…
+Abstract unavailable.
 
-### IOAN I. RUSSU ȘI SECURITATEA. O COLABORARE RĂMASĂ LA STADIUL DE PROMISIUNE
+### Developing a contextual learning module on quadratic equations to enhance mathematical conceptual understanding
 
-Răzvan GHIȘA · 2026-12-23 · Revista Bistriţei
+Widya Putri Mauliza Daulay, Ella Andhany · 2026-12-24 · Journal of Advanced Sciences and Mathematics Education
 
-DOI 10.5281/zenodo.24819129 | openalex | License cc-by
+DOI 10.58524/jasme.v6i4.1768 | openalex | License cc-by-sa
 
-https://doi.org/10.5281/zenodo.24819129
+https://journal.foundae.com/index.php/jasme/article/download/1768/919
 
-This paper examines the History Institute in Cluj and its members during the first decades of the communist regime in Romania. It explores how the Securitate approached and recruited historians and archaeologists affiliated with the Institute and subsequently used them as sources of information to monitor their colleagues. Given the broad scope of the subject and the limited length of this paper, the analysis focuses on the case of Ioan I. Russu. Based on archival files held by the National Council for the Study of the Securitate Archives (CNSAS), the paper examines how Russu initially came under Securitate surveillance and was subsequently approached for recruitment. Particular attention is paid to the circumstances surrounding his recruitment, the information he provided, and the extent to which the Securitate succeeded in using him as a source of information.
+Abstract unavailable.
 
-### COPILUL ȘI CUTUMELE ROME REFERITOARE LA SARCINĂ, NAŞTERE, DESTIN, BOTEZ ȘI ALTE RITUALURI DE INTRARE ÎN COMUNITATE
+### FRONTERAS BAJO CONTROL, DERECHOS BAJO PRESIÓN: LA EXPANSIÓN DE FRONTEX Y LA CRISIS INSTITUCIONAL DE LA GOBERNANZA MIGRATORIA EUROPEA (2016–2026)
 
-Delia Grigore · 2026-12-23 · Revista Bistriţei
+Ana Paula Rodríguez · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.24779912 | openalex | License cc-by
+DOI 10.5281/zenodo.24464299 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.24779912
+https://zenodo.org/records/24464300/files/pb011226es.pdf
 
-The result of the author’s ethnographic research - conducted between 1997 and 2001 for the purpose of obtaining a doctorate in ethnography and ethnology - this work represents an as-yet unpublished and revised portion of the doctoral thesis titled “The Rromanipen – The Family as an Identity-Defining Value: Customs within the Family Life Cycle in Traditional Roma Culture”. Beyond a shared cultural model and a common customary foundation, various Roma subgroups possess distinct approaches to rituals concerning pregnancy, children, birth, fate, baptism or other rituals of entry into community, all shaped by their own specific symbolic languages and priorities. This research presents and interprets various cultural practices within this customary sphere, drawing from Roma communities across different geographical regions of Romania. The subgroups examined include the Coppersmiths, Bear-tamers, Gabors, Rromungre (Hungarian Roma), Tinners, Shoemakers, Comb-makers, and Horahai (Turkish Roma). The research demonstrates the cultural unity of Roma ethnic identity, revealing foundations that are common to all these subgroups. Beyond the variations in ritual practice found among different…
+La transformación institucional de la Agencia Europea de la Guardia de Fronteras y Costas (Frontex), entre 2016 y 2026, revela un cambio profundo en la gobernanza migratoria de la Unión Europea (UE). Creada en 2004 para coordinar la cooperación operacional entre los Estados miembros, la agencia amplió progresivamente sus competencias, sus recursos y su capacidad de intervención, pasando a ocupar una posición central en la gestión de las fronteras externas, en la vigilancia de las rutas migratorias y en las operaciones de retorno. Las reformas establecidas por los Reglamentos (UE) 2016/1624 y 2019/1896 consolidaron esta transformación, confiriendo a Frontex instrumentos operacionales e institucionales más amplios. Esta expansión necesita ser comprendida a partir de un problema anterior: la crisis institucional de la gobernanza migratoria europea. La intensificación de los desplazamientos forzados, especialmente a partir de 2011 y durante 2015, evidenció la incapacidad de los mecanismos europeos de acogida, protección internacional y distribución de responsabilidades de responder adecuadamente al aumento de las llegadas. La crisis no fue producida por las personas refugiadas y…
 
-### IOACHIM MUREȘANU - REPREZENTANT ȘI APĂRĂTOR AL FONDURILOR ȘCOLARE GRĂNICEREȘTI ȘI DE STIPENDII DIN NĂSĂUD
+### BORDERS UNDER CONTROL, RIGHTS UNDER PRESSURE: THE EXPANSION OF FRONTEX AND THE INSTITUTIONAL CRISIS OF EUROPEAN MIGRATION GOVERNANCE (2016–2026)
 
-Margareta-Tabita Moldovan (Știr) · 2026-12-23 · Revista Bistriţei
+Ana Paula Rodríguez · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.24741610 | openalex | License cc-by
+DOI 10.5281/zenodo.24464297 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.24741610
+https://zenodo.org/records/24464298/files/pb011226en.pdf
 
-The dissolution of the Second Border Guard Regiment of Năsăud brought to the forefront the issue of recovering, administering, and preserving the border guard heritage, whose utilisation contributed to the development of Romanian education and the formation of the local intellectual elite. It is within this context that the activity of the jurist Ioachim Mureșanu (1832–1903), a prominent figure of the Năsăud elite, should be understood, as he placed his legal training and professional experience at the service of the interests of the former border guard communities. The examination of unpublished archival documents preserved in the Ioachim Mureșanu Personal Collection at the Bistrița-Năsăud County Branch of the Romanian National Archives enables the reconstruction of the main aspects of his activity within the Central School Fund and the Scholarship Fund. The performance of administrative duties, the legal representation of the funds, his involvement in the recovery of border guard assets, and the management of patrimonial and financial relations with private individuals and authorities reflect the complexity of the responsibilities he assumed. Furthermore, his correspondence…
+The institutional transformation of the European Border and Coast Guard Agency (Frontex), between 2016 and 2026, reveals a profound shift in the European Union's (EU) migration governance. Established in 2004 to coordinate operational cooperation among Member States, the agency has progressively expanded its competencies, resources, and intervention capacity, assuming a central position in the management of external borders, surveillance of migratory routes, and return operations. The reforms established by Regulations (EU) 2016/1624 and 2019/1896 consolidated this transformation, conferring upon Frontex more comprehensive operational and institutional instruments. This expansion must be understood in light of a prior problem: the institutional crisis of European migration governance. The intensification of forced displacement, particularly from 2011 onwards and during 2015, exposed the inability of European mechanisms for reception, international protection, and responsibility-sharing to adequately respond to the increase in arrivals. The crisis was not produced by refugee populations and revealed the fragilities of an institutional structure that, despite advances in regional…
 
-### ASPECTE PRIVIND NATALITATEA ÎN COMUNITATEA ROMĂ DIN SÂNGEORZ-BĂI ÎN PERIOADA 1839-1909
+### FRONTEIRAS SOB CONTROLE, DIREITOS SOB PRESSÃO: A EXPANSÃO DA FRONTEX E A CRISE INSTITUCIONAL DA GOVERNANÇA MIGRATÓRIA EUROPEIA (2016–2026)
 
-Alexandru Dărăban · 2026-12-23 · Revista Bistriţei
+Ana Paula Rodríguez · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.24189090 | openalex | License cc-by
+DOI 10.5281/zenodo.24464295 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.24189090
+https://zenodo.org/records/24464296/files/pb011226pt.pdf
 
-Dans un passé récent, on observe un intérêt croissant pour l'histoire des différentes minorités vivant dans notre pays, notamment du point de vue de la démographie historique. Une communauté présente en nombre assez important est également la communauté rom. Celle-ci a fait son apparition dans le Pays de Năsăud (Țara Năsăudului) aux alentours de l'année 1800. Dans un article signé par Pompei Boca concernant la conscription de l'année 1750 à Sângeorz-Băi, l'auteur mentionne qu'à cette date, il n'y avait pas de Roms dans la localité. J'ai consacré mon étude aux registres paroissiaux gréco-catholiques de Sângeorz-Băi, plus précisément au registre des baptêmes pour la période 1839-1909, en dressant un tableau du nombre d'enfants nés au sein des familles roms ainsi qu'un autre tableau pour ceux nés dans des familles roms monoparentales. J'ai énuméré les prénoms donnés aux enfants, ainsi que les noms des pères en tant que chefs de famille. Leurs occupations quotidiennes, le type de leurs habitations et l'endroit où elles étaient situées ont été présentés dans le corps de l'article. J'ai également mentionné que les sage-femmes qui ont assisté aux accouchements étaient issues de leur…
+A transformação institucional da Agência Europeia da Guarda de Fronteiras e Costeira (Frontex), entre 2016 e 2026, revela uma mudança profunda na governança migratória da União Europeia (UE). Criada em 2004 para coordenar a cooperação operacional entre os Estados-membros, a agência ampliou progressivamente suas competências, seus recursos e sua capacidade de intervenção, passando a ocupar posição central na gestão das fronteiras externas, na vigilância das rotas migratórias e nas operações de retorno. As reformas estabelecidas pelos Regulamentos (UE) 2016/1624 e 2019/1896 consolidaram essa transformação, conferindo à Frontex instrumentos operacionais e institucionais mais abrangentes. Essa expansão precisa ser compreendida a partir de um problema anterior: a crise institucional da governança migratória europeia. A intensificação dos deslocamentos forçados, especialmente a partir de 2011 e durante 2015, evidenciou a incapacidade dos mecanismos europeus de acolhimento, proteção internacional e distribuição de responsabilidades de responder adequadamente ao aumento das chegadas. A crise não foi produzida pelas pessoas refugiadas e revelou as fragilidades de uma estrutura…
 
-### MARTA TRANCU RAINER ȘI PRIMUL RĂZBOI MONDIAL
+### Digital Information Dissemination and User Engagement on Social Media: Evidence from Saudi–India Digital Diplomacy
 
-Petre DIN · 2026-12-23 · Revista Bistriţei
+Mahmood Abdulghani Alharbe, Zaher Hamad Abusaq · 2026-12-24 · African Journal of Library Archives and Information Science
 
-DOI 10.5281/zenodo.23076365 | openalex | License cc-by
+DOI 10.5281/zenodo.23360189 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.23076365
+https://zenodo.org/records/23360190/files/24-AJLAIS%2035(1)2025%20The%20Impact%20of%20Digital%20Diplomacy%20on%20International%20Relation%20(Final).pdf
 
-This study examines the work of Romania’s first female surgeon during the War of National Unification, when she held the rank of major. The conflict, with its tragedies and pervasive sense of insecurity, is described in her volume Diary Pages: Testimonies—a true seismograph of the grim realities of the First World War. Professional altruism and a spirit of self-sacrifice led Marta Trancu Rainer to take charge of three hospitals: Colțea Hospital, the Royal Surgical Hospital, and the hospital at the School of Bridges and Roads. Her notes focus on improving inadequate sanitary facilities, securing medical supplies, and the vulnerability of medical staff exposed to hardship and to diseases such as epidemic typhus and cholera. In her memoirs, the author also conveys the pain of everyday squalor, the difficulties of obtaining food, and the German occupation’s negative impact on the collective sensibilities of the Romanian people.
+AbstractThis study investigates how digital information is disseminated and how users engage with social media communication within the context of Saudi–India digital diplomacy. Attention is given to whether digital information communication, user information engagement, information transparency and source credibility, and strategic digital information dissemination are associated with information reach, access, reception and engagement. A quantitative cross-sectional approach was adopted, with primary data obtained through a structured questionnaire administered to social media users who had encountered diplomatic information concerning Saudi Arabia and India. Following data screening, 192 valid responses were included in the analysis. Structural equation modelling was applied to evaluate a newly developed measurement scale and examine the proposed relationships. The findings demonstrate positive and statistically significant associations between all four examined dimensions—digital information communication, user information engagement, information transparency and source credibility, and strategic digital information dissemination—and information reach, access, reception and…
 
-### "Glasul românilor" în dezbaterile Congregației Comitatului Bistrița-Năsăud: anul 1894
+### Women's Organisations and Governance: Internal Democracy and External Advocacy
 
-Adrian Onofreiu · 2026-12-23 · Revista Bistriţei
+Abraham Kuol Nyuon · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.22092254 | openalex | License cc-by
+DOI 10.5281/zenodo.19538233 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.22092254
+https://zenodo.org/records/19538234/files/zenodo.19538234.pdf
 
-The author presents a collection of documents dating from 1894 that illustrate the efforts of the Romanian population to secure the use of the Romanian language in the debates of the Bistrița-Năsăud County Assembly. These documents provide new insights and open up further avenues of research into this Transylvanian region, where Hungarians, Saxons, and Romanians coexisted under the circumstances prevailing during the period in question.
+This article examines Women's Organisations and Governance: Internal Democracy and External Advocacy with a focused emphasis on Senegal within the field of Business. It is structured as a policy brief that organises the problem, the strongest verified scholarship, and the main analytical implications in a concise publication-ready format. The paper foregrounds the most relevant institutional, policy, or theoretical dynamics for the African context and closes with a practical conclusion linked to the core argument.
 
-### ФОРМИРОВАНИЯ ЦИФРОВОЙ УНИВЕРСИТЕТСКОЙ ЭКОСИСТЕМЫ И КЛЮЧЕВЫЕ НАПРАВЛЕНИЯ ЕЁ РАЗВИТИЯ
+### Resilience Through Contestation: Refining Socialization Theory in EU Foreign Policy Coordination
 
-Азиза Бекова · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Ashkan Hosseinzadeh · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.18194622 | openalex | License cc-by
+DOI 10.5281/zenodo.18153979 | openalex | License cc-by
 
-https://zenodo.org/records/18194623/files/%D0%90.%D0%91%D0%B5%D0%BA%D0%BE%D0%B2%D0%B0%20-%20MPK%20-%202025,%20%E2%84%962%20-%20284-289%20b.%20(5).pdf
+https://doi.org/10.5281/zenodo.18153979
 
-Статья посвящена анализу процессов формирования цифровой университетской экосистемы и выявлению ключевых направлений её развития. Обосновано, что эффективное функционирование цифровой экосистемы университета предполагает комплексную интеграцию образовательных платформ, аналитических инструментов, технологий больших данных и искусственного интеллекта в единое цифровое пространство. На основе сравнительного анализа определены приоритетные задачи развития цифровой инфраструктуры высших учебных заведений Узбекистана, а также направления повышения их цифровой зрелости и конкурентоспособности в условиях цифровой трансформации образования.
+Abstract How does the European Union sustain foreign policy coordination when member states increasingly contest the fundamental norms underpinning collective action? This paper refines socialization theory by theorizing conditions under which normative dissent strengthens rather than erodes coordination mechanisms. Building on Michalski's research documenting Political and Security Committee resilience during crises and her analysis of everyday practices managing dissent (Michalski &amp; Danielson, 2020; Michalski et al., 2022), I develop a theoretical framework specifying three moderating conditions determining whether contestation fragments or reinforces coordination: dissent coalition structure, institutional depth of coordination practices, and hierarchical position of contested norms within EU value frameworks. I argue that isolated dissent in highly institutionalized domains over peripheral norms often triggers adaptive innovations strengthening coordination, while coalition-based challenges to foundational values in weakly institutionalized areas predictably fragment coherence. The theoretical contribution challenges linear socialization models assuming normative convergence…
 
-### Le Juge congolais à l’épreuve des demandes d’autorisation et de confirmation de la détention préventive assorties de mandat d’arrêt et de procédure antérieure irréguliers
+### Right to Emergency Medical Treatment in Nigeria: A Critical Examination of Healthcare Providers' Legal Obligations and Patients’ Fundamental Rights
 
-Hervé KIESE TSUDI · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Okwuchukwu G. Adah · 2026-12-24 · International Journal of Research and Innovation in Social Science
 
-DOI 10.48734/akofena.n022.vol.4.33.2026 | openalex | License cc-by
+DOI 10.47772/ijriss.2026.101200553 | openalex | License unknown
 
-https://www.revueakofena.com/wp-content/uploads/2026/12/33-D22v06-02-Herve-KIESE-TSUDI_375-388.pdf
+https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg8243-8269-202612_pdf.pdf
 
-Résumé : Même en cas d’infraction flagrante, la procédure pénale ne doit nullement parjurer la vocation humaniste. La justice moderne se veut, du mieux possible, protectrice du droit à la liberté, notamment d’aller et venir, reconnu à l’inculpé ou au prévenu qui demeure un être humain et présumé innocent jusqu’à ce que sa culpabilité soit établie par un jugement définitif. Dans cette optique, la détention préventive est une mesure strictement exceptionnelle, qui ne peut en aucune façon être prise automatiquement, à la va-vite, ou anarchiquement, ni être envisagée comme un commencement d’une sanction éventuelle. La construction de cet article rencontre la préoccupation de savoir si le Juge compétent, en matière des demandes de détention préventive, peut outrepasser les irrégularités constatées aussi bien dans le mandat d’arrêt décerné par l’O.M.P. que dans la détention préventive antérieure, et se contenter de vérifier si les conditions légales de mise en détention préventive sont actuellement réunies pour décider. D’après un référent jurisprudentiel posé depuis l’époque coloniale, le Juge appelé à autoriser ou à confirmer la détention préventive n’avait pas à examiner la…
+Abstract unavailable.
 
-### Jeunesse et mouvements sociaux sous la quatrième République au Burkina Faso
+### Mapping Notifications of Sexual Violence Against Individuals Aged0–19 in the Rio de Janeiro Metropolitan Region: A Geospatial Approach
 
-Ollo Pépin Hien · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Gabriela Santos Guanabara de Inácio, Julia Chagas Bastos, Nyelsen Fernandes de Oliveira, Loreine Ribeiro da Silva, Alan Jose Salomão Graça, Sergio Orlando Antoun Netto · 2026-12-24 · Journal of Engineering and Applied Sciences Technology
 
-DOI 10.48734/akofena.n022.vol.4.32.2026 | openalex | License cc-by
+DOI 10.47363/jeast/2026(8)398 | openalex | License cc-by
 
-https://www.revueakofena.com/wp-content/uploads/2026/12/32-D22v05-14-Ollo-Pepin-HIEN_361-374.pdf
+https://srcpublishers.com/engineering-jeast/article/download/8707/9024/32022
 
-Résumé : L’avènement de la quatrième République a inauguré un nouveau terrain du jeu politique. L’espace démocratique en constitution institutionnalise l’opposition politique à travers les forces de contestation qui caractérisent les régimes démocratiques multipartites. On a assisté alors à un éclatement et un foisonnement des mouvements sociaux nés de la recomposition de la classe politique. Le champ politique s’est restructuré avec de nouvelles organisations militantes dans lesquelles des jeunes occupent une place prépondérante dans les activités de contestation et de revendications politiques. II s’agit d’un renouvellement des mouvements sociaux postrévolutionnaires avec de nouveaux répertoires d’action comme modalités de l’action politique en régime démocratique. La jeunesse militante est au cœur des transformations et des changements politiques. C’est pourquoi elle occupe une place centrale et importante dans les processus politiques porteurs de changements politiques. Ce qui nous conduit à chercher à comprendre les nouvelles formes de l’engagement de cette jeunesse combattante à l’occasion de la libéralisation de l’espace politique. Il nous revient aussi d’examiner en…
+Sexual violence against children and adolescents is a serious public health and rights-protection issue, yet its territorial distribution has been insufficiently examined using health notification data. This study maps notifications of sexual violence against individuals aged 0–19 in the Rio de Janeiro Metropolitan Region between 2022 and the first half of 2025, based on the Notifiable Diseases Information System (SINAN). A total of 11,050 notifications were tabulated by notifying health facility; the facilities’ addresses, obtained from the National Registry of Health Facilities (CNES), were geocoded. Using free and open-source software (QGIS), Kernel Density Estimation (KDE) with a 5-km search radius and zonal statistics by neighborhood were applied; a sensitivity analysis with 2.5-km and 10-km radii confirmed the robustness of the overall pattern. Notifications increased by 22.6% between 2022 and 2024, and the 10–14 age group accounted for 37.0% of cases. The highest densities were found in downtown Rio de Janeiro, São Gonçalo, and Nova Iguaçu, coinciding with referral facilities and administrative coordination units that concentrate reporting: the ten facilities with the…
 
-### La culture, une ressource, un levier stratégique du développement durable en Afrique : pour une approche sémiotique de la culture
+### Crisis-responsive scholarly publishing: lessons from the Giving Voice initiative for supporting Ukrainian researchers during war
 
-Mahamadou Hassane CISSE, Abiba Diarrassouba · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Damir Sapunar · 2026-12-24 · European Science Editing
 
-DOI 10.48734/akofena.n022.vol.4.30.2026 | openalex | License cc-by
+DOI 10.3897/ese.2026.e208751 | openalex | License cc-by
 
-https://www.revueakofena.com/wp-content/uploads/2026/12/30-D22v06-09-Mahamadou-Hassane-CISSE-Abiba-DIARRASSOUBA_331-348.pdf
+https://doi.org/10.3897/ese.2026.e208751
 
-Résumé : La réalité socio-économique de la majorité des pays au Sud du Sahara est peu enviable au regard de la persistance des problèmes structurels auxquels ils sont confrontés. Et les institutions de Bretton Woods, s’appuient globalement sur des critères multidimensionnels à fondement économique pour classer les différents pays du monde en « pays développés », « en pays moins avancés » et en « pays pauvres ». On parle des indicateurs de développement humain (IDH), régulièrement communiqués dans les rapports PNUD. Au Nord, se trouvent les « pays développés », fort industrialisés et économiquement solides. Mais au Sud, dans leur combat quotidien, les pays à la traine appliquent essentiellement des programmes et stratégies de développement importés du Nord, et ce, à travers des plans quinquennaux ou même plus, sans résultats conséquents, malgré la diversité de leurs ressources et l’abondance de leurs matières premières. Des recherches récentes sur la problématique du développement en Afrique (M.L. Ouédraogo 2017, J.T. Ouoro 2020, M.H. Cissé 2022), ont non seulement relevé ce paradoxe, mais aussi révélé le caractère inadapté de ce modèle classique de développement (fondé sur trois…
+Crises create important knowledge, but aﬀected researchers often face barriers to scholarly publication. This Viewpoint critically examines Giving Voice, an initiative supporting Ukrainian researchers during 2022–2026. Drawing on project documentation, publications, workshops, editorial experience, and a study of researchers’ needs, it reﬂects on achievements and limitations. By July 2026, Giving Voice had provided direct support to authors in the preparation of 17 articles that were subsequently published or accepted for publication and had organized three workshops. The experience suggests that author-helpful pre-review may help researchers prepare manuscripts for publication, while its eﬀects on participation, manuscript quality, and long-term research capacity remain to be evaluated.
 
-### Approche thématique de la nouvelle burkinabè
+### THE BEGINNING OF SOVIETIZATION IN THE TERRITORY OF PRESENT-DAY TRANSCARPATHIA IN 1944–1946. PART 1: POLITICAL AND ADMINISTRATIVE CHANGES
 
-Amba Victorine Drabo · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Erzsébet Molnár D., István Molnár D., Олександр Добош · 2026-12-24 · Contemporary era
 
-DOI 10.48734/akofena.n022.vol.4.29.2026 | openalex | License cc-by
+DOI 10.33402/nd.2026-15-90-109 | openalex | License cc-by-nc-nd
 
-https://www.revueakofena.com/wp-content/uploads/2026/12/29-D22v05-05-Amba-Victorine-DRABO_321-330.pdf
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383810
 
-Résumé : Dans le contexte de l’enseignement supérieur marocain, la maîtrise du français constitue un enjeu important pour les étudiants inscrits dans des filières où cette langue occupe une place centrale dans les enseignements. Ces derniers, rencontrent des difficultés d’expression orale qui peuvent limiter leur participation aux activités éducatives, leurs interactions avec les enseignants et les autres étudiants ou leur expérience d’intégration universitaire. L’article analyse la relation entre la maîtrise du français et l’intégration universitaire des étudiants de première année (en particulier les difficultés d’expression orale, l’insécurité linguistique et les ressources psychosociales mobilisées dans les situations de communication). Une approche explicative par méthodes mixtes combinant un questionnaire donné à 212 étudiants de première année des Facultés des Sciences Juridiques, Économiques et Sociales de Rabat et Salé et dix entretiens semi-structurés a été utilisée. Les données quantitatives, issues du questionnaire, révèlent qu’il existe une relation positive modérée entre la maîtrise de la langue française et l’intégration universitaire (r=0,43). Quant à l’analyse…
+Abstract unavailable.
 
-### La responsabilité administrative de l’entité territoriale déconcentrée en droit positif congolais face à l’éclosion tripartite de l’état : entre inexistence juridique, imputation et imputabilité de la responsabilité a la personne publique responsable
+### PERCEPTIONS OF GERMAN NATIONAL SOCIALISM WITHIN THE UKRAINIAN NATIONALIST MOVEMENT (1930–1939)
 
-Divina KATANDA BUKASA · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Олександр Зайцев · 2026-12-24 · Contemporary era
 
-DOI 10.48734/akofena.n022.vol.4.26.2026 | openalex | License cc-by
+DOI 10.33402/nd.2026-15-73-89 | openalex | License cc-by-nc-nd
 
-https://www.revueakofena.com/wp-content/uploads/2026/12/26-D22v06-5-Divina-KATANDA-BUKASA_287-296.pdf
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383804
 
-Résumé : La présente étude relève d’une importance fondamentale dans le cadre de la contribution à l’évolution du droit de la responsabilité administrative en ce qu’elle insuffle une nouvelle approche dans la considération même de la question. En effet, elle vise à soulever sous un nouvel angle de nouvelles interrogations, non encore prises en compte dans le passé, autour de la responsabilité administrative dans le contexte du droit positif congolais où longtemps a été préconisé l’exclusif cas où seule l’administration/Etat peut être considérée comme le responsable du dommage causé par elle-même ou par un organe dépendant d’elle. La victime comme tiers lésé, créancière de droit de la réparation, sera butée à la difficulté d’identifier la personne publique débitrice de la réparation étant entendu qu’elle doit diriger son action contre l’Etat. Celui-ci n’étant plus un mais dans trois de ses représentations, alors laquelle des trois personnes de l’Etat endossera la responsabilité ? Face à cette réalité, étant donné que l’évidente imbrication territoriale des entités territoriales déconcentrées à l’intérieur de chacune des personnes publiques territoriales n’est plus à démontrer, la…
+Abstract unavailable.
+
+### COMMEMORATIVE NATIONAL HISTORICAL CALENDAR OF UKRAINIANS IN THE VOLHYNIA VOIVODESHIP
+
+Руслана Давидюк, Ярослав Вікторович Марченко · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-47-60 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383514
+
+Abstract unavailable.

@@ -1,5 +1,265 @@
 # Social Sciences
 
+### Etika Profesi Keguruan Sebagai Landasan Profesionalisme Guru: Analisis Ciri-Ciri Guru Profesional dan Penerapannya di SD200503 Kodim Sihitang Padangsidimpuan
+
+Nur Holijah Harahap, Rizki Hidayah Pulungan, Dinda Silviani, Ardia Trifa Harahap, Rojana Rojana, Nadila Syahyono, Aminuh Salih Siregar, Syafnan Syafnan · 2026-12-24 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6308 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6308
+
+Abstract unavailable.
+
+### Perbedaan Kebebasan Antara Anak Laki-Laki Dan Perempuan Dalam Membentuk Stereotip Gender
+
+Nabilah Dwi Qurratu’ain · 2026-12-24 · Jurnal Ilmu Sosial dan Humaniora
+
+DOI 10.63822/c93qr542 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jisoh/article/view/6288
+
+Abstract unavailable.
+
+### Developing a contextual learning module on quadratic equations to enhance mathematical conceptual understanding
+
+Widya Putri Mauliza Daulay, Ella Andhany · 2026-12-24 · Journal of Advanced Sciences and Mathematics Education
+
+DOI 10.58524/jasme.v6i4.1768 | openalex | License cc-by-sa
+
+https://journal.foundae.com/index.php/jasme/article/download/1768/919
+
+Abstract unavailable.
+
+### FRONTERAS BAJO CONTROL, DERECHOS BAJO PRESIÓN: LA EXPANSIÓN DE FRONTEX Y LA CRISIS INSTITUCIONAL DE LA GOBERNANZA MIGRATORIA EUROPEA (2016–2026)
+
+Ana Paula Rodríguez · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.24464299 | openalex | License cc-by
+
+https://zenodo.org/records/24464300/files/pb011226es.pdf
+
+La transformación institucional de la Agencia Europea de la Guardia de Fronteras y Costas (Frontex), entre 2016 y 2026, revela un cambio profundo en la gobernanza migratoria de la Unión Europea (UE). Creada en 2004 para coordinar la cooperación operacional entre los Estados miembros, la agencia amplió progresivamente sus competencias, sus recursos y su capacidad de intervención, pasando a ocupar una posición central en la gestión de las fronteras externas, en la vigilancia de las rutas migratorias y en las operaciones de retorno. Las reformas establecidas por los Reglamentos (UE) 2016/1624 y 2019/1896 consolidaron esta transformación, confiriendo a Frontex instrumentos operacionales e institucionales más amplios. Esta expansión necesita ser comprendida a partir de un problema anterior: la crisis institucional de la gobernanza migratoria europea. La intensificación de los desplazamientos forzados, especialmente a partir de 2011 y durante 2015, evidenció la incapacidad de los mecanismos europeos de acogida, protección internacional y distribución de responsabilidades de responder adecuadamente al aumento de las llegadas. La crisis no fue producida por las personas refugiadas y…
+
+### BORDERS UNDER CONTROL, RIGHTS UNDER PRESSURE: THE EXPANSION OF FRONTEX AND THE INSTITUTIONAL CRISIS OF EUROPEAN MIGRATION GOVERNANCE (2016–2026)
+
+Ana Paula Rodríguez · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.24464297 | openalex | License cc-by
+
+https://zenodo.org/records/24464298/files/pb011226en.pdf
+
+The institutional transformation of the European Border and Coast Guard Agency (Frontex), between 2016 and 2026, reveals a profound shift in the European Union's (EU) migration governance. Established in 2004 to coordinate operational cooperation among Member States, the agency has progressively expanded its competencies, resources, and intervention capacity, assuming a central position in the management of external borders, surveillance of migratory routes, and return operations. The reforms established by Regulations (EU) 2016/1624 and 2019/1896 consolidated this transformation, conferring upon Frontex more comprehensive operational and institutional instruments. This expansion must be understood in light of a prior problem: the institutional crisis of European migration governance. The intensification of forced displacement, particularly from 2011 onwards and during 2015, exposed the inability of European mechanisms for reception, international protection, and responsibility-sharing to adequately respond to the increase in arrivals. The crisis was not produced by refugee populations and revealed the fragilities of an institutional structure that, despite advances in regional…
+
+### FRONTEIRAS SOB CONTROLE, DIREITOS SOB PRESSÃO: A EXPANSÃO DA FRONTEX E A CRISE INSTITUCIONAL DA GOVERNANÇA MIGRATÓRIA EUROPEIA (2016–2026)
+
+Ana Paula Rodríguez · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.24464295 | openalex | License cc-by
+
+https://zenodo.org/records/24464296/files/pb011226pt.pdf
+
+A transformação institucional da Agência Europeia da Guarda de Fronteiras e Costeira (Frontex), entre 2016 e 2026, revela uma mudança profunda na governança migratória da União Europeia (UE). Criada em 2004 para coordenar a cooperação operacional entre os Estados-membros, a agência ampliou progressivamente suas competências, seus recursos e sua capacidade de intervenção, passando a ocupar posição central na gestão das fronteiras externas, na vigilância das rotas migratórias e nas operações de retorno. As reformas estabelecidas pelos Regulamentos (UE) 2016/1624 e 2019/1896 consolidaram essa transformação, conferindo à Frontex instrumentos operacionais e institucionais mais abrangentes. Essa expansão precisa ser compreendida a partir de um problema anterior: a crise institucional da governança migratória europeia. A intensificação dos deslocamentos forçados, especialmente a partir de 2011 e durante 2015, evidenciou a incapacidade dos mecanismos europeus de acolhimento, proteção internacional e distribuição de responsabilidades de responder adequadamente ao aumento das chegadas. A crise não foi produzida pelas pessoas refugiadas e revelou as fragilidades de uma estrutura…
+
+### Digital Information Dissemination and User Engagement on Social Media: Evidence from Saudi–India Digital Diplomacy
+
+Mahmood Abdulghani Alharbe, Zaher Hamad Abusaq · 2026-12-24 · African Journal of Library Archives and Information Science
+
+DOI 10.5281/zenodo.23360189 | openalex | License cc-by
+
+https://zenodo.org/records/23360190/files/24-AJLAIS%2035(1)2025%20The%20Impact%20of%20Digital%20Diplomacy%20on%20International%20Relation%20(Final).pdf
+
+AbstractThis study investigates how digital information is disseminated and how users engage with social media communication within the context of Saudi–India digital diplomacy. Attention is given to whether digital information communication, user information engagement, information transparency and source credibility, and strategic digital information dissemination are associated with information reach, access, reception and engagement. A quantitative cross-sectional approach was adopted, with primary data obtained through a structured questionnaire administered to social media users who had encountered diplomatic information concerning Saudi Arabia and India. Following data screening, 192 valid responses were included in the analysis. Structural equation modelling was applied to evaluate a newly developed measurement scale and examine the proposed relationships. The findings demonstrate positive and statistically significant associations between all four examined dimensions—digital information communication, user information engagement, information transparency and source credibility, and strategic digital information dissemination—and information reach, access, reception and…
+
+### Women's Organisations and Governance: Internal Democracy and External Advocacy
+
+Abraham Kuol Nyuon · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.19538233 | openalex | License cc-by
+
+https://zenodo.org/records/19538234/files/zenodo.19538234.pdf
+
+This article examines Women's Organisations and Governance: Internal Democracy and External Advocacy with a focused emphasis on Senegal within the field of Business. It is structured as a policy brief that organises the problem, the strongest verified scholarship, and the main analytical implications in a concise publication-ready format. The paper foregrounds the most relevant institutional, policy, or theoretical dynamics for the African context and closes with a practical conclusion linked to the core argument.
+
+### Resilience Through Contestation: Refining Socialization Theory in EU Foreign Policy Coordination
+
+Ashkan Hosseinzadeh · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.18153979 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.18153979
+
+Abstract How does the European Union sustain foreign policy coordination when member states increasingly contest the fundamental norms underpinning collective action? This paper refines socialization theory by theorizing conditions under which normative dissent strengthens rather than erodes coordination mechanisms. Building on Michalski's research documenting Political and Security Committee resilience during crises and her analysis of everyday practices managing dissent (Michalski &amp; Danielson, 2020; Michalski et al., 2022), I develop a theoretical framework specifying three moderating conditions determining whether contestation fragments or reinforces coordination: dissent coalition structure, institutional depth of coordination practices, and hierarchical position of contested norms within EU value frameworks. I argue that isolated dissent in highly institutionalized domains over peripheral norms often triggers adaptive innovations strengthening coordination, while coalition-based challenges to foundational values in weakly institutionalized areas predictably fragment coherence. The theoretical contribution challenges linear socialization models assuming normative convergence…
+
+### Right to Emergency Medical Treatment in Nigeria: A Critical Examination of Healthcare Providers' Legal Obligations and Patients’ Fundamental Rights
+
+Okwuchukwu G. Adah · 2026-12-24 · International Journal of Research and Innovation in Social Science
+
+DOI 10.47772/ijriss.2026.101200553 | openalex | License unknown
+
+https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg8243-8269-202612_pdf.pdf
+
+Abstract unavailable.
+
+### Mapping Notifications of Sexual Violence Against Individuals Aged0–19 in the Rio de Janeiro Metropolitan Region: A Geospatial Approach
+
+Gabriela Santos Guanabara de Inácio, Julia Chagas Bastos, Nyelsen Fernandes de Oliveira, Loreine Ribeiro da Silva, Alan Jose Salomão Graça, Sergio Orlando Antoun Netto · 2026-12-24 · Journal of Engineering and Applied Sciences Technology
+
+DOI 10.47363/jeast/2026(8)398 | openalex | License cc-by
+
+https://srcpublishers.com/engineering-jeast/article/download/8707/9024/32022
+
+Sexual violence against children and adolescents is a serious public health and rights-protection issue, yet its territorial distribution has been insufficiently examined using health notification data. This study maps notifications of sexual violence against individuals aged 0–19 in the Rio de Janeiro Metropolitan Region between 2022 and the first half of 2025, based on the Notifiable Diseases Information System (SINAN). A total of 11,050 notifications were tabulated by notifying health facility; the facilities’ addresses, obtained from the National Registry of Health Facilities (CNES), were geocoded. Using free and open-source software (QGIS), Kernel Density Estimation (KDE) with a 5-km search radius and zonal statistics by neighborhood were applied; a sensitivity analysis with 2.5-km and 10-km radii confirmed the robustness of the overall pattern. Notifications increased by 22.6% between 2022 and 2024, and the 10–14 age group accounted for 37.0% of cases. The highest densities were found in downtown Rio de Janeiro, São Gonçalo, and Nova Iguaçu, coinciding with referral facilities and administrative coordination units that concentrate reporting: the ten facilities with the…
+
+### Crisis-responsive scholarly publishing: lessons from the Giving Voice initiative for supporting Ukrainian researchers during war
+
+Damir Sapunar · 2026-12-24 · European Science Editing
+
+DOI 10.3897/ese.2026.e208751 | openalex | License cc-by
+
+https://doi.org/10.3897/ese.2026.e208751
+
+Crises create important knowledge, but aﬀected researchers often face barriers to scholarly publication. This Viewpoint critically examines Giving Voice, an initiative supporting Ukrainian researchers during 2022–2026. Drawing on project documentation, publications, workshops, editorial experience, and a study of researchers’ needs, it reﬂects on achievements and limitations. By July 2026, Giving Voice had provided direct support to authors in the preparation of 17 articles that were subsequently published or accepted for publication and had organized three workshops. The experience suggests that author-helpful pre-review may help researchers prepare manuscripts for publication, while its eﬀects on participation, manuscript quality, and long-term research capacity remain to be evaluated.
+
+### THE BEGINNING OF SOVIETIZATION IN THE TERRITORY OF PRESENT-DAY TRANSCARPATHIA IN 1944–1946. PART 1: POLITICAL AND ADMINISTRATIVE CHANGES
+
+Erzsébet Molnár D., István Molnár D., Олександр Добош · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-90-109 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383810
+
+Abstract unavailable.
+
+### PERCEPTIONS OF GERMAN NATIONAL SOCIALISM WITHIN THE UKRAINIAN NATIONALIST MOVEMENT (1930–1939)
+
+Олександр Зайцев · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-73-89 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383804
+
+Abstract unavailable.
+
+### COMMEMORATIVE NATIONAL HISTORICAL CALENDAR OF UKRAINIANS IN THE VOLHYNIA VOIVODESHIP
+
+Руслана Давидюк, Ярослав Вікторович Марченко · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-47-60 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383514
+
+Abstract unavailable.
+
+### THE POLITICIZATION OF THE UKRAINIAN QUESTION IN THE SLOVAK REPUBLIC: PUBLIC OPINION, POLITICAL COMPETITION, AND STATE POLICY (2014–2026)
+
+Oksana RUDA · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-3-25 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383511
+
+Abstract unavailable.
+
+### THE «LUH» SOCIETIES IN THE SKOLE REGION DURING THE INTERWAR PERIOD: CULTURAL-EDUCATIONAL, FIRE-PREVENTION, AND GYMNASTIC-SPORTS ACTIVITIES
+
+Andrii SOVA · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-26-46 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383513
+
+Abstract unavailable.
+
+### IVAN KRYPIAKEVYCH IN THE DOCUMENTS OF THE HDA SBU
+
+Ярослав Миколайович Антонюк · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-257-268 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/download/383835/364413
+
+Abstract unavailable.
+
+### A HISTORIAN BY PROFESSION, A LEADER BY CALLING: THE FATE OF KYRYLO YAKYMETS («BESKYD»), HEAD OF THE ZOLOCHIV DISTRICT LEADERSHIP OF THE OUN, AND HIS FAMILY
+
+Mykhailo ROMANIUK · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-240-256 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/download/383833/364412
+
+Abstract unavailable.
+
+### IVAN KRYPIAKEVYCH AND THE UKRAINIAN SECRET UNIVERSITY (1920–1925)
+
+Leonid Zashkilnyak · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-197-208 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/download/383826/364409
+
+Abstract unavailable.
+
+### THE INSURRECTIONAL MOVEMENT OF THE UKRAINIAN REVOLUTION AND LIBERATION STRUGGLES OF 1917–1921: ON THE QUESTION OF DEFINING THE CONCEPT
+
+Дмитро Прокопець · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-167-178 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/download/383821/364406
+
+Abstract unavailable.
+
+### THE UNITED STATES AND THE ETHIOPIAN REVOLUTION OF 1974–1977: THE TRANSFORMATION OF MILITARY AND POLITICAL RELATIONS IN THE HORN OF AFRICA
+
+Андрей Сергеевич Поспелов · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-154-166 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.33402/nd.2026-15-154-166
+
+Abstract unavailable.
+
+### PRIVATE SECONDARY EDUCATION IN UKRAINE AND POLAND DURING THE POST-SOCIALIST TRANSFORMATION: A COMPARATIVE HISTORICAL ANALYSIS
+
+Polina KOSTIUK · 2026-12-24 · Contemporary era
+
+DOI 10.33402/nd.2026-15-140-153 | openalex | License cc-by-nc-nd
+
+https://contemporary-era.inst-ukr.lviv.ua/article/view/383816
+
+Abstract unavailable.
+
+### Environmental Attitude Development in Higher Education: A Module-Based Approach
+
+Muhammad Syamsussabri, Suhadi Suhadi, Sueb Sueb, Murni Sapta Sari, Farrah Dina Yusop · 2026-12-24 · Biosaintifika: Journal of Biology &amp; Biology Education
+
+DOI 10.15294/biosaintifika.v18i3.24025 | openalex | License cc-by
+
+https://doi.org/10.15294/biosaintifika.v18i3.24025
+
+Weak environmental attitudes among university students present a critical barrier to effective ecological action, creating a persistent gap between environmental awareness and actual behavior. In Indonesia, traditional higher education curriculum delivery often fails to foster proactive environmental attitudes, and there remains a distinct shortage of integrated, measurable teaching materials that are contextualized to local environmental crises. To address this deficiency, the purpose of this study is to explore the comparative effects of different types of environmental science modules, specifically digital and print formats integrated with active learning syntaxes, on students' environmental attitudes. This quasi-experimental study used a pretest-posttest control group design with 78 biology education students at UIN Mataram across four classes. Over ten sessions, classes were assigned to: PjBL e-module (experimental), printed PjBL module (positive control), printed PBL module (positive control), and no intervention (negative control). Environmental attitudes were measured using a 48-item inventory and analyzed via ANCOVA. This study shows that integrating local-problem-based…
+
+### Improving family relationships and well-being of imprisoned fathers and their children: adaptation and pilot of the “Healthy Dads, Healthy Kids-Prisons” programme
+
+Linda Thomas, Ashley Brown, Kate Hunt, Lee Ashton, Philip Morgan, Stephanie Chambers, Jamie Crowther, Evangelia Demou et al. · 2026-12-24 · International Journal of Prison Health
+
+DOI 10.1108/ijoph-11-2025-0095 | openalex | License cc-by
+
+https://doi.org/10.1108/ijoph-11-2025-0095
+
+Purpose People in prison and their families are at high risk of poor mental and physical health. Many imprisoned parents (particularly fathers) struggle to maintain family relationships, exacerbating health and social inequalities. This purpose of this paper is to report the adaptation and piloting in the prison setting of a successful, theory- and evidence-based community intervention for fathers and children. Healthy Dads, Healthy Kids-Prisons (HDHK-P) aims to improve relationships, mental health and socio-emotional well-being for imprisoned men and their children. Design/methodology/approach HDHK-P was co-designed with stakeholders (including imprisoned men, caregivers, staff, management) at two (closed) male prisons in Scotland. The resulting eight-week programme, comprising education, co-physical activity sessions and family meals, was piloted with 30 families across four deliveries. Qualitative data from session observations and interviews were analysed thematically. Findings HDHK-P was feasible (particularly when the operational context was favourable) and highly acceptable to men, caregivers and staff. Compared to normal visits, the intervention was viewed extremely…
+
+### Performance of Zero-determinant Strategies in Repeated Games without Discounting
+
+Masahiko Ueda · 2026-12-23 · Journal of the Physical Society of Japan
+
+DOI 10.7566/jpsj.96.014801 | openalex | License unknown
+
+https://arxiv.org/pdf/2610.02645
+
+Abstract unavailable.
+
 ### ORGANIZATIONAL CULTURE AND THE GROWTH OF WOMEN INTO LEADERSHIP IN INDIAN CENTRAL PUBLIC SECTOR ENTERPRISES: AN EMPIRICAL STUDY OF CULTURAL DOMAINS, PROCEDURAL ACCESS AND WORK–FAMILY INFRASTRUCTURE
 
 Shweta Aggarwal, Niraj Gupta · 2026-12-23 · EPH - International Journal of Business &amp; Management Science
@@ -16,9 +276,49 @@ Ardan Firdiancana, Febriana Anggita, Irawan Irawan · 2026-12-23 · Educational 
 
 DOI 10.63822/5d297v22 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/edu/article/view/6282
+https://indojurnal.com/index.php/edu/article/download/6282/5342
 
 Abstract unavailable.
+
+### Intervensi Politik dalam Pengelolaan El Tari Memorial Cup: Studi Kasus Pengelolaan El Tari Memorial Cup Edisi ke XXXIII di Kota Kupang Tahun 2024/2025
+
+Deni Alfonsius Seran, Frans Wilmat Muskanan, Philips Y.N. Ndoda · 2026-12-23 · Journal of Research and Development on Public Policy
+
+DOI 10.58684/jarvic.v5i4.249 | openalex | License cc-by-sa
+
+https://doi.org/10.58684/jarvic.v5i4.249
+
+Abstract unavailable.
+
+### FORGED IN SHARED HISTORY: CIRCASSIAN (ADYGHE) STATEBUILDERS, HISTORIANS, AND THE 1864 EXILE IN ALBANIA AND KOSOVO
+
+Mustafa Talha Cetinkaya · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25546986 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25546986
+
+Historical relations between the North-Western Caucasus (Circassia) and the Western Balkans—specifically Albania and Kosovo—extend far beyond the aftermath of the 1864 Circassian Genocide. Drawing upon primary Albanian, American, German, and Circassian historiographical records, this research note examines three interconnected dimensions of Albanian–Circassian shared history: (1) the pivotal role of Mufid Bey Libohova (1876–1927), son of a Circassian mother from Tuapse, as a founding architect of modern Albanian statehood and currency; (2) the intellectual and diplomatic legacy of Kostë Çekrezi (1892–1959), a historian of Circassian origin who authored the first English-language history of Albania and secured diplomatic recognition in Washington while exploring Caucasian–Pelasgian parallels; and (3) the post-1864 Ottoman resettlement of Circassian genocide survivors across Kosovo and Albania. Situating these historical ties alongside Ukraine’s January 2025 parliamentary recognition of the Circassian Genocide, this study underscores the moral and historical foundation for contemporary parliamentary solidarity in Tirana and Pristina.
+
+### AI - Based Multimodel Fake News Detection Using deep Learning
+
+Divya Rajendraprasad Sharma · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25542160 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25542160
+
+With the rapid propagation of digital media on social platforms, misinformation has evolved beyond pure text to incorporate visual and auditory context, making multimodal fake news detection a critical security and content integrity challenge. Traditional single-modality detection frameworks often fail when misleading information is conveyed through complex combinations of manipulated imagery and contextually mismatched textual content. This paper proposes a deep learning-based multimodal fake news detection architecture designed to jointly analyze text features and image representations. The textual components are processed using advanced language embeddings (such as BERT/ROBERTa), while visual features are extracted using Convolutional Neural Networks (CNNs) and Vision Transformers (ViT). A late-fusion multimodal attention mechanism is integrated to effectively cross-align cross-modal dependencies and detect subtle inconsistencies between image and text pairs. Evaluated on standard benchmark datasets, the proposed approach demonstrates improved classification accuracy, precision, and robustness against complex cross-modal misinformation compared to baseline single-modality…
+
+### Zero FIR and E-FIR under BNSS: Making Criminal Justice More Accessible
+
+Ritika Ranjan · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25540104 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25540104
+
+Section 173 corresponds to the rules for lodging of information in cognizable cases under the Bharatiya Nagarik Suraksha Sanhita,2023. It provides two important measures that make it easier for people to report crimes, i.e. ZERO FIRs and E-FIRs. Both of these measures were not initially present in the previous criminal law, i.e. the Criminal Procedure Code, hereby referred to as CrPC, but were added at a later stage after the 2012 Gang Rape case on the recommendation of the Justice Verma Committee. However, it was not explicitly codified but is read under Section 154 of the CrPC, which deals with the registration of FIRs. This article argues that though these provisions are essential and easily accessible, their implementation still has some gaps that need to be filled by the judiciary or legislatures, such as the three-day deadline for signing an E-FIR, the provision of preliminary enquiry in certain cases, the absence of a strict time limit for the transfer of a ZERO FIR and many more, which shall further be discussed in this research article. This article also recommends some useful rules for better implementation of E FIRs and ZERO FIRs by considering case laws, legal…
 
 ### Why teaching demonstrations must be reframed as formative practice
 
@@ -26,7 +326,7 @@ Juman Jay S. Calumpag · 2026-12-23 · Dan-ag: Journal of Educational Studies
 
 DOI 10.5281/zenodo.25501117 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25501117
+https://zenodo.org/records/25501118/files/DJES-2026-012%20Calumpag.pdf
 
 Teaching demonstrations are a widely used feature of preservice teacher education, yet they are predominantly framed as summative assessment events which are high-stakes performances that certify readiness rather than develop competence. This framing is not merely limiting but fundamentally misaligned with how professionals actually learn to teach. Drawing on practice-based teacher education, reflective practice theory, and formative feedback research, this paper proposes that demonstration be reconceptualized as a formative learning cycle. These three frameworks converge on a single implication: demonstration should be repeated, structured around feedback, expect revision, and treat the preservice teacher as a developing professional. The paper argues that this reframing addresses a persistent theory–practice divide in teacher education, where preservice teachers acquire substantial theoretical knowledge but struggle to translate it into instructional practice. EduXpo, an instructional model developed at St. Peter’s College–Ormoc, is presented as one illustration of what this reconceptualization looks like in practice. The model organizes demonstration into a structured cycle of…
 
@@ -36,7 +336,7 @@ Răzvan GHIȘA · 2026-12-23 · Revista Bistriţei
 
 DOI 10.5281/zenodo.24819129 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.24819129
+https://zenodo.org/records/24819130/files/12%20R%C4%83zvan%20GHI%C8%98A.pdf
 
 This paper examines the History Institute in Cluj and its members during the first decades of the communist regime in Romania. It explores how the Securitate approached and recruited historians and archaeologists affiliated with the Institute and subsequently used them as sources of information to monitor their colleagues. Given the broad scope of the subject and the limited length of this paper, the analysis focuses on the case of Ioan I. Russu. Based on archival files held by the National Council for the Study of the Securitate Archives (CNSAS), the paper examines how Russu initially came under Securitate surveillance and was subsequently approached for recruitment. Particular attention is paid to the circumstances surrounding his recruitment, the information he provided, and the extent to which the Securitate succeeded in using him as a source of information.
 
@@ -46,7 +346,7 @@ Delia Grigore · 2026-12-23 · Revista Bistriţei
 
 DOI 10.5281/zenodo.24779912 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.24779912
+https://zenodo.org/records/24779913/files/13%20Delia%20GRIGORE.pdf
 
 The result of the author’s ethnographic research - conducted between 1997 and 2001 for the purpose of obtaining a doctorate in ethnography and ethnology - this work represents an as-yet unpublished and revised portion of the doctoral thesis titled “The Rromanipen – The Family as an Identity-Defining Value: Customs within the Family Life Cycle in Traditional Roma Culture”. Beyond a shared cultural model and a common customary foundation, various Roma subgroups possess distinct approaches to rituals concerning pregnancy, children, birth, fate, baptism or other rituals of entry into community, all shaped by their own specific symbolic languages and priorities. This research presents and interprets various cultural practices within this customary sphere, drawing from Roma communities across different geographical regions of Romania. The subgroups examined include the Coppersmiths, Bear-tamers, Gabors, Rromungre (Hungarian Roma), Tinners, Shoemakers, Comb-makers, and Horahai (Turkish Roma). The research demonstrates the cultural unity of Roma ethnic identity, revealing foundations that are common to all these subgroups. Beyond the variations in ritual practice found among different…
 
@@ -56,7 +356,7 @@ Margareta-Tabita Moldovan (Știr) · 2026-12-23 · Revista Bistriţei
 
 DOI 10.5281/zenodo.24741610 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.24741610
+https://zenodo.org/records/24741611/files/7%20Margareta-Tabita%20MOLDOVAN.pdf
 
 The dissolution of the Second Border Guard Regiment of Năsăud brought to the forefront the issue of recovering, administering, and preserving the border guard heritage, whose utilisation contributed to the development of Romanian education and the formation of the local intellectual elite. It is within this context that the activity of the jurist Ioachim Mureșanu (1832–1903), a prominent figure of the Năsăud elite, should be understood, as he placed his legal training and professional experience at the service of the interests of the former border guard communities. The examination of unpublished archival documents preserved in the Ioachim Mureșanu Personal Collection at the Bistrița-Năsăud County Branch of the Romanian National Archives enables the reconstruction of the main aspects of his activity within the Central School Fund and the Scholarship Fund. The performance of administrative duties, the legal representation of the funds, his involvement in the recovery of border guard assets, and the management of patrimonial and financial relations with private individuals and authorities reflect the complexity of the responsibilities he assumed. Furthermore, his correspondence…
 
@@ -66,7 +366,7 @@ Alexandru Dărăban · 2026-12-23 · Revista Bistriţei
 
 DOI 10.5281/zenodo.24189090 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.24189090
+https://zenodo.org/records/24189091/files/8%20Alexandru%20D%C4%82R%C4%82BAN.pdf
 
 Dans un passé récent, on observe un intérêt croissant pour l'histoire des différentes minorités vivant dans notre pays, notamment du point de vue de la démographie historique. Une communauté présente en nombre assez important est également la communauté rom. Celle-ci a fait son apparition dans le Pays de Năsăud (Țara Năsăudului) aux alentours de l'année 1800. Dans un article signé par Pompei Boca concernant la conscription de l'année 1750 à Sângeorz-Băi, l'auteur mentionne qu'à cette date, il n'y avait pas de Roms dans la localité. J'ai consacré mon étude aux registres paroissiaux gréco-catholiques de Sângeorz-Băi, plus précisément au registre des baptêmes pour la période 1839-1909, en dressant un tableau du nombre d'enfants nés au sein des familles roms ainsi qu'un autre tableau pour ceux nés dans des familles roms monoparentales. J'ai énuméré les prénoms donnés aux enfants, ainsi que les noms des pères en tant que chefs de famille. Leurs occupations quotidiennes, le type de leurs habitations et l'endroit où elles étaient situées ont été présentés dans le corps de l'article. J'ai également mentionné que les sage-femmes qui ont assisté aux accouchements étaient issues de leur…
 
@@ -76,7 +376,7 @@ Petre DIN · 2026-12-23 · Revista Bistriţei
 
 DOI 10.5281/zenodo.23076365 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.23076365
+https://zenodo.org/records/23076366/files/10%20Petre%20DIN.pdf
 
 This study examines the work of Romania’s first female surgeon during the War of National Unification, when she held the rank of major. The conflict, with its tragedies and pervasive sense of insecurity, is described in her volume Diary Pages: Testimonies—a true seismograph of the grim realities of the First World War. Professional altruism and a spirit of self-sacrifice led Marta Trancu Rainer to take charge of three hospitals: Colțea Hospital, the Royal Surgical Hospital, and the hospital at the School of Bridges and Roads. Her notes focus on improving inadequate sanitary facilities, securing medical supplies, and the vulnerability of medical staff exposed to hardship and to diseases such as epidemic typhus and cholera. In her memoirs, the author also conveys the pain of everyday squalor, the difficulties of obtaining food, and the German occupation’s negative impact on the collective sensibilities of the Romanian people.
 
@@ -86,7 +386,7 @@ Adrian Onofreiu · 2026-12-23 · Revista Bistriţei
 
 DOI 10.5281/zenodo.22092254 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.22092254
+https://zenodo.org/records/22092255/files/9%20Adrian%20ONOFREIU.pdf
 
 The author presents a collection of documents dating from 1894 that illustrate the efforts of the Romanian population to secure the use of the Romanian language in the debates of the Bistrița-Năsăud County Assembly. These documents provide new insights and open up further avenues of research into this Transylvanian region, where Hungarians, Saxons, and Romanians coexisted under the circumstances prevailing during the period in question.
 
@@ -252,7 +552,7 @@ Résumé: Cet article analyse les stratégies didactiques et les modalités de m
 
 ### L’appropriation syntaxique du français dans les émissions radiophoniques en contexte multilingue : le cas de la cohabitation du français du fulfulde et le guidar dans la ville de Guider
 
-Germaine AΪSSATOU, Gaston BOURDANNÉ, Sophie BEYSSOU FALAMA, Philippe Landry IKONG · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Germaine AÏSSATOU, Gaston BOURDANNÉ, Sophie BEYSSOU FALAMA, Philippe Landry IKONG · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
 
 DOI 10.48734/akofena.n022.vol.3.32.2026 | openalex | License cc-by
 
@@ -292,7 +592,7 @@ Résumé : Avec la montée des réseaux sociaux sur Internet et son lot de circu
 
 ### La revue de presse radiophonique en wolof au Sénégal : la transformation d’un genre journalistique
 
-S Sylla · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
+Seydou Nourou Sylla · 2026-12-23 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
 
 DOI 10.48734/akofena.n022.vol.2.29.2026 | openalex | License cc-by
 
@@ -506,7 +806,7 @@ Mustamin Giling, Abd. Rahim Daeng, Bahmi Bahrun, La Ode M. Riwan, Rifai Togubu, 
 
 DOI 10.38035/jlph.v7i1.4086 | openalex | License cc-by
 
-https://doi.org/10.38035/jlph.v7i1.4086
+https://dinastires.org/JLPH/article/download/4086/2906
 
 This paper discusses Muhammad Abduh's thoughts on the modernization of Islamic thought, particularly the relationship between tradition and rationality in responding to the challenges of changing times. Muhammad Abduh was one of the prominent Islamic reformers who emphasized the importance of reason, the development of ijtihad, criticism of blind imitation (taqlid), and the reform of Islamic education. This paper aims to explain the concept of Islamic thought modernization, describe Muhammad Abduh's ideas on rationality and intellectual tradition, and analyze their relevance to contemporary Muslim society, particularly in Indonesia and North Maluku. The method employed is library research using a descriptive-analytical approach, which examines various sources related to Muhammad Abduh's ideas and analyzes their relevance to contemporary educational and social issues. The discussion reveals that the modernization of Islamic thought does not mean abandoning intellectual traditions or accepting modernity uncritically. Rather, it involves developing religious understanding through critical reasoning, responsible ijtihad, and educational reform that integrates religion and general…
 
@@ -516,7 +816,7 @@ Leon, Sulastri · 2026-12-23 · Journal of Law, Politic and Humanities
 
 DOI 10.38035/jlph.v7i1.4080 | openalex | License cc-by
 
-https://doi.org/10.38035/jlph.v7i1.4080
+https://dinastires.org/JLPH/article/download/4080/2903
 
 Mining contract disputes involve not only contractual obligations but also the special regulatory framework governing mineral production and ownership. This study examines the settlement of a payment-default dispute under a bauxite mining contract in Supreme Court Decision Number 3989 K/Pdt/2025 and evaluates the Court’s reasoning from the perspective of mining law. It aims to analyze the litigation process and the relevance of mining norms to the parties’ legal positions and the disputed bauxite. This research adopts a normative juridical approach grounded in conceptual, statutory, and case approaches, according to llibrary research and qualitative analysis. The findings show that the Supreme Court granted the cassation appeal but declared both the main claim and counterclaim inadmissible because the amount of loss claimed was not established by the documentary evidence submitted by the plaintiff, although the underlying transaction was considered provable. The analysis further identifies the relevance of statutory provisions on mining stages, mineral ownership, mining services, and the responsibility of license holders. The novelty lies in distinguishing the contractual right…
 
@@ -526,7 +826,7 @@ Angga Dean Akupra, Herawan Sauni · 2026-12-23 · Journal of Law, Politic and Hu
 
 DOI 10.38035/jlph.v7i1.4073 | openalex | License cc-by
 
-https://doi.org/10.38035/jlph.v7i1.4073
+https://dinastires.org/JLPH/article/download/4073/2904
 
 Law Number 5 of 1960 concerning Basic Agrarian Principles (UUPA) was designed as an umbrella law that unifies national land law. After six decades, land regulation has expanded through sectoral statutes, implementing regulations, and new policies, including the land cluster of the Job Creation Law, Government Regulation Number 18 of 2021, the Land Bank Agency, electronic land certificates, and Law Number 10 of 2026 on the Regulation of Agrarian Reform. This article analyzes this diversification through synchronization and harmonization with the UUPA and assesses its consistency with the three objectives of the UUPA: prosperity and justice for the people, unity and simplicity of land law, and legal certainty of land rights. This normative legal research uses statute, conceptual, and historical approaches. The findings show that diversification provides new instruments responsive to development needs and the digitalization of services, but it also creates vertical inconsistency with the UUPA, horizontal disharmony across sectors, and normative uncertainty on management rights, foreign ownership, and the institutional position of the Land Bank. Consistency with the first objective…
 
@@ -536,9 +836,19 @@ Annur fardah Hidayatul Wahid, Rihantoro Bayuaji · 2026-12-23 · Journal of Law,
 
 DOI 10.38035/jlph.v7i1.4058 | openalex | License cc-by
 
-https://doi.org/10.38035/jlph.v7i1.4058
+https://dinastires.org/JLPH/article/download/4058/2905
 
 Restorative justice promises recovery for victims of general criminal offenses, yet its implementation is susceptible to shifting toward the commercialization of justice without adequate supervision. Its primary condition, namely the peace process between the offender and the victim, can easily take the form of an economic transaction that benefits financially capable offenders. This article examines three aspects: the recovery benefits offered by restorative justice, the accompanying risks of commercialization, and the ideal form of its reconstruction within general criminal law. The methodology employed is normative juridical analysis supported by secondary empirical data, utilizing legislative and conceptual approaches. The findings demonstrate that restorative justice restores victims in multiple dimensions while also reducing recidivism and alleviating the overcapacity of correctional institutions. Nonetheless, commercial exploitation persists due to non-restrictive norms and the discretionary actions of officials conducted without independent verification. The manifestation of these gaps also varies according to the type of case: economic disparities dominate in theft,…
+
+### Transforming Public Safety Management through Updating Digital Data of the “Desa Cantik” Program in Trunamanggala Village, Sumedang Regency
+
+Febyanti Rachman, Arwanto Harimas Ginting · 2026-12-23 · Civitas Consecratio: Journal of Community Service and Empowerment
+
+DOI 10.33701/cc.v6i2.6113 | openalex | License cc-by-nc-sa
+
+https://ejournal.ipdn.ac.id/cc/article/view/6113
+
+Abstract unavailable.
 
 ### ¿Lápiz o Algoritmo? Inteligencia Artificial Generativa y Dibujo a Mano Alzada en la Enseñanza del Proyecto Arquitectónico
 
@@ -566,7 +876,7 @@ A.V. Koblianska · 2026-12-23 · Environment &amp; Health
 
 DOI 10.32402/dovkil2026.04.155 | openalex | License cc-by
 
-https://doi.org/10.32402/dovkil2026.04.155
+https://dovkil-zdorov.kiev.ua/journal/article/download/1289/2511
 
 Throughout its 95-year history, the State Institution "Marzieiev Institute for Public Health of the National Academy of Medical Sciences of Ukraine" has maintained its leading status in domestic preventive medicine and medical ecology. Amid European integration and the unprecedented challenges of wartime, cross-border scientific and technical cooperation serves as a critical mechanism for ensuring both national and environmental security. OBJECTIVE. This study aims to synthesize the practical outcomes of the Institute's international research projects in today's most urgent domains, and to outline strategic directions for future international activities aligned with the priorities of the UN, WHO, and IAEA. METHODS. A comprehensive approach utilizing theoretical, system-analytical, and bibliosemantic methods was applied to evaluate the Institute's international grants, project history, and the development of its annual international forum “Marzieiev Readings”. RESULTS. The study evaluates long-term cooperation with over 14 global organizations and research centers (UN, WHO, IAEA, UNICEF, CDC). Key practical outcomes are structured across six core domains: emergency response to…
 
@@ -576,7 +886,7 @@ I.O. Diudina, Т.В. Станкевич · 2026-12-23 · Environment &amp; Healt
 
 DOI 10.32402/dovkil2026.04.122 | openalex | License cc-by
 
-https://doi.org/10.32402/dovkil2026.04.122
+https://dovkil-zdorov.kiev.ua/journal/article/download/1279/2501
 
 The development and reform of public health systems in Ukraine and worldwide require adequate staffing with well-trained professionals and the development of human resources capacity capable of strengthening the sector, enhancing its resilience and ability to respond to such challenges as climate change, war, emergencies, pandemics, and others, as well as ensuring scientific support and the further development of the public health system. OBJECTIVE. To substantiate the concept of training highly qualified research personnel as an integral component of developing the human resource capacity of Ukraine’s public health system, based on the integration of a scientific school, research infrastructure, and doctoral (PhD) education and research training, as well as to characterize its implementation and development prospects within the “Public Health” Educational and Scientific Programme of the State Institution “Marzieiev Institute for Public Health of the National Academy of Medical Sciences of Ukraine.” MATERIALS AND METHODS. International and national regulatory and legal documents in the fields of public health, human resources development and staffing, competency-based approaches…
 
@@ -586,7 +896,7 @@ I.D. Shkrobanets, N.S. Polka, A.S. Grygorenko · 2026-12-23 · Environment &amp;
 
 DOI 10.32402/dovkil2026.04.088 | openalex | License cc-by
 
-https://doi.org/10.32402/dovkil2026.04.088
+https://dovkil-zdorov.kiev.ua/journal/article/download/1272/2495
 
 OBJECTIVE. This study aims to examine the regulatory landscape for gender equality in Ukraine within the European integration context, identify Horizon Europe compliance requirements, and develop recommendations for the effective implementation of Gender Equality Plans (GEPs) in Ukrainian healthcare research institutions. MATERIALS AND METHODS. This study draws upon a diverse corpus of normative and strategic documents, including foundational international human rights treaties (e.g., the Universal Declaration of Human Rights, the UN Convention on the Elimination of All Forms of Discrimination against Women), relevant EU directives, Ukrainian legislative acts, the GEP of the SIS «CIHT» SAD for 2026–2028, and the Horizon Europe Programme guidelines. To process these materials, the research employs comparative legal analysis to align international standards with national practice, alongside systematic generalization and conceptual synthesis to distil actionable implementation strategies. RESULTS. The study indicates that gender equality has become a central priority in international policy. The Horizon Europe Programme requires research organizations to have a Gender Equality Plan…
 
@@ -596,396 +906,86 @@ OBJECTIVE. This study aims to examine the regulatory landscape for gender equali
 
 DOI 10.32402/dovkil2026.04.023 | openalex | License cc-by
 
-https://doi.org/10.32402/dovkil2026.04.023
+https://dovkil-zdorov.kiev.ua/journal/article/download/1286/2479
 
 OBJECTIVE. Development of a screening tool for the comprehensive assessment of war-related stressors, their consequences, and protective resources, aimed at the early identification of the most vulnerable population groups. MATERIALS AND METHODS. A survey was conducted of citizens aged 18 to 86 who lived in Ukraine or had experience of living in Ukraine after the start of the full-scale invasion. The study was conducted through an online survey on the basis of voluntariness, anonymity and confidentiality. Systematization and primary processing of the material were carried out using Microsoft Excel 2016 tables and the STATISTICA 8.0 package. RESULTS. The study involved assessing the impact of various wartime factors on the health of Ukrainians, as well as the relationship between the intensity of stressors and an individual's available protective resources. Vulnerability was defined as the difference between composite scores for risks and resources. An example of constructing an individual profile for one of the respondents is presented. Integral risk and resource scores were calculated, and vulnerability levels were determined for all respondents in the sample. An analysis of the…
 
-### « Recommencer à zéro » : pourquoi cette peur éloigne-t-elle les adultes de l'université ?
+### Who Does Economic Impact Studies? Implications for Policymakers
 
-Hervé Boursiquot · 2026-12-22 · Zenodo (CERN European Organization for Nuclear Research)
+Amir Gjana · 2026-12-23 · Reaching Regions
 
-DOI 10.5281/zenodo.25130245 | openalex | License cc-by-nc-nd
+DOI 10.31274/rreg.25550 | openalex | License cc-by
 
-https://zenodo.org/records/25130246/files/Boursiquot_2026_Recommencer_a_zero.pdf
+https://doi.org/10.31274/rreg.25550
 
-Abstract unavailable.
+Economic impact studies play a key role in supporting economic development and are commonly used for tax increment financing (TIF) projects. There is surprisingly little research on the economic impact study industry and the firms within it. This study addresses this gap in the literature by examining the industry and analyzing common structures, potential incentives, and characteristics of private firms that perform economic impact studies. The analysis offers insights into how for-profit firms interact with clients and policymakers. These firms face different incentives depending on their clients (public vs. private) and their own structure. Clarifying these dynamics provides insights for interpreting economic impact studies, potentially improving policy outcomes.
 
-### A Conditional Framework for Financing Climate-Resilient Incremental Housing in Sub-Saharan African Cities
+### Brief Reviews of Books and Products: Library Publishing: How to Launch, Enhance, and Sustain Your Program
 
-Bismark Aha, Jonathan Zinzi Ayitey, Taiwo J. Adedeji · 2026-12-22 · Habitat International
+Michelle Mussuto · 2026-12-23 · Journal of Librarianship and Scholarly Communication
 
-DOI 10.1016/j.habitatint.2026.104060 | openalex | License cc-by
+DOI 10.31274/jlsc.26532 | openalex | License cc-by
 
-https://doi.org/10.1016/j.habitatint.2026.104060
+https://doi.org/10.31274/jlsc.26532
 
-In many urban areas of Sub-Saharan Africa, households develop housing incrementally through staged self-building. This process can unfold over many years, leaving dwellings partially completed and exposed to flooding, heat, storms and other climate-related hazards. Access to finance is often proposed as a route to safer incremental housing. Yet its adaptive effects depend on the conditions under which finance is converted into land access, building materials, services, tenure security and repayment obligations. This article develops the Climate-Resilient Incremental Housing Finance (CRIHF) framework to explain when household-level incremental housing finance strengthens urban adaptation, leaves vulnerability unchanged or becomes maladaptive. Drawing on an integrative review of literature on selfbuilding, housing microfinance, urban adaptation and maladaptation, the paper advances the concept of maladaptation through finance. It argues that credit, savings and construction finance can intensify vulnerability when they fund unsafe locations, climate-blind construction or debt commitments that weaken households' future adaptive capacity. CRIHF identifies three reinforcing…
+A brief review of Grunert, J. (Ed.). Library Publishing: How to Launch, Enhance, and Sustain Your Program.(2025). Association of College and Research Libraries. ISBN: 979-8-89255-375-9.
 
-### PERCEIVED INFLUENCE OF AI-POWERED TOOLS ON THE IMPLEMENTATION OF BUSINESS EDUCATION PROGRAMMES IN TERTIARY INSTITUTIONS IN EBONYI STATE
+### Specific features of staffing military-civilian administrations in the de-occupied territories: administrative and legal regulation
 
-Lazarus Nwagwu, Emmanuel Unya Otu, David E. Abaa · 2026-12-22 · NAU Journal of Technology and Vocational Education
+K. Yu. Sverdlin · 2026-12-23 · Visnik Nacional’nogo universitetu «Lvivska politehnika» Seria Uridicni nauki
 
-DOI unavailable | openalex | License unknown
+DOI 10.23939/law2026.52.840 | openalex | License cc-by
 
-https://journals.unizik.edu.ng/naujtved/article/view/9367
+https://doi.org/10.23939/law2026.52.840
 
-Abstract unavailable.
+The article explores the administrative and legal framework governing the staffing of military-civilian (military) administrations in Ukraine’s de-occupied territories. Its aim is to identify how these temporary bodies are staffed, to compare the regimes established by the Laws of Ukraine “On Military-Civilian Administrations” and “On the Legal Regime of Martial Law”, and to put forward proposals for improving the regulation. The study relies on formal-legal, comparative-legal and systemic-structural methods and covers regulatory acts, academic publications and analytical materials as of 28 September 2026. It is found that in the liberated areas of the Kharkiv and Kherson oblasts the model of military administrations of settlements created under Article 4 of Law No. 389-VIII has in practice been used, while the fullest provisions on the composition and status of personnel are contained in Law No. 141-VIII. The staffing channels are described: secondment of military personnel, law-enforcement officers and civil-protection staff; employment contracts with an oblast military administration or the General Staff of the Armed Forces of Ukraine; appointment without competition;…
 
-### EDUCATIONAL POLICY IMPLEMENTATION AND THE QUALITY OF BUSINESS EDUCATION PROGRAMMES IN TERTIARY INSTITUTIONS IN DELTA STATE, NIGERIA
+### Balancing the rights of the creditor and the debtor in the enforcement against funds in enforcement proceedings under martial law.
 
-Emily Akpeghughu, Israel Nnamdi Okudaye, Omovigho Clever Igberaharha · 2026-12-22 · NAU Journal of Technology and Vocational Education
+Volodymyr Melenchuk · 2026-12-23 · Visnik Nacional’nogo universitetu «Lvivska politehnika» Seria Uridicni nauki
 
-DOI unavailable | openalex | License unknown
+DOI 10.23939/law2026.52.619 | openalex | License cc-by
 
-https://journals.unizik.edu.ng/naujtved/article/view/9320
+https://doi.org/10.23939/law2026.52.619
 
-Abstract unavailable.
+The article examines the issue of maintaining a fair balance between the rights of the creditor and the debtor in the enforcement against funds in enforcement proceedings under martial law. Using systemic, formal-legal, comparative-legal and functional approaches, the transformation of the special legislative framework governing the enforcement of judgments and decisions of other jurisdictional bodies introduced following the imposition of martial law in Ukraine has been analysed. The sequence of legislative amendments concerning the use of attached funds, enforcement against wages, pensions, scholarships and other income of the debtor has been traced and the legal consequences of introducing special restrictions in respect of certain enforcement titles have been identified. It has been established that the legislative model applicable during martial law has been shaped predominantly by the logic of enhanced protection of the debtor’s property sphere, particularly in the case of natural persons. A regulatory asymmetry has been identified whereby the expansion of guarantees afforded to the debtor is accompanied by a narrowing of the creditor’s practical opportunities to secure the…
 
-### BUSINESS EDUCATION STUDENTS’ AWARENESS OF GREEN SKILLS FOR SUSTAINABLE BUSINESS PRACTICES IN RIVERS STATE UNIVERSITIES
+### The legal nature of a digital twin in the context of global transformation: theoretical-methodological and information-legal approaches
 
-Peace T. Tuwale, Nyemaekile Wogboroma · 2026-12-22 · NAU Journal of Technology and Vocational Education
+Ірина Мирославівна Жаровська · 2026-12-23 · Visnik Nacional’nogo universitetu «Lvivska politehnika» Seria Uridicni nauki
 
-DOI unavailable | openalex | License unknown
+DOI 10.23939/law2026.52.342 | openalex | License cc-by
 
-https://journals.unizik.edu.ng/naujtved/article/view/9327
+https://doi.org/10.23939/law2026.52.342
 
-Abstract unavailable.
+This article addresses the interaction between the real and the virtual in the modern era of globalization. The author focuses particularly on analyzing the essence of digital twin technology within the legal framework, examining the methodological and information-law approaches to its interpretation and regulation. The development of the conceptual and categorical framework surrounding digital twin technology is outlined. The author highlights the methodological challenges involved in legally conceptualizing this phenomenon. It is noted that a synergetic methodological approach is justified for establishing a fundamental understanding of the digital twin category in a legal context, given that the phenomenon's complexity and novelty point to the bifurcational nature of its legal regulation. The author emphasizes that, at the current stage of the phenomenon's development, it is impossible to conclusively predict its future evolution or to fully generalize the socio-technological aspects of this information object. Furthermore, the article substantiates the appropriateness of using an innovative method to interpret the digital twin concept, arguing that classical legal norms are…
 
-### CRITICAL THINKING SKILLS AS A PREDICTOR OF PERCEIVED EMPLOYABILITY AMONG BUSINESS EDUCATION UNDERGRADUATES IN OGUN STATE-OWNED UNIVERSITIES
+### Rethinking the role of the investigator's assistant: prerequisites, challenges, and prospects
 
-Abdulahi A. Mojeed, Margaret M. Dosunmu Dosunmu, Sobowale Nuratu TEMITAYO · 2026-12-22 · NAU Journal of Technology and Vocational Education
+Оксана Дуфенюк · 2026-12-23 · Visnik Nacional’nogo universitetu «Lvivska politehnika» Seria Uridicni nauki
 
-DOI unavailable | openalex | License unknown
+DOI 10.23939/law2026.52.323 | openalex | License cc-by
 
-https://journals.unizik.edu.ng/naujtved/article/view/9337
+https://doi.org/10.23939/law2026.52.323
 
-Abstract unavailable.
+This article initiates a broad academic discussion regarding the reform of the role of investigative support staff. Under current conditions, where an investigator’s average caseload consists of several hundred criminal proceedings, it is extremely difficult to expect the effective performance of investigative duties. Concrete measures are required to strengthen the institutional capacity of investigative units. Opportunities for such optimization lie in restructuring the work of support staff within investigative bodies. Consequently, the article aims to provide a theoretical justification for reforming the status of the investigator’s assistant as a means of improving the effectiveness of investigations under contemporary conditions. The study consists of three parts. The first part examines the risks and consequences of excessive caseloads for investigators. The second part focuses on analyzing the experience and legal frameworks governing the involvement of support staff in the investigator’s activities. The third part presents models for the legal institution of the investigator’s assistant. The conclusions emphasize that excessive caseload pressures constitute a systemic…
 
-### LECTURERS’ PROFESSIONAL DEVELOPMENT FUNDING AND BUSINESS EDUCATION STUDENTS’ ACADEMIC PERFORMANCE: LECTURERS’ PERCEPTION IN IMO STATE, NIGERIA
+### Protection of persons who have suffered from labour exploitation: legal mechanisms of ensuring protection.
 
-Blessing Kelechi Iwu, Joseph Odia, Jonah M. Ajeka · 2026-12-22 · NAU Journal of Technology and Vocational Education
+M. Huchko · 2026-12-23 · Visnik Nacional’nogo universitetu «Lvivska politehnika» Seria Uridicni nauki
 
-DOI unavailable | openalex | License unknown
+DOI 10.23939/law2026.52.259 | openalex | License cc-by
 
-https://journals.unizik.edu.ng/naujtved/article/view/9359
+https://doi.org/10.23939/law2026.52.259
 
-Abstract unavailable.
+The article provides a comprehensive study of the legal mechanisms for protecting persons who have suffered from labour exploitation in Ukraine, taking into account current socio-economic conditions, the consequences of armed aggression, forced population migration, and current challenges in the field of human rights protection. The relevance of the issue of labour exploitation is substantiated as a phenomenon that threatens the exercise of the right to decent work, personal freedom, security, and social protection. Particular attention is paid to the vulnerability of persons who, as a result of financial hardship, loss of housing, forced displacement, or a lack of adequate legal awareness, may become targets of exploitative practices. The legal framework for combating labour exploitation is analysed, including the provisions of international legal instruments, the Constitution of Ukraine, the Criminal Code of Ukraine, the Labour Code of Ukraine, and special legislation in the field of human rights protection. The relationship between legal mechanisms for preventing labour exploitation, identifying relevant offences, holding perpetrators legally accountable, and ensuring adequate…
 
-### EDUCATIONAL MANAGEMENT AND INSTRUCTIONAL SUPERVISION IN AWKA SOUTH PUBLIC SECONDARY SCHOOLS
+### Perbandingan Motivasi Belajar pada Problem Based Learning dan Discovery Learning di SMA N 2 Ungaran
 
-Ngozi J. Akata, Ifeanyi A. Chukwudebelu, Chizoba F. Umerah, Mary-Joe I. Udenyi, Ozioma Christabel Okoli · 2026-12-22 · NAU Journal of Technology and Vocational Education
+Aufa Hanan Al Ghozali, Desta Widya Astuti, Rahmat Sudrajat · 2026-12-23 · Buletin Pengembangan Perangkat Pembelajaran
 
-DOI unavailable | openalex | License unknown
+DOI 10.23917/bppp.v8i2.17919 | openalex | License cc-by
 
-https://journals.unizik.edu.ng/naujtved/article/view/9317
+https://doi.org/10.23917/bppp.v8i2.17919
 
-Abstract unavailable.
-
-### SCHOOL LOCATION AND GENDER AS CORRELATES OF STUDENTS’ ACADEMIC ACHIEVEMENT IN UPPER BASIC EDUCATION LEVEL MATHEMATICS IN AWKA EDUCATION ZONE OF ANAMBRA STATE
-
-Chris Okwuchukwu Obialor, Chikeluo Valentine Edochie, Ada Blessing Ojukwu, Nkiruka Ogechukwu Ofoegbu · 2026-12-22 · NAU Journal of Technology and Vocational Education
-
-DOI unavailable | openalex | License unknown
-
-https://journals.unizik.edu.ng/naujtved/article/view/9335
-
-Abstract unavailable.
-
-### ASSESSMENT OF THE INFLUENCE OF CCMAS IN PREPARING BUSINESS EDUCATION STUDENTS FOR RELEVANT JOB SKILLS IN A DIGITAL ERA
-
-Lucy Udoka Dikeocha · 2026-12-22 · NAU Journal of Technology and Vocational Education
-
-DOI unavailable | openalex | License unknown
-
-https://journals.unizik.edu.ng/naujtved/article/view/9322
-
-Abstract unavailable.
-
-### ARTIFICIAL INTELLIGENCE CHATBOT USE, LEARNING MOTIVATION AND MATHEMATICS PROBLEM-SOLVING SKILLS AMONG SENIOR SECONDARY SCHOOL STUDENTS
-
-Toyin Odofin · 2026-12-22 · NAU Journal of Technology and Vocational Education
-
-DOI unavailable | openalex | License unknown
-
-https://journals.unizik.edu.ng/naujtved/article/view/9325
-
-Abstract unavailable.
-
-### Aproximaciones a algunas cartografías de las emociones en el Bajo Atrato, Colombia
-
-Carolina Saldarriaga-Cardona · 2026-12-22 · EURE (Santiago)
-
-DOI 10.7764/eure.52.155.01 | openalex | License cc-by
-
-https://eure.cl/index.php/eure/article/download/EURE.52.155.01/3789
-
-Existe una relación ineludible entre emoción, cuerpo y territorio; entre quien habita y lo habitado. En un contexto como el colombiano, marcado por una violencia sistemática que ha transformado los territorios en cuerpos heridos que necesitan ser sanados, y con la implementación parcial del Acuerdo de Paz firmado en 2016, surge un escenario altamente sensible para examinar el papel de las emociones en las nuevas relaciones espaciales y afectivas que se están estableciendo con los territorios. Este artículo explora la relación entre emociones, cuerpos y territorios en cuatro lugares del Bajo Atrato: Carmen del Darién, Marriaga, Triganá y Santa María de la Antigua del Darién, utilizando el viaje como método de aproximación. A través de talleres, entrevistas semiestructuradas, conversaciones informales y observaciones participantes, los ejercicios cartográficos resultantes muestran que las emociones son performativas, son un sistema de acontecimientos y acciones vinculados a un espacio que se habita.
-
-### Analysis of urban neighborhood criteria in order to provide new neighborhood divisions (Case study: Lasht-e-Nasha city, Rasht county)
-
-Akbari Hasan, Reza Hassanpour Laskokelaye · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
-
-DOI 10.71633/jshsp.2026.1224161 | openalex | License cc-by
-
-https://doi.org/10.71633/jshsp.2026.1224161
-
-محله ها به عنوان يكي از عناصر اصلي مديريت شهري از گذشته تا امروز مورد توجـه برنامه‌ريزان قرار گرفته‌اند. امروزه به دلایل گوناگونی ضوابط جدید برای تقسیم بندی محلات مورد استفاده قرارگرفته که تا حد قابل توجهی متفاوت از تقسیم بندی‌های تاریخی این محلات است. هدف از پژوهش حاضر ارائه الگوی محله بندی برنامه‌ریزی و تهیه اطلس تقسیمات فضایی شهر لشت نشاء است که برای رسیدن به این هدف از مطالعات اسنادی، مشاهدات میدانی و مصاحبه استفاده شده است. این تحقیق به لحاظ هدف کاربردی و از منظر روش توصیفی – تحلیلی است. گردآوري اطلاعات با استفاده از توزیع پرسشنامه در میان شهروندان لشت نشاء انجام شده است. معیارهای پژوهش بر اساس معیارها و اصول دستورالعمل محله بندی ابلاغی وزارت کشور و همچنین از طریق مشاهده و مصاحبه حضــوری و تهیه پرسشــنامه در میان اهالی محله‌ها مشخص شده و با بهره گیری از روش خوشه بندی، به ارائه محله بندی شهر مبادرت شده است. جامعه هدف، ساکنین هر محله بودند که با اســتفاده از روش کوکران به تعداد 376 نفر تعیین گردید. اعتبارتحقیق با اســتفاده از نظرات اصــلاحی صــاحب‌نظران و کارشـناسـان و پایایی آن از طریق آزمون آلفای کرونباخ به میزان 86/0 بدست آمد. روایی محتوایی پرسشنامه نیز با تأیید گروهی از متخصصان حوزه جغرافیا و برنامه‌ریزی شهری احراز شد . برای تحلیل اطلاعات از آمار مکانی و با استفاد ه از…
-
-### Analysis of Factors Affecting the Commodification of Rural Lands (Case Study: Rural area of Tehrandasht, Savojbolagh County)
-
-Milad Naserzaeim, Vahid Reiahi, Parasto Salehpour · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
-
-DOI 10.71633/jshsp.2026.1217581 | openalex | License cc-by
-
-https://doi.org/10.71633/jshsp.2026.1217581
-
-امروزه نواحی روستایی در مناطق مختلف جهان و کشور ایران تحت تأثیر عوامل مختلف سیاسی، اقتصادی، اجتماعی و فرهنگی دچار تحولات زیادی شده ‌است. تحولات مذکور هم در زمینه اجتماعی - اقتصادی و هم در زمینه کالبدی -فضایی می‌باشد. این تحولات به گونه‌ای می‌باشد که در برخی موارد ماهیت روستاها را دگرگون می‌سازد و ویژگی‌های اساسی نواحی روستایی را تغییر می‌دهد یا حتی از بین می‌برد. تحولات یاد شده هم جنبه مثبت و مفید و هم جنبه منفی و زیان‌بار دارند، در نتیجه این تحولات مواهب طبیعی و فرهنگ نواحی روستایی به کالایی تبدیل شده که خریدوفروش می‌شود. بدین ترتیب زمین‌های روستایی کاربری اقتصادی خود را از دست داده و به اصطلاح «کالایی» شده ‌است. پدیده «کالایی شدن» در نواحی روستایی پیراشهری نسبت به روستاهایی که فاصله بیشتری تا شهر دارند پررنگ‌تر است؛ زیرا روستاهای پیراشهری تحت تأثیر شهرهای اطراف خود قرار دارند و در اینجا رابطه متقابل شهر و روستا موجب تحولات زیادی در نواحی روستایی می‌گردد. پژوهش حاضر با هدف شناسایی عوامل و سازوکارهای اثرگذار بر کالایی شدن زمین در ناحیه روستایی پیراشهری تهراندشت انجام شده است. این پژوهش با توجه به هدف آن کاربردی و از نظر روش، در راستای استراتژی استقرایی - قیاسی، کیفی بوده است. ابزار گردآوری داده‌ها با توجه به ماهیت پژوهش مصاحبه عمیق و روش نمونه‌گیری هدفمند بوده و برای تحلیل…
-
-### Analyzing the Role of Urban Third Places in Enhancing the Environmental Quality of Qazvin City
-
-Ali Reza Rahmani, Saeid Mohamadpouri, Tarlan Zarneshaniasl, Marzieh Habibzadeh Meybodi · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
-
-DOI 10.71633/jshsp.2026.1216795 | openalex | License cc-by
-
-https://doi.org/10.71633/jshsp.2026.1216795
-
-فضاهای شهری نقش مهمی در زندگی اجتماعی، اقتصادی، فرهنگی و حتی هویتی شهروندان ایفا می‌کنند و کیفیت محیطی این فضاها بر تعاملات اجتماعی، سلامت روانی و احساس تعلق افراد تأثیرگذار است. در این میان، مکان‌های سوم شهری—فضاهایی فراتر از خانه و محل کار که امکان تعامل، اجتماعی‌سازی، گذران اوقات فراغت و تجربه جمعی را فراهم می‌کنند—به عنوان عامل کلیدی ارتقای کیفیت محیطی و زندگی شهری شناخته می‌شوند. در شهر قزوین، با توجه به رشد سریع جمعیتی، محدودیت فضاهای عمومی و مسائل زیست‌محیطی، توجه به عملکرد و کارکرد این مکان‌ها اهمیت دوچندان دارد. هدف پژوهش حاضر، تحلیل نقش مکان‌های سوم در ارتقای کیفیت محیطی شهر قزوین و شناسایی مؤلفه‌های مؤثر بر این فرآیند پیچیده بود. این مطالعه از نوع کاربردی و توصیفی-تحلیلی با استفاده از روش‌های میدانی دقیق انجام شد. داده‌ها از طریق پرسشنامه محقق‌ساخته در میان ۳۹۰ نفر از ساکنان چهار منطقه شهرداری قزوین جمع‌آوری گردید و تحلیل آماری با استفاده از نرم‌افزارهای SPSS و Smart PLS انجام شد. نتایج تحلیل واریانس یک‌طرفه نشان داد که کیفیت محیطی در مناطق مختلف شهر تفاوت معناداری دارد و مناطق مرکزی و تاریخی شهر، از جمله سبزه‌میدان و سعدالسلطنه، بالاترین کیفیت محیطی را دارند. مدل معادلات ساختاری نیز بیانگر تأثیر مستقیم و معنادار مکان‌های سوم بر کیفیت محیطی (β=0.722, R²=0.755) بود.…
-
-### Pathology of the Housing Planning System for Low-Income Groups with a Livability Approach in Kermanshah City
-
-Majid Sharifi, Akbar Abdollahzadeh Taraf, Dariush Sattarzadeh, Habib Shahhoseini · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
-
-DOI 10.71633/jshsp.2026.1214751 | openalex | License cc-by
-
-https://doi.org/10.71633/jshsp.2026.1214751
-
-مسکن عنصری مرکزی است که قادر است توسعه اقتصادی، محیط زیست و رفاه اجتماعی را در دستیابی به جامعه و محیط زیست پایدار به یکدیگر پیوند دهد. پایداری با توسعه مسکن به دست می آید؛ به طوری که امکان ارتقای عدالت اجتماعی رشد تولیدات اقتصادی و ترویج حفاظت از محیط زیست، با برنامه ریزی ساخت، طراحی و مدیریت آن عملی شود . مسکن به‌عنوان یکی از ارکان اصلی توسعه پایدار شهری، نقشی اساسی در ارتقای کیفیت زندگی و تحقق عدالت اجتماعی دارد. گروه‌های کم‌درآمد به‌دلیل محدودیت‌های اقتصادی، ناپایداری درآمد، و دسترسی نابرابر به خدمات، بیش از دیگران در معرض آسیب‌های مسکونی و محرومیت شهری قرار دارند. پژوهش حاضر با هدف آسیب‌شناسی نظام برنامه‌ریزی مسکن گروه‌های کم‌درآمد با رویکرد زیست‌پذیری در شهر کرمانشاه انجام شده است. رویکرد تحقیق تطبیقی بوده و با بهره‌گیری از داده‌های پیمایشی، دو پروژه مسکن مهر این شهر به‌عنوان مطالعات موردی بررسی و مقایسه شدند. ابزار گردآوری داده‌ها پرسشنامه محقق‌ساخته بود که پایایی و روایی آن تأیید شد. داده‌ها با استفاده از نرم‌افزار SPSS و آزمون فریدمن تحلیل گردید. یافته‌ها نشان داد شاخص‌های کالبدی-فیزیکی در اولویت نخست آسیب‌پذیری قرار دارند، سپس شاخص‌های مدیریتی-نهادی، مطلوبیت و سازگاری، توسعه میان‌افزا و عدالت و تساوی به‌ترتیب در رتبه‌های بعدی قرار گرفتند. همچنین رعایت تراکم ساختمانی،…
-
-### Identifying factors affecting financing approaches and sustainable revenue sources of the municipality (Case study: NAZARABAD Municipality, Karaj)
-
-Hosein Alizade, Hossein Mojtabazadeh, Ali Asghar Rezvani · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
-
-DOI 10.71633/jshsp.2026.1214464 | openalex | License cc-by
-
-https://doi.org/10.71633/jshsp.2026.1214464
-
-شهرداری به‌عنوان یک نهاد عمومی عهده‌دار مدیریت شهری و تامین‌کننده خدمات و نیازهای اساسی شهروندان می‌باشد. بنابراین کسب درآمد، تامین و تبیین منابع مالی شهری به منظور ایجاد کالا و خدمات مورد نیاز شهروندان، ضمن اینکه یکی از اهداف اساسی هرجامعه شهری است، در شرایط کیفی زندگی شهروندان نیز تاثیر دارد. راه‌های درآمدی باید درجهت کاهش هزینه‌ها مورد توجه مدیران شهری باشد. بنابراين لزوم شناسايي عوامل موثر بر منابع درآمدي پايدار شهر نظرآباد و درآمد شهرداري اين شهر به سمت منابع پايدار و قابل وصول وجود دارد. پژوهش حاضر کاربردی و روش بررسی آن روش پیمایش یا توصیفی‌تحلیلی با پرسشنامه محقق‌ساخته، اسنادی یا کتابخانه‌ای، تحلیل طیف مطلوبیت ،تحلیل عاملی و همبستگی و رگرسیون است. متغیر مستقل: منابع درآمدی شهرداری و متغیر وابسته:توسعه پایدار شهری می‌باشند. این پژوهش شامل یک فرضیه اصلی و 9 فرضیه فرعی است. نتایج این پژوهش نشان می‌دهند که در واقع تامین و افزایش منابع درآمدی شهرداری شهر نظرآباد کرج می‌تواند باعث تحقق پایداری منابع در راستای توسعه شهری شود و درآمدهای ناشي از عوارض عمومي شهرداری، بهای خدمات و درآمد موسسات انتفاعي، درآمد حاصله از وجوه و اموال، اعانات و كمك‌هاي اعطايي دولت و سازمان‌ها به شهرداري در تحقق توسعه پایدار شهری موثر است. همچنین تفاوت معناداری در منابع درآمدی شهرداری در راستای تحقق توسعه…
-
-### An analysis of the requirements for realizing a smart city in Iranian metropolises (Case study: Kerman metropolis)
-
-Ali Mohammad pouraghdam, علی پناهی, Ali Azar · 2026-12-22 · Journal of Studies of Human Settlements Planning مطالعات برنامه ریزی سکونتگاههای انسانی
-
-DOI 10.71633/jshsp.2026.1204995 | openalex | License cc-by
-
-https://doi.org/10.71633/jshsp.2026.1204995
-
-مقدمه: یکی از مفاهیم جدید جهت مقابله با چالش‌های کنونی شهرها در عرصه‌ی برنامه‌ریزی شهری، توسعه‌ی شهر هوشمند است که در طول سال‌های اخیر توجه زیادی را به خود جلب کرده است. در این میان یکی از پایه‌های اساسی تحقق شهر هوشمند دسترسی به اطلاعات در زمان واقعی در زمینه‌ی الزامات برنامه‌ریزی این نوع شهر و تدوین اقدامات در این راستا می‌باشد. هدف : با توجه به ضرورت بررسی الزامات تحقق شهر هوشمند در راستای برنامه‌ریزی هوشمندسازی شهرها، پژوهش حاضر با هدف تحلیل الزامات تحقق شهر هوشمند در کلان‌شهر کرمان نگارش شده است. روش پژوهش: روش تحقیق در پژوهش حاضر آمیخته (کمی و کیفی) با هدف کاربردی و ماهیت آن تحلیلی-اکتشافی می‌باشد که در راستای تجزیه و تحلیل اطلاعات از مدل تحلیل عاملی اکتشافی در نرم‌افزار SPSS استفاده شده است. جامعه‌ی آماری تحقیق نیز شامل مدیران، مسئولان و نخبگان دانشگاهی کلان‌شهر کرمان می‌باشد که با توجه به مشخص نبودن تعداد جامعه‌ی آماری، حجم نمونه با استفاده از روش کوهن 100 نفر تعیین شده است. یافته‌ها: یافته‌های تحقیق نشان می‌دهد که الزامات تحقق شهر هوشمند کرمان در قالب 5 دسته‌ی اصلی مدیریتی–نهادی، زیست‌محیطی، اقتصادی، فناوری و خلاقیت و اجتماعی قابل تقسیم‌بندی بوده که به ترتیب ارزش ویژه‌ی آن‌ها 713/5، 420/3، 945/2، 531/2 و 724/1 می‌باشد. این 5 عامل مجموعاً 732/74 درصد واريانس كل متغيرها یا…
-
-### Pengalaman Hidup Siswa dalam Menghafal Surah-Surah Pendek Juz ‘Amma melalui Pembelajaran Al-Qur’an Metode Ummi di MTs Ibnu Khaldun Balikpapan
-
-Amalia Alfajriani, Iskandar Yusuf · 2026-12-22 · Sujud: Jurnal Agama, Sosial dan Budaya
-
-DOI 10.63822/x9gc6h52 | openalex | License cc-by-nc-sa
-
-https://ojs.indopublishing.or.id/index.php/sujud/article/download/1583/1306
-
-Abstract unavailable.
-
-### Safety Climate and Employee Safety Behavior: The Mediating Role of Safety Motivation in Upstream Oil and Gas Operations
-
-Putri Yasmin Aurelia Ramadhani, Sugeng Raharjo · 2026-12-22 · Ekopedia: Jurnal Ilmiah Ekonomi
-
-DOI 10.63822/shek4n83 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/ekopedia/article/download/6274/5338
-
-Abstract unavailable.
-
-### Ngejalang Kubokh: Kearifan Lokal Masyarakat Lampung Saibatin Pesisir Barat
-
-Sania Sania, Sinta Feby Susiana, Shafira Madaniah, Satrio Budi Utomo, Novriawan Syaputra, Alzhar Sihab · 2026-12-22 · Jejak digital: Jurnal Ilmiah Multidisiplin
-
-DOI 10.63822/jejakdigital.v3i1.6269 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jejakdigital/article/download/6269/5333
-
-Abstract unavailable.
-
-### Pengalaman dan Tantangan Guru dalam Mengelola Pembelajaran Serta Menghadapi Keberagaman Karakteristik Peserta Didik di SMP Negeri 4 Padangsidimpuan
-
-Dhafi Indara, Sazkya R Ramadhani Nasution, Ashari Harahap, Sultan Pasha Arridho Tanjung, Nur Salimah Harahap, Sitia Sari Rambe, Nurmalia Syahfitri, Syafnan Syafnan · 2026-12-22 · Jejak digital: Jurnal Ilmiah Multidisiplin
-
-DOI 10.63822/jejakdigital.v3i1.6266 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jejakdigital/article/download/6266/5331
-
-Abstract unavailable.
-
-### Analisis Pengelolaan dan Kendala Pelaksanaan Pembelajaran Inklusif pada Sekolah Dasar di SDN 117 Pekanbaru
-
-Liza Lestari, Erlisnawati Erlisnawati, Hendri Marhadi · 2026-12-22 · AL-IMAM: Journal on Islamic Studies, Civilization and Learning Societies
-
-DOI 10.58764/j.im.2026.7.288 | openalex | License cc-by-sa
-
-https://doi.org/10.58764/j.im.2026.7.288
-
-Abstract unavailable.
-
-### Conducta Identitaria y Sistema de Valores Generacionales en las Paremias Wolof
-
-Mame Couna Mbaye · 2026-12-22 · Akofena revue scientifique des Sciences du Langage Lettres Langues &amp; de la Communication
-
-DOI 10.48734/akofena.n022.vol.2.07.2026 | openalex | License cc-by
-
-https://www.revueakofena.com/wp-content/uploads/2026/12/07-D22v03-23-Mame-Couna-MBAYE_71-80.pdf
-
-Resumen: Senegal es un país multilingüe en el que conviven lenguas nacionales (wolof, serer, pular, joola, mandinga, soninke, etc.), oficial (francesa), extranjeras (árabe, española, inglesa, etc.). Esta diversidad lingüística hace que los senegaleses son mayoritariamente bilingües o multilingües con el wolof como lengua vehicular, es decir, la que sirve de lengua de comunicación para locutores de lenguas maternas diferentes. En efecto, el wolof es a la vez una lengua y una etnia. Como etnia, representa el 45% de la población senegalesa estimada a más de 19 millones de habitantes (cenco ANSD, 2025). Como lengua es la más hablada en el país con una tasa del 90% de la población total aunque no es el idioma oficial del país que es el francés. Ambos papeles que desempeña el wolof coinciden con la naturaleza de las paremias, esto es, reflejo de una lengua y una cultura. A partir de allí, estudiar paremias de una lengua es entrar de lleno en la cultura del grupo social creador de dichos enunciados sentenciosos. Basándonos en paremias wolof, la meta principal de este artículo es cuestionarnos sobre las relaciones generacionales que constituyen uno de los pilares que ha forjado al pueblo…
-
-### Tribunal Constitucional y derecho parlamentario en 2025
-
-José Carlos Nieto Jiménez · 2026-12-22 · Legebiltzarreko Aldizkaria Revista del Parlamento Vasco
-
-DOI 10.47984/legal.2026.010 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.47984/legal.2026.010
-
-Abstract unavailable.
-
-### La (des)coordinación del calendario electoral y el galimatías del art. 42 LOREG
-
-Guillermo de Lázaro Redruello · 2026-12-22 · Legebiltzarreko Aldizkaria Revista del Parlamento Vasco
-
-DOI 10.47984/legal.2026.009 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.47984/legal.2026.009
-
-Abstract unavailable.
-
-### La reserva de ley orgánica como canon de constitucionalidad de la legislación autonómica en materia de derechos fundamentales: a propósito de la STC 133/2025, de 10 de junio
-
-Beñat Maiz Lourido · 2026-12-22 · Legebiltzarreko Aldizkaria Revista del Parlamento Vasco
-
-DOI 10.47984/legal.2026.008 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.47984/legal.2026.008
-
-Abstract unavailable.
-
-### Short Timelines, Deep Commitments: Undertaking Community-Engaged Research as Doctoral Students
-
-Mary M. McConnaha, Sandra Boateng, Rebecca Lee · 2026-12-22 · Michigan journal of community service learning
-
-DOI 10.3998/mjcsl.9799 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.3998/mjcsl.9799
-
-Abstract unavailable.
-
-### Does Global Have to be “Elsewhere”? Challenging the Dichotomy between “the University” and “the Community” in International Service-Learning and Community Engagement
-
-Nafisa Tanjeem, Michael Joseph Illuzzi · 2026-12-22 · Michigan journal of community service learning
-
-DOI 10.3998/mjcsl.9718 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.3998/mjcsl.9718
-
-Abstract unavailable.
-
-### Understanding the Silent Majority: Why Faculty Who Value Community-Engaged Learning (CEL) Don’t Implement It
-
-Brooke Covington, Jaime Dean Harris · 2026-12-22 · Michigan journal of community service learning
-
-DOI 10.3998/mjcsl.11105 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.3998/mjcsl.11105
-
-Abstract unavailable.
-
-### Strategi Kampanye Komunikasi Publik Satgas Covid-19 Nasional dalam Penanganan Covid-19
-
-Sonta Frisca Manalu, Mediana Handayani · 2026-12-22 · Jurnal Dinamika Ilmu Komunikasi
-
-DOI 10.32509/dinamika.v12i1.6828 | openalex | License cc-by-nc-sa
-
-https://journal.moestopo.ac.id/index.php/dinamika/article/download/6828/2426
-
-Abstract unavailable.
-
-### Keadilan Restoratif dalam Penanganan Tindak Pidana Narkotika dalam rangka Mewujudkan Pemidanaan berbasis Kemanfaatan
-
-Gabriel D. C Pekade, Christin Septina Basani · 2026-12-22 · UNES Law Review
-
-DOI 10.31933/wb8ndc82 | openalex | License cc-by
-
-https://review-unes.com/law/article/download/2711/2195
-
-Permasalahan penanganan tindak pidana narkotika di Indonesia masih menunjukkan dominannya pendekatan represif melalui pidana penjara terhadap penyalahguna narkotika. Dalam praktiknya, pengguna narkotika yang seharusnya dipandang sebagai korban penyalahgunaan sering kali diproses dan dipidana layaknya pelaku peredaran gelap narkotika. Kondisi ini menimbulkan berbagai persoalan, seperti overkapasitas lembaga pemasyarakatan, tidak optimalnya proses pemulihan bagi penyalahguna, serta tingginya potensi residivisme. Padahal, “Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika” telah memberikan ruang bagi rehabilitasi medis dan sosial, yang kemudian diperkuat melalui “Undang-Undang Nomor 1 Tahun 2023 tentang KUHP” dengan pendekatan double track system dan keadilan restoratif yang menitikberatkan pada pemulihan serta kemanfaatan hukum. Penelitian ini menggunakan metode yuridis normatif, yaitu metode penelitian hukum yang dilakukan melalui pengkajian terhadap norma-norma hukum positif dengan menelaah bahan hukum primer, sekunder, dan tersier. Pendekatan penelitian dilakukan dengan menganalisis ketentuan dalam “Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika”, “Undang-Undang Nomor 1…
-
-### Perlindungan Hukum Bagi Nasabah Terhadap Penyalahgunaan Data Pribadi Dalam Transaksi Perbankan Digital
-
-Andi Riady Saputra, Mulida Hayati, Syamhudian Noor, Kristian · 2026-12-22 · UNES Law Review
-
-DOI 10.31933/n4ghwv52 | openalex | License cc-by
-
-https://review-unes.com/law/article/download/2631/2193
-
-Penyalahgunaan data pribadi dalam transaksi perbankan digital merupakan isu strategis yang mengancam privasi dan kepercayaan nasabah di tengah pesatnya digitalisasi layanan keuangan. Fenomena ini tidak hanya menimbulkan kerugian materiil dan imateriil, tetapi juga menggerus kepercayaan masyarakat terhadap ekosistem perbankan digital. Kondisi ini diperburuk oleh belum adanya payung hukum yang komprehensif, lemahnya pengawasan, serta keterbatasan kapasitas sumber daya manusia dan literasi digital dalam industri perbankan. Meskipun studi terdahulu telah menyoroti kelemahan regulasi dan pengawasan internal, pendekatan yang ada masih bersifat parsial dan belum mengintegrasikan aspek hukum, teknologi, dan edukasi secara menyeluruh. Penelitian ini bertujuan untuk merumuskan model perlindungan hukum yang adaptif dan efektif bagi nasabah terhadap penyalahgunaan data pribadi. Melalui pendekatan perundang-undangan dan konseptual, penelitian ini menganalisis sinergi ideal antara otoritas pengawas, institusi perbankan, dan konsumen untuk menciptakan sistem pertahanan data yang kokoh. Signifikansi penelitian terletak pada penyediaan rekomendasi operasional yang dapat diimplementasikan untuk…
-
-### Mapping the research gap in AI ethics in education: A bibliometric analysis 2010–2026
-
-Alex Alex, Nesliani Paotonan, Ikrima Maulida, Muhammad Muslim Hidayatulloh, Prince Clinton Immanuel Christian Damanik, Yektie Nurprayoga LM., Aslamiah Aslamiah, Dwi Eka Nuraini · 2026-12-22 · Journal of Research in Instructional
-
-DOI 10.30862/jri.v6i3.116 | openalex | License cc-by-sa
-
-https://ejournal-fkip.unipa.ac.id/index.php/jri/article/download/116/131
-
-Abstract unavailable.
-
-### Intention of UK residents to wear facemasks and practise social distancing during the next respiratory virus pandemic
-
-David R. Smith, John Buckell, Thomas O. Hancock, Liz Morrell, Koen Bernardus Pouwels · 2026-12-22 · BMC Medicine
-
-DOI 10.1186/s12916-026-05518-z | openalex | License cc-by
-
-https://doi.org/10.1186/s12916-026-05518-z
-
-Background Wearing facemasks and practising social distancing slow the spread of respiratory pathogens. However, in the event of a new pandemic emerging, the willingness of populations to voluntarily adopt these behaviours is unclear. Methods A discrete choice experiment was conducted among 2,006 UK-based adults. Participants were presented with hypothetical scenarios describing the emergence of a respiratory virus pandemic and were asked to choose when they would wear facemasks and practise social distancing. A mixed multinomial logit model was used to jointly estimate how disease severity and prevalence, uncertainty in these quantities, and individual-level characteristics influence behavioural choices. Results Participants were generally averse to facemasks and social distancing in the absence of pandemic risk. For each ten-unit increase in severity (10 additional hospitalisations/1,000 infections), the odds of always wearing a facemask outside the home increased by 15.9% (95%CI: 14.3%, 17.5%), relative to rarely/never, and the odds of avoiding all people as much as possible increased by 16.4% (14.6%, 18.2%), relative to not avoiding anyone. Greater disease prevalence,…
-
-### Is YouTube a reliable source for 3D face scanning application in orthodontics? A cross-sectional assessment of the quality, reliability, and educational value of videos
-
-İdris Onur YALÇIN, İlayda ATASOY DEMİRTAŞ · 2026-12-22 · BMC Oral Health
-
-DOI 10.1186/s12903-026-10754-z | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1186/s12903-026-10754-z
-
-Abstract unavailable.
-
-### The leadership honeymoon effect: leadership evaluations, performance signals, and rector survival
-
-Cedric Bardowieck, Joachim Prinz · 2026-12-22 · Strategy and Leadership
-
-DOI 10.1108/sl-09-2026-0451 | openalex | License cc-by
-
-https://www.emerald.com/sl/article-pdf/doi/10.1108/SL-09-2026-0451/12045524/sl-09-2026-0451en.pdf
-
-Purpose Leadership transitions invite expectations of organizational renewal, although institutional outcomes may take time to reflect new leadership. This study examines whether newly appointed university rectors receive more favorable evaluations, how observable performance signals vary across rector tenure, and whether evaluations are associated with subsequent turnover. Design/methodology/approach The authors analyze German universities from 2009–2026, using 832 leadership evaluations of 140 rectors linked to a broader panel of 1,476 university-year observations. They estimate rector and university fixed-effects models and discrete-time hazard models of subsequent rector turnover. Findings Leadership evaluations are more favorable during early rector tenure, particularly in the first two years. This association remains statistically significant after controlling for institutional prestige and performance indicators. They find no statistically significant contemporaneous honeymoon associations with university rankings or third-party funding. However, these estimates do not establish that performance effects are absent. Less favorable evaluations are associated with a higher…
-
-### Disenchantment and empowerment: discourse power struggles in global climate communication in the AI era
-
-Mingxuan Li · 2026-12-22 · International Journal of Climate Change Strategies and Management
-
-DOI 10.1108/ijccsm-06-2025-0173 | openalex | License cc-by
-
-https://www.emerald.com/ijccsm/article-pdf/doi/10.1108/IJCCSM-06-2025-0173/12045517/ijccsm-06-2025-0173en.pdf
-
-Purpose As is shown, the dual roles of artificial intelligence (AI) technologies have become increasingly prominent with their penetration in the field of global climate governance. On the one hand, AI drives data-based solutions to unravel the complexities of the climate system, achieving cognitive “disenchantment.” On the other hand, AI technologies further exacerbate the technological divide and reshape the discourse power dynamics among countries in the realm of climate communication. The purpose of this research is to reveal the empowerment mechanisms of AI on climate communication discourse power and its effects on power restructuring, drawing on 632 news texts published on the official website of the United Nations Framework Convention on Climate Change (UNFCCC) from 2021 to 2025, Gephi network analysis and media philosophy theories. Design/methodology/approach The research reveals that: first, the technology-leading entities – China, the European Union and the United States – leverage their AI advantages to secure the core nodes of the network, thereby establishing a global climate discourse system characterized by a closed loop of “data–algorithm–power.” Second, AI…
-
-### Perceived social support amplifies the association between harsh parenting and children's externalizing symptoms
-
-Francisca Alves, Tiago Miguel Pinto, Carla Antunes, Raquel Costa, Inês Jongenelen, Diogo Jorge Pereira do Vale Lamela · 2026-12-22 · Child Abuse &amp; Neglect
-
-DOI 10.1016/j.chiabu.2026.108473 | openalex | License cc-by-nc
-
-https://doi.org/10.1016/j.chiabu.2026.108473
-
-Abstract unavailable.
+Penelitian ini bertujuan untuk (1) mendeskripsikan tingkat motivasi belajar siswa pada model Problem Based Learning (PBL), (2) mendeskripsikan tingkat motivasi belajar siswa pada model Discovery Learning (DL), dan (3) menguji perbedaan motivasi belajar siswa antara model PBL dan DL di SMA N 2 Ungaran. Penelitian menggunakan pendekatan kuantitatif dengan desain komparatif. Sampel berjumlah 271 siswa yang ditentukan melalui teknik purposive sampling. Data primer dikumpulkan dengan angket motivasi belajar berskala Likert 4 poin yang disusun berdasarkan enam indikator motivasi belajar dan memuat 22 butir valid dengan Cronbach’s Alpha sebesar 0,834 (PBL) dan 0,819 (DL). Data dianalisis menggunakan statistik deskriptif, uji normalitas Kolmogorov-Smirnov, dan Independent Sample T-Test dengan bantuan SPSS. Hasil penelitian menunjukkan bahwa (1) motivasi belajar siswa pada model PBL berada pada kategori tinggi dengan rata-rata 54,32 (79,9%); (2) motivasi belajar siswa pada model DL berada pada kategori sangat tinggi dengan rata-rata 57,18 (84,1%); dan (3) terdapat perbedaan yang signifikan antara kedua model (sig. = 0,001 &lt; 0,05) dengan motivasi belajar yang lebih tinggi pada DL.…
