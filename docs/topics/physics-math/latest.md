@@ -1,1001 +1,1001 @@
 # Physics Math
 
-### The engine and its flows: Little red dot spectra are shaped by the column densities of their gas envelopes
+### GL1 II - Composite Explicit Formula and U6 Geometry
 
-Jorryt J Matthee, Alberto Torralba, Gabriele Pezzulli, Rohan P. Naidu, John Chisholm, Sara Mascia, Jenny E. Greene, Yuzo Ishikawa et al. · 2026-12-23 · Astronomy and Astrophysics
+Stephen Steiner · 2026-12-25 · HAL
 
-DOI 10.1051/0004-6361/202659938 | openalex | License cc-by
+DOI 10.5281/zenodo.19604604 | openalex | License cc-by
 
-https://doi.org/10.1051/0004-6361/202659938
+https://doi.org/10.5281/zenodo.19604604
 
-JWST data have enabled the identification of an abundance of compact broad Balmer line sources nicknamed the little red dots. While they share broad lines with active galactic nuclei, they are unusually X-ray and infrared weak. We investigated the origin of the Balmer line profiles based on an empirical analysis of 18 broad Hα-selected sources with high quality spectra at z The Hα line profiles vary systematically with Balmer break strength: sources with blue ultraviolet to optical colors show a narrow core profile, redder sources with Balmer breaks a blue shifted absorption (P Cygni shape), and the reddest sources display absorption-dominated cores. All Hα line profiles are well described by symmetric exponential wings, which are more dominant and slightly broader in red sources. Balmer absorption is present in sim60 % of the sample, with Hβ showing stronger absorption than Hα. Drawing upon empirical analogies with stellar phenomena, we interpret these trends as being due to radiative processes that depend on variations in the optical depth, ionization state, and column density of a clumpy, partially ionized envelope. We unveil a tentative correlation between the absorber…
+This paper collects the arithmetic input side of the GL1 program in the mod-6 ±1 setting. Its role inside the suite is to provide a composite-side language for local prime-density models, 5-adic shell statistics, residual control, and first Paley–Wiener test objects before the operator-facing criterion of GL1 I and the transport bridge of GL1 IV are applied. The paper remains an input paper. It does not claim an unconditional RH result.
 
-### Fourier multipliers of bounded s-variation: necessity of the decay condition
+### The ESPRESSO Redshift Drift Experiment. III. The Third Epoch of QSO J052915.80-435152.0
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Andrea Trost, Catarina M. J. Marques, S. Cristiani, Guido Cupani, Simona Di Stefano, Valentina D’Odorico, Francesco Guarneri, Carlos J. A. P. Martins et al. · 2026-12-24 · Astronomy and Astrophysics
 
-DOI 10.5281/zenodo.25546655 | openalex | License unknown
+DOI 10.1051/0004-6361/202659382 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546655
+https://doi.org/10.1051/0004-6361/202659382
+
+The Sandage-Loeb (SL) test probes cosmic expansion directly by measuring the redshift drift in quasar absorption features in a model-independent way. In this series of papers, we have launched an observational campaign to assess whether current instrumentation is capable of measuring this effect and what systematic effects might interfere with a detection. We report the observations and analysis of the third epoch of ESPRESSO observations of the bright quasar J052915.80-435152.0 (SB2, z_ ̊m em = 3.962, i=16.071 mag), extending the temporal baseline to sim2 years, assessing systematics and measurement procedures, and providing the tightest constraints on the redshift drift in the series so far. We acquired 9.5 hours of ESPRESSO observations, complementing the 12 hours presented in the first paper of the series, with one year of separation from the second epoch. The complete dataset, composed of three separate and independent epochs, was analysed and compared to spline-based łya forest models calibrated on simulations, to measure the presence of any velocity drift among the spectra. The measurement was carried out with two independent methods, pixel-by-pixel and likelihood…
+
+### Combining astrometry with pulsar timing: The first joint analysis of very low frequency gravitational waves. Astrometry and pulsar timing for low-frequency GWs
+
+L. Filipello, William Beordo, Volodymyr S. Akhmetov, Mariateresa Crosta, M. Crosta, M.G. Lattanzi · 2026-12-24 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202663142 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202663142
+
+The regime of picohertz to sub-nanohertz gravitational waves remains largely unexplored but is crucial for mapping the early in-spiral stage of supermassive black hole binaries and for probing early-Universe physics. Astrometry and pulsar timing offer orthogonal and deeply complementary secular observables to investigate this frequency band. We present the first joint data analysis combining real astrometric proper motions with binary pulsar timing to search for and constrain continuous gravitational waves (CWs) sourced by these binaries in the ultralow-frequency regime (10^ -12 , łe f_ Hz GW łe 10^ -9 , ). Hz We employed a Bayesian model selection and upper-limit estimation framework to combine apparent proper motion displacements of ∼ 1.5 _b) of 11 high-precision binary pulsars. To prevent spurious detections, we heavily modeled instrumental and astrophysical systematics: we propagated the Galactic potential uncertainty for pulsars via Monte Carlo simulations and performed a vector spherical harmonics decomposition up to the octupole order (ell=3) for quasars. 10^6 quasars from the Gaia CRF3 catalog with the line-of-sight orbital period derivatives (dot P We found no…
+
+### Intertwined spin-charge stripe order and polar lattice distortion in La 3 Ni 2 O 7
+
+Xiaoying Li, Wenqian Tu, Run Lv, L Liu, Ding‐Fu Shao, Yuping Sun, Wenjian Lu · 2026-12-24 · Chinese Physics Letters
+
+DOI 10.1088/0256-307x/44/2/020715 | openalex | License cc-by
+
+https://arxiv.org/pdf/2608.23823
+
+The low-temperature density-wave state of La 3 Ni 2 O 7 hosts pronounced spin-density-wave (SDW) order, while recent experiments further provide evidence for charge redistribution and lattice-symmetry lowering. However, the microscopic connection between SDW order and these charge and structural features remains to be clarified. Using first-principles calculations, we investigate the pressure evolution of the electronic structure and static spin susceptibility of La 3 Ni 2 O 7, together with the energetics and lattice response of representative magnetic configurations. We trace the SDW instability to strong Fermi-surface nesting and find similar pressure dependences of the high-pressure spin response and TC, suggesting potential spin-fluctuation-mediated pairing. Among the candidate magnetic states considered, the spin-charge-stripe states emerge as energetically favored and dynamically stable, developing pronounced disproportionation of both the local Ni moments and the Ni-O bond lengths. Remarkably, the lowest-energy a -stripe state spontaneously relaxes into the experimentally proposed polar Am2m structure through a polar distortion along the b axis. These results establish a…
+
+### BlackTHUNDER reveals a massive filament around a compact active galactic nucleus at z≃5.23
+
+Giulia Tozzi, Hannah Übler, Eleonora Parlanti, Roberto Maiolino, Claudia Pulsoni, R. S. Somerville, Mirko Curti, Giovanni Mazzolari et al. · 2026-12-24 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202661837 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202661837
+
+Despite the growing number of compact broad-line (BL) active galactic nuclei (AGNs) at z,$&gt;$,4 discovered by the James Webb Space Telescope (JWST), their formation and evolution remain poorly understood. In this paper, we investigate the large-scale environment of relation, while the black hole (BH) appears overmassive compared to the M_ a compact BL AGN at z=5.229 observed as part of the JWST NIRSpec integral-field unit Large Program BlackTHUNDER and complemented by deep multi-band NIRCam imaging. lies in close proximity to a 12 kpc-long filament composed of multiple sources at z -M_ spanning a remarkable range in stellar masses (M_⋆=0.8-14 gas phase metallicities (12,$+$,log,(O/H),$=$,7.6,--,8.5), and star formation rates (SFR,$=$,0.4,--,5 The kinematics reveals a smooth large-scale velocity gradient centred on the massive (M_⋆ _ and metal-rich (Z =5.2^ Z_⊙) system residing at the centre of the galaxy group. For this central massive system, only 2.4 kpc (projected) from auroral-line diagnostics provide possible evidence of a second AGN. exhibits a shallow (-30 to $+20$ ̨ms) velocity gradient that is consistent with disk rotation according to dynamical modelling. We derived a…
+
+### An exact Hausdorff gauge and Fourier decay for reciprocals of Mills numbers
+
+Yuri Odagiri · 2026-12-24 · Hexagon
+
+DOI 10.5281/zenodo.25584557 | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.06909
+
+For reciprocals of Mills numbers and every nonempty section obtained by prescribing finitely many initial primes, we determine an exact Hausdorff gauge. The cost of the level intervals converges to the Hausdorff measure with constant one. The Fourier transform of the restricted measure decays at every order below 1/37. Every sum of at least three copies of a section contains a nonempty open interval. We also prove a power saving in von Mangoldt sums with reciprocal-power phases and complex weights of controlled total variation.
+
+### Irrationality exponents and algebraic independence of reciprocal floor series
+
+Yuri Odagiri · 2026-12-24 · Hexagon
+
+DOI 10.5281/zenodo.25584549 | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.06855
+
+For reciprocal floor series over a nonintegral rational base, we compute the irrationality exponent from the positions of the nonzero coefficients. For all rational bases greater than one, the recurrent coefficient vectors determine algebraic independence. We also determine the optimal length of a polynomial test on partial sums, characterize the finite exponent spectrum by a shift inequality on the ternary Cantor set, enumerate its gaps and compute the Hausdorff dimension and critical measure of each band.
+
+### Primitive graphs give the fraction e^(−2(N+8)/27) of the tropical φ⁴ beta function at large order
+
+Jonas Matuzas · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25582833 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25582833
+
+Primitive graphs are the graphs without subdivergences. A folklore conjecture says that they dominate the minimal-subtraction beta function of φ⁴ theory at large loop order. We prove that this fails in tropical φ⁴ theory. For every fixed real number N &gt; 0 of components the share of the primitive graphs tends to exp[−2(N+8)/27]. At one component the limit is 0.5134…, which explains the fraction near one half observed by Balduf and Panzer. The proof compares the beta function with a series of positive graph weights introduced by Borinsky. Under these weights the numbers of self-loops and double edges are asymptotically independent Poisson variables with means (N+2)/6 and 5(N+8)/27, and with probability tending to one nothing else keeps a graph from being primitive. At one component the acceptance rate of Borinsky's sampling algorithm tends to e−13/6. In the critical exponent ω at one component the primitive part even exceeds the whole coefficient, by a factor that tends to e4/3. Version 1.0.0. The preprint has not been peer reviewed. Release contents. The paper (25 pages) and Matuzas_Primitive_Share_Tropical_Source_and_Checks.zip. The package holds the pdfLaTeX source of the paper,…
+
+### Rest-frame ultraviolet variability of quasars in the Cosmic Himalayas overdensity
+
+Jiaqi Lin, Zhen-Ya Zheng, Bin Ma, Yongming Liang, Lin Long · 2026-12-24 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202663733 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202663733
+
+Some high-redshift overdensities show enhanced incidence of active galactic nuclei (AGNs), suggesting that a large-scale environment may influence supermassive black hole fuelling and triggering. Whether it also affects AGN variability remains unclear. We investigate whether quasars in the Cosmic Himalayas (CH), an extreme concentration of 11 type 1 quasars at z=2.16--2.20, exhibit unusual rest-frame ultraviolet (UV) variability. We combine photometry from the Sloan Digital Sky Survey (SDSS), the Panoramic Survey Telescope and Rapid Response System 1 (PS1), and the Zwicky Transient Facility (ZTF). Observer-frame g- and r-band light curves spanning up to 27 yr are constructed for the CH quasars and a parent sample of 1,138 Stripe 82 quasars at 2.11łeq złeq2.25. Damped random-walk (DRW) parameters and ensemble structure functions (SFs) are compared with those of control pseudo-samples matched in black hole mass and Eddington ratio. None of the four DRW comparisons reveal a statistically significant difference between the CH quasars and the matched controls. Nevertheless, the CH quasars show a tendency towards shorter damping timescales (median offsets of -0.32 dex with p=0.16 in g…
+
+### Qubit-Efficient Embedding of Parity-Encoded Hamiltonians in Quantum Annealers
+
+Ryoji Miyazaki · 2026-12-24 · Journal of the Physical Society of Japan
+
+DOI 10.7566/jpsj.96.024001 | openalex | License unknown
+
+https://arxiv.org/pdf/2603.28667
 
 Abstract unavailable.
 
-### The IRIS project. I. XUE: ProDiMo models of internally and externally irradiated planet-forming disks around 0.3 -- 4.0 M_⊙ stars
+### The Inverse-Square Law in an Exchange Model of Gravity
 
-Jenny Frediani, Konstantin V. Getman, Peter Woitke, Bayron Portilla-Revelo, Eric D. Feigelson, Christian Rab, Arjan Bik, María Claudia Ramírez-Tannus et al. · 2026-12-23 · Astronomy and Astrophysics
+Jonathan Washburn · 2026-12-24 · Venue unspecified
 
-DOI 10.1051/0004-6361/202662964 | openalex | License cc-by
+DOI 10.67347/pith.preprint.2026.000154 | openalex | License cc-by
 
-https://doi.org/10.1051/0004-6361/202662964
+https://doi.org/10.67347/pith.preprint.2026.000154
 
-Most stars and planets form in massive star-forming regions, where protoplanetary disks are exposed to external far-ultraviolet (FUV) radiation from nearby O- and B-type stars. Remaining largely unknown, however, is the combined effect of internal stellar irradiation and external FUV fields on the terrestrial planet-forming disk region (łesssim,10 au). We modeled the effect of internal UV and X-ray and external FUV irradiation on mid-infrared gas-phase emission, disk midplane chemistry, and the carbon-to-oxygen (C/O) ratio measurable in the warm atmosphere of solar-like T,Tauri disks and Herbig Ae/Be disks, the progenitors of most giant planets. We simulated disk structures with the ProDiMo code and processed their mid-IR spectra with the FLiTs ray tracing code, convolved to the typical resolution of the JWST MIRI in medium resolution spectroscopy mode. (1) We built the Internal and External Radiation of Planet-forming Disks (IRIS) grid, comprising four sets of models spanning stellar masses of 0.3--4.0 M_⊙, including a stellar X-ray superflare (łog(E_ ̊m X / ) of ,∼,34--35) and an external FUV field of 10^4 G_0 (in Habing units). (2) External FUV irradiation enhances CH_3^+ and…
+Outside an isolated spherical mass, why does doubling the distance from its center reduce the initial acceleration of a test body to one quarter? We derive this ratio at nonzero coupling from a local balance on light rays, a common metric and slow geodesic motion in three spatial dimensions. The result applies to a static weak field with negligible pressure, a regular center and a falloff condition. We construct two ways to measure the source. A pair of reversible exchanges can reveal their order through a phase difference. A single exchange gives the same source signal from intensities alone. Neither the exterior ratio nor the local balance distinguishes these detectors. A further restriction appears even in empty space. The tidal readings can come from one metric while failing to be the second derivatives of one function across a screen. Opposite conversions of the same signal give opposite accelerations for the same density. The inverse square fixes neither the sign nor the strength of the interaction.
 
-### Built to rest: The evolving star-forming main sequence requires episodic quiescence or late assembly
+### Passive physical memory, operational meaning and invariant mass in finite complex-exchange webs
 
-Lucas C. Kimmig, Jesse van de Sande, Rhea–Silvia Remus, Klaus Dolag, Rebecca Davies, Deanne Fisher · 2026-12-23 · Astronomy and Astrophysics
+Jonathan Washburn · 2026-12-24 · Venue unspecified
 
-DOI 10.1051/0004-6361/202660782 | openalex | License cc-by
+DOI 10.67347/pith.preprint.2026.000153 | openalex | License cc-by
 
-https://doi.org/10.1051/0004-6361/202660782
+https://doi.org/10.67347/pith.preprint.2026.000153
 
-The star-forming main sequence of galaxies has now been observed out to a redshift of z /M_⊙) = 11.43 - 0.36⋅ . Each gigayear of delay thus lowers the final mass by approx0.36,dex. Consequently, low-mass progenitors present at z &gt; 3 grow to at least Milky Way-mass today, and to M_* _⊙ if present at z ≥ 5, while galaxies of M_*=10^ and beyond. However, it remains unclear how long typical galaxies remain on or near it as they evolve, and how frequently they return after departing from it. To determine the expected star formation histories, we constructed an analytical model to evolve galaxy properties along the star-forming main sequence over time. At fixed present-day stellar mass, the modeled star formation histories and mean ages agree well with those reconstructed from observations, with older and more peaked histories arising naturally for more massive galaxies. However, this agreement holds only if each galaxy emerges at a specific time: a M_* _⊙ progenitor emerging at cosmic time t that remains on the main sequence reaches a final mass łog(M_ 8 M *,z=0 (t/Gyr) 11 M 10 M _⊙ must either have emerged late (z łeq 1.6) or have undergone extended phases (T &gt; 1,Gyr) of suppressed…
+Which partner did a system meet first? We study a web of finitely many participants with continuously variable amplitudes. Under one discontinuous rule, a passive observer hearing ordered pairs and kinds can identify the first partner almost surely after every possible finite interruption. An arbitrarily close preparation with identical energy and momentum leaves no such trace. We give an exact criterion for passive recovery and prove that continuous encounter probabilities exclude this uniform guarantee. When interruptions are weighted by their probabilities, one continuous law separates observers with growing resources from every fixed reader of finite response rank. We then ask which differences an operation requires a signal to preserve. For a specified encoding of positive reciprocal corrections, the least error D of a common correction and the total weight W give joint invariant mass squared D(2W+D)/4. A trusted amplitude reference removes the necessity of positive signal mass. For a pair of null flows we derive a balance condition for bounded motion. An added spacelike transfer satisfies it, but supplies no local interaction. A separate interference zero neither triggers…
 
-### 4D astrology: the aspects as separations in spacetime
+### Radiation Entropy and Message Recovery
 
-Ivan Petrov Ivanov · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Jonathan Washburn · 2026-12-24 · Venue unspecified
 
-DOI 10.5281/zenodo.25547399 | openalex | License unknown
+DOI 10.67347/pith.preprint.2026.000152 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25547399
+https://doi.org/10.67347/pith.preprint.2026.000152
 
-Abstract unavailable.
+A collector receives radiation whose entropy rises by one bit at each early arrival and falls by one bit at each late arrival. Is the original message recoverable? We construct two finite exchange processes with that same entropy curve for every pure product input. One transfers the entire message, including arbitrary correlations with a reference. The other emits a fixed preparation and hides the message. A third example empties the emitting modes while losing phase information. For an unencoded sequence of independent two-mode transfers we derive the residual probability that controls recovery. The construction separates an entropy test from a channel test in a finite model of evaporation.
 
-### The optimal exponent for local and global fractional integrals with matrix weights
+### Working Notes in Mathematics and Statistics
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Tavis Rudd · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25546588 | openalex | License unknown
+DOI 10.5281/zenodo.25585210 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546588
+https://doi.org/10.5281/zenodo.25585210
 
-Abstract unavailable.
+Working notes. This volume collects theorems with complete proofs, one topic to a chapter. Each chapter states its hypotheses in full and can be read on its own. If it uses a result of another chapter, it says so. On every infinite abelian group, Rényi entropy has diminishing returns under convolution exactly for orders from 1 to 2. For models with a simply transitive amenable group, and under integrability conditions, the best uniform gain in predictive risk over the Jeffreys prior is the decrease of a mean divergence between two posteriors when one observation is added; under further hypotheses, the sample size times this divergence tends to twice the bottom of the Laplace spectrum of the Fisher metric. For any fixed number, at least two, of independent one-step moves of a reversible Markov kernel from the data, the Monte Carlo ratio statistics are e-values for every positive statistic exactly when the kernel is a positive operator. For a normal mean, a prescribed continuous improvement of compact support on the risk of the sample mean is attainable exactly when a Schrödinger operator is subcritical. In logistic regression with integer covariates of full rank, the maximum…
 
-### Sharp exponents for Calderón–Zygmund operators with local matrix weights
+### The input cost of qudit magic-state distillation at p = 7: a unit-coefficient [[20,1,4]]_7 code, equal-cost routing, and randomized compiling at injection
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Vichien Fugsukjit · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25546535 | openalex | License unknown
+DOI 10.5281/zenodo.25585092 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546535
+https://doi.org/10.5281/zenodo.25585092
 
-Abstract unavailable.
+Short note (3 pages) with data and code. Using the unit-coefficient cost of Prakash and Ramya (arXiv:2610.29457, App. B), we give a triorthogonal [[20,1,4]]_7 code with all coefficients in the class ±1, so it costs 20 raw magic states (the shortest published unit-coefficient d&gt;=4 code at p=7, cyclic, costs 28); with Table 5 of that paper the shortest such length is between 14 and 20. In the cost model of that paper the code lowers the raw-input cost by factors 1.24-1.41 in 7 of 28 (noise, target) cells. If U|+&gt;, U^2|+&gt;, U^3|+&gt; are equally cheap and equally noisy, the [[16,1,4]]_7 code (doi:10.5281/zenodo.24961661) and its punctures give the cheapest chains, among the codes compared, in 15 of 28 cells. For a Clifford injection circuit of [[5,1,3]]_7 we show that with randomized compiling the gate contribution to the injected error is exactly the same for the three states (a Gauss-sum property of cubic-phase states), while untwirled coherent gate errors can make it differ by about a factor 3. Carried out with AI assistance (Anthropic Claude); checked by AI referee runs and scripts only, not by a human expert.
 
-### Metallic Contact Contributions in Thermal Hall Conductivity Measurements
+### Equality cases of Ouahchi's transversal inequality for linear F7-free 3-graphs
 
-Hongyu Ma, Xuesong Hu, Junren Shi · 2026-12-23 · Chinese Physics B
+Rustam Salavatov · 2026-12-24 · Hexagon
 
-DOI 10.1088/1674-1056/aed2af | openalex | License unknown
+DOI 10.5281/zenodo.25585019 | openalex | License cc-by
 
-https://arxiv.org/pdf/2508.11240
+https://hexagonmath.org/pdf/2612.06910
 
-Abstract unavailable.
+A. Ouahchi proved that \(15\tau\le 3n+4m+2c\) for every linear 3-uniform hypergraph with no copy of \(F_7\), where \(n\), \(m\), \(c\) and \(\tau\) are the numbers of vertices, edges and components and the transversal number. He listed the connected equality cases with at most 10 vertices. We describe all of them. There are exactly 16 indecomposable ones: the single edge, five with \((n,m,\tau)=(10,7,4)\) and ten with \((17,13,7)\). A connected hypergraph in the class attains equality if and only if it is a tree of copies of these 16, joined by edges that meet three different parts in one vertex each. The proof reduces the problem to three gluing operations, and a computer search shows that these operations close after 16 graphs. As a corollary, using a theorem formalized by Pan Arabica Systems, the inequality \(13\tau\le 3n+3m+1\) for connected sparse graphs in the class is attained by exactly the same 16 graphs.
 
-### TransitNet: A compact attention-augmented deep learning framework for low-S/N transit blind searches
+### Light and Electron Interaction Research
 
-XingChen Yan, Jian Ge, Qingtian Liu, Kevin Willis, Quanquan Hu, Jiapeng Zhu · 2026-12-23 · Astronomy and Astrophysics
+Jiaqing Yan · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.1051/0004-6361/202661576 | openalex | License cc-by
+DOI 10.5281/zenodo.25584971 | openalex | License cc-by
 
-https://doi.org/10.1051/0004-6361/202661576
+https://doi.org/10.5281/zenodo.25584971
 
-The observational incompleteness of intermediate-to-long-period Earth-size planets motivates the development of more sensitive transit-search methods for low signal-to-noise ratio ( ) regimes. We present a compact attention-augmented deep-learning framework for low- transit blind searches, and evaluate its performance in recovering Earth-size and sub-Earth-size planetary transits. To enable realistic method development and objective threshold calibration under blind-search conditions, we developed a unified framework for dataset construction, benchmarking, and threshold selection, with an additional capability for transit midpoint estimation. We evaluated targets and compared its performance with the transit least squares ( on recovery benchmarks constructed from unseen Kepler and box-fitting least squares ( targets. algorithms. Additional validation was performed on selected real Kepler On recovery benchmarks, =6--8 regime, with an area under the receiver operating characteristic curve (ROC-AUC) of 0.974 and a precision--recall average precision (PR-AP) of 0.982, exceeding the performance of both observations, it recovered all 34 selected confirmed planets with transit-midpoint…
+This paper examines the relationship among photon reception by nuclear outer electrons, the formation of atomic spectra and electron escape. Photons can pass through the gaps between nuclei and electrons, but cannot pass through electrons, protons and whole nuclei. When a photon meets an electron, it can be received and merge with the existing action inside the electron only if the frequency matches and the polarization angle is the same. If not, the result can only be reflection, ejection or scattering. What is absorbed is the photon itself, not the electron. A new photon formed later emerges from the merged whole when it reaches the corresponding exit. It is not the original photon returning along its old path. On this basis, the paper links gradual accumulation at low energy, step by step settling, the center and width of real spectral lines, later superposition during the preparation stage for release, and electron escape across the binding boundary into one chain. Electron escape means, from the result on the atom, that the atom loses an electron and becomes ionized.
 
-### The Formation of the Universe from Recognition: Minimal-Distinction Origin, Clockless Causal Time, Exchange Dynamics, and the Gap to the Hot Universe
+### Notes on a few-particle spectral problem
 
-Jonathan Washburn · 2026-12-23 · Venue unspecified
+Yi Yu · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.67347/pith.preprint.2026.000141 | openalex | License cc-by
+DOI 10.5281/zenodo.25584956 | openalex | License unknown
 
-https://doi.org/10.67347/pith.preprint.2026.000141
-
-What was the first state of the universe, what put its first events in order, and how much of the hot expanding universe can be derived from them? This book starts from recognition: a comparison between two accounts, entered at both ends. The empty record is the one state with no distinctions in it. It has a single arrangement, so its entropy is zero, and it is an origin of time. That the universe opened there is a premise, and we prove that no law blind to a common shift of the books can supply it. From a reversible exchange between two complex accounts we derive the group SL(2,C), the round light cone of three space dimensions and one of time, spin one-half, and a lossless turning by the angle 2 arctan(sinh(E/2)). Requiring that outcome weights add to the same total in every basis gives the square rule of quantum mechanics; correlations then reach 2 sqrt 2 and carry no signal. Time is the order of exchanges that share an account. There is no common clock, every balance is conserved, and the record grows. From an empty start and reversible steps we prove exact coldness ratios, the flow of heat from hot to cold and the growth of entropy in the parts of a web, while every owned…
-
-### Black Holes and the Recognition Ledger: Fixed-Lattice Obstructions, Horizon Area-Entropy Laws, and Exchange-Physics Thermodynamics
-
-Jonathan Washburn · 2026-12-23 · Venue unspecified
-
-DOI 10.67347/pith.preprint.2026.000140 | openalex | License cc-by
-
-https://doi.org/10.67347/pith.preprint.2026.000140
-
-A black hole of horizon area A carries the entropy A/(4 G hbar), radiates at a temperature set by its surface gravity, and, if quantum mechanics holds, gives back the information that fell in. We separate what is exact in these statements from what a microscopic account still owes. In the continuum we derive the thermal occupation from the exponential map at the horizon and the entropy per area along the whole Kerr family from the first law, and we show that an entropy density equal in every direction is what Einstein's equations require. A fixed lattice of records with Regge's action then serves as a test model, and it fails in ways that can be proved. Its order of postings holds no black hole. Neither do the configurations its path sum integrates over, whose time diagonal is timelike by construction. Weak fields trap nothing, and sampled weak vacuum fields meet an obstruction one order past Einstein's equations. One bit per crossing gives 0.108, 0.325 or 0.1875 by orientation where the law needs 1/4. We also prove Schläfli's identity with boosts on spacelike triangles, and that flat simplices close up around every triangle. The lattice has growing modes, and a damped weight…
-
-### Model-building strategies in response surface analysis: A general framework for investigating congruence processes
-
-Fernando Núñez‐Regueiro, Jacques Juhel · 2026-12-23 · Quantitative and Computational Methods in Behavioral Sciences
-
-DOI 10.5964/qcmb.13951 | openalex | License cc-by
-
-https://doi.org/10.5964/qcmb.13951
-
-Research into congruence processes investigates how the combinatory effects of two variables predict variations in an outcome variable. Response surface analysis (RSA) offers an optimal approach to identify various types of congruence processes, by estimating polynomial models of the congruence and interpreting the resulting response surface. To date, the capabilities of RSA are limited to the analysis of few congruence processes (10 families), and the method lacks a general framework for generating and testing hypotheses about congruence processes. The present research addresses these limitations gap. Conceptually, we develop a systematic model-building framework based on components of the cubic function, rationales for their combination and an expanded typology of 37 polynomial families encompassing over 2200 hypotheses (94% new). Procedurally, we propose a three-step identification strategy that guides researchers in selecting and validating best-fitting hypotheses using multiple criteria. We illustrate the functioning of this framework by means of simulation data and the R package RSAtools. The supplementary materials A, B and C are available in the OSF repository at…
-
-### A finite rational alphabet for bounded-degree Hilbert projection charts
-
-Joaquim Reizi Higuchi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25548174 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25548174
-
-抄録 A single triple of orthogonal projections with a finite rational matrix alphabet and uniformly bounded column supports contains, on joint reducing subspaces, all finite real algebraic ternary projection charts of any prescribed support bound, independently of their dimensions. Every raw lattice identity failure in a finite chart of that support bound is consequently detected, including failures confined to exceptional strata. Two ingredients are an exact half-line unitary with any prescribed point eigenphase and a bounded-depth geometric dilation of a sparse orthogonal involution. For countable infinite charts we can remove dependence on the particular finite input palette, even when that palette contains transcendental numbers. This identifies a precise non-effective residual condition for the relatively free marked triple. Neither universal bounded sparsification of counterexamples nor effective relative freeness is obtained. 検証範囲(Lean で形式検証した範囲と未検証部分) The mathematical argument has not been formally verified in Lean. The supplied Python controls check finite examples only, not the general result.
-
-### Finite-dimensional separation for projection partitions at four times the forbidden degree
-
-Joaquim Reizi Higuchi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25548158 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25548158
-
-抄録 Consider the full real or complex algebra of two projection partitions, with a bipartite graph of forbidden products of maximum degree d. If both sides have at least 4d labels, we prove residual finite-dimensionality for every d ≤ 6 and, with no degree bound, for every disconnected forbidden graph. Coupled donor maps give exact finite repairs of weighted cuts. For small degrees we prescribe all locally admissible marginal values and prove that connectivity fails only on a four-crown blow-up, treated separately. For disconnected graphs we use a component as a supply of donors or fold a complete component to a single forbidden pair. A separate asymmetric bound covers side-size thresholds (4d,14d) and (5d,8d); a simultaneous vector Gram also suffices. The unrestricted connected case in higher degree remains open. 検証範囲(Lean で形式検証した範囲と未検証部分) The mathematical argument has not been formally verified in Lean.
-
-### Working notes on phase-space distributions
-
-Yi Yu · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25548078 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25548078
+https://doi.org/10.5281/zenodo.25584956
 
 Abstract unavailable.
 
-### Algebraic relations among power towers with varying bases and shared initial segments
+### The missing ordinary matter, counted again with 68 radio bursts that were not in the 2025 fit
 
-Jingzhi Chen · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25548064 | openalex | License cc-by
+DOI 10.5281/zenodo.25584925 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25548064
+https://doi.org/10.5281/zenodo.25584925
 
-Under the complex Schanuel inequality we give a finite rule for the ideal of relations among power towers with algebraic bases and algebraic initial exponents, allowing shared segments and logarithm branches. The rule proves the mixed-base tower independence statement recorded by Trojovska and Trojovsky, and extends conditionally to abelian period initial data. The manuscript states its assumptions and open cases explicitly. It is an unrefereed research preprint, and no Lean certification is included.
+Most of the ordinary matter of the Universe is thin gas between and around the galaxies. Fast radio bursts count it. Connor et al. (2025) found with 69 bursts that 0.91 of the ordinary matter is such gas. We ask the same question of 68 bursts with known host galaxies that were not in that fit. On their own they give a share of 1.00 +- 0.12 after a correction with artificial samples, and at least about 0.8 at 95 percent confidence, in agreement with the published value. With these assumptions a share of 0.70 is excluded: of 200 artificial samples with this share none is fitted as high as the real one, and one in the least favourable case. If the part of the host galaxies grows much faster with redshift, the exclusion is weaker. Before the correction the fit gives 1.10 (+0.11, -0.12). The correction depends on what is assumed about missed bursts and about host galaxies that change with redshift; other assumptions give 0.92 to 1.14, with lower limits from 0.71 to 0.94. Values above 1 are impossible and come from the model and the sample. The message is not new: fits that join old and new bursts have given it before (for example arXiv:2506.03536 with 124 bursts). New, as far as we…
 
-### Even Stirling–Ramanujan constants, Upsilon integrals and exponentials of zeta values
+### Does the lighter star of a wide binary sit on the far side from the Galactic centre? A positions-only test of Milgrom-law dynamics with Gaia DR4
 
-Jingzhi Chen · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Mustafa Murat Bayraktar · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25548034 | openalex | License cc-by
+DOI 10.5281/zenodo.25584876 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25548034
+https://doi.org/10.5281/zenodo.25584876
 
-We give a partial answer to Conjectures 1 and 6 of Munoz and Perez-Marco. Assuming independence of odd zeta values with pi and a relative Schanuel bound, we prove joint algebraic independence of the nonnegative even Upsilon constants and compute transcendence degrees for the stated Stirling--Ramanujan constants and their exponentials. Positive odd indices and Euler’s constant remain open. The manuscript states its assumptions and open cases explicitly. It is an unrefereed research preprint, and no Lean certification is included.
+In a wide binary, does the lighter star sit, on average, on the side away from the Galactic centre, as seen from the heavier star? Newtonian gravity says no. Suppose Milgrom's law is applied to each star, taken together with its planets and close companions, with its own total acceleration (Milgrom-law dynamics, a published scheme that its author calls an approximation). Then the answer is yes, and the effect is large; two separate orbit calculations differ by a factor of about 1.3 over most of our range. That a binary in modified Newtonian dynamics (MOND) should depend on whether its heavier star is nearer to the centre is Pflamm-Altenburg's idea, proposed for velocities. The same law has already been tested with velocities from Gaia DR4 and found disfavoured (Albon 2026). We use a different observable, the positions. The rules were sealed with a local hash, which is not a public registration. With 7,955 DR4 pairs at separations of 5,000 to 30,000 au we find an amplitude A = −0.006 ± 0.031, where 0 is Newton and 1 is the law at full strength. The 95 % upper limit is 0.054 with the sealed correction for hidden companions; the sealed threshold was 0.2. With the three assumptions…
 
-### Centered logarithmic derivatives of odd Dirichlet L-functions across conductors
+### H12RA-84 Riemann Z: High-Precision Positivity, Falsifiability, and Variational Spectral Reconstruction of Riemann Zeros via the Weil Quadratic Form
 
-Jingzhi Chen · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Alessandro Ricatti · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25547918 | openalex | License cc-by
+DOI 10.5281/zenodo.25584839 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25547918
+https://doi.org/10.5281/zenodo.25584839
 
-Assuming the two period results cited in the manuscript, we prove joint algebraic independence of log pi and centered logarithmic derivatives L prime of primitive odd Dirichlet characters across conductors over the stated period field. At most one such character can have an algebraic derivative value. We also give an imprimitive rank formula and lower bounds for generalized Stieltjes constants. The manuscript states its assumptions and open cases explicitly. It is an unrefereed research preprint, and no Lean certification is included.
+A self-contained analytical and validated numerical study of Weil's positivity criterion for the Riemann Hypothesis on compactly supported even cosine bases in L^2([-L,L]). Using the explicit formula in distributional form, the symmetric Weil matrix depends exclusively on the finite set of prime powers p^m &lt; e^{2L} and the Archimedean integral, without ever evaluating zeta(s). Four results are established. First, strict positive definiteness is certified in 80-100-digit interval arithmetic across cutoffs L in [1.5, 3.0] and dimensions up to N=12, combining a Bernstein-ellipse quadrature error bound, an interval Euler-Maclaurin enclosure of the Euler-Mascheroni constant, and preconditioned Gershgorin-Ostrowski bounds, documenting the collapse of the positivity margin to about 3.85 x 10^{-47} at L=3.0. Second, a regularized variational spectrum at L=3.0, N=66, using only the 79 primes p &lt;= 403, recovers all first 15 non-trivial zeros of zeta(s) with no false positives and absolute errors between 6.7 x 10^{-7} and 2.5 x 10^{-5}. Third, an explicit falsifiability test perturbing the first zero pair off the critical line to Re(rho) = 1/2 +/- delta, delta in [0.05, 0.30], shows the…
 
-### Working notes on harmonic analysis
+### Working notes on clique covers and generalized Turan problems
 
-Yi Yu · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Yi Yu · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25547805 | openalex | License unknown
+DOI 10.5281/zenodo.25584815 | openalex | License unknown
 
-https://doi.org/10.5281/zenodo.25547805
-
-Abstract unavailable.
-
-### Demostración de la conjetura de la infinitud de los números perfectos pares y primos de Mersenne.
-
-Iván Herreros · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25547677 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25547677
-
-Consiste en una perspectiva en la cual se aborda el problema o la conjeutra de la infinitud de los números pares perfectos, para hallar su resolución. Además de ello, en el documento se ven reflejados otras ideas expuestas, como la creación de ecuaciones para la resolución del problema o aportes al problema de los números perfectos impares.
-
-### Local matrix-weighted maximal operators, a threshold for damped singular integrals, and the transfer of regularity for kinetic shifts
-
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25547486 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25547486
+https://doi.org/10.5281/zenodo.25584815
 
 Abstract unavailable.
 
-### The Minimum Support Obstruction to Semidefinite Representability
+### Exact Complex-Disk Reduction and Few-Mode Near-Pure Lower Bounds for Non-Adaptive Bosonic Gaussian State Learning: Closing n=4 Under O(ε) Impurity; n=2,3 Gaps Remaining Open
 
-Burak Ahmet İşeri · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25547367 | openalex | License cc-by
+DOI 10.5281/zenodo.25584777 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25547367
+https://doi.org/10.5281/zenodo.25584777
 
-We determine the least cardinality of a monomial support for which the cone of nonnegative polynomials is not a spectrahedral shadow. The minimum is seven for rational monomial supports on the positive orthant and for nonnegative integral exponent supports on real space, with the ambient dimension unrestricted. The main uniformity result asserts that for every rational support of cardinality at most six, there is a single rational exponent grid on which every nonnegative member is a sum of squares. Its proof combines separation on factorial grids, conditional moment representations at moving zeros, and the analysis of planar coefficient degenerations, including two separated contacts. In particular, the denominator is independent of the coefficients, even when their limiting support changes. For the opposite inequality an explicit seven-monomial polynomial in three variables remains outside the sum-of-squares cone after every positive integer power substitution. The obstruction is a first-derivative compatibility condition on two sections of a square decomposition.
+Pan, Zhang, Chen, and Preskill proved that single-copy non-adaptive Gaussian learning of n-mode zero-mean states with energy bound E requires Ω(E²log (1/δ)/ε²) copies under an O(ε) impurity promise for n ≥ 5, leaving few-mode systems (2 ≤ n &lt; 5) open because dropping the anti-squeezed covariance term causes the inverse-moment bound to diverge at n ≤ 4. Retaining both the anti-squeezed rank-one block and the exact diagonal measurement spectrum, we reduce the Fisher sensitivity s(F, M) = F^(T)C_(F)⁻¹F to a closed-form expression in a single complex-disk variable W(F,M) ∈ D, bounded uniformly by min (2a, 12/|1 − W|). Directional independence on the sphere shifts the disk-boundary tail exponent by one half-power, yielding measurement-uniform sample-complexity lower bounds under O(ε) impurity of Ω(E²/ε²) for n = 4, Ω(E²/(ε²log E)) for n = 3, and Ω(E^(3/2)/ε²) for n = 2 (each times log (1/δ)). This settles n = 4 at the quadratic rate and rules out linear-in-E scaling for n ∈ {2, 3, 4} under the O(ε) impurity promise; for n = 2 and n = 3, a potential homodyne gain of up to √(E) and log E, respectively, remains open.
 
-### Functions of bounded s-variation in several variables: atomic decompositions on product grids and Fourier multipliers
+### Moments of modular fractions and the Brun–Titchmarsh inequality for almost all moduli
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Brice Pouly · 2026-12-24 · Hexagon
 
-DOI 10.5281/zenodo.25547358 | openalex | License unknown
+DOI 10.5281/zenodo.25584765 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25547358
+https://hexagonmath.org/pdf/2612.06898
 
-Abstract unavailable.
+Fix \(1/2\le\omega 0\), and put \(Q=X^\omega\). Outside a set of \(O(QX^{-\delta})\) moduli \(Q 0\), we obtain \(\pi(X;q,a)\le (2/(1-\omega)-2/(5\omega-1)+\varepsilon)X/(\varphi(q)\log X)\) simultaneously for every reduced residue class \(a\). The same coefficient applies to all subintervals of \([0,X]\) of length at least \(X^{1-\delta}\), with the length replacing \(X\) in the numerator. The piecewise bound before relaxation gives coefficients \(8/3\) at \(\omega=1/2\) and \(36/7\) at \(\omega=2/3\). We also obtain lower bounds for integers without small prime factors. For \(1/2\le\omega&lt;8/15\), these include a positive lower bound for integers with at most two prime factors counted with multiplicity. These lower bounds count primes together with composite numbers. The proof estimates even moments of exponential sums over modular fractions \(h/n\) with weights of bounded variation in \(h\) for each \(n\). After removing the zero residue, the bound is on the scale of the diagonal up to arbitrarily small powers when \(1\le H\le N\) and \(N^k\le Q\) for the \(2k\)-th moment. We use a complementary divisor and a real frequency for pairwise coprime denominators, and a separate norm…
 
-### Strongly Kreiss bounded matrices: linear growth in the dimension, the constant one, and Cayley transforms
+### Flip components and prescribed orders for degree-bounded triangulations of width-one lattice trapezoids
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+竜彦 滝本 · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25547312 | openalex | License unknown
+DOI 10.5281/zenodo.25584757 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25547312
+https://doi.org/10.5281/zenodo.25584757
 
-Abstract unavailable.
+Manuscript. This work has not undergone external peer review. Width one, fixed labels, every lattice point, positive integer capacities including all four endpoints. Degrees include boundary edges and are bounded by capacity plus 3 in row interiors or plus 2 at endpoints. With m,n &gt;= 2 intervals and at least one admissible triangulation, legal flip reachability is equivalent to the same arrival order at interior vertices of original capacity one. Distance within a component counts disagreements on all mn interval pairs. Fixing the two mark counts a,b and varying lengths and capacity placements gives maximum binom(a+b,a), with one board per pair realizing all merges. A nonempty instance with ab=0 is connected. An empty board has zero components. With m,n &gt;= 1 and one prescribed merge, the paper gives feasibility, coordinate recovery and counting including empty classes, immediate neighbors with missing sides, and zero-based rank and inverse for B &lt; T. Appendix G is a corollary within one class. No extension to zero capacities or wider strips, guaranteed attainment at fixed positions, distance across components, general rank-predicate algorithm, or claim of priority. On 2026-12-22…
 
-### Two Hundred Seventy-One Transitions: Eighth Period-145 Macro-Block, Pre-Jump Peak 186, Tied Reset Width 36, and Three-Way Whiplash Tie at +28
+### CSC-MBUR, COT-MBUR and CSC-COT-MBUR Distributions: A Novel Trigonometric Family of Distributions Depending on the Median Based Unit Rayleigh
 
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Iman Mohammed Attia · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25547288 | openalex | License cc-by
+DOI 10.5281/zenodo.25584639 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25547288
+https://doi.org/10.5281/zenodo.25584639
 
-We extend exact rational certification of the finite-difference breakdown staircase to o = 262–271, covering all 271 jump transition pairs (m_(o) − 1, m_(o)) and the starting boundary (6, 2) up to m₂₇₁ = 6471. Intermediate non-jump orders are not certified here and are separated explicitly as Conjecture 4. Four new structural features emerge across this window. First, after the quadruple period-121 run across Blocks 46–49, Block 50 breaks the run as the eighth period-145 macro-block (m₂₆₂ − m₂₅₆ = 6253 − 6108 = 145), followed immediately by period-121 Block 51 (m₂₆₇ − m₂₆₂ = 6374 − 6253 = 121), bringing the 51 closed macro-blocks to 73 → 97³ → 121¹⁰ → 145 → 121⁵ → 145 → 121⁴ → 145 → 121⁴ → 145 → 121³ → 145 → 121⁴ → 145 → 121⁴ → 145 → 121⁴ → 145 → 121 (with Block 52 open at span 97). Second, the reset width dips to L_(res)(262) = 7 before rebounding by ΔL_(res) = +28 to L_(res)(263) = 35, creating a three-way all-time whiplash tie at o ∈ {185,237,263}; it then climbs to L_(res)(268) = 36 (tying o = 252) via ΔL_(res) = +26 (tying o = 211). Third, the pre-jump window width sets a new peak L_(pre)(268) = 186 (ending at L_(pre)(271) = 185) and logs two further strict −1 decreases at o…
+The author elaborates on the trigonometric transformations using the Median Based Unit Rayleigh (MBUR) as the parent distribution. The author involves the trigonometric cosecant and cotangent functions to develop the csc-MBUR, cot-MBUR and the csc-cot-MBUR distributions. To the best of the author’s knowledge, these functions and especially on a unit distribution have not been utilized in the literature. The author discussed its derivation and properties as regards, the PDF, CDF, hazard function and the quantile. The derivation depends on the transformation utilizing these trigonometric functions without adding extra parameters to the new distribution. A comparison concerning the tail behavior among the different distributions was conducted. It reveals that the csc-MBUR has the thickest tail among the distributions and the csc-cot-MBUR has the thinnest tail among them. Real data analysis was conducted to assess the benefit of this new trigonometric transformations.
 
-### Stein's inequality, R-analyticity of Walsh semigroups and K-convexity: a formally verified account
+### Measurement Uncertainty in Network Analyzers: Differential Error DE Analysis of Error Models Part 5: Step-by-Step Graphical Construction of Complex DE Regions and Real DE Interval
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+N. I. Yannopoulou, P. E. Zimourtopoulos · 2026-12-24 · viXra
 
-DOI 10.5281/zenodo.25547265 | openalex | License unknown
+DOI 10.5281/zenodo.25584600 | openalex | License unknown
 
-https://doi.org/10.5281/zenodo.25547265
-
-Abstract unavailable.
-
-### The functional calculus of the unshifted Laplacian on vector-valued weighted Sobolev spaces, and Riesz transforms
-
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25547246 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25547246
+https://vixra.org/pdf/1805.0451v1.pdf
 
 Abstract unavailable.
 
-### Atomic characterisation of weighted tent spaces with Whitney averages
+### Exact Algebraic Structure, Closed-Form Sonic Points, and First-Order Response in a Time-Steady Spherical Standing Accretion Shock
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25547222 | openalex | License unknown
+DOI 10.5281/zenodo.25584598 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25547222
+https://doi.org/10.5281/zenodo.25584598
 
-Abstract unavailable.
+We establish four exact algebraic and analytic results for the idealized time-steady, spherically symmetric standing accretion shock with pressureless free fall analyzed by Thompson, Coughlin, and Raives (2026, arXiv:2612.28961v1). First, including constant specific dissociation energy parameterized by δ (following C. Thompson 2000; Fernández and Thompson 2009a,b; and eq. (11) of arXiv:2612.28961v1), we obtain a universal factorization of the antesonic deficit ξ_(ante) − ξ_(sh)(δ) valid for all adiabatic indices γ &gt; 1, yielding the exact threshold branches d₊(γ) = 3(3γ − 5)/(16(γ − 1)) for γ ≥ 5/3 and d₋(γ) = (γ − 7)/(16(γ − 1)) for γ ≥ 7. At δ = 0 this recovers eq. (9) and footnote 2 of the source paper. Second, from the Bernoulli–adiabatic flow relations we derive the universal Mach-number law M²(D) = 2/((γ − 1)(D² − 1)) and a closed-form equation for the interior sonic radius for γ &gt; 5/3: ρ_(s)(γ)^((3γ − 5)/2) = (2γ/(γ + 1))((γ − 1)/(γ + 1))^((γ − 1)/2), giving exact checkpoints ρ_(s)(2) = 16/27, ρ_(s)(3)² = 3/4, and ρ_(s)(5)⁵ = 20/27, and evaluating to ρ_(s)(7/4) ≈ 0.1397 in agreement with the numerical value ≈ 0.14 in Kundu and Coughlin (2022). Third, we give a closed-form…
 
-### A counterexample to a mixed weak-type estimate for the Bergman projection
+### Working notes on joint distributions of permutation statistics
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Yi Yu · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25547214 | openalex | License unknown
+DOI 10.5281/zenodo.25584596 | openalex | License unknown
 
-https://doi.org/10.5281/zenodo.25547214
-
-Abstract unavailable.
-
-### Every matching of a high-dimensional hypercube extends to a Hamilton cycle
-
-Emma Vine · 2026-12-23 · Hexagon
-
-DOI 10.5281/zenodo.25547201 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.06313
-
-Ruskey and Savage asked in 1993 whether every matching of the n-dimensional hypercube Q_n, n ≥ 2, is contained in a Hamilton cycle. We prove this for all sufficiently large n. We give no explicit threshold, so finitely many dimensions remain undecided. After making the matching maximal, we supply the missing degrees in two ways: by a forest, whose edges are selected at random, and by a fractional weight that is spread thinly over the edges outside the matching and absorbs the errors. A linear program splits the degrees between the two. Its dual solution orders the vertices so that a cycle of selected edges requires a rare event at its highest and another one at its lowest rank, and we can prevent almost all such pairs of events without changing the probability of any edge. We then join the resulting paths into cycles that all meet one connected system of squares, and merge the cycles by exchanging opposite sides of these squares. The proof has also been formalized in Lean 4. This work relies heavily on AI systems; see the declaration in the article. It has not been reviewed by an independent expert.
-
-### Analytic rigidity of sets of prime-representing constants
-
-Yuri Odagiri · 2026-12-23 · Hexagon
-
-DOI 10.5281/zenodo.25547179 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.06255
-
-For a real number c greater than 1, let W_c consist of the real numbers x greater than 1 for which the integer part of x^(c^n) is prime at every positive integer n. We classify the real-analytic functions on (1,∞)^r that map the product of the sets W_{c_i} into W_d, for real input bases c_i ≥ 20/11 and any real d &gt; 1. The functions are precisely constants with value in W_d and powers x_i^(c_i^k) of a single coordinate, where d = c_i^s for integers s and k satisfying s ≥ 1 and s + k ≥ 1. In particular, the only nonconstant analytic self-maps in the cubic case are the iterates of cubing, including the identity. The proof counts prime output labels and then prime input labels in each inverse image. A Lean 4 formalization proves the classification for input bases at least 3 without additional hypotheses. The wider formal statement assumes an explicit short-interval estimate on primes.
-
-### The Binary Carry Matrix, Mersenne Circulant Spectrum, and Mirror Reflection Identities
-
-Nihat Efendiyev · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25547049 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25547049
-
-For each positive integer n, let C_n be the binary carry matrix whose (i,j)-entry counts the total number of carries generated when adding i and j in base 2: C_n(i,j) = s_2(i) + s_2(j) - s_2(i+j) = v_2(binomial(i+j, i)) by Kummer's theorem. For Mersenne dimensions m = 2^r - 1 (r &gt;= 1), we introduce the derived operator S_r = T_m^{-1} C_m, where T_m(i,j) = 1[i+j &gt;= 2^r] is the anti-triangular matrix of ones. We prove three main theorems: (1) (S_r)_{i,j} = v_2(2^r + j - i) - v_2(i), giving a block lower-triangular decomposition with 2^q x 2^q circulant diagonal blocks and exact Mersenne spectrum {2^j - 1 with multiplicity 2^{r-j}, 1 &lt;= j &lt;= r}; (2) the exact pencil factorization det(x C_m + T_m) = (-1)^{m(m-1)/2} prod_{j=1}^r ((2^j - 1)x + 1)^{2^{r-j}} and quadratic recurrence det(C_{2^r-1}) = -(2^r-1) det(C_{2^{r-1}-1})^2; and (3) a sharp mirror reflection identity det(C_{2^k+s-1}) = (-1)^{s-1} det(C_{2^k-s}) for 1 &lt;= s &lt;= 2^{k-1}. As a corollary, every binary carry matrix indexed by the alternating-bit sequence a_m = floor(2^{m+1}/3) (1, 2, 5, 10, 21, 42, 85, ...) is unimodular: |det(C_{a_m})| = 1. We also report exact computational verification (oddness for 1 &lt;= n &lt;= 256,…
-
-### Brownian capture by an arbitrary Lipschitz front: proof of the critical diffusivity ratio up to a vanishing error, uniformly in the dimension
-
-Yi Yu · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25546970 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25546970
+https://doi.org/10.5281/zenodo.25584596
 
 Abstract unavailable.
 
-### Quadruple Period-121 Lock-In at Order 979, Record +11 Reset Whiplash at Order 1004, and Exact Tail Slope 198/97
+### Composite integer parts of Pisot powers with dominant nonreal conjugates
 
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Yuri Odagiri · 2026-12-24 · Hexagon
 
-DOI 10.5281/zenodo.25546855 | openalex | License cc-by
+DOI 10.5281/zenodo.25584563 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546855
+https://hexagonmath.org/pdf/2612.06913
 
-We certify the exact rational blow-up defect ratio sequence across all orders 6 ≤ m ≤ 1004 (crossing m = 1000 and k = 2000) using pure-integer binary-splitting arithmetic with zero floating-point operations. Writing W(d, a) = C(d + a − 1, a) − d, the maximal safe index k^(*)(m) for (−1)^(m)Δ^(m)(kg_(c) + f_(c − k, c))(2) ≤ 0 satisfies k^(*)(m) = 2m − 10 + o(m) with o(m) ∈ {0, …, 45}, jumping 45 times from m₁ = 10 to m₄₅ = 1004. Two newly certified transitions beyond m = 955 settle the knife-edge at m₄₄ = 979: at o = 44 (m = 979, D₄₃ = 24), L_(res) drops by −4 from 7 to 3 (completing quadruple period-121 lock-in, 73 → 97³ → 121⁴); at o = 45 (m = 1004, D₄₄ = 25), L_(res) rebounds to a new all-time maximum width L_(res)(45) = 14 via a new record +11 whiplash jump (3 → 14). Across the 36-plateau saturated tail 9 ≤ o ≤ 44 (873 orders 131 ≤ m ≤ 1003), there are exactly twenty-seven 24s and nine 25s (9/36 = 1/4), yielding exact mean duration 97/4 = 24.25, jump density 4/97 ≈ 0.041237, and effective tail slope 198/97 ≈ 2.041237—reproducing the exact reduced slope observed at m = 810. The sign biconditional D_(o) = 25 ⇔ ΔL_(res)(o) &gt; 0 holds 36/36 without exception, and L_(pre)(1..45)…
+If a Pisot number has a nonreal conjugate of maximal modulus among the other conjugates, its powers with exponents three to the j have composite integer parts infinitely often. This extends a result of Lavi on cubic Pisot numbers. Under a divisibility condition on the minimal polynomial, we prove that each of two residues modulo a growing power occurs infinitely often. For general Pisot numbers we give a criterion for compositeness along an arithmetic progression using trace parity and a 3-adic limit.
 
-### The Absolute Relational Shtuka
+### Exact simultaneous approximation exponents for lacunary sequences of rational powers
 
-Lauri V.N. Korpela · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Yuri Odagiri · 2026-12-24 · Hexagon
 
-DOI 10.5281/zenodo.25546770 | openalex | License cc-by
+DOI 10.5281/zenodo.25584559 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546770
+https://hexagonmath.org/pdf/2612.06912
 
-Two people can agree on every entry in a catalogue and disagree, quite properly, about which entries they can still justify after one source withdraws its testimony. What did they have in common? We study finite correspondences maintained by participants who have to acquire the evidence they use. The questions whose answers survive every permitted translation recover the deterministic common part of the two vocabularies. We give this familiar construction a geometric realisation. From a regular system of partner exchanges we obtain a binary coefficient algebra. On a marked projective line we construct a family of shtukas for which the failure of Frobenius comparison to extend measures exactly which distinctions a proposed action requires beyond those available to its owner. We identify the largest part of the comparison independent of the translation chosen and compute its change under withdrawal. In 165,888 computational histories, we used opening receipts and a specified withdrawal rule to predict which answers each participant could still justify. The geometric test agreed with all 829,440 sets of answers observed before repair. Direct enumeration agreed. Under the Frobenius…
+We study the least positive integer giving a simultaneous approximation to all the reciprocal powers of a rational number greater than one with exponents in a geometric progression. For every integer ratio at least two we compute the fixed-phase limits of the logarithmic approximation cost. The limit is periodic in the logarithm of the phase with one jump of size one per period. We determine the full interval of limit points and the ordinary and uniform exponents.
 
-### Ce n'est pas La vitesse qui ralentit le temps, c'est l'accélération
+### Де зчитувати некалібрований годинник: три часові мітки в оберненій задачі динаміки
 
-Abdeslamm Sibelkhir · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Serhii Kanivets · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25546723 | openalex | License cc-by
+DOI 10.5281/zenodo.25584275 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546723
+https://doi.org/10.5281/zenodo.25584275
 
-Résumé : Travail en cours. Cet article propose une autre solution : ce n'est pas la vitesse qui ralentit le temps, c'est l'accélération, par la contraction qu'elle produit. À partir de ce seul principe, l'avance de l'horloge est calculée pour les orbites circulaires — GPS +38,5 µs/jour — et pour l'orbite elliptique Galileo 5 et 6 — variation 8,77 µs/jour — deux résultats dans les marges des mesures.
+Коли дві родини плоских орбіт за різних відомих питомих енергій допускають однопараметричну сім’ю потенціалів, де слід зчитувати годинник із невідомими темпом і початком відліку? У нотатці виведено критерій розміщення трьох міток на одній орбіті через кривину іншої родини. Досліджено чутливість до зміщення мітки та похибки показів на коротких дугах. За строго монотонного профілю і заданої мінімальної різниці параметрів одна наперед вибрана трійка досягає того самого найгіршого нормованого порога розрізнення, що й неперервний запис. Самостійна пояснювальна нотатка до «Партитури розгортання». Where to Read an Uncalibrated Clock: Three Timing Marks in the Inverse Problem of Dynamics. For two transverse families of planar orbits at distinct known energies, the curvature of one family determines where timing marks on the other can distinguish an affine family of admissible potentials. For a strictly monotone profile and a prescribed parameter separation, a fixed triple matches the worst-case normalized error threshold of a continuous record. The accompanying archive contains the LaTeX source, figure, verification scripts and numerical results.
 
-### Convolutions with weak Lebesgue kernels, coloured Gaussian series, and the negative part of Euler schemes
+### An explicit one-line approximation to the inverse trigamma function
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Moshe Barak · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25546667 | openalex | License unknown
+DOI 10.5281/zenodo.25584261 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546667
+https://doi.org/10.5281/zenodo.25584261
+
+Explicit one-line approximation to the inverse trigamma function on y&gt;0: backbone (1+sqrt(1+2y))/(2y) times a degree-6/6 rational correction, exact asymptotic tails at both ends. Maximum relative error 2.73e-7 on a dense grid y in [1e-10,1e10]; backbone alone 29%. About 53 ns in C vs about 122 ns reported for exact itrigamma code. Honest limitation: for full float64 accuracy Newton iteration is better; contribution is an explicit branch-free differentiable one-line formula. No formal interval certificate; dense-grid verification plus exact tails. AI disclosure: AI tools used for literature search, fitting, verification, drafting; numerical claims checked by accompanying scripts.
+
+### Full automorphism groups of non-polynomial quintic rational maps
+
+Yitzchak Shmalo · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584214 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25584214
+
+We classify all finite subgroups of PGL_2(C) that occur as the full complex automorphism group Aut(f) of a non-polynomial degree-five rational map f : P^1 → P^1 defined over Q. The realized groups are precisely C_1, C_2, C_3, C_4, C_5, D_2, D_3, D_4, D_6, and S_4, where D_n denotes the dihedral group of order 2n. Using local degree congruences on rotation-fixed fibers, fixed-point divisor orbit counts, and fixed-point multiplier rigidity in the tetrahedral case, we show that no other finite complex Möbius group can occur even over C, ruling out C_6, D_5, A_4, and A_5 as full automorphism groups. We then construct ten explicit degree-five rational maps over Q with nonzero fixed-point multipliers–-hence not conjugate to polynomials over C–-realizing each of the ten groups.
+
+### Red giant tips and the axion-electron coupling: a distance check with Gaia DR4 parallaxes of 31 globular clusters
+
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584212 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25584212
+
+Axions that couple to electrons would cool the cores of red giants and make the brightest giants of globular clusters brighter than standard theory says. How bright they are depends on the distances of the clusters. We measure Gaia DR4 parallaxes of 31 globular clusters and compare them with the published distances. They agree to about 0.03 mag, and the scatter from cluster to cluster is less than half of that in DR3. The main uncertainty is a common parallax offset that is left after the official correction; from ten tracers we judge it to be +2.5 +- 2 microarcseconds. On this scale the tips of the red giant branch in 24 clusters are 0.05 +- 0.07 mag fainter than standard cooling, so there is no sign of extra cooling. With an error of 0.04 mag each for the theory and for the zero point of the bolometric magnitudes the axion-electron coupling is below 1.2e-13 (95 per cent), or 1.0 to 1.4e-13 over the choices we tried. This is not a record: limits of 0.95, 0.81 and 0.64e-13 are in print and rest on the errors stated by their authors. New is the check of the distances with DR4. One cluster, NGC 6366, moves the answer of our own rule; results are shown with and without it. For omega…
+
+### 独立研究者
+
+华俊 陈 · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584210 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25584210
+
+绝对速度客观存在且可测
+
+### Time delay, frame dragging and minimal radius of rotating sources in three-dimensional gravity under the null energy condition
+
+Philippe Vourc'h · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584207 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25584207
+
+A light ray of zero angular momentum that crosses a stationary, rotationally symmetric source in three dimensions takes a time T from boundary to boundary of AdS₃ and sweeps an angle π + α. We assume the null energy condition only, a regular centre and matter of bounded extent. (i) If the exterior is a conical defect with parameters κ₁, κ₂, then π + |α| &lt; T &lt; π/max(κ₁, κ₂). The length of a swing surface around the source depends on the matter only through T and α. (ii) In flat space, with conical parameter a, |α| &lt; π(1 − a)/a, and the supremum of |α| is 2√2 (1 − a) + O((1 − a)²) near flat space and π/a + O(1) for a → 0. (iii) A function V of the local state equals one at the centre and never increases outwards while it is positive. It gives the smallest radius of a source of given mass parameter m or a and spin J or j, attained by a single source, a thin shell around a core of vacuum energy: in flat space R_min = [3|j|/(2 − S)] √((S − 1)/2) with S = √(1 + 3a²). A source exists in AdS₃ if and only if m + |J| &lt; 1. (iv) If the second parameter is at least κ₂, the supremum of α near T = π is (T − π) − 4(T − π)^(3/2) / [3π^(3/2) √(1 − κ₂²)] + O((T − π)²). Without a lower bound on the…
+
+### Geodesics and swing surfaces through a matter source in three-dimensional gravity: size of the source, chords and interior rotation
+
+Philippe Vourc'h · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584205 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25584205
+
+The vacuum continuation of a spinning conical defect contains closed timelike curves, which a physical solution replaces by matter. We study what a regular rotating source changes for the geodesics and for the swing surfaces used in holography, in three dimensions and with rotational symmetry. (i) In AdS₃, if the angular momentum density does not exceed the energy density for the normal observer, the areal radius R of a source whose dual state has conformal weights h, h̄ above the vacuum obeys R ≥ sinh(1/2 |ln(h/h̄)|). The bound is optimal for initial data. At fixed smaller conical parameter, above a computed threshold of the larger one, the published entropy formula of the defect selects, for some intervals, a geodesic that would cross every such stationary source. (ii) For a thin shell between pure AdS₃ and a defect, the chord of the exterior geometry between two points of the shell is never shorter than the interior chord if and only if the shell obeys the null energy condition. At fixed exterior and endpoints, a geodesic that crosses the shell gets shorter as the shell grows among those that obey this condition. (iii) In flat space, under the null energy condition and for…
+
+### The Witnessed Golden Hypotenuse
+
+Michael Twist · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584193 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25584193
+
+The Witnessed Golden Hypotenuse presents a geometric realisation of the Golden Sequence through the preservation of relations. A single mark, together with the endpoints of the hypotenuse, determines the original right triangle. The witness mechanism preserves these relations through construction and transformation, enabling an exact midpoint criterion for the golden ratio without numerical measurement. The paper includes geometric demonstrations and formal verification of the underlying algebraic relations. This is a small proof of relational sequence bypasing the traditional lines of computation via witness component. One of many recent examples of the golden sequence and its invariant relations on elementry geometry. This short guide that aims to introduce the witness mechanism at a coceptual but practical level of implementation. This sequence described in this paper is domain agnostic and at its core, the Golden Sequence.
+
+### The Prime Difference Theorem: Singularity, Binary Information, and the Distribution of the Prime Numbers
+
+Antonio Parise · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584106 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25584106
+
+This paper extracts, formalizes, and tests against three established bodies of theory a theoretical framework presented in narrative form in Antonio Parise's The Creator of the Code. The framework's core claim is that information, identity, and law do not reside in an originating unity but arise from differentiation: a system confined to a single state carries no information about itself; a relation between two terms is observable only from a third term external to it; and the law governing a system's distribution is contained in no single term of the system, nor in any accumulation of terms, but in the interference structure of the whole. We state this claim as the Prime Difference Theorem, with three clauses corresponding respectively to Shannon entropy (H = log2 |Ω|, with H = 0 iff |Ω| = 1), to the elementary geometry of observation (the third-point determinant condition), and to the Riemann–von Mangoldt explicit formula for the prime-counting function, in which the distribution of the primes is expressed as a superposition of oscillations indexed by the non-trivial zeros of the Riemann zeta function. Two corollaries are developed: (A) binary numeration, read as the minimal…
+
+### The homeomorphism group of the pseudo-circle: normal subgroups, small index and reconstruction
+
+Manfred Droste, Wiesław Kubiś · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584078 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25584078
+
+For a continuum X let GX be its homeomorphism group, and let NX be the normalsubgroup of all homeomorphisms that map every composant onto itself. We study thesegroups for the pseudo-circle C and compare them with the groups of the pseudo-arc P . Weshow that NC is simple and is contained in every nontrivial normal subgroup of GC . Moreprecisely, for each g ̸= 1 in GC , every element of NC is a product of at most eight conjugatesof g and g −1 . For the pseudo-arc this is due to Codenotti and Lupini. Our proof uses aninterpolation theorem of Lupini, and it applies to all continua whose nondegenerate propersubcontinua are pseudo-arcs. We also show that every subgroup of GC of index less than2ℵ0 contains NC , that every automorphism of GC is inner, and that every automorphism ofNC is induced by a homeomorphism of C.In other respects the two groups are different. By a result of Codenotti and Lupini,the group NP is dense in GP . The closure of NC is a proper subgroup of the group of allhomeomorphisms of C of degree one, and we determine it. The group GP is topologicallybounded: for every neighborhood V of the identity, some power V m is equal to GP . Incontrast, GC admits a continuous…
+
+### Extended Gamma Functions from Lambert W: Master Action, Parity Split, and the Gamma-Star Zeta Function
+
+Mariusz Kaleta · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25584036 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25584036
 
 Abstract unavailable.
 
-### Book and K_{2,n} Ramsey numbers from conference graphs
+### How many cool giant planets can have rings like Saturn's? A limit from their sizes
 
-Anton Koval · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25546629 | openalex | License cc-by
+DOI 10.5281/zenodo.25583959 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546629
+https://doi.org/10.5281/zenodo.25583959
 
-Let B_n = K_2 + complement(K_n) be the book with n pages. By classical results of Rousseau and Sheehan and of Exoo, Harborth and Mengersen, R(B_n,B_n) ≤ 4n+2 and R(K_{2,n+1},K_{2,n+1}) ≤ 4n+2, with equality in both cases when a conference graph srg(4n+1,2n,n−1,n) exists; for books the equality case of the counting argument shows that this is the only way. We collect the exact values given by the conference graphs of non-prime-power order whose data or construction is public, and credit their constructors; for example R(B_110,B_110) = R(K_{2,111},K_{2,111}) = 442 from Mathon's graph on 441 vertices and R(B_208,B_208) = R(K_{2,209},K_{2,209}) = 834 from a graph of the author. The values 66 and 86 were stated earlier by D'Ambrosio and Vergeres and by Mahmud and Saikot. From the current census of symmetric Hadamard matrices, R(K_{2,n−1},K_{2,n}) = 4n−4 for all 3 ≤ n ≤ 107, extending the range n ≤ 58 of D'Ambrosio and Vergeres. The theorem of Dai and Lin, applied to the same graphs, gives for example R(B_33,B_33) = 133. For each conference order that Brouwer's table marks as undecided, the smallest being 145, it is open whether the bound 4n+2 is attained. The theorems are those of the…
+A ring makes a transiting planet look larger than it is. If many giant planets had rings as large and as opaque as Saturn's, many would look too large for their mass. We use this to set a limit. Among the 60 known transiting giant planets of 0.3 to 13 Jupiter masses with periods above 15 days, a measured mass and little heating by the star, none stands out. At most about 7 per cent of them (95 per cent limit) carry a ring that blocks light as Saturn's does out to 2.27 planet radii, if ring directions are random with tilts above 20 degrees. Three programs give 6.6, 6.8 and 6.6 per cent. The limit has conditions, and the paper gives a number for each. Ice cannot survive near any of the 60 planets, so the rings would have to be of rock; for rings that end where rock can still form them the limit is 10 per cent, and 16 per cent if only the 35 planets count that may have kept a tilt. The limit holds for planets with a measured mass; if half of all ringed planets were lost before that, it is 12 per cent. The relation between mass and radius is tied to 52 hot giants, which cannot keep tilted rings, because without them a second solution exists in which every planet is ringed. Nothing is…
 
-### TWO COPIES: a key that is asked for after the measurement. With 50 qubits per copy, two copies measured together say in every one of twelve rounds whether a hidden pattern is there, from 32,000 copies a round, where measurements of one copy at a time need more than 10^14. 100 qubits of a superconducting processor. A registered experiment
+### Modèle Fractal Informationnel Récursif (MFIR v6.2) : Architecture Holographique, Symétrie Alternée CPT et Contrainte Dimensionnelle Post-Choc
 
-Bernd Westrick · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Patrick Perales · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25546594 | openalex | License cc-by
+DOI 10.5281/zenodo.25583812 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546594
+https://doi.org/10.5281/zenodo.25583812
 
-Some properties of a quantum state can be learned from far fewer copies if two copies are measured together than if every copy is measured on its own (Chen, Cotler, Huang and Li 2021); Huang et al. (Science 376, 1182, 2022) showed this on a superconducting processor with up to 20 qubits per copy. This deposit holds a registered run of such a task with 50 qubits per copy on the IBM Heron processor ibm_kingston. A key is 50 letters I, X, Y, Z and a sign. A copy is 50 qubits, each prepared in an eigenstate of its letter with a sign drawn afresh for every shot. With the pattern the product of the signs is the sign of the key, except in 2.5 % of the shots, so that the copy is the state (1 + sigma alpha P)/2^n with alpha = 0.95, P the key as a string of Pauli matrices; without the pattern all signs are free and the copy is the state 1/2^n. In both cases every single qubit is a coin. Two copies are prepared side by side on 50 pairs of joined qubits and measured in the same way in every shot, with no knowledge of the key: one layer of 50 cz and Hadamard gates, after which the two bits of a pair are the outcomes of X X and of Z Z. The key is opened after the measurement; the value of a…
+Le Modèle Fractal Informationnel Récursif (MFIR v6.2) propose un cadre informationnel récursif pour l'étude des systèmes cognitifs et cosmologiques finis. Cette version consolide l'architecture fractale et holographique — où le Niveau 0 opère comme une membrane bidimensionnelle de conservation et de transduction de l'information soumise à une symétrie CPT thermodynamique — et présente un protocole numérique audité simulant un agent markovien confronté à un choc environnemental non-stationnaire. En réintégrant le calcul explicite de la divergence de Kullback-Leibler locale (D_KL) et la mesure directe de la latence de reconvergence post-choc (t2) sous le seuil opérationnel epsilon = 0,15 x H_max sur 450 simulations (n dans {4, 10, 20}, horizon fixe L_post = 500), l'indice d'Adaptation Émergente (A_e) met en évidence un compromis fondamental entre complexité dimensionnelle et contrainte de temps fini : le taux de reconvergence chute de 59,3 % (n = 4, pic A_e = 5,95 à F* = 0,66) à 16,0 % (n = 10, F* = 0,11) et 12,7 % (n = 20, F* = 0,04). Le statut épistémologique du modèle est rigoureusement délimité : falsifiable et reproductible dans son noyau computationnel, spéculatif dans son…
 
-### Stochastic maximal regularity of the Laplacian at the mixed endpoints
+### Minimum dissipation in Markov rings from relaxation and current fluctuations
 
-Serikov Dmitry · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Christian Balfagon · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25546556 | openalex | License unknown
+DOI 10.5281/zenodo.25583778 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546556
+https://doi.org/10.5281/zenodo.25583778
+
+We prove that the dissipation–coherence bound σ ≥ λ_I²/λ_R holds for every finite single-cycle Markov network with positive bidirectional rates whose slowest nonstationary mode is a complex pair −λ_R ± iλ_I with λ_I ≥ λ_R. Here σ is the steady-state entropy production rate in units of k_B. This settles, for single cycles in this regime, the spectral bound conjectured by Oberreiter, Seifert and Barato (Phys. Rev. E 106, 014106, 2022), which is known to fail for general networks. The threshold is exact. For every ratio 0 &lt; λ_I/λ_R &lt; 1 there is a finite ring that violates the bound. Further results: For λ_I ≥ λ_R, the sharp minimum of σ at fixed ring size, attained only by rings with uniform forward and uniform backward rates. A sharp bound from the counting statistics of a single edge at any nonzero principal counting angle, with no coherence threshold. Below the threshold, a reduction of the minimization at fixed size to finitely many candidates, with the exact transition for four sites. The proofs use a conformal representation of the spectrum, harmonic measure and Loewner evolution. The estimates are illustrated with published colloidal relaxation data and tunnelling rates from…
+
+### Neutral and charged edge modes: sharp cuts, de Sitter horizons and four spin-2 weights Spin-2 Technical Note III
+
+Sigurd Demos Oesterud · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25583699 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25583699
+
+We relate flat-cut lattice boundary records, conical-deficit entropy weights and de Sitter horizon edge modes for fields of integer spin s &gt;= 1 in D &gt;= 3 dimensions, with emphasis on spin 2. From the normal-plane SO(2) boost-charge master function we derive an all-spin identity: the de Sitter edge multiplicity of Anninos, Denef, Law and Sun splits into a neutral sector equal to the sharp-cut charge count and a charged sector whose dimension is the sharp-versus-smooth gap divided by 6. For massless spin 2 in D = 4 we separate four curvature weights (-10u, -22u, -16u and -46u, in scalar units u) that answer different questions. On the flat-cut side we give the canonical Proca split, a conditional-entropy rule with its adjacency condition, the local massive Fierz-Pauli flux, and smeared lattice convergence consistent with O(a^2) scaling of the variance ratio. We compare with Law's horizon edge fields, reconcile the D = 4 edge logarithm 16/3 on S^2, and give the N 0. The work is exploratory and concerns free fields on fixed backgrounds.
+
+### Explicit Crossover Thresholds and Rational Continued-Fraction Brackets for Log-Rice Bias in X-ray Grating Interferometry
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25583624 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25583624
+
+In X-ray grating interferometry, Men et al. (arXiv:2612.37197v1) formulated a log-Rice bias model in which the single-scan logarithmic amplitude shift is (1)/(2)(0,x_j) = (1)/(2)E_1(x_j) (following earlier Rician log-amplitude derivations by Salvador et al. and Tristán-Vega et al. and extending second-order Taylor-bias analyses by Ji et al. and Wang et al.). Men et al. established the contrast-retention threshold SNR_1,s ≥ √(-2(1-_0)) (giving 1.177 at 50%, 3.035 at 99%, and a 6.64× photon-count ratio) and an implicit absolute-bias criterion involving Γ⁻¹(0, ⋅), noting only that "the higher of the two thresholds sets the minimum." Here we work strictly within their high-SNR-reference log-Rice model (Eq. 9) and contribute three exact results. First, we derive the explicit crossover condition separating the contrast-limited and bias-limited regimes: contrast retention dominates if and only if 2δ − 1/N_(s) ≥ (1 − η₀)e^(x₀)E₁(x₀), yielding δ_(cross)(99%, N_(s) = 800) ∈ (15397, 15404) × 10⁻⁷ (≈ 0.001540) and critical fringe visibilities V_(s, crit) ∈ (0.1998, 0.2001) at δ = 1/500 and (0.5784, 0.5786) at δ = 1/100. Second, using the classical Stieltjes continued fraction for E₁(x)…
+
+### Do nine new black hole mergers together obey Hawking's area law? A test that does not decide
+
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25583126 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25583126
+
+In nine black hole mergers released on 16 December 2026, taken together with one common growth and one common final spin, the horizon area worked out with Kerr's formula is larger after the merger by 63 per cent (90 per cent range 23 to 104; a second program 73, 30 to 115); relativity expects about 50. The test does not decide: about one in twenty simulated groups of mergers whose area does not grow, and whose final hole does not spin, looks as good as the data (1.6 to 1.7 sigma). The area before the merger comes only from data that end well before the peak, the area after only from the fading tone of the new black hole. The rule was written before the nine events were opened and was changed three times before the opening. In its original form it did not allow the opening, because two of six controls had failed, and it would have given 0.24 sigma, also undecided. One failed control, GW150914, is explained: with settings close to the published ones the same data give 90 per cent, and 95 per cent with a start half a millisecond earlier, which was chosen afterwards. The weakness shown here belongs to this test of nine quiet events. It is no statement about published results; our…
+
+### A steady 47.9-minute clock in the X-ray source 1eRASS J071657.2-372826: an intermediate polar candidate
+
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25583064 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25583064
+
+Gaia DR4 5589261737965864832 (07 16 57.27 -37 28 25.6, magnitude 18.0, about 500 parsecs away) gets brighter and fainter every 47.89907 minutes. The TESS satellite saw it in eight sectors from 2019 to 2026, and one unbroken count of cycles fits all of them. Two separate programs agree, and photometry of Gaia, DECam and SkyMapper shows the same clock at the phase that TESS predicts. A weaker period of 109.07 minutes is present too, with lines at the differences of the two. What was known before: Gaia DR4 already classes the star as a cataclysmic variable, with probability 0.63, and the X-ray source at its place is in the ROSAT and eROSITA catalogues. Gaia DR2 and DR4 list periods of 17.4 and 21.4 minutes for it; TESS shows neither. Two clocks in one X-ray source are the mark of an intermediate polar, a magnetic white dwarf that pulls matter from a companion and turns faster than the companion goes round it. This is the best reading, but it is not proven, and the star is called a candidate: no spectrum and no X-ray pulse have been seen, and the paper lists five ways to read the two periods. An X-ray period of 47.90 minutes would prove the case. For observers the files contain an…
+
+### Triangular peg solitaire on 66 and 78 holes: the shortest solutions have 21 and 24 moves
+
+Megachesya · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25582917 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25582917
+
+In triangular peg solitaire a full board with one empty hole is reduced to a single peg by jumps, and a move consists of one or more consecutive jumps by the same peg. We prove that the shortest solution has 21 moves on the board with 66 holes (11 on a side) and 24 moves on the board with 78 holes (12 on a side). Previously only the bounds 19 to 28 and 21 to 29 had appeared in the literature, and solutions with 21 moves (66 holes, posted on 23 December 2026 while this work was being completed) and 25 moves (78 holes) had been posted online, without proofs that they are shortest. The lower bounds combine a short combinatorial argument with exhaustive computer searches. We also describe all solutions with 21 moves on 66 holes, determine the shortest length for all but three of its 66 starting vacancies, and show that the board with 91 holes needs 26 to 28 moves. The archive contains the paper with its LaTeX source, all programs, the logs of the computations, and the solutions. The result is computer-assisted and has not been peer-reviewed. The solution, the programs and the first version of the text were produced by large language models under the direction of the author; see the…
+
+### Nine Signs and the Lower Tail of Quadratic Rademacher Forms
+
+Xu Cao, Wenxuan Xiao · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25582798 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25582798
+
+For a centred quadratic form in independent fair signs, how small can the probability of a nonpositive value be? Eight signs force at least 3/16. Nine signs allow 47/256, already for a centred Gram matrix of rank four. The lower certificate at eight signs is an integer covering argument on the two parity classes of the antipodal cube. The upper example removes just one antipodal pair. Iterating this operation bounds the unrestricted constant by one minus the Kempner number. In the other direction each open sign of every nonconstant centred polynomial of degree at most two has probability greater than 3/40.
+
+### When Does a Gaussian Spectral Estimate Bound Dissipation?
+
+Xu Cao, Wenxuan Xiao · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25582785 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25582785
+
+A Gaussian process fitted to the exact two-time covariance of a Langevin particle can dissipate arbitrarily more than the particle. Four fully observed Cartesian coordinates and constant isotropic noise suffice. In the other direction, an exactly Gaussian stationary density of the full state makes the spectral estimate a lower bound at every driving strength, even when the paths are non-Gaussian. Equality characterizes affine drift. We quantify the contribution of the nonlinear current and construct near-equilibrium particles for which two-sided relative entropy and Fisher information tend to zero while the relative error of the sampled estimate diverges.
+
+### Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs
+
+Xu Cao, Wenxuan Xiao · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25582771 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25582771
+
+Does the matching polynomial of a biregular incidence graph inherit the inner spectral gap of its universal cover? We give a negative answer even when the incidence matrix itself satisfies a strict left-sided Ramanujan bound. For any fixed unequal degrees at least three and any prescribed finite girth, every sufficiently large admissible order admits a connected simple example with a positive proportion of matching roots a fixed distance inside the gap. The smaller degree two is exceptional. For a uniform random lift of a fixed biregular base the first squared positive matching roots instead approach the edge from above, with an Airy displacement of order m^(−2/3). A two-column recursion gives a direct finite witness independent of the asymptotic argument.
+
+### Extremal Eulerian Orientations and the Error in Pauling's Estimate
+
+Xu Cao, Wenxuan Xiao · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25582714 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25582714
+
+A uniformly oriented edge is seen at both its ends. How large an error does one make by treating the balance conditions at the vertices as independent? For simple regular graphs of every even degree we prove Schrijver's clique bound, with equality precisely for unions of cliques and a quantitative deficit away from them. We also bound the unavoidable error from below at fixed degree and give a two-sided comparison of the logarithmic error with a weighted count of simple cycles. The upper comparison is absolute for simple graphs. For unequal positive even degrees the error per vertex is at most (log h + O(1))/h, where h is their harmonic mean. The coefficient of log h is sharp. The finite-degree part of the clique bound uses integer certificates.
+
+### How many faint satellites of the Milky Way share the orbital plane of the classical ones? A count with Gaia DR4 motions
+
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25582476 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25582476
+
+About half of the ten bright "classical" satellites of the Milky Way orbit close to one plane and in the same sense. Whether this is a problem for dark matter models is debated. We ask which share of the faint satellites does the same, with the motions of Gaia DR4. Of 35 faint satellites that did not arrive with the Large Magellanic Cloud, 8.3 have their orbital pole near the normal of the plane, where chance gives 4.9 (p of 0.03 to 0.04 with simulated errors). The share that belongs to a plane is about 0.15, and below 0.38 (95 percent) if the plane is as thin as the classical one. The count depends on which satellites are assigned to the Cloud (p from below 0.001 to 0.25 over six published lists); the limit changes much less (0.29 to 0.50). From DR3 to DR4 the poles moved towards the plane, by an amount that random orbits reach in 3 to 4 percent of cases; this hint rests on three galaxies. The flat sheet of the classical satellites will thicken as fast as a sheet with random orbits. Recent simulations with dark matter (Magpie II, arXiv:2612.07677) give a share near 0.31, inside our limits. The faint satellites speak against neither side of the debate yet. What is not new: the…
+
+### Supernovae with a free zero point for each survey, as predicted from DESI DR2 and the microwave background, do not ask for a changing dark energy
+
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25582357 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25582357
+
+Galaxy maps (DESI), the microwave background and supernovae together seem to prefer a dark energy that changes with time. Part of this preference comes from comparing nearby supernovae of some surveys with distant ones of others. Here supernovae of different surveys are not compared: each of 20 survey codes has a free zero point. DESI DR2 and an acoustic prior from the microwave background, without supernovae, then predict 2,882 supernovae (3,010 light curves of Pantheon+ and DES-Dovekie) with a constant and with a changing dark energy (w0, wa). With a rule fixed beforehand, the supernovae favour the constant by ln B = -3.10 (-2.95 and -3.12 in two other programs). Of this, -1.8 comes from the best fits and -1.3 from the width of the prediction. Predicting one supernova at a time gives -1.7 +- 1.0; without phantom dark energy the result is 0.0. A weak change, w0 = -0.90 and wa = -0.34, fits as well as a constant and would mostly give negative values too. What is disfavoured is the strong change that DESI and the microwave background prefer on their own. This does not show that dark energy is constant. The result depends on the simulated selection correction of the DES supernovae:…
+
+### Visualizing 2D Circle Symmetry through Higher-Dimensional Rotations and Dimensional Projections
+
+Zaijian Aimer Sajul · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25581804 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25581804
+
+This expository note uses the circle x² + y² = r² to connect reflection symmetry, rotation in a higher dimension, the solutions of y² = x, and the definition of a 1-manifold. It claims no new theorems. Its aim is to show how these classical ideas fit together. An AI model was used in preparing this note; details are in the Acknowledgements.
+
+### The 111 periodic quasars of Graham et al. (2015) do not, as a group, follow their published curves in later data
+
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25581468 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25581468
+
+In 2015 Graham and colleagues listed 111 quasars whose light seemed to rise and fall regularly, as candidates for pairs of giant black holes. We read the published curve of each from their figure 8 and compared it with later measurements by Gaia (2014 to 2020) and ZTF (to October 2025). As a group the quasars do not follow these curves: a steady wave of the published size can be real in fewer than about 15 percent of them (95 percent confidence), one of half that size in fewer than about 30 percent. Pairs whose light is weaker and irregular are not tested, and nothing is said about any single quasar. The general conclusion is not new. El-Badry, Hogg and Rix (arXiv:2509.10601), Foustoul et al. (arXiv:2505.06656), Wu (10.5281/zenodo.24580702), Mathur (10.5281/zenodo.25107144) and Jadamba (10.5281/zenodo.25369904) reached it before for other lists or with other methods. New here are the published curve of every one of the 111 as a table (period, date of maximum, half amplitude, read twice), the test of these curves to October 2025, and limits for clocks that are not steady. The published periods are known only roughly: a perfect clock would be off its own published curve by…
+
+### Analytical Lossy Quantum-Noise, Pump-Depletion Compression, Reflection-Stability, and Multiplexed Qubit-Readout Capacity Bounds for Traveling-Wave Parametric Amplifiers
+
+I-Wei Tseng · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25581266 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25581266
+
+Integrating superconducting Josephson and kinetic-inductance traveling-wave parametric amplifiers (TWPAs) into large-scale quantum processors requires broadband near-quantum-limited amplification, yet dielectric attenuation, chromatic dispersion, pump depletion, and port impedance mismatches tightly bound achievable readout capacity. Within an idealized coupled-mode and dissipative Heisenberg-Langevin framework, this work derives five analytical theorems, combining closed-form bounds with implicit optimality conditions, that govern lossy gain ceilings, dispersion-engineered bandwidth enhancement, nonlinear compression limits, bidirectional reflection stability, and multiplexed qubit readout capacity. Evaluating spatially decaying pump coupling under distributed signal and idler attenuation yields a finite optimal amplifier length defined by an implicit condition, a strict analytical gain ceiling, an asymmetric-loss parametric threshold g_th = sqrt(alpha_s alpha_i), and, for a non-decaying pump (kappa_p = 0, g_0 &gt; alpha), a closed-form added-noise floor converging to (g_0 + alpha)/[2(g_0 - alpha)] photons---the symmetric-loss, long-amplifier limit previously obtained by Houde,…
+
+### Generating Orders and Mutually Independent Linear Rank Inequalities: Explicit Witnesses for Theorems 7.5 and 7.9 of textttarXiv:2507.10709v2
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25580672 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25580672
+
+Bérczi, Gehér, Imolay, Lovász, Padró, and Schwarcz (arXiv:2507.10709v2, Section 8, Open Problem 4, p. 47) ask whether alternative generating orders in the proofs of their Theorems 7.1, 7.5, and 7.9 yield essentially equivalent inequalities or genuinely new linear rank inequalities. We show that different generating orders can produce genuinely new, mutually independent inequalities by exhibiting explicit separating witnesses for Theorems 7.5 and 7.9, while finding no new inequality for Theorem 7.1 inside the enumerated move class. Specifically, we enumerate: (i) for Theorem 7.1 (U_(2, 3), 4 variables), all generating orders on X ∩ Y with at most one partial move and two full-row fills (exact count: 3 bounds; one gives Ingleton's inequality and the other two collapse identically to three-term sums of Shannon submodularity); (ii) for Theorem 7.5 (F₇, 7 variables), all 21 three-full-row completions from the intermediate state X₆ (exact count: 3 detect F₇⁻ at slack −1, yielding a σ-invariant inequality NF₇ of S₇-orbit size 2,520 that is mutually independent of the paper's inequality even modulo all 5,040 S₇-permutations and all 128⁴ subset-Ingleton inequalities); and (iii) for…
+
+### A brown dwarf candidate that circles two stars in Gaia DR4, and a second dark candidate with an open period
+
+Arhan Canli · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25580581 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25580581
+
+Gaia DR4 1990304238868416256 is a pair of small stars circling each other every 30 days. A dark body of about 26 Jupiter masses (23 to 28), a brown dwarf candidate, circles both every 684 days. Gaia's own mass table already lists it at 22 Jupiter masses, computed as if there were one star. No velocity measurement has confirmed it yet. Gaia DR4 743703484570197760, on Gaia's list of planet candidates as ASOI-07791, is a pair of stars circling every 7.6 days. We find that a dark body of 11 to 24 Jupiter masses goes around both, in an orbit longer than about 1,500 days. Whether it is a heavy planet or a light brown dwarf is open. Both outer orbits were published by Gaia. What is added here is a fit of the single positions and velocities together, by a second program written separately from the one that chose the stars, masses that count both stars of each pair, and tests of whether the third body is a hidden star: velocities, brightness, mean spectrum and 560 artificial triples with a star or white dwarf, none of which was called dark. The paper also explains why the test we had relied on before, the size of the inner orbit, proves nothing here: the lines of two stars melt together…
+
+### Exact Algebraic Structure of the Predicted Kagome Ashkin–Teller Equal-Distance Boundaries
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25580518 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25580518
+
+Peng, Yin, Hung, Jin, and Ji (arXiv:2612.07099v1, 2026) derived three equal-distance phase-boundary equations—their Eq. (18)—for the isotropic kagome Ashkin–Teller model from categorical data in the variables x = e^(4J) and y = e^(4K). Because that categorical construction is itself an approximation (for the Potts case in their Eq. (17), Peng et al. report deviations of order 10⁻⁴–10⁻⁵ relative to numerical estimates), Eq. (18) defines a predicted equal-distance boundary rather than an exact critical manifold. Here we establish the exact algebraic closure of those predicted boundaries, which we found not stated in the source paper. First, eliminating y along the 𝒜₀–𝒜₁ branch yields two cleared numerators G₀₂(x) and G₁₂(x) obeying the exact proportionality 3G₀₂(x) = 2G₁₂(x), proving that all three predicted branches meet at a single triple point (x_(tp), y_(tp)). Second, their common monic factor P_norm(x) = A(x) + B(x)√(3) is irreducible of degree 6 over Q(√(3)), with monic irreducible degree-12 integer norm M₁₂(x) = A(x)² − 3B(x)² ∈ ℤ[x]; all six Taylor derivatives of P_(norm) are strictly positive at x = 5/2, isolating a unique physical real root in (2.6163039563, 2.6163039564)…
+
+### Closed-Form Refined Plotkin Constants and a 4t - O(t^(2/3)) Asymmetric Lower Bound for Hamming-Weight Function-Correcting Codes
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25580309 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25580309
+
+Hareesh K. and B. Sundar Rajan (arXiv:2612.37558v1, cs.IT, 36 pp.) study function-correcting codes for binary asymmetric channels (AFCCs) protecting the Hamming weight function. Following their basic Plotkin bound (Theorem 4) and refined Plotkin bound (Theorem 5, which is capped below 3(t + 1)), they evaluate the pairwise constant S(M, t) for M = 2, 3 (Corollary 7, p. 23: S = t and S = 4t) and state in Remark 8 (p. 24, Section V-A) that "For M ≥ 4, we do not have a closed form for S." We make two main contributions and carefully situate them beside prior symmetric bounds. First, we establish the exact closed form S(M, t) = ⌊(3M² − 4M + (M mod 2))/4⌋(t + 1) − M(M² − 1)/6 for 2 ≤ M ≤ t + 2, which matches the exhaustive minimum in every tested case (16/16 small brute-force cases in the Python/C verifiers and 23/23 cases in the independent enumerator) and reproduces the Table V refined-bound column. Setting T = t + 1, we show that the refined Plotkin lower bound peaks at 3T - 2√(8T/3) + O(1) (rather than 3T - √(8T/3)), reaching 14,773 at t = 5,000 and 59,542 at t = 20,000. Second, using a weight-bucketed pigeonhole Plotkin argument, we prove an asymmetric lower bound of the form r ≥…
+
+### Exact All-Order Integrability Obstruction and the Stiff-EoS Case kappa = 1 for Resistive Electromagnetic Fields on a Bjorken Background
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25580241 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25580241
+
+Haddadi Moghaddam (arXiv:2612.28546v2, using v2 equation numbering throughout) analyzed resistive magnetohydrodynamics on a Bjorken background in Milne coordinates with equation of state P = κϵ, proving in Proposition 1 that for κ ≠ 1 the integrability condition I₁ = 0 holds only for constant rapidity profile c (using the u and u² terms of Eq. (6), expanded to u³). We complete this classification in three ways. First, starting directly from Eqs. (1)–(3), we derive the exact all-order closed form τI₁ = R_(even) + R_(odd)/G³, which agrees with Eq. (6) through u³ and has vanishing u⁴ and u⁶ terms. Second, we resolve the stiff-equation-of-state case κ = 1 omitted by Proposition 1: although I₁ ≡ 0 holds on the non-constant family c(η) = c₀exp (Ae^(±η)), the companion integrability condition I₀ is identically nonzero there, so Proposition 1's conclusion—only constant c is admissible—extends to κ = 1 as well. Third, we record the exact Abel Wronskian constants C_(m) in the integer-mode basis (m ≤ 12), the a = 1 Cauchy–Euler breakdown of the rescaling Eq. (15), and the elementary acoustic threshold q_(crit)² = (1 − κ)²/(4κ) following from Eq. (18) (linear-only scope; late-time attractor…
+
+### Universal Multiplicative Symmetry Closure: All-Dimension Torus T^n Classical Matrix-Valued Multiplicative Stam on Arbitrary Frequency Sets and All-Order, All-Algebra Operator-Valued B-Free Unitary Multiplicative Hardy Bimodule Stam via Non-Crossing Projection
+
+Nanjie Ma · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25580192 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25580192
+
+G21 preprint on universal multiplicative symmetry closure: all-dimension torus T^n classical matrix-valued multiplicative Stam on arbitrary frequency sets and all-order, all-algebra operator-valued B-free unitary multiplicative Hardy bimodule Stam via non-crossing projection. Python and Lean verification: 8/8 checks passed. Not externally audited.
+
+### Universal Linear-Heat-Flow Quantitative Entropy Power Inequality (EPI), Closed-Form Finite-Moment Mardia-Skewness Non-Gaussianity &amp; Free Non-Semicircularity Bounds, and Operator-Valued B-Free Semicircular Heat-Flow Monotonicity
+
+Nanjie Ma · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25580110 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25580110
+
+G20 preprint on universal linear-heat-flow quantitative entropy power inequality (EPI), closed-form finite-moment Mardia-skewness non-Gaussianity and free non-semicircularity bounds, and operator-valued B-free semicircular heat-flow monotonicity. Python and Lean verification: 8/8 checks passed. Not externally audited.
+
+### Non-homogeneous blow-ups of sphere-valued minimisers for energies close to the Dirichlet energy
+
+Bogdan Rubtsov · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25580059 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25580059
+
+Let u be a map from a domain in ℝ³ to the unit sphere that minimises an energy, and let p be a singular point. For the Dirichlet energy all limits of rescaled maps u(p + r_j x), r_j → 0, are homogeneous of degree zero, by the monotonicity formula. They have the form ±Rx/|x| with a rotation R, and the limit is unique. No such formula is known for general elliptic energies. We show that homogeneity and uniqueness can fail at every singular point of every minimiser, for energies arbitrarily close to the Dirichlet energy. The example is ∫|∇u|² + δW₁(u, ∇u) with an explicit polynomial W₁, quadratic in the gradient, and small δ ≠ 0. We also describe the behaviour near p: up to an error of order δ, u equals ±R(log|x−p|)(x−p)/|x−p|, where the rotation R turns with an explicit angular velocity of order δ that never vanishes. Consequently, for these energies no continuous quantity can be monotone in the radius at all singular points and constant only on homogeneous maps. The proof tests minimality with rotations of the values by an angle that depends on |x−p|. The energy is not invariant under rotations of space, and our results do not apply to the Oseen–Frank energy of liquid crystals.
+
+### Cycles of Arbitrary Period in Non-Ellipsoidal Heterogeneous Hegselmann–Krause Dynamics
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25579995 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25579995
+
+We prove the main conjecture posed in Section 6.3 (p. 12) of Proskurnikov and Zabarianska (arXiv:2611.21656v1): in any dimension d ≥ 3, a norm ∥⋅∥ on ℝ^(d) satisfies the five-agent escape criterion of their Proposition 4 for some (equivalently, every) integer minimal period m ≥ 2 if and only if ∥⋅∥ is not induced by an inner product (equivalently, its closed unit ball B is not an ellipsoid). Consequently, every non-ellipsoidal norm in dimension d ≥ 3 admits strict-inequality five-agent heterogeneous Hegselmann–Krause periodic orbits of every minimal period m ≥ 2 and coexistence of all minimal periods 2, …, M. The proof combines a Jordan–von Neumann reduction to d = 3, a first-order escape lemma for smooth balanced triples on bd (B), a planar intersection rigidity argument (Reidemeister, Ewald–Larman–Rogers, and Fubini/Coarea), central symmetry of half-height sections, automatic smoothness via Rockafellar subdifferential limits, and Olovjanishnikov's characterization of ellipsoids. We explicitly distinguish the algebraic identities and finite-norm witnesses verified by exact rational Python scripts and Pure Init Lean 4 from the continuum convex-geometric steps proved analytically…
+
+### Order-by-Interference Breakdown, Lower Variational Energy, and Extensive Saturation-Line Degeneracy on the Kagome Lattice
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25579682 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25579682
+
+Shen, Zhang, Lou, and Pan (arXiv:2612.25734v1) introduced three order-by-interference (OBI) conditions—(i) local frustration-freeness, (ii) exact partially disordered (PD) ground states, and (iii) no extraneous ground states—and established them on the triangular lattice at Γ = 3J_(⟂) (Eq. (7)). In their Discussion (p. 5), they ask whether the kagome analog at Γ = 2J_(⟂) (with candidate energy E = −NΓ²/(18J_(⟂))) is frustration free and whether its ground state is unique, explicitly qualifying this "provided no other process affects the flips and exchanges." We answer this proviso directly for the projected first-order kagome Hamiltonian H₁. First, direct A–B spin exchange acts as precisely that additional process and breaks condition (i) for every Γ, leaking out of the PD manifold with exact variance Var_(H₁)(Φ_(PD)) = N/24 at Γ = 2J_(⟂) (in units J_(⟂) = 1), verified explicitly on the 2 × 2 (N = 12, variance 1/2) and 3 × 3 (N = 27, variance 9/8) periodic clusters. Second, on the 2 × 2 periodic kagome cluster, a six-arrangement local block has spectrum {−1, −1, +1, +1, +1, +5} and yields an exact variational witness with Rayleigh quotient below −413/100 &lt; −4 = −(N/3)J_(⟂)…
+
+### A Cubic Counterexample to Symmetric Optimality in Modular Counting at MOD7 and Matching Power-of-Two Limits
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25579258 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25579258
+
+The cubic polynomial P₃(y, t) = S₂(t) + S₂(y₁, y₂, y₃) S₁(t) over 𝔽₂ beats all 16 symmetric polynomials of degree at most 3 in correlation with MOD₇ for every n ≥ 13 (and also wins at n = 9 and n = 11, while losing at n = 6, 7, 8, 10, 12). This refutes the cubic symmetric-optimality conjecture in Section 1.4.1 of Ivanov, Pavlovic, and Viola (arXiv:2311.09370v1) and refutes Conjecture 2 of Hosseini and Viola (arXiv:2612.35411v1) at degree d = 3 (the latter gave a degree-6 separation at MOD₃ in their Proposition 2). Because Ivanov–Pavlovic–Viola Theorem 5 settles d ≤ 2 for large n, d = 3 is the lowest degree at which a separation can hold for all large n. There is no conflict with Section 8 of Ivanov–Pavlovic–Viola, since the cubic part of P₃ is not symmetric. At MOD₇, the exact cyclotomic correlation ratio approaches 1.09355584636 as n → ∞ (reaching 1.0935558509 at n = 19). We also give exact finite-B separations for higher-degree families at actual moduli (MOD_(13, 14, 15, 31)), prove the matching upper bound over all Boolean functions for the power-of-two limit 2/(rsin (π/r)) with d ≥ r/2 (complementing the lower bound of Hosseini–Viola Lemma 3) together with the exact r = 4…
+
+### The Sharp Square-Root Steinitz Constant for the Real Cube
+
+Qian PENG, Peiwei Wu · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25579107 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25579107
+
+Every finite family of vectors in the real cube [−1,1]d admits distinct times in (0,1) such that, for every t in [0,1], the sum of the vectors placed by time t differs from t times the total by at most C√d in maximum norm. The constant is absolute and independent of the length, the multiplicities and the precision of the entries. For zero total this gives an ordering with all partial sums bounded by C√d. A row-deleted Hadamard matrix gives a matching lower bound up to an absolute factor. The proof decomposes the columns into groups with independently adjustable coefficients. A potential on nested subspaces bounds the total cost of changes in the conditional law of a signed coordinate. A single finite game combines the subdivisions, restricting the additional cost of interpolation to a small total rank near the boundaries.
+
+### Exact Deficiency Jumps and Counterexamples for Biocontrol Chemical Reaction Networks
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25579045 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25579045
+
+Banerjee, Goyal, Biswas, Verma, and Parshad (arXiv:2612.08546v1, December 2026) analyzed a generalized predator–prey biocontrol model with predator-dependent functional response and additional food ξ ≥ 0, cast the ratio-dependent (RD), Beddington–DeAngelis (BD), and Crowley–Martin (CM) specializations as deterministic mass-action chemical reaction networks (CRNs), and formulated Conjecture 1 asserting that operations O1 and O2 increase the Feinberg deficiency δ = n − ℓ − s by exactly 1. Within the canonical one-step polynomial CRN realization (s = 1/D(u, y)), we establish three results. First, any nonnegative-coefficient rational denominator D(u, y) satisfying Assumption (A4) (F_(x)(x, y, 0) &gt; 0 for all x, y &gt; 0) must satisfy deg_(u)(D) ≤ 1, so D(u, y) = P₀(y) + u P₁(y) with supports A, B ⊆ ℤ_(≥ 0) (). Second, setting U(A, B):= (B A) ∩ ℤ_(≥ 1), operation O1 (adding additional food ξ &gt; 0) changes the network invariants by Δ_(O1)(n) = 1 + 2|U(A, B)|, Δ_(O1)(ℓ) = |U(A, B)|, and Δ_(O1)(s) = 0, giving the exact formula Δ_(O1)(δ) = 1 + |U(A, B)|; consequently, Δ_(O1)(δ) = 1 holds if and only if B ∩ ℤ_(≥ 1) ⊆ A (and Corollary). Third, Conjecture 1 is false under both O1 and O2: the…
+
+### Happy Even Perfect Numbers: Exact Verification of the 52 Known Cases, a Digit-Frequency Model, and Power-of-Two Bases
+
+Kunwar Anand Singh · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25578918 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25578918
+
+This study determines which of the 52 known even perfect numbers are happy numbers in base 10. For each known Mersenne prime exponent p, let N(p) = 2^(p-1)(2^p - 1). Exact computation shows that precisely nine of the 52 known cases are happy, corresponding to p = 3, 5, 7, 107, 2281, 21701, 6972593, 20996011 and 42643801. The classification was verified by two exact-arithmetic methods: GMP/gmpy2 binary arithmetic followed by decimal conversion, and Python Decimal base-10 arithmetic. Both methods gave identical digit counts, digit frequencies and happy/unhappy classifications for every case, including the largest known case, which has 82048640 decimal digits. A digit-frequency model treating the decimal digits as independent and uniform predicts 7.57 happy cases with standard deviation 2.54. The observed nine cases are therefore consistent with this heuristic model. The paper also discusses the limitations of the model, including the nonzero leading digit, the final digit 6 or 8, and the mod-9 digit-sum checksum. The paper further proves a closed formula for the digit-square sum of N(p) in every power-of-two base 2^m. Every even perfect number is happy in bases 2 and 4. Among the…
+
+### BIT — From Log-Density Correlations and Primordial Gravity to Effective Domains: Alpha–Sigma, SE04, Hilbert and the Generative Path toward Modern Mathematical Physics (R11–R13)
+
+Quang Trịnh Bùi · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25578445 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25578445
+
+ENGLISH BIT — From Log-Density Correlations to the Generative Foundations of Mathematical Physics This release documents a methodological milestone of Boundary Information Theory (BIT), established on 23 December 2026 by Bùi Quang Trịnh, and consolidates the BIT–SEH R11–R13 research series. The central research direction integrates reciprocal Alpha–Sigma dynamics, SE04 logarithmic density correlations, primordial gravity-like response and effective Hilbert structures into a continuous generative path toward modern mathematics and physics. 1. Historical and Methodological Transition Earlier BIT research investigated generative dynamics through cells, grids, directional fragments, boundary formation and prescribed relational structures. These studies revealed a methodological limitation: configurations imposed at the beginning of a model may themselves be products of deeper generative processes. The revised approach therefore investigates the emergence of configurations from underlying correlations rather than treating prescribed configurations as primordial reality. This transition continues the BIT Source Ontology Framework of 17 October 2026 and the Causal Configuration…
+
+### Perfect sets and the Baire property for projective sets under I1
+
+Akin Intasupa · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25578104 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25578104
+
+We show that if there is an I1-embedding j : Vλ+1 → Vλ+1, then the subsets of Vλ+1 that are definable over Vλ+1 with parameters have two regularity properties. Results of this kind were known under the stronger axiom I0. First, every such set of cardinality greater than λ contains the range of a perfect embedding of ωλ. This answers a question of Dimonte, Iannella and Lücke. Second, let λ be the supremum of a strictly increasing sequence of measurable cardinals λi, and let Ui be a λi-complete ultrafilter on λi for i &lt; ω. Then for every such subset X of the product of the λi, there are sets Ai ∈ Ui such that the product of the sets Ai is contained in X or disjoint from X. This implies the Baire property that corresponds to diagonal Prikry forcing. It follows that under I1 no well-order of a set of more than λ many subsets of Vλ is definable over Vλ+1 with parameters. The proofs use only that for every n there is a Σ¹n-embedding of Vλ into itself, and we show that this hypothesis is strictly weaker than I1. We also prove level-by-level versions. For sets that are definable by a Σ₁-formula with parameters in Vλ+1, a Σ¹₃-embedding suffices for both properties, whereas an I2-embedding…
+
+### Dimension Frontiers for Counterexamples to Oertel's Mixed-Integer Centerpoint Conjecture
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25578004 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25578004
+
+Oertel conjectured in 2014 that every finite set S ⊂ ℤ^(n) × ℝ^(d) admits a mixed-integer centerpoint of depth at least 2^(−n)Γ_(d), where Γ_(d) = (d/(d + 1))^(d). Cheng and Kerger recently disproved this conjecture (arXiv:2612.36253v1), exhibiting counterexamples including (n, d) = (12, 5) and (14, 5) for the sharp bound and (209, 1178) for the asymptotic 2^(−n)/e bound. Building directly on their skewed-cut simplex-fibre construction, we establish four exact results. First, by introducing a weighted linear map τ_(w) on {0, 1}¹² with weights w = (2, 1⁹) and pairing it with a seven-row exact rational certificate verified via convexity in 1/d, we extend the n = 12 counterexample to every d ≥ 6. Second, we construct an explicit pure-integer counterexample at (n, d) = (16, 4) (hence for all n ≥ 16 at d = 4) using skew λ = 3/2, scaling 13: 7: 1, and m = 1770 tail fibres. Third, we prove an exact complete-square algebraic barrier showing that the three-skewed-cut simplex-fibre construction cannot refute Γ_(d) for any d ≤ 3 and any real skew λ &gt; 0; whether Oertel's conjecture itself holds for d ≤ 3 remains open. Fourth, we obtain low-n refutations of the asymptotic bound ℱ(S) ≥…
+
+### Exact Closed-Form Plotkin Lower Bound and Explicit Linear-Redundancy Construction for Asymmetric Hamming-Weight Function-Correcting Codes
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25577960 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25577960
+
+Building on Hareesh K. and B. Sundar Rajan's asymmetric function-correcting codes (AFCCs) for binary asymmetric channels (arXiv:2612.37558v1), we resolve both sides of the redundancy scaling for the Hamming weight function w_(H): 𝔽₂^(k) → {0, …, k} with total error budget t = t₁ + t₀ and T = t + 1. First, we prove an exact closed form for the integer minimization quantity S(M, t) in their refined Plotkin bound for all M ≥ 2 and all t ≥ M − 1: S(M, t) = ⌊(3M² − 4M + 1)/4⌋(t + 1) − M(M − 1)(M + 1)/6, achieved with equality by a two-cluster weight vector. Optimizing odd M≈√(6(t+1))-1 yields the asymptotic lower bound r_w(k,t_1,t_0)≥ 3t-(4√(6))/(3)√(t+1)+O(1) whenever k + 1 ≥ M, raising the analytic 2t baseline of Corollary 7 by +50%. Second, applying the constant-weight parity observation of their Construction 2 and Remark 6 to Construction 3 (weight modulo T) with complemented rows of the Sylvester–Hadamard matrix gives an explicit, deterministic parity family achieving r_(w)(k, t₁, t₀) ≤ 5t for all t ≥ 1 and k ≥ 1, strictly beating n_(λ)t for every t ≥ 3 when k ≥ 2t. To our knowledge, no prior work establishes this closed form for S(M, t) (M ≥ 4, t ≥ M − 1) or this universal…
+
+### An Antipodal Walk in the Flip Graph of Fair Necklace Bisections with k+1 Cuts
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25577843 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25577843
+
+Let N = x₁x₂⋯x_(n) be an open necklace whose beads are coloured with k ≥ 1 colours, each colour occurring a positive even number of times. For an integer r ≥ 0, the flip graph 𝒢_(r)(N) has as vertices all fair bisections (A, B) of N using at most r cuts, with two bisections adjacent when they differ by swapping one bead of A with one bead of B of the same colour. Alon, Grabarz, Grytczuk, and Wiȩcławska (arXiv:2612.09956, Section 4.6) conjectured that for every such necklace N, the flip graph 𝒢_(k + 1)(N) contains a walk from some fair bisection to its complement. We prove this conjecture for all k ≥ 1 and all open necklaces N (). The proof proceeds in three self-contained steps on the continuous configuration sphere S^(k + 1): (1) the Borsuk–Ulam theorem, compact metric quasi-component separation, and Tietze's extension theorem produce a connected antipodally symmetric component C = −C of the zero-set Z = F⁻¹(0) of the colour-imbalance map F: S^(k + 1) → ℝ^(k); (2) every admissible discrete rounding of any z ∈ Z has at most k + 1 cuts; and (3) the admissible rounding fiber ℛ(z) is a nonempty Cartesian product of Johnson graphs that is locally monotone along Z, forcing its…
+
+### Exact Analytical Bounds for 4 K Cryo-CMOS Qubit-Readout and Control Analog Front-Ends: Self-Heating-Coupled Noise Floors, Readout SNR--Dephasing Trade-Offs, Intermodulation Channel Packing, and Cooling-Power-Limited Qubit Scalability
+
+I-Wei Tseng · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25576752 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25576752
+
+Integrating cryogenic CMOS (cryo-CMOS) analog front-ends (AFEs) at the 4 K stage of a dilution refrigerator relieves the coaxial wiring bottleneck of large-scale quantum processors, yet circuit-level noise, linearity, and self-heating trade-offs are rarely coupled analytically to qubit readout fidelity and cryostat cooling capacity. We establish five closed-form analytical theorems governing 4 K cryo-CMOS qubit-readout and control AFEs under self-heating-coupled thermal and shot noise, dispersive back-action dephasing, frequency-division multiplexing (FDMA), and finite cooling power. Evaluating a nonlinear phonon-conduction self-heating model T_j^m = T_0^m + m R_{th,0} T_0^{m-1} P with transconductance law g_m = kappa P^beta proves that strong-inversion shot noise (beta = 1/2) forms a power-invariant floor, while thermal noise exhibits a unique optimum P* = [beta/(1 - m beta)] T_0 / R_{th,0} (reducing to P* = T_0 / R_{th,0} and T_j* = 2 T_0 at m = 1) and crosses a threshold m_crit = 1/beta beyond which conductance stiffening eliminates any finite thermal minimum. Incorporating dispersive measurement-induced dephasing Gamma_phi and qubit relaxation Gamma_1 yields an exact…
+
+### Boundary Rigidity on B^3 and Boundary Observability Calculus (BOC): Consolidated Series BIT-MICHEL-BR-001 to BR-005 (v1.0) / Tính Cứng Biên trên B^3 và Giải tích Khả kiến Xuyên biên (BOC)
+
+Quang Trịnh Bùi · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25576572 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25576572
+
+[ENGLISH]This Zenodo release consolidates five F5-sealed reproducible studies (BIT-MICHEL-BR-001 through BIT-MICHEL-BR-005) investigating boundary rigidity on curved conformal metrics on the 3-ball B^3 and initiating Boundary Observability Calculus (BOC) within Boundary Information Theory (BIT). Core Contributions:1. BR-001-F5 (M3, E4xD1): Exact finite-field F_p rank baseline (3 primes, 0 blind solenoidal modes at K=2,3) and Herglotz bypass thresholds (alpha_bypass = 0.741454, alpha_crit = 0.824361).2. BR-002-6K-F5 (M3, E4xD1): Curved B^3 Hamiltonian ray tracer with covariant gauge d_g^s alpha (RMS 2.1e-5 to 3.3e-5 vs. flat-gauge leakage up to 6,500x) showing global polynomials mask interior collapse via outer-shell rays.3. BR-003-F5 (M3, E4xD1): Localized C^2_c(B^3) bump basis revealing sharp Boundary-Distance vs. Lens Rigidity bifurcation: minimizing geodesic operator collapses 6/6 -&gt; 0/6 (sigma_min = 0) at eps = 0.65–0.72, while Lens Rigidity retains sigma_min in [0.1516, 0.2465].4. BR-004-F5 (M3, E4xD1): Transverse Jacobi determinant det J_perp(t) locating exact first interior conjugate-point onset at eps_conj = 0.20 (Radial Family A) and eps_conj = 0.18 (Non-Radial…
+
+### Mean-Trace Critical Periods and Spectral Lower Bounds for Bounded-Stiffness Brownian Gyrators
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25576011 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25576011
+
+We sharpen the critical-period question posed for bounded-stiffness overdamped Brownian gyrators in Section IV (p. 10) of Zhao and Xu (arXiv:2612.36089v1), without claiming a complete closed-form solution for the pointwise spectral constraint 0 1,for the weaker mean-trace constraint{1}{P}_0^P {1}{2}trK(t),dt ≤, which relaxes 0 2for every τ &gt; 1, and yields a quadratic work cap modeled on Zhao and Xu's Eq. (41). For the pointwise spectral constraint 0 &lt; K(t) ≤ κI, a second radial hyperbolic metric with Gaussian curvatureK_{rad}(r) ≤ -{1}{2}produces the golden-ratio boundP_{spec}() = {4πγ,φ^{5/2}}{(-1)}(φ = (1+{5})/2), giving the combined lower bound max P_(trace)(τ), P_(spec)(τ) with exact crossover at_* = ({2φ^{5/2}}-1)^2 ≈ 2.4988. Explicit small-circle constructions match the lower bound asymptotically as τ → 1⁺ (at the golden point, constant ϕ^(5/2)) and as τ → ∞ (via the trace-optimal witness, constant 2πγ/κ). Between these limits, our sampled numerical comparison gives an upper-to-lower-bound ratio at most 1.6450 near τ_(*); this intermediate gap is numerical rather than proved. All algebraic identities, rational curvature margins, trap positive-definiteness checks, and…
+
+### Competing Quotient Dimensions in Private Zero Testing
+
+Junho Yeo · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25575654 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25575654
+
+For a prime p, we test whether a vector in the d-dimensional space over the field of p elements is zero by sampling a linear quotient. The budget K charges the size of the quotient once for each distinct kernel of positive mass. For K ≥ pd, the optimal worst-case detection probability Δ is the largest minimum weighted support of a nonzero word among affordable linear codes of dimension d with probability weights. The block dimensions may vary. For fixed excess b=⌊K/p⌋-d ≥ 0 relative to the threshold pd, we express 1/Δ as the minimum of finitely many rational affine candidates in d. Each candidate is defined on a singleton or an integer ray, possibly restricted to one parity when p=2. We construct the candidates in parity-check spaces of dimension at most b and determine the eventual slopes. In the binary case we evaluate the first ten widths starting at K=2d and show that for b=4 and d ≥ 9 all detection-optimal laws give the same multiset of probabilities on their distinct positive-mass kernels. For odd primes we obtain exact values in a range where b may grow with d. In dimension three, translated parabolas show that for every prime p ≥ 23 all detection-optimal laws use both…
+
+### Finite Free Multiplicative Fisher Information and Unconditional Proof of the General Degree-2 and Degree-3 Finite Free Multiplicative Stam Inequalities via Dual-Symmetric Schur Decomposition and Exact Discriminant Rationalization
+
+Nanjie Ma · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25574853 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25574853
+
+This preprint presents finite free multiplicative Fisher information and an unconditional proof of the general degree-2 and degree-3 finite free multiplicative Stam inequalities via dual-symmetric Schur decomposition and exact discriminant rationalization. Supplementary materials include Python and Lean verification artifacts (8/8 checks reported). This work has not been externally audited.
+
+### Exact Shadow-Bound Refinements and Proof Verification for Approximate k-Uniform Quantum States
+
+Henry Chan Jung · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25574656 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25574656
+
+We present an exact-integer verification and analytic refinement of shadow-inequality bounds for approximate k-uniform n-qudit states of local dimension q, targeting Ning, Shi, Zhang, and Ling (arXiv:2612.31922v1, submitted December 19, 2026). We keep this study strictly separated from the sibling Scott-type work arXiv:2612.27314. Four results are established using pure-integer arithmetic and complete analytic proofs, paired with a standalone pure-Init Lean 4 formalization (textually audited for zero sorry/admit/axiom). First, we give a complete all-odd-k hand proof showing that applying Ning et al.'s Lemma IV.1 at the sub-threshold index i = k − 1 1), achieving ratios up to 2565/58 at (q, n, k) = (2,100, 45) and 47 at (3, 99, 47) and (4, 97, 47). Second, for even k, optimizing over smaller even shadow indices i 3q for q ≥ 3 (and exact equality 6 = 3q for q = 2). The conclusion of Lemma V.7 remains intact in all 242/242 independently tested parameter tuples, even though the unnormalized factor 4q − 2 − (q − 2)i is negative in 55 of those 242 cases. Fourth, we independently reproduce Ning et al.'s all-n exception sets {4, 8, 21, 38} for q = 4 (Lemma V.2) and {4, 9, 23, 37, 51} for…
+
+### Skew Schur equivalence classes of ribbon inflations
+
+John Shields · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25574644 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25574644
+
+We determine the entire connected skew Schur equivalence class of a ribbon inflation by an asymmetric shell with positive collars and a connected, nonempty, zero-free proper corner. Every connected diagram with the same function has a unique representation as an inflation of an equivalent coarse ribbon by one of the two global inner orientations. Thus the class has twice the cardinality of the classical ribbon class. Whole-power recognition first determines the diagram obtained by simultaneously erasing all common boundary flags. The constant coefficient of the coherent unit polynomial then restores the original cuts to the period grid, and an injective substitution determines the coarse equivalence. Independently, two whole comparisons recognize literal opposite splice powers among connected zero-free diagrams whose signed proper coefficients are a prescribed power of the shell's signed proper coefficient.
+
+### Recognition of connected skew diagrams from the normalized Jack first jet
+
+John Shields · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25574530 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25574530
+
+The value and first derivative at \(\alpha=1\) of a normalized stable skew Jack symmetric function determine every nonempty connected skew diagram up to translation and a half-turn. We normalize by the coefficient of the lexicographically leading monomial, obtaining the same function in either standard convention. Consequently two such diagrams have proportional skew Jack functions at generic parameter exactly when they agree up to these motions. The value at one is the skew Schur function, which permits independent half-turns of factors in a marked composition. For diagrams with the same Schur function we express the difference of their derivatives, modulo scalar multiples of that function, by transfers between two boundary positions in the Jacobi–Trudi determinant. In a fixed ordered marked composition with asymmetric connected inner diagram, the normalized derivative distinguishes distinct connected Schur-equivalent outers, even opposite orientations of one outer.
+
+### Axisymmetry of exactly quasisymmetric magnetic fields without a magnetic axis: vacuum, force-free and sheared equilibria
+
+Fumito Chiba · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25574478 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25574478
+
+Quasisymmetric magnetic fields confine charged particles in the same way as axisymmetric ones, and they are a design target of modern stellarators. It has been expected since the work of Garren and Boozer that a magnetohydrostatic equilibrium with exact quasisymmetry must be axisymmetric. The recent proofs of this for solid tori start from the magnetic axis. We prove rigidity theorems for toroidal shells, regions of nested toroidal flux surfaces that need not contain a magnetic axis. The shell may be arbitrarily thin, and no closeness to a symmetric field is assumed. (A) A vacuum field with exact quasisymmetry on a toroidal shell is axisymmetric, for every rotational transform; in particular, exact quasi-helical and quasi-poloidal symmetry do not occur in vacuum. (B) A real-analytic equilibrium with a non-constant rotational transform is axisymmetric if the strength of the field is quasisymmetric. (C) A real-analytic force-free field, curl B = λB with λ constant on each flux surface, that is quasisymmetric in the strong sense is axisymmetric, for every rotational transform. As a consequence, an exactly omnigenous equilibrium with a non-constant rotational transform is…
+
+### Optimal Square-Root Refutations of Parallel Quantum Composition for Total Boolean Functions
+
+Qian PENG, Peiwei Wu · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25574268 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25574268
+
+Consider the minimum product of the outer and inner quantum query depths over all fixed divisions of a batch of p queries. The true depth of a Boolean block composition lies between this minimum divided by a constant times √p and a constant times the minimum. Both inequalities hold with promises and without any bound on arities or depths. Total Boolean functions of polynomial arity with bounded inner depth attain a ratio of order √p. Two outer functions of equal arity have identical integer depths at every width from 1 through p. After composition with the same inner function their depths differ by a factor of order √p. The optimal worst-case multiplicative error of an estimate based on the two individual depth profiles is of order p1/4. For inner OR on p bits the maximal gap has order p1/4. Ordinary binary addresses in the parity and pointer construction give a gap of order p1/4/√(log(2p)). A monotone construction on dense tables gives a gap of order √p/log p simultaneously for deterministic, randomized, exact quantum and bounded-error quantum queries, with at most p inner bits. Joint query masks characterize composition depth. The fixed split is tight for linear inner speedup…
+
+### The generalized Fermat equation x^4 + y^5 = z^p
+
+Fumito Chiba · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25569827 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25569827
+
+We prove that the generalized Fermat equation x^4 + y^5 = z^11 has no solution in pairwise coprime nonzero integers, and that for every prime p ≥ 7 the equation x^4 + y^5 = z^p has none under explicit local conditions (for example, when 3 does not divide yz and 11 does not divide x). These are cases of Beal's conjecture, proved here by the modular method without assuming any conjecture. Relation to later work. After this work was completed, OpenAI released a Lean proof of Beal's conjecture (15 December 2026), which implies these non-existence statements. We checked that formal proof independently (https://doi.org/10.5281/zenodo.25244424). The proof given here is different and does not use it; the paper is made available for its method. Abstract. We study the equation x^4 + y^5 = z^p, for primes p ≥ 7, in pairwise coprime nonzero integers. Our Frey object is the rank-two hypergeometric motive h(t) = H((1/4, 3/4), (1/5, 4/5) | t) over K = Q(√5) at t = −y^5/x^4; it is realised by the Jacobian of the Frey hyperelliptic curve of signature (2, 5, p). We prove that h(t) is modular for every such solution, we determine its conductor at 2 and at √5, and we eliminate the Hilbert newforms…
+
+### Generative Structural Theory v3.127 — Six Remaining Orders and Two Endpoint Inequalities for Five Binary Forms of Degree Nine
+
+Koji Okino · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25560015 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25560015
+
+Consider five distinct real binary forms of degree nine, including zero, with gcd one. Suppose the gcd of their ten triple Vandermonde products has degree greater than 18. When exactly two quadratic splits have double roots, we exclude the unique reflection-invariant order by evaluating three identities at both double roots. Six signed orders remain in three reflection classes. Exactly one of I and L and exactly one of N and O must be doubled. For the resulting split degrees, a complex scale fiber of length three satisfies u² ≠ v² and x ≠ y. This includes nonreduced fibers. If the auxiliary affine polynomial h is constant, the same length assumption also gives xq ≠ yp. The existence of a real realization remains open.
+
+### Recovering connected skew diagrams from Macdonald and Hall–Littlewood coefficients
+
+John Shields · 2026-12-24 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25512010 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25512010
+
+We recover a tight connected skew diagram of known area \(n\) up to translation and a half-turn from monomial coefficients of its stable Macdonald function at unknown common scale. If one dimension is at most \(b\), without specifying which, \(\exp(O(b\log(b+1)))\) fixed queries suffice independently of area. Without a dimension bound, \(O(n)\) adaptive queries test constant positive overlap of adjacent columns and recover the diagram on acceptance, in particular for every ribbon. Both results use only the first transverse jet on the generic diagonal with a unit multiplier. For generic Hall–Littlewood functions \(O(n^2)\) adaptive queries suffice under the same overlap and specified unimodal, rectangular or nested height conditions. Both adaptive algorithms take polynomial bit time apart from oracle and input costs. For width at most two and \(n\ge4\), two generic queries in either family are optimal.
+
+### Mathematical Modeling and Stability Analysis of Tomato Yellow Leaf Curl Virus Dynamics
+
+Imtiaz Ahmad, Sunbal Bibi, Mubeen Ahmad, Dragan Pamucar, Nigar Ali, Hadeeqa Bibi, H. Mehmet Baskonus · 2026-12-24 · Boletim da Sociedade Paranaense de Matemática
+
+DOI 10.5269/bspm.86075 | openalex | License cc-by
+
+https://doi.org/10.5269/bspm.86075
+
+An epidemiological study using mathematical modeling of the spread of Tomato Yellow Leaf Curl Virus is essential for worldwide food security to determine the mechanisms by which vector-borne viruses spread in a tomato crop. This study deals with modeling of transmission dynamics in which we divided tomato plants into three groups: healthy or susceptible, infectious, and recovered or resistant. We considered transmission mechanisms between plants and the spread of the virus through insect vectors because, in reality, the spread takes place via many pathways. Moreover, the model included logistic growth for the vector population to give a biologically meaningful situation to real-world scenario. We compute the basic reproduction rate $R_0$ with the aid of the next-generation matrix method. Through analysis of the sensitivity of the stability of the two equilibria, we prove that the disease-free equilibrium point is locally asymptotically stable under the condition $R_0 1$. Sensitivity analysis of the model to its parameters was done to identify the parameters that play a very important role in the spread of disease and to check the sensitivity of the equilibrium to the variation of…
+
+### Mathematical Modeling of Psychological Disorder Using Modified Euler Method Approach
+
+Eiman, Altaf Khan, Sehra, Kamal Shah, Khaled Naseralla, Thabet Abdeljawad · 2026-12-24 · Boletim da Sociedade Paranaense de Matemática
+
+DOI 10.5269/bspm.86062 | openalex | License cc-by
+
+https://doi.org/10.5269/bspm.86062
+
+A psychological disorder also known as a mental disorder, is a condition that involve clinically significant disturbances in thoughts, emotions, or behavior that cause distress in daily functioning. The World Health Organization (WHO) estimates that in $2021$, nearly $1.1$ billion peoples worldwide were living with a mental disorder [1]. The most common disorder is the anxiety and depressive. keeping in mind in how it affects real-world decision making in this research work, a psychological disease model is deduced by using the Caputo fractional order derivative. On the use of fixed point analysis, existence of solution is demonstrated. Moreover, with the help of modified Euler method, numerical simulations are performed and results have demonstrated graphically by taking various fractional orders.
+
+### Contact geometry in infinite dimensions
+
+Fraser Aidan Kelvin Sanders · 2026-12-24 · Geometric Mechanics
+
+DOI 10.1142/s2972458926500073 | openalex | License cc-by
+
+https://arxiv.org/pdf/2512.15389
+
+We generalize the theories of cosymplectic, contact and cocontact manifolds to the infinite-dimensional setting and calculate model examples of time-dependent and dissipative Hamiltonian systems.
+
+### Fast and robust implementation of three-qubit quantum gates via an auxiliary level of Rydberg atoms
+
+Guan-Qiang Li, Ya-Feng Xue, You-Jiao Dong, Chun-Yang Ren, Ping Peng · 2026-12-24 · arXiv
+
+DOI 10.1103/ldqg-xtyn | arxiv | License unknown
+
+https://arxiv.org/abs/2612.40177v1
 
 Abstract unavailable.
 
-### De Sitter space inside the horizon, or unbounded curvature: a dichotomy for almost every surviving observer
+### Empirical constraints on cosmic-ray scattering in NGC 1333 from dust polarisation
 
-Dmitrii Iarochkin, Aleksandr Mamleev, Artem Solganik, Egor Yurov · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Szu-Ting Chen, Ellis R. Owen, Alison M. W. Mitchell, Shih-Ping Lai, Sheng-Jun Lin · 2026-12-24 · Astronomy and Astrophysics
 
-DOI 10.5281/zenodo.25546476 | openalex | License cc-by
+DOI 10.1051/0004-6361/202664101 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546476
+https://doi.org/10.1051/0004-6361/202664101
 
-Consider a four-dimensional vacuum spacetime with positive cosmological constant and a compact Cauchy surface. No symmetry, smallness, expansion or completeness is assumed. We follow the freely falling observers that start normal to this surface, remain length maximizing for ever, and whose volume element keeps growing at the de Sitter rate. For almost every such observer at least one of two things happens. Either the metric converges smoothly and exponentially to de Sitter space in the ball of radius 0.9/H about the observer, or the curvature near the observer is unbounded. So bounded curvature leaves no hair; nothing is assumed on derivatives of curvature or on completeness of geodesics. If two derivatives of curvature are controlled, one sequence of times is enough, and the average time that observers without a de Sitter limit spend at a given curvature scale has a bound that depends on the spacetime only through its initial expansion. If these observers have positive measure, they reach almost all late volume. They do if the Cauchy surface expands, its normals are complete, and its Yamabe invariant is negative, given a quoted theorem on mean curvature flow. Whether curvature…
+Cosmic rays (CRs) regulate molecular-cloud ionisation and chemistry. Gyro-resonant scattering by magnetic fluctuations sets their mean-free path and, on larger scales, their effective diffusion coefficient. However, coefficients inferred from CR distributions averaged over cloud to Galactic scales leave the local magnetic structure unresolved. We used the magnetic-field structure of NGC,1333 and its embedded protostellar core IRAS,4A to estimate local CR scattering rates and effective diffusion coefficients, D(E), and examine their variation with the environment and scale. We analysed JCMT/POL-2 maps of nine NGC,1333 regions and ALMA Band 7 maps of two IRAS,4A regions. We estimated plane-of-sky field strengths using the Davis--Chandrasekhar--Fermi method and derived fluctuation spectra from polarisation-angle structure functions. Where these spectra are sufficiently constrained, we applied quasi-linear gyro-resonant theory to calculate pitch-angle scattering rates and D(E). The measured fluctuations constrain scattering over proton energy intervals of approximately 0.21--4.2 PeV in NGC,1333 and 8--45 TeV in IRAS,4A. At representative energies within these intervals, D(E) spans…
 
-### Two Hundred Sixty-One Transitions: Crossing Order 6000, Reset Width Records 36 and 37, Pre-Jump Peak 183, and Quadruple Period-121 Run
+### Probing the inner disks of previously unresolved Herbig stars with near-infrared interferometry
 
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Anuroop Dasgupta, Aaron Labdon, Miguel Vioque, Abigail J. Frost, Evgenia Koumpia, et al. · 2026-12-24 · Astronomy and Astrophysics
 
-DOI 10.5281/zenodo.25546431 | openalex | License cc-by
+DOI 10.1051/0004-6361/202663040 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546431
+https://doi.org/10.1051/0004-6361/202663040
 
-We extend exact rational certification of the finite-difference breakdown staircase to o = 252–261, covering all 261 jump transition pairs (m_(o) − 1, m_(o)) and the starting boundary (6, 2) up to m₂₆₁ = 6229 (crossing m = 6000 at o = 252, m₂₅₂ = 6012). Intermediate non-jump orders are not certified here and are separated explicitly as Conjecture 4. Four new structural features emerge across this window. First, after the seventh period-145 macro-block (Block 45), the staircase completes a quadruple period-121 run across Blocks 46–49 (m₂₄₁ − m₂₃₆ = m₂₄₆ − m₂₄₁ = m₂₅₁ − m₂₄₆ = m₂₅₆ − m₂₅₁ = 121), bringing the 49 closed macro-blocks to 73 → 97³ → 121¹⁰ → 145 → 121⁵ → 145 → 121⁴ → 145 → 121⁴ → 145 → 121³ → 145 → 121⁴ → 145 → 121⁴ → 145 → 121⁴. Second, the reset width breaks its previous record L_(res)(231) = 35 twice in succession, hitting L_(res)(252) = 36 (m = 6012, [13460, 13495]) and L_(res)(257) = 37 (m = 6133, [13731, 13767]), while recording a fifth occurrence of L_(res)(258) = 33. Third, the pre-jump window width sets a new peak L_(pre)(257) = 183 (passing 180 at o = 252,253) and logs three further strict −1 decreases at o ∈ {254,258,260}, raising the cumulative drop count to…
+The inner regions of protoplanetary disks around Herbig stars, where dust sublimates and terrestrial planets may form, need the milliarcsecond resolution of long-baseline near-infrared interferometry. Previous surveys concentrated on the best-studied Herbig stars, so much of the population has no resolved constraint on its inner disk. We present a near-infrared interferometric survey of 13 Herbig stars whose inner disks had not been resolved. We characterise their sizes, morphologies, and multiplicity, search for resolved Brγ emission, and test the size-luminosity relation of brighter Herbigs. We observed eleven targets (d = 268--465,pc) with VLTI/GRAVITY in the K band (R ≈ 500) and two with CHARA/MIRCX-MYSTIC. We modelled squared visibilities and closure phases with PMOIRED , derived companion detection limits, searched acquisition images for wide companions, and modelled the Brγ line. All 13 targets are resolved, with R_ companion of HD 287823 at 808,au; upper limits on the rest span 44--429,M_ of 0.36--4.1,au across L ≈ 4--240,L_⊙. Most lie above the sublimation radius by factors of 3--20; for targets not fully resolved at our longest baseline, stellar flux fraction and disk…
 
-### The Quartic Interior Gap at Hub Degree h=8: Refuting Uniform Positivity for Isolated Degree-2 Inclusion Switching and the Exact Tie R1^((8,14))(3)=R1^((8,14))(4)=63/68
+### Constraining the radio spectral energy distribution of active and star-forming galaxies in the COSMOS field
 
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Loukas Doukas, E. Vardoulaki, Timothy Shimwell, Shuowen Jin, Krešimir Tisanić, Mark T. L. Sargent, Leah K. Morabito, F. Bertoldi et al. · 2026-12-24 · Astronomy and Astrophysics
 
-DOI 10.5281/zenodo.25546386 | openalex | License cc-by
+DOI 10.1051/0004-6361/202662897 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546386
+https://doi.org/10.1051/0004-6361/202662897
 
-A recent exact analysis of isolated degree-2 inclusion switching 𝒟₁^((h, c)) = (h, c, c + 1) ↔ 𝒟₂^((h, c)) = (2, h, c, c + 1) established that h = 6 is the minimum hub degree with a non-empty left-drop window q_(h)⁽¹⁾(c) &gt; 0 and certified all-positive shifted-polynomial certificates for all 10 ≤ c ≤ 19 at h = 6. That study left open whether uniform positivity of the shifted certificates P₁^((h, c))(u), P₂^((h, c))(u) in u = a − 3 holds across the entire left-drop window for every hub degree h ≥ 7. Here we settle this question in the negative and locate the exact threshold. At h = 7, all 22 weights in 10 ≤ c ≤ 31 still yield strictly positive monic certificates (degrees 16 through 58, 44 certificates). At h = 8, however, the left-drop window 10 ≤ c ≤ 45 splits into two disjoint islands separated by a bounded interior gap where R_(i)^((8, c))(3) ≥ R_(i)^((8, c))(4) and the minimum shifts to â = 4. We explain this splitting by deriving the exact quartic polynomials r_(h)⁽¹⁾(c), r_(h)⁽²⁾(c) governing R_(i)^((h, c))(4) − R_(i)^((h, c))(3), obtained from the exact factorization identity W(d,4)W(c,3)-W(d,3)W(c,4)=(d(d-1)c(c-1))/(144)(d-c)(cd+4(d+c)+10). For h = 8, the interior gap is c…
+We constructed the average radio spectral energy distribution (RSED) for active galactic nuclei (AGNs) and star-forming galaxies (SFGs) in the COSMOS field, using new LOFAR observations at 144,MHz, with a median root mean square (rms) of sim100,μJy,beam-1 and an angular resolution of $, together with multi-frequency radio observations from GMRT at 325 and 610 MHz and the VLA-COSMOS surveys at 1.4 and 3,GHz. The AGN sample comprises radio-excess AGNs (RxAGNs), selected via excess radio emission relative to star formation (SF), within 0 łeq z łeq 4 and 24 łeq 10 (L_ 1.4, GHz , -1 ) łeq 26. The SFG sample consists of highly SFGs (HSFGs) with $ ̊m SFR ≥ 100,M_⊙, ̊m yr ^ -1 $ in the redshift range 0.3 łeq z łeq 4. We constructed a value-added 144,MHz source catalogue, classifying sources as resolved or unresolved relative to the synthesised beam. Flux densities were normalised at fixed rest-frame frequencies of ν = 5.4 GHz for RxAGNs and ν = 5.7 GHz for HSFGs, via a source-by-source interpolation between the 1.4 and 3,GHz measurements. The normalised flux densities (S_ν ∝ ν^ -α ) were fitted with a broken power-law (BPL) model, with break frequencies of ν_ ̊m b = 4.0^ +0.5 _ -0.5 ,GHz…
 
-### Free-Exterior Analytic Deprojection for Spherical Mass-Sheet and Force Identifiability
+### Prevalence of radio active galactic nuclei in galaxy groups since z=3.5 in the COSMOS-Web field
 
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Francesco Ubertosi, I. Delvecchio, Isabella Prandoni, G. Toni, G. Zamorani, E. Daddi, Myriam Gitti, M. Sargent et al. · 2026-12-24 · Astronomy and Astrophysics
 
-DOI 10.5281/zenodo.25546365 | openalex | License cc-by
+DOI 10.1051/0004-6361/202662500 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546365
+https://doi.org/10.1051/0004-6361/202662500
 
-We remove the fixed-exterior assumption from finite-aperture spherical mass-sheet and force identifiability theorems by constructing an explicit holomorphic continuation of the interior gravitational potential perturbation from projected lensing and kinematic records. Against a uniform gravitating ball baseline, any finite signed spherical exterior mass variation enters the truncated Abel inverse through a family of exterior shell kernels whose upper-boundary real part is exact and whose imaginary part decays uniformly as O((1+log x)/√(x)). This boundary law yields four sharp results: (i) for any real positive power-law tracer ν(u) = (1 − u)^(p) (p &gt; 0), simultaneous mass rescaling and projected quadratic addition are mutually exclusive under arbitrary finite signed spherical exterior variation, with pure scaling realizable by positive distribution functions for all p &gt; 1/2; (ii) for noninteger p ∉ ℤ and exterior mass changes of bounded radial support (or superalgebraic tail decay), the remaining pure quadratic sheet is also excluded via the nonvanishing exterior phase sin (πp) ≠ 0; (iii) for a truncated exponentially tapered tracer ν(u) = (1 − u)^(n)e^(−μu) (or positive finite…
+Radio active galactic nuclei (AGNs) are key tracers of kinetic feedback from supermassive black holes. Although the dependence of their triggering on host stellar mass is well known, the impact of the large-scale environment across cosmic time is poorly understood. We investigated the role of the environment ̊m M_⊙ łeq11.4), radio luminosity (22łeqłog L_ 1.4 , ̊m -1 łeq26), and redshift (0.1łeq z łeq 3.5). We combined the VLA-COSMOS 3,GHz Large Project with the COSMOS-Web galaxy and group catalogs, selecting radio-excess AGNs and building radio luminosity functions (RLFs) and radio AGN fractions separately for sources in galaxy groups (124 radio AGNs) and in the field (405 radio AGNs) from the total of 20203 galaxies and 1678 galaxy groups. We fit the RLF to derive the cosmic evolution of radio AGNs in different environments, and we provide a new parametric description of the radio AGN fractions as a function of environment, M_*, L_1.4, and z. In addition to confirming the previously known positive correlation of radio AGN fraction with host M_* in both galaxy groups and in the field, more importantly we find that the activation of a radio AGN in galaxy groups is enhanced…
 
-### Exponential Mixing at Zero Topological Entropy
+### Physical conditions and chemistry of the gas toward Sgr C
 
-Joshua Paik, Yitzchak Shmalo · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
+Jairo Armijos-Abendaño, Sergio Martín, Denise Riquelme, Rolf Güsten, Víctor M. Rivilla, Miguel A. Requena-Torres · 2026-12-24 · Astronomy and Astrophysics
 
-DOI 10.5281/zenodo.25546127 | openalex | License cc-by
+DOI 10.1051/0004-6361/202659773 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25546127
+https://doi.org/10.1051/0004-6361/202659773
 
-A smooth diffeomorphism of the three-sphere can have zero topological entropy, no periodic points and exactly two ergodic probabilities, one exponentially mixing at every order. We classify the possible Lyapunov spectra and obtain matching bounds on word counts and the largest word probability in the symbolic construction. For a smooth flow, exponential mixing of a nonatomic flow-invariant probability forces positive entropy. For each admissible spectrum the supremum of rates is the Hölder exponent times the smaller magnitude of the two extreme exponents. One diffeomorphism realizes every strictly smaller rate. We compare the mass of an orbit ball at any exponential precision with the mass of an ordinary ball at the same scale, including in the presence of zero exponents.
-
-### Pitman efficiency of multivariate rank tests based on optimal transport: bounds for general distributions
-
-Bogdan Rubtsov · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25545535 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25545535
-
-Rank tests based on optimal transport are distribution-free in every dimension d. Lower bounds of Hodges–Lehmann and Chernoff–Savage type for their Pitman efficiency relative to Hotelling's T2 are known for special classes of laws, and Huang and Sen (2025) ask whether they hold more generally. We answer this for location shifts and all laws with finite variance and finite Fisher information. The answer depends on whether the data are standardised and on the reference law of the ranks. Without standardisation there is no positive bound if d ≥ 2. If the pooled sample is first whitened by its covariance matrix, the level remains exact, and the efficiency is at least 1 for normal scores and more than 0.648, the best constant valid in all dimensions, for the spherical uniform reference (uniform radius, uniform direction). For the uniform law on the cube the constant 0.864 holds after whitening along the coordinate axes and on average over directions, but not for all directions: as d → ∞ the smallest efficiency is of exact order (log d)3/d, and it can be 0 if the ranks for the cube are computed from normal scores. These two statements are asymptotic in d: the laws constructed for them…
-
-### Sparse clustered networks in exponential random graph models with shared partner statistics
-
-Bogdan Rubtsov · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25545210 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25545210
-
-Exponential random graph models with geometrically weighted edgewise shared partners are widely used for clustered networks. They reward each edge according to the number of common neighbours, or shared partners, of its two ends. Whether they can describe large networks that are both sparse and clustered was open even for the simplest reward, which counts edges in triangles. We prove that they cannot: for every nondecreasing reward, the probability of a bounded mean degree together with order n edges in triangles tends to zero as the number n of nodes grows. Fixing the number of edges at order n, as is often recommended, does not help. For decay log λ almost no edges then lie in triangles below the coefficient (2/λ) log log n, and above it almost all of them do. As long as the coefficient is at most a power of n, however, nearly all edges lie only in triangles that pass through a few hubs, nodes of degree at least n divided by a power of log n. A penalty on pairs with shared partners restores the sparse clustered regime if unlinked pairs with exactly one shared partner are charged. If the penalty charges linked and unlinked pairs alike, as the dyadwise shared partner statistic…
-
-### Bandwidth selection for kernel density estimation in Lp
-
-Bogdan Rubtsov · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25545144 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25545144
-
-The bandwidth of a kernel density estimate is usually chosen from the data. We compare the Lp risk of the resulting estimate with the smallest risk that a fixed bandwidth could reach if the density were known, and ask when the ratio can tend to one. For p=2 least squares cross-validation achieves this at every bounded density (Stone, 1984). For p=1 a companion paper shows that the critical smoothness is the order ℓ of the kernel, the power of the bandwidth that governs the bias; it also contains the lower bound for 1 1, p≠2. It is ℓ if p is not an even integer, and the smaller number ℓ(p−2)/(p−1) if p=4,6,… If s≥sp, one bandwidth rule has ratio tending to one at every compactly supported density in the Hölder class Cs; for even p we assume that the Fourier transform of the kernel equals one at the origin only, as for nonnegative kernels. If s&lt;sp, then for every sequence of estimators the upper limit of the ratio exceeds a constant larger than one on a dense Gδ subset of the closure of the smooth densities in Cs. For even p the rule extends least squares cross-validation by products of independent pilot estimates. For p=1 we also find the critical length, of logarithmic order, of…
-
-### Recovering an Absolute Lens Distance from Four Finite Stellar Annuli
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25543671 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25543671
-
-Once a calibrated gravitational lens inversion fixes the physical mass profile as a function of angular radius, recovering an absolute angular-diameter distance D_(A) to the deflector breaks the remaining cosmological distance homology. In a spherical Plummer lens with unknown systemic velocity, unknown velocity anisotropy, and two unknown radius-independent weak-field relativistic line-response coefficients (a, b), we derive an exact linear four-annulus distance identifiability criterion G_(ν) ∉ span {Σ, P, J_(ν)} requiring only line-of-sight stellar spectra. For the positive mixed isotropic and Osipkov–Merritt equilibrium tracer ν = Ψ⁵ + Ψ⁷, we prove that every ordered disjoint quadruple of finite detector annuli recovers D_(A) (together with a and b) with strict determinantal sign, and that strict total positivity of the circular Gaussian spatial point-spread function kernel I₀(Rr/σ²) preserves full rank for every finite width σ &gt; 0. For general two-power mixtures ν = AΨ^(m) + BΨ^(m + 2) (m &gt; 3), we identify the sharp uniform-rank threshold c₂/c₁ ≤ 5, while pure single-power tracers ν = Ψ^(2n) suffer an exact proportionality degeneracy G_(ν) = 2(2n + 1)J_(ν). Conversely, we…
-
-### Finite Spectral Measurements, Adaptive Indistinguishability, and the Resolving Power of the Full Line Profile
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25543596 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25543596
-
-We establish a sharp boundary between finite-dimensional spectral observables and the continuum line-of-sight velocity distribution in finite-aperture spherical lensing-plus-dynamics experiments. Using an isotropic nonstreaming Eddington tracer ν(r) = (1 − r²)² on the unit sphere, we prove four results: (i) the finite-aperture physical null kernel persists after adding the entire radial fourth-moment profile inside the aperture, and antipodal perturbations agree identically in projected fourth moment while matching any prescribed finite list of higher even moments through order 2N up to O(ϵ³), with strictly nonzero interior force separation everywhere in the aperture; (ii) any finite collection of n continuous nonlinear scalar measurements—including adaptively chosen functionals—is matched exactly by an antipodal physical pair with strictly positive force separation, using an m-dimensional bump family with m ≥ n + 1 (classical Borsuk–Ulam) or m ≥ 2^(n) (Ullrich's 2026 adaptive Borsuk–Ulam theorem); (iii) by contrast, a fully resolved idealized continuum line profile determines the relative binding potential Ψ(R) pointwise via its velocity endpoint √(2(R)), with explicit two-sided…
-
-### Exact 3-adic Henicosic Closure and Three-Tier Bipartite Mod-27 Structure Modulo 3^(67)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25543220 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25543220
-
-We establish the exact 3-adic closure of the normalized quartic Hensel root y(σ) = (1 + σ/2 + 54 Q(σ))^(1/2) modulo M_(Y) = 3⁶⁷ = 92709463147897837085761925410587, completing the third and final level of the henicosic window (m = 21, precision 3⁶⁷ ⁻ ⁶⁴ = 27). Setting γ(σ) = (1 + σ/2)^(1/2) and D(σ) = (y(σ) − γ(σ))/27, we prove that the henicosic truncation ∑_m=1^21 c_m Q(σ)^m γ(σ)^1-2m agrees identically with D(σ) modulo M_(D) = 3⁶⁴ = 3433683820292512484657849089281, with 0/120 mismatches over 0 ≤ k &lt; 120. The coefficient c₂₁ ≡ 25 ⋅ 3⁶¹ (mod 3⁶⁴) satisfies v₃(c₂₁) = 61, u₃ = 1, u₉ = 7, and u₂₇ = 25, while c₂₂ ≡ c₂₃ ≡ c₂₄ ≡ 0 (mod 3⁶⁴) since v₃(C₂₁) = 1 gives v₃(c₂₂) = 64. Omitting m = 21 produces 74/120 mismatches on 42 ≤ k ≤ 119 with mod-3 split (24, 25, 25) across valuation tiers v₃ = 61 (54 terms, split (18, 18, 18)), v₃ = 62 (12 terms, split (4, 4, 4)), and v₃ = 63 (8 terms, split (2, 3, 3)). Modulo 27, the polynomial Q₂₇(σ)²¹ preserves a strict bipartite separation across all three valuation tiers: its 15 unit terms (v₃ = 0) remain exclusively on k ∈ 3ℤ (split (15, 0, 0)), while all 10 terms with v₃ = 1 (split (0, 5, 5)) and all 14 newly lifted terms with v₃ = 2 (split (0,…
-
-### Exact 3-adic Docosic Closure, Sole Multiple of 3 in Q9^(22), and Final B = 3^(14) Level Modulo 3^(69)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25542998 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25542998
-
-We establish the exact 3-adic closure of the normalized quartic Hensel root y(σ) = (1 + σ/2 + 54 Q(σ))^(1/2) modulo M_(Y) = 3⁶⁹ = 834385168331080533771857328695283, resolving the second level of the docosic window (m = 22, precision 3⁶⁹ ⁻ ⁶⁶ = 9) and the final exact level served by block size B = 3¹⁴ = 4782969. Setting γ(σ) = (1 + σ/2)^(1/2) and D(σ) = (y(σ) − γ(σ))/27, we prove that ∑_m=1^22 c_m Q(σ)^m γ(σ)^1-2m agrees identically with D(σ) modulo M_(D) = 3⁶⁶ = 30903154382632612361920641803529, with 0/120 mismatches over 0 ≤ k &lt; 120. The docosic coefficient satisfies c₂₂ ≡ 7 ⋅ 3⁶⁴ (mod 3⁶⁶) (v₃ = 64, u₃ = 1, u₉ = 7), while c₂₃ ≡ c₂₄ ≡ c₂₅ ≡ 0 (mod 3⁶⁶) since v₃(C₂₂) = 1 gives v₃(c₂₃) = 67. Omitting m = 22 produces 55/120 mismatches on 44 ≤ k ≤ 117 with split (22, 12, 21): the 31 terms at v₃ = 64 retain (18, 0, 13), while the 24 newly lifted terms at v₃ = 65 break the k ≡ 1 (mod 3) annihilation with split (4, 12, 8). Modulo 9, Q₉(σ)²² has 46 nonzero terms on 44 ≤ k ≤ 89—all 45 terms on [44, 88] remain units with split (15, 15, 15), and the sole multiple of 3 is 3σ⁸⁹. We confirm directly that BS₁ − B²e₂ ≡ 11 ⋅ 3⁶⁹ (mod 3⁷²) for B = 3¹⁴, proving 3⁶⁹ is the final exact level before…
-
-### The First Tetracosic Congruence Modulo 3^(75): Frobenius Compression in Q3(σ)^(24), Symmetric Defects, and Six-Level Alternating Coincidence
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25542819 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25542819
-
-We open the tetracosic window (m = 24) of the 3-adic expansion y(σ) = (1 + σ/2 + 54Q(σ))^(1/2) at precision M_(Y) = 3⁷⁵ (reduced modulus M_(D) = 3⁷², active 24th Catalan term c₂₄ ≡ 2 ⋅ 3⁷¹ (mod 3⁷²)). Because 24 = 3 ⋅ 8, Frobenius yields the exact compression Q₃(σ)²⁴ ≡ Q₃(σ³)⁸ (mod 3), concentrating the entire 13/49 support on multiples of 3 across 48 ≤ k ≤ 96 with 36 zero gaps. Omitting m = 24 produces exactly 48/120 tricosic truncation defects on 48 ≤ k ≤ 113, all at valuation v₃ = 71 with a completely symmetric residue split (16, 16, 16) modulo 3. Upgrading the division-free shift-lifting engine to B = 3¹⁶ = 43046721 raises the exactness ceiling by five levels to v₃(BS₁ − B²e₂) = 79 (leading digit 2). In the twin repunit tower, m = 62 coincides at 2 ⋅ 3⁷⁴, extending the alternating coincidence u = 1, 2, 1, 2, 1, 2 across six consecutive levels h = 70–75.
-
-### The Third Tetratriacontic Level Modulo 3^(106): Septuple 100% Layer Closure (406/406) via Balanced (2,2,2) Completion of Q27(σ)^(34) and Twin-Gap Closure of Q729(σ)^(33) Under the B22 Engine
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25542715 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25542715
-
-We determine the third tetratriacontic level (m ≤ 34, on the tested range 0 ≤ k ≤ 119) of the exact 3-adic Hensel power series y(σ) ≡ γ(σ) + 27 d(σ) modulo M_(Y) = 3¹⁰⁶ = 375710212613636260325580163599137907799836383538729, with reduced difference modulus M_(D) = 3¹⁰³ = 13915193059764305937984450503671774362956903094027. Computed under the second level of the B₂₂ = 3²² = 31381059609 harmonic block engine (d₂₂ ≡ 0 (mod 3¹⁰⁶), exact v₃ = 109, leading digit 2 (mod 3)), this level achieves simultaneous 100% closure across all seven active layers m = 28–34 (406/406 entries, zero gaps remaining): (i) Q₂₇(σ)³⁴ mod 27 gains 6 new entries at v₃ = 2 with exact balanced split (2, 2, 2), rising from 46/52 to 52/52 on [68,119]; (ii) Q₇₂₉(σ)³³ mod 729 closes both twin gaps {92,110} simultaneously as {(92,486), (110,486)} at v₃ = 5, rising from 52/54 to 54/54 on [66,119] with exact balanced split (18, 18, 18); (iii) the five lower active layers m = 28–32 remain frozen at 100% closure (64/64, 62/62, 60/60, 58/58, 56/56); and (iv) the m ≤ 33 truncation error climbs from 43/120 to 51/120 on [68,119] (one zero remaining), while m ≤ 32 holds exact balance 54/120 on [66,119].
-
-### The Third Tetracosic Congruence Modulo 3^(77): Symmetry Breaking at k = 50 in Q27(σ)^(24) and Eight-Level Alternating Coincidence
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25542304 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25542304
-
-We advance the tetracosic window (m = 24) of the 3-adic expansion y(σ) = (1 + σ/2 + 54Q(σ))^(1/2) to precision M_(Y) = 3⁷⁷ (reduced modulus M_(D) = 3⁷⁴, active c₂₄ modulo 27 with v₃(c₂₄) = 71 and u₂₇ = 14). Lifting from Q₉(σ)²⁴ mod 9 to Q₂₇(σ)²⁴ mod 27 breaks the symmetric zero pair {50, 94}: k = 50 fills at 18σ⁵⁰ alongside a new top-degree term 18σ⁹⁷, leaving only the single interior gap k = 94 (49/50 support on 48 ≤ k ≤ 97; gap cascade 36 → 2 → 1). Omitting m = 24 yields 70/120 tricosic truncation defects on 48 ≤ k ≤ 119, split (23, 23, 24) across v₃ = 71, 72, 73. In the twin repunit tower, m = 64 coincides at 2 ⋅ 3⁷⁶, extending the alternating coincidence u = 1, 2, 1, 2, 1, 2, 1, 2 across eight consecutive levels h = 70–77.
-
-### Exact Modulo 3^(56) Octadecic Lift of the Generating Series y(σ)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25542239 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25542239
-
-We establish the exact modulo 3⁵⁶ reduction of the algebraic generating series y(σ) = (1 + σ/2 + 54Q(σ))^(1/2), opening the three-level pure-octadecic window 3⁵⁶–3⁵⁸. At precision M_(Y) = 3⁵⁶ = 523,347,633,027,360,537,213,511,521, the reduced defect coefficients q_(k) = ((T_(k)/27) ⋅ 2⁻¹) mod 3⁵³ (independent of k) and the newly active weight c₁₈ ≡ 2 ⋅ 3⁵² (mod 3⁵³) (v₃(c₁₈) = 52, u₃ = u₉ = u₂₇ = 2) produce exact octadecic closure (0/120 mismatches for 0 ≤ k &lt; 120). Truncating at m ≤ 17 yields 39/120 mismatches beginning at k = 36, symmetrically split across k mod 3 as (13, 13, 13). By the Frobenius endomorphism in characteristic 3, Q₃(σ)¹⁸ ≡ (Q₃(σ)⁹)² ≡ σ³⁶ + σ⁴⁵ + 2σ⁵⁴ + 2σ⁶³ + σ⁷² (mod 3) collapses to just 5 nonzero terms, all at multiples of 9 (max shift 72, split (5, 0, 0)). At audit modulus M_(chk) = 3⁵⁸, block size B = 3¹² = 531,441 still satisfies both the quadratic shift balance BS₁ − B²e₂ ≡ 0 (mod 3⁵⁸) and the direct-product congruence. We evaluate the base block k ∈ {366,367,368} (v₃ = 3, 6, 3) and the twin repunit tower for 31 ≤ m ≤ 44, where both branches coincide at 3⁵⁵ at m = 43 and vanish at m = 44. All 85 checks pass identically under standard and optimized…
-
-### Exact Modulo 3^(58) Octadecic Lift of the Generating Series y(σ) = (1 + σ/2 + 54 Q(σ))^(1/2) Closing Level of the Three-Level Pure-Octadecic Window 3^(56)–3^(58)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25541973 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25541973
-
-We establish the exact modulo 3⁵⁸ coefficient identity for y(σ) = (1 + σ/2 + 54Q(σ))^(1/2), closing the three-level pure-octadecic window 3⁵⁶–3⁵⁸. At shifted precision h − 3 = 55, the expansion around γ(σ) = (1 + σ/2)^(1/2) terminates at m = 18 with 0/120 mismatches, whereas truncating at m = 17 leaves 76 mismatches starting at k = 36 with near-symmetric modulo-3 split (25, 26, 25). Since v₃(c₁₈) = 52 gives residual precision 55 − 52 = 3, the full octadecic perturbation is governed by Q₂₇(σ)¹⁸ mod 27, which displays a stratified 31-term support (split (13, 9, 9), max shift 72): five units (v₃ = 0), six secondary terms (v₃ = 1), and twenty tertiary terms (v₃ = 2), reviving the previously cancelled indices k = 42, 66 as 18 (mod 27). For block size B = 3¹², the quadratic balance BS₁ ≡ B²e₂ breaks for the first time modulo 3⁶⁰ with exact defect 2 ⋅ 3⁵⁹, while P_(B)^(direct) = P_(B)^(quad) (mod 3⁶⁰) remains exact. Across the twin repunit tower 31 ≤ m ≤ 46, exact coincidence shifts to m = 45 with common value 3⁵⁷ and vanishes at m = 46. An independent read-only verifier passes 93/93 exact checks in both normal and optimized modes.
-
-### Breakout of Q27(sigma)^36 mod 27 from Modulo-3 Confinement and Exact Shift-27 Carry Structure Modulo 3^112
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25540912 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25540912
-
-Advancing the 3-adic Hensel–Catalan–Frobenius tower from 3¹¹¹ to M_(Y) = 3¹¹² (54 digits; difference modulus M_(D) = 3¹⁰⁹) on the tested range 0 ≤ k ≤ 119, we resolve the modulo-27 support of the thirty-sixth layer Q₂₇(σ)³⁶ (mod 27) (v₃(c₃₆) = 106, u₈₁ = 11). Whereas Q₃(σ)³⁶ (mod 3) (6/48) and Q₉(σ)³⁶ (mod 9) (10/48) remained strictly confined to k ≡ 0 (mod 3), lifting modulo 27 triggers a sharp breakout to 35/48 support on [72,119] via twenty-five new v₃ = 2 entries split (5, 10, 10) across residue classes modulo 3, giving total split (15, 10, 10) and leaving 13 zero gaps. Across the 17 shifted pairs (k, k + 27) in the support, exact negation a_(k + 27) + a_(k) ≡ 0 (mod 27) holds on 12 pairs, a v₃ = 2 carry a_(k + 27) + a_(k) ≡ 9 (mod 27) appears on 4 pairs (72 ↦ 99, 75 ↦ 102, 84 ↦ 111, 87 ↦ 114), the single modulo-9 break persists at 90 ↦ 117 (11 ↦ 19, sum 3 (mod 27)), and doubling a_(k + 27) ≡ 2a_(k) (mod 3) survives on all 17 pairs. Consequently, the m_(max) = 35 truncation mismatch modulo 3¹⁰⁹ jumps from 10/120 to 35/120, while boundary terms debut at T₁₁₂ = 2 ⋅ 3¹¹¹ and q₁₁₂ = 3¹⁰⁸ (T₁₁₃ = q₁₁₃ = 0). The carried-over block-lifting engine B₂₃ = 3²³ stays defect-free (v₃(d₂₃)…
-
-### The Final Docosic Congruence Modulo 3^(70) and Division-Free 3-adic Block Lifting at B = 3^(15)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25540863 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25540863
-
-We complete the docosic window (m = 22) of the 3-adic binomial-square-root expansion y(σ) = (1 + σ/2 + 54Q(σ))^(1/2) at precision M_(Y) = 3⁷⁰ (reduced modulus M_(D) = 3⁶⁷, active 22nd Catalan term modulo 27). Because the preceding block size B = 3¹⁴ = 4782969 terminates at exactness ceiling v₃(BS₁ − B²e₂) = 69, we upgrade to B = 3¹⁵ = 14348907 and introduce an exact, division-free 3-adic polynomial shift-lifting recurrence F_(k + 1)(X) = F_(k)(X) (F_(k)(X + B_(k))/F_(k)(B_(k))) (F_(k)(X + 2B_(k))/F_(k)(2B_(k))) that raises the ceiling by +5 to v₃(BS₁ − B²e₂) = 74 while accelerating full certification over 10³-fold. All 68 independent exact checks pass deterministically in 0.27 s with zero floating-point arithmetic.
-
-### Exact Modulo 3^(51) Hexadecic Activation of the Generating Series y(σ)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25540739 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25540739
-
-We establish the exact modulo 3⁵¹ reduction of the algebraic generating series y(σ) = (1 + σ/2 + 54 Q(σ))^(1/2), opening the three-level pure-hexadecic plateau 3⁵¹–3⁵³. At precision 3⁵¹ = 2,153,693,963,075,557,766,310,747, the reduced defect coefficients q_(k) = ((T_(k)/27) ⋅ 2⁻¹) mod 3⁴⁸ (independent of k) and the newly active weight c₁₆ ≡ 3⁴⁷ (mod 3⁴⁸) (v₃(c₁₆) = 47) yield exact hexadecic closure (0/120 mismatches for 0 ≤ k &lt; 120). Truncating at order m ≤ 15 leaves 29/120 mismatches beginning at k = 32, all with v₃ = 47 and split by k mod 3 as (15, 0, 14)—exhibiting a complete vanishing along k ≡ 1 (mod 3). Modulo 3, Q₃(σ)¹⁶ exposes 27 nonzero terms (max shift 64) balanced as (9, 9, 9) modulo 3. With block size B = 3¹¹ (certified modulo 3⁵³), we evaluate the base block k ∈ {366,367,368} and the twin repunit tower for 31 ≤ m ≤ 39, where y(k₁) = y(k₂) = 2 ⋅ 3⁵⁰ at m = 38 and both vanish at m = 39. All 69 assertions pass identically under standard and optimized pure-stdlib Python.
-
-### The First Dotriacontic Level Modulo 3^(97): Activation of Q3(σ)^(32) in Three Period-27 Clusters, Four New v3=3 Entries in Q81(σ)^(31) (55/58), and Frozen Triple Closure
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25540645 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25540645
-
-We determine the first dotriacontic level (m ≤ 32, on the tested range 0 ≤ k ≤ 119) of the exact 3-adic Hensel power series y(σ) ≡ γ(σ) + 27 d(σ) modulo M_(Y) = 3⁹⁷ = 19088056323407827075424486287615602692670648963, with reduced difference modulus M_(D) = 3⁹⁴ = 706965049015104706497203195837614914543357369. Operating under the locked B₂₀ = 3²⁰ = 3486784401 harmonic block engine (whose quadratic defect vanishes modulo 3⁹⁷ and satisfies v₃ = 99 with leading digit 2 (mod 3)), the five active boundary layers on the tested range 0 ≤ k ≤ 119 satisfy: (i) the dotriacontic term c₃₂ ≡ 1 ⋅ 3⁹³ (mod 3⁹⁴) activates with Q₃(σ)³² mod 3 supported on 20/56 indices in [64,119] (split (6, 7, 7), 36 gaps), arranged in three period-27 clusters [64, 74] {68, 70}, [91,101] {95, 97}, and [118,119]; (ii) Q₈₁(σ)³¹ mod 81 gains 4 new entries at v₃ = 3 ({83, 84,101,102}), lifting support from 51/58 to 55/58 on [62,119] (split (19, 17, 19), leaving 3 gaps {80, 85,103}); and (iii) the three lower active layers stay completely frozen at 100% closure: Q₂₁₈₇(σ)³⁰ at 60/60 on [60,119], Q₅₉₀₄₉(σ)²⁹ at 62/62 on [58,119], and Q₁₅₉₄₃₂₃(σ)²⁸ at 64/64 on [56,119].
-
-### The Third Dotriacontic Level Modulo 3^(99): Final Defect-Free Ceiling of the B20 Engine, Q27(σ)^(32) Lift to 53/56, and Singleton Gap {103} in Q729(σ)^(31)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25540531 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25540531
-
-We determine the third dotriacontic level (m ≤ 32, on the tested range 0 ≤ k ≤ 119) of the exact 3-adic Hensel power series y(σ) ≡ γ(σ) + 27 d(σ) modulo M_(Y) = 3⁹⁹ = 171792506910670443678820376588540424234035840667, with reduced difference modulus M_(D) = 3⁹⁶ = 6362685441135942358474828762538534230890216321. This modulus marks the final defect-free ceiling of the locked B₂₀ = 3²⁰ = 3486784401 harmonic block engine: its quadratic defect vanishes modulo 3⁹⁹ and first appears modulo 3¹⁰⁰ as 2 ⋅ 3⁹⁹ = 343585013821340887357640753177080848468071681334. On the tested range 0 ≤ k ≤ 119, the five active boundary layers satisfy: (i) Q₂₇(σ)³² mod 27 gains 14 new entries at v₃ = 2, surging from 39/56 to 53/56 on [64,119] (split (16, 19, 18), leaving only 3 gaps {87,105,113}); (ii) Q₇₂₉(σ)³¹ mod 729 gains a single new entry, (85,486) at v₃ = 5, lifting support from 56/58 to 57/58 on [62,119] (split (19, 18, 20), leaving only the singleton gap {103}); and (iii) the three lower active layers stay completely frozen at 100% closure: Q₁₉₆₈₃(σ)³⁰ at 60/60 on [60,119], Q₅₃₁₄₄₁(σ)²⁹ at 62/62 on [58,119], and Q₁₄₃₄₈₉₀₇(σ)²⁸ at 64/64 on [56,119].
-
-### The Tritriacontic Debut Modulo 3^(101): Activation of Q3(σ)^(33) (10/54, Split (10,0,0)), Triple-Gap Closure of Q243(σ)^(32) (56/56), and Quintuple Full Closure Under the B21 Engine
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25540296 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25540296
-
-We determine the tritriacontic debut level (m ≤ 33, on the tested range 0 ≤ k ≤ 119) of the exact 3-adic Hensel power series y(σ) ≡ γ(σ) + 27 d(σ) modulo M_(Y) = 3¹⁰¹ = 1546132562196033993109383389296863818106322566003, with reduced difference modulus M_(D) = 3⁹⁸ = 57264168970223481226273458862846808078011946889. Carried by the promoted B₂₁ = 3²¹ = 10460353203 harmonic block engine (whose quadratic defect satisfies d₂₁ ≡ 0 (mod 3¹⁰¹) with exact valuation v₃ = 104 and leading digit 2 (mod 3)), the level exhibits two simultaneous structural transitions on 0 ≤ k ≤ 119: (i) the tritriacontic Catalan coefficient c₃₃ ≡ 1 ⋅ 3⁹⁷ (mod 3⁹⁸) activates Q₃(σ)³³ mod 3 with 10/54 entries on [66,105], all supported at k ≡ 0 (mod 3) (Frobenius-cube split (10, 0, 0)) and satisfying the exact +27 doubling symmetry a_(k + 27) ≡ 2a_(k) (mod 3) across {66, 69, 72, 75, 78}; and (ii) Q₂₄₃(σ)³² mod 243 skips v₃ = 3 and closes all three stalled gaps {87,105,113} simultaneously at v₃ = 4, reaching 56/56 on [64,119] (split (18, 19, 19)) and establishing quintuple 100% closure across m = 28, 29, 30, 31, 32 (64/64, 62/62, 60/60, 58/58, 56/56).
-
-### Frobenius Collapse of the Heptacosic Layer Modulo 3^(82): Complete 54/54 Support of Q243(σ)^(25) mod 243 and the Twin Repunit Tower at m=69
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25540196 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25540196
-
-We advance the 3-adic Catalan expansion of y(σ) to the heptacosic (m = 27 = 3³) window at M_(Y) = 3⁸² and defect modulus M_(D) = 3⁷⁹, where M_(Y) = 1330279464729113309844748891857449678409 and M_(D) = 49269609804781974438694403402127765867. Three structural milestones coincide at this level. First, c₂₇ enters with v₃(c₂₇) = 78 and u₃ = 2 (while c₂₈ ≡ 0 (mod M_(D))), and by Frobenius in characteristic 3 its leading power collapses to Q₃(σ)²⁷ ≡ σ⁵⁴ + 2σ⁸¹ + 2σ¹⁰⁸ (mod 3)—only 3/55 nonzero terms on [54,108]. On [0,119], the heptacosic sum (m ≤ 27) yields 0/120 mismatches, whereas m ≤ 26 leaves 33/120 mismatches on [54,119] with uniform mod-3 split (11, 11, 11). Second, lifting the pentacosic layer to modulo 243 closes the final singleton gap k = 73 at 162 = 2 ⋅ 3⁴ (v₃ = 4), achieving complete 54/54 full support of Q₂₄₃(σ)²⁵ mod 243 on [50,103]. Third, Q₉(σ)²⁶ mod 9 recovers 8 of the 12 period-4 gaps from modulo 3, leaving {81, 85, 89, 93}. The block engine B = 3¹⁷ = 129140163 maintains zero quadratic shift defect modulo both 3⁸³ and 3⁸⁴, giving base block m = 122 (d₈₁ = (2, 1, 1)) and twin repunit tower 62 ≤ m ≤ 70, where m = 68 splits by 3⁸¹ and m = 69 satisfies y_(k₁(69)) ≡…
-
-### A prime-weighted Green function bound for layered Ising chains
-
-Jongmin Choi · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25539626 | openalex | License cc-by-nc
-
-https://doi.org/10.5281/zenodo.25539626
-
-Abstract unavailable.
-
-### The Third Heptacosic Expansion Modulo 3^(84): Full Support of Q81(σ)^(26), 3Z-Rigidity of Q27(σ)^(27), and the Last Zero-Defect Modulus of B = 3^(17)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25539369 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25539369
-
-We establish the exact third-level heptacosic (m ≤ 27 = 3³) expansion of the Hensel power series y(σ) ≡ γ(σ) + 27 d(σ) modulo M_(Y) = 3⁸⁴ = 11972515182562019788602740026717047105681, with reduced difference modulus M_(D) = 3⁸¹ = 443426488243037769948249630619149892803. Three sharp transitions emerge at this modulus. First, lifting Q₉(σ)²⁷ mod 9 to Q₂₇(σ)²⁷ mod 27 breaks the 9ℤ rigidity into the 3ℤ sublattice, adding twelve v₃ = 2 entries to reach 17/55 nonzero terms on [54,108] with residue split (17, 0, 0) modulo 3. Second, lifting Q₂₇(σ)²⁶ mod 27 to Q₈₁(σ)²⁶ mod 81 achieves complete 56/56 full support on [52,107]: both remaining gaps {81, 85} close simultaneously at 54 = 2 ⋅ 3³ (v₃ = 3). Third, 3⁸⁴ marks the exact final zero-defect modulus of the B = 3¹⁷ = 129140163 block-shift engine, since B₁₇S₁(B₁₇) − B₁₇²e₂(B₁₇) ≡ 0 (mod 3⁸⁴) whereas modulo 3⁸⁵ and 3⁸⁶ the defect equals 2 ⋅ 3⁸⁴. We also report the complete base block m = 122 with uniform leading digits d₈₃ = (2, 2, 2) and extend the twin repunit tower through m = 72 modulo 3⁸⁴, isolating the exact equality y_(k₁(71)) ≡ y_(k₂(71)) ≡ 3⁸³ (mod 3⁸⁴).
-
-### The Pentatriacontic Debut Modulo 3^(107): Symmetric 26/50 Twin-Block Emergence of Q3(σ)^(35), 36/120 Truncation Debut at m ≤ 34, and Full 52/120 Closure at m ≤ 33 Under the B22 Engine
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25539134 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25539134
-
-We determine the pentatriacontic debut level (m ≤ 35, on the tested range 0 ≤ k ≤ 119) of the exact 3-adic Hensel power series y(σ) ≡ γ(σ) + 27 d(σ) modulo M_(Y) = 3¹⁰⁷ = 1127130637840908780976740490797413723399509150616187, with reduced difference modulus M_(D) = 3¹⁰⁴ = 41745579179292917813953351511015323088870709282081. Computed under the third level of the B₂₂ = 3²² = 31381059609 harmonic block engine (d₂₂ ≡ 0 (mod 3¹⁰⁷), exact v₃ = 109, leading digit 2 (mod 3)), the coefficient c₃₅ ≡ 1 ⋅ 3¹⁰³ (mod 3¹⁰⁴) debuts and drives four structural features on 0 ≤ k ≤ 119: (i) Q₃(σ)³⁵ mod 3 debuts with 26/50 nonzero entries on [70,113] in two symmetric 13-term blocks [70, 86] {73, 77, 79, 83} and [97,113] {100,104,106,110}, satisfying the exact Frobenius-cube doubling symmetry a_(k + 27) ≡ 2 a_(k) (mod 3) with split (10, 8, 8) and 24 zero gaps; (ii) all seven lower active layers m = 28–34 add zero new entries and remain simultaneously 100% closed (406/406); (iii) the m ≤ 34 truncation error debuts at 36/120 on [70,119] (all at v₃ = 103, split (12, 14, 10)); and (iv) the m ≤ 33 truncation error closes its final zero, advancing from 51/120 to 52/120 on [68,119] (split (17, 17, 18)).
-
-### Record +10 Reset Whiplash at Order 762, Exact Tail Slope 198/97 at Order 810, and 28-for-28 Sign-Biconditional Feedback
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25538955 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25538955
-
-We certify the exact rational blow-up defect ratio sequence across all orders 6 ≤ m ≤ 810 (crossing m = 800 and k = 1600) using pure-integer binary-splitting arithmetic with zero floating-point operations. Writing W(d, a) = C(d + a − 1, a) − d, the maximal safe index k^(*)(m) for (−1)^(m)Δ^(m)(kg_(c) + f_(c − k, c))(2) ≤ 0 satisfies k^(*)(m) = 2m − 10 + o(m) with o(m) ∈ {0, …, 37}, jumping 37 times from m₁ = 10 to m₃₇ = 810. Three newly certified transitions beyond m = 737—at o = 35 (m = 762, D₃₄ = 25, L_(res) = 12), o = 36 (m = 786, D₃₅ = 24, L_(res) = 10), and o = 37 (m = 810, D₃₆ = 24, L_(res) = 9)—confirm the predicted whiplash from the deep trough L_(res)(34) = 2 with a new all-time record jump ΔL_(res)(34) = +10 (2 → 12) and a new all-time maximum reset window width L_(res) = 12. Across the entire 28-plateau saturated tail 9 ≤ o ≤ 36 (679 = 7 ⋅ 97 orders 131 ≤ m ≤ 809), there are exactly twenty-one 24s and seven 25s, giving exact mean duration 679/28 = 97/4 = 24.25, jump density 28/679 = 4/97, and effective slope 2 + 4/97 = 198/97 ≈ 2.041237. The sign biconditional D_(o) = 25 ⇔ ΔL_(res)(o) &gt; 0 holds 28/28 without exception, and L_(pre)(1..37) climbs monotonically from 11 to…
-
-### The Third Pentatriacontic Level Modulo 3^(109): Final Defect-Free Ceiling of the B22 Engine (v3 = 109), the 48/50 Lift of Q27(σ)^(35) with Twin Gap {77,96}, and 48/120 Truncation
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25537973 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25537973
-
-We advance the exact 3-adic Bernoulli–Catalan tower to the modulus M_(Y) = 3¹⁰⁹ (with difference modulus M_(D) = 3¹⁰⁶ = M_(Y)/27) on the tested range 0 ≤ k ≤ 119. Building on the classical framework of multiple harmonic sums and p-adic congruences, we establish four exact results at this level: (1) the B₂₂ = 3²² block-lifting engine reaches its final defect-free ceiling at 3¹⁰⁹, satisfying d₂₂ ≡ 0 (mod 3¹⁰⁹) and first nonzero defect d₂₂ ≡ 2 ⋅ 3¹⁰⁹ (mod 3¹¹⁰) (v₃(d₂₂) = 109 = 5 ⋅ 22 − 1), making promotion to B₂₃ = 3²³ mandatory at 3¹¹⁰; (2) the active pentatriacontic layer Q₂₇(σ)³⁵ (mod 27) gains exactly 8 new entries at v₃ = 2, lifting support coverage on [70,119] from 40/50 to 48/50 with mod-3 split (15, 17, 16) and leaving only the twin gap {77, 96}; (3) the seven lower layers m = 28, …, 34 remain completely frozen with zero new entries (406/406 total), while truncation at m_(max) = 34 rises from 36/120 to 48/120; and (4) the boundary terms satisfy T₁₀₄ = 1 ⋅ 3¹⁰⁸, q₁₀₄ = 2 ⋅ 3¹⁰⁵, T₁₀₉ = 2 ⋅ 3¹⁰⁸, q₁₀₉ = 1 ⋅ 3¹⁰⁵, and T₁₁₀ = q₁₁₀ = 0, while c₃₅ ≡ 7 ⋅ 3¹⁰⁴ (mod 3¹⁰⁶) and c₃₆ ≡ 0 (mod 3¹⁰⁶). All numerical assertions are certified by a standalone, read-only pure-Python verifier…
-
-### Block-4 Decay to Width 7 at Order 955, Exact Tail Slope 841/412, and 34-for-34 Sign-Biconditional Feedback
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25537645 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25537645
-
-We certify the exact rational blow-up defect ratio sequence across all orders 6 ≤ m ≤ 955 (crossing m = 900, L_(pre) = 70, and c = 2100) using pure-integer binary-splitting arithmetic with zero floating-point operations. Writing W(d, a) = C(d + a − 1, a) − d, the maximal safe index k^(*)(m) for (−1)^(m)Δ^(m)(kg_(c) + f_(c − k, c))(2) ≤ 0 satisfies k^(*)(m) = 2m − 10 + o(m) with o(m) ∈ {0, …, 43}, jumping 43 times from m₁ = 10 to m₄₃ = 955. Three newly certified transitions beyond m = 883—at o = 41 (m = 907, D₄₀ = 24, L_(res) = 11), o = 42 (m = 931, D₄₁ = 24, L_(res) = 10), and o = 43 (m = 955, D₄₂ = 24, L_(res) = 7)—track the exact decay 13 → 11 → 10 → 7 from the all-time maximum reset width L_(res)(40) = 13. Remarkably, L_(res)(43) = 7 matches L_(res)(38) = 7 in the preceding period-121 block exactly, placing the decisive m₄₄ = 979 transition directly on the knife-edge of quadruple period-121 lock-in (121⁴) versus expansion to period 145. Across the 34-plateau saturated tail 9 ≤ o ≤ 42 (824 orders 131 ≤ m ≤ 954), there are twenty-six 24s and eight 25s, giving exact mean duration 412/17 ≈ 24.235294, jump density 17/412 ≈ 0.041262, and effective slope 841/412 ≈ 2.041262. The sign…
-
-### Triple Period-121 Lock-In (73 → 97^3 → 121^3) at Order 883, New Record Reset Width 13, and 31-for-31 Sign-Biconditional Feedback
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25537552 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25537552
-
-We certify the exact rational blow-up defect ratio sequence across all orders 6 ≤ m ≤ 883 (crossing o = 40 and c = 2000) using pure-integer binary-splitting arithmetic with zero floating-point operations. Writing W(d, a) = C(d + a − 1, a) − d, the maximal safe index k^(*)(m) for (−1)^(m)Δ^(m)(kg_(c) + f_(c − k, c))(2) ≤ 0 satisfies k^(*)(m) = 2m − 10 + o(m) with o(m) ∈ {0, …, 40}, jumping 40 times from m₁ = 10 to m₄₀ = 883. Three newly certified transitions beyond m = 810—at o = 38 (m = 834, D₃₇ = 24, L_(res) = 7), o = 39 (m = 858, D₃₈ = 24, L_(res) = 3), and o = 40 (m = 883, D₃₉ = 25, L_(res) = 13)—complete exact triple period-121 lock-in, forming the mirror-symmetric staircase 73 → 97³ → 121³ with cycle heads m₂₄ = 495, m₂₉ = 616, m₃₄ = 737, and m₃₉ = 858. All six saturated-tail cycle heads after m₁₂ land strictly at or below L_(res) ≤ 4 ((1, 2, 4, 3, 2, 3)). At o = 40 (m = 883), the reset window sets a new all-time maximum width L_(res)(40) = 13 while tying the record +10 whiplash jump (3 → 13). Across the 31-plateau tail 9 ≤ o ≤ 39 (752 orders 131 ≤ m ≤ 882), there are twenty-three 24s and eight 25s (mean duration 752/31 ≈ 24.258065, effective slope 1535/752 ≈ 2.041223), and…
-
-### TAKEO-UHA Hybrid Physical AI: Horizon-Decay Ensembling of Computation-Kernel Models with a Symplectic Predictor
-
-Takeo Yamamoto · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25537260 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25537260
-
-Abstract unavailable.
-
-### Eclipse Timing Variations and a Candidate Nine-year Depth Modulation in TIC 396066970
-
-Sujun Liang · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25537115 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25537115
-
-We report evidence that the known eclipsing binary ASASSN-V J023320.21+763123.6 (TIC 396066970; RA 02h33m20.21s, Dec +76°31′23.6″, J2000; G ≈ 12.25) is the inner pair of a compact hierarchical triple system, and that its eclipse depth is modulated on a roughly nine-year timescale by nodal precession driven by the third body. The inner eclipsing period is 9.24557 d (adjacent primary/secondary eclipses are ~4.62 d apart, the period listed in VSX) and the outer period is ~84.89 d, an outer-to-inner period ratio of only 9.18. Eclipse times depart from a linear ephemeris by up to 223 min peak to peak. A three-body model fitted to 32 TESS eclipse times predicts held-out eclipses with an RMS error of ~46 s, versus ~32 min for a fixed-period model. Near-centre eclipse depth varies from ~48% to ~10% over 2014–2026 across TESS, ASAS-SN, NEOWISE, Gaia and ZTF photometry. Excluding all TESS brightness data, 118 measurements from four other surveys covering 83 eclipse windows select a modulation period of 9.21 yr, consistent with the 9.220 yr nodal-precession period of the three-body solution; omitting ASAS-SN shifts the estimate to 8.51 yr. A model fitted only to data before 2024 predicts 21…
-
-### Linear optics data files
-
-Yi Yu · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25536877 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25536877
-
-Abstract unavailable.
-
-### Two Hundred Forty-One Transitions: Seventh Period-145 Macro-Block, Slope Crossing Above 247/121, and Tied +28 Whiplash
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25536692 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25536692
-
-We extend the breakdown-staircase verification for the sign of the alternating forward difference (−1)^(m)Δ^(m)(kg_(c) + f_(c − k, c))(2) from order m = 5504 (o = 231) to m = 5745 (o = 241), covering 242 plateaus and 241 exact jump transition pairs across 6 ≤ m ≤ 5745. Every jump pair satisfies the linear offset law k_(pre) = 2(m − 1) − 10 + (o − 1) and k_(res) = 2m − 10 + o with outer positive brackets, interior nonpositive probe points, and sampled next-gap clearance verified in pure integer arithmetic using conservative 128-bit dyadic floor/ceil enclosures, higher-bit retries, and recursive exact binary-splitting fallback. Five milestones mark the new segment (o = 232, …, 241). First, Block 45 (o = 230 → 236, m = 5479 → 5624) closes as the seventh period-145 macro-block with trough L_(res)(236) = 5 ([12606, 12610]), confirming the inter-145 gap sequence (10, 5, 4, 4, 3, 4, 4) and extending the 45 closed macro-blocks to 73 → 97³ → 121¹⁰ → 145 → 121⁵ → 145 → 121⁴ → 145 → 121⁴ → 145 → 121³ → 145 → 121⁴ → 145 → 121⁴ → 145. Second, across the 232-plateau tail 131 ≤ m ≤ 5744 (5614 orders: 186 × 24 + 46 × 25, gcd (5614,232) = 2), the exact tail slope 5730/2807 ≈ 2.041325 lies…
-
-### Two Hundred Thirty-One Transitions: Reset Widths 34 and 35, Pre-Jump Width 173, and Quadruple Period-121 Return
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25536678 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25536678
-
-We extend the breakdown-staircase verification for the sign of the alternating forward difference (−1)^(m)Δ^(m)(kg_(c) + f_(c − k, c))(2) from order m = 5262 to m = 5504, crossing the m = 5500 landmark at o = 231 (m₂₃₁ = 5504) and covering 232 plateaus and 231 exact jump transition pairs across 6 ≤ m ≤ 5504. Every jump pair satisfies the linear offset law k_(pre) = 2(m − 1) − 10 + (o − 1) and k_(res) = 2m − 10 + o with outer positive brackets, interior nonpositive probe points, and sampled next-gap clearance verified in pure integer arithmetic using dyadic floor/ceil enclosures and recursive binary-splitting fallback. Five milestones emerge in the new segment (o = 222, …, 231). First, the reset window posts two consecutive all-time records: L_(res)(226) = 34 (m = 5383, [12051, 12084], +21 whiplash from 13) and L_(res)(231) = 35 (m = 5504, [12322, 12356], +21 whiplash from 14). Second, Block 44 closes at o = 230 (m = 5479) with the all-time highest cycle-head trough L_(res)(230) = 14 ([12276, 12289]), surpassing the tied troughs L_(res)(204) = L_(res)(225) = 13. Third, the pre-jump window crosses c = 12000 at o = 224 (12039) and L_(pre) = 170 at o = 226 (171), reaching an all-time…
-
-### First Breakdown of Super-Period 97 into Period 121 at Order 616, Record +8 Reset Whiplash, and 22-for-22 Sign-Biconditional Feedback
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25536533 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25536533
-
-We extend the exact rational certification of the blow-up defect ratio sequence across all orders 6 ≤ m ≤ 665 via pure-integer binary-splitting arithmetic with zero floating-point operations. Writing W(d, a) = C(d + a − 1, a) − d, the maximal safe index k^(*)(m) for (−1)^(m)Δ^(m)(kg_(c) + f_(c − k, c))(2) ≤ 0 satisfies k^(*)(m) = 2m − 10 + o(m) with o(m) ∈ {0, …, 31}, jumping 31 times from m₁ = 10 to m₃₁ = 665. Three newly certified transitions beyond m = 592 resolve the fate of super-period 97: at o = 29, m₂₉ = 616 (D₂₈ = 24, L_(res) = 3) breaks the (25, 24, 24, 24) pattern for the first time, completing a five-plateau block (25, 24, 24, 24, 24) of length 121 = 25 + 4 ⋅ 24 (exact block slope 247/121 ≈ 2.041322). Immediately afterward, o = 30 jumps at m₃₀ = 641 (D₂₉ = 25, L_(res) = 11), producing a new all-time record +8 reset whiplash (3 → 11), followed by o = 31 at m₃₁ = 665 (D₃₀ = 24, L_(res) = 10, L_(pre) = 60). The saturated tail now displays a clean super-period staircase 73 → 97 → 97 → 97 → 121 (incrementing by +24), while the exact sign biconditional D_(o) = 25 ⇔ ΔL_(res)(o) &gt; 0 holds 22/22 across all 534 orders 131 ≤ m ≤ 664 (exact tail slope 545/267 ≈ 2.041199).
-
-### Local smoothing for the wave equation on real-analytic manifolds and sharp compression in negative curvature
-
-Haozun Huang · 2026-12-23 · Hexagon
-
-DOI 10.5281/zenodo.25536322 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.06084
-
-For the wave equation on closed manifolds of odd dimension at least three, every fixed real-analytic metric gives a strict improvement in Sogge's local smoothing problem throughout the range where compression dominates focusing. In dimension three the loss at p=3 is strictly less than 1/12 for each such metric, yet its supremum over strictly negatively curved analytic metrics in any smooth neighborhood of a closed hyperbolic metric is 1/12. A single smooth metric of strictly negative curvature in that neighborhood realizes the compression exponent at every sufficiently high frequency. The gain is quantified by a finite type of the geodesic flow. Near saturation would force the original wave to carry substantial square mass near an analytic image of positive codimension. We exclude this by an incidence estimate with a free choice of direction at each initial point. The distinction persists for solution maps of cubic and quintic nonlinear wave equations. AI systems wrote the manuscript. Haozun Huang understood parts of the argument and helped choose the overall research direction. Multiple AI agents reviewed successive drafts, and scripts checked selected calculations. The…
-
-### Fourth-Cycle Confirmation of Super-Period 97 at Order 592, 19-for-19 Sign-Biconditional Feedback, and the Rising Trough Sequence (1,2,4,6)
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25535896 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25535896
-
-We certify the exact rational blow-up defect ratio sequence across all orders 6 ≤ m ≤ 592 (crossing k = 1200 with k^(*) = 1202 at m = 592) via pure-integer binary-splitting arithmetic with zero floating-point operations. Writing W(d, a) = C(d + a − 1, a) − d, the maximal safe index k^(*)(m) for (−1)^(m)Δ^(m)(kg_(c) + f_(c − k, c))(2) ≤ 0 satisfies k^(*)(m) = 2m − 10 + o(m) with o(m) ∈ {0, …, 28}, jumping 28 times at J₂₈ = (10, 17, 25, 35, 48, 65, 85,107,131,156,180,204,229,253,277,301,326,350,374,398,423,447,471,495,520,544,568,592). Three newly certified transitions beyond m = 520—at m = 544 (D₂₅ = 24), m = 568 (D₂₆ = 24), and m = 592 (D₂₇ = 24)—confirm to the exact integer our prior fourth-cycle prediction m₂₈ = 495 + 97 = 592. Four consecutive identical blocks (25, 24, 24, 24) now lock m₁₂ = 204, m₁₆ = 301, m₂₀ = 398, m₂₄ = 495, and m₂₈ = 592 at exact spacing 97 (block slope 198/97 ≈ 2.041237). Across the full 19-plateau tail 9 ≤ o ≤ 27 (461 orders), the exact sign biconditional D_(o) = 25 ⇔ ΔL_(res)(o) &gt; 0 holds 19/19 without exception (tail slope 941/461 ≈ 2.041215). Meanwhile, L_(pre) climbs monotonically to 56 and the cycle-head troughs strictly ascend as (1, 2, 4, 6).
-
-### Large Equivalence Classes of Chemical Trees under Local Views and Degree-Resolved Distances
-
-Fan Ye · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25535743 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25535743
-
-The largest equivalence classes of chemical trees under joint local-ball and degree-resolved distance descriptors grow at the Otter constant rate, independent of the local radius; even locking five strong invariants simultaneously leaves exponential degeneracy. Includes exact enumeration data to order 30, certificates and verification scripts. Found by computer search.
-
-### One Visibility Number Does Not Decide a Bell Violation: Phase Damping and a Correlation Family
-
-Henry Chan Jung · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25535432 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25535432
-
-A common shorthand for noisy two-qubit states asserts that a Bell–CHSH inequality is violated when visibility satisfies V² &gt; 1/2. That threshold holds for isotropic depolarizing noise, where all three singular values of the correlation matrix shrink uniformly, but it does not serve as a general decoherence boundary. Using the necessary and sufficient Horodecki criterion M(ρ) = S_(max)²(ρ)/4 = u₁ + u₂ &gt; 1, where u₁ ≥ u₂ ≥ u₃ are the eigenvalues of T^(⊤)T, we document two exact, elementary results. For a phase-damped Bell state _pd(v) = (1+v)/(2)|^+^+| + (1-v)/(2)|^-^-| with 0 ≤ v ≤ 1, we have M(ρ_(pd)(v)) = 1 + v², so every v &gt; 0 violates CHSH; at v = 1/2, M = 5/4 &gt; 1 whereas the isotropic formula yields 2v² = 1/2 0, with strictly no violation at t = 1/2. For a stylized dimensionless trade-off objective U(t) = max (0, M(t) − 1) − c(t − 1/2) on [1/2, 1] with c &gt; 0, convexity forces every maximizer to the endpoints t = 1/2 or t = 1. Intermediate t is analyzed strictly as a mathematical family rather than as a physical law for finite measurement strength. All algebraic claims are accompanied by a pure exact-rational verifier checking 10,100 spectral identities, 100 midpoint…
-
-### Astronomical archival search: working files, part G
-
-Yi Yu · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25535077 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25535077
-
-Abstract unavailable.
-
-### A Simple Model of Elementary Particles: Unifying the Four Fundamental Forces (Wormhole-Pair and Spatial Particle Dynamics Edition) / 基本粒子简易模型——统一四种基本力(虫洞对与空间粒子动力学版)
-
-Yuntian Cong · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25534831 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25534831
-
-中文标题:基本粒子简易模型——统一四种基本力(虫洞对与空间粒子动力学版)(主论文);基本粒子简易模型——统一四种基本力(实验数据拟合版)(实验数据拟合补充) English title: A Simple Model of Elementary Particles: Unifying the Four Fundamental Forces (Wormhole-Pair and Spatial Particle Dynamics Edition) (main paper); A Simple Model of Elementary Particles: Unifying the Four Fundamental Forces (Experimental Data Fit Edition) (supplement) 作者 / Author:丛云天(Yuntian Cong),Independent Researcher,河南洛阳,中国(Luoyang, Henan, China);通讯作者;Email:1292215273@qq.com;电话/微信:+86 13837924780;ORCID:0009-0007-8507-0890 摘要:本文以《数学模型 11.27(简易模型)》原文"基本粒子对是连接空间的虫洞""基本粒子就是虫洞对"为第一依据,用虫洞对解释全部标准模型基本粒子;以空间粒子动力学(SPD,M6–M10,尤其 M8 连续性/扩散)解释四种基本力。虫洞对=一个入口(电子端)+一个出口(反电子端);四档:V=1 单口(光子、胶子)、V=2 双口线(中微子)、V=3 三口三角(电子、夸克;质子=e⁻+2e⁺)、V=4 四口四面体(空间本身)。V=1,2,3 的相位自由度给 U(1)×SU(2)×SU(3);V=4 不再给群;引力是密度梯度。四种力=SPD 的四种流:远场通量(电磁)、近场通量管(强力)、两档换口(弱力)、整体密度流(引力)。数据吻合:粒子清单 37/61 态;轻子质量比偏差 0.001%–0.007%;夸克 ρ² 偏差 0.005%/0.57%;m_p/m_e 0.002%;r_p 1σ;α⁻¹ 0.026%;氘核结合能 0.008%;N_ν 1.95σ。W/Z/H、CKM/PMNS、中微子绝对质量、QCD 跑动是结构/未预言,不冒充拟合;不是 19 参数全局拟合。 Abstract: This paper takes the original sentences "A pair of elementary particles is a wormhole connecting space" and "elementary particles are wormhole pairs" from Mathematical Model…
-
-### Sharp variation estimates for rough bilinear singular integrals
-
-Ziming Wang · 2026-12-23 · Hexagon
-
-DOI 10.5281/zenodo.25534273 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.06047
-
-We prove r-variation bounds for sharp truncations of rough bilinear singular integrals with mean-zero angular part Ω ∈ L^q(S^{2n−1}) and radial factor of modulus at most one. For r &gt; 2, 1 &lt; q ≤ ∞ and 1 &lt; p₁, p₂ &lt; ∞, the sharp condition is 1/p = 1/p₁ + 1/p₂ &lt; 2 − 1/q. The best uniform constant grows like √(log(1/(r − 2))) as r ↓ 2. For p ≥ 1 we also extend Zeng's L log L estimate [18, Theorem 1.1] to these radial factors. In the stated L^q range, quadratic variation for a homogeneous kernel is bounded if and only if its multiplier vanishes on both coordinate axes. For p ≥ 1 the optimal Young function under this cancellation grows like t log t √(log log log t) at infinity. Uniform quadratic bounds over radial factors require both coordinate projections of the angular measure to vanish, in which case the optimal growth is t log t.
-
-### Homomesic statistics for toric promotion on a path: deleting the label 1 reduces the dynamics to a cyclic shift
-
-Yufeng Liu · 2026-12-23 · Hexagon
-
-DOI 10.5281/zenodo.25531591 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.06129
-
-Adams, Elder, Lafrenière, McNicholas, Striker, and Welch (Mathematics of Computation 96 (2027), 471–508; arXiv:2402.16251) remarked that it is open whether toric promotion exhibits homomesy with any permutation statistic. This note answers the question for toric promotion on a path with n vertices. Deleting the label 1 from a labelling turns toric promotion into a cyclic relabelling of the labels 2, ..., n. This reduction classifies all homomesic linear combinations of the statistics "x lies to the left of y" for 2 ≤ x &lt; y ≤ n. It also gives homomesic combinations of classical pattern counts of every length k ≥ 4: index sets in {2, ..., k} that are translates of each other give statistics with the same average on every orbit. For the combinations that depend on one pair of pattern values other than the smallest one, the dimension of the homomesic space is determined for all n ≥ k + 2. The note does not classify all homomesic statistics for this map. Lean 4 formalization: https://github.com/wray-lee/oeis-conjectures-lean, commit 6acfeca678c1c3150efd8969cea2c5f49460d1e1 (files Proofs/ToricPath*.lean and Proofs/Check/ToricPath*.lean, 7,533 lines; no sorry, native_decide, or custom…
-
-### An explicit threshold above slope six for the book Ramsey numbers R(Bₘ, Bₙ) = 2n + 3
-
-Ruslan Varfolomeev · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25327897 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25327897
-
-The book graph Bₙ consists of n triangles that share one edge. Nikiforov and Rousseau proved in 2005 that R(Bₘ, Bₙ) = 2n + 3 for every fixed slope n/m above 6 and all sufficiently large n, and that 6 is best possible. Their proof uses Szemerédi's regularity lemma. This paper gives a proof by finite counting with an explicit threshold: for every integer k ≥ 5, R(Bₘ, Bₙ) = 2n + 3 if n ≥ 6k/(k − 1) · m and 2n + 3 ≥ k² · 10^(9k²). For example, n ≥ 7m and m ≥ 10^442 are enough. The threshold is astronomical; for ordinary sizes in its range, a theorem of laserbear gives much smaller thresholds. The main theorem and the inequality for three blue cliques on which it rests are also proved in Lean 4 with Mathlib. The Lean files are included. With laserbear's method the paper also determines six values: R(B₄, Bₙ) = 2n + 3 for 36 ≤ n ≤ 39 and R(B₅, Bₙ) = 2n + 3 for n = 48, 49. They rest on five certificates, which an included checker verifies in exact arithmetic. They are not formalised in Lean. The archive contains the paper, the Lean proof with build instructions, the certificates, the checker with a negative test (Python, standard library only), licences and SHA-256 checksums. The results…
-
-### Initial Results from an Open-Source Workflow for Streamlined Nuclear Data Sensitivity and Uncertainty Analysis
-
-Jacob N. Wisienski, Stefano Terlizzi · 2026-12-23 · arXiv
-
-DOI 10.5281/zenodo.20803926 | arxiv | License unknown
-
-https://arxiv.org/abs/2612.38263v1
-
-Abstract unavailable.
-
-### A Systematic Review of Quasi-Experimental Methodologies for Cost-Effectiveness Analysis in Rwandan District Health Systems
-
-Jean de Dieu Uwimana, Marie Claire Mukamana · 2026-12-23 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.18948632 | openalex | License cc-by
-
-https://zenodo.org/records/18948633/files/zenodo.18948633.pdf
-
-{ "background": "Cost-effectiveness analysis (CEA) is crucial for evidence-based resource allocation in district health systems. In Rwanda, where health system strengthening is a priority, rigorous yet pragmatic evaluation methodologies are required. Quasi-experimental designs (QEDs) offer a viable alternative to randomised controlled trials in real-world settings, but their methodological application and robustness in this context require systematic assessment.", "purpose and objectives": "This systematic review aims to critically evaluate the application, rigour, and reporting of quasi-experimental methodologies used for CEA in Rwandan district hospital systems, identifying methodological strengths, limitations, and best practices.", "methodology": "A systematic search of multiple electronic databases was conducted following PRISMA guidelines. Studies employing QEDs (e.g., difference-in-differences, regression discontinuity, interrupted time series) for CEA within the specified context were included. Data were extracted on study design, identification strategies, outcome measures, cost estimation, and analytical techniques. Methodological quality was appraised using a bespoke…
-
-### Relativistic magneto-fluid spacetime with geometric and physical properties of an η-Ricci soliton
-
-Oğuzhan Bahadır, Laltluangkima Chawngthu, Rajesh Kumar, Mohammad Nazrul Islam Khan · 2026-12-23 · Frontiers in Physics
-
-DOI 10.3389/fphy.2026.1982504 | openalex | License cc-by
-
-https://doi.org/10.3389/fphy.2026.1982504
-
-This article explores the geometric properties of relativistic magneto-fluid spacetimes (M F S 4) endowed with an η -Ricci soliton, a generalization of the Ricci soliton. It examines the behavior of the soliton in M F S 4, including flatness conditions of curvature tensors that satisfy the Einstein field equations. The study also investigates magneto-fluid generalized Robertson–Walker spacetimes using differential equations. Finally, it discusses various types of relativistic M F S 4 with η -Ricci solitons and their geometric and physical implications.
-
-### PREDICTIVE ASSESSMENT OF NOISE EXPOSURE IN CARDIAC INTENSIVE CARE UNITS AND ITS HYGIENIC INTERPRETATION
-
-P.V. Semashko, С.С. Галак, A.P. Bezverkha, O.V. Gots, Є.А. Сердюк · 2026-12-23 · Environment &amp; Health
-
-DOI 10.32402/dovkil2026.04.038 | openalex | License cc-by
-
-https://dovkil-zdorov.kiev.ua/journal/article/download/1288/2483
-
-Sound exposure in cardiac intensive care units (ICUs) results from continuously operating medical devices, intermittent alarms and healthcare activities. Source-specific estimates may support environmental hygiene measures and acoustic risk management. OBJECTIVE. To develop and illustrate a calculation-based approach for predicting cumulative noise exposure at the patient’s hearing position using sound exposure level (SEL/LAE) and equivalent continuous sound level (LAeq,T). MATERIALS AND METHODS. Eleven types of acoustic events associated with equipment operation and alarms were modeled using scenario-based bedside sound levels, operating durations, source-to-patient distances, and an assumed mean surface absorption coefficient of 0.07. Sound exposure levels were combined on an energy basis for a 14-hour daytime and a 10-hour nighttime scenario. Predicted levels were compared with Ukrainian sanitary limits adopted by Ministry of Health Order No. 463 of 22 February 2019. No in situ measurements were performed. RESULTS. Based on the retained bedside sound-level inputs, the calculated LAeq,T was approximately 60.0 dBA during daytime and 60.5 dBA at night. These estimates were…
-
-### Inductively Coupled Hinges for Wireless Power and Communication Between Frames of Smart-Glasses
-
-Ken Takaki, Takuya Sasatani, Takeshi Naemura, Yoshihiro Kawahara · 2026-12-23 · arXiv
-
-DOI 10.1109/jrfid.2026.3754569 | arxiv | License unknown
-
-https://arxiv.org/abs/2612.38258v1
-
-Abstract unavailable.
-
-### Pulsars associated with LHAASO sources
-
-Barbara Olmi, Rino Bandiera, Elena Amato, Giada Peron · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202663909 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202663909
-
-The first Large High Altitude Air Shower Observatory (LHAASO) catalog revealed 90 γ-ray sources emitting in the multi-TeV domain, with more than half detected above 100 TeV. The origin of these ultra-high-energy emitters remains largely unknown. However, a simple spatial inspection of their surroundings often reveals the presence of one or more pulsars. From a theoretical standpoint, highly energetic pulsars are capable of powering most of the sources detected at PeV energies to date, which raises the possibility that pulsars may account for a large fraction (if not all) of the Galactic ultra-high-energy γ-ray population. In this work, we test this scenario through a comprehensive statistical investigation of the counterparts of multi-TeV LHAASO sources. We search for associations in both the Australia Telescope National Facility (ATNF) pulsar catalog and the Fermi-LAT catalog of GeV sources. We find that more than half of the LHAASO sources show a significant association with a pulsar, while only a small number are significantly associated with a different class of objects (microquasars). To further assess the pulsar origin hypothesis, we extend our analysis to large samples of…
-
-### Spectroscopic and JWST analysis of the acetylene 13CCH2 isotopologue in protoplanetary disk spectra
-
-R. P. P. P. M. Rijpers, A. M. Arabhavi, M. Melosso, L. Bizzocchi, F. Tamassia, S. Alessandrini, C. Puzzarini, I. Kamp et al. · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202663400 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202663400
-
-Mid-infrared spectra of disks around very low-mass stars (VLMS) taken with the James Webb Space Telescope (JWST) are rich in hydrocarbon emission features. High column densities of species such as acetylene (̊m C_2H_2) and its isotopologue for the isotopologue. have been identified. However, the spectroscopic database HITRAN currently reports only one ro-vibrationally resolved band in the mid-infrared region below 2000 cm -1 13 C We present an updated set of ro-vibrational transitions for in the mid-infrared, including several hot-band transitions associated with the fundamental. This updated spectroscopic dataset was used to improve the modelling of molecular emission and to test a proposed method to derive the ̊m C_2H_2 column density in VLMS disks. Previously published experimental data for and temperatures of 200--600 K. were re-analysed with a linear molecule ro-vibrational Hamiltonian. The obtained spectroscopic constants were subsequently used to calculate the transition frequencies and Einstein A_̊m ul coefficients of about 18,000 ro-vibrational transitions. A synthetic slab model grid was generated for using the new dataset and the available mid-infrared data in the…
-
-### Delving into the depths of NGC 3783 with XRISM. VII. Probing the inner broad-line region with Fe Kα reverberation
-
-Keqin Zhao, Jelle S. Kaastra, Liyi Gu, Missagh Mehdipour, Elisa Costantini, Matteo Guainazzi, Chen Li, Keigo Fukumura et al. · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202663364 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202663364
-
-We investigated the broad-line region (BLR) associated Fe Kα emission in NGC 3783 using a 10-day =1.9^ observation obtained in July 2024. The high spectral resolution of Resolve allows the Fe Kα complex to be decomposed into narrow, intermediate-width, and broad components associated with distant circumnuclear material (the torus), the BLR, and the inner accretion disc, respectively. We divided the light curve into 19 time-resolved spectra and found a sim15% variability in the BLR Fe Kα component. Cross-correlation with the combined 0.3--10 keV and light curves yielded a time lag of τ_ ̊m ICCF +0.3 _ -0.2 light days by _ corresponding to 1150^ +220 -120 r_ =1.8^ which is consistent with the independent result, τ_ ̊m JAVELIN +0.2 _ -0.4 light days. Using the single _ light curve, we obtained a less precisely constrained lag of 3.5^ +1.9 -1.7 light days that is statistically consistent with the combined result. The measured radius is comparable to the reverberation radius of the high-ionization He ii BLR and smaller than the Balmer-line-emitting region. The Fe Kα velocity width is also comparable to that of contemporaneous C iv emission observed with These results support the…
-
-### Disk tilts in Milky Way--like galaxies and their link to mergers
-
-Runsheng Cai, Ling Zhu, Jiang Chang, Lan Zhang, Xiangxiang Xue, Xi Kang · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202663242 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202663242
-
-We investigated disk reorientation and its relationship to mergers in a sample of 93 Milky Way--mass galaxies drawn from the TNG50 simulations. From this sample, we identified 117 individual disk-tilt events with clearly defined start and end times, and we divided them into two classes based on whether the disk evolves smoothly or undergoes rapid disruption and regrowth during the tilt duration. For each tilt event, we linked the most massive merger that occurs in close temporal association with it. We focus on those tilt events occurring during phases of smooth disk evolution, which typically show tilt rates below 10^̧irc per gigayear, can persist for 2-9 Gyr, and are generally connected to minor mergers. Roughly 40% of these events reach tilt angles exceeding 30^̧irc, which is most often associated with satellites whose masses are comparable to or less massive than the galaxy's total stellar mass, merging on tangential orbits with orbital angular momentum that is retrograde or nearly perpendicular to the disk spin. The satellite consistently drives the disk tilt toward alignment with the satellite's orbital spin; satellites that came in on retrograde orbits relative to the disk…
-
-### Euclid Quick Data Release (Q1). XLIX. Euclid spectroscopy of quasars. 2. Physical properties from spectral fitting
-
-João Calhau, Giorgio Calderone, Anna Feltre, M. Scialpi, Viola Allevato, Hermine Landt, Federica Ricci, Y. Fu et al. · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202663123 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202663123
-
-A substantial volume of spectroscopic data has become available with the Euclid Quick Data Release (Q1), which represents a unique opportunity to study quasars (QSOs) in the Euclid Deep Fields and to provide spectroscopic measurements and estimates of their physical properties. We present results from a spectroscopic analysis of QSOs with ̋Ełeq 22.5 using Q1. We used external catalogues from surveys such as the Dark Energy Spectroscopic Instrument (DESI), Gaia, the Wide-field Infrared Survey Explorer (WISE), and the QUasars as BRIght beacons for Cosmology in the Southern hemisphere (QUBRICS) for QSO selection and redshift determination, totalling 5489 QSOs. We provide measurements of the line fluxes, full widths at half maximum, and respective uncertainties for the emission lines in Euclid spectra using the software. We additionally present an estimate of the QSO continuum slope and a simple criterion to identify problematic Euclid spectra based on the fitting statistics and the signal-to-noise ratio (S/N). Of the total 5489 QSOs, 5387 are successfully fitted. We find that 45% of the successfully fitted spectra are free of problematic artefacts, which allows for trustworthy…
-
-### The VLA Study at High Angular Resolution of Disc Substructures (V-SHARDS). Characterizing the dust content in the rings of GM Aur.
-
-Elena M. Viscardi, Enrique Macías, Carlos Carrasco‐González, Sean Andrews, Guillem Anglada, Xue-Ning Bai, Til Birnstiel, John Carpenter et al. · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202662825 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202662825
-
-Characterizing the dust content of protoplanetary disks is key to understanding the beginning stages of planet formation. We characterized the dust properties in the first (B40) and second (B84) rings of the transitional disk around GM Aur by modeling previously reported ALMA and new high-resolution VLA Ka (9.1 mm) observations. We inferred the radial variations in dust properties by modeling ALMA Band 6, 4, and VLA Ka observations, convolved at a common resolution of 70 mas. To better constrain the results, we incorporated informed priors from a lower-resolution (0.22") dataset including Band 3 and 7 observations. We explored refractory organics ("DSHARP") and simple amorphous carbons ("Zubko") across a porosity grid (0%, 30%, 50%, 70%, 90%). The VLA Ka data resolve B40 and B84 as well as compact free-free emission at the star position. The multiwavelength observations of GM Aur are equally well reproduced by compact "DSHARP" and 90% porous "Zubko" grains. The two mixtures yield different optical properties, particularly at 9 mm, where "DSHARP" 0% predicts optical depths of ∼ 1 in B40. We measured the grain sizes in the 1-10 cm range for both B40 and B84. Within individual…
-
-### A space of inference spaces in the space sciences. Parametric Bayesian inference in astronomy, cosmology, and particle physics
-
-Johannes Büchner · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202662639 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202662639
-
-We study a sample of parametric Bayesian inference applications from astronomy, cosmology, and particle physics, augmented by mock datasets and toy problems. The parameter spaces of these parametric physical models and their posterior distributions from analysing specific data are characterised by (1) the number of model parameters, (2) whether the posterior shape is similar to a Gaussian, (3) whether the posterior has light or heavy tails, (4) how small the posterior is compared to the prior, i.e., how informative the data are, (5) whether some parameters remain unconstrained while others are highly constrained, (6) whether the posterior has multiple, disconnected modes, and (7) whether the inference undergoes phase transitions. These axes define a parameter space of inference problems. We characterise each of the inference problems and find that inference in astrophysics spans the entire parameter space, from low to high dimensionality, mono- to multi-modal, and a variety of complex distributions that range from uninformative to highly informative. Furthermore, the computational cost of the physical models can range from milliseconds to tens of seconds. We propose the collated…
-
-### Characterising turbulent HII regions with pulsar dispersion measure variations and scintillation
-
-F. Iraci, S. K. Ocker, Joris P. W. Verbiest, Caterina Tiburzi, A. Possenti, A. Chalumeau, B. Ciardi, J-M. Grießmeier et al. · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202662348 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202662348
-
-Radio pulsars are exceptional probes of the ionised interstellar medium because their signals accumulate a delay proportional to the electron density distribution along the line of sight (LoS) as they propagate through the intervening plasma. Recent cross-matching of the known pulsar population against HII region catalogues has revealed over 600 LoSs intersecting such highly ionised structures, opening the possibility of characterising their turbulent properties through pulsar observations. We tested whether the dispersion measure (DM) variations and refractive interstellar scintillation (RISS) are consistent with being dominated by foreground HII regions, and characterised the electron density fluctuations along the the LoSs of the pulsars. We crossmatched 153 LOFAR-monitored pulsars against HII region catalogues, identifying PSRs J0358+5413, J0407+1607, and J2225+6535 as suitable targets. From a ∼10-year dataset covering 100--200 MHz, we computed DM structure functions to estimate the density fluctuation strength C_n^2 and spectral index β. We measured RISS timescales from flux-density variations to derive the diffractive scintillation timescale hat Δ t _d under the single…
-
-### Most radio galaxies never become extended
-
-N. Vale Asari, D. Kozieł-Wierzbowska, A. Wójtowicz, G. Stasińska · 2026-12-23 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202662010 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202662010
-
-Whether there is an evolutionary relation between compact radio sources and extended ones is still an open question. Here we estimate the proportion of compact radio galaxies whose radio emission eventually extends beyond their host galaxies (and which we qualify as extended). We compare compact and extended radio sources using a flux- and volume-limited (z łeq 0.1) sample of radio sources, all of which have a counterpart in the Sloan Digital Sky Survey galaxy catalogue. Among different types of radio galaxies, we restrict ourselves to the ones which are optically inactive, as they share similar accretion physics. Using the morphological classifications from the ROGUE I and II catalogues and multifrequency data, we divide our sample into active, remnant, and restarted radio sources, and retain only active and remnant ones for further analysis. To estimate the ages of the radio sources, we construct suites of models based on publicly available semi-analytical theoretical models. The ratio of the number of extended to that of compact radio sources is $&lt; 1$. Taking into account their lifetimes we conclude that only one compact source out of about 50 becomes extended. In spite of…
+We investigate the physical conditions and processes responsible for heating the molecular gas and influencing its chemistry in the Sgr C region of the Galactic Center. We used IRAM 30-meter and APEX observations to derive column densities of eight molecules ( 13 CO, C^18O, HNCO, SiO, HOC^+$, HCO, H^13CO^+, and CH_3CCH) for eight positions selected in Sgr C. We also analyzed the H42α recombination line emission to characterize the ionized gas in Sgr C. We carried out data analysis under conditions of local thermodynamic equilibrium (LTE) and non-LTE. We used RADEX to constrain the gas density in the studied regions of Sgr C. We also used XMM-Newton data to estimate the X-ray ionization rate, ζ_̊m X. We compared the outputs of UCLCHEM chemical models with derived abundances of HNCO and SiO to constrain the cosmic-ray ionization rate, $ζ, and the role of shocks in Sgr C. We derive kinetic temperatures of ∼40--70 K and gas densities of ∼106$ cm$^ -3 . We find that a zero-age main sequence (ZAMS) star of spectral type O5 powers the Sgr C region, whereas another ZAMS star of spectral type 09.5 ionizes a nearby region. X-rays from Sgr A* play a minimal role in gas heating when multiple…
