@@ -1,5 +1,105 @@
 # Social Sciences
 
+### Perlindungan Hukum bagi Perempuan Korban Kekerasan dalam Rumah Tangga
+
+Gaitsa Zahira Shofa Ahmad, Rahmi Fitriani, Kurniati Kurniati · 2026-12-27 · Sujud: Jurnal Agama, Sosial dan Budaya
+
+DOI 10.63822/jzymty98 | openalex | License cc-by-nc-sa
+
+https://ojs.indopublishing.or.id/index.php/sujud/article/view/1595
+
+Abstract unavailable.
+
+### Analisis Kualitas Buku Teks Bahasa Indonesia Kelas VII SMP Edisi Revisi 2023 dalam Kurikulum Merdeka Berdasarkan Aspek Kelayakan Isi, Kebahasaan, Penyajian, dan Kegrafikan
+
+Dita Aulia, Andi Sabrina Akila, Siti Maulida Rahmah, Wahyu Akbar, Nessa Amalatuz Zahro, Indah Ika Ratnawati · 2026-12-27 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6349 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6349
+
+Abstract unavailable.
+
+### Kompetencje dorosłych zaangażowanych w działalność Kościoła katolickiego w zakresie ochrony dzieci i młodzieży: perspektywa globalna
+
+Douglas Hugh Russell, Daryl John Higgins, Lottie Harrisa, Angela Rinaldi, Marcus Pound, Hans Zollner · 2026-12-27 · Dziecko Krzywdzone. Teoria, badania, praktyka
+
+DOI 10.63237/mqnl6163 | openalex | License cc-by-nc-nd
+
+https://testdzieckokrzywdzone.fdds.pl/index.php/DK/article/download/1034/863
+
+Abstract unavailable.
+
+### Rola standardów ochrony małoletnich w uczelni wyższej. Uwagi na tle dyskursu o instytucjonalnej formie ochrony dzieci przed przemocą.
+
+Joanna Helios, Wioletta Jedlecka · 2026-12-27 · Dziecko Krzywdzone. Teoria, badania, praktyka
+
+DOI 10.63237/hkhk9196 | openalex | License cc-by-nc-nd
+
+https://testdzieckokrzywdzone.fdds.pl/index.php/DK/article/download/1030/859
+
+Abstract unavailable.
+
+### ANALISIS KEEFEKTIFAN LINGKUNGAN BELAJAR DEEP LEARNING TERHADAP KEMAMPUAN LITERASI EKONOMI SISWA SMA NEGERI 3 KOTA TERNATE
+
+Marlen Tjiwili, Ode Zulaeha, Jufita Umalekhoa · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.18415747 | openalex | License cc-by
+
+https://zenodo.org/records/18415748/files/Jurnal%20jufita.pdf
+
+Kemampuan literasi ekonomi merupakan aspek penting dalam pembelajaran ekonomi karena berkaitan dengan kemampuan siswa dalam memahami konsep ekonomi, berpikir logis, membuat keputusan rasional, serta mampu menerapkan pengetahuan ekonomi dalam kehidupan sehari-hari. Namun, kenyataannya banyak siswa yang masih mengalami kesulitan dalam menghubungkan teori dengan praktik ekonomi yang nyata. Hal ini disebabkan oleh pendekatan pembelajaran yang masih berpusat pada guru dan bersifat hafalan, sehingga kurang memberikan ruang bagi siswa untuk berpikir kritis dan mendalam. Oleh karena itu, diperlukan inovasi dalam lingkungan belajar yang dapat menumbuhkan pemahaman konseptual serta kemampuan berpikir tingkat tinggi. Penelitian ini bertujuan untuk menganalisis keefektifan lingkungan belajar berbasis deep learning terhadap peningkatan kemampuan literasi ekonomi siswa SMA negeri 3 kota ternate. Metode penelitian yang digunakan adalah kuasi-eksperimen dengan desain pretest-posttest control group. Subjek penelitian adalah siswa kelas XI IPS SMA negeri 3 Kota Ternate, dengan pembagian dua kelompok: eksperimen dan kontrol. Kelompok eksperimen mengikuti pembelajaran dengan pendekatan deep…
+
+### Social Media and AI Dependence as Predictors of the English Academic Achievement Among Grade 11 Students
+
+Genuine Q. Palmes, James Lacsao Paglinawan · 2026-12-27 · International Journal of Research and Innovation in Social Science
+
+DOI 10.47772/ijriss.2026.101200201 | openalex | License unknown
+
+https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg2940-2957-202612_pdf.pdf
+
+Abstract unavailable.
+
+### BEYOND DETECTION: A HUMAN-CENTERED APPROACH TO INTEGRITY IN THE AGE OF GENAI
+
+Dellannia Segreti, Athena Tassis, Eunice Eunhee Jang · 2026-12-27 · International Multidisciplinary Research Journal
+
+DOI 10.47722/imrj.2001.67 | openalex | License unknown
+
+https://doi.org/10.47722/imrj.2001.67
+
+Abstract unavailable.
+
+### The Role of Artificial Intelligence in Shaping Cognitive and Social Development among School-Going Children in Uttar Dinajpur District, West Bengal
+
+Md Matiur Rahman Biswas, Abdul Monim, Md Moniruk Jaman · 2026-12-27 · EAS Journal of Psychology and Behavioral Sciences
+
+DOI 10.36349/easjpbs.2025.v07i04.009 | openalex | License cc-by-nc
+
+https://doi.org/10.36349/easjpbs.2025.v07i04.009
+
+Abstract unavailable.
+
+### Pertanggung Jawaban Pelaku Usaha Dalam Penyediaan MBG Sebagai Program Prioritas Pemerintah
+
+Revo Sutanto · 2026-12-27 · UNES Law Review
+
+DOI 10.31933/4h7tse39 | openalex | License cc-by
+
+https://review-unes.com/law/article/view/2716
+
+Program Makan Bergizi Gratis (MBG) merupakan program prioritas pemerintah yang bertujuan meningkatkan kualitas gizi masyarakat, khususnya bagi siswa, balita, ibu hamil, dan ibu menyusui. Dalam pelaksanaannya, program ini melibatkan pelaku usaha sebagai penyedia bahan pangan dan jasa pengolahan makanan. Namun, adanya dugaan kasus keracunan makanan dalam pelaksanaan MBG menunjukkan bahwa masih terdapat risiko kelalaian maupun kesengajaan yang dapat menimbulkan kerugian bagi penerima manfaat. Penelitian ini bertujuan untuk menganalisis bentuk pertanggungjawaban pelaku usaha dalam penyediaan MBG serta perlindungan hukum bagi penerima manfaat yang mengalami kerugian akibat penyediaan makanan yang tidak memenuhi standar keamanan pangan. Metode penelitian yang digunakan adalah yuridis normatif dengan pendekatan perundang-undangan dan pendekatan konseptual. Hasil penelitian menunjukkan bahwa pelaku usaha dapat dimintai pertanggungjawaban secara perdata, pidana, dan administratif apabila terbukti melakukan pelanggaran yang menyebabkan kerugian bagi konsumen. Selain itu, perlindungan hukum bagi penerima manfaat diberikan melalui upaya preventif dan represif berdasarkan ketentuan hukum…
+
+### Measuring junior high school students’ applied health-related biological knowledge in the context of the human respiratory system
+
+Insar Damopolii, Mulyadi Maruni, Nur Indah Ririn Fitriani Nasir, Elya Nusantari, Febriza Dwiranti · 2026-12-27 · Journal of Research in Instructional
+
+DOI 10.30862/jri.v6i3.247 | openalex | License cc-by-sa
+
+https://ejournal-fkip.unipa.ac.id/index.php/jri/article/download/247/146
+
+Abstract unavailable.
+
 ### Optimizing The Role Of School Public Relations In Addressing Hate Speech And Building A Positive Image
 
 Muthi'ah Rahman, Unzilah Khomairohtusshiyamah, Uryatul Hikmah, Najiburrahman, Hasan Baharun · 2026-12-26 · Jurnal At-Tarbiyat: Jurnal Pendidikan Islam
@@ -16,7 +116,7 @@ Ilmiawan Ilmiawan, Asrilda Aeni, Niza Nurul Husna, Sakinatul Qulub, Fitrianingsi
 
 DOI unavailable | openalex | License cc-by
 
-https://sangiangglobalnusantara.or.id/KJPM/article/view/206
+https://sangiangglobalnusantara.or.id/KJPM/article/download/206/125
 
 Interactive, and tailored to the students’ characteristics. Based on observations at SDN Repok Monte, reading activities still require reinforcement through the provision of materials that can encourage student engagement and foster reading habits. This community service project aims to strengthen reading literacy through the implementation of a Reading Corner and a Story Mystery Box, carried out by students participating in the Community Service Program (KKN DIK) at Muhammadiyah University of Mataram, in collaboration with the school’s students and teachers. The activities included preparing materials, setting up the Reading Corner, introducing reading materials, randomly selecting stories from the Mystery Story Box, guided reading, answering questions, discussing the stories, and retelling the story’s content. Evaluation was conducted by observing student engagement and responses throughout the activities. The results of the activity showed that both media were able to create a more interactive literacy environment. Positive changes were evident in the students’ engagement in selecting reading materials, their increased confidence in retelling the story’s content in their own…
 
@@ -26,7 +126,7 @@ Mardiyah Hayati, Nurul Aisah, Hikmawati, Widiarti, Irma Neni, R.Agustiawati · 2
 
 DOI unavailable | openalex | License cc-by
 
-https://sangiangglobalnusantara.or.id/KJPM/article/view/225
+https://sangiangglobalnusantara.or.id/KJPM/article/download/225/148
 
 This community service program aimed to support Qur'anic literacy and strengthen religious education among female inmates at the Class III Women's Correctional Institution in Mataram, Indonesia. The program was initiated in response to the partner institution's need for regular and sustainable religious mentoring activities. The program employed a participatory-educational approach through direct mentoring involving lecturers and students from the Elementary Madrasah Teacher Education Study Program at Universitas Muhammadiyah Mataram, in collaboration with community organization members. The activities were conducted every Friday for more than one year and involved more than 50 female inmates. The program consisted of three main activities: Iqra learning and tahsin through individualized reading guidance, tahfiz through Qur'anic memorization recitation and assessment, and short religious lectures (kultum) focusing on Islamic values. Program evaluation was conducted through direct observation, Qur'anic reading assessments, and memorization assessments. The results indicated observable progress in the Qur'anic reading and memorization skills of several participants. Participants…
 
@@ -36,9 +136,129 @@ Nurin Rochayati, Sukri Hardi, Azrina Ratna Mariani, Baiq Nurhikmah, Aan Maulana,
 
 DOI unavailable | openalex | License cc-by
 
-https://sangiangglobalnusantara.or.id/KJPM/article/view/199
+https://sangiangglobalnusantara.or.id/KJPM/article/download/199/150
 
 Climate change-related literacy is an important skill that must be taught from basic education to build the character of students who care about the environment. However, the lack of limited library facilities and the lack of learning resources with ecological themes often prevent schools. This community service program aims to explain the mentoring process in managing an environmentally friendly library (Green Library) and examine its effects on increasing climate change literacy in students at SDN 2 Darmaji. The method adopted is one involving participation and education through four main steps: preparation, implementation, guidance, and evaluation and reports. This activity involved 65 students from grades 4, 5 and 6 and 11 teachers. Interventions were implemented by tidying up the library, forming an Ecological Reading Corner (Eco-Reading Corner), utilizing recycled media for information boards, as well as interactive ecological fairy tale sessions. Results from the evaluation showed a significant improvement in the understanding of students' climate literacy. The average student score rose from 47.3 in the pre-test to 84.9 in the post-test, with N-Gain scores reaching 0.71…
+
+### Relevansi Prinsip Syura dan Amanah dalam Tata Kelola (Good Governance) Lembaga Pendidikan Islam: Kajian Literatur
+
+Al Farobi, Nurotun Mumtahanah · 2026-12-26 · IslamicEdu Management Journal
+
+DOI 10.71259/xtcc4p95 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.71259/xtcc4p95
+
+Abstract unavailable.
+
+### Manajemen Pembelajaran Adab dalam Pembentukan Karakter Santri di Madrasah Diniyah Salafiyah Al Hikmah Banin Tuban
+
+Miftahussurur Surur · 2026-12-26 · IslamicEdu Management Journal
+
+DOI 10.71259/vqewwq02 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.71259/vqewwq02
+
+Abstract unavailable.
+
+### Rekonstruksi Model Manajemen Pendidikan Islam Berbasis Artificial Intelligence dalam Meningkatkan Efektivitas Tata Kelola Lembaga Pendidikan Islam: Kajian Literatur Integratif
+
+Aniq Nauval Huda · 2026-12-26 · IslamicEdu Management Journal
+
+DOI 10.71259/t04rv780 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.71259/t04rv780
+
+Abstract unavailable.
+
+### Implementasi Brand Personality Tenaga Pendidik dalam Membentuk Minat Masyarakat di MTs Thoriqotul Hidayah Centini Lamongan
+
+Ahmad Hisan Mu’afa, Muhammad Asrori Ma’sum · 2026-12-26 · IslamicEdu Management Journal
+
+DOI 10.71259/gpmtfp10 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.71259/gpmtfp10
+
+Abstract unavailable.
+
+### Experiential Learning-Based Socialization of Kediri Ecoprint Batik as Cultural Diplomacy for International Students in Malaysia
+
+Pamadya Vitasmoro, Zaudah Cyly Arrum Dalu, Titin Widya Risni, Jatmiko Jatmiko, Riduan Bin Yunus · 2026-12-26 · I-Com: Indonesian Community Journal
+
+DOI 10.70609/icom.v6i4.12092 | openalex | License cc-by
+
+https://doi.org/10.70609/icom.v6i4.12092
+
+Batik is Indonesian intangible cultural heritage with potential for cultural diplomacy, yet ecoprint community service programs have mostly targeted domestic communities. This program aimed to introduce Kediri ecoprint batik to international students at Universiti Tun Hussein Onn Malaysia (UTHM) through an experiential learning-based socialization. It was held on 9 March 2026 with Paguyuban Batik Ecoprint Top Cemerlang Kediri as the expert partner and 37 students from India, Yemen, Afghanistan, Malaysia, and Indonesia. The stages included needs identification, team training by local artisans, a cultural session, a video demonstration, examination of finished fabrics, and dialogue. After the video, participants observed leaf motifs and color variations on the fabrics and shared stories about textile traditions from their countries. As the evaluation relied solely on observation and documentation, the findings are descriptive. The program suggests that ecoprint batik has the potential to function as a medium for cross-cultural dialogue and cultural diplomacy.
+
+### Penguatan Kesiapsiagaan Banjir Berbasis Masyarakat melalui Jalur Evakuasi Partisipatif dan Pemantauan CCTV di RW 007 Kelurahan Pahandut, Palangka Raya
+
+Reni Agustiani, Budi Hariyanto, Indah Gumilang Dwinanda, Thathit Suprayogi, Yunus Pebriyanto · 2026-12-26 · I-Com: Indonesian Community Journal
+
+DOI 10.70609/icom.v6i4.12068 | openalex | License cc-by
+
+https://doi.org/10.70609/icom.v6i4.12068
+
+Permukiman rumah panggung di RW 007 Kelurahan Pahandut, Kota Palangka Raya, kerap terdampak banjir luapan Sungai Kahayan, namun belum memiliki jalur evakuasi terencana maupun sarana pemantauan akses secara langsung sehingga evakuasi berisiko terlambat, terutama bagi kelompok rentan. Kegiatan pengabdian kepada masyarakat ini bertujuan memperkuat kesiapsiagaan banjir melalui integrasi infrastruktur evakuasi, pemantauan visual, dan kelembagaan warga. Pelaksanaan menggunakan pendekatan pengurangan risiko bencana berbasis komunitas melalui tujuh tahapan, meliputi koordinasi, pemetaan partisipatif berbasis GPS, sosialisasi, pemasangan dua unit Closed Circuit Television (CCTV), pelatihan, simulasi, serta evaluasi dengan melibatkan 60 peserta. Kegiatan menghasilkan peta jalur evakuasi, rambu dan titik kumpul, dua unit CCTV pemantau kondisi jalan titian terintegrasi smartphone pengurus, SOP evakuasi tingkat RW, serta kader terlatih. Integrasi sarana navigasi, pemantauan real-time, dan kelembagaan lokal terbukti meningkatkan koordinasi evakuasi warga serta menjadi model kesiapsiagaan yang dapat direplikasi di kawasan tepian sungai lainnya.
+
+### Penguatan Kompetensi Laboratorium Guru Biologi melalui Pelatihan Perancangan Proyek Fermentasi
+
+Puti Siswandari, Kusnadi Kusnadi, Yanti Hamdiyati, Bambang Supriatno, Amprasto Amprasto, Saefudin Saefudin · 2026-12-26 · I-Com: Indonesian Community Journal
+
+DOI 10.70609/icom.v6i4.12051 | openalex | License cc-by
+
+https://doi.org/10.70609/icom.v6i4.12051
+
+Fermentasi merupakan salah satu topik biologi yang menjelaskan aktivitas mikroorganisme, tetapi masih jarang diimplementasikan dalam kegiatan praktikum di sekolah. Kegiatan pengabdian ini bertujuan untuk meningkatkan kompetensi laboratorium guru biologi dalam merancang, melaksanakan, dan mengevaluasi pembelajaran proyek fermentasi. Program ini melibatkan 20 guru biologi SMA di Kota Cimahi dan Kabupaten Bandung Barat yang berpartisipasi dalam empat pertemuan, yaitu webinar penguatan konsep fermentasi, lokakarya praktikum fermentasi, diskusi rancangan proyek laboratorium dan pengembangan media pembelajaran, serta open lesson di sekolah. Hasil analisis awal terhadap lembar kerja menunjukkan bahwa 65% guru berfokus pada pengembangan produk bioteknologi, sedangkan 35% melaksanakan kegiatan fermentasi alkohol. Beberapa lembar kerja belum dilengkapi dengan instruksi praktikum yang terperinci dan memuat variabel pengamatan yang kurang relevan. Setelah pelatihan, guru menunjukkan peningkatan kompetensi dalam merancang proyek fermentasi yang terstruktur, memilih variabel eksperimen yang relevan, mengembangkan media pembelajaran laboratorium, serta memfasilitasi kegiatan praktikum berbasis…
+
+### Reconstructing Critical Religious Reasoning in Post‑Truth Islamic Education through Tabayyun, Epistemic Humility, and Religious Moderation
+
+Sunarsih Sunarsih · 2026-12-26 · Journal of Scientific Insights
+
+DOI 10.69930/jsi.v3i6.1051 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.69930/jsi.v3i6.1051
+
+Abstract unavailable.
+
+### Constructing a Tahfizh Culture: The Dialectics of Educational Environments and Institutional Regulations in Islamic Boarding Schools
+
+Chotami Fajrin Lowchin, Benny Prasetiya, Sumarno, Pangestu Aji Swasono · 2026-12-26 · Journal of Scientific Insights
+
+DOI 10.69930/jsi.v3i6.1035 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.69930/jsi.v3i6.1035
+
+Abstract unavailable.
+
+### Reconstructing Spiritual Awareness Education Through the Abu Umamah Supplication and a Critical Reading of David R. Hawkins’s Consciousness Framework
+
+Adri Sulistiono, Ahsan Hakim, Khoriyah, Benny Prasetya · 2026-12-26 · Journal of Scientific Insights
+
+DOI 10.69930/jsi.v3i6.1017 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.69930/jsi.v3i6.1017
+
+Abstract unavailable.
+
+### Intergenerational Meanings of Religious Education Among Farming Families in Rural Indonesia
+
+Dwy Anggara, Benny Prasetiya, Khoriyah · 2026-12-26 · Journal of Scientific Insights
+
+DOI 10.69930/jsi.v3i6.1006 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.69930/jsi.v3i6.1006
+
+Abstract unavailable.
+
+### Student Development and Character Transformation among Scholarship Recipients in the Islamic Religious Education Program at STAI Muhammadiyah Tulungagung
+
+Siti Sholekah, Muhammad Alfi Syahrin · 2026-12-26 · Asian Journal of Environmental Research
+
+DOI 10.69930/ajer.v3i3.1109 | openalex | License cc-by-sa
+
+https://doi.org/10.69930/ajer.v3i3.1109
+
+Abstract unavailable.
 
 ### Imposed justice and constrained sovereignty: The Kosovo Specialist Chambers, 2011–2021
 
@@ -116,7 +336,7 @@ Purpose: Smart retail technologies depend on shopper data, so the trust shoppers
 
 DOI 10.68955/zharkh.2026.5.4.352 | openalex | License cc-by-nc
 
-https://doi.org/10.68955/zharkh.2026.5.4.352
+https://zhana-archive.kz/zhana-arkhiv/article/download/352/284
 
 Abstract unavailable.
 
@@ -126,7 +346,7 @@ Svetlana Smagulova · 2026-12-26 · Жаңа Архив
 
 DOI 10.68955/zharkh.2026.5.4.344 | openalex | License cc-by-nc
 
-https://doi.org/10.68955/zharkh.2026.5.4.344
+https://zhana-archive.kz/zhana-arkhiv/article/download/344/283
 
 Abstract unavailable.
 
@@ -136,7 +356,17 @@ Ali Shaukenov · 2026-12-26 · Жаңа Архив
 
 DOI 10.68955/zharkh.2026.5.4.339 | openalex | License cc-by-nc
 
-https://doi.org/10.68955/zharkh.2026.5.4.339
+https://zhana-archive.kz/zhana-arkhiv/article/download/339/289
+
+Abstract unavailable.
+
+### Perspektif Al-Qur’an Dan Hadits Tarbawi Etika Murid
+
+Muh. Farham, Asmui LBS, Rahendra Maya · 2026-12-26 · Nusantara Journal of Islamic Studies
+
+DOI 10.64506/xqbvs759 | openalex | License cc-by-sa
+
+https://doi.org/10.64506/xqbvs759
 
 Abstract unavailable.
 
@@ -146,7 +376,7 @@ Dion Riansyah Askar, Nayla Febriana Rezky, Nur Fadillah, Zul Khaidir Kadir · 20
 
 DOI 10.63822/jejakdigital.v3i1.6338 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6338
+https://indojurnal.com/index.php/jejakdigital/article/download/6338/5391
 
 Abstract unavailable.
 
@@ -156,7 +386,7 @@ Ahmadi Nejad Daeng Malewa, Artia Widya Sari Siregar, Idris Saleh · 2026-12-26 �
 
 DOI 10.63822/gq7p3y96 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/jiemi/article/view/6336
+https://indojurnal.com/index.php/jiemi/article/download/6336/5389
 
 Abstract unavailable.
 
@@ -166,7 +396,7 @@ Fuad Nur · 2026-12-26 · Aksi Kita: Jurnal Pengabdian kepada Masyarakat
 
 DOI 10.63822/aksikita.v2i6.6326 | openalex | License cc-by-nc-sa
 
-https://indojurnal.com/index.php/aksikita/article/view/6326
+https://indojurnal.com/index.php/aksikita/article/download/6326/5393
 
 Abstract unavailable.
 
@@ -260,6 +490,136 @@ https://doi.org/10.58764/j.im.2026.7.297
 
 Abstract unavailable.
 
+### Development of a Metasteps-Based Teacher Guide for Review Text Analysis: Expert Validation and Teacher Responses
+
+Hadijah, Martono, Henny Sanulita, Norhazlina Binti Husin, Iman Mubarok · 2026-12-26 · ALINEA Jurnal Bahasa Sastra dan Pengajarannya
+
+DOI 10.58218/alinea.v6i4.5450 | openalex | License cc-by
+
+https://doi.org/10.58218/alinea.v6i4.5450
+
+Analysing review texts requires students to judge literary works on the basis of textual evidence, yet the 2025 Education Report of SMA Negeri 1 Kendawangan shows that 28.89 percent of students had not reached minimum literacy competence and that literary-text reading scores fell by 4.29 points from 2024, while the official Grade XI teacher book treats reviews only as an embedded task. This study developed a teacher guide integrated with the Digital Literature Museum, a web-based three-dimensional virtual museum built on the Metasteps platform, and examined its feasibility through expert validation and teacher responses. The ADDIE model was applied up to formative evaluation: document-based needs analysis, design of a six-step learning journey, development of the guide and museum, product review by prospective users without a classroom trial, and formative evaluation. Three experts, one each for content, instructional design, and media, rated the product on a four-point scale, and ten purposively selected Indonesian language teachers from senior high schools in West Kalimantan completed a 21-item questionnaire. Expert validation reached 76.00 percent (feasible), with content…
+
+### The Effect of Digital Storytelling on EFL Students' Speaking Performance and Creativity at MAN 2 Bireuen
+
+Husnul Khatimah, Silvi Listia Dewi, Misnar · 2026-12-26 · ALINEA Jurnal Bahasa Sastra dan Pengajarannya
+
+DOI 10.58218/alinea.v6i4.5358 | openalex | License cc-by
+
+https://doi.org/10.58218/alinea.v6i4.5358
+
+Speaking proficiency and creativity are essential competencies in English as a Foreign Language (EFL) learning. However, conventional instruction may provide limited opportunities for students to develop both competencies through meaningful and creative communication. This study examined the effects of Digital Storytelling (DST) on EFL students’ speaking performance and creativity at MAN 2 Bireuen, Aceh, Indonesia. A quasi-experimental pretest–posttest control-group design involved 60 eleventh-grade students aged 16–17 years, consisting of an experimental group (n = 30) and a control group (n = 30). The experimental group participated in eight instructional sessions using Digital Storytelling, while the control group received conventional instruction. Data were collected through speaking performance assessments, a creativity rubric, and classroom implementation observations, and analyzed using descriptive and inferential statistics. The results showed that speaking performance increased by 22.84 points in the experimental group, compared with 9.33 points in the control group. Creativity scores also increased by 22.97 points in the experimental group and 7.49 points in the control…
+
+### Alwi's Modality Categories in the 2024 West Kalimantan Gubernatorial Debate: A Corpus-Assisted Discourse Analysis
+
+Danella Fara Sulianty, Ahmad Rabi’ul Muzammil, Dedy Ari Asfar, Agus Syahrani, Mellisa Jupitasari · 2026-12-26 · ALINEA Jurnal Bahasa Sastra dan Pengajarannya
+
+DOI 10.58218/alinea.v6i4.5145 | openalex | License cc-by
+
+https://doi.org/10.58218/alinea.v6i4.5145
+
+Political debates serve as a space for candidates to articulate their positions and discuss various political issues. Modality is a linguistic resource employed to express intensity, assessment, obligation, and capability. While modality has been examined within the context of Indonesian political discourse, corpus-based research on local election debates specifically in West Kalimantan remains limited. This study investigates modality in the first 2024 gubernatorial and vice-gubernatorial debate for West Kalimantan, which featured three pairs of candidates. The research aims to identify the forms and types of modality, describe their frequency distribution, and understand their functions based on context. A corpus-assisted discourse analysis approach was used, combining descriptive frequency counts with qualitative contextual interpretation. The corpus consists of 6,908 tokens and 1,349 word types. Following Alwi’s (1992) classification, 350 occurrences of 25 lexical markers of modality were examined, 344 of which were classified as valid instances of modality. The findings indicate that epistemic modality is the most frequent (102; 29.65%), followed by deontic (92; 26.74%),…
+
+### Kırgızistan'da Türk Dünyası Algısı: Toplumsal Bakış Açıları ve Değişim Dinamikleri
+
+Erdoğan Akman, Niyazi Ayhan, Abdülhakim Bahadır DARI, Topcugul Narmamatova · 2026-12-26 · Intermedia International e-journal
+
+DOI 10.56133/intermedia.2040363 | openalex | License unknown
+
+https://doi.org/10.56133/intermedia.2040363
+
+Abstract unavailable.
+
+### Kapsayıcı Pazarlama Literatürünün Bibliyometrik Analizi
+
+Gurur Öyküm GÜVEN · 2026-12-26 · Intermedia International e-journal
+
+DOI 10.56133/intermedia.2018304 | openalex | License unknown
+
+https://doi.org/10.56133/intermedia.2018304
+
+Abstract unavailable.
+
+### YouTube Gazeteciliğinin Eleştirel Ekonomi-Politiği: Bağımsız Gazetecilerle Yapılan Nitel Bir Araştırma
+
+Özgür Can YOLCU, Betül Pazarbaşı · 2026-12-26 · Intermedia International e-journal
+
+DOI 10.56133/intermedia.1899217 | openalex | License unknown
+
+https://doi.org/10.56133/intermedia.1899217
+
+Abstract unavailable.
+
+### Disinformation and Deepfakes: A Study on Misleading Content
+
+Merve ÖZDEMİR · 2026-12-26 · Intermedia International e-journal
+
+DOI 10.56133/intermedia.1895328 | openalex | License unknown
+
+https://doi.org/10.56133/intermedia.1895328
+
+Abstract unavailable.
+
+### Gözetim Kültürü ve Göstergesellik Bağlamında Instagram Influencerlarının Kimlik İnşası: İzlenme, Etkileşim ve Dijital Gösterim Stratejileri
+
+Eyyüp Korkunç, Aslı AYDEMİR · 2026-12-26 · Intermedia International e-journal
+
+DOI 10.56133/intermedia.1894773 | openalex | License unknown
+
+https://doi.org/10.56133/intermedia.1894773
+
+Abstract unavailable.
+
+### Sosyal Medyada Güven ve Teyit Süreçlerinde Güven Eğiliminin Rolü: Üniversite Öğrencileri Üzerinde Nicel Bir Araştırma
+
+Erdi Çelebi · 2026-12-26 · Intermedia International e-journal
+
+DOI 10.56133/intermedia.1890699 | openalex | License unknown
+
+https://doi.org/10.56133/intermedia.1890699
+
+Abstract unavailable.
+
+### Türkiye’de Yayıncılık Araştırmaları: Yöntem, Kavram ve Dönüşüm
+
+Alaattin Aslan, Büşra Tosun Durmuş · 2026-12-26 · Intermedia International e-journal
+
+DOI 10.56133/intermedia.1882340 | openalex | License unknown
+
+https://doi.org/10.56133/intermedia.1882340
+
+Abstract unavailable.
+
+### Dijital Çağda Gazetecilik Eğitimi: Gazetecilik, Teknoloji ve Dijital Medya Konulu Dersler Ekseninde Nitel Bir Analiz
+
+Safa Görkem Aktaş · 2026-12-26 · Intermedia International e-journal
+
+DOI 10.56133/intermedia.1874070 | openalex | License unknown
+
+https://doi.org/10.56133/intermedia.1874070
+
+Abstract unavailable.
+
+### Mapping Research Trends on Indonesian Language Errors on TikTok A Foundation for Language Development in the Digital Space
+
+Giovannesandesva Hendri, Elmustian Elmustian · 2026-12-26 · Jurnal Pembelajaran Bahasa dan Sastra
+
+DOI 10.55909/jpbs.v5i6.2010 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.55909/jpbs.v5i6.2010
+
+Abstract unavailable.
+
+### Strengthening Religious Character through School Culture: From Habituation to Internalisation
+
+Desy Naelasari, Khumairoh An Nahdliyah, Siti Zuliani, Abdul Ghafir Ianatullah · 2026-12-26 · Irsyaduna Jurnal Studi Kemahasiswaan
+
+DOI 10.54437/irsyaduna.v6i3.3850 | openalex | License cc-by-sa
+
+https://doi.org/10.54437/irsyaduna.v6i3.3850
+
+Abstract unavailable.
+
 ### THE ROLE OF MENTAL HEALTH AND FAMILY COMMUNICATION PATTERNS IN FORMING CHILDREN'S ISLAMIC VALUES (CASE STUDY OF DYATTERS IN RELIGIOUS FAMILIES)
 
 Nurul Rahmawati Putri Pertiwi · 2026-12-26 · Interpretasi Communication &amp; Public Relations
@@ -270,6 +630,26 @@ https://ojs.umbk.ac.id/index.php/interpretasi/article/download/542/505
 
 In the midst of modern challenges, many religious families struggle to effectively transmit religious values to their children. In many cases, inappropriate approaches even create emotional distance. In Islam, however, children are regarded as both a blessing and a trust that must be guided with affection. Instilling religious values is not merely a ritual obligation, but also a pathway to build comfort, warmth, and loving relationships between parents and children. Thus, the quality of instilling Islamic values in children cannot be separated from parents’ inner well-being and the way they communicate within the family. These aspects serve as a critical foundation that determines whether religion is received by children as a source of love and peace, or perceived as a source of discomfort. This study examines the crucial role of parental mental health and family communication patterns in the process of instilling Islamic values in children. Using a qualitative approach with a collective dyadic case study design, this research explores the dynamics of three religious families in Indonesia. Data collection was conducted in two stages: an initial online questionnaire screening…
 
+### Fake News Detection System Using Machine Learning
+
+Ankitha Vidyadhar, Vijayalakshmi MM, Basava Bhakti Chambale, Bhoomika P Shet, Aishwarya G Jangani · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25638295 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25638295
+
+The rapid growth of digital media and online platforms has accelerated the spread of fake news, which misleads readers and erodes trust in information sources. This paper presents a Fake News Detection System that uses machine learning to classify a news article as real or fake from its text alone. The system is trained on a labelled dataset of real and fake news articles. The text is first cleaned by lowercasing and removing unwanted characters and symbols, and Term Frequency–Inverse Document Frequency (TFIDF) is then used to convert it into numerical features for a supervised classification model. The trained model and vectorizer are serialized for reuse and deployed behind a web application built with Python and Streamlit, where users enter news content and receive a Fake News or Real News prediction with its probability. The system achieved an accuracy of approximately 98.92% during model evaluation. It is intended as a lightweight decision-support aid for spotting potentially misleading news, not as a replacement for manual fact-checking.
+
+### 홍대 레드로드의 핼러윈 인파 집중 특성과 지점별 공간 대응 방안: 250m 격자 생활인구 분석과 현장 관찰을 중심으로
+
+Hyun Ko · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25633783 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25633783
+
+이 연구는 홍대 레드로드에서 핼러윈 인파가 집중되는 시각과 위치를 밝히고, 지점별 공간 대응 방안을 제시하는 것을 목적으로 한다. 서울 생활인구 250m 격자 자료를 이용하여 2023~2026년 핼러윈 밤의 인구를 같은 해 동일 요일의 평상시와 비교하고, 2026년 핼러윈의 현장 관찰과 관계 기관의 인파관리 계획, 국내외 사례를 검토하였다. 분석 결과, 23시 인구의 증가는 네 해 모두 KT&amp;G 상상마당이 위치한 격자에서 서울 전체 중 가장 컸고, 이 격자의 인구는 평상시의 2.05~2.42배였다. 평상시 토요일과 비교하면 핼러윈이 화요일이었던 2023년에는 0.69배, 토요일이었던 2026년에는 2.25배로 요일에 따른 차이가 컸다. 집중은 23시보다 2~4시간 앞서 탐지되었다. 반면 보행자의 밀림이 관찰된 어울마당로 92 일대의 격자는 같은 시간대에 평상시의 1.2~1.3배에 그쳐, 좁은 가로의 밀집은 격자 단위의 인구만으로 파악하기 어려운 것으로 나타났다. 이에 관리 지점을 격자 자료로 식별되는 누적형과 현장 계측이 필요한 협착형으로 구분하고, 네 지점에 적용할 일방통행 전환, 유입 조절, 차량 통제 등의 공간 조치를 경보 단계별로 미리 정하는 방안을 제안하였다. 자료 출처: 서울특별시·KT, 서울시 통신데이터. 논문의 집계값과 계산 코드를 함께 공개한다. 이 연구에는 Anthropic의 생성형 인공지능인 Claude를 활용하였다(2026년 12월). Claude는 공공데이터의 수집과 계산, 항공사진을 이용한 가로 폭의 측정, 문헌과 보도의 검색 및 원문 대조, 저자의 발표 자료에 기초한 본문의 작성과 수정, 표와 그림의 작성에 사용되었다. 연구 주제와 질문의 설정, 현장 관찰과 촬영, 연구 방향과 결론의 결정은 저자가 수행하였으며, 논문의 내용에 대한 책임은 저자에게 있다. This study identifies when and where Halloween crowds concentrate on Hongdae Red Road in Seoul and proposes spatial responses for specific locations. Using de facto population data on a 250 m grid, Halloween nights from 2023 to 2026 were compared with ordinary nights on the same weekday, and field…
+
 ### Community-Led Counter-Extremism: Local Actors, Social Capital, and Prevention: Theoretical Framework and Empirical Analysis
 
 Abraham Kuol Nyuon · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
@@ -279,6 +659,156 @@ DOI 10.5281/zenodo.19537953 | openalex | License cc-by
 https://zenodo.org/records/19537954/files/zenodo.19537954.pdf
 
 This article examines Community-Led Counter-Extremism: Local Actors, Social Capital, and Prevention: Theoretical Framework and Empirical Analysis with a focused emphasis on Côte d'Ivoire within the field of Law. It is structured as a survey research article that organises the problem, the strongest verified scholarship, and the main analytical implications in a concise publication-ready format. The paper foregrounds the most relevant institutional, policy, or theoretical dynamics for the African context and closes with a practical conclusion linked to the core argument.
+
+### Continuous Auditing, Open Audit Trails, and Civic Oversight in Public-Sector Anti-Corruption: A Systematic Review and Conceptual Framework
+
+Tomi Bermana, Ni Nyoman Ayu Suryandari, Michael Wijaya · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.4083 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.4083
+
+Abstract unavailable.
+
+### Digital Academic Supervision as a Teacher Professional Development Strategy: From Monitoring to Follow-Up
+
+Andhika Aditiya Pratama, Widya Indriati, Widyatmike Gede Mulawarman, Desi Az Zahra Putri, Akhmad, Diana Erawati, Muhammad Darmis Komaruddin · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.4063 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.4063
+
+Abstract unavailable.
+
+### Applying Criminal and Anti-Corruption Laws to Land Certificate Forgery: The Tangerang Sea-Fence Case
+
+Asmudyanto Asmudyanto, Aby Maulana, Hesty Diyah Lestari · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3999 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3999
+
+Abstract unavailable.
+
+### Student Acceptance of Artificial Intelligence in Education: Integrating the PINTAR Model with the Ethical-Collaborative Technology Acceptance Model (TAM-E)
+
+Nurita Putranti · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3926 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3926
+
+Abstract unavailable.
+
+### Enhancing Vocational High School Students’ Competence Through Practice-based Geographic Information System (GIS) Training in Samarinda City
+
+Andrew Stefano, Sri Endayani, Djumansi Derita · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3911 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3911
+
+Abstract unavailable.
+
+### Local Wisdom of the Bonokeling Adat Community: Contributions to SDG 1 and SDG 16
+
+Rahman Afandi, Intan Nur Azizah, Nurkholish Nurkholish · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3820 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3820
+
+Abstract unavailable.
+
+### Fact-Based Decision Making In Strengthening School Quality Management: An Evidence-Based Educational Leadership Perspective
+
+Hendra Putra Sastranegara, Zainal Pahmiyadi, Wifa Rasuna Yasmin, Azainil Azainil, Laili Komariyah · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3789 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3789
+
+Abstract unavailable.
+
+### Higher Education Management Strategies to Improve Quality and Global Competitiveness in the Digital Era
+
+Descha Rahmadhani, Warman Warman, Jawatir Pardosi, Rini Dwi Yuliani, Dwi Nopriyanto · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3747 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3747
+
+Abstract unavailable.
+
+### Development of Green Skills Competencies through Vocational Education and Training to Support the Development of Indonesia’s New Capital City in the Tropical Forest Region of Kalimantan
+
+Eka Cahyana Adi, Imam Syafi'i Syafi'i, Fuad Fakhruddin, Warman Warman, Jawatir Pardosi · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3736 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3736
+
+Abstract unavailable.
+
+### The Effect of Lecturers’ Digital Competence, Institutional Support, and ICT Infrastructure on Academic Service Quality through Learning Process Effectiveness
+
+Ratna Wati, Syawal Arifin, Desi Iska Fadhila, Sri Wahyuni, Imam Syafii, Azainil Azainil, Laili Komariyah · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3669 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3669
+
+Abstract unavailable.
+
+### Beyond Green Coverage: Investigating Psychological Stress Responses Across Six Selected Green Open Spaces in Balikpapan City
+
+Firda Nevira Putri, Rahmat Aris Pratomo, Ummu Kultsum Muhammad, Elin Diyah Syafitri, Ariyaningsih Ariyaningsih · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3665 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3665
+
+Abstract unavailable.
+
+### PENGARUH MODEL DIRECT INSTRUCTION TERHADAP HASIL BELAJAR SISWA PADA ELEMEN KLASIFIKASI JEMBATAN DPIB
+
+Dimas Hikmal Akbar, Soeparno Soeparno · 2026-12-26 · TEACHING: Jurnal Inovasi Keguruan dan Ilmu Pendidikan
+
+DOI 10.51878/teaching.v6i4.17688 | openalex | License cc-by-sa
+
+https://doi.org/10.51878/teaching.v6i4.17688
+
+Abstract unavailable.
+
+### HUBUNGAN PENGUNGKAPAN DIRI TERHADAP KEPERCAYAAN DIRI PADA REMAJA PENGGUNA MEDIA SOSIAL TIKTOK DI SMAN 1 TELAGA BIRU
+
+Sri Rahayu R.Mantongi, Salahudin Liputo, Anik Indarwati · 2026-12-26 · TEACHER: Jurnal Inovasi Karya Ilmiah Guru
+
+DOI 10.51878/teacher.v6i4.18263 | openalex | License cc-by-sa
+
+https://doi.org/10.51878/teacher.v6i4.18263
+
+Abstract unavailable.
+
+### The Plunder and Destruction of the Cultural Heritage of the Armenians of Bursa Province during the Years of the Armenian Genocide
+
+Anahit Astoyan, Armen Malkhasyan · 2026-12-26 · International Journal of Armenian Genocide Studies
+
+DOI 10.51442/ijags.0082 | openalex | License cc-by-nc
+
+https://doi.org/10.51442/ijags.0082
+
+Abstract unavailable.
+
+### Keterhubungan Pembelajaran Bahasa Arab Umum dengan Kebutuhan Literasi Hukum Keluarga Islam pada Mahasiswa
+
+Abu Abas · 2026-12-26 · Lingua Franca
+
+DOI 10.37680/lingua_franca.v5i2.11155 | openalex | License cc-by-nc
+
+https://doi.org/10.37680/lingua_franca.v5i2.11155
+
+Abstract unavailable.
 
 ### Working Conditions and Mental Health among Professionals with Disabilities in Brazilian Digital Game Production
 
@@ -330,6 +860,16 @@ https://doi.org/10.34135/actaludologica.2026-9-2.20-36
 
 Abstract unavailable.
 
+### When Accreditation Shifts Tradition: Polemics of Nahwu Textbook Replacement in an Acehnese Modern Pesantren
+
+Fachrurrazi Raziputra, Muassomah Muassomah, Danial Hilmi, Iswan Fadlin, Rahmat Saputra · 2026-12-26 · An-Nabighoh Jurnal Pendidikan dan Pembelajaran Bahasa Arab
+
+DOI 10.32332/an-nabighoh.v28i2.375-394 | openalex | License cc-by-sa
+
+https://doi.org/10.32332/an-nabighoh.v28i2.375-394
+
+Abstract unavailable.
+
 ### From rhetorical patterns to pedagogical translanguaging feedback in research introductions
 
 Nurhasanah Halim, Herri Mulyono · 2026-12-26 · Journal of Research in Instructional
@@ -349,6 +889,16 @@ DOI 10.30862/jri.v6i3.206 | openalex | License cc-by-sa
 https://ejournal-fkip.unipa.ac.id/index.php/jri/article/download/206/145
 
 Abstract unavailable.
+
+### Collaborative Governance Regimes in Urban Waste Management: Stakeholder Interaction Dynamics in Collective Action
+
+M. Akbar, Widyawati, Budi Armansyah, Kamaruddin Hasan, A. Ariyadi · 2026-12-26 · Jurnal Ilmiah Ilmu Administrasi Publik
+
+DOI 10.26858/v1419j57 | openalex | License cc-by
+
+https://doi.org/10.26858/v1419j57
+
+Urban waste management is a complex governance issue requiring collaboration among the government, the private sector, the community, and the informal sector. Although the Collaborative Governance Regime (CGR) framework is widely used to explain multi-stakeholder collaboration, most studies still analyze principled engagement, shared motivation, and capacity for joint action in isolation. This study aims to analyze the dynamics of the Collaborative Governance Regime within urban waste management in Makassar City. A qualitative approach with a case study design was employed. Data were collected through in-depth interviews with 17 purposively selected informants and supplemented by document analysis. The data were analyzed using an interactive qualitative data analysis model comprising data condensation, data display, and conclusion drawing and verification. The results indicate that the Collaborative Governance Regime evolves through iterative and mutually reinforcing relationships among principled engagement, shared motivation, and capacity for joint action. Principled engagement is fostered through government facilitation in creating spaces for dialogue; shared motivation…
 
 ### Comparative Political Framing of Islamic-Oriented Parties in Indonesia: PKB, PKS, and PPP in the 2024–2025 Electoral Context
 
@@ -400,602 +950,52 @@ https://doi.org/10.24042/tps.v22i2.32956
 
 Abstract unavailable.
 
-### The Failure of Taisho Democracy (6)
+### Pendampingan Pendidikan dan Pemberdayaan Anak Berkebutuhan Khusus di SLB Pelita Kasih Bandar Lampung
 
-Tomoko MASUDA · 2026-12-25 · Nagoya University Repository (NAGOYA Repository)
+Veronica Chika Andini, Noprisa Noprisa, Meitha Aisyah Syafira, Ayu Nur Anjani, Sulestari Sulestari, Ramandana Dirfalaya, Farid Fauzi, Rahdian Wicaksono · 2026-12-26 · Ruang Pengabdian: Jurnal Pengabdian Kepada Masyarakat
 
-DOI unavailable | openalex | License other-oa
+DOI 10.23960/rp/v6i2.hal.164-174 | openalex | License unknown
 
-https://nagoya.repo.nii.ac.jp/record/2016026/files/312_03_Tomoko-MASUDA.pdf
-
-Abstract unavailable.
-
-### The Significance and the Limits of “Punishment as Persuasion” : Comparing Hampton and Duff
-
-Kentaro MORI · 2026-12-25 · Nagoya University Repository (NAGOYA Repository)
-
-DOI unavailable | openalex | License other-oa
-
-https://nagoya.repo.nii.ac.jp/record/2016030/files/312_07_Kentaro-MORI.pdf
+https://doi.org/10.23960/rp/v6i2.hal.164-174
 
 Abstract unavailable.
 
-### Transformational Leadership, Work Motivation, and Organizational Culture on Teacher Performance: The Mediating Role of Job Satisfaction
+### Pendampingan Penyusunan Program Pembelajaran Sains Terintegrasi SDGs Model CIDA bagi Guru IPA SMP Lampung Selatan
 
-Christalya Nurhidayah, Jovi Iristian · 2026-12-25 · Vifada Management and Digital Business
+Neni Hasnunidah, Marina Setyarini, Noor Fadiawati, Pramita Sylvia Dewi, Panggih Priyambodo · 2026-12-26 · Ruang Pengabdian: Jurnal Pengabdian Kepada Masyarakat
 
-DOI 10.70184/48rk4e98 | openalex | License cc-by
+DOI 10.23960/rp/v6i2.hal.149-163 | openalex | License unknown
 
-https://jurnal.vifada.id/index.php/mdb/article/download/549/305
-
-Purpose: The aim of this study is to examine how transformational leadership, work motivation, and organizational culture are related to teachers' performance at SDIT Al Uswah Tuban, with satisfaction at work serving as a mediating variable. Research Method: A cross-sectional quantitative survey was carried out with all 64 active teachers, who answered a 56-item questionnaire on a five-point Likert scale in October 2026. The data were analyzed through descriptive statistics and a re-estimated partial least squares path model (PLS-PM). Results and Discussion: Organizational culture was positively linked to both job satisfaction (β = 0.511; approximate p = 0.001) and teacher performance (β = 0.487; approximate p = 0.002). Transformational leadership likewise showed a positive link with job satisfaction (β = 0.319; approximate p = 0.003). Within the sample, the model explained 65.2% of the variance in satisfaction and 81.9% of the variance in performance. Whether mediation exists cannot yet be settled, as approximate p-values contradict the percentile bootstrap confidence intervals on certain paths. Implications: The results give preliminary evidence that can inform how the school…
-
-### EQUALITY IN LAW, SEGREGATION IN PRACTICE: WOMEN’S WORK, LABOUR LAW AND THE PURSUIT OF SDG 5 IN INDIA
-
-Ritupriya Gurtoo, Kiran Gehani Hasija, Sopnamayee Acharya · 2026-12-25 · EPH - International Journal of Business &amp; Management Science
-
-DOI 10.69023/f1ytyj76 | openalex | License cc-by
-
-https://eijbms.com/index.php/ms/article/download/604/595
-
-Does a state achieve gender justice at work once it has enacted formal equality? India offers a timely test. Since 21 November 2025, the four Labour Codes have prohibited gender discrimination in pay and recruitment and opened all occupations to women, adding to constitutional guarantees and company-law quotas for women directors. This paper asks whether these formal guarantees translate into substantive equality. It draws on a four-part account of substantive equality (redistribution, recognition, participation and structural transformation) and on the capabilities approach, and applies them to descriptive evidence from the Periodic Labour Force Survey 2022–23, the National Family Health Survey-5, NITI Aayog’s SDG India Index and published data on corporate leadership, together with a doctrinal reading of the relevant law. The evidence shows a persistent participation gap, steep attrition of women as they advance up the corporate hierarchy, concentration of women in agriculture and of men in construction, trade, and transport, wage gaps that widen from salaried to self-employed work, and sensitivity of measured household agency to its definition. The paper argues that Indian law…
-
-### Коллизии правовых режимов культурной ценности и интеллектуальной собственности в контексте музейного законодательства
-
-В.Г. Егор · 2026-12-25 · IP: theory and practice
-
-DOI 10.68333/2949-284x.2026.16.4.012 | openalex | License unknown
-
-https://doi.org/10.68333/2949-284x.2026.16.4.012
+https://doi.org/10.23960/rp/v6i2.hal.149-163
 
 Abstract unavailable.
 
-### Основные доктринальные подходы к сущности и специфике гражданско-правового регулирования отношений авторства на музыкальные произведения в России и Беларуси
+### Pelatihan Integrasi Eduwisata Mangrove untuk Meningkatkan Kompetensi Guru IPA dalam Merancang dan Mengimplementasikan Pembelajaran Berbasis Lingkungan dan SDGs
 
-В.Ю. Яна · 2026-12-25 · IP: theory and practice
+Dina Maulina, Abdurrahman Abdurrahman, Putut Aji Nalendro, Fadil Firdian, Ismah Fathimah, Dian Ratna Sari · 2026-12-26 · Ruang Pengabdian: Jurnal Pengabdian Kepada Masyarakat
 
-DOI 10.68333/2949-284x.2026.16.4.009 | openalex | License unknown
+DOI 10.23960/rp/v6i2.hal.134-147 | openalex | License unknown
 
-https://doi.org/10.68333/2949-284x.2026.16.4.009
-
-Abstract unavailable.
-
-### Учение В.М. Сырых об объективном праве и теория политико-правового идеала
-
-А.Ю. Лыков, В.Ю. Панченко, В.В. Хевсаков · 2026-12-25 · IP: theory and practice
-
-DOI 10.68333/2949-284x.2026.16.4.004 | openalex | License unknown
-
-https://doi.org/10.68333/2949-284x.2026.16.4.004
+https://doi.org/10.23960/rp/v6i2.hal.134-147
 
 Abstract unavailable.
 
-### Pembentukan Satgas Posko Darurat dan Logistik Bencana Geologi di SMA Negeri 14 Bandar Lampung
+### استخدام الصحفيين المصريين للسرد الصحفي العابر للوسائط «الترانسميديا» وعلاقته بالجاهزية الرقمية والدعم التنظيمي المُدرَك لديهم
 
-Fitri Rusmaladewi, Friska Hasugian, Putri Agustryani, Rozi Afdi, Randy Yusuf Kurniawan · 2026-12-25 · Indonesia Berdampak: Jurnal Pengabdian kepada Masyarakat
+ایناس شرف · 2026-12-26 · مجلة التربية النوعية و التکنولوجيا بحوث علمية و تطبيقية
 
-DOI 10.63822/n4cty595 | openalex | License cc-by-nc-sa
+DOI 10.21608/maat.2026.558752.1385 | openalex | License cc-by-nc
 
-https://ojs.indopublishing.or.id/index.php/ib/article/download/1587/1310
-
-Abstract unavailable.
-
-### Ratik Tagak dalam Ritual Mando’a Pusaro: Kajian Fungsi Sosial dan Solidaritas Masyarakat di Desa Koto Marapak, Kota Pariaman
-
-Afrinaldi Afrinaldi, Muhammad Rafif · 2026-12-25 · Jejak digital: Jurnal Ilmiah Multidisiplin
-
-DOI 10.63822/jejakdigital.v3i1.6325 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jejakdigital/article/download/6325/5374
+https://doi.org/10.21608/maat.2026.558752.1385
 
 Abstract unavailable.
 
-### Pengawasan Pendidikan Model Partisipatif dan Kolaboratif (Studi Kasus di SDN Bluru Kidul 2)
+### Understanding stigmatization and discrimination related to COVID-19 in Bangladesh: A print and online media content analysis
 
-Nurul Farikhatun Nisa, Florencya Agatha Damasitha, Liana Andira, Widya Alista Salsabila, Rezki Nurma Fitria · 2026-12-25 · Jejak digital: Jurnal Ilmiah Multidisiplin
+Mohammad Zakir Hossain, Md. Zakiul Alam, Md. Syful Islam, Shafayat Sultan, Mahir Faysal, Sharmin A. Rima, Md. Anwer Hossain, Maliha Mubashirah Mahmood et al. · 2026-12-26 · Social Sciences &amp; Humanities Open
 
-DOI 10.63822/jejakdigital.v3i1.6310 | openalex | License cc-by-nc-sa
+DOI 10.1016/j.ssaho.2026.104302 | openalex | License cc-by-nc
 
-https://indojurnal.com/index.php/jejakdigital/article/download/6310/5365
-
-Abstract unavailable.
-
-### تحليل جغرافي لمؤشرات التنمية الحضرية المستدامة للخدمات التعليمية في محافظة كربلاء
-
-شهد علي عبيس السعيدي, سمير فليح حسن سلمان الميالي · 2026-12-25 · مجلة الباحث
-
-DOI 10.63797/wnhs8p93 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8365/4280
-
-Abstract unavailable.
-
-### تطبيقات الذكاء الاصطناعي التوليدي وعلاقتها بالوعي الادبي عند طلبة قسم اللغة العربية في كلية التربية جامعة كربلاء (انموذجاً)
-
-م.د. حامد شهاب احمد · 2026-12-25 · مجلة الباحث
-
-DOI 10.63797/kxc9cc20 | openalex | License cc-by-nc
-
-https://www.journals.uokerbala.edu.iq/index.php/bjh/article/download/8354/4269
-
-Abstract unavailable.
-
-### Bất bình đẳng thu nhập và phát triển bền vững: Bằng chứng thực nghiệm từ cách tiếp cận Bayes
-
-Tiến Vũ, Trần Xuân Linh Nguyễn, Vũ Khánh Linh Lê, Thanh Thảo Phạm, Le Thi Ngoc Linh, Hoang Quan Tran · 2026-12-25 · Tạp chí Kinh tế và Ngân hàng châu Á
-
-DOI 10.63065/ajeb.vn.2026.249.005 | openalex | License cc-by
-
-https://doi.org/10.63065/ajeb.vn.2026.249.005
-
-Mục tiêu nghiên cứu: Bài viết đánh giá tác động của bất bình đẳng (BBĐ) thu nhập đến chỉ số phát triển bền vững tổng hợp (SDGI) tại 69 quốc gia. Thiết kế nghiên cứu/phương pháp/tiếp cận: Nghiên cứu sử dụng dữ liệu bảng không cân bằng từ 69 quốc gia trong giai đoạn 2008–2022. Phương pháp hồi quy Bayes được áp dụng để ước lượng trực tiếp độ bất định thông qua phân phối hậu nghiệm, phù hợp với dữ liệu có tính dị biệt cao. Kết quả nghiên cứu chính: BBĐ thu nhập làm suy giảm nghiêm trọng mức độ phát triển bền vững (PTBV) với xác suất hậu nghiệm đạt tuyệt đối 100%. Bên cạnh đó, quy mô kinh tế, lực lượng lao động và chi tiêu y tế thúc đẩy tính bền vững; ngược lại, dòng vốn FDI và chất lượng thể chế có tác động ngược chiều do hệ quả của suy thoái môi trường và thâu tóm thể chế. Giá trị đóng góp mới: Nghiên cứu trực tiếp bác bỏ giả thuyết Kuznets, khẳng định BBĐ là rào cản cấu trúc cốt lõi. Việc ứng dụng cách tiếp cận xác suất Bayes cung cấp cơ sở định lượng vững chắc nhằm thiết kế các chính sách tăng trưởng bao trùm, hỗ trợ hiện thực hóa những mục tiêu PTBV.
-
-### Tự chủ về nhân sự trong giáo dục đại học công lập ở Việt Nam: Thực tiễn triển khai tại Trường Đại học Ngân Hàng Thành phố Hồ Chí Minh
-
-Trần Hùng Hồ · 2026-12-25 · Tạp chí Kinh tế và Ngân hàng châu Á
-
-DOI 10.63065/ajeb.vn.2026.249.003 | openalex | License cc-by
-
-https://doi.org/10.63065/ajeb.vn.2026.249.003
-
-Mục tiêu nghiên cứu: Bài viết hệ thống hóa nội dung về tự chủ nhân sự (TCNS) theo khung pháp lý mới của giáo dục đại học (GDĐH) công lập Việt Nam và đánh giá thực tiễn triển khai tại Trường Đại học Ngân hàng Thành phố Hồ Chí Minh (HUB), từ đó đề xuất một số hàm ý chính sách. Thiết kế nghiên cứu/phương pháp/tiếp cận: Bài viết sử dụng phương pháp định tính, kết hợp phân tích văn bản quy phạm pháp luật với nghiên cứu tình huống, dựa trên hệ thống văn bản pháp luật hiện hành và các văn bản hành chính nội bộ của Trường. Kết quả nghiên cứu chính: Khung pháp lý mới đã mở rộng quyền TCNS trên nhiều phương diện của cơ sở GDĐH công lập. Tại HUB, thực tiễn triển khai bước đầu đã mang lại nhiều kết quả tích cực: nguồn nhân lực không chỉ tăng nhanh về số lượng, mà còn chuyển biến rõ nét về chất lượng, đặc biệt xu hướng quốc tế hóa mạnh mẽ đội ngũ giảng viên và chuyên gia chất lượng cao. Tuy nhiên, thực tiễn cho thấy vẫn tồn tại khoảng cách giữa khung pháp lý và thực quyền tự chủ, năng lực triển khai thực tế, cần tiếp tục hoàn thiện. Giá trị đóng góp mới: Nghiên cứu hệ thống hóa các cập nhật về khung pháp lý TCNS trong GDĐH công lập Việt Nam và phân tích việc triển khai tại HUB như một trong…
-
-### Chuyển đổi mô hình đào tạo sang đa, liên ngành và hội nhập quốc tế: Trường hợp Trường Đại học Ngân hàng Thành phố Hồ Chí Minh
-
-Thị Thanh Hằng Hoàng, Trần Phúc Nguyễn, Trong Huy Tran, Nhựt Pil Lê, Nguyen Thi Huynh Uyen · 2026-12-25 · Tạp chí Kinh tế và Ngân hàng châu Á
-
-DOI 10.63065/ajeb.vn.2026.249.002 | openalex | License cc-by
-
-https://doi.org/10.63065/ajeb.vn.2026.249.002
-
-Mục tiêu nghiên cứu: Bài viết phân tích quá trình Trường Đại học Ngân hàng Thành phố Hồ Chí Minh (HUB) chuyển đổi mô hình đào tạo từ đơn ngành sang đa ngành, liên ngành và hội nhập quốc tế (1976–2026), làm rõ trình tự, cơ chế và giới hạn của quá trình này. Thiết kế nghiên cứu/phương pháp/tiếp cận: Bài viết tiếp cận phương pháp nghiên cứu trường hợp đơn theo chiều dọc, kết hợp phân tích tài liệu và thống kê mô tả theo khung ba trục (tổ chức - quản trị; cấu trúc ngành - học thuật; hội nhập quốc tế), dựa trên lý thuyết Vòng đời tổ chức, lý thuyết Phụ thuộc nguồn lực, đa dạng hóa liên quan và quốc tế hóa. Kết quả nghiên cứu chính: Kết quả nghiên cứu cho thấy HUB trải qua sáu mô hình tổ chức; số ngành tăng từ 7 lên 20 (2023–2026). Tân sinh viên chính quy tăng 52,2% (2020–2026), toàn bộ mức tăng đến từ chương trình chất lượng cao/tiếng Anh bán phần. Ngành Tài chính - Ngân hàng giảm tỷ trọng nhưng vẫn tăng quy mô; 42%–53% giảng viên chương trình liên ngành đến từ khoa khác. Tỷ trọng ngân sách nhà nước trong tổng thu giảm từ 18,8% xuống 0,3% giai đoạn 2021–2025 và 0% vào năm 2026, đánh dấu việc Trường tự chủ hoàn toàn về tài chính. Giá trị đóng góp mới: Bài viết đề xuất bốn mệnh đề về…
-
-### Từ đại học chuyên ngành đến đại học thông minh: Trường hợp Trường Đại học Ngân hàng Thành phố Hồ Chí Minh
-
-Đức Trung Nguyễn, Nguyen Anh Tiep, Nguyen Anh Tu, Quỳnh Hoa Nguyễn, Thế Bính Nguyễn · 2026-12-25 · Tạp chí Kinh tế và Ngân hàng châu Á
-
-DOI 10.63065/ajeb.vn.2026.249.001 | openalex | License cc-by
-
-https://doi.org/10.63065/ajeb.vn.2026.249.001
-
-Mục tiêu nghiên cứu: Nghiên cứu đề xuất mô hình phát triển đại học thông minh (ĐHTM) tại Trường Đại học Ngân hàng Thành phố Hồ Chí Minh (HUB) kết nối thế mạnh đào tạo chuyên ngành tài chính - ngân hàng với phát triển liên ngành trên nền tảng dữ liệu và công nghệ. Thiết kế nghiên cứu/phương pháp/tiếp cận: Nghiên cứu thực hiện phân tích nội dung định tính chiến lược, đề án cơ cấu tổ chức và các báo cáo của HUB, đối chiếu với lý thuyết Hệ thống liên kết lỏng, đại học chuyển đổi và quản trị dữ liệu. Kết quả nghiên cứu chính: Kết quả nghiên cứu cho thấy các hồ sơ của HUB thể hiện rõ định hướng liên ngành và phương án tổ chức ba trường thuộc, nhưng còn thiếu cơ chế xác định đơn vị chủ trì chương trình liên ngành, quyền sở hữu dữ liệu và đường cơ sở đánh giá; hệ thống thông tin chưa tích hợp. Giá trị đóng góp mới: Nghiên cứu đề xuất mô hình ba tầng: (i) Quản trị và trách nhiệm giải trình; (ii) Nền tảng dữ liệu, quy trình và công nghệ dùng chung; và (iii) Hoạt động học thuật và dịch vụ người học, lộ trình 2026–2030 và hệ chỉ số theo dõi. Mô hình cụ thể hóa nguyên tắc “liên kết chặt ở nền tảng, liên kết lỏng ở học thuật” cho một trường chuyên ngành đang tái cấu trúc.
-
-### Factors Associated with Consumers’ Intention to Boycott Nestlé Products in Bosnia and Herzegovina
-
-Emir Agić, Nidal Afaneh · 2026-12-25 · BH Ekonomski forum
-
-DOI 10.62900/bhef262202006 | openalex | License cc-by
-
-https://bhef.unze.ba/article/117/pdf/download
-
-This study examines factors associated with consumers’ intention in Bosnia and Herzegovina to boycott Nestlé products. It draws on the Theory of Planned Behavior and research on consumer boycotts and social identity to assess practical considerations, moral evaluations, solidarity, social norms, and religiosity. Data were collected through a structured online questionnaire. Structural equation models were estimated using data from 148 respondents familiar with the boycott campaign, while models including religiosity used data from 137 respondents. Directional hypotheses were assessed using one-tailed tests, while two-tailed tests were used for demographic controls, with a primary significance threshold of 5%. Substitute availability and social norms were significant across all models, while solidarity was significant in Models 2 and 3. In the final model, perceived unethicality and effectiveness provided only suggestive evidence; moral motivation and religiosity were not supported at the primary threshold. The findings clarify boycott intentions in an underexplored context, although convenience sampling and incomplete discriminant validity limit interpretation and generalization.
-
-### Teacher's Power of Expression under the Headship with Distributive Justice: A comparative study of Junior and Senior Special Education Teachers
-
-Saud Ur Rehman Khan, Shehzad Ahmed, Muhammad Tahir Khan Farooqi · 2026-12-25 · The Asian Bulletin of Big Data Management
-
-DOI 10.62019/pccq0r65 | openalex | License cc-by-nc-nd
-
-https://abbdm.com/index.php/Journal/article/download/438/436
-
-Abstract unavailable.
-
-### ENGLISH MAJORS’ PERCEPTIONS OF UTILIZING DUOLINGO TO IMPROVE LISTENING SKILLS
-
-Trung Nguyen Thi · 2026-12-25 · Journal of Knowledge Learning and Science Technology
-
-DOI 10.60087/jklst.vol5.n4.004 | openalex | License cc-by
-
-https://jklst.org/index.php/home/article/download/407/359
-
-Listening is one of the four fundamental language skills and occupies a crucial position in language learning as it enhances learners’ comprehension abilities and overall language proficiency. Effective listening skills allow learners to not only understand spoken English but also engage in meaningful communication in both academic and real-world contexts. However, a significant number of English majors at Quang Nam university face challenges in developing listening skills due to limited exposure to authentic spoken English, insufficient access to diverse listening resources, and difficulty in comprehending various English accents. This study investigates English majors’ perceptions of using Duolingo for listening practice and explores the challenges second-year English majors face in using the application. Based on the identified difficulties and conceptions, the study suggests potential solutions to address the challenges for more effective learning.
-
-### ORGANIZATIONAL CAPABILITY AND SUSTAINABLE OPERATIONAL PERFORMANCE WITHIN AN ESG FRAMEWORK IN HIGHER EDUCATION: A THEORETICAL OVERVIEW AND MANAGERIAL IMPLICATIONS FOR VIETNAM
-
-Nhu Tran · 2026-12-25 · Journal of Knowledge Learning and Science Technology
-
-DOI 10.60087/jklst.vol5.n4.003 | openalex | License cc-by
-
-https://jklst.org/index.php/home/article/download/406/358
-
-As public service organizations and autonomous higher education institutions restructure their operational models in alignment with Environmental, Social, and Governance (ESG) standards, a notable management paradox has emerged: while strategic commitment at the leadership level is high, the effectiveness of actual implementation remains limited. Building upon the theoretical foundations of Resource-Based and Dynamic Capabilities (DC), this paper employs a qualitative approach combined with literature review to clarify the organizational mechanisms for transforming ESG-oriented performance into Sustainable Performance (USP). The meta-analysis identifies five core governance factors that influence the ESG implementation process, while also explaining the fundamental role of Organizational Learning Capabilities (OLC) in absorbing innovative knowledge and Dynamic Capabilities in identifying, understanding, and reconfiguring operational processes associated with digital transformation. By examining barriers related to resource structures, interdepartmental coordination mechanisms, and performance measurement systems within the Vietnamese context, the study proposes five managerial…
-
-### Grade 5 Students’ Use, Perceptions, and Preferences Regarding Digital Applications for English Vocabulary Learning at Home: A Mixed-Methods Study in Ho Chi Minh City, Vietnam
-
-Nguyen Phan Doan Thao, Chau Anh Nguyen Thi · 2026-12-25 · The International Journal of Language Studies
-
-DOI 10.60087/ijls.v3.n4.010 | openalex | License cc-by
-
-https://ijlangstudies.org/index.php/home/article/download/168/126
-
-This study investigates Grade 5 students’ use, perceptions, and preferences regarding digital applications for English vocabulary learning at home at Nhi Tan Primary School, Hoc Mon District, Ho Chi Minh City, Vietnam. A descriptive mixed-methods design was employed, integrating semi-structured interviews with twelve English teachers, a student questionnaire (N = 175 valid responses from four classes chosen by the school), and individual interviews with nine students. Of the 175 valid respondents, 149 (85.1%) reported using at least one digital application for home vocabulary learning. Among these app users, the three most frequently reported applications were ChatGPT/Gemini (61.7%), Duolingo (60.4%), and YouTube/YouTube Kids (59.1%). Perceptions were strongly positive on all three constructs of a framework adapted from the Technology Acceptance Model: Perceived Usefulness (M = 4.25, SD = 0.52), Perceived Ease of Use (M = 4.27, SD = 0.46), and Enjoyment/Motivation (M = 4.20, SD = 0.48), all on a five-point Likert scale and all significantly above the neutral midpoint (all p &lt; .001), although Cronbach’s alpha values (.611–.699) call for cautious interpretation. Among the 29 users…
-
-### Ethical Leadership and Public Accountability in South African Public Administration
-
-Masa Sylvester Motadi · 2026-12-25 · Hong Kong Journal of Social Sciences
-
-DOI 10.55463/hkjss.issn.1021-3619.68.7 | openalex | License unknown
-
-https://hkjoss.com/index.php/journal/article/download/957/953
-
-Abstract unavailable.
-
-### The Effect of the Role-Playing Method on Learning Engagement among Second-Grade Elementary School Students
-
-Nabilah Romadani, Hetilaniar Hetilaniar, Dina Sri Nindiati · 2026-12-25 · Jurnal Inovasi Evaluasi dan Pengembangan Pembelajaran (JIEPP)
-
-DOI 10.54371/jiepp.v6i3.1764 | openalex | License cc-by-sa
-
-https://doi.org/10.54371/jiepp.v6i3.1764
-
-Abstract unavailable.
-
-### Vision 2030 And The Transformation Of Saudi Foreign Policy
-
-Abdullah Waqas · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25122080 | openalex | License cc-by
-
-https://zenodo.org/records/25122081/files/Vision%202030%20And%20The%20Transformation%20Of%20Saudi%20Foreign%20Policy.pdf
-
-Saudi Arabia under Crown Prince Mohammed bin Salman has broadened its external partnerships, adding the People's Republic of China, Russia, India and, in 2025-26, Pakistan and Türkiye to a longstanding relationship with the United States. This paper asks what that diversification achieves and what drives it. It argues that the diversification is functional because different partners are assigned distinct roles in economic development, energy governance and security, and that it operates as layered hedging across economic, security, and diplomatic tracks. On causation, it argues that structural pressures (doubts about U.S. security guarantees, regional instability and a more competitive international system) best explain why Riyadh hedges. In contrast, Vision 2030 best explains the economic form of the hedging. Tested against the regional war that began in February 2026, the evidence shows that layered hedging gives Riyadh options and resilience but not control over outcomes: it produces managed interdependence more than strategic autonomy.
-
-### South Sudan's Trade with Sudan and Uganda: Patterns, Constraints, and Development Potential: International Norms, Local Realities
-
-Abraham Kuol Nyuon · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.19519735 | openalex | License cc-by
-
-https://zenodo.org/records/19519736/files/zenodo.19519736.pdf
-
-This article examines South Sudan's Trade with Sudan and Uganda: Patterns, Constraints, and Development Potential: International Norms, Local Realities with a focused emphasis on South Sudan within the field of African Studies. It is structured as a comparative study that organises the problem, the strongest verified scholarship, and the main analytical implications in a concise publication-ready format. The paper foregrounds the most relevant institutional, policy, or theoretical dynamics for the African context and closes with a practical conclusion linked to the core argument.
-
-### Managing Primary School Teachers’ Professional Competence Development in the Mekong Delta, Vietnam: Current Status and Implications for School Leadership
-
-Thanh-Hung Cao, Văn Thống Hồ · 2026-12-25 · Dong Thap University Journal of Science
-
-DOI 10.52714/dthu.ajes.42.2058 | openalex | License cc-by-nc
-
-https://ajesdthu.vn/index.php/ajes/article/download/42/32
-
-Abstract unavailable.
-
-### Theoretical Foundations of Student Tracking into Vocational Pathways after Lower Secondary Education: International Perspectives and Policy Recommendations for Vietnam
-
-Van Dat Tran, Phuong-Tam Pham, Tran Son Ngoc Thien Chuong Lam, Xuan Lam Tran, Minh Tuan Lam Le · 2026-12-25 · Dong Thap University Journal of Science
-
-DOI 10.52714/dthu.ajes.38.2056 | openalex | License cc-by-nc
-
-https://ajesdthu.vn/index.php/ajes/article/download/38/30
-
-Abstract unavailable.
-
-### Thematic Progression and Thematic Repetition in IELTS Essays: Vietnamese Learners Versus a British Expert
-
-Khoa Cong Anh Le, Huyen Ngoc Pham · 2026-12-25 · Dong Thap University Journal of Science
-
-DOI 10.52714/dthu.ajes.37.2055 | openalex | License cc-by-nc
-
-https://ajesdthu.vn/index.php/ajes/article/download/37/28
-
-Abstract unavailable.
-
-### Applying the Nedelsky Method to Determine Passing Scores for End-of-Course Examinations in Dentistry
-
-Hung Manh Vo, Truc Thi Hoang Nguyen, Nhi Thi Phuong Pham, Lien Thi Nguyen, Vu Hoa Anh Dien · 2026-12-25 · Dong Thap University Journal of Science
-
-DOI 10.52714/dthu.ajes.30.2052 | openalex | License cc-by-nc
-
-https://ajesdthu.vn/index.php/ajes/article/download/30/29
-
-Abstract unavailable.
-
-### Understanding What Reduces Academic Misconduct Intention Among College Students in the AI Era
-
-Nguyễn Phong Luân Phan · 2026-12-25 · Dong Thap University Journal of Science
-
-DOI 10.52714/dthu.ajes.23.2051 | openalex | License cc-by-nc
-
-https://ajesdthu.vn/index.php/ajes/article/download/23/27
-
-Abstract unavailable.
-
-### Beyond Learning Centres and Communities of Practice: Conceptualising Community Learning Systems
-
-Ari Putra · 2026-12-25 · International Journal of Research and Review
-
-DOI 10.52403/ijrr.20261133 | openalex | License cc-by
-
-https://doi.org/10.52403/ijrr.20261133
-
-Background: Adult and nonformal education draws on several concepts to explain how communities learn: community learning, community learning centres (CLCs), learning ecology, communities of practice, Indigenous knowledge systems, and social movement learning. Each illuminates part of the phenomenon, but none takes the community as a whole as its unit of analysis. This article examines how these six concepts conceptualise community-level learning and proposes Community Learning Systems (CLS) as an integrative construct. Methods: An integrative conceptual review was conducted using a theory-synthesis design. Peer-reviewed articles published between 2000 and 2026 were identified through structured searches of publisher platforms, journal sites, and scholarly search engines. Of 41 records assessed, 29 were included. Each article was coded for the focal concept it develops, any second focal concept it engages substantively, and seven dimensions of community learning: knowledge, actors, practices, space and resources, governance, transmission, and transformation. Concept co-occurrence was then analysed as a network. Results: Each concept carried a distinct signature. Community learning…
-
-### Internal Communication as a Strategic Instrument of Internal Marketing in Higher Education: Evidence from Makerere University, Uganda
-
-Ibrahim Shaaban Chandia, Badru Musisi, Associate Professor. Muhammad Musoke Kiggundu · 2026-12-25 · International Journal of Research and Innovation in Social Science
-
-DOI 10.47772/ijriss.2026.101200184 | openalex | License unknown
-
-https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg2696-2705-202612_pdf.pdf
-
-Abstract unavailable.
-
-### Masofaviy ta’limda sinxron va asinxron muloqot shakllarining ingliz va o‘zbek tillaridagi nazariy-metodologik aspektlari
-
-Khurshida Abdurashidova · 2026-12-25 · Зарубежная лингвистика и лингводидактика
-
-DOI 10.47689/2181-3701-vol3-iss11/s-pp294-303 | openalex | License cc-by
-
-https://inscience.uz/index.php/foreign-linguistics/article/download/11704/10907
-
-The article outlines the theoretical and methodological foundations for a contrastive study of synchronous and asynchronous forms of communication in distance education on English and Uzbek material. Views on the temporal organisation of communication in distance education theory, computer-mediated communication research and Uzbek linguistics are compared, and the relevant terminological systems of the two languages are analysed. It is argued that synchronicity is a gradable feature rather than a binary opposition; six linguistic criteria for distinguishing synchronous and asynchronous communication are identified, and author definitions and a method for their contrastive analysis are proposed.
-
-### The Validity of Decisions in the Combination of the Annual General Meeting of Shareholders and the Extraordinary General Meeting of Shareholders
-
-Juliano Krisna Setyawan, Huzaimah Al-Anshori, Trinas Dewi Hariyana · 2026-12-25 · Journal of Law, Politic and Humanities
-
-DOI 10.38035/jlph.v7i1.4193 | openalex | License cc-by
-
-https://dinastires.org/JLPH/article/download/4193/2935
-
-Holding the Annual General Meeting of Shareholders (AGMS) and the Extraordinary General Meeting of Shareholders (EGMS) in succession may reduce the resources required to organize shareholder meetings. Such an arrangement nevertheless raises questions about the legality of resolutions when the distinction between the two agendas and their procedural requirements becomes unclear. This normative legal inquiry examines quorum compliance and the implications of procedural defects through statutory and conceptual analysis, principally referring to Indonesia’s Limited Liability Company Law (Law No. 40 of 2007). The analysis finds no express prohibition against coordinating the two meetings, but concludes that their legal identities must remain distinct. For each agenda, the company must establish the requisite representation and approval thresholds under the applicable legislation and articles of association. Separate documentation of meeting notices, agenda information, voting results, minutes, and deeds recording meeting resolutions (PKR) is necessary to demonstrate compliance. A procedurally defective resolution may lack binding effect, provide an inadequate basis for directors’…
-
-### Law-Informed Leadership in Preventing Criminal Fraud: A Juridical Analysis of Organizational Oversight and Victim Protection from a Rational Choice Perspective
-
-Dindin Dindin, Bram B. Baan, Armansyah Armansyah · 2026-12-25 · Journal of Law, Politic and Humanities
-
-DOI 10.38035/jlph.v7i1.4140 | openalex | License cc-by
-
-https://dinastires.org/JLPH/article/download/4140/2936
-
-Organizational fraud exposes an institutional paradox in which managerial authority intended to safeguard assets simultaneously creates opportunities for deception and control override. Although existing scholarship investigates internal controls, offender decision-making, and victim reporting barriers separately, few doctrinal analyses integrate these dimensions within Indonesian criminal law. This study examines the legal standing and liability boundaries of organizational leaders in preventing fraud, the preventive architecture of institutional oversight under Rational Choice Theory, and the normative integration of oversight and victim protection. Employing normative legal research with statutory and conceptual approaches, the study analyzes the Indonesian Criminal Code, criminal procedure legislation, corporate governance statutes, personal data protection rules, witness and victim protection laws, judicial restitution guidelines, and criminological scholarship. The analysis demonstrates that law-informed leadership requires separating managerial oversight duties from individual criminal liability, which remains strictly governed by legality and culpability principles.…
-
-### Sentencing Disparities and the Granting of Rehabilitation to Homicide Defendants with Schizophrenia
-
-Raniya Qanita Setiawan, Abdul Kholiq · 2026-12-25 · Journal of Law, Politic and Humanities
-
-DOI 10.38035/jlph.v7i1.4119 | openalex | License cc-by
-
-https://dinastires.org/JLPH/article/download/4119/2937
-
-Sentencing disparities in homicide cases involving defendants with schizophrenia reflect differences in judicial assessments of criminal responsibility, particularly in determining whether imprisonment or rehabilitative measures are appropriate. This study examines how judges assess the criminal responsibility of homicide defendants with schizophrenia and analyzes sentencing considerations based on the principle of proportionality and the objectives of sentencing. This research employs a normative juridical method using statutory, case, and conceptual approaches. Primary legal materials consist of legislation and six District Court decisions involving defendants diagnosed with paranoid schizophrenia, while secondary legal materials include legal literature, scholarly articles, and expert opinions. The legal materials are analyzed qualitatively through a comparative examination of the elements of the offenses, applicable legal provisions, psychiatric symptoms at the time of the offenses, expert opinions, judicial reasoning, and sanctions. The findings demonstrate that a schizophrenia diagnosis does not automatically establish or exclude criminal responsibility. Judges must…
-
-### Evaluating the Impact of the Post-Disaster Flood Resettlement Program on Household Welfare in West Sumatra
-
-Alfisyahri Alfisyahri, Fery Andrianus, Utri Safri Yetmi · 2026-12-25 · Jurnal Ekonomi Manajemen Sistem Informasi
-
-DOI 10.38035/jemsi.v8i2.10351 | openalex | License cc-by
-
-https://dinastirev.org/JEMSI/article/download/10351/5340
-
-Post-disaster resettlement is intended to provide safer housing, yet relocation may also disrupt household livelihoods. This study evaluates the post-flood resettlement program in relation to household income and subjective well-being in Agam and Tanah Datar Regencies, West Sumatra. Primary survey data were collected in October–November 2025 from 260 disaster-affected households, comprising 120 program recipients and 140 non-recipients. Pre-program conditions were recalled retrospectively during a single survey round. The analysis combined logistic propensity-score estimation, nearest-neighbor matching at a 1:3 ratio with a 0.03 caliper, and a difference-in-differences approach. The estimated treatment effect on the treated for changes in log household income was −0.1532 (p = 0.023), indicating a less favorable relative income change among recipients. In contrast, the estimated effect on the subjective well-being index was +3.2709 points (p = 0.003), indicating a smaller decline relative to non-recipients. These findings show that economic and subjective recovery may diverge. The results should be interpreted cautiously because retrospective reporting may introduce recall bias…
-
-### ПОНЯТТЯ «МАЙНО» ТА «МАЙНОВІ ПРАВА» В КОНТЕКСТІ РЕКОДИФІКАЦІЇ ЦИВІЛЬНОГО ПРАВА В УКРАЇНІ
-
-Ольга Кузьмінівна Намясенко · 2026-12-25 · ГРААЛЬ НАУКИ
-
-DOI 10.36074/grail-of-science.25.12.2026.013 | openalex | License cc-by-sa
-
-https://doi.org/10.36074/grail-of-science.25.12.2026.013
-
-Abstract unavailable.
-
-### Pre-Service Primary School Teachers’ Metaphorical Perceptions and Views Regarding Artificial Intelligence
-
-Yavuz Sökmen, Ebru Buket Aygün · 2026-12-25 · Bayburt Eğitim Fakültesi Dergisi
-
-DOI 10.35675/befdergi.1860030 | openalex | License unknown
-
-https://doi.org/10.35675/befdergi.1860030
-
-Abstract unavailable.
-
-### Manevi Danışmanlık ve Rehberlikte Etik Kodlar: Benzerlikler ve Farklılıklar Üzerine Nitel Bir Araştırma
-
-Hatice Kılınçer · 2026-12-25 · Değerler Eğitimi Dergisi
-
-DOI 10.34234/ded.2050793 | openalex | License cc-by-nc
-
-https://doi.org/10.34234/ded.2050793
-
-Abstract unavailable.
-
-### PERTANGGUNGJAWABAN PIDANA KORPORASI SEBAGAI PELAKU PESERTA DALAM TINDAK PIDANA FAKTUR PPN FIKTIF
-
-Chessa Ario Jani Purnomo, Candra Nur Hidayat, Halimah Humayrah Tuanaya · 2026-12-25 · Jurnal Yudisial
-
-DOI 10.29123/jy.v19i3.855 | openalex | License cc-by
-
-https://jurnal.komisiyudisial.go.id/jy/article/download/855/496
-
-This research based from a district court judgment that acquitted the defendant, DT, of the offence of fictitious value-added tax (VAT) invoices issued on behalf of PT DPM. That judgment was subsequently corrected by a cassation judgment under which only DT as an individual was sentenced to imprisonment and a total fine of IDR 12.8 billion, with subsidiary confinement in lieu of payment. The issues addressed in this research centre on two matters, namely whether the company may be held criminally liable as a co-perpetrator alongside the defendant DT under the failure-to-prevent model, and the aspects of corporate punishment for the offence of fictitious VAT invoices. This article employs doctrinal legal research with two approaches, namely a conceptual approach and a comparative approach to tax criminal judgments. The first research indicates that a doctrinal legal interpretation treats corporations as co-perpetrators of the offence of fictitious VAT invoices, because Article 43 paragraph (1) of Law Number 28 of 2007 does not explicitly name corporations as subjects of the offence. The second research indicates that, under Article 44C of Law Number 7 of 2021, a fine cannot be…
-
-### PEMAAFAN HAKIM: DARI RETRIBUTIF KE RESTORATIF
-
-Hariman Satria, Fatwa Al Yusak, Gamlan Dagani · 2026-12-25 · Jurnal Yudisial
-
-DOI 10.29123/jy.v19i3.830 | openalex | License cc-by
-
-https://jurnal.komisiyudisial.go.id/jy/article/download/830/498
-
-The efforts of the defendant and the victim to start the engine of a dump truck in the plantation area of PT Graha Agro Nusantara instead ended in the victim’s death, after the victim was run over by the truck, which suddenly lurched forward. The defendant was subsequently prosecuted before the Mempawah District Court on a single charge of violating Article 474 paragraph (3) of the National Criminal Code. In Judgment Number 512/Pid.B/2025/PN.Mpw, the panel of judges declared that the public prosecutor’s indictment had been legally and convincingly proven. However, the defendant was given a judicial pardon. This study aims to identify and analyze the reasons underlying the issuance of the judicial pardon judgment. This article employs normative legal research with two approaches, namely the conceptual approach and the case-based approach. The findings show that the judicial pardon judgment was based on several grounds: (1) the defendant had reached a settlement with the victim’s family and had provided compensation, funeral arrangements, and assistance with the victim’s insurance claim; (2) the defendant’s act involved fault in the form of negligence; (3) the defendant’s personal…
-
-### PARTISIPASI BERMAKNA DALAM PEMBANGUNAN: KAJIAN PUTUSAN BUKIT DURI, SEMEN KENDENG, DAN UNDANG-UNDANG CIPTA KERJA
-
-Giri Ahmad Taufik · 2026-12-25 · Jurnal Yudisial
-
-DOI 10.29123/jy.v19i3.810 | openalex | License cc-by
-
-https://jurnal.komisiyudisial.go.id/jy/article/download/810/495
-
-Meaningful participation is one of the main legal principles in normative frameworks and development practices worldwide. In Indonesia, this principle has been adopted in various laws and regulations over the past several decades, and court judgments indicate a consistent pattern of its application. Yet policymakers and policy implementers continue to face uncertainty in interpreting and applying this principle, contributing to legal disputes and social conflicts in the implementation of development projects. This article aims to formulate an operational framework for meaningful participation based on court judgments to serve as a reference for government policymakers and policy implementers. This study analyses three judgments: Judgment Number 205/G/2016/PTUN.JKT (the Bukit Duri case), Judgment Number 99 PK/TUN/2016 (the Semen Kendeng case), and Constitutional Court Judgment Number 91/PUU-XVIII/2020. It examines how the principle of meaningful participation has been interpreted and applied across these three judgments by comparing and synthesizing the ratio decidendi of each judgment in order to formulate a legal standard for meaningful participation. The study employs normative…
-
-### PENYIMPANGAN PENILAIAN ALAT BUKTI DALAM SENGKETA BENDA BERGERAK
-
-Dinalara Dermawati Butarbutar, Komarudin Komarudin · 2026-12-25 · Jurnal Yudisial
-
-DOI 10.29123/jy.v19i3.776 | openalex | License cc-by
-
-https://jurnal.komisiyudisial.go.id/jy/article/download/776/499
-
-Court judgments in civil cases are required to reflect substantive justice through the correct application of the law of evidence and adequate legal reasoning. This study analyses deviations from the standard of evidence assessment in ownership disputes over movable property, particularly motor vehicles, through an examination of Judgment Number 565/Pdt.G/2024/PN.Jkt.Sel in conjunction with Judgment Number 730/Pdt/2025/PT.DKI. This study highlights a fundamental conceptual error in the reasoning of the judex facti when classifying motor vehicles as immovable property. This error constitutes not merely a misclassification in law, but also leads to a deviation affecting the entire structure of proof, influences the assessment of evidence, and results in an erroneous legal conclusion regarding the ownership of the disputed object. The method applied in this research is normative legal research using a case study approach, which examines the conformity of the judges’ reasoning with positive law, the principles of civil law, and the judgments under examination. The findings show that the judex facti not only disregarded the principle of assessing evidence holistically and…
-
-### THE ROLE AND RESPONSIBILITY OF ADVOCATES IN THE BANKRUPTCY AND PKPU PROCEEDINGS OF SAVINGS AND LOAN COOPERATIVES
-
-Ruben Sandi Yoga Utama Panggabean, Adi Mansar, Ida Nadira · 2026-12-25 · Jurnal Yudisial
-
-DOI 10.29123/jy.v19i3.714 | openalex | License cc-by
-
-https://jurnal.komisiyudisial.go.id/jy/article/download/714/497
-
-The settlement of the return of customers’ and members’ deposits in savings and loan cooperatives through the mechanism of suspension of debt payment obligations frequently gives rise to juridical problems, particularly concerning the construction of the legal relationship and the limitation of the advocate’s role following the issuance of Supreme Court Circular Letter (SEMA) Number 1 of 2022. This study aims to analyse two main research questions: (1) the form of legal protection for savings and loan cooperatives members and customers who are unable to withdraw their deposits; and (2) the role and responsibility of advocates in assisting creditors in the suspension of debt payment obligations process of a savings and loan cooperatives, based on Judgment Number 66/Pdt.Sus-PKPU/2020/PN.Niaga.Jkt.Pst. This research employs normative legal research with a case study approach. The findings show that: (1) repressive legal protection for savings and loan cooperatives members is fulfilled through the panel of judges’ systematic interpretation, which categorised deposits that may be withdrawn at any time as matured liquidity “debts/obligations”, thereby positioning members as creditors;…
-
-### “’Our Fillings Can Differ, but the Dough is One and the Same: Letters from Ivan Shmelev to Boris Zaitsev. Part I
-
-Lyudmila Yu. Surovova · 2026-12-25 · Literary Fact
-
-DOI 10.22455/2541-8297-2026-42-54-98 | openalex | License cc-by
-
-https://doi.org/10.22455/2541-8297-2026-42-54-98
-
-The letters of Ivan Shmelev addressed to Boris Zaitsev are of great historical and literary interest, reflecting both the life of the Russian emigration and the creative dialogue between two remarkable writers. The letters cover a wide range of topics that concerned the Russian emigration: from more significant and resonant issues, such as A.M. Gorky’s condolences on the death of Felix Dzerzhinsky, to smaller but nonetheless curious matters, such as the visit of the Soviet writer Nikolai Nikitin to Paris. Naturally, the main focus of both correspondents is on literary affairs and joint social activities: receiving scholarships from foreign organizations, editing charitable publications, the history of the creation and publication of their works, the assessment of the work of their fellow writers, collaboration with the newspaper “Vozrozhdenie”, and the conflicts arising from it. The correspondence also helps to recreate the relationship between Shmelev and Zaitsev, which included both human nobility and manifestations of ordinary human weaknesses. The first collection of letters covers the period of 1925–1926, which became for both writers a stage of their collaborative work on…
-
-### “I Often Go Over in My Mind All the Years You Spent with Me, My Dear Little Darling… Correspondence between Dmitry Evgenievich and Sofya Lukyanovna Boratynsky”
-
-Alexandr Dubrovskii · 2026-12-25 · Literary Fact
-
-DOI 10.22455/2541-8297-2026-42-21-53 | openalex | License cc-by
-
-https://doi.org/10.22455/2541-8297-2026-42-21-53
-
-This publication is the first to introduce the family correspondence of E.A. Boratynsky’s son, Dmitry Evgenievich, with his wife, Sofya Lukyanovna (née Boborykina). Unlike Boratynsky’s older sons, Lev and Nikolai, who accompanied their parents on their travels across Europe, were present at their father’s death in Naples in 1844, and did a great deal to perpetuate his memory, almost no information has survived about Dmitry Boratynsky. Due to certain circumstances, Dmitry’s entire short life, starting from his early childhood when he was placed in the care of his aunt, Sofya Lvovna Engelhardt, was spent away from his family. Then came his studies at a private boarding school in St. Petersburg and military service in the Narva Hussar Regiment of His Imperial Highness the Grand Duke, where he served as an adjutant to the chief of staff, Dmitry Vasilyevich Putyata, a relative of his. He was able to find a sense of home and family happiness when he married, at the age of 28, to Sofya Lukyanovna, the daughter of retired Guards Second Lieutenant Lukyan Vasilyevich Boborykin. They were destined to live together for a little over eight years. The publication of their correspondence is, in…
-
-### إطار تخطيطي للاقتصاد المحلي الدائري لدعم الإحياء العمراني في المدن التاريخية الحرفية دراسة تطبيقية على مدينة فوة بمحافظة كفر الشيخ
-
-جيهان حسن سيد · 2026-12-25 · International Journal of Development
-
-DOI 10.21608/jaid.2026.543383 | openalex | License unknown
-
-https://doi.org/10.21608/jaid.2026.543383
-
-Abstract unavailable.
-
-### Development of an Animated Video as Reinforcement Media on Hajj and Qurban Material for Upper-Grade Elementary School Students
-
-Vytha Aulia Dasuki, Vycka Aulia Dasuki, Rihlah Nur Aulia, Sari Narulita, Izzatul Mardiah · 2026-12-25 · Risenologi
-
-DOI 10.21009/risenologi.112.09 | openalex | License cc-by
-
-https://doi.org/10.21009/risenologi.112.09
-
-Pembelajaran Pendidikan Agama Islam (PAI) di sekolah dasar pada materi Haji dan Kurban sering didominasi ceramah dan sulit divisualisasikan oleh siswa. Penelitian ini mengembangkan video animasi sebagai media penguatan materi Haji dan Kurban dengan model ADDIE, serta menelaah kelayakan dan potensi peningkatan pemahaman siswa. Analisis kebutuhan melibatkan 48 siswa kelas V dan guru PAI di SD Negeri Kertamukti 03; video kemudian diujicobakan pada 41 siswa kelas VI (naik kelas selama penelitian) yang telah mempelajari materi tersebut, dengan desain satu kelompok pretest–posttest tanpa kelompok kontrol. Validator isi, media, dan pembelajaran (satu validator per aspek) menilai video sangat layak (rata-rata 94,37%), dan respons siswa sangat positif (84,4%). Nilai rata-rata meningkat dari 39,27 menjadi 74,76 (N-gain 0,58, kategori sedang; uji Wilcoxon p &lt; 0,001; r = 0,87). Karena tidak ada kelas pembanding, posttest diberikan segera setelah video, dan subjek telah mempelajari materi, hasil ini menunjukkan potensi peningkatan pemahaman, bukan bukti efektivitas. Kontribusi penelitian ini adalah video animasi Haji dan Kurban dengan lagu urutan tahapan haji, beserta bukti awal kelayakan dan…
-
-### 文系大学院生の情報リテラシー能力についての考察
-
-相娟 初, Yinghui SHI · 2026-12-25 · Institutional Repositories DataBase (IRDB)
-
-DOI 10.18999/stul.40.99 | openalex | License unknown
-
-https://nagoya.repo.nii.ac.jp/records/2015995
-
-Abstract unavailable.
-
-### 高考日语生大学适应研究 : 基于安徽省一个完整高中毕业班的回访调查
-
-Xiaona ZHANG, 曾玲 张 · 2026-12-25 · Institutional Repositories DataBase (IRDB)
-
-DOI 10.18999/stul.40.117 | openalex | License unknown
-
-https://nagoya.repo.nii.ac.jp/records/2015996
-
-Abstract unavailable.
-
-### AI as a Force Multiplier of Trauma: Gender-Based Violence in the Global South
-
-Wang Xianmi, Biri Addisalem Diriba, Wenjun Shi, Mingyang Huang · 2026-12-25 · Gender and Sustainability in the Global South
-
-DOI 10.1515/gsgs-2026-0026 | openalex | License cc-by
-
-https://doi.org/10.1515/gsgs-2026-0026
-
-Artificial intelligence is reshaping how gender-based abuse can be produced, circulated, and contested. This narrative review with thematic synthesis examines 37 core publications identified through searches completed in 2025, alongside contextual literature on technology-facilitated gender-based violence. It distinguishes evidence on identifiable AI-related harms from contextual research on technology-facilitated gender-based violence. The synthesis examines patterns of AI-facilitated abuse, structural conditions shaping exposure and redress, consequences for survivors and communities, and institutional and collective responses. Scale, speed, stealth, and persistence are used as analytical dimensions for examining how AI-enabled capabilities interact with perpetrators’ practices, platform governance, and situated inequalities. The review proposes pathways through which these interactions may prolong exposure and contribute to psychological distress; it does not establish clinical diagnoses or a causal relationship between AI exposure and trauma. Geographic concentration, heterogeneous source methods, and English-dominant retrieval constrain the reach of the conclusions. The…
-
-### Combat Operations of the Units of the 17th Cossack Cavalry Corps South of Rostov on the Kagalnik River (July 1942)
-
-Unknown authors · 2026-12-25 · Voennyi Sbornik
-
-DOI 10.13187/vs.2026.2.76 | openalex | License unknown
-
-https://doi.org/10.13187/vs.2026.2.76
-
-Abstract unavailable.
-
-### Activities of the “Northern Bear” Partisan Detachment in the Smolensk Region during the Great Patriotic War (February–April 1942)
-
-Unknown authors · 2026-12-25 · Voennyi Sbornik
-
-DOI 10.13187/vs.2026.2.66 | openalex | License unknown
-
-https://doi.org/10.13187/vs.2026.2.66
-
-Abstract unavailable.
-
-### Analysis of the Weight Load of German Light Cruisers during World War II
-
-Unknown authors · 2026-12-25 · Voennyi Sbornik
-
-DOI 10.13187/vs.2026.2.56 | openalex | License unknown
-
-https://doi.org/10.13187/vs.2026.2.56
-
-Abstract unavailable.
-
-### The Non-Self-Propelled Fleet of the Belaya River Shipping Company during the Great Patriotic War
-
-Unknown authors · 2026-12-25 · Voennyi Sbornik
-
-DOI 10.13187/vs.2026.2.45 | openalex | License unknown
-
-https://doi.org/10.13187/vs.2026.2.45
-
-Abstract unavailable.
-
-### Reframing educational inequality in the age of artificial intelligence: a sensemaking perspective on digital education
-
-Apuroopa Sai Lakshmi Tippavajjula, Divya Sree Seshu Erramilli, Pranav Sai Ganta · 2026-12-25 · Quality Education for All
-
-DOI 10.1108/qea-06-2026-0236 | openalex | License cc-by
-
-https://www.emerald.com/qea/article-pdf/doi/10.1108/QEA-06-2026-0236/12049882/qea-06-2026-0236en.pdf
-
-Purpose Artificial intelligence (AI) is increasingly reshaping education through personalized learning, adaptive platforms, automated feedback and decision-support tools. These developments offer educational opportunities but may reproduce or intensify inequalities through unequal opportunities to interpret outputs and act upon understanding. This study aims to develop a conceptual framework examining these processes within AI-mediated educational encounters. Design/methodology/approach The study combines theory synthesis and model development, drawing on research on digital inequality, digital competence, AI in education and sensemaking. A purposive narrative review compares definitions, explanatory roles and conceptual boundaries to develop the framework and its conditional propositions. Findings The framework connects access, capability, psychological readiness, sensemaking and agency with inclusive educational outcomes. Sensemaking is conceptualized as the situated construction and revision of explanations during uncertain AI encounters. Unequal access to evidence and dialogue conditions interpretation, while institutional opportunities condition whether understanding can…
-
-### AI chatbots as a complement to traditional methods in de-escalation training
-
-Prabhleen Kaur, Elliott Wen, Sahil Kumar, Daniel Cassar, Tobias Loetscher · 2026-12-25 · Learning Futures and Emerging Technologies
-
-DOI 10.1108/lfet-01-2026-0008 | openalex | License cc-by
-
-https://doi.org/10.1108/lfet-01-2026-0008
-
-Purpose This study aims to compare text-based artificial intelligence (AI) chatbot and written vignette methods for de-escalation training in disability support students. Design/methodology/approach In a crossover design, 29 disability support students completed de-escalation training using a chatbot and a written vignette and rated their experiences and anticipated training benefits. Two experts independently compared student responses (n = 17) and evaluated chatbot performance using a structured rubric. Findings Students favoured the chatbot for realism, engagement, anticipated benefits for learning, confidence and decision-making and future training. Ratings of reflection and thoughtful responding, anticipated communication benefit and feedback helpfulness and effectiveness did not differ significantly after correction for multiple comparisons. Both experts generally favoured the chatbot for realism, engagement and opportunities to demonstrate de-escalation techniques and care plan understanding. Judgements about insight into students’ abilities and learning needs were more mixed, as were assessments of chatbot performance. Practical implications Text-based chatbots could…
-
-### Infrastructuring “open access” in the interwar years: Samuel C. Bradford and the science library
-
-Lai Ma · 2026-12-25 · Journal of Documentation
-
-DOI 10.1108/jd-07-2026-0484 | openalex | License cc-by
-
-https://doi.org/10.1108/jd-07-2026-0484
-
-Purpose Samuel C. Bradford is best known for the Law of Scattering, also known as Bradford's Law. His contributions to British Documentation through his work in the Science Library and the British Society for International Bibliography (BSIB), however, have largely been overlooked. It is the purpose of this paper to examine Bradford's legacy in light of his ambition of “open access” in interwar Britain. Design/methodology/approach Archival research was undertaken to examine S. C. Bradford's pivotal role in leading the Science Library and the BSIB in the interwar years. Primary sources are located in the Science Museum Library and Archive, South Kensington, London. In addition, his published and unpublished manuscripts, as well as major publications about special libraries and information services between the 1920 and 1950s were examined to contextualise and appraise Bradford's contributions in documentation, special libraries and information services. Findings By pioneering institutional lending, subject indexing and information services in the Science Library, Bradford constructed the information infrastructure for “open access” of scientific and technical information in…
-
-### The cognitive price of participation: platform-mediated workplace learning and digital exclusion for neurodivergent workers
-
-Ceri Pimblett, Mariann Hardey · 2026-12-25 · International Journal of Organization Theory and Behavior
-
-DOI 10.1108/ijotb-10-2026-0455 | openalex | License cc-by-nc
-
-https://doi.org/10.1108/IJOTB-10-2026-0455
+https://doi.org/10.1016/j.ssaho.2026.104302
 
 Abstract unavailable.

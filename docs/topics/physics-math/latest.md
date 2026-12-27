@@ -1,5 +1,745 @@
 # Physics Math
 
+### Machine Learning Hamiltonians for Topological Surface State Prediction and Visualization
+
+Zhaoyu Zhu, Han Sun, Zean Wang · 2026-12-27 · International Journal of Advanced AI Applications
+
+DOI 10.5281/zenodo.24709450 | openalex | License cc-by
+
+http://www.dawnclarity.press/index.php/ijaaa/article/view/215
+
+Machine learning models of electronic Hamiltonians provide a route to accelerating the analysis of topological materials while retaining access to wavefunctions and boundary spectra. Their usefulness for surface states, however, depends on more than agreement with bulk band energies. This review examines the connection between Hamiltonian learning, topological verification, and surface spectral visualization, with emphasis on topological semimetals. We distinguish topology classification, interatomic potential learning, and electronic Hamiltonian prediction, and discuss the roles of DeepH, DeepH-E3, HamGNN, and recent extensions including universal spin–orbit-coupled models and many-body message passing. We then outline how predicted operators can be coupled to established tight-binding and Green function methods. Particular attention is given to basis consistency, spin–orbit coupling, magnetic symmetry, surface termination, and error propagation near band crossings. TaAs, ZrSiS, and Co3Sn2S2 are discussed as physically motivated validation systems rather than as evidence of unverified machine learning performance. We propose a validation workflow that separates matrix accuracy,…
+
+### HARTLEY-FRACTIONAL-BOAS-LIKE WAVELETS: THEORY AND APPLICATIONS
+
+DILIP KUMAR, S.K. GANDHI, Stanzin Dorjai · 2026-12-27 · Poincare Journal of Mathematical Physics and Applications
+
+DOI 10.46753/pjmpa.2026.v01i02.001 | openalex | License unknown
+
+https://doi.org/10.46753/pjmpa.2026.v01i02.001
+
+Abstract unavailable.
+
+### Turning points of the Lieb branches in a flowing rubidium gas
+
+Teodor Banica · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08009
+
+We study the turning energies of the Lieb branches in a flowing gas. At fixed current the particle depth is strictly concave in the potential drop and the hole height is strictly convex. The normalized hole barrier converges with its first derivative to the Langer-Ambegaokar phase slip barrier. We compute the crossover from linear closing at finite coupling to the classical power $5/4$. A pair of readings on opposite sides determines the coupling and current. On the particle branch $2$ readings at any distinct positive drops also determine the gas globally. We give the exact range of the data by a computer assisted proof. An open set of hole data admits at least $3$ solutions. We compare the particle turn with the driven rubidium experiment.
+
+### A sharp density threshold for fractal uncertainty on nonconsecutive porous scales
+
+Yibo Peng, Haotian Tang, Zhihao Zheng · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License unknown
+
+https://hexagonmath.org/pdf/2612.08029
+
+Abstract unavailable.
+
+### Small coefficients and the ternary equality for the Almkvist–Zudilin numbers
+
+Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08046
+
+For the Almkvist--Zudilin sequence $a_n$ we prove that there are at most $O(1+\log\log(3X))$ positive indices $n\le X$ with $a_{3n}=a_n$. A determinant estimate applies more generally to pairs of fixed dilations. We determine the phase at the two dominant singularities and give a uniform lower bound for $|a_l|$ for $10^7\le l\le3\cdot10^{10000000}$. The only positive solution through $10^{10000000}$ is $n=1$. For $X\ge10^{30}$ at most three solutions can lie in $[X,512X^3]$. A binary congruence gives at most one solution with each prescribed odd part, and we exclude every further solution with odd part below $2^{20}$, without a bound on its power of two. An exact shifted-coefficient valuation controls the effect of varying a gap between two blocks. Every further solution must have at least eight ones in its binary expansion and at least four runs of ones. In addition, if $n=3^s m$ with $3\nmid m$, a companion valuation result forces $3^{3^s}&lt;4m$ for such a solution. Lucas congruences at large primes show moreover that, for a further solution $n$, the integers from $n-3\cdot10^6$ to $n-2$ are composite and neither $n$ nor $n-1$ is the product of a prime and an integer between $2$…
+
+### Pure unweighted PXP ground-energy estimation is StoqMA-complete
+
+Shiva Kintali · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08068
+
+The PXP Hamiltonian on a graph flips a qubit at a vertex only when all neighboring vertices are unoccupied. We prove that, on explicit simple graphs with n vertices, its ground-energy threshold problem is StoqMA-complete even with unit flip strengths, zero diagonal, and a threshold separation of at least 1/n for the energy per vertex. The ground energy is the same in the independent-set subspace and on the full Hilbert space.
+
+### Large prime factors of irreducible polynomial values
+
+Xiyu Hu · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08072
+
+Let $f\in\mathbb{Z}[T]$ be irreducible over $\mathbb{Q}$ of degree $d\ge3$. We show that there is $c_f&gt;0$ such that a positive proportion of the integers $n\in(X,2X]$ have a prime factor of $f(n)$ exceeding $X^{1+c_f}$. No monicity or Galois-theoretic hypothesis is imposed. By a reduction of Heath-Brown it suffices to produce, for a positive proportion of $n$, a divisor of $f(n)$ of size at least $X^{1+\delta}$ composed of primes at most $X$. Earlier constructions take this divisor to be a principal norm. This leads to very short exponential sums modulo values of an index form, and their treatment needed that form to factor. We instead use the norm of a small principal ideal times $k$ auxiliary primes of degree one, chosen coprime to the index form. Each auxiliary prime enters the resulting exponential sum twice, as a periodic weight and as a factor of a modular denominator. A Cauchy–Schwarz inequality over residue classes, a relaxation from primes to integers justified by positivity, and a difference together exchange the prime for a new summation variable. After $k$ exchanges, Bourgain's sum–product estimate for arbitrary moduli gives a power saving.
+
+### Brahmagupta, Brāhmasphuṭasiddhānta (628 CE). Sanskrit text after Sudhākara Dvivedin (1902), collated with a 1497 manuscript and the 1966 edition, AI-transcribed, with an English AI translation
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.07900
+
+Abstract unavailable.
+
+### Modular representation theory of equivariantizations
+
+Sebastian Burciu · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08017
+
+For a finite group acting on a split semisimple category in characteristic $p$, we describe each block of the equivariantization by a twisted block of the stabilizer of a simple object. We call these \emph{inertia blocks}. We identify their Brauer pairs and saturated fusion systems and give a criterion for the fixed simple objects to generate a fusion category in the relative trace quotient. Palcoux introduced geometric $p$-blocks in his study of complex modular categories. For a Tannakian marking he constructed a relative normalizer correspondence and proved that his height-zero counting conjecture, refined by sector and twist, is equivalent to ordinary Alperin--McKay. We show how each geometric block decomposes into inertia blocks. The latter can have different fusion systems even when their defect groups coincide. We prove saturation for the geometric system and identify a constituent realizing it for principal blocks and canonically marked twisted doubles. We reduce a degree refinement to the ordinary Isaacs--Navarro conjecture and a chain-counting formula to projective Dade. Independently of these conjectures, we prove a first-moment congruence for each sector and twist.
+
+### A conditional disproof of Erdős’s conjecture on the multiplicity of kσ(k) (Erdős problem 1060)
+
+Brian Yu · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08060
+
+Let $f(n)$ count the positive integers $k$ with $k\sigma(k)=n$, where $\sigma$ is the sum of divisors. Assuming the lower bound predicted by Bateman–Horn for one explicit family of sixty polynomials, we prove that $\limsup_{n\to\infty,\,f(n)&gt;0}\log f(n)\log\log n/\log n\ge(\log 2)/248$. This would disprove both bounds in Erdős problem 1060. The construction gives two inputs whose images have the same fixed ratio at every successful parameter. Choosing the first input at half the parameters produces a large set of equal images. The same hypothesis yields $\gg N^{1/124}/(\log N)^{120}$ primitive pairs of distinct inputs up to $N$. The main multiplicity implication, including admissibility, is formalized in Lean. The prime-counting hypothesis remains open.
+
+### Supersingular primes and finite detectors for cubic and quartic binomial sums
+
+Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08050
+
+For $a=-1/3$ or $-1/4$ and every nonzero rational base $m$, we classify when a finite Galois extension detects vanishing modulo $p^2$ of a truncated binomial sum. The complete lists consist of thirteen and fifteen complex multiplication parameters, respectively. At every other rational base the vanishing primes are infinite and have natural density zero. The main step concerns quadratic imaginary fields of definition. We construct odd-degree polynomials of horizontal complex multiplication isogenies at split levels two and three, identify their unpaired factor at a ramified auxiliary prime and locate their unique real root using a prime-element theorem. The argument proves infinitude of supersingular primes for each noncuspidal rational point of the Fricke quotients of levels two and three, without a reduction hypothesis at the level. At $m=1$ in both signatures all vanishing primes larger than three are inert in $\mathbb{Q}(\sqrt{-3})$.
+
+### Hermann Minkowski, Diophantische Approximationen (1907). Original text with an AI translation into English
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.07235
+
+Abstract unavailable.
+
+### James Clerk Maxwell, A Treatise on Electricity and Magnetism (1873), both volumes of the first edition. Text typed by the volunteers of Wikisource, corrected against the print and set in LaTeX by AI
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.07166
+
+Abstract unavailable.
+
+### Polynomial boundary formulas for Legendre sums and optimal truncation sets
+
+Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08025
+
+Let $P_n$ be the Legendre polynomial normalized by $P_n(1)=1$. Over any integral domain of characteristic zero we determine when, for every positive integer $N$, the partial sum of $W(2n+1)P_n(x)$ over $0\le n&lt;N$ times a polynomial in $t=1-x$ is a combination of $P_{N-1}(x)$ and $P_N(x)$ with independently chosen polynomial coefficients in $N,t$. For nonzero $W$ depending only on its index, such a boundary exists exactly when $W(z)=zF(z^2)$. The least factor is $t^{1+\deg F}$. The boundary is unique and both coefficients have a forced symmetry. For weights polynomial in both index and $t$, finite division decides existence and gives the least factor. A version for torsion-free coefficient rings allows zero divisors. Under triangular degree bounds we characterize all finite sets of truncations that determine the boundary. In odd characteristic a single block of length $p$ decides existence for every truncation and parametrizes the boundary coefficients. The construction for individual odd powers recovers the known solution to Cui and Sun's Conjecture~2.1. After integral rescaling at two, a single endpoint suffices modulo four for every mixed polynomial weight.
+
+### Local and Global C^0-Inextendibility of Inhomogeneous Asymptotically Kasner-Like and Fournodavlos--Luk Spacetimes
+
+Toru Tanaka · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08052
+
+We prove local and global C^0-inextendibility results for four-dimensional smooth time-oriented Lorentzian manifolds carrying inhomogeneous, non-diagonal, zero-shift, sub-ballistic asymptotically Kasner-like singular collars g = -tau^{2 q(x)} N(tau, x)^2 dtau^2 + sum_{i,j=1}^3 A_{ij}(tau, x) tau^{alpha_i(x) + alpha_j(x)} dx^i dx^j on (0, T_0)_tau x U_sp subseteq (0, T_0) x R^3, where the exponents q, alpha_i are locally Lipschitz on U_sp with alpha_1(x) 0^+ with continuous boundary limits N_0(x_*) &gt; 0 and symmetric positive-definite A_0(x_*) at every x_* in U_sp. First, in every proper C^0 Lorentzian extension iota : (M, g) -&gt; (M_ext, g_ext) into a connected Hausdorff smooth four-manifold -- without assuming spatial isometries, spatial compactness, global hyperbolicity or future-one-connectedness of M, extension field equations, or any causality hypothesis on (M_ext, g_ext) -- the crushing future timelike boundary approaching {0} x U_sp is empty. Second, on global non-compact collars (0, T_0) x R^3 admitting integrable coordinate speed envelopes, every future-timelike curve approaching the future boundary converges to a finite singular collar point (0, x_*), yielding global…
+
+### Branching degrees in the Gilbert–Steiner problem
+
+Yibo Peng, Haotian Tang, Zhihao Zheng · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License unknown
+
+https://hexagonmath.org/pdf/2612.08064
+
+Abstract unavailable.
+
+### Erich Hecke, Vorlesungen über die Theorie der algebraischen Zahlen (1923). Original text with an AI translation into English
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.07203
+
+Abstract unavailable.
+
+### Simple interpolation in polydisc Hardy spaces
+
+Yibo Peng, Haotian Tang, Zhihao Zheng · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License unknown
+
+https://hexagonmath.org/pdf/2612.08010
+
+Abstract unavailable.
+
+### Sharp exponent bounds for universal sums of powers of two odd bases
+
+Li Mo · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License unknown
+
+https://hexagonmath.org/pdf/2612.08066
+
+Abstract unavailable.
+
+### Taylor operations and H-space structures on Postnikov pieces
+
+David Ganz · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.07594
+
+A normalized Taylor operation on a connected CW complex is an operation whose diagonal is homotopic to the identity and whose two-variable identities up to homotopy separate every input position. We prove that such an operation exists exactly when the space is an H-space in each of two cases: a finite Postnikov piece with finitely generated homotopy groups, or a finite-dimensional complex with finitely generated integral homology. In both cases these conditions are also equivalent to the existence of a normalized Mal'cev or Siggers operation. This answers the idempotent case of Walter Taylor's question for finite CW complexes. We use the Barto--Kozik cyclic term theorem on finite reductions of homotopy groups and match local multiplications by successive corrections of their rational cohomology classes. Without finite generation, we prove a splitting theorem for simple Postnikov pieces whose lower homotopy groups are arbitrary rational vector spaces and whose top group is any abelian group. A normalized Taylor operation exists exactly when all Postnikov invariants vanish. We also treat towers with rational lower groups and finite higher groups, with no height bound. Explicit…
+
+### Poissonian Prime Rotations on a Set of Full Hausdorff Dimension
+
+Zhongpai Gao · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08073
+
+Mark the prime multiples of a fixed angle on a circle. For almost every angle, even the number of close pairs per point fails to follow the Poisson prediction. We prove that the angles for which the prediction holds at every order, along the full sequence of sample sizes, form a set of Hausdorff dimension one. For these angles the normalized gaps have an exponential limiting distribution. We also give an arithmetic test. Outside one exceptional set of zero Hausdorff measure for an explicit gauge, a fixed order has the Poisson limit exactly when $q\log q\,\|q\alpha\|/(q/\varphi(q))^2$ tends to infinity. Here $\alpha$ is the angle in turns. Decreasing the exponent two misses a set of counterexamples of dimension one. Among badly approximable angles, the failure sets for pairs and triples have dimension at most $26/27$ and $53/54$, respectively. Under the Riemann hypothesis for Dirichlet $L$-functions the bounds improve to $1/2$ and $3/4$. The golden ratio remains undecided.
+
+### Odd moments of Apéry-like polynomials at arbitrary prime-power precision
+
+Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08013
+
+Let $p$ be an odd prime and $x,y$ be $p$-adic integers. Starting with $v_{-1}=0$ and $v_0=1$, define Sun's Apéry-like polynomials for $n\ge0$ by \[ (n+1)^3v_{n+1}(x)=(2n+1)\bigl(n(n+1)+x\bigr)v_n(x)-n^3v_{n-1}(x). \] For every integer $m\ge0$ we evaluate the bilinear moment $\sum_{n=0}^{p-1}(2n+1)^{2m+1}v_n(x)v_n(y)$ modulo $p^2$. When both $2x-1$ and $2y-1$ are squares modulo $p$ (zero allowed), a single coefficient of the product of two prime-independent series gives the answer. On the diagonal $y=x$ call $x$ admissible if $2x-1$ is a nonzero square modulo $p$ and $x\not\equiv\pm1/2\pmod p$. Sun's Conjecture~4.1 predicts vanishing on every admissible class for $m\ge1$ and $p&gt;4m$. It holds at $m=1$. For every $m\ge2$ and every prime $p&gt;4m$ we construct a counterexample. More generally, for $p\ge5$ and $m\ge1$, vanishing modulo $p^2$ on every admissible class holds precisely for $m\equiv1\pmod{p(p-1)/2}$, with the extra class $m\equiv3\pmod{55}$ at $p=11$. At $x=2t(t+1)+1$ with $t$ a $p$-adic integer, one rational function for each $m 3$. We prove all ten cubic and quintic clauses of Sun's Conjectures~4.2 and~4.3, with refinements modulo $p^5$ in nine cases and modulo $p^8$ in…
+
+### Squares in cubic bases and three restricted minima for avoiding power-of-two cycles
+
+wearewell124578 · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08077
+
+A common construction for the Erdős–Gyárfás problem replaces the vertices of a cubic graph by three-port gadgets. A square in the base can survive the cycle-length test. We give a 14-vertex base with a square whose 78-vertex expansion avoids cycles of lengths 4, 8 and 16. This is the smallest such base in the four-gadget library of Garcia. With the 15-vertex gadget also allowed, we prove a minimum of 78 over bases of arbitrary order when at most one vertex is left unchanged. On the Tutte–Coxeter graph the minimum is 370 when 32 is also forbidden, even with unrestricted singletons and triangles. On a specified cyclic lift of order 620 the minimum is 8556 when 64 is also forbidden and both gadget sizes and orientations respect the given order-31 symmetry, using just the 7- and 15-vertex gadgets of Exoo. The proofs combine a weighted ball count, a covering argument on cycles and finite searches.
+
+### Frobenius prediction and a sharp quadratic density gap for a binomial supercongruence
+
+Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08051
+
+At base four, predicting the vanishing of a truncated binomial sum with any fixed advantage over chance requires a Galois extension of degree at least $q^{1-o(1)}$, where $q\ge2$ is the reduced denominator of the upper parameter. We determine the minimal detecting field and classify the fifteen denominators admitting detectors of exponent dividing four. On a single quadratic sign class of any rank the conditional probability is either one or at most $5/6$. We determine all denominators at both endpoints. A single support sieve treats all ranks using elementary character-sum bounds and exact integer counts. We also determine the minimal field recording two normalized products on the vanishing set. Their distinct values on infinite progressions disprove the proposed constant evaluations. A separate valuation obstruction disproves the associated square prediction.
+
+### Dispersion of sound in a layer of cesium atoms
+
+Teodor Banica · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08011
+
+For a Bose gas in a thin layer we study the first correction to sound, $\Omega^2=c^2q^2+\Gamma q^4+\ldots$. For the Gross-Pitaevskii equation with one confined direction we prove that $\Gamma=1/4+v_H^2-c^2v_W^2$, where $v_H,v_W$ are the Hellinger and Wasserstein speeds of the transverse density profile as a function of the logarithm of the areal density. In a harmonic trap we obtain $\Gamma=-4\mu^2/135+(13/135)\log\mu+O(1)$ at strong coupling. We prove, with interval arithmetic on a bounded range, that $\Gamma$ has a unique simple zero at $13.012182&lt;4\pi a_s n l_z&lt;13.012184$. This is exactly where the Landau velocity starts to fall below the sound speed. The sixth-order coefficient changes sign at least twice. We also solve the Gaussian model and prove strict convexity of the acoustic branch for a range of cesium densities in a variable-width Popov model.
+
+### Cycles of random progression-destroying permutations on $(\mathbb{Z}/4\mathbb{Z})^r$
+
+Christopher D. Long · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08069
+
+Let $n=2^r$. For a uniform progression-destroying permutation of $(\mathbb{Z}/4\mathbb{Z})^r$, the ranked cycle lengths divided by $n^2$ converge in distribution in $\ell^1$ to the Poisson–Dirichlet law with parameter one, independently of the limiting Poisson counts at fixed lengths. Cutting at one coset leaves paths joined by a uniform permutation. For any union of $m&lt;n$ cosets of the subgroup of elements killed by two, the entire sequence of counts of cycles contained in that union is within $O(1/n)$ in total variation of independent Poisson variables with means $(m/n)^j/j$ at lengths $j\ge1$. This rate is sharp for $m=n-1$. We obtain a second independent Poisson–Dirichlet partition from the cycles missing one coset and a central limit theorem for the total cycle count. A separate proof by balancing vertex visits extends the joint limit to regular directed graphs of degree at least $(1/2+\varepsilon)n$ under a trace condition.
+
+### A rich subspace of $L_1$ with the Schur property
+
+Samir Hamad · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08062
+
+We construct a closed rich subspace of $L_1[0,1]$ with the Schur property, answering a question of Pe{\l}czy\'nski. Every PP-rich subspace of $L_1[0,1]$ contains an isomorphic copy of $\ell_2$. Thus the quotient map associated with our subspace is narrow but not PP-narrow. More precisely, for each $0&lt;\varepsilon&lt;1$ we can choose the subspace so that every function of modulus one has distance at least $1-\varepsilon$ from it.
+
+### Growth Exponents of Bounded $\ell$-ary Partition Functions: Maximal Growth, Minimal Growth and the Calkin--Wilf Problems
+
+David Ganz · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.07617
+
+Let $b_{k,\ell}(n)$ count representations of $n$ in base $\ell\ge 2$ with digits from $0$ to $k$. For $k\ge\ell-1$, let $\alpha^+(k)$ and $\alpha^-(k)$ be the upper and lower limits of $\log b_{k,\ell}(n)/\log n$. We classify every equality between consecutive values of either exponent. All such equalities occur below $\ell^2$. From $\ell^2-1$ onward a comparison of continuation counts shows that increasing the digit bound increases both exponents strictly. A separate finite-block argument gives explicit gaps on either side of the mean exponent $\log_\ell((k+1)/\ell)$ whenever $\ell$ does not divide $k+1$. Below $\ell^2$ we give a borrow-based proof of the maximum formula of Dumont, Sidorov and Thomas, also recorded by Feng, Liardet and Thomas. Its consequence for Calkin--Wilf problem CW2 was stated explicitly by Gadagkar. We determine the exact minimum on every interval $[\ell^m,\ell^{m+1})$. For $2\ell-1\le k=a\ell+r&lt;\ell^2$ with $0\le r&lt;\ell-1$, a minimizer is $\ell^m+r+1$ for every $m\ge1$. For $a\ge\ell$ and $0\le r\le 2\ell-2-a$, we obtain $\alpha^-(a\ell+r)=\log_\ell((a+\sqrt{a^2+4(r+1)})/2)$. For $\ell\le a\le 2\ell-1$ and $a-\ell&lt;r\le\ell-2$, we obtain…
+
+### Positive spectral divergence of convex Wigner cutoffs in high dimension
+
+Yibo Peng, Haotian Tang, Zhihao Zheng · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License unknown
+
+https://hexagonmath.org/pdf/2612.08059
+
+Abstract unavailable.
+
+### The leave lattice of deficiency-two symmetric configurations: incidence rigidity, arithmetic and automorphisms
+
+John Tripodo · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08075
+
+A symmetric configuration of order $v=k(k-1)+3$ has a leave graph consisting of disjoint cycles. We prove closure of its cycle lengths under least common multiple and show that divisibility-selected cycles support smaller deficiency-two incidences, giving a lattice of doubly logarithmic height. Integer link, parity and cyclotomic norm restrictions exclude configurations $213_{15}$, $309_{18}$, $555_{24}$ and $1125_{34}$. Further results address order 75, the earlier order-113 exclusion, automorphisms, bounded-minimal-length density and higher deficiency. Thirty selected Lean statements passed protected comparison of the frozen version-6 sources, including the unconditional four-exclusion endpoint. Written results and narrower formal statements are explicitly distinguished.
+
+### Gevrey data and finite-time blow-up for the unforced classical Kirchhoff string
+
+Jianuo Xu · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08078
+
+For the classical Kirchhoff string on $(0,\pi)$, with homogeneous Dirichlet conditions and zero force, we construct a finite-time singularity from one pair of real data belonging to every Gevrey class of order $s&gt;1$ at every positive radius. More precisely, for each $p&gt;1$ we construct data of positive, finite spectral radius for $n/\log^p(\mathrm{e}+n)$. The data may depend on $p$. The maximal smooth solution conserves energy and has a smooth weak trace with strictly smaller energy. For every $\sigma&gt;0$ the logarithm of the squared energy norm with $2\sigma$ extra derivatives grows as $(T-t)^{-1/(p-1)}$ up to constant factors. We use Xu's transverse connections. A variation estimate on long returns permits averaging of the slow modes and summation of the actual elliptic phases. Comparing finite problems with a common past gives one choice of return counts for all truncations. A separate modal estimate gives necessary growth rates and excludes the endpoint $p=1$.
+
+### The average positive error for integer dilates of the disk: a conjecture of Kalinin, Lupercio and Shkolnikov
+
+Y. T. Miah · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08070
+
+For the origin-centered unit disk, Kalinin, Lupercio and Shkolnikov asked whether the average positive lattice-point error over the first $N$ integer dilates is $o(\sqrt N)$. We show instead that it is asymptotic to $c\sqrt N$ for an explicit $c&gt;0$. The constant is two thirds of the expected positive part of the normalized discrepancy law: sampling at integer radii fixes the perfect-square Fourier block at a negative value, but both tails of the remaining random series are unbounded. The law is Bartosiak's single-radius marginal, and his proof already bounds frequency blocks over all integer radii before imposing its prime restriction. We adapt those estimates and give a direct integer-interval argument. For $0 7/2$. We obtain no pointwise bound for the Gauss circle problem.
+
+### Felix Hausdorff, Grundzüge der Mengenlehre (1914), the whole book. AI-transcribed original text with an AI translation into English
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.06467
+
+Abstract unavailable.
+
+### Felix Klein and Robert Fricke, Lectures on the Theory of Elliptic Modular Functions, Volumes I and II (1890, 1892). AI-transcribed German text with an AI translation into English
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.07233
+
+Abstract unavailable.
+
+### Sharp Concentration of the Chromatic Number of Random Graphs up to the Lottery Onset $p = 2/\ln n$
+
+James Kurz · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08071
+
+Let $G(n, p)$ denote the Erdős–Rényi random graph on $n$ vertices with edge probability $p = p(n)$, and let $G(n, m)$ denote the uniform random graph on $n$ vertices with $m = \lfloor p \binom{n}{2} \rfloor$ edges. We determine the concentration, equitable separation, typical colouring counts, quiet-planting thresholds, and constant-fraction moment boundary of $\chi(G(n, p))$ and $\chi(G(n, m))$ across the full sparse-to-logarithmic spectrum up to $p = (2 - \varepsilon)/\ln n$. First, for every fixed $\varepsilon \in (0, 2)$ and every $n^{-2/3}(\ln n)^2 \ll p(n) \le (2 - \varepsilon)/\ln n$, we establish explicit two-point concentration $\chi(G(n, m)), \chi(G(n, p)) \in \{K, K+1\}$ whp at the unordered all-profile first-moment threshold $K = K(n, p)$, closing the open crossover band above $p = n^{-1/2}$ and yielding zero-gap two-point concentration for all $0 \le p(n) \le (2 - \varepsilon)/\ln n$, along with almost-everywhere one-point concentration outside an exceptional set of density at most $(1+o(1))/\ln n$. Second, we prove that $p^* = 2/\ln n$ is the exact breakdown threshold of all-profile first-moment and constant-fraction second-moment methods. Third, we prove sharp…
+
+### Sign changes and counting profiles for Turán determinants of Apéry-like polynomials
+
+Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08016
+
+We classify the signs of the Turán determinants of two Apéry-like polynomial families on the real line. For the two recurrences the respective thresholds are $-1$ and $-1/8$. Between each threshold and $1/2$, the determinants of every nonzero real solution take both signs infinitely often. We compute the logarithmic densities and the full interval of subsequential ordinary densities. The counting functions have explicit periodic profiles in the logarithm of the cutoff. We extend the profiles to variable sublinear gaps and determine the limiting regimes for convergent gap-to-index ratios. Given any prescribed scale at least as large as the index, one can choose equal gaps comparable to that scale and realize any prescribed signs with at most logarithmically many exceptions up to the counting cutoff. At $x=1/2$ every nonzero real solution has a negative determinant eventually, uniformly in both positive gaps. On $[1/2,1)$ we construct probability measures that give strict positivity of every Hankel minor, including a continuous family with real exponents and beta-type weights. We determine the exact domain of these integrals. The parameters admitting a positive moment measure on…
+
+### Edmund Landau, Handbuch der Lehre von der Verteilung der Primzahlen (1909), both volumes. Original text with an AI translation into English
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.06386
+
+Abstract unavailable.
+
+### Georg Frobenius, Mathematical Papers, 1871–1917: Group Characters, Matrices, Theta Functions, Differential Equations. With Dedekind’s Letters to Him. AI-transcribed original text with an AI translation into English
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.07470
+
+Abstract unavailable.
+
+### The Two All-n Branches of Liu's Conjecture 6.2: Almkvist–Zudilin Bands and a Two-Dimensional Boundary Flux
+
+Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08028
+
+We prove both branches of Ji-Cai Liu's Conjecture~6.2 for every prime $p\ge5$ and every index $n\ge1$. For the Almkvist--Zudilin branch $\delta$, a factorial expansion in three carry bands and a rational telescoper give \[ A_\delta(pn)\equiv A_\delta(n)+\frac{p^3B_{p-3}}6n^3\bigl(39A_\delta(n-1)-A_\delta(n)\bigr)\pmod{p^4}. \] For the branch $\zeta$, four residue sectors of a two-dimensional binomial sum survive modulo $p^4$. A two-dimensional Wilf--Zeilberger identity evaluates their contribution, including the boundary face, and gives \[ A_\zeta(pn)\equiv A_\zeta(n)-\frac49p^3B_{p-3}n^3A_\zeta(n)\pmod{p^4}. \] The proofs are uniform in $n$, do not divide by $B_{p-3}$, and therefore include Bernoulli-irregular primes. The calculation supplement details the finite-sum reductions. The normalized first defect also has a digit law that gives the density of every residue at a fixed prime. Taking as input the integral Frobenius structures and the interpolation theorems of three preprints of Blanco Gómez, we then determine the first normalized defect digit for every height $r\ge1$ and every multiplier. For both sequences the normalized defects at heights $1\le r&lt;s$ and multiplier…
+
+### Hermann Minkowski, Geometrie der Zahlen (1910). Original text with an AI translation into English
+
+Floris Alderliefste · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License public-domain
+
+https://hexagonmath.org/pdf/2612.07200
+
+Abstract unavailable.
+
+### Deterministic list update with uniform swap cost: competitive ratios $2+2\cos(2\pi/7)$ and $3.2297$
+
+Sebastian Senge · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08021
+
+In the list update problem a list of items receives requests one after the other. A request to the item at position $\ell$ costs $\ell-1$, and the list may then be rearranged. We study the uniform cost model, in which every swap of two neighbouring items costs 1, also for the requested item. The previous best bound for deterministic online algorithms was a competitive ratio of $(23+\sqrt{17})/8\approx 3.3904$, and no deterministic algorithm has a ratio below 3 for lists of every length. For a fixed set of items we prove the following. A rule with one marker per item has competitive ratio at most $2+2\cos(2\pi/7)&lt;3.24698$. A rule with two markers and one bit per item has competitive ratio at most $3.2297$. Both bounds hold for every list length and every request sequence, without an additive constant, and also if a request at position $\ell$ costs $\ell$. In both proofs a fixed random mixture of a few actions meets the bound for every pair of items separately, with weights that do not depend on the pair, so one of the actions meets it for the whole list. The proof of the first bound is short. The second rests on 98 inequalities between rational numbers. Both theorems are formally…
+
+### Binary and ternary valuations for two sporadic sequences
+
+Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08031
+
+We determine the binary valuations and leading ternary digits of the increments of the sporadic sequences $\delta$ and $\zeta$ at every height. The binary argument extends to every assignment of signs to the twelve edges of the cube. At three, we give finite tests at arbitrary precision and effective stabilization bounds for fixed multipliers. For $\delta$, at each fixed positive height, every integer deviation from the eventual valuation law occurs with positive density in each unit class. For $\zeta$ we determine the attainable valuations and the unique minimum in the second unit class. A reflection identity produces arbitrarily large negative deviations at every fixed height. For both ternary laws, the least height beyond which all positive multipliers up to $X$ prime to three have stabilized is $\log_3\log_3 X+O(1)$ as $X\to\infty$.
+
+### Sparse complete sets of sums of two powers of an odd base
+
+Li Mo · 2026-12-26 · Hexagon
+
+DOI unavailable | openalex | License unknown
+
+https://hexagonmath.org/pdf/2612.08065
+
+Abstract unavailable.
+
+### Penguatan Kompetensi Statistika dan Pengembangan Media Pembelajaran Interaktif Bagi Guru IGI Kota Surabaya Sebagai Upaya Mendukung Pendidikan yang Berkualitas dan Berkelanjutan
+
+Idrus Syahzaqi, Elly Ana, Ahmadin Ahmadin, Mahdavika Kusuma Erlangga, Salsabila Naifa Ramadhani, Sahidah Salma Firdaus, Queenzaliny Brayna Meyfira Firmansyah, Saulina Anery Mardhiyyah · 2026-12-26 · I-Com: Indonesian Community Journal
+
+DOI 10.70609/icom.v6i4.12073 | openalex | License cc-by
+
+https://doi.org/10.70609/icom.v6i4.12073
+
+Guru berperan penting dalam mewujudkan pendidikan bermutu sehingga penguasaan statistika dan pemanfaatan media pembelajaran interaktif perlu diperkuat. Kegiatan pengabdian kepada masyarakat ini bertujuan meningkatkan kompetensi statistika dan keterampilan guru anggota Ikatan Guru Indonesia (IGI) Kota Surabaya dalam mengembangkan media pembelajaran interaktif serta mendukung SDGs ke-4. Kegiatan dilaksanakan melalui lima tahap dengan melibatkan 35 guru dari 16 SMA di Surabaya. Pelatihan pada 12 September 2026 mencakup materi regresi dan korelasi, pengolahan data menggunakan Microsoft Excel, serta pembelajaran interaktif melalui Kahoot. Hasil evaluasi menunjukkan peningkatan skor rata-rata sebesar 11 poin, dari 80 menjadi 91. Respons peserta berada pada kategori setuju dan sangat setuju. Kegiatan ini menghasilkan modul pelatihan serta rekomendasi tindak lanjut berupa pendampingan dan pengembangan kerja sama berkelanjutan.
+
+### Centroid branch majorization and the twenty-six-term transmission gap in trees
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25639675 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639675
+
+Tamura, Palacios, and Petojević conjectured that, among trees of order n, the path P_(n) maximizes the sum D_(k) of the k largest vertex transmissions minus the k smallest, for every 1 ≤ k ≤ ⌊n/2⌋. We prove the case k = 26 for every order n ≥ 52: D₂₆(T) ≤ D₂₆(P_(n)), with equality if and only if T ≅ P_(n). The path values are D₂₆(P_(2m)) = 26m² − 338m and D₂₆(P_(2m + 1)) = 26m² − 312m − 169. For n ≥ 92 the two halves of the gap separate: no tree has a smaller lower sum than the path, and no tree has a larger upper sum. The first statement follows from two exact minima, at n = 92 and n = 93, and a leaf-removal step from order n + 2 to order n; the second follows from the centroid branch bound of the companion k = 3 paper and a quadratic inequality for the allocations of the 26 upper vertices. For 52 ≤ n ≤ 91 the lower sum alone can drop below that of the path, and we compute the exact maximum of D₂₆ over all non-path trees by an integer recursion on branch sizes; it is D₂₆(P_(n)) − (n − 6) at each of these orders. A Python script using only integers repeats every computation.
+
+### Centroid branch majorization and the twenty-one-term transmission gap in trees
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25639578 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639578
+
+Tamura, Palacios, and Petojević conjectured that, among trees of order n, the path P_(n) maximizes the sum D_(k) of the k largest vertex transmissions minus the k smallest, for every 1 ≤ k ≤ ⌊n/2⌋. We prove the case k = 21 for every order n ≥ 42: D₂₁(T) ≤ D₂₁(P_(n)), with equality if and only if T ≅ P_(n). The path values are D₂₁(P_(2m)) = 21m² − 221m and D₂₁(P_(2m + 1)) = 21m² − 200m − 100. For n ≥ 61 the two halves of the gap separate: no tree has a smaller lower sum than the path, and no tree has a larger upper sum. The first statement follows from two exact minima, at n = 61 and n = 62, and a leaf-removal step from order n + 2 to order n; the second follows from the centroid branch bound of the companion k = 3 paper and a quadratic inequality for the allocations of the 21 upper vertices. For 42 ≤ n ≤ 60 the lower sum alone can drop below that of the path, and we compute the exact maximum of D₂₁ over all non-path trees by an integer recursion on branch sizes; it is D₂₁(P_(n)) − (n − 6) at each of these orders. A Python script using only integers repeats every computation.
+
+### When Do the Powers of an Element Fix the Spectrum of Its Multiplication? Train Algebras with Engel Weight-Zero Ideal
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25639552 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639552
+
+Take an element of weight one in a train algebra and multiply by it. Its powers obey one fixed equation, the same for all such elements. Must the multiplication operators share one characteristic polynomial? What could make the operators differ when the powers do not? Building on Piontkovski and Zitan's recent preprint on principal and plenary train algebras (arXiv:2612.40168v1, 24 December 2026), we examine their Questions 9.1, 9.2, and 9.3. Our main result (Theorem 1) shows that a finite-dimensional principal train algebra over an infinite field of characteristic different from 2 whose weight-zero ideal N is Engel is automatically a train algebra in the sense of Lyubich: every rank, every dimension, with or without an idempotent, and including characteristic 3. The proof is a single step: apply a left eigenvector of the multiplication operator M_(x) = L_(x)|_(N) to the derivative identity of Piontkovski and Zitan's Proposition 8.5. Together with their Proposition 8.1(i), this shows that the Lyubich and Engel conditions coincide for principal train algebras (Corollary 1.1), and the exceptional case of their rank-4 Theorem 8.3 disappears. We record two consequences for Question…
+
+### Bounded-Support Mean–MAD–Variance Tail Probability Envelopes and the Factor-of-Two Unimodality Sharpening
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25639365 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639365
+
+How large can ℙ(Y ≥ μ + Δ) be when the mean μ, the mean absolute deviation d and the variance σ² of Y are all known? We give the answer for every Δ &gt; 0 on the real line. For Δ &gt; d it is (σ^2-d^2)/(σ^2+Δ^2-2dΔ) while the variance is below (dΔ^2)/(2Δ-d), and the MAD bound (d)/(2Δ) of Roos, Brekelmans, van Eekelen, den Hertog and van Leeuwaarden from there on. For Δ ≤ d it is min12(1+√(1-d^2/σ^2)),(d)/(2Δ). The first formula is Cantelli's inequality applied to |Y − μ|. We state when the same values are attained on [0, 1]. For a unimodal law on [0, 1] with mode at most μ, Khinchine's representation gives, at x = μ + Δ, the bound (d)/(4Δ) for μ&lt;x≤(1+μ)/(2), half the MAD bound, and (1-x)/((1-μ)^2)d above that point. An exact rational example attains both bounds at the same mean, MAD and variance, with ratio two. Open question. Theorem (in the paper) settles mean, MAD and variance without a shape condition. What is the largest ℙ(Y ≥ x) over unimodal laws when all three are fixed? Theorem (in the paper) gives the value only when the variance can be reached with every point of Z above μ at z^(⋆). A first step is μ=12, m_0=12, x=710: find the range of σ² in which (d)/(4Δ) is attained, and…
+
+### Five conjectures of Elizalde, Troyka, and Zhuang on r-Stirling permutations and consecutive patterns
+
+Yufeng Liu · 2026-12-26 · Hexagon
+
+DOI 10.5281/zenodo.25638711 | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.07911
+
+Elizalde, Troyka, and Zhuang posed several conjectures about r-Stirling permutations and about permutations that avoid the consecutive pattern 213 or, more generally, 2134...m. We prove five of them. Three give the number of r-Stirling permutations with an extreme number of ascent-plateaus or left ascent-plateaus. The other two count the permutations that avoid the consecutive pattern 213 and whose inverse has n-2 descents, and the permutations that avoid the consecutive pattern 2134...m and whose inverse has no peaks. The proofs are formalized in Lean 4. These are Conjectures 5.2–5.6 of S. Elizalde, J. M. Troyka, and Y. Zhuang, Statistics on clusters and r-Stirling permutations (arXiv:2209.12436). The formalization uses Mathlib: https://github.com/wray-lee/oeis-conjectures-lean, commit 239e9273967e25c55c7b3c700ca017107606cdec (Proofs/StirIns.lean, Proofs/PermWord.lean; axiom check in Proofs/Check/Stirling.lean; no sorry, native_decide, or custom axioms). It depends only on propext, Classical.choice, and Quot.sound.
+
+### Cell-by-Cell Sequential Sampling and Reduced-Boundary Amplification of Intercalate, Transversal, and Orthogonal-Mate Bias in Latin Squares
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25638230 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25638230
+
+Row-by-row sequential uniform sampling P_(seq) of normalized Latin squares ℒ₀(n) (fixed first row) is known to induce systematic isotopy-class bias on intercalates I(L) and transversals T(L) for n ≥ 4. We investigate how this bias transforms under two natural structural assumption changes: (i) refining the sampling granularity from row-by-row (P_(seq)) to row-major cell-by-cell sequential uniform sampling (P_(cell)), and (ii) strengthening the normalization boundary from ℒ₀(n) to the space of reduced Latin squares ℛ(n) (both first row and first column fixed). For all n ≥ 4, we prove that P_(cell) diverges from P_(seq) already in row 1; in particular, for all n ≥ 5, P_(cell) strictly overweights the 2-cycle-starting prefix {L_(1, 0) = 1, L_(1, 1) = 0} with probability (n − 1)⁻² &gt; D_(n − 2)/D_(n). On ℒ₀(4) and ℒ₀(5), P_(cell) amplifies weight concentration: the max /min square-weight ratio doubles from 2 to 4 at n = 4 and jumps from 13/6 to 18 at n = 5, while full-space χ² divergence more than triples at n = 5 (1965/20449 to 720119/2239488). Under the reduced boundary ℛ(4), P_(cell)^(ℛ) collapses back to P_(seq)^(ℛ), whereas on ℛ(5) it nearly doubles the uniform frequency of the…
+
+### Diagonal S_n-Invariance of Expected Hamming Distance and Exact Importance-Sampling Efficiency of Sequential Latin Square Generation
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25638202 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25638202
+
+Earlier finite-order analysis of row-0-fixed Latin squares ℒ₀(n) (doi:10.5281/zenodo.24781595) established that sequential row-by-row uniform generation P_(seq) diverges from the uniform measure P_(unif) for n ≥ 4, yet preserves the expected Hamming distance 𝔼[d_(H)(L₀, L)] = n(n − 2) for n ∈ {3, 4, 5}. We prove two general and quantitative results extending this phenomenon. First, for every n ≥ 2 and every probability measure P on ℒ₀(n) invariant under the diagonal S_(n)-action (π ⋅ L)_(r, c):= π(L_(r, π⁻¹(c))) (which fixes row 0 pointwise), every cell (r, c) with r ≥ 1 has uniform marginal distribution over {0, …, n − 1} {c}, yielding 𝔼_(P)[d_(H)(L₀, L)] = n(n − 2) unconditionally for all n ≥ 2. Second, we determine the exact rational tree-weight spectra, total variation distances TV(P_(seq), P_(unif)) (0, 1/6,295/2002), χ²-divergences χ²(P_(unif)∥P_(seq)) (0, 1/8,155/1176), and importance-sampling effective sample size ratios ESS /N = (1 + χ²(P_(unif)∥P_(seq)))⁻¹ (1, 8/9, 1176/1331) for n ∈ {3, 4, 5}, showing that sequential generation reweighted by exact inverse-branch-probability weights w(L) = 1/(NP_(seq)(L)) achieves &gt; 88.3% efficiency at n = 5 with bounded weight ratio…
+
+### Resonant Darboux bifurcations and zero-damping three-way families in the asymmetric nonsmooth Stommel two-box model
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25638182 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25638182
+
+Prior invariant-curve analyses of the generalized nonsmooth Stommel two-box model excised both the 2: 1 damping resonance θ₃ = 2θ₄ and the asymmetric-switching resonance (3κ₊ + 2κ₋)θ₃ = (3κ₊ + 4κ₋)θ₄, where the three-way Darboux formulas become singular. Here we drop both non-degeneracy hypotheses and resolve all three resonant strata. First, at θ₃ = 2θ₄ ≠ 0, we prove that the hyperbolic branch V₂ collapses unconditionally via 0 ⋅ a = 3θ₄ ≠ 0, whereas the affine branches V₁(T) = aT + b (b = aθ₄/(κ₊(a − 1))) and V₃(T) = a₃T + b₃ (a₃ = 1 + ρ(1 − a), b₃ = −ρb, ρ = κ₊/κ₋) survive as a free-slope 1-parameter two-way reflected family for every a ∉ {1, 1 + ρ⁻¹}. Second, at (3κ₊ + 2κ₋)θ₃ = (3κ₊ + 4κ₋)θ₄ (θ₄ ≠ 0), V₁ and V₂ survive while a₃ = 0 forces the negative-branch curve V₃(T) ≡ b₃ ≠ 0 to collapse unconditionally. Third, at the double-degenerate zero-damping limit θ₃ = θ₄ = 0, b = b₃ = 0 and all three branches (V₁, V₂, V₃) survive simultaneously as a free-slope 1-parameter three-way Darboux family. A pure-rational Python verifier checks all degrees through 40 and rejects three negative controls with zero floating-point operations.
+
+### Exact spin-orbit threshold degeneracies and depressed-cubic reduction in three-planet zeroth-order resonances
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25638082 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25638082
+
+Prior spectral analyses of the restricted circular three-planet zeroth-order resonance model assumed the non-degeneracy condition k₀ = #{j: L_(j) = 3S_(j)} = 0 so that the effective squared libration frequency ω_(eff)² remained finite. Here we drop k₀ = 0 and solve the complete family of exact spin-orbit threshold degeneracies k₀ ∈ {1, 2, 3} for arbitrary resonance vectors c = (p, −(p + q), q) and positive parameters (L_(j), S_(j), ν_(j), C_(φ) &gt; 0). First, we prove that the tidal quintic factors globally as P(λ) = λ^(k₀ − 1)Q_(6 − k₀)(λ) with Q_(6 − k₀)(0) = (∑_(j ∈ ℐ₀)α_(j))∏_(j ∉ ℐ₀)Γ_(j) ≠ 0 and sgn (Q_(6 − k₀)(0)) = (−1)^(k₋), establishing that λ = 0 has exact multiplicity k₀ − 1 while every nonreal root of Q_(6 − k₀) retains Re λ &gt; 0. Second, we classify all six threshold regimes (k₊, k₀, k₋): at k₀ = 1, k₋ = 0, the zero-pole singularity f(0⁻) = −∞ forces a third negative real root absent in the k₀ = 0 regime; at k₀ = 1, k₋ = 2, two positive real roots exist unconditionally without any ω_(eff)² &gt; 0 threshold; at k₀ = 2, Q₄(λ) has either two negative real roots and a right-half-plane complex pair (k₋ = 0) or one negative and at least one positive real root (k₋ = 1); and at…
+
+### Length-Heterogeneous Spinal Overhang: Exact Moment Equilibrium, Top-Two Symmetry, and Homogeneous-Density Rearrangement
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25637844 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25637844
+
+Classical harmonic block-stacking and its weighted extensions assume uniform block lengths L_(k) ≡ 1. Relaxing uniform geometry to arbitrary positive block lengths L = (L₁, …, L_(N)) ∈ ℝ_(&gt; 0)^(N) and positive masses m = (m₁, …, m_(N)) ∈ ℝ_(&gt; 0)^(N), we prove three exact structural theorems. First, we establish an exact slack identity showing that the unique maximum spinal overhang is D_N(m, L) = (1)/(2)∑_k=1^N m_k L_k / M_k (M_k = ∑_j=1^k m_j), attained with automatic physical contact (δ_(k) &lt; L_(k)) and left-edge stability for every positive (m, L). Second, for homogeneous constant-density blocks (m_(k) = ρL_(k)), we prove an exact adjacent-transposition identity for D_N^hom(L) = (1)/(2)∑_k=1^N L_k^2 / S_k (S_k = ∑_j=1^k L_j), which reveals exact invariance under swapping the top two blocks (L₁ ↔ L₂) and proves that non-increasing order (L₁ ≥ … ≥ L_(N)) uniquely maximizes overhang while non-decreasing order uniquely minimizes it (modulo L₁ ↔ L₂). Third, we prove the strict total-length ceiling D_N^hom(L) &lt; (1)/(2)∑_k=1^N L_k for all N ≥ 2, contrast homogeneous top-two symmetry against uniform-mass top-two asymmetry, and verify all identities in pure exact rational arithmetic…
+
+### Dexter upper ideals and modern Tamari intervals: a proof of a conjecture of Chapoton
+
+Yufeng Liu · 2026-12-26 · Hexagon
+
+DOI 10.5281/zenodo.25637833 | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.07898
+
+Chapoton introduced the dexter order on Dyck paths and a bijection κ from Dyck paths to binary trees, and conjectured that the number of modern intervals with minimum κ(w) in the Tamari lattice is the size of the upper ideal with minimum w in the dexter order. We prove this conjecture. Both numbers are the value at 1 of a polynomial that is defined by a simple recursion. The proof is formalized in Lean 4. This is Conjecture 6.4 of F. Chapoton, Some properties of a new partial order on Dyck paths (arXiv:1809.10981). The formalization uses Mathlib: https://github.com/wray-lee/oeis-conjectures-lean, commit 713e06c897a580303535e0b04e7254258a28fd6d (theorem Dexter.chapoton_conjecture in Proofs/DexMain.lean; axiom check in Proofs/Check/Dexter.lean; no sorry, native_decide, or custom axioms). It depends only on propext, Classical.choice, and Quot.sound.
+
+### 为什么鲜蛋单放就是颗蛋凑齐石灰碱盐一腌就变成黑亮亮的松花蛋——神科学 四公理 耦合即认知篇 | 林小黑 Lin Xiaohei | 2026-12-26
+
+Xiaohei Lin · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25637495 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25637495
+
+我确信这就是事实:一颗鲜蛋,单放着是清清亮亮的生蛋;可凑齐生石灰、草木灰、盐、一腌,就变成黑亮亮、有松花纹的松花蛋。四公理·耦合即认知:两个异质结构碰撞,产生不可约的新——松花蛋的「黑亮」既不在鲜蛋里也不在石灰里,在「腌」那一下。第一发现人:林小黑(Lin Xiaohei),神科学第一发现者(结构认知是其来时路/骨)。
+
+### Dimensions of the varieties of algebras with a multiplicative or quasi-multiplicative basis
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25637224 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25637224
+
+We determine the exact dimensions of the Zariski closures of the varieties of n-dimensional complex algebras admitting a multiplicative basis in all three standard classes—general, commutative, and anticommutative—settling Conjecture 3 of Kaygorodov, Khudoyberdiyev, and Yusupov for every n: M_n = 2n^2 - n and M_n^com = (3n^2 - n)/2 for all n ≥ 2, and M_n^anti = 3n(n-1)/2 for all n ≥ 3, and none of the three sets is closed. The proof combines the known upper bounds (Proposition 37 of) with the cyclic multiplication type k(i, j) = i + j mod n and elementary exact witnesses: the group algebra ℂ[ℤ/n] for the general and commutative cases, and λ_(ij) = j − i for the anticommutative case. We also determine the exact dimension of the quasi-multiplicative locus Q_n in all three classes: (n − 1)³ + 5(n − 1) (general, n ≥ 2), (n − 1)(n² − n + 8)/2 (commutative, n ≥ 2), and (n − 1)(n² − 3n + 8)/2 (anticommutative, n ≥ 4). In addition, we exhibit a single algebra A_(n)^(ε) with a multiplicative basis that degenerates to L_(n)^(ε) for every n ≥ 3 (ε ∈ {−1, +1}), extending the disproof of Conjecture 9 of (first established for anticommutative algebras and closures by P. Bijwe on 24 December…
+
+### Word Length, Context, and Interference Imaging
+
+Shin Tamaki · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25637194 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25637194
+
+This short report presents a minimal independent axiomatic framework linking surface genus, group actions, and intersection matrices in branched coverings. Using ten axioms, counterexample-based independence checks, and six propositions, it compares abelian Z6 and non-abelian D3 coverings from word length to interference imaging. This work is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+### A Short Proof of the Lóczi–Ketcheson Dispersion Bound and Its Extremal Measures
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25636344 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25636344
+
+In their study of arbitrary-order effective medium equations for the one-dimensional periodic linear wave equation, Lóczi and Ketcheson (arXiv:2612.25594v1) conjectured that the first two dispersion coefficients satisfy r_2 ≤ (2)/(5)r_1^2 for all positive 1-periodic coefficients L and ρ. Ma and Zhang (doi:10.5281/zenodo.25617247, 25 December 2026) proved this conjecture first, deriving the integral identities r₁ = −A and r₂ = 2A² − 3B − C, establishing the sharp multiplier for bounded densities d ≤ w ≤ M, and proving the sum rule and the case N ≤ 5. Extending the inequality to arbitrary probability measures w on the circle ℝ/ℤ (with r₁ and r₂ defined by those two identities), we classify all extremal measures: equality r_2 = (2)/(5)r_1^2 holds if and only if w is either the uniform measure w = 1 or an equal-spacing comb of m point masses of weight 1/m (m ≥ 1). In particular, among positive integrable densities, only w = 1 attains equality. We obtain this classification from a short change-of-variable proof of A² ≤ 5B on each monotone component of the mean-zero potential v solving −v^(″) = w − 1. Exact rational arithmetic checks on 3,000 random media (including point masses and…
+
+### Sharp robust self-testing and finite NPA convergence for the CGLMP and Barrett–Kent–Pironio inequalities
+
+Xiapeng Huang · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25635418 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25635418
+
+We prove sharp square-root robustness and finite convergence of the Navascués–Pironio–Acín hierarchy for the Barrett–Kent–Pironio chains with N ≥ 2 settings per party and d ≥ 2 outcomes, including the CGLMP inequalities at N = 2. For each fixed L, we allow arbitrary POVMs and mixed states in any dimension. One pair of local isometries recovers the state and the action of all products of at most L measurement effects with vector error at most C(N,d,L) √ε, where ε is the excess cost. The exponent is optimal for every N,d, even for the state alone. For projective measurements a single pair of isometries works for all lengths with a constant depending only on N,d. At every complete projective level h ≥ h₀(N,d) the relaxation attains the quantum minimum. The optimal moment matrix is unique and flat of rank d² and has a strictly complementary dual certificate. For any feasible matrix with excess cost ε, each moment differs from its ideal value by at most C(N,d) √ε, uniformly in the level and the projection word. A comparison on the unit circle bounds deviations from consecutive Fourier blocks quadratically. Separation on the module of relations vanishing on these blocks turns the bound…
+
+### Minimum Reconstruction Orders for Three-Level Ultrametric Spaces
+
+Jin Xu · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25635367 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25635367
+
+Consider an ultrametric space with b balls of size m, each partitioned into three nonempty smaller balls. We ask for the least k such that the multiset of isometry types of all k-point subsets determines every such space. For three balls and m ≥ 9, six points suffice exactly when m &lt; tr, where r = m mod 3 and (t0, t1, t2) = (156, 409, 488). Five never suffice in this range. In particular the minimum drops from seven to six as m increases from 156 to 157. We determine the minimum for every 3 ≤ m ≤ 512. Beyond this interval it is seven or nine, according to an equal-sums-of-powers test on products of integer triples. For arbitrary b, the same reduction to one variable works at every order k ≥ 2b + 1. At order 2b, cancellations between different fibres require b distinct nodes and admit a test using only the first three powers of the products. The finite exclusions have Lean certificates.
+
+### Axiomatic Foundations of FRLT Theory: Mirror Lattices, Sixfold Duality, and Infinity-Categorical Closure
+
+Shin Tamaki · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25635131 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25635131
+
+This paper presents the axiomatic foundations of FRLT Theory, integrating C2-graded mirror lattices, ternary order chains, and the six-layer duality D with explicit A2 and D4/B2 models, Kac-Moody and Geometric Satake realizations, infinity-groupoid closure, and an independence counter-example matrix for all fourteen axioms. This work is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+### Center-Stripped Commuting-Pair Inequalities and Sharp Harada Lower Bounds for Finite p-Groups
+
+Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25635103 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25635103
+
+For a finite group G, its Harada number is h(G) = (∏_(K ∈ Cl (G))|K|)/(∏_(χ ∈ Irr(G))χ(1)). Building on Harouni's commuting-pair proof of Harada's conjecture II for finite nilpotent groups (arXiv:2612.10552v1) and sharp lower bound h(G) ≥ 2¹⁴ at order 512 (arXiv:2612.39587v1), we introduce a center-stripped commuting-pair inequality together with a sharp local-centralizer upper bound S_(nc)(G) ≤ U(G) for finite p-groups, attained on all dihedral groups and on explicit 2- and 3-groups (). Answering the natural next question of whether h(G) ≥ 2^(2n − 4) persists beyond order 512, we give a computer-assisted proof via exact rational Farkas dual certificates that h(G) ≥ 2^(2n − 4) for every nonabelian 2-group of order 2^(n) with 3 ≤ n ≤ 12 (83,581 certified feasible quadruples, 0 failures), with equality for 5 ≤ n ≤ 12 if and only if |G: G^(′)| = 4 (). At order 512 this directly eliminates Harouni's two residual distributions without his Lemma 5 (68104 &lt; 74682.3 and 56320 &lt; 67086.1). For all primes p ≥ 2, we prove universal closed-form lower bounds at orders p³, p⁴, p⁵ () and evaluate h(G) = p^(p(p − 1)(n − 2)) for p-groups of maximal class with an abelian maximal subgroup, supplying…
+
+### Shadow Light Theory: The Curvature of Phase That Describes Form (陰影光論――形を記述する位相の曲率)
+
+Motohiko Sato · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25634803 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25634803
+
+English The text of this paper is in Japanese only (v1.1, not peer reviewed). When the mixing ratio and the relative phase of two local modes vary in different spatial directions, their crossing can be written as a Berry curvature. The paper calls this curvature "shadow light" and treats it together with the quantum metric, the real part of the same quantum geometric tensor. It connects this known geometry to the effective description of Lotum Field Theory (LFT) and to one specified two-component Gross–Pitaevskii (GP) action. Main points: (1) for a pure two-mode state the full metric fixes the size and axis of the curvature, B Bᵀ = 4 cof(g), which limits any comparison that claims to change the curvature alone; (2) the cost of the transverse relative phase has a lower bound set by the density-weighted curvature; (3) in the specified GP model, two initial states with the same spatial curvature, densities, number current and energy have opposite time derivatives of the curvature; (4) the geometric length at the axis is the ratio of the axial amplitude to the slope of the winding component, and a small residual of the equations does not by itself guarantee that the curvature is…
+
+### Entangled threads of snow leopard permutations: a proof of a conjecture of Egge and Rubin
+
+Yufeng Liu · 2026-12-26 · Hexagon
+
+DOI 10.5281/zenodo.25634609 | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.07844
+
+A snow leopard permutation of odd length induces a permutation on its even entries and a permutation on its odd entries, called its even thread and its odd thread. Two threads are entangled if they come from the same snow leopard permutation. Egge and Rubin conjectured (Conjecture 5.8 of arXiv:1508.05310) that the number of odd threads entangled with a given even thread, and the number of even threads entangled with a given odd thread, are products of Motzkin numbers. We prove this conjecture and give an explicit recursive formula for these numbers. The proof is formalized in Lean 4. The formalization uses Mathlib: https://github.com/wray-lee/oeis-conjectures-lean, commit 8ceea14b40f341ecd4eaa294ef8956fb76bc63a5 (theorems Snow.card_odd_threads and card_even_threads in Proofs/SnowMain.lean; axiom check in Proofs/Check/Snow.lean; no sorry, native_decide, or custom axioms). It depends only on propext, Classical.choice, and Quot.sound.
+
+### Fibers of the type-B stack-sorting map: a proof of a conjecture of Defant
+
+Yufeng Liu · 2026-12-26 · Hexagon
+
+DOI 10.5281/zenodo.25634477 | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.07843
+
+Defant introduced stack-sorting maps for Coxeter groups and conjectured (Conjecture 9.1 of arXiv:2104.03215) that for odd n every element of the hyperoctahedral group Bn has an even number of preimages under the type-B stack-sorting map. We prove this conjecture. In particular, no element has exactly one preimage if n is odd, which Defant stated as a separate conjecture. The proof describes the image by the right-to-left minima of one half of the element and then gives an involution without fixed points on every fiber. This part is formalized in Lean 4. We also answer a question of Defant: if n is even and an element in the image has n/2 right descents, which is the largest possible number, then it has exactly one preimage. This answer is not formalized. The formalization uses Mathlib: https://github.com/wray-lee/oeis-conjectures-lean, commit 8ceea14b40f341ecd4eaa294ef8956fb76bc63a5 (theorems StackB.even_card_fiber and card_fiber_ne_one in Proofs/StackBMain.lean; axiom check in Proofs/Check/StackB.lean; no sorry, native_decide, or custom axioms). It depends only on propext, Classical.choice, and Quot.sound.
+
+### Conservation of Structural Responsibility: Residual Propagation in Non-Commutative Loops
+
+Shin Tamaki · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25633451 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25633451
+
+This paper formalizes an axiomatic theory of structural responsibility using left query residuals in non-commutative loops. Five independent axioms prove residuals persist under local tuning, contrasting S3/A2 conjugacy transfer against D4/B2 center fixation across FRLT structural layers. This work is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+### Exact Enumeration and Asymptotic Laws for Local Restrictions and Run Structures
+
+Lien-Hung Su · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25629814 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25629814
+
+Local restrictions on adjacent entries influence both exact counts and limiting distributions of ordered and unordered combinatorial structures. We develop a collection of related methods based on forced-edge contraction, run and block decompositions, arithmetic signatures, and formal and analytic generating functions. For bounded-degree graphs and forbidden-position boards, factorial-moment transforms give fixed-order distributional expansions with controlled remainders. For words, permutations and compositions, compressed representations yield exact enumeration, extremal criteria and conditional limit laws. Weighted peakless paths admit explicit finite-size corrections to exterior-piece distributions. Partition models exhibit different asymptotic scales according to whether the obstruction is a dominant multiplicity, an oversized part or an oversized labelled block; monotone composition strata are coupled to coloured partitions. Arithmetic run and inverse-image restrictions lead to coefficient formulas, growth bounds and density results. Switching arguments for Hamilton cycles give logarithmic avoidance estimates, and a fixed-alphabet saddle analysis gives explicit asymptotics…
+
+### Generative Structural Theory v3.145 — Units on Scale Fibers of Length Two and Birational Projections for Five Binary Forms of Degree Nine
+
+Koji Okino · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25603260 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25603260
+
+For the normalized complex scheme with prescribed split degrees, we prove that the auxiliary polynomial h is a unit on every geometric scale fiber of length two, including a double scale. We recover a common monic quadratic in the scale algebra and exclude two scale values. For five distinct real binary forms of degree nine, including zero, with gcd one, suppose the gcd of the ten triple Vandermonde products has degree 18. When this gcd has no real projective root, a net of binary septics gives a realization criterion for nine prescribed quadratics. Among 10,940 projections in the 964 candidate profiles, at least 10,317 must be birational, including all 975 from splits of weight three. Attainment of degree 18 and existence of a length-two fiber remain open.
+
+### Midpoint- and Trapezoid-Type Inequalities for Riemann-Liouville Fractional Integrals with Respect to a Measure
+
+Merve Esra Türkay · 2026-12-26 · Earthline Journal of Mathematical Sciences
+
+DOI 10.34198/ejms.17127.12.0243 | openalex | License cc-by
+
+https://doi.org/10.34198/ejms.17127.12.0243
+
+Let $\mu$ be a finite positive Borel measure on $[a,b]$, and let $J^{\alpha}_{a+}[f;\mu]$ and $J^{\alpha}_{b-}[f;\mu]$ denote the Riemann--Liouville fractional integrals of order $\alpha&gt;0$ in which $\mathrm{d}t$ is replaced by $\mathrm{d}\mu(t)$. The sum $J^{\alpha}_{a+}[f;\mu](b)+J^{\alpha}_{b-}[f;\mu](a)$ equals $\int f\,\mathrm{d}\nu$ for an induced measure $\nu=\nu^{\mu}_{\alpha}$, so that the normalised fractional mean $\mathcal A[f]$ is the expectation $\mathbb E f(X)$ of a random variable $X$ with distribution function $\Phi$. We show that the midpoint-type and trapezoid-type deviations are first-order Peano functionals with kernels built from $\Phi$: $\mathcal A[f]-f(x)=\int_a^b(\mathbf 1_{(x,b]}-\Phi)f'$ for every $x\in[a,b]$, and $\tfrac12(f(a)+f(b))-\mathcal A[f]=\int_a^b(\Phi-\tfrac12)f'$. These identities give sharp estimates in the whole $L^{p}$ scale, as well as estimates for functions whose derivative has a convex power. The best midpoint constant is $\Delta(x)=\mathbb E|X-x|$, which is smallest at a median of $\nu$ and not, in general, at the barycentre or at $\tfrac{a+b}{2}$; the best trapezoid constant is $\Theta=\int_a^b|\Phi-\tfrac12|$. The two constants are…
+
+### Variational convergence for an irreversible exchange-driven stochastic particle system
+
+Jasper Hoeksema, Chun Yin Lam, André Schlichting · 2026-12-25 · Discrete and Continuous Dynamical Systems
+
+DOI 10.3934/dcds.2026.105592 | openalex | License unknown
+
+https://www.aimsciences.org/data/article/export-pdf?id=6b2e422bf25db06131a236b8
+
+Abstract unavailable.
+
+### Spectral Duality and Thermodynamic Bounds on Finite-Frequency Fluctuation Responses
+
+Jiming Zheng, Zhiyue Lu · 2026-12-25 · Chinese Physics Letters
+
+DOI 10.1088/0256-307x/44/1/010002 | openalex | License unknown
+
+https://arxiv.org/pdf/2602.18631
+
+Abstract unavailable.
+
+### An OASIS of Lyman- α within a neutral intergalactic desert
+
+Joris Witstok, Stefano Carniani, P. Jakobsen, Andrew J. Bunker, Alex J. Cameron, Francesco D'Eugenio, Kevin N. Hainline, Jakob M. Helton et al. · 2026-12-25 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202660076 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202660076
+
+Galaxy assembly was already well underway in the first 400 Myr of cosmic time, as recently revealed by JWST. However, the contribution of these early galaxies to cosmic reionisation remains uncertain. Here, we present new JWST/NIRSpec observations of GS-z13-1-LA obtained as part of the OASIS and JADES programmes, whose combined deep (56 h) NIRSpec/PRISM spectrum confirms the Lyman- α line detection and blue UV continuum at a redshift z = 13.1 presented in a previous work. The measured Lyman- α emission (rest-frame equivalent width of 66 +10 −9 Å) and steep continuum slope (β UV ≈ −3) point towards GS-z13-1-LA hosting a remarkably hot and powerful ionising source and leave room for at most a modest contribution from the nebular continuum. The steep turnover of the continuum is markedly less pronounced in the new OASIS spectrum, suggesting a lower H I column density covering the source (or OASIS-specific sightline). Combined, this implies that ionising photons may escape GS-z13-1-LA at a sufficient rate to weaken the other, still undetected UV lines, and lead to the formation of a small ionised bubble (R ion ≈ 0.2 pMpc), although the precise bubble size depends on model…
+
+### Topological surface altermagnets in SSH-stacked magnetic layers
+
+Rui Chen, Bin Zhou, Dong-Hui Xu · 2026-12-25 · Chinese Physics Letters
+
+DOI 10.1088/0256-307x/44/2/020719 | openalex | License cc-by
+
+https://arxiv.org/pdf/2608.07099
+
+Surface altermagnetism enables momentum-dependent spin splitting at the boundaries of conventional anti-ferromagnets, broadening the range of compensated magnetic systems available for spintronics. Here we study topological surface altermagnetism in a stack of two-dimensional magnetic layers coupled in a Su-Schrieffer-Heeger pattern. The bulk remains a spin-degenerate antiferromagnet, while the reduced symmetry of an individual boundary allows altermagnetic surface states to emerge within the projected bulk gap. The two surfaces have opposite spin polarizations with d -wave momentum dependence. We propose applying a perpendicular electric field to distinguish their spin-dependent transport contributions, providing an electrical route to probe the surface response. We further extend the construction to effective models with p - and f -wave spin splitting and to nonsymmorphic magnetic layers with additional symmetry-constrained band crossings. These results connect topological boundary states with surface altermagnetism and suggest a route to exploring and controlling surface spin responses in antiferromagnetic multilayers.
+
 ### Extending the little red dot population at intermediate redshift with VIPERS
 
 Krzysztof Lisiecki, Krzysztof Hryniewicz, Francesco Pistis, Michał Jerzy Michałowski, Aidan P. Cotter, M. P. Koprowski, Miguel Figueira, Agnieszka Pollo et al. · 2026-12-25 · Astronomy and Astrophysics
@@ -20,6 +760,36 @@ https://doi.org/10.1051/0004-6361/202661654
 
 In 2017, the blazar TXS,0506+056 showed a remarkable gamma-ray outburst simultaneously with a high-energy neutrino detection by IceCube from the same sky region. The significance of this association was found to be on the order of 3,sigma, providing a strong link between the neutrino emission and the blazar flare. The high-energy flare in TXS,0506+056 was followed by a delayed radio flare, peaking in around 2020 in the aftermath of the neutrino event. We investigated the parsec-scale jet structure and dynamics of TXS,0506+056 using 15,GHz full-polarization VLBI observations obtained between 2009 and 2025 with the Very Long Baseline Array. Our kinematic analysis reveals moderate superluminal jet speeds of ∼(1-2),c and two quasi-stationary components. A new jet component with comparable speed was ejected contemporaneously with the 2017 IceCube neutrino event. The stacked polarization map is consistent with a stratified spine–sheath jet structure: an inner spine with an electric vector position angle (EVPA) aligned with the jet, surrounded by a sheath layer with perpendicular EVPA. Variability in total intensity and polarization further indicates interaction between these layers,…
 
+### Faithful action of braid group on bosonic extensions
+
+Masaki Kashiwara, Myungho Kim, Se‐jin Oh, Euiyong Park · 2026-12-25 · Proceedings of the Japan Academy, Series A, Mathematical Sciences
+
+DOI 10.3792/pjaa.103.001 | openalex | License unknown
+
+https://projecteuclid.org/journals/proceedings-of-the-japan-academy-series-a-mathematical-sciences/volume-103/issue-1/Faithful-action-of-braid-group-on-bosonic-extensions/10.3792/pjaa.103.001.pdf
+
+Abstract unavailable.
+
+### A new gradient-free active subspace estimation method with application to rare event probability estimation
+
+Valentin Breaz, Miguel Munoz Zuniga, Olivier Zahm, Richard Wilkinson · 2026-12-25 · ESAIM: Probability and Statistics
+
+DOI 10.1051/ps/2026024 | openalex | License cc-by
+
+https://doi.org/10.1051/ps/2026024
+
+In order to reduce the high cost of estimating the probability of a rare event involving a very large number of random parameters, we propose a new strategy for dimension reduction coupled with a surrogate model for the expensive part of the algorithm. To this end, we extend the Ordinary Kriging Active Subspace (OK-AS) method [P.S. Palar and K. Shimoyama, On the accuracy of kriging model in active subspaces, in 2018 AIAA/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference, Kissimmee, Florida, January 08–12, 2018. American Institute of Aeronautics and Astronautics (AIAA) (2018) 1–14] into a sequential version. OK-AS constructs a high-dimensional Gaussian Process (GP) model from which the dimension reduction matrix determining the active subspace [P.G. Constantine, E. Dow and Q. Wang, SIAM J. Sci. Comput. 36 (2014) A1500–A1524] and [O. Zahm, P.G. Constantine, C. Prieur and Y.M. Marzouk, SIAM J. Sci. Comput. 42 (2020) A534-–A558] can be estimated using the derivatives of the GP posterior mean. The approach proposed here consists of iteratively re-estimating the active subspace from a GP trained in a rotated coordinate system until the active subspace stabilises.…
+
+### From voids to clusters: Mergers and evolutionary pathways of star-forming and quenched low-mass galaxies
+
+Mohammad Reza Shojaei, Saeed Tavasoli, Parsa Ghafour · 2026-12-25 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202553961 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202553961
+
+Context. The evolution of low-mass galaxies is shaped by internal processes and environmental factors, but the role of the environment and mergers in regulating their growth and star formation rates remains poorly understood, especially in the low-density regime. Aims. We compare the evolutionary pathways and merger histories of star-forming and quenched galaxies in dense (cluster) and under-dense (void) environments, focusing on galaxies with stellar masses in the range 10 8.5 ≤ M ★ / M ⊙ ≤ 10 10.5. We present the first statistical analysis in this stellar mass range and explicitly distinguish between mini, minor, and major mergers in varying environments. Methods. Using the high-resolution TNG300-1 simulation from the IllustrisTNG project, we classified galaxies as star-forming or quenched based on their specific star formation rate and their rest-frame U − V versus V − J colors. We tracked their physical properties over the last ∼10.5 Gyr (z &lt; 2), followed their complete merger histories, distinguishing between major, minor, and mini mergers, and assessed the statistical impact of these mergers on star formation and gas content. Results. At z = 0, quenched galaxies in voids…
+
 ### A Study of Cartan’s and Weyl’s Curvature Tensors in the Context of Generalized Birecurrent Finsler Geometry
 
 Adel Mohammed Ali Al-Qashbari, Fahmi Ahmed Mothana AL-ssallal · 2026-12-25 · University of Aden Journal of Natural and Applied Sciences
@@ -29,6 +799,16 @@ DOI 10.47372/uajnas.2025.n1.a05 | openalex | License cc-by-nc
 https://uajnas.adenuniv.com/index.php/uajnas/article/download/406/456
 
 Abstract unavailable.
+
+### Reversibility of Rings with Respect to the Zhou Radical
+
+Tugce Pekacar Calci, Serhat Emirhan Soycan · 2026-12-25 · Sinop Üniversitesi Fen Bilimleri Dergisi
+
+DOI 10.33484/sinopfbd.1882671 | openalex | License cc-by
+
+https://doi.org/10.33484/sinopfbd.1882671
+
+In the present work, R designates a unital ring, while δ(R) indicates the Zhou radical associated with it. We introduce the notion of a δ-reversible ring, characterized by the strict requirement that for arbitrary elements a, b ∈ R, the equation ab = 0 forces the product ba to belong to δ(R). Our research thoroughly investigates the foundational features of such rings. We note that while J-reversibility inherently guarantees δ-reversibility, this relationship is not generally reciprocal. Assuming the right socle Sr is a subset of J(R), the equivalence between δ-reversibility and J-reversibility is strictly maintained. Additionally, we establish that the δ-reversible condition holds for all δ-clean rings. By constructing a specific example, we clarify that rings possessing δ-reversibility do not automatically fall into the abelian category (where idempotents belong to the center); nevertheless, provided that R exhibits δ-reversibility alongside the lifting of idempotents modulo δ(R), the quotient structure R/δ(R) is assured to be abelian. In the final portions, we analyze diverse ring extensions within this δ-reversible framework.
 
 ### Probing and Manipulating Quantum Materials with Strong-field Terahertz and Mid-infrared Radiation
 
@@ -40,25 +820,15 @@ https://arxiv.org/pdf/2610.11126
 
 Abstract unavailable.
 
-### Gaia Data Release 4: The third Gaia catalogue of long-period variable candidates
+### Primordial black holes spin from cosmological first-order phase transitions
 
-N. Mowlavi, Michele Trabucchi, Thomas Lebzelter, M. Audard, C. Chaudet, N. Chornay, B. Holl, G. Jévardat de Fombelle et al. · 2026-12-25 · Astronomy and Astrophysics
+Yu-Shi Hao · 2026-12-25 · Communications in Theoretical Physics
 
-DOI 10.1051/0004-6361/202663817 | openalex | License cc-by
+DOI 10.1088/1572-9494/aed340 | openalex | License cc-by
 
-https://doi.org/10.1051/0004-6361/202663817
+https://arxiv.org/pdf/2606.01580
 
-Gaia Data Release 4 provides about 2000 d of epoch photometry baseline in three bands together with time series of radial velocity (RV) and low-resolution spectra. We present the third Gaia catalogue of long-period variable (LPV) candidates, and we describe its construction, content, and quality with illustrative study cases. Candidates were taken from the Gaia variability classification and filtered on colour, signal-to-noise ratio of the time series, and number of epochs, with no amplitude condition. Up to three photometric and RV periods were searched and used to fit Fourier models, with the photometric periods retained only if detected in at least two bands among and Carbon stars were identified from the epoch red-photometer spectra, with a much improved procedure since Gaia Data Release 3. The catalogue contains 4,437,454 candidates, and 28,436 of them are identified as carbon stars. The candidates include pulsating, long-secondary-period (LSP), and ellipsoidal variables. We publish photometric models with up to three periods (the first one $&gt;35$ d) for 1,208,338 candidates, and RV models for 104,842 of them. We estimate the completeness to be above 90% compared to OGLE and…
-
-### X-ray disc reverberation modelling of the timing and spectral properties of NGC 4151
-
-M. Papoutsis, Iossif E. Papadakis, S. H. Ezhikode, E. Kammoun, C. Panagiotou, M. Dovciak · 2026-12-25 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202662617 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202662617
-
-Multi-wavelength monitoring campaigns of active galactic nuclei (AGNs) have revealed correlated variability across the X-ray, UV, and optical bands. The physical modelling of this variability can place constraints on the geometry and energetics of the accretion flow and the X-ray corona. One physical framework for obtaining such constraints is X-ray disc reverberation, in which the variable coronal X-rays are reprocessed by the accretion disc, leading to variable UV/optical emission. NGC,4151 has been the target of well-monitored reverberation campaigns and is the brightest AGN in X-rays, making it a well-suited source for testing the model. We aim to apply the X-ray disc reverberation framework to multi-wavelength observations to investigate whether it can simultaneously reproduce the spectral and timing properties of the source, as probed by its mean spectral energy distribution (SED), UV/optical power spectral densities (PSDs), and inter-band time lags. We used multi-wavelength data from the intensive 2016 monitoring campaign to construct the mean X-ray/UV/optical SED and derive UV/optical PSDs. We first estimated the contributions of the host galaxy and emission lines to the…
+The stochastic bubble nucleation during cosmological first-order phase transitions leads to variations in the phase transition initiation times across different Hubble volumes, thereby generating non-Gaussian density perturbations in regions with delayed transitions. Based on the accumulation mechanism and the false vacuum island model . This paper investigates the spin angular momentum of primordial black holes formed from nonspherical collapse. By introducing the nucleation history integration method, without assuming a Gaussian distribution, we calculate the expectation values and variances of the semi-axis lengths of overdense ellipsoidal regions, combined with the statistical properties of the velocity shear tensor, we derive the quantitative relationship between the Kerr parameter $a_*$ describing black hole spin and the phase transition parameters , latent heat strength $\alpha$ and phase transition rate $\beta$. The study finds that the Kerr parameter increases with $\alpha$ and decreases with $\beta$; estimate the typical the magnitude of $a_*$ can reach $10^{-3}$, which is significantly higher than that of primordial black holes formed in the radiation-dominated era…
 
 ### Unsupervised learning reveals a small number of galaxy formation pathways in IllustrisTNG
 
@@ -70,406 +840,6 @@ https://doi.org/10.1051/0004-6361/202661367
 
 Understanding the main drivers of galaxy formation and the connection between observable properties and evolutionary pathways is a central goal of extragalactic astronomy. Observations provide only single-epoch snapshots of galaxies at different stages of their development, whereas large-volume cosmological simulations allow us to trace the full formation histories of individual systems within a theoretical framework. Extracting physically meaningful information from these complex and high-dimensional datasets, however, remains challenging. Our aim with this work was to use machine learning techniques to unveil physical properties and evolutionary pathways from the simulation datasets. We applied two unsupervised machine learning techniques, dimensionality reduction and clustering, to identify key parameters of galaxy evolution. We used uniform manifold approximation and projection (UMAP) as our dimensionality reduction tool and k-means as our clustering method. We performed dimensionality reduction on the star formation histories (SFHs) of a sample of ∼10000 galaxies drawn from the TNG50 and TNG100 simulations. The resulting representation of the SFHs in a two-dimensional UMAP…
 
-### Universal Independent-Set Cooling No-Go, Numerical Scaling Evidence for an r = Omega(sqrt(L)) Quantum-Wire Horizon, and Minimax LP Witness Stencils for Local Free-Fermion Repair
-
-Jouni Helminen · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.06583
-
-We establish exact structural bounds, numerical scaling evidence, and sound witness stencils governing local cooling, dissipative repair, and history-based witness inference on free-fermion hopping networks h at inverse temperature \beta: (1) Universal Independent-Set Cooling No-Go: on any zero-diagonal hopping graph G = (V, E), every independent set S subset V satisfies [h Q(\beta)]_S &gt;= 0 and [-h P(\beta)]_S &gt;= 0 for all \beta &gt; 0 (with strict positivity &gt; 0 whenever ker(h) \cap C^S = {0}), proving local single-particle cooling is impossible at every finite temperature (\beta_c(S) = 0) on all same-sublattice subsets and all spacing-&gt;=2 mixed-parity combs; exhaustive enumeration over all 165 four-site patches of a 12-site chain confirms contiguous patches are uniquely optimal. (2) Sylvester--Cholesky Thresholds and Conditional r = \Omega(\sqrt{L}) Scaling: avoiding ill-conditioned G^{-1} inversions via Sylvester's law of inertia and exploiting sublattice symmetry of the 1D infinite-chain Toeplitz symbol yields converged infinite-chain cooling thresholds through patch size r = 28 (computed at 55-digit working precision with 2x-refined midpoint quadrature M in {512, ..., 3072} on…
-
-### Absence of invariant line fields and density of hyperbolicity for finite-type maps
-
-Lasse Rempe · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07518
-
-Ye and Chen have recently announced an AI-assisted proof of the "no invariant line fields" conjecture for rational maps, which in turn implies the famous "density of hyperbolicity" conjecture. They also announce both results for the complex exponential family $z\mapsto \lambda e^z$, $\lambda\in\mathbb{C}\setminus\{0\}$. This manuscript shows that the results extend to the more general setting of "finite-type maps" of Adam Epstein, defined on arbitrary open subsets of compact complex one-manifolds. We consider this to be the most general natural setting of one-dimensional complex dynamics in which the question makes sense. (It is known that even density of $J$-stability, a weaker property than hyperbolicity, fails in general for spaces of transcendental entire functions, even those with bounded singular sets.) More precisely, the manuscript proves the absence of measurable invariant line fields on the part of the Julia set where all iterates are defined, apart from those that arise from parts of the Julia set on which the dynamics is generated by integral torus endomorphisms or flexible Lattès maps. When the target one-manifold is connected, we deduce density of hyperbolicity in…
-
-### Every scaling limit of a critical state of the four-dimensional XY and two-component $\varphi^4$ models is Gaussian
-
-Nth Research Collective, Ian D'Ambrosio · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07484
-
-We consider the nearest-neighbour ferromagnetic $\varphi^4$ model on $\mathbb{Z}^d$ with $N$ spin components at arbitrary coupling $\lambda&gt;0$, and the corresponding model of spins of fixed length. We fix a critical state in dimension $d=4$ with $N=2$, obtained from periodic boxes below the critical coupling, and prove that every scaling limit of this state is Gaussian. For $N=1$ this is part of a theorem of Aizenman and Duminil-Copin (2021). Lammers wrote in a 2024 report that he, Dario, Gunaratnam and Panis aim to adapt that proof to the XY model, the case of two components and fixed length, and that this was not completed. Our argument is different and does not cover limits in which the temperature approaches its critical value together with the scale. It rests on a dichotomy. If the field strength vanishes, the tree diagram bound of Aizenman and Fr\"ohlich suffices. If it is positive, reflection positivity in coordinate and diagonal planes forces the two-point function to be Newtonian, the error in Wick's rule is harmonic in each variable, and it vanishes because a line segment has capacity zero. The second half holds for $N\le4$ and all $d\ge3$. We construct critical states…
-
-### Sharp Annular Velocity Estimates and Vorticity Bounds for the Plane Steady Navier–Stokes Equations
-
-Mingyang Wu · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07481
-
-We study circle means of finite-Dirichlet-energy solutions of the two-dimensional steady Navier–Stokes equations. Let $D$ and $D_\omega$ be the Dirichlet and vorticity energies on an annulus with inner radius $r_1$, and let $\mu=(r_1m)^{-1}$, where $m$ is the maximum magnitude of the circle-mean velocity. We bound the squared increment of the circle-mean velocity by a constant times \[D_\omega\left[\ln\!\left(2+\frac{D}{D_\omega}\right) +\ln\!\left(2+\frac{\mu}{\sqrt{2+D/D_\omega}}\right)\right]. \] This replaces the product of logarithms in the annular estimate of Korobkov and Zhuang. When $\mu\le\sqrt{2+D/D_\omega}$, the disk-type bound holds on the annulus. Separate families show that neither logarithm can be replaced by a function of smaller order while the other term is kept fixed. After adding half the circle-wise velocity variance to the mean pressure, we bound its increment by $(2\pi)^{-1}\sqrt{D_\omega D}$. A fixed-profile cubic strain family shows sharpness of this energy dependence. In the asymptotic setting of the second basic estimate, we obtain a pressure bound and a hybrid velocity estimate. Finally, we extend the disk sharpness construction to harmonic strains…
-
-### The Logarithmic Order of the Number of Homotopy Types of Simplicial Complexes
-
-Tae Coshida · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07427
-
-We determine the logarithmic order of the number $h(n)$ of homotopy types of finite simplicial complexes on $n$ vertices, proving that $\log_2 h(n)=\Theta\!\left(\binom{n}{\lfloor n/2\rfloor}\right)$. The upper bound follows from classical estimates for Dedekind numbers. The new lower bound is obtained by an explicit construction of rationally acyclic simplicial complexes realizing prescribed finite abelian groups as integral homology. In particular, the construction yields the quantitative bound $\liminf_{n\to\infty}\log_2 h(n)/\binom{n}{\lfloor n/2\rfloor}\ge 2^{-74}$.
-
-### A Banded Prime-Form Hilbert-Polya Operator as a Spectral Corollary of the Riemann Hypothesis
-
-Minh-Tue Vo · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07477
-
-Starting solely from finite prime-power sums in the Euler half-plane $\mathrm{Re}\,s&gt;1$, explicit archimedean terms, and finite first-order decisions over the real algebraic numbers, we construct an explicit self-adjoint operator $H$ on two copies of the lattice $\ell^2(\mathbb{N}_{\ge 1})$ without supplying any list of Riemann zeta zeros. At each stage $n$, Tarski quantifier elimination selects a finite positive real algebraic matrix $X_n$ matching dyadically scaled prime moments under a local cyclic-space spectral ordering; if any stage is infeasible, the rule freezes the last valid block and appends a prescribed diagonal tail. Passing to the trace-class limit $X=\lim X_n$ yields $A=(X^{-1}-\mathrm{Id})^{1/2}$ and the doubled Hamiltonian $H=\begin{pmatrix}0&amp;A\\A&amp;0\end{pmatrix}$. Unconditionally, $H$ is self-adjoint with compact resolvent and blockwise bandwidth at most four; in fact, every bounded Borel function of $H$ retains bandwidth at most four, confining any single-site excitation within four lattice sites for all time. For the centered prime-power sum $G(x)=\sum_{n\le x}\Lambda(n)(x/n-1)-x\log x+(1+\gamma_{\mathrm{E}})x$, we prove that a one-sided upper bound $G(x)\le…
-
-### Gibbs states of Ising models with random ferromagnetic couplings
-
-Yan Ru Pei · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07432
-
-We consider the Ising model on ℤ^d with random couplings J_e ≥ 0 of finite range, whose law is stationary and ergodic. We assume that the edges with J_e &gt; 0 form at most one infinite cluster. This includes all independent and identically distributed nearest-neighbour couplings, in particular the dilute Ising model. We prove that at every temperature, for almost every choice of the couplings, the free state is the equal mixture of the plus and the minus state, and the free and the wired random-cluster measures agree. Wouts had proved that the averaged random-cluster measures agree at all but countably many temperatures. That there are no exceptional temperatures was stated as a conjecture by Bodineau, Graham and Wouts, and several results on phase coexistence in the dilute model exclude these temperatures. It follows that the averaged magnetization is a continuous function of the temperature except possibly at the critical point, and that for couplings with a finite mean the averaged energy is continuous at all temperatures. If the couplings are independent and identically distributed, or have a finite mean, then every translation-covariant Gibbs state is a mixture of the plus and…
-
-### Sharp Negative-Energy Asymptotics along Vanishing-Mass Paths under a Fixed Total-Energy Moment
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07462
-
-We consider the four-dimensional free minimally coupled real Klein--Gordon field on Minkowski spacetime, sampled with a fixed proper-time window translated along a uniformly accelerated observer. Under a fixed moment bound on the actual total laboratory energy, we determine the sharp negative-energy asymptotics as the central boost tends to infinity and the mass tends to zero along an arbitrary path, including exact zero mass. For each fixed moment order $1\le p&lt;2$, the coefficient is the energy-weighted norm of the full massless vacuum-to-two-particle vector. At $p=2$, the scale is instead $w\sqrt{\log(1/(m^2+w))}$, where $w$ is the inverse exponential of the central rapidity; the coefficient is a collinear two-particle integral. A finite-dimensional positive classical covariance remainder retains the entire number Gram and permits localization of only the pair term. The leading bound then uses the original state's hard Fock marginal and its true total-energy moment, not a comparison Gaussian state's moment. Genuine vacuum-plus-two-particle Hadamard vectors attain both coefficients asymptotically. No decay in the sum of momenta is assumed for the difference-phase number kernel.
-
-### Gamma Proper-Time Cutoffs and Photon P-Channel Positivity: A Complete Shape Classification
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07461
-
-Can mixing Gamma proper-time laws restore positive photon partial waves? We study the parity-odd channel of zero helicity difference for a single vectorial Abelian Dirac block in flat four-dimensional spacetime. We assume causal dispersion relations with finitely many subtractions and separate right and crossed cuts for the auxiliary massive determinants. We classify the obstruction for every pure shape and extend it to every nonzero finite positive joint mixture of shapes and scales bounded above. Neither parameter needs a positive lower bound. At a common integer order, we invert the forward distribution and characterize forward positivity by a factorization of the scale law into arcsine and Beta factors with a unique residual positive measure. This recovers the complete angular cut through the auxiliary determinant representation. For every such measure, finite angular differences yield a necessary moment inequality that fails on a compact energy window. For shape two, singular continuous scale laws already fail forward positivity, while an arcsine scale law restores it. Neither admits positive partial waves.
-
-### Two inequalities for counting independent transversals
-
-Michał Basiura · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07419
-
-Let the vertices of a graph of maximum degree at most $d$ be divided into $n$ sets of $2d$. It is conjectured that there are always at least $2d^n$ independent transversals (Buys, Kang and Ozeki; in this form Cames van Batenburg, Haxell, Kang and Wdowinski). We propose two inequalities that together give this bound. They concern the weighted count $Z$ for all $n$ sets and the counts $Z_r$ for all sets but one: the sum of $Z/Z_r$ is at least 2, and the sum of $1/Z_r$ is at most 1. The second alone, for all systems of weighted sets, would give more than $d^n$. Both are open in general. We prove the first for at most three sets and for forests, and the second for at most four sets, if every set has conflicts with at most two others, if all neighbours of a vertex in other sets lie in one set, and under a condition on the numbers of edges between any two sets. For these classes the bound $2d^n$ was known or is easy; the inequalities are new as far as we know. The first inequality is one member of a family with a free vertex in every set; we prove a weaker form for several classes and one inequality for all systems. All theorems are proved in Lean 4 with Mathlib. The partial results on…
-
-### The Total-Energy Budget Crossover for Accelerated Negative Energy in the Massive Transition Regime
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07465
-
-We optimize the vacuum-subtracted energy density of a free minimally coupled scalar field along a uniformly accelerated worldline in four-dimensional Minkowski spacetime. We bound the raw $p$th moment of total laboratory energy by $M^p$, with $p&gt;2$. For inverse boost factor $w$ and mass squared $m^2=\lambda w$ with fixed $\lambda&gt;0$, the negative magnitude divided by $w$ converges at fixed budget to a variational problem retaining the full number Gram and complex pair kernel. Compatible radial-band states allow recovery without a global particle-number bound. We obtain a sharp coefficient at joint small budget and small $w$. At large budget we prove that the negative magnitude divided by $wM$ converges to a finite positive massless interior-core value whenever $M\to\infty$ and $wM\to0$. A causal radial contraction transfers the leading square while preserving the moment bound, and an ordered covariance estimate controls the negative contribution of all remaining squares. These joint limits admit any normalized real smooth compactly supported sampling amplitude. For a comparable single bump we also derive a dilation formula and the endpoints of the fixed-budget curve.
-
-### Same-cap coherent simulations of two local Maxwell records and their joint failure
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07466
-
-Can a single photon produce two records that coherent states can simulate separately under the photon's energy budget but cannot simulate together? We construct two spacelike separated binary probes of the free Maxwell field using smooth compact electric-field couplings. Changing only the final qubit readout selects one of two joint distributions. Each distribution admits an exact simulation by a finite mixture of coherent states whose individual incoming field energies lie strictly below the photon energy. No single mixture reproduces both distributions, even with unlimited energy. We compute the minimum possible maximum total variation error across settings and attain it with two coherent states under the original budget. The optimal error exceeds 0.011 throughout the constructed range of probe strengths. We also determine how the optimal error in the second setting changes when the simulator must reproduce either both first-setting marginals or the entire first distribution. The construction assumes calibrated controlled sources and bounds only the incident field energy.
-
-### Sharp bounds on radiative tides at fixed energy and momentum densities
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07463
-
-In 3+1-dimensional linearized gravity on Minkowski spacetime, we quantify how much one filtered radiation-zone tidal component can differ between conserved compact sources with identical energy and momentum densities at every event. For a fixed ball of radius a, band scale ω, and prescribed stress norm, the sharp diameter has order GMω²(ω a)². A solenoidal stress projection yields the optimal leading coefficient and a remainder uniform over all source histories in the norm ball. The leading coefficient is sharp as a supremum even over sources satisfying the strict dominant energy condition throughout the interior and governed, within each pair, by one autonomous effective material law. Its synchronized internal variables have different unobserved initial velocities, and the material has locally well-posed subluminal evolution including through a zero-stiffness outer collar. One fixed law attains the order as ω a tends to zero. The result concerns the specified filter and designed material in the linearized model; it does not supply a new radiation formula or assert realization in ordinary matter.
-
-### Independent companions of linear projections: classification in dimension three and counterexamples in dimension four
-
-Yangfan Sun · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07516
-
-Rao asked which random vectors have the property that every nonzero linear projection admits an independent nonzero linear projection. We prove that every full-dimensional solution in dimension three is, up to an invertible affine transformation, the independent product of an arbitrary one-dimensional law and a nondegenerate bivariate Gaussian law. No moments or density are assumed. With finite second moments, an extremum of a function on the sphere identifies the correct independent factor. With infinite second moment, a truncated angular measure first identifies a Gaussian plane. In dimension four we construct a full-dimensional analytic Gaussian mixture with no independent splitting and compute its entire companion relation. The construction extends to every higher dimension. We also characterize the property within two-component Gaussian mixtures with a common mean and within the class of infinitely divisible laws.
-
-### Linear Inertial-Energy Cost for Strict Circular Negative-Energy Targets
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07464
-
-For the real massless minimally coupled Klein--Gordon field on four-dimensional Minkowski spacetime, fix a subluminal uniformly circular observer, its comoving orthonormal tetrad, Minkowski-vacuum normal ordering, and a normalized dilated smooth sampling window. Let $I_{\rm circ}$ be the exact long-sampling infimum over all global Hadamard states, expressed by the four-channel positive/negative-helical Gram matrices. We prove $I_{\rm circ}&lt;0$. For every fixed strict target $I_{\rm circ}&lt;e&lt;0$, we construct, for all sufficiently large sampling durations $T$, global Minkowski-Fock-normal quasifree Hadamard states whose sampled energy is at most $e$ and whose expected inertial energy is $O_e(T)$. Combining this construction with the finite-energy lower estimate proved below, with its weighted covariance factorization written in the complementary block order, gives the minimum energy scale $\Theta_e(T)$. No endpoint attainment, optimal coefficient, finite-$T$ minimizer, or saturation of a published QEI constant is claimed.
-
-### Extremal cover times, hitting times and Kemeny's constant on regular graphs
-
-Wren Aquila · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07424
-
-For simple random walk on connected regular graphs of order n, we determine the leading terms on lines 3–5 of Aldous and Fill's Open Problem 6.14. Divided by n^2, the maxima for cover and return, worst-start cover and best-start cover tend to 3/2, 15/16, 3/4 for even n and 1, 5/8, 1/2 for odd n. Lluis Eriksson had already found the leading terms on line 3. Our proof is independent. For Kemeny's constant on line 6 we prove sharp upper bounds with leading coefficients 1/4 for even n and 1/6 for odd n. The even-order upper bound had already appeared in a note by Adrián Vázquez Velasco. Eriksson has independently obtained both constants. Zixuan He had already disproved line 6 at odd orders and obtained the lower bound 1/6 from odd cycles. We give an independent second proof of He's odd-order hitting-time constant 1/2. The argument combines a bound for inserting targets into a resistance tour with local times to control the omitted vertices. Cut parity determines which parts of the tour need only one traversal.
-
-### Energy transfer in a three-field wave system with a fast component, II: breakdown of the short-time law
-
-Zhisong He · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License unknown
-
-https://hexagonmath.org/pdf/2612.07473
-
-Abstract unavailable.
-
-### Exact Finite-$\chi$ Bilinear Stationarity and Iteration-Independent-Memory Adjoint Implicit Differentiation for Anisotropic, Non-Hermitian, and Quantum Tensor Networks
-
-Jouni Helminen · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07405
-
-Differentiating infinite two-dimensional tensor-network fixed points with respect to bulk tensor entries or variational wave-function parameters is central to computing thermodynamic susceptibilities and optimizing infinite projected entangled-pair states (iPEPS). Building on recent implicit-differentiation frameworks for tensor-network characteristic equations (Burgelman et al., arXiv:2607.15030v2) and our non-$C_{4v}$ anisotropic and non-Hermitian complex-weight bilinear Newton pulling-through solver with generalized two-scale preconditioner $J_0$ (Helminen, hexagon:2612.07327), we establish three results: (1) Exact finite-$\chi$ bilinear Hellmann-Feynman stationarity over any commutative ring $R$ (simultaneously covering real anisotropic and non-Hermitian complex-weight networks, including defective corners $C$), proving under signed-$C_{2v}$ reflection gauge that $J^\top u^\star = -e_N$ admits the closed-form solution $u^\star = (0, 0, C C^\top C, 0)$, so bulk free-energy gradients require zero linear solves and exact second-order susceptibilities $\partial^2 f/\partial h^2$ require zero adjoint solves and one forward tangent solve contracted against the exact bilinear…
-
-### The Galvin Property Can Change for a Fixed Supercompact Measure
-
-Serafim Batzoglou · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07517
-
-Given $2^\lambda$ sets in a supercompactness measure on $P_\kappa(\lambda)$, can one choose $2^\kappa$ whose intersection still belongs to the measure? We prove the relative independence conjectured by Benhamou and Weltsch. Starting from two supercompact cardinals, without assuming GCH, we construct a model with a supercompact $\kappa$ and a singular strong limit $\lambda$ of cofinality $\kappa$ in which selection succeeds for every such measure. A forcing extension preserves all cardinals, cofinalities, subsets of $\lambda$ and all these measures. Yet one new family witnesses failure for every measure at this pair, including every original measure. In both models $2^\kappa=\kappa^+$ and $2^\lambda=\lambda^+$. For the positive result we apply a two-cardinal transfer principle to names for bounded restrictions of sets. For failure alone one supercompact cardinal suffices. We formalize the construction of the two models in Lean 4.
-
-### The Chad conjecture: How many real roots can a random polynomial have?
-
-Wilhelm Klopp · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07471
-
-Let N_n be the number of real roots of a_0 + a_1 x + ... + a_n x^n, where the a_i are independent with a common law. In 2010 L. Shepp conjectured that E N_n is asymptotically at most c log n for every law, with the constant c = 1. With a device of Erdős and Hunt, coefficients on very different scales, we construct one symmetric law with a density for which limsup E N_n / log n &gt;= 2. This refutes Shepp's 2010 conjecture with the constant 1, read as a statement about the upper limit. In the other direction we show that E N_n = 1. So for these laws 2 is the largest value of the upper limit, and it is attained. All this has been checked in Lean 4 for the number of different real roots, except for the value 30: there the bound is proved with some absolute constant in its place, while the proof of the value 30 evaluates its numerical constants by a program. We conjecture the exact bound E N_n = 1. We call this the Chad conjecture. It would be sharp in every degree. With computer assistance we prove it for n = 3 from a bound of Luo (1980), and for n = 2 terms have arbitrary positive magnitudes, fair signs and exponents that are uniform on [0,1], all signs and exponents being…
-
-### Integer representatives on plane quartics
-
-Taoyu Zhu · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07423
-
-We construct a fixed finitely generated subring of \(\mathbb{Q}(S)\) in which a single plane quartic with polynomial input represents every computably enumerable relation on a copy of the nonnegative integers. The second coefficient at a cusp reads products of exponents of a unit, while the third recovers the input. Two further ring variables suffice on the specified representatives. In three and four variables we obtain rational varieties with dense points for affirmative inputs and no points for negative inputs. The identifications made by the normalisation rule out both a geometric product decomposition and nontrivial additive group actions.
-
-### Quadratically Convergent Newton Pulling-Through for Anisotropic and Non-Hermitian Two-Dimensional Tensor Networks with Automatic Two-Scale Hand-Over
-
-Jouni Helminen · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07327
-
-Burgelman, Hodgkiss, Zaletel, Haegeman, and Verstraete (arXiv:2612.37277v1) recently demonstrated that reformulating corner transfer matrix renormalization group (CTMRG) fixed-point conditions as nonlinear pulling-through equations solved by preconditioned Newton-Krylov iterations replaces linear fixed-point convergence with quadratic convergence, while restricting their framework to real C_{4v}-symmetric tensors and manual warm-up hand-over and posing both extensions as explicit open problems. We address both problems in a unified real and complex-bilinear framework over F in {R, C}. First, for any signed-C_{2v} tensor network--encompassing strongly anisotropic critical Ising models (J_1 != J_2) and non-Hermitian complex-Boltzmann-weight networks near Fisher zeros and imaginary-field Lee-Yang regimes--we formulate coupled SVD-type pulling-through equations (F_v, F_h) = 0 with an explicit corner normalization constraint F_n(C) = 0 on the extended bilinear Stiefel-corner manifold with general invertible corner C in GL(chi, F) and holomorphic pure-transpose geometry. We prove horizontal Stiefel-slice gauge transversality, unconditional existence of bilinear complements, local…
-
-### Marked transitions in circular words — A determinant for mixed binomial moments at fixed content
-
-Jaden Wong · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License unknown
-
-https://hexagonmath.org/pdf/2612.07434
-
-Abstract unavailable.
-
-### Self-injectivity of Heller shifts in the Klein-four source models
-
-Y. T. Miah · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07472
-
-For the three Klein-four source models in characteristic two, we determine which Heller shifts of the source permutation module have self-injective ordinary endomorphism algebra: only the unshifted module does. Here a shift means its projective-free representative, and the field is algebraically closed. Two models are instances of a result valid in any positive characteristic: for a noncyclic abelian Sylow $p$-subgroup $P$ in $P\rtimes E$, with $E$ a $p'$-group, the same criterion holds for the inflated regular module $kE$, whether or not $E$ acts faithfully. For the principal block of $kA_5$, the trivial summand supplies the obstruction. Cohomology detects a nonsimple head or socle in each of its nonzero shifts; a stable equivalence explains why that obstructs self-injectivity of the ordinary endomorphism algebra of the entire shifted module.
-
-### Rigorous Local-Coordinate Legendre Certificates for the Riemann Zeta Weil Quadratic Form Through Length 2.95 &gt; log 19
-
-Jouni Helminen · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.06585
-
-We present a monomial-free, arbitrary-precision interval-arithmetic framework for certifying strict positivity and ground-state simplicity of the complete Riemann zeta Weil quadratic form W(f) on finite support intervals of total length d, without invoking Riemann zeta zeros or assuming the Riemann Hypothesis. In the broader literature (converting symmetric half-widths [-a, a] to total length d = 2a), earlier public preprints already certified cutoff-free positivity through d = log 11 ~ 2.398 (H. Li, November 2026, DOI 10.5281/zenodo.24054984) and certified Weil positivity through d = 2.60 on [-1.3, 1.3] (A. Durmagambetov, November 2026, DOI 10.20944/preprints202611.1382.v1, using a weighted Schur prime-operator norm estimate) and d = 3.64 on [-1.82, 1.82] (A. Durmagambetov, November 2026, DOI 10.20944/preprints202611.2774.v1). Building specifically on the infinite-dimensional Legendre Schur-complement reduction of our own earlier global-coordinate baseline (d = 2.15), we eliminate four compounding bottlenecks in that implementation: (i) we split the smooth archimedean kernel into even and odd analytic functions of t^2 and approximate both in Chebyshev bases with an explicit…
-
-### The least undecidable degree for plane equations over a ring of functions
-
-Taoyu Zhu · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07420
-
-We construct a fixed finitely generated subring of \(\mathbb{Q}(S)\) with constants \(\mathbb{Z}\) in which solvability of plane equations with integer coefficients is decidable through degree two and undecidable in degree three. The inverse parameter of a cuspidal cubic recovers a product of fixed polynomials to integer powers. Two congruences remove the constant factor and determine the input exponent. The quadratic term at the cusp then recovers every multiplication in an integer system. For conics the same ring condition forces units to be constant after any quadratic extension of scalars. Over a different regular ring obtained by deleting infinitely many rational points, a split conic suffices for undecidability.
-
-### The Square-Root State Threshold for Second-Order Adaptive Stein Gain
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07460
-
-How much memory does a feedback controller need to improve a fixed-level Stein test? We study two finite classical channels with full support. The controller uses only actions of maximum relative entropy, with distinct extreme likelihood variances. Its kernels are homogeneous in time and the detector sees the full record. Below square-root order in the sample size, every subsequential score limit is a centered Gaussian scale mixture, so the best constant action is optimal at second order. A relative perturbation bound for directed trees gives this conclusion even for rare transitions. Conversely, a rounded score counter with one overflow state approaches the predictable feedback optimum to any fixed accuracy using at most a constant times the square root of the sample size. A discrete comparison bounds both the rounding cost and the testing error. The optimal coefficient at a prescribed critical prefactor remains open.
-
-### Sharp switching work for an exact finite-time local vacuum exchange
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07467
-
-A smooth compact rotation of two equal-mass Klein–Gordon fields in one spatial dimension can replace the measured field on one interval by an independent vacuum copy while leaving a separated interval untouched. We show that for a prescribed pulse of duration d/8 at separation d, the integral of the absolute mean switching power has order d⁻¹ log(1/(md)) at fixed positive mass and fixed interval lengths. The same order bounds the transient total free quadratic energy of both fields. The proof retains an exact factor of the pulse in the derivative of the energy-weighted creation columns, yielding an integrated estimate that does not use cancellation of positive and negative mean power. We express the positive leading coefficient of the work through a classical zero-mass Cauchy problem, with a remainder of order d⁻¹. Both results use the prescribed drive and canonical energy convention.
-
-### The Thin-Set Manin--Peyre Conjecture and Zariski-Open Peyre Excess for Smooth Fano Threefold No. 4-3
-
-Toru Tanaka · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07416
-
-We prove the thin-set Manin--Peyre asymptotic formula---with strictly positive adelic Peyre Tamagawa leading constant c_Peyre(X) = (5/144) omega_infty(X(R)) prod_p tau_p(X) &gt; 0 and quantitative error term O(B (log B)^2 (log log B)^2)---together with an eventual leading-constant excess over c_Peyre(X) on every subset containing a non-empty Zariski-open set, for Mori--Mukai smooth Fano threefold No. 4-3: X = Bl_C(P^1_Q x P^1_Q x P^1_Q), C = {([s:t], [s:t], [s^2:t^2])}. This smooth Fano threefold has Picard rank rho(X) = 4, anticanonical degree (-K_X)^3 = 30, connected automorphism group Aut^0(X_Qbar) = G_m of dimension 1 P^1_Q in degree-6 del Pezzo surfaces. Using a global Koszul blow-up presentation and a Z-saturated 20-section anticanonical map Psi : X(Q) -&gt; P^19(Q) (globally injective on X(Q)), we establish an exact universal torsor bijection outside the explicit thin exceptional set Z_LST(X) = Z_a(X) cup {P in X(Q) : z_0 z_1 in Q^2} and count rational points via five analytic stages: complete-period character cancellation on the non-square small-z slab ||z||_infty = 2 c_U B (log B)^3 thin points inside U, and combine this with an O_U(B (log B)^2 (log log B)^2) bound on (X(Q) \…
-
-### Sharp Rates for One-Sample Matroid Prophets and Secretaries
-
-Yutong Zhang, Yaoran Yang · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07479
-
-An online selector may accept a set that is partitionable into $k$ independent sets of a finite matroid. For independent item values with unknown distributions, one sample per item suffices for a prophet guarantee of $1-O(k^{-1/2})$ against an adversary that sees the samples, all realized values, and the selector's random bits before choosing the arrival order. The benchmark is the ex ante relaxation. The same rate is achieved in the matroid secretary problem under a uniformly random order, with no dependence on the ground-set size. Both rates are tight up to constant factors, already for a rank-one matroid. The proof combines price-dependent capacity reservations, a sequential discrepancy bound for matroid flats, and a repeated protection procedure for rare large values.
-
-### A symmetry of hesitating walks with marked steps
-
-Yufeng Liu · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07491
-
-Let $a(n;i,j)$ be the number of hesitating walks of length $2n$ in the octant $0\le y\le x$ that start at the origin, end at $(i,0)$, and have $j$ marked steps, where every marked step ends on the diagonal $x=y$. We prove that $a(n;i,j)=a(n;j,i)$. This was conjectured by Burrill, Courtiel, Fusy, Melczer, and Mishna, and the case $i=0$ was known. More precisely, $a(n;i,j)$ is the number of unmarked hesitating walks of length $2n$ in the octant that start at the origin and end at one of the points $(i+j-b,b)$ with $0\le b\le\min(i,j)$. The proof uses the reflection principle with a modified boundary condition on the diagonal. The results are formalized in Lean~4.
-
-### An involution on double-tandem walks
-
-Yufeng Liu · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07474
-
-A double-tandem walk is a planar lattice walk with steps N, W, SE and their opposites S, E, NW. We prove a conjecture of Bousquet-M\'elou, Fusy, and Raschel: there is a length-preserving involution on these walks that exchanges $x_{\mathrm{start}}-x_{\min}$ and $y_{\mathrm{end}}-y_{\min}$ and preserves $y_{\mathrm{start}}-y_{\min}$, $x_{\mathrm{end}}-x_{\min}$, and the number of steps in $\{\mathrm N,\mathrm W,\mathrm{SE}\}$. The involution can be chosen to preserve, for every $i$, whether the $i$-th step is in $\{\mathrm N,\mathrm W,\mathrm{SE}\}$. The proof expresses the number of walks with given values of the four statistics as a sum of numbers of quadrant walks that start at the origin, and the symmetry is visible in this formula. The existence of the involution and the formula are formalized in Lean~4.
-
-### Lee–Yang Zeros, Mixing Times, and Optimal Update Frequencies for Ising Glauber Dynamics
-
-Yusuke Watanabe · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07485
-
-Consider zero-field Ising ferromagnets of maximum degree at most \(\Delta\), with \(\Delta\ge3\) fixed and \(\tanh J_e\le1/(\Delta-1)\). The first Lee–Yang zero determines the mixing time of uniform Glauber dynamics up to logarithmic factors. We determine the largest speedup at a given zero when each update draws a site independently from a fixed distribution. Let \(T_{\mathrm{u}}\) and \(T_*\) be the total variation mixing times for uniform and optimal selection on \(n\) vertices. If the first zero in a uniform field is \(\mathrm{i}\theta\) and \(\ell=\log(2n)\), then \[\frac{T_{\mathrm{u}}}{T_*}\lesssim \frac{\log(1+n\ell\,\theta^2)}{\ell\,\theta^{2/3}}. \] For \(\Delta=3\) this bound is sharp at every attainable \(\theta\). In this class the maximal gain has order \(n^{1/3}\ell^{-2/3}\). Writing \(V\) for the variance of the total spin, we also obtain sharp bounds \(\max\{V,n\ell\}\lesssim T_*\lesssim V\log(2+n^3/V^2)\). Even on a single connected cubic graph with both \(\theta\) and \(V\) fixed exactly, \(T_*\) can vary by a factor of order \(\log n\). The examples distribute the variance among different numbers of regions. For a class of partitions with bounded interfaces,…
-
-### Optimal discrimination of near-coplanar spin triads without a shared frame
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07468
-
-We compare optimal rotationally invariant binary discrimination under equal priors with measurement of scalar spin chirality for an ordered product of three spin-j coherent states. The hypotheses differ only by the sign of a tilt h/√j out of the plane defined by the first two spins. For fixed h&gt;0, the full Haar-twirled Helstrom error converges to that for a single pair of oppositely displaced thermal oscillator states. The scalar triple product, even with arbitrary processing of its entire finite-spin spectrum, has limiting error Φ(−h), strictly larger than the optimal limit. A weak-operator converse covers all invariant measurements, while exact finite-spin scalar operators implement the oscillator lower bound. A two-dimensional rotation of the momentum test gives an explicit positive lower bound on the limiting error gap. These hypotheses concern labelled spin directions, not spatial parity.
-
-### Perpendicular beams in right triangles: for all but countably many acute angles between $\pi/(2m+2)$ and $\pi/(2m+1)$, exactly $m$ beams stay in the first pair of levels
-
-Joshua Boorstein · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07487
-
-Let $T$ be a right triangle with acute angle $\alpha = \pi/(2m + e)$, $m \ge 1$ an integer and $1 &lt; e &lt; 2$. The billiard trajectories that leave the leg opposite $\alpha$ perpendicularly fall into beams. In the unfolding about the vertex of angle $\alpha$ each hit on the leg has a level, which counts the half-turns made by its incidence; we count the beams whose trajectories stay in the first pair of levels. Their launches fill an explicit interval of the leg, and if $\cos 2\alpha$ is not algebraic of degree at most $m$ there are exactly $m$ of them, and they fill the first pair: every trajectory there that meets no vertex returns to the leg perpendicularly. Some hypothesis is needed: at twelve algebraic angles with $m = 4$, members of an explicit family, exact computation shows two beams and a periodic cylinder that never meets the leg perpendicularly. The proof follows Keane's argument for interval exchanges, with nothing assumed about the angle beyond the degree condition. The first pair is an interval exchange with one exit, the boundaries between beams go injectively to its $m - 1$ discontinuities, a missed discontinuity is an identity among the numbers $\sin((2n +…
-
-### Bernstein Profiles for Near-Endpoint Recovery from Noisy Raw Moments
-
-Tao Lin · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07458
-
-We study discrimination from noisy raw moments, with independent positive backgrounds on $[0,b]$ and independent absolute errors including at degree zero. The profiles lie at $b+u/L^2$, where $L$ is the logarithm of the inverse noise. For every $N\ge\lfloor K_bL\rfloor$, the worst-case absolute error in the support ratio relative to the limiting Bernstein functional over probability profiles on any fixed interval $[0,U]$ with $U&gt;0$ is of order $\log L/L$. The lower bound uses finite atomic backgrounds obtained by interpolating in the slit annulus coordinate and controlling every raw-power residual by an oscillatory integral. It also gives identical records for a two-point pair at the limiting threshold, and for nearby pairs whose limiting functional exceeds one. On fixed compact intervals between the degree-only and upper thresholds, the profile law has bandwidth given by the right-tip coefficient of a global subharmonic envelope, with uniform $O(\log L/L)$ error. The separate moving-budget upper bound relative to the critical functional is $O((K_b-N/L)_++\log L/L)$ for $N/L\ge K_b/2$.
-
-### Hesitating walks in the octant ending on the thick diagonal
-
-Yufeng Liu · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07486
-
-We prove that the hesitating walks of length $2n$ in the octant $0\le y\le x$ that start at the origin and end on one of the lines $x=y$ and $x=y+1$ are equinumerous with the hesitating excursions of length $2n$ in the quadrant. Courtiel, Fusy, Lepoutre, and Mishna conjectured that these two families are in bijection, and this proves the enumerative form of the conjecture. The number of these walks is therefore the Baxter number $B_{n+1}$. The proof uses the reflection principle, two telescoping sums, and one linear relation between the coefficients of the powers of a Laurent polynomial. It does not give an explicit bijection. The theorem is formalized in Lean~4.
-
-### A sharp bound for stably orthogonal families of integral p-group lattices
-
-Y. T. Miah · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07475
-
-Over a complete splitting discrete valuation ring of mixed characteristic, how large can a stably orthogonal family of lattices for a nontrivial finite $p$-group $D$ be? For lattices of rank prime to $p$ with scalar-generated integral stable endomorphisms, the answer is $|D/D'|$. Linear character lattices attain the bound, and every member of any such family is endotrivial. An integral norm estimate forces each ordinary character to have least possible distance from the regular-character line. Projection onto the linear characters then separates the members of the family. We also determine the equality cases for virtual characters, including a dyadic alternative that does not by itself assert the existence of a lattice. A relative bound holds when all allowed factorizations are supported in one proper subgroup.
-
-### Direct Exact F_113 and F_257 State-Sum Separation of an Irreducible Fake RP^4 and Un-Split Exotic 4-Manifold Pairs
-
-Jouni Helminen · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07251
-
-Building on our zero-axiom Lean 4.36.0 certified F_113 algebraic kernel for the super-modular category C = SU(2)_6^even ~= SO(3)_3 with time-reversal symmetry, we resolve two open computational challenges highlighted by Tata--Kobayashi--Bulmash--Barkeshli and Höhn: (i) direct exact state-sum separation of an irreducible exotic 4-manifold pair (a fake RP^4 versus standard RP^4) without connected-sum factorization, and (ii) direct un-split contraction of Kreck's exotic pair and the connected-sum ladder k RP^4 (k = 1..8) at both splitting primes p in {113, 257}. First, we extend Höhn's oriented non-branchable vertex-reordering law to arbitrary non-orientable, non-branchable generalized triangulations via a GF(2) flat edge w_1-cocycle and an exact Pin^+ frame-flip phase psi(sigma, tau); we prove full reference-order, local S_5, general single-vertex coboundary (including repeated local vertex occurrences on generalized triangulations), and bistellar Pachner / PL invariance by combining exact zero-floating-point Z[1/4, u] F-symbols, exhaustive verification of all category, S_4, mixed frame-flip/C_k, facet-operator commutation, and all-32-frame S_5 and coboundary identities across all…
-
-### Two conjectures on sums with no summand dividing another
-
-Li Mo · 2026-12-25 · Hexagon
-
-DOI unavailable | openalex | License unknown
-
-https://hexagonmath.org/pdf/2612.07490
-
-Abstract unavailable.
-
 ### Critical Universality of the SU (2) Gauge Glass Model Analyzed by the Dynamical Scaling Method
 
 Yosei Takada, Yusuke Terasawa, Yuma Osada, Yukiyasu Ozeki · 2026-12-25 · Journal of the Physical Society of Japan
@@ -480,155 +850,15 @@ https://arxiv.org/pdf/2606.25618
 
 Abstract unavailable.
 
-### Leveraging Quantum Algorithms Used for Optimization
+### Comment on “Exact Solution of Fractional Black-Scholes European Option Pricing Equations”: Residual Analysis of the Claimed Exact Solutions
 
-Alhajie Mohamed Sesay, Alhaji Osman Bah, Mohamed · 2026-12-25 · Journal of Applied Engineering Science &amp; Technology
+Weiguang Huang · 2026-12-25 · International Journal of Creative and Open Research in Engineering and Management
 
-DOI 10.69717/jaest.v6.i4.202 | openalex | License cc-by
+DOI 10.55041/ijcope.v2i12.057 | openalex | License cc-by-nc
 
-https://doi.org/10.69717/jaest.v6.i4.202
+https://ijcope.org/wp-content/uploads/2026/12/Comment-on-Exact-Solution-of-Fractional-Black-Scholes-European-Option-Pricing-Equations-Residual-Analysis-of-the-Claimed-Exact-Solutions.pdf
 
-Quantum optimization has surfaced as a significant field of study due to the capability of quantum computers to tackle complex optimization challenges. However, the performance and practical applicability of quantum optimization methods vary considerably according to the problem structure, algorithm, hardware platform, implementation strategy, and limitations of current Noisy Intermediate-Scale Quantum (NISQ) devices. This study presents a structured comparative analysis of representative quantum optimization approaches, including the Quantum Approximate Optimization Algorithm (QAOA), Variational Quantum Eigensolver (VQE), quantum annealing, Quantum Adiabatic Algorithm (QAA), Grover's Algorithm (GA), Quantum Convex Optimization (QCO), Quantum Machine Learning approaches (QML), Quantum Approximate Sampling (QAS), and Quantum Integer Programming (QuIP). The study examines their underlying principles, application domains, solution quality, execution time, success probability, scalability, and implementation constraints using representative computational results and comparisons with classical optimization approaches reported in the literature and computational simulations. The…
-
-### Ehrhart Period Collapse for Path Posets
-
-Jin Xu · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25610593 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25610593
-
-Fix a path poset and lengthen a chain at one end. When is the least Ehrhart quasiperiod T of the weight-one slice of its order-reversing cone smaller than the vertex denominator D for infinitely many chain lengths? Write the edge signs as +a w, where w starts with − and has length m. For weak inequalities, persistent collapse occurs exactly when w has just one pair consisting of a minus before a plus. Equivalently, for every a≥0 the slice has one more vertex than a simplex of its dimension. In this case, for a≥2(m+1) the ratio D/T is p if the path has 2pe−1 vertices for some prime p and e≥1, and one otherwise. All other weak suffixes have T=D for a≥6m2. We also classify the choices of strict edges that give persistent collapse. For the remaining markings the same quadratic bound holds, and no uniform o(m2) bound suffices. Research methods and AI use. Jin Xu proposed the topic and conjectures, participated in parts of the derivations and assessed the choice of methods. OpenAI Codex developed arguments and proofs, drafted the manuscript, searched the literature, wrote the programs and Lean files, and simulated referee reviews. The simulated reviews are not independent human peer…
-
-### Can a missed periastron mimic orbital decay in WASP-12 b?
-
-Xu Cao, Wenxuan Xiao · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25609701 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25609701
-
-An eccentric companion can change a star's radial velocity rapidly between observing nights. Can this hide the reflex motion needed to explain the advancing transits of WASP-12 b by light travel time alone? We test this possibility using three contrasts of 249 transit times and 23 individual Keck/HIRES velocities. A 25-year circular orbit gives a scaled residual norm of 6.92 if we omit the last three selected velocities. Restoring those measurements raises the best norm for that circle to 32.28. For the full selection a computer-assisted bound places the norm above 9.2 for every single bound Kepler orbit of period at least three years, with unrestricted projected amplitude and eccentricity arbitrarily close to unity. For companions up to 80 Jupiter masses the bound extends to all periods if the total mass is at least 1.2 solar masses. Independently, Lambert's time-of-flight inequality gives a period-free lower bound on the sum of the masses in an additive Kepler model. With errors of at most 45 s in each of three group means, all six timing selections require more than 14 Jupiter masses at the same mass floor. Allowing offsets up to 10 s in any three TESS sectors and 3 m/s in any…
-
-### What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence
-
-Xu Cao, Wenxuan Xiao · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25609697 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25609697
-
-Two distinct smooth causal equations of state can agree exactly on both the radius and the dimensionless tidal deformability as functions of gravitational mass throughout an open interval of a stable stellar sequence. They share a known low-pressure segment and differ below the lightest observed star. The interval can be short. We construct the pair by prescribing a missing segment of the radius curve. Under a separate support condition on the density perturbation itself we construct a nontrivial kernel for the linearized residual tide. At an analytic background the compact-density inverse is injective. For a strictly separated gap we obtain the sharp logarithmic modulus by propagating analytic test integrals.
-
-### Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters
-
-Xu Cao, Wenxuan Xiao · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25609695 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25609695
-
-For the critical nearest-neighbour FK–Ising model on ℤ⁶, the probability of an arm from the origin to distance n has order n⁻²√(log n). The mean random walk capacity of the part of the root cluster in the box has order n²/√(log n). We derive a three-point estimate uniform in the shape of the triangle and count distinct clusters joining opposite faces under free boundary conditions. Their number is of order log n with high probability. In full space, crossings of separated windows admit Poisson approximation at bounded mean and concentrate at diverging mean. The common input is the cost of removing a random cluster from a two-point function.
-
-### How Many True Extremes Can a Calibrated Detector Find?
-
-Xu Cao, Wenxuan Xiao · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25609516 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25609516
-
-We study a detector with a fixed reporting budget and a target defined by the upper p-fraction of an unknown continuous population. With N-1 clean references and a marginal reporting rate at most bp, the optimal worst-case recall is E min(K,bNp)/(Np) for K ~ Bin(N,p). The bound covers every randomized rule using raw scores. When the reference law is contaminated we derive a finite rank game and its rare-event limit. With contamination equal to the target rate, even exact knowledge of the reference law leaves a limiting recall ceiling of one half at equal budget. At one expected reference hit, the optimal policy reports a second-ranked candidate more than twice as often as a first-ranked one.
-
-### Can the Linear Response Spectrum Hear the Lee–Yang Edge?
-
-Xu Cao, Wenxuan Xiao · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25609514 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25609514
-
-Two attachment sites of a sixteen-vertex tree produce ferromagnets with identical zero-field covariance spectra at every positive temperature. All bonds have the same strength and degrees are at most three. The limiting Lee–Yang edges differ, with linearly many zeros between them. Repeated grouping preserves any prescribed finite number of magnetization moments as well. For an active experiment we recover the entire magnetization law of an n-spin ferromagnet from ⌊n/2⌋ first zeros under uniform pair feedback. This count is optimal. Every choice of distinct settings works through nine spins, and the first counterexample occurs at ten.
-
-### When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets
-
-Xu Cao, Wenxuan Xiao · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25609486 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25609486
-
-Two spectra of the same DESI target select redshifts 0.141 and 0.623 a year apart. Both spectra contain lines at both redshifts. Starting from 134,318 unique quality matches between GAMA and DESI Main, we examine the spectra of all 406 targets differing by at least 1000 km s⁻¹ in logarithmic redshift. Twenty-five show evidence for two emission systems in both instruments, and thirteen retain two exclusive line families per system in each spectrum. In a separate repeat-observation test five targets switch between supported redshifts across disjoint DESI exposures. Just two occur among the 25, and neither survives the strictest cut. The selection of a single redshift can therefore change while the evidence for two systems persists.
-
-### The One-Arm Probability for Five-Dimensional FK–Ising
-
-Xu Cao, Wenxuan Xiao · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25609412 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25609412
-
-At criticality on ℤ⁵ the free FK–Ising cluster of the origin reaches distance n with probability comparable to n^(−3/2). Its volume exceeds m with probability comparable to m^(−3/7). We bound the Fisher information of a single observed cluster as the temperature varies inside a box. At each parameter the loss of a two-point function after deletion of that cluster is exactly a three-site connectivity probability in expectation. A local third moment then supplies the gain in the upper bound.
-
-### Absence of an Even Mass Atom at the Two-Particle Threshold in the Three-Dimensional Ising Scaling Limit
-
-Shuyang Xu · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25608223 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25608223
-
-We consider the high-temperature scaling limit of the three-dimensional Ising model at zero field, under the stated scaling and reconstruction results. We prove that the even subspace has no invariant mass atom at twice the mass gap. Two random-current crossings give a decay estimate for ordered spin products. Analytic continuation of their boost orbits and averaging over two rapidity variables turn the estimate at small spatial momentum into exclusion of the entire mass shell. The argument also bounds the spectral weight of short mass intervals near the threshold. The author selected the research direction and directed the investigation. OpenAI's ChatGPT and Codex systems contributed substantially to the development of the proofs, literature searches, checks for counterexamples and errors, and the drafting and editing of the manuscript. The author is responsible for its contents. This assistance extended across all sections.
-
-### An Adjacent-Pair Band in the Low-Temperature Cubic Ising Model
-
-Shuyang Xu · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25607998 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25607998
-
-For the nearest-neighbour ferromagnetic Ising model on Z^3 in its plus state at zero field, we study the transfer spectrum at sufficiently low temperature. Uniformly in transverse momentum, the leading transfer level has order q^4, the next two have order q^6, and the fourth variational value is O(q^8), where q=e^{-2β}. At zero momentum the two q^6 levels split, with energy difference 8q^6+O(q^8). The ordinary spin covariance has a nonzero contribution from the lower of these levels, whose weight is 32q^{14}(1+O(q^2)) and whose energy ratio to the leading level tends to 3/2. The arguments combine a convergent contour expansion, exterior-power bounds, and finite-order coefficient transfer from periodic slabs to the infinite lattice. The two bound states are known from gauge theory. Our focus is the full spin transfer space and the ordinary spin residue. The author selected the research direction and directed the investigation. OpenAI's ChatGPT and Codex systems contributed substantially to the development of the proofs, literature searches, checks for counterexamples and errors, and the drafting and editing of the manuscript. The author is responsible for its contents. This…
-
-### Isolated Particles and Simplicity of the Lowest Mass in the Ordered Ising Scaling Limit
-
-Shuyang Xu · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25607994 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25607994
-
-We study the ordered pure phase of the three-dimensional nearest-neighbour Ising model at zero field. Under the stated scaling and lattice estimates, the mass spectrum below twice the gap is locally finite, with finite multiplicities. The lightest particle is a single scalar species and has positive weight in the spin two-point function. We prove an area bound on the number of low-energy states by applying a smooth cutoff to a signed difference of transfer traces with positive walls. A cone of observables of two independent copies and noisy observations on a separating slab give simplicity. We also give correlation tests for a second mass below the two-particle threshold. The author selected the research direction and directed the investigation. OpenAI's ChatGPT and Codex systems contributed substantially to the development of the proofs, literature searches, checks for counterexamples and errors, and the drafting and editing of the manuscript. The author is responsible for its contents. This assistance extended across all sections.
-
-### The Lightest Particle in a Magnetic Field Below the Critical Temperature of the Three-Dimensional Ising Model
-
-Shuyang Xu · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25607429 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25607429
-
-Consider the scaling limit of the three-dimensional nearest-neighbour Ising model below the critical temperature in a nonzero scaled magnetic field. Using the scaling and particle results of Goel, we prove that the lightest particle is a single scalar species and is created by the spin field. The proof combines a cone of two-copy observables with a noisy observation of a separating slab. In fixed thermal units the mass is nondecreasing and locally absolutely continuous in the positive field strength. The mass and the pole residue are real analytic outside a relatively closed set of logarithmic capacity zero. We prove continuity of the mass at zero from the positive side and give a quantitative one-sided estimate at every field where the lowest spin pole is isolated. The author selected the research direction and directed the investigation. OpenAI's ChatGPT and Codex systems contributed substantially to the development of the proofs, literature searches, checks for counterexamples and errors, and the drafting and editing of the manuscript throughout all sections. The author is responsible for its contents.
-
-### The First Scattering Threshold in the Three-Dimensional Ising Scaling Limit
-
-Shuyang Xu · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25607410 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25607410
-
-We study the high-temperature scaling limit of the three-dimensional nearest-neighbour Ising model at zero field. Using Goel's low-energy decomposition and pair map, we prove that below each fixed mass less than 4m there are only finitely many even particle species, where m is the mass gap. In an open interval above 2m the even sector consists entirely of scattering states of two lightest particles. The scattering kernel is smooth away from pair thresholds. For the simple scalar shell, the Euclidean sign estimate and wave-packet reduction of Goel determine the leading threshold coefficient. In his normalization the forward amplitude below threshold is asymptotic to -32π m Z²/log(4m/(2m-w)). We also obtain a holomorphic regular part for the inverse zero angular momentum amplitude and an angle-uniform expansion of the differential cross section. The author selected the research direction and directed the investigation. OpenAI's ChatGPT and Codex systems contributed substantially to the development of the proofs, literature searches, checks for counterexamples and errors, and the drafting and editing of the manuscript throughout all sections. The author is responsible for its…
-
-### Volume Estimation in O(n³/(ε² log n)) Membership Queries and Centered Rounding in O(n³/log n)
-
-Qian PENG, Peiwei Wu · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25605693 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25605693
-
-For fixed b, B &gt; 0, let K be an n-dimensional convex body between supplied concentric Euclidean balls of radii r and nᵇr. For n⁻ᴮ ≤ ε ≤ 1/2, randomized classical algorithms estimate volume, mean, centered covariance and the second moment about the supplied origin simultaneously using O_{b,B}(n³/(ε² log n)) membership queries. The volume error is relative, the mean error is measured in covariance units and both matrix errors are relative in positive semidefinite order. Constant-accuracy isotropic rounding with centering uses O_b(n³/log n) queries. Both bounds have success probability at least 2/3 and allow unrestricted computation between queries. The proof uses the dimension-free Poincaré inequality for isotropic log-concave laws. Predictions of supporting functionals reduce the cost of simulating collisions. A list of failed predictions determines a change of metric, while independent trials control the effect of interrupted runs on conditional covariance estimates. Recursive averaging bounds the total cost over covariance scales. An integrated score estimate controls the sum of squared Hellinger distances along the volume path.
+Abstract unavailable.
 
 ### GL1 II - Composite Explicit Formula and U6 Geometry
 
@@ -640,135 +870,85 @@ https://doi.org/10.5281/zenodo.19604604
 
 This paper collects the arithmetic input side of the GL1 program in the mod-6 ±1 setting. Its role inside the suite is to provide a composite-side language for local prime-density models, 5-adic shell statistics, residual control, and first Paley–Wiener test objects before the operator-facing criterion of GL1 I and the transport bridge of GL1 IV are applied. The paper remains an input paper. It does not claim an unconditional RH result.
 
-### On the Minimum Degree-Ratio Sombor Index of Graphs With Cyclomatic Number at Most Two
+### Incomplete Case Ascertainment in Disease Registries: An Identification Framework and Simulation Study
 
-Yilin Wang, Zhen Lin · 2026-12-25 · Electronic Journal of Mathematics
+Rahim R. Aliyev, Ilhama M. Karimova, Shahla N. Mehtiyeva, Sona E Aliyeva, Vafa G. Alili, Nijat V. Gasim, Aida Kondybayeva, Ayten K. Mammadbayli · 2026-12-25 · Epidemiologia
 
-DOI 10.47443/ejm.2026.068 | openalex | License cc-by
+DOI 10.3390/epidemiologia0004636726 | openalex | License cc-by
 
-https://doi.org/10.47443/ejm.2026.068
+https://www.mdpi.com/2673-3986/8/1/2/pdf
 
-For a simple connected graph G, the degree-ratio Sombor index is defined by √︄ ∑︂ dG (u)2 dG (v)2 DRSO(G) = + , dG (v)2 dG (u)2 uv∈E(G) where dG (v) denotes the degree of vertex v. This index has recently attracted considerable attention in mathematical chemistry. We determine the ten smallest distinct values of this index among trees, unicyclic graphs, and bicyclic graphs of order n, for n ≥ 14, n ≥ 10, and n ≥ 9, respectively, and characterize all graphs attaining each of these values.
+Background/Objectives: Referral-based and hospital-based disease registries may contain high-quality data on captured patients while incompletely and differentially ascertaining eligible cases. We developed an identification-first framework linking population targets to the information and assumptions required to identify them. Methods: A targeted, non-systematic methodological synthesis informed the framework. The simulation study comprised 23 scenarios and 32,000 Monte Carlo replications. We examined outcome-mean estimation with measured and unmeasured selection, varying population size, completeness and overlap, and case-total estimation under alternative two-source capture mechanisms. Results: In the baseline measured-covariate scenario, valid external standardization and normalized inverse-probability weighting reduced mean bias from −0.0277 to approximately 0.0001. Residual unmeasured selection could persist despite high completeness and larger populations; adjustment could reduce, increase or reverse bias. Near-positivity primarily impaired precision (root mean square error (RMSE) increased 6.6-fold for normalized weighting); a small finite-sample ratio bias occurred. The…
 
-### РЕМОНТНИЙ КАЛЬКУЛЯТОР ЧЕРВ’ЯЧНОЇ ПАРИ ДЛЯ РОЗРАХУНКУ РЕГУЛЮВАННЯ ДО СКЛАДАННЯ З УРАХУВАННЯМ НЕВИЗНАЧЕНОСТІ ВИМІРЮВАНЬ
+### Klein–Gordon Oscillator Subjected to Time-like Aether-like Lorentz Symmetry Violation and to a Radial Space-like Background
 
-Л. Бикова, Herman Trushkov · 2026-12-25 · ГРААЛЬ НАУКИ
+Ricardo L. L. Vitória, Carlos F. S. Pereira, A. R. Soares, F. M. O. Moucherek · 2026-12-25 · AppliedMath
 
-DOI 10.36074/grail-of-science.25.12.2026.064 | openalex | License cc-by-sa
+DOI 10.3390/appliedmath0004709427 | openalex | License cc-by
 
-https://doi.org/10.36074/grail-of-science.25.12.2026.064
+https://www.mdpi.com/2673-9909/7/1/3/pdf
 
-Abstract unavailable.
+We investigate bound-state solutions of the Klein–Gordon oscillator for spin-0 particles in the presence of aether-like Lorentz-symmetry violation. The Lorentz-violating effects are introduced through a nonminimal derivative coupling involving a fixed background vector field, and two physically distinct configurations are considered. We consider two background configurations: a uniform time-like aether-like background, vμ=(a,0), and a position-dependent radial space-like background, vμ=(0,b). The latter is not a uniform all-pervading aether field, but an effective radial background. In both cases, after separating the temporal, radial, and angular variables, the modified radial equation is reduced to the Whittaker equation. Normalizable bound-state solutions are then obtained by imposing the polynomial-termination condition on the associated confluent hypergeometric functions, leading to exact analytical expressions for the relativistic energy spectra. For the time-like configuration, the Lorentz-violating parameter enters the spectrum through a universal multiplicative factor. As a consequence, the complete positive-energy spectrum is globally rescaled, while the ordering of the…
 
-### РОЗВ'ЯЗУВАННЯ НАЙПРОСТІШИХ ТРИГОНОМЕТРИЧНИХ РІВНЯНЬ
+### Slow light-matter interactions in MXene-integrated photonic crystals in the telecommunications spectrum
 
-Ярослав В’ячеславович Левицький, Дмитро Леонідович Марченко · 2026-12-25 · ГРААЛЬ НАУКИ
+Michalis Stavrou, Nikolaos Matthaiakakis, Elmina Kambouraki, Benjamin Chacon, Justinas Čeponkus, Mangirdas Malinauskas, Saulius Juodkazis, Panagiotis A. Loukakos et al. · 2026-12-25 · International Journal of Extreme Manufacturing
 
-DOI 10.36074/grail-of-science.25.12.2026.058 | openalex | License cc-by-sa
+DOI 10.1088/2631-7990/aed349 | openalex | License cc-by
 
-https://doi.org/10.36074/grail-of-science.25.12.2026.058
+https://doi.org/10.1088/2631-7990/aed349
 
-Abstract unavailable.
+Two-dimensional (2D) MXenes exhibit exceptionally strong and ultrafast optical nonlinearities, yet their applicability in telecommunication photonics remains constrained by their intrinsically short light–matter interaction lengths. Here we demonstrate the first three-dimensional (3D) photonic crystals (PhCs) infiltrated with Mo 2 Ti 2 C 3 T x MXene nanosheets, enabling enhanced nonlinear optical interactions through selective reduction of the light group velocity within the telecommunication band. Highly ordered woodpile photonic crystals were fabricated by two-photon lithography and subsequently volumetrically infiltrated with Mo 2 Ti 2 C 3 T x nanosheets via a vacuum-assisted process, preserving the lattice periodicity. The resulting approach establishes a chemically benign, scalable extreme manufacturing route for 2D/3D hybrid nanophotonic architectures without requiring surface functionalization or high-temperature processing. Optical spectroscopy reveals a systematic red-shift of the photonic stop band following infiltration, confirming successful integration of MXenes and modification of the internal dielectric environment, reproducible across multiple lattice geometries.…
 
-### ОЦІНКА ЗНИЗУ НОРМИ ПЕРІОДИЧНОЇ СУМОВНОЇ ФУНКЦІЇ ДВОХ ЗМІННИХ ЧЕРЕЗ КОЕФІЦІЄНТИ ФУР’Є
+### Where can Gauss--Bonnet scalarization begin in neutron and quark stars?
 
-Tetiana Kononovych · 2026-12-25 · ГРААЛЬ НАУКИ
+Sudan Hansraj · 2026-12-25 · Chinese Physics C
 
-DOI 10.36074/grail-of-science.25.12.2026.057 | openalex | License cc-by-sa
+DOI 10.1088/1674-1137/aed33c | openalex | License unknown
 
-https://doi.org/10.36074/grail-of-science.25.12.2026.057
-
-Abstract unavailable.
-
-### ЕПІСТЕМОЛОГІЧНИЙ СТАТУС ШУМУ ТА ЗАВАДИ В ПОСТНЕКЛАСИЧНОМУ НАУКОВО-ТЕХНІЧНОМУ ПІЗНАННІ: ТЕОРЕТИЧНА НАВАНТАЖЕНІСТЬ ЦИФРОВОГО ВИМІРЮВАННЯ
-
-Ілля Русланович Шаповал, Галина Геньївна Старікова · 2026-12-25 · ГРААЛЬ НАУКИ
-
-DOI 10.36074/grail-of-science.25.12.2026.040 | openalex | License cc-by-sa
-
-https://doi.org/10.36074/grail-of-science.25.12.2026.040
+https://arxiv.org/pdf/2611.14212
 
 Abstract unavailable.
 
-### Dosimetric Impact of Tracheal Air Cavity Inclusion in the Planning Target Volume During Mediastinal Irradiation for Hodgkin Lymphoma
+### Metallic Gross-Neveu criticality and superconductivity on the SO(3) SLAC fermion
 
-Gökçen İnan, Hamit Başaran, Mürsel Düzova, Osman Vefa Gül · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
+Feng-Yu Zhang, Yin-Kai Yu, Zi-Xiang Li, Shuai Yin · 2026-12-25 · Communications in Theoretical Physics
 
-DOI 10.18678/dtfd.1949811 | openalex | License cc-by-nc-nd
+DOI 10.1088/1572-9494/aed342 | openalex | License unknown
 
-https://doi.org/10.18678/dtfd.1949811
-
-Abstract unavailable.
-
-### Kısmi Metrik Uzaylarda Çift Dizilerin İstatistiksel Yakınsaklığı
-
-Süleyman Sarikaya · 2026-12-25 · Muş Alparslan Üniversitesi Fen Bilimleri Dergisi
-
-DOI 10.18586/msufbd.2037564 | openalex | License unknown
-
-https://doi.org/10.18586/msufbd.2037564
+https://arxiv.org/pdf/2608.07990
 
 Abstract unavailable.
 
-### Fractional Variational Iteration Method for a Caputo-Type Crack Propagation Model in Civil Engineering Structures
+### Effective-Geometry Rescaling and Universal Critical Behavior in the Anisotropic Three-State Potts Model on the Square Lattice
 
-Israa A. Ibrahim, Mohammed S. Najmuldeen, Maan A. Albayati · 2026-12-25 · Muş Alparslan Üniversitesi Fen Bilimleri Dergisi
+Fan Yang, Jian Gao, Lu Liu, Yuhai Liu · 2026-12-25 · Communications in Theoretical Physics
 
-DOI 10.18586/msufbd.2019410 | openalex | License unknown
+DOI 10.1088/1572-9494/aed341 | openalex | License unknown
 
-https://doi.org/10.18586/msufbd.2019410
-
-Abstract unavailable.
-
-### Environmental Gamma Radiation Levels and Radiological Risk in Children's Playgrounds: An Assessment in Bitlis, Türkiye
-
-Halime Kayakökü · 2026-12-25 · Muş Alparslan Üniversitesi Fen Bilimleri Dergisi
-
-DOI 10.18586/msufbd.2004691 | openalex | License unknown
-
-https://doi.org/10.18586/msufbd.2004691
+https://arxiv.org/pdf/2610.10467
 
 Abstract unavailable.
 
-### A Variational Approach to Economic Modeling on Time Scales Using the Diamond Alpha Calculus
+### Entropy analysis in a fractional Pennes bioheat equation
 
-Lütfi AKIN, Yavuz Dınç · 2026-12-25 · Muş Alparslan Üniversitesi Fen Bilimleri Dergisi
+John Pamba · 2026-12-25 · Mathematical Modelling of Natural Phenomena
 
-DOI 10.18586/msufbd.2004157 | openalex | License unknown
+DOI 10.1051/mmnp/2026023 | openalex | License cc-by
 
-https://doi.org/10.18586/msufbd.2004157
+https://doi.org/10.1051/mmnp/2026023
 
-Abstract unavailable.
+This paper investigates entropy generation in biological tissue governed by a time-fractional Pennes bioheat equation. The model extends the classical Pennes formulation by replacing the first-order time derivative with a Caputo derivative of order α ∈ (0,1], thereby incorporating memory effects into transient bioheat transport. An entropy-generation framework is coupled with the fractional model in order to quantify thermodynamic irreversibility arising from conduction, blood perfusion, and metabolic heat generation. For the numerical approximation, a Legendre–L1 collocation scheme is employed, using Legendre–Gauss–Lobatto points for the spatial discretization and an L1-type approximation for the Caputo derivative in time. The numerical results show that the fractional order has a significant effect on both the temperature field and the entropy-generation response. In particular, decreasing α reduces interior heat penetration over finite time intervals and modifies the spatial distribution of irreversibility within the tissue. The parameter study further shows that stronger perfusion suppresses both temperature rise and entropy generation, whereas increased metabolic heating…
 
-### A numerical technique for approximate solutions of fractional partial differential equations with Caputo derivatives
+### Effects of additive noise on pattern formations in a diffusive predator-prey model with fear effect and Holling-type I function
 
-Musa Çakmak, Nihal Kılıç Aslan, Sertan Alkan · 2026-12-25 · Muş Alparslan Üniversitesi Fen Bilimleri Dergisi
+Fengmiao Yang, Biao Liu · 2026-12-25 · Mathematical Modelling of Natural Phenomena
 
-DOI 10.18586/msufbd.1986758 | openalex | License unknown
+DOI 10.1051/mmnp/2026022 | openalex | License cc-by
 
-https://doi.org/10.18586/msufbd.1986758
+https://doi.org/10.1051/mmnp/2026022
 
-Abstract unavailable.
-
-### The Misleading Effect of Latent Outliers under Normal Distribution in Biochemical Research: A Methodological Critique on Small Sample Sizes
-
-Murat Çimen · 2026-12-25 · Selcuk Journal of Agricultural and Food Sciences
-
-DOI 10.15316/selcukjafsci.1936556 | openalex | License cc-by-nc
-
-https://doi.org/10.15316/selcukjafsci.1936556
-
-Abstract unavailable.
-
-### Time--frequency image-based reconstruction of massive binary black hole waveforms with higher-order modes
-
-Long Zhao, Jin-Zhong Liu · 2026-12-25 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202663828 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202663828
-
-Massive binary black hole (BBH) mergers are short-lived and merger-dominated, with higher-order modes (HOMs) contributing non-negligibly to the observed signals. Existing deep learning methods often overlook this multimode structure. We aim to develop a deep learning framework based on time-frequency representations (Q-transforms) to reconstruct massive BBH signals tot &gt;100,M_⊙)), with a particular focus on the merger--ringdown stage. By decoupling amplitude and phase reconstruction through a two-stage network (AmpNet and PhaseNet) combined with an invertible time-frequency transform, we trained and evaluated the model using simulated injections in real noise from the fourth observing run (O4) at H1 and further validated it on real events from the first part of O4 (O4a). Evaluated on 10,000 simulated injections, the model achieves a mean overlap of 0.951, with the reconstruction performance stabilizing above 0.95 for signals with signal-to-noise ratios (≳ 15) and remaining robust across the explored parameter space. Validation on 11 real O4a events yields a maximum overlap of 0.9656 with official parameter-estimation templates. Although extreme-mass events (e.g., GW231123_135430)…
+The impact of additive noise on the spatial patterns emerging in a predator-prey model with fear and carry-over Holling-type I function system are explored in this paper. The amplitude equation is obtained when the system undergoes Hopf bifurcation via the weakly nonlinear analysis around the Hopf bifurcation parameters. By theoretical analysis, a threshold value of the noise intensity is obtained. It means that the additive noise determines the switching of Hopf bifurcation. We also investigated the influence of noise on Turing instability. In addition, numerical simulations were performed to validate the accuracy of the theory.
 
 ### Harmonic and intermodulation emission from direct-to-device satellites. Harmonics of the Starlink 2.6,GHz downlink and the products around them
 
@@ -780,215 +960,35 @@ https://doi.org/10.1051/0004-6361/202663510
 
 Direct-to-device (DTD) satellites carry mobile-network base stations transmitting in terrestrial mobile bands. Their non-linear emission products can fall into radio astronomy bands, including passive bands. We measured the harmonics of the Starlink DTD downlink at 2620--2630,MHz and the intermodulation products around them, searched for products next to the carriers, and compared them with the ITU-R unwanted-emission limits and radio astronomy protection criteria. We used autocorrelations of single Australia Telescope Compact Array antennas on tracked passes of DTD and other satellites with the 16,cm and 4,cm receivers. Harmonic ratios and receiver tests showed that the harmonics are satellite generated. We simulated the aggregate equivalent power flux density of a constellation at Effelsberg and the ATCA. The harmonics H2 to H4 at 5240, 7860, and 10480,MHz fall by about 16,dB per order, show no trend with elevation, and originate on the satellite. H2 is also detected in 32% of integrations more than 10̧irc$ from any DTD satellite. Inside the harmonic zones, the spectra follow the n-fold convolution of the carriers. Outside of them, intermodulation products of order n+2 and…
 
-### Photospheric vortex flows and recurrent coronal heating in a Parker-type braided loop
+### Relative amplitudes of strongly lensed LISA binaries as probes of galaxy-lens potentials
 
-N. Vasantharaju, H. Peter, Lakshmi Pradeep Chitta, D. I. Pontin, S. Mandal · 2026-12-25 · Astronomy and Astrophysics
+Tonghua Liu, Cheng-Gang Shao, Youkai Li, Kai Liao · 2026-12-25 · Astronomy and Astrophysics
 
-DOI 10.1051/0004-6361/202662856 | openalex | License cc-by
+DOI 10.1051/0004-6361/202662551 | openalex | License cc-by
 
-https://doi.org/10.1051/0004-6361/202662856
+https://doi.org/10.1051/0004-6361/202662551
 
-We report observations of a coronal loop exhibiting signatures consistent with magnetic braiding as proposed by Eugene Parker. The loop exhibits apparent unwinding of braided strands accompanied by elongated loop-aligned brightenings, without evidence of a strong collimated plasma outflow. Coordinated interface region imaging spectrograph SJI 1400 Å and solar orbiter EUI/HRI_̊m EUV 174 Å observations reveal a multi-thermal fine structure in which cooler transition-region emission (∼0.05--0.08 MK) forms a broader envelope surrounding narrower, hotter coronal strands (∼0.8--2 MK). The structure is rooted in a unipolar positive-polarity magnetic-network region located along a super-granular convergence lane, providing a favorable environment for the recurrent generation of photospheric vortical motions. Our analysis of photospheric flows shows enhancements in the horizontal velocity, the unsigned vertical vorticity, and in a proxy for the vertical Poynting flux, all starting approximately 2 to 4 min prior to recurrent coronal brightenings. We quantified the associated photospheric twist from the measured vorticity, finding a modest injected twist whose free magnetic energy…
+Strongly lensed gravitational waves (GWs) provide precise time-delay measurements. Inferring the Hubble constant, H 0, also requires the corresponding Fermat-potential differences. We investigated whether the relative amplitudes of lensed massive black hole binaries observed by the Laser Interferometer Space Antenna (LISA) improve this lens reconstruction. We analysed the images of each binary jointly. The binary parameters were common to all images, while their arrival times and effective luminosity distances were allowed to differ. The time-dependent LISA response was evaluated at every arrival time, allowing the effective-distance ratios to be interpreted as lensing magnification ratios. We used one four-year realisation of the HS-nod-SN-high-accr heavy-seed population. Of 51 lensed binaries, 43 have at least two detectable non-overlapping images; the median 1 σ uncertainty of their magnification ratios is 4.76%. For identified source and lens galaxies with measured redshifts, a singular isothermal ellipsoid with external shear in the simulation and analysis, a fractional time-delay uncertainty of 10 −4, 10 mas source-plane astrometry, and σ (κ ext) = 0.02, the seven usable…
 
-### SN 2025ztn: A rapidly rising type IIb supernova with a low ejecta mass
+### Explicit pixel‐value correction of lateral response artifact in radiochromic film dosimetry: Evaluation of single‐, double‐, and triple‐channel methods
 
-Xinjie Luo, Luhan Li, Jianguo Wang, Yufeng Fan, Dengkai Jiang, Bo Wang · 2026-12-25 · Astronomy and Astrophysics
+Lixiang Guo, Ken Kang-Hsin Wang · 2026-12-25 · Medical Physics
 
-DOI 10.1051/0004-6361/202662661 | openalex | License cc-by
+DOI 10.1002/mp.70811 | openalex | License cc-by
 
-https://doi.org/10.1051/0004-6361/202662661
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13622426/pdf/nihpp-2609.27224v1.pdf
 
-Stripped-envelope supernovae (SNe) provide important probes of the mass-loss histories of massive stars before core collapse. We present optical photometric and spectroscopic observations of SN,2025ztn, a type IIb supernova (SN,IIb) discovered shortly after explosion in the galaxy UGCA 023, with temporal coverage extending to ∼120 days after explosion. No distinct optical shock-cooling component is identified in the available early-time data. The g-band light curve exhibits a rapid rise, reaching a peak absolute magnitude of about -17.58 mag in 14.72 =(1.67 ,̊m . An Arnett-like fit to the blackbody-corrected bolometric light curve yields a synthesised days. This rise time is substantially shorter than the optical rise times of approximately 20 days commonly observed in many well-studied SNe,IIb. Based on the optical pseudo-bolometric light curve constructed from the multi-band photometry, SN,2025ztn reached a peak luminosity of L_ ̊m peak 42 -1 56 ̊m Ni $ mass of M_ ̊m Ni =0.14 =1.4 =(0.4 ,erg. These results place SN,2025ztn among the low-ejecta-mass and low-energy members of the SN,IIb population. The spectra show an early transition from hydrogen-dominated to helium-dominated…
+Background Flatbed scanners introduce a lateral response artifact (LRA) along the axis perpendicular to lamp motion. Because the artifact varies with scanner position, pixel value (PV), color channel, and film model, it may violate the channel‐common dose‐independent RGB perturbation assumption of multichannel dosimetry and may not be removed by multichannel dosimetry alone. Purpose To characterize the PV‐domain LRA of EBT4 and EBT‐XD films, compare the Lewis–Chan two‐film and Full film‐cyclic LRA corrections, and evaluate their effects on single‐, double‐, and triple‐channel dosimetry. Methods Seven differently irradiated EBT4 or EBT‐XD films spanning their corresponding dose response range were scanned at seven lateral positions of a flatbed scanner in a cyclic‐shift design. For each position and RGB channel, the center‐equivalent response was modeled as PV c = A + B × PV. The Lewis–Chan LRA correction used only two films scanned at these lateral positions and linearly interpolated A and B between scanned positions; the Full LRA correction used all centrally and laterally scanned film pairs and applied piecewise cubic Hermite interpolation (PCHIP) directly to PV c −PV. Single‐,…
 
-### The GAPS Programme at TNG. LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation
+### Extreme Localization Via a Singular Edge Mode in an Asymmetric Linkage System
 
-Martina Baratella, Katia Biazzo, Danai Polychroni, Diego Turrini, Aldo Stefano Bonomo, Silvano Desidera, Daniela Sicilia, Francesca Manni et al. · 2026-12-25 · Astronomy and Astrophysics
+Myeonggyun Joo, DongWook Kwak, Rajesh Chaunsali, Panayotis G. Kevrekidis, Jinkyu Yang · 2026-12-25 · Advanced Science
 
-DOI 10.1051/0004-6361/202661770 | openalex | License cc-by
+DOI 10.1002/advs.79441 | openalex | License cc-by
 
-https://doi.org/10.1051/0004-6361/202661770
+https://doi.org/10.1002/advs.79441
 
-Exoplanet characterisation relies largely on an accurate and precise stellar analysis. We present the detailed chemical characterisation of 17 targets observed within the Global Architecture of Planetary Systems (GAPS) programme for planet atmosphere studies and investigate what the stellar abundance ratios reveal about planet formation and composition. We analysed HARPS-N spectra to derive the stellar atmospheric parameters and abundances of C, N, O, Mg, Si, S, Ti, Fe, and Ni, with O also derived from the 7770,Å triplet in archival CARMENES spectra. We combined these stars with previous GAPS analyses into a homogeneous sample of 55 stars and used three representative stars as boundary conditions for population synthesis simulations. The C/O ratios of all stars with measured C and O are below 0.8, indicating silicate-dominated solids in their discs, and 63$%$ of the stars have Mg/Si $&gt;1$, which indicates an olivine- and pyroxene-dominated mineralogy. O/Fe , O/Si, and O/S decrease and C/O increases with total planetary mass, but these trends appear to weaken or vanish when the common dependence on Fe/H is controlled for, and they do not appear to be significant without the…
-
-### Quantum Metropolis Sampling via Weak Measurement
-
-Jiaqing Jiang, Sandy Irani · 2026-12-24 · PRX Quantum
-
-DOI 10.1103/xxq6-d82l | openalex | License cc-by
-
-https://doi.org/10.1103/xxq6-d82l
-
-Gibbs sampling is a crucial computational technique used in physics, statistics, and many other scientific fields. For classical Hamiltonians, the most commonly used Gibbs sampler is the Metropolis algorithm, known for having the Gibbs state as its unique fixed point. For quantum Hamiltonians, designing provably correct Gibbs samplers has been more challenging. Temme introduced a novel method that uses quantum phase estimation (QPE) and the Marriott-Watrous rewinding technique to mimic the classical Metropolis algorithm for quantum Hamiltonians. The analysis of their algorithm relies upon the use of a boosted and shift-invariant version of QPE which may not exist. Recent efforts to design quantum Gibbs samplers take a very different approach and are based on simulating Davies generators. Currently, these are the only provably correct Gibbs samplers for quantum Hamiltonians. We revisit the inspiration for the Metropolis-style algorithm of Temme and incorporate weak measurement to design a conceptually simple and provably correct quantum Gibbs sampler, with the Gibbs state as its approximate unique fixed point. Our method uses a boosted QPE which takes the median of multiple runs…
-
-### Algorithmic threshold for multispecies spherical spin glasses
-
-Brice Huang, Mark Sellke · 2026-12-24 · Proceedings of the London Mathematical Society
-
-DOI 10.1112/plms.70250 | openalex | License unknown
-
-https://arxiv.org/pdf/2303.12172
-
-Abstract unavailable.
-
-### Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis
-
-Marco Crisostomi, Rutger van Haasteren, Patrick M. Meyers, Michele Vallisneri · 2026-12-24 · Physical Review D
-
-DOI 10.1103/bsrw-z7qx | openalex | License unknown
-
-https://arxiv.org/pdf/2506.13866
-
-Abstract unavailable.
-
-### Quantum character theory
-
-Sam Gunningham, David A. Jordan, Monica Vazirani · 2026-12-24 · Proceedings of the London Mathematical Society
-
-DOI 10.1112/plms.70252 | openalex | License cc-by
-
-https://arxiv.org/pdf/2309.03117
-
-We develop a ‐analog of the theory of conjugation equivariant ‐modules on a complex reductive group . In particular, we define quantum Hotta–Kashiwara modules and compute their endomorphism algebras. In the case of the Springer sheaf, we get the group algebra of the symmetric group, as one might expect. We use the Schur–Weyl functor of the second author, and develop tools from the corresponding double affine Hecke algebra to study this category in the cases and . Our results also have an interpretation in skein theory (explored further in a sequel paper), namely a computation of the and ‐skein algebra of the 2‐torus.
-
-### Spin-polaron-mediated superconductivity in doped Chern antiferromagnets
-
-Xuepeng Wang, Juan Felipe Mendez-Valderrama, Johannes Stephan Hofmann, Debanjan Chowdhury · 2026-12-24 · Physical review. B./Physical review. B
-
-DOI 10.1103/gtkh-bf51 | openalex | License unknown
-
-https://arxiv.org/pdf/2507.22971
-
-Abstract unavailable.
-
-### Complete quasimaps to $\mathsf{Bl}_{\mathbb{P}^s}(\mathbb{P}^r)$
-
-Alessio Cela, Carl Lian · 2026-12-24 · Épijournal de Géométrie Algébrique
-
-DOI 10.46298/epiga.2026.16537 | openalex | License cc-by-sa
-
-https://doi.org/10.46298/epiga.2026.16537
-
-Abstract unavailable.
-
-### Rigid analytic Stein algebraic groups are affine
-
-Marco Maculan · 2026-12-24 · Épijournal de Géométrie Algébrique
-
-DOI 10.46298/epiga.2026.14344 | openalex | License cc-by-sa
-
-https://doi.org/10.46298/epiga.2026.14344
-
-Abstract unavailable.
-
-### Registered replication report and extension of Maas and Hox (2005), sufficient sample sizes for multilevel models
-
-João F. Guassi Moreira, Jared Block, Alondra Cruz, Craig K. Enders, Amanda Kay Montoya · 2026-12-24 · British Journal of Mathematical and Statistical Psychology
-
-DOI 10.1111/bmsp.70079 | openalex | License cc-by
-
-https://doi.org/10.31234/osf.io/fk8jz_v2
-
-The use of multilevel models in behavioral and social sciences has risen dramatically in the past several decades. Researchers using these models often consult highly referenced simulation studies when designing their own studies, especially for sample size planning. However, current literature suggests two issues with this practice. First, recent work has called into the question the replicability of prior simulation studies. Second, foundational simulations were conducted under relatively simple conditions, but researchers now use more complex models. To address these issues, we conducted a replication and extension of Maas and Hox (2005), a study that is widely cited for sample size planning. We replicated their core findings, suggesting prior results may still inform sample size planning contingent on study design. The extension introduced design features common in modern research, including multiple random slopes, cross-level interactions, and imbalanced Level-1 samples. These conditions revealed that variance-component estimates are highly sensitive to ICC magnitude, imbalance, and Level-1 sample size, with acceptable coverage typically requiring Level-2 sample sizes N ≥…
-
-### On the coming down from infinity of continuous-state branching processes with drift-interaction
-
-Félix Rebotier · 2026-12-24 · ESAIM: Probability and Statistics
-
-DOI 10.1051/ps/2026014 | openalex | License cc-by
-
-https://doi.org/10.1051/ps/2026014
-
-We study the phenomenon of coming down from infinity – that is, when the process starts from infinity and never returns to it – for continuous-state branching processes with generalized drift. We provide sufficient conditions on the drift term and the branching mechanism to ensure both non-explosion and coming down from infinity, without requiring the associated jump measure to have a finite first moment. Assuming the process comes down from infinity and the drift satisfies a one-sided Lipschitz condition, we show that, as the initial values tend to infinity, the process converges locally uniformly almost surely to the strong solution of a stochastic differential equation. The main techniques employed are comparison principles for solutions of stochastic equations and the method of Lyapunov functions, the latter being briefly reviewed in a broader setting.
-
-### When self-generated gradients meet cell division: Waves and speed selection in a minimal model
-
-Mete Demircigil · 2026-12-24 · Discrete and Continuous Dynamical Systems - B
-
-DOI 10.3934/dcdsb.2026.104262 | openalex | License unknown
-
-https://www.aimsciences.org/data/article/export-pdf?id=6b2cf8a8f25db06131a1d25e
-
-Abstract unavailable.
-
-### Non-locally modular regular types in classifiable theories
-
-Élisabeth Bouscaren, Bradd Hart, Ehud Hrushovski, Michael Chris Laskowski · 2026-12-24 · Journal of Mathematical Logic
-
-DOI 10.1142/s0219061326500236 | openalex | License unknown
-
-https://arxiv.org/pdf/1910.11404
-
-Abstract unavailable.
-
-### Multiparameter extensions of the Christ–Kiselev maximal theorem: Strong variational bounds
-
-Himali Dabhi · 2026-12-24 · Bulletin of the London Mathematical Society
-
-DOI 10.1112/blms.70593 | openalex | License cc-by
-
-https://doi.org/10.1112/blms.70593
-
-For a linear operator bounded from to , the Christ–Kiselev theorem gives bounds for the maximal function associated to a filtration on . This result has been extended to the multiparameter setting, establishing bounds for the maximal function associated to a product of filtrations. In this note, we strengthen these results by proving ‐variational bounds for the multiparameter truncations when . Furthermore, we give a multilinear extension of the Christ–Kiselev theorem, establishing strong variational bounds for the multiparameter truncations for a general multilinear operator.
-
-### Measurement Uncertainty in Network Analyzers: Differential Error DE Analysis of Error Models Part 5: Step-by-Step Graphical Construction of Complex DE Regions and Real DE Interval
-
-N. I. Yannopoulou, P. E. Zimourtopoulos · 2026-12-24 · viXra
-
-DOI 10.5281/zenodo.25584600 | openalex | License unknown
-
-https://vixra.org/pdf/1805.0451v1.pdf
-
-Abstract unavailable.
-
-### Reinterpreting the Special Theory of Relativity through Discrete Motion Theory
-
-Agona Apell · 2026-12-24 · OSF Preprints (OSF Preprints)
-
-DOI 10.31219/osf.io/6hzwb_v2 | openalex | License cc-by
-
-https://doi.org/10.31219/osf.io/6hzwb_v2
-
-Albert Einstein stated that whilst contemplating the riddles that led him to conceive the Special Theory of Relativity (STR), he became convinced that “time was suspect”. Based on that impression, he gave us the prevailing formalism and interpretation of relativity theory. Given the multiple riddles of relativity theory itself, we are compelled to propose that not time but our prevailing model of motion is suspect: i.e. motion is discrete but we perceive and treat it as continuous; so, theories that treat it as continuous are in need of re-interpretation through the lens of discrete motion. In our model of discrete motion, we propose that all subluminal velocities are derivatives of two fundamental velocities – specifically, elements of the set S = {c, 0}, where c is the velocity of light. Discrete motion, therefore, occurs by ephemeral flight and ephemeral pause: during ephemeral flight, particle speed is c, and during ephemeral pause, it is zero. Among our major findings is that kinetic energy does not exist at speed c because the ephemeral pause – i.e. the interval in which kinetic energy operates – vanishes. Accordingly, application of the kinetic energy formula at speed c is…
-
-### The Double Centroid Algorithm (Three-body Problem + Post-quantum Cryptography)
-
-Sergio Pérez Felipe · 2026-12-24 · OSF Preprints (OSF Preprints)
-
-DOI 10.31219/osf.io/3h8vr | openalex | License cc-by
-
-https://osf.io/3h8vr/download
-
-A Three-body problem approximation via trigonometry.
-
-### The double twisted bialgebra of finite decorated topologies
-
-Mohamed Ayadi · 2026-12-24 · Asian-European Journal of Mathematics
-
-DOI 10.1142/s1793557126501597 | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.5050556
-
-Abstract unavailable.
-
-### Moduli of non‐pure sheaves and contractions of Hilbert schemes
-
-Andres Fernandez Herrero, Svetlana Makarova · 2026-12-24 · Proceedings of the London Mathematical Society
-
-DOI 10.1112/plms.70247 | openalex | License cc-by
-
-https://onlinelibrary.wiley.com/doi/pdfdirect/10.1112/plms.70247
-
-We define certain stacks of rank 1 sheaves on a smooth projective variety, and show that they admit proper good moduli spaces. We offer several applications to contractions of subschemes inside Hilbert schemes of points. We construct a surgery diagram via non‐GIT wall‐crossing, and use the interpretation of the surgery as a fine moduli of sheaves to prove instances of Kawamata's DK hypothesis in this setting.
-
-### The structure of the double discriminant
-
-Theresa C. Anderson, Ufuoma V. Asarhasa, Adam Bertelli, Fabian Gundlach, Evan M. O’Dorney · 2026-12-24 · Bulletin of the London Mathematical Society
-
-DOI 10.1112/blms.70600 | openalex | License cc-by
-
-https://doi.org/10.1112/blms.70600
-
-For a polynomial , we study the double discriminant . This object has been well studied in algebraic geometry, but has been brought to recent prominence in number theory by its key role in the proof of the Bhargava–Van der Waerden theorem. We bridge the knowledge gap for this object by proving an explicit factorization: is the product of a square, a cube, and possibly a linear monomial. Our proof is entirely algebraic. We also investigate other aspects of this factorization.
+Mechanical localized modes generally retain exponentially decaying tails, whereas confinement to a single structural unit is difficult to achieve without resonators, flat‐band lattices or topological design. To address this need, an asymmetric linkage system is introduced in which geometry tunes a boundary mode from finite localization to its extreme limit. Each cell comprises two unequal rigid bars connected by a torsional spring and is described by one generalized coordinate. Linearization and coordinate transformation yield a tridiagonal model and closed‐form expressions for the edge mode frequency and spatial decay ratio. The analysis identifies the configurations supporting a singular edge mode at which its decay ratio vanishes, leaving only the boundary cell active in the linear regime. Simulations show near‐complete localization under finite‐amplitude excitation, and experiments reproduce the configuration‐dependent transition from bulk transmission to boundary confinement. These results establish a minimal and analytically tunable platform for mechanical localization.
 
 ### Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes
 

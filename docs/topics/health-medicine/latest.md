@@ -1,5 +1,595 @@
 # Health Medicine
 
+### Transcriptomics reveals that Yang-Yin-He-Xue-Jie-Du formula promotes anal fistula healing by regulating tryptophan metabolism
+
+Xi Wang, A-yue An, Yi Feng, Da-yong Feng, Zhi-yong Bai, Jing-Wen Wang, Chun-Hui Wang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.122107 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=122107&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E31C689B5A7EDA96F424C6C1AFA6630AAF2291D5A475F0F2C0
+
+Abstract unavailable.
+
+### Edukasi DAGUSIBU untuk Meningkatkan Pengetahuan Ibu-Ibu PKK tentang Pengelolaan Obat Keluarga di Desa Tulusbesar, Kabupaten Malang
+
+Kamaliyah Syakila, Putri Rasyikah, Elga Nuriya Lovendia, Theresa Ardining Zabrina, Dona Nurrachmawati, M. Yoen Rijalul Qur’an, Annisa Ditta Felrisqi, M. Ryan Hidayat et al. · 2026-12-27 · Aksi Kita: Jurnal Pengabdian kepada Masyarakat
+
+DOI 10.63822/aksikita.v2i6.6354 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/aksikita/article/view/6354
+
+Abstract unavailable.
+
+### Beyond comorbidity: Mental illness and metabolic dysfunction-associated steatotic liver disease
+
+Giuseppe Marano, Oksana Di Giacomi, Elena Lucia Valle, Senad Hasaj, Marianna Mazza · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.128218 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128218&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3E7074B26F11DE71ED1ACCB75B38539896217ED033417A00D
+
+Abstract unavailable.
+
+### Role of physical activity and weight reduction in the management of metabolic dysfunction-associated fatty liver disease: A review of current evidence
+
+Cristina Stasi, Ludovica Cardinali, Dafne Ferrari, Carlo Baldari · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.128145 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128145&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E39FACBE43C029EB6D0769EFDB1FFD13627B18843A99AF8F0E
+
+Abstract unavailable.
+
+### Beyond allocation: Comprehensive management of liver transplant candidates on the waiting list
+
+Raúl Fernández García, María Ángeles López Garrido, Carlos María Morales Garzón, María José Rodríguez Sicilia, Flor Nogueras López, Eduardo Redondo‐Cerezo · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.127349 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127349&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E309F0530DAD56167DEEA239C155D555D34129C0A7730092E0
+
+Abstract unavailable.
+
+### “Beyond steatosis”: A novel concept for emerging mechanisms of pemafibrate in metabolic dysfunction-associated steatotic liver disease
+
+Ryohei Tanigawa, Shizuya Yamashita, Hidenori Arai, Yuichiro Eguchi, Hirokazu Takahashi, Andrey Belous, Atsushi Nakajima · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.127225 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127225&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E31DC06A222249E0A6088027EA009AF7304C802D2120FBEBCD
+
+Abstract unavailable.
+
+### Composite ratios and indices of bilirubin and albumin in the clinical practice of liver disease
+
+Marwan S.M. Al-Nimer · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.126823 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126823&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E37604D5A4A36B8D051B756D92BAB5406AFC6E85200E07580E
+
+Abstract unavailable.
+
+### LC-Guard: An automated tool for assessing the critical view of safety in laparoscopic cholecystectomy
+
+Jie Zhang, Zhang Ji-hao, Yun-Xiuxiu Xu, Yanlong Cao, Kahaer Tuerxun, Hao Liao, Wei-Ao Sun, Xian-Yuan Wang et al. · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.126678 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126678&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3D0B56E17894675F5FACA554BC7CF82139F9B2A5BA9E6FCEE
+
+Abstract unavailable.
+
+### Multicellular liver organoids for modeling fibrogenesis in metabolic dysfunction-associated steatohepatitis: Biological insights, current limitations, and translational perspectives
+
+Zi-Hao Wang · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.126477 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126477&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E332F0394B6F23D5DA8FDB7BD34850A818EAAC61105880789F
+
+Abstract unavailable.
+
+### Gallstone ileus with transient pancreatic enzyme elevation: A case report and review of literature
+
+Xiao-Mao Gao, Yun-Fei Zhi, Ji Li, Hong Yang, Zuo-Yan Wu, Hui Xu · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.126350 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126350&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3BCAE2233BF454F61323C97ED98AAFF035A9C3FAD4AD23E19
+
+Abstract unavailable.
+
+### Lipid-mediated immune reprogramming in cirrhosis-associated immune dysfunction: Mechanisms and therapeutic opportunities
+
+Si-Rui Wan, Yang Song, Zeng Zhang, Pei Hao, Qing-An Xia, Kun Xia · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.126138 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126138&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E33762FDF69741D2D3AC3732EBAB684E69ED71E508F955F54A
+
+Abstract unavailable.
+
+### Gallbladder carcinoma: Current advances in molecular pathogenesis, biomarker discovery and precision medicine
+
+Surbhi Tripathi, Bhargab Kalita, Anubhav Pandey, Mahendra Singh Rajput, Amit Kumar Dinda, Ashish Kumar Vyas · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.126114 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126114&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E30B1FB3615C056516EB53DAD16A2151E5AD140DBAAA3E551A
+
+Abstract unavailable.
+
+### Primary care perspectives on the diagnosis and management of metabolic dysfunction-associated steatotic liver disease: A cross-sectional survey
+
+Jeevin Singh Sandhu, Muskaan Sandhu, Amitoj Randhawa, Kyrsten Valentine, Kinnari Modi, Ashwini P. Mehta, Mangesh R. Pagadala, Parvez Mantry · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.125668 | openalex | License cc-by-nc
+
+https://doi.org/10.4254/wjh.125668
+
+Abstract unavailable.
+
+### Potential roles of aromatic hydrocarbon receptors and tryptophan metabolism in alleviating liver inflammation and immune imbalance in acute-on-chronic liver failure rats
+
+Ge Zhang, Jing Li, Ruyi Zhang, Qing Lan, Jianlong Dong, Aili Wang, Yujie Quan, Weirong Wang et al. · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.125600 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125600&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36A5CF50C3B36390334D7BADDA28B09593ADC41B1F321696C
+
+Abstract unavailable.
+
+### Weighted gene co-expression network of tumor and normal liver transcriptomes identifies prognostic signature in hepatocellular carcinoma
+
+Junlong Wang, Linda L. Wong, Jian-Min Yuan, Jaideep Behari, Scott K. Kuwada, Shaoqiu Chen, Li Ma, You-Ping Deng et al. · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.125493 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125493&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E39D65BE8C0149E2012EDCD76921B967CB93A7A42FA3031AB1
+
+Abstract unavailable.
+
+### Simple maneuver for suprahepatic vena cava anastomosis in rat liver transplantation
+
+Yongfeng Chen, Jiabin Zhang, Guoyong Chen, Shaotang Zhou · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.125236 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125236&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3F669FA742D96AD061A4654B33E5466AAECE622CE96DD4D44
+
+Abstract unavailable.
+
+### When the gut speaks, the liver listens: Pathogenesis, diagnostic spectrum, and artificial intelligence guided interventions in colitis-associated hepatopathies
+
+Roobee Garla, Tanvi Sharma, Monika Sharma, Naveen Kaushal · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.124890 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124890&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A3C3A60ABFA4D446004809510507A923D6E56BAA6F178A1B
+
+Abstract unavailable.
+
+### Frailty in metabolic dysfunction-associated steatotic liver disease: A cardio-hepatic-geriatric perspective on the liver-muscle-heart axis
+
+Thang Viet Luong, Hung Minh Vu, Kim Yen Nguyen, Phuoc Le Huu, Hung Tran Xuan, Hai Nguyen Ngoc Dang, Duong Hung Tran, Bich Ngoc Hoang Thi · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.124889 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124889&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E31CE3DD48704D01800FE01B0A1A51568E820E125A8B840801
+
+Abstract unavailable.
+
+### Lymphangiogenesis-related prognostic gene signature for hepatocellular carcinoma identified by integrative multi-omics and causal inference
+
+Jiao Li, Cui Deng, Si-Min Zhang, Chi Ma, Yan-Fang Wei, Zheng-Deng Li, Xue Su, Juan Yang et al. · 2026-12-27 · World Journal of Hepatology
+
+DOI 10.4254/wjh.124343 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124343&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E31BA9FC023293402758296E62B01A4EC3307E1B1CB35EE333
+
+Abstract unavailable.
+
+### Modified umbilical fascial closure vs non-closure after laparoscopic cholecystectomy: A retrospective historical cohort study
+
+Ling-Chi Chen, Ping Guo · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.129393 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=129393&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E38C732DC5AE6A9C8C12D1C2A3A82F67C53FF8FFF222D194E5
+
+Abstract unavailable.
+
+### Symptom clusters and quality of life in patients with an ostomy after rectal cancer surgery: A cross-sectional study
+
+Qian Zhang, Zu-Jing Wang, Yu Ma, Chao Gu, Lihong Yang, Wei Shen · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.129333 | openalex | License cc-by-nc
+
+https://doi.org/10.4240/wjgs.129333
+
+Abstract unavailable.
+
+### Association of preoperative endoscopic ultrasound assessment with outcomes of endoscopic resection for gastrointestinal subepithelial lesions
+
+Qin-Fang Wu, Zhi-Quan Huang, Zhi-Hong Yu, Lan Huang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.127270 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127270&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3532D7B2CC5D3389A6F07F43A714BDD068A31D6F620F5D0E0
+
+Abstract unavailable.
+
+### Large-bowel obstruction during oral bowel preparation for stenosing low rectal adenocarcinoma: A case report and review of literature
+
+WenYang Liu, Kun-miao ZHANG, Muwen Qu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126910 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126910&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3D419629994E080BA2F27879D1A9CAD482B722D6A00F95A66
+
+Abstract unavailable.
+
+### Single-incision plus one-port laparoscopic splenectomy, pericardial devascularization, and hepatectomy for cirrhotic portal hypertension: A case report
+
+Fang-Ze Weng, Zhi Zheng, Xiao Chao-wen, Ri-Xin Zhang, Chong-Wei Yang, Pi‐Xiao Wang, Ling Zhu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126626 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126626&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3101AAA1F0529A4E98A2B059B2C89E508CDA1AFC41B4E3462
+
+Abstract unavailable.
+
+### Continuous glucose monitoring-guided perioperative glycemic management and time-in-range threshold in type 2 diabetic laparoscopic cholecystectomy
+
+Hai-Xia Qin, Jing Lv, Rui-Jie Bian, Xuri Wu, Chen-Minjie Feng, Xin-Yi Bai, Junxiang Liu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126422 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126422&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E380ECFCAFDB7C519EC388245002EFA3610F159AA48D1743CF
+
+Abstract unavailable.
+
+### Management of acute necrotizing pancreatitis: Current evidence, controversies and future perspectives
+
+Matteo Matteucci, Riccardo Masserano, Daniele Tesoro, Andrea Colombo, Luca Portigliotti, Giampaolo Formisano, Paolo Pietro Bianchi · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126411 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126411&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3F9AD8906E0CDEF21FAA593433B91CEBD66DCD6241EC5EA14
+
+Abstract unavailable.
+
+### Postoperative morbidity after cytoreductive surgery and hyperthermic intraperitoneal chemotherapy for peritoneal surface malignancies: A comprehensive complication index-based study
+
+Serdar Gümüş, İbrahim Coğal, Muhammet Mustafa Alcin, İshak Aydın, Uğur Topal, Orçun Yalav, Cem Kaan Parsak · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126320 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126320&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E316F4C539E2FC8FBA6E20F3254C9115716722902652EDA908
+
+Abstract unavailable.
+
+### Sequential computed tomography angiography and computed tomography enterography suggesting an inverted Meckel’s diverticulum in recurrent gastrointestinal bleeding: A case report
+
+Linxi Lv, Xinxin Yang, Junyu Ying, Xiaoke Wu, Lei Pu, Xiaodong Chen, Qiantong Dong, Jun Cheng et al. · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126280 | openalex | License cc-by-nc
+
+https://doi.org/10.4240/wjgs.126280
+
+Abstract unavailable.
+
+### Risk-adapted organ preservation in gastrointestinal cancer surgery
+
+Xin Du, Xiao-Tong Zhang, Yan Jiao, Bin Zhang, He-Lei Wang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126223 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126223&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3C2A234C1ED90F25370D8B539C9159E2693A528E7C889CC34
+
+Abstract unavailable.
+
+### Neoadjuvant therapy for hepatocellular carcinoma: Evolving multimodal strategies and unresolved clinical challenges
+
+Yi Zhou, Yan Guan, Zhi-Yong Huang, Zun-Yi Zhang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126217 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126217&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E386261AC4E3D362657D37D3C29D23CD3ACB2BD327E7CB283E
+
+Abstract unavailable.
+
+### Perineural invasion in colorectal cancer surgery: From pathological finding to perioperative decision support
+
+Si-Jie Tang, Zi-Han Lin, Chang-Yue Liang, Yandong Miao, Jie Gu, Si-Xiang Lin · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126127 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126127&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3D9915F24262D77CD8050063E4F125041F512F8B967B559EE
+
+Abstract unavailable.
+
+### Transvaginal natural orifice specimen extraction after subtotal colectomy in situs inversus totalis with slow-transit constipation: A case report
+
+Si-Yuan Wang, Wei Wang, Xin Liu, Yang Yang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126075 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126075&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E356647490FDB546F507CF99ADAABD9C16351BF0765CFD1BA0
+
+Abstract unavailable.
+
+### Difficult laparoscopic cholecystectomy: From risk prediction to safe bailout decision-making
+
+Rahman Şenocak, Şahin Kaymak, Ali Kagan Coskun · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.126010 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126010&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3E019ADE054F16E55A4FE7B42059FEAEDEDA19BBF704DB855
+
+Abstract unavailable.
+
+### Migrated fish bone causing ileal perforation and distal colonic impaction: A case report
+
+Jing Yu, Qing Teng, Min Li, Qi Wang, Lei Gong, Long Qin, Xiangzhi Qin, Zhen-Bing Lv et al. · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125984 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125984&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E30D03E736AE336B46E3A02D29D06016997A493D087157B247
+
+Abstract unavailable.
+
+### Nomogram for predicting recurrent bleeding risk in patients with viral hepatitis-related cirrhosis in China
+
+Jian Zhang, 关新, Jian jian An, Ran Zhang, Xin Li, Wei Li · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125870 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125870&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E30110228AC36427C3EE51C61449E5EB9BF36E82B79936728C
+
+Abstract unavailable.
+
+### Single-port plus two additional ports robot-assisted distal gastrectomy using the Chinese-developed KangDuo SR2000 system: A case report
+
+Wen-Hao Xia, Si-Yue Yu, Chuan Jiang, Dan Wu, Ji Ma, Peng-Fei He, Hong-Tao Xu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125854 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125854&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36659C8398D6505A94964DF4473556CAF50A8E243C186885F
+
+Abstract unavailable.
+
+### Risk factors for recurrence of common bile duct stones after endoscopic retrograde cholangiopancreatography
+
+Bo-Lang Tu, Chun-Lin Jiang, Ru-Yu Zhang, Yi-Jun Liu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125717 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125717&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E351BBC8896A479FB3167242205E46D01072706C2C79893BDA
+
+Abstract unavailable.
+
+### Single-center and internally validated nomogram for predicting prolonged postoperative ileus following radical resection of distal gastric cancer
+
+Yong-Shuai Huang, Yang Chen, Huan Liu, Zhu Liu, Zhen-Dong Zhu, Yu-Jie Feng, Lei Yang, Shigang Guo · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125646 | openalex | License cc-by-nc
+
+https://doi.org/10.4240/wjgs.125646
+
+Abstract unavailable.
+
+### Hypoxia-biofilm-immunometabolism axis in cryptoglandular anal fistula: An integrated pathophysiological and therapeutic paradigm
+
+Chuang Wu, Ling-Yi Tang, Yun-Lin Jiang, Zhen-Yi Wang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125604 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125604&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3F9BE56B3351516A7E2F9241CFAC89DFDAAEBE82E54F16921
+
+Abstract unavailable.
+
+### Preoperative computed tomography-based upper abdominal metrics associated with clinically relevant delayed gastric emptying after pancreaticoduodenectomy
+
+Peng Duan, Xin-Rui Li, Zhi-Xin Huang, Yang Cheng, Tianhao Zhang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125601 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125601&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A0BAD9EF41EE765A5B2014E3005AFFCD558A96EF3C8D32BC
+
+Abstract unavailable.
+
+### Fistula excision and anal sphincter reconstruction versus fistulectomy for cryptoglandular anal fistula: Efficacy and functional outcomes
+
+Hui-Ting Zhu, Yu-Yang Qian, Hao-Yue Zhang, Hong-Hao Wu, Yaqiu Miao, Hai-Feng Zong, 暨玲, Kang Ding et al. · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125216 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125216&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3ACD0B571A1DFD53751F300D490C624E84942EDD920668D97
+
+Abstract unavailable.
+
+### Access before cannulation: Stage-based failure patterns during unsuccessful endoscopic retrograde cholangiopancreatography in Billroth II anatomy
+
+Yong-Bin Deng, Yu‐Chieh Weng, He-Qing Chen, Han-Xu Zhuang, Hui Pu, Yong Xu, De-Jin Zhong, Wei‐Ting Chen et al. · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125027 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125027&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3984641480E29A76BAC5E2F669468B0341C4EF87D9205827B
+
+Abstract unavailable.
+
+### Efficacy and safety of eyeMAX insight-assisted endoscopic retrograde appendicitis therapy combined with traditional Chinese medicine
+
+Yun-Tao Sun, Jiang Cheng-wen, Ai-Bin Zhang, Chao Su, Haitao Liu, Jia-Zhan Wang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.125007 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125007&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36321B600B6A85C51DCC5E1407ABBAFC46BFCA9B927BA5CDB
+
+Abstract unavailable.
+
+### Subtotal colectomy with antiperistaltic cecorectal anastomosis for slow-transit constipation: Side-to-side vs end-to-side
+
+Zhi-Biao Mei, Xuke Liu, Yong-Li Cao, Shen Tian, Qingli Liu, Shi-You Xu, Jiang-fan MA, Dong Wei · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.124976 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124976&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3C6E224A7005E47B6DD3F3F127A111FC6C2E13E3E8599FD57
+
+Abstract unavailable.
+
+### Field cancerization and the field dissection concept in gastric cancer: A review article with a novel perspective
+
+Kayra Cangoz, Hikmet Pehlevan-Özel, Mesut Tez · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.124926 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124926&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E33F9AC68699D8E2CE0904454225C2FDA005495E219905B084
+
+Abstract unavailable.
+
+### Retrospective real-world comparison of electroacupuncture, metoclopramide, and omeprazole for postoperative gastroparesis syndrome
+
+Cui-Cui Shen, Wei-Bo Shen, Zhou Yu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.124687 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124687&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3BF3197BDE14E068A47AD886CE00E0C3FC554132F8D0730E1
+
+Abstract unavailable.
+
+### Association between pathological tumor regression and initial recurrence patterns after neoadjuvant chemotherapy for gastric cancer
+
+Fei-Yu Meng, Zheng-Hao Hao, Rui Deng, Ming Cai, Ru-Peng Zhang, Ji-Long Yang, Jing‐Yu Deng · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.124347 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124347&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E38D0D88A088F4FBA4962E3945F76DBA8DF9E1D94F72EE9FDC
+
+Abstract unavailable.
+
+### Outcomes of pancreaticoduodenectomy from a single oncology center with an emphasis on standardized surgical technique
+
+Vaia‐Aliki Rompou, Nikolaos Tasis, Aikaterini Leventi, Dimitrios P. Korkolis · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.124303 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124303&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A3735767711083CF56E8D95BB50EFA1E30D3D28A2978781B
+
+Abstract unavailable.
+
+### Effect of enhanced recovery after surgery in the perioperative period of grade III–IV complex colorectal cancer surgery
+
+Xing Gao, Jia-Lin Ge · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.123942 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123942&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E35E9DEACB5673F9C0F60F9E8906175216638C6381EACF52AC
+
+Abstract unavailable.
+
+### Safety and efficacy of 125 I radioactive seed strand implantation combined with transjugular intrahepatic portosystemic shunt for portal hypertension accompanied by portal vein tumor thrombus
+
+Zhenhua Fan, Zhendong Yue, Lei Wang, Yi-Fan Wu, Yu Zhang, Qi-Mei Li, Dong-Fang Liu, Xiuqi Wang et al. · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.123917 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123917&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A5B2F684E8344B1C41BE321473C074B5B22B47E5DF1E1977
+
+Abstract unavailable.
+
+### Clinical efficacy of laparoscopic liver resection for primary liver cancer and analysis of prognostic factors
+
+Yi Deng, Jun Pan, Hai-Yun Shu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.123831 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123831&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36D3CA319DDEE355EB38F93FD6BA9C9CB747A4ADC1DA578C7
+
+Abstract unavailable.
+
+### Analysis of the efficacy and safety of ultrasound-guided transversus abdominis plane block in surgery for children with acute appendicitis
+
+Xiao-Yan Zhou, Ying Han, Shuo-Xiong Wu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.123680 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123680&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3B184E55DF831B31C8B8B4D6CADAD86EB086C9A090C1A6222
+
+Abstract unavailable.
+
+### Impact of goal-directed fluid therapy under anesthesia on postoperative gastrointestinal function and nursing workload in gastric cancer surgery
+
+Xue Wang, Ju-Ya Rao, Yu Liu, Minghua Ma · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.123658 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123658&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3CB245B612A6B3C43FFADDBC4014D5F86DDADE24C0904A162
+
+Abstract unavailable.
+
+### Impact of enhanced nursing care on negative emotions, complications and quality of life in colorectal cancer stomas
+
+Min Qi, Xiu-Zhen Mao, Li Hua · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.123289 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123289&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3553AFDD914891A69CBF761ED730D9A350FD593F957B942B4
+
+Abstract unavailable.
+
+### Preoperative multiphase contrast-enhanced computed tomography-based nomogram for predicting extramural venous invasion in gastric cancer: A retrospective study
+
+Bijing Lin, Li Fu · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.123246 | openalex | License cc-by-nc
+
+https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123246&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E35F567A5A628C41A20B7EA37D6648E971904514BD3F5E0AD7
+
+Abstract unavailable.
+
+### Influence of early enteral nutrition support after gastric cancer surgery on gastrointestinal function recovery: A single-center retrospective study
+
+Jin Gan, Yu Xiong, Ri-Wei Wang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+
+DOI 10.4240/wjgs.122857 | openalex | License cc-by-nc
+
+https://doi.org/10.4240/wjgs.122857
+
+Abstract unavailable.
+
+### Protective effects of selenium against rotenone-induced nephrotoxicity in rats: associations with oxidative stress, mitochondrial-related signaling, and apoptosis
+
+Walaa G. Farag, Asmaa A. Kamal, Nashwa Maghraby, Marwa Kh. Mohammed · 2026-12-27 · Assiut Veterinary Medical Journal/Maǧallaẗ Asyūṭ al-ṭibiyyaẗ al-baytariyyaẗ
+
+DOI 10.21608/avmj.2026.514195.2226 | openalex | License cc-by
+
+https://doi.org/10.21608/avmj.2026.514195.2226
+
+Rotenone (Rot), a widely used pesticide, is well known for its neurotoxicity; however, its nephrotoxic potential remains insufficiently explored. Rot-induced toxicity has been associated with mitochondrial dysfunction, excessive reactive oxygen species (ROS) generation, and activation of apoptosis. Therefore, this study investigated the potential nephroprotective effects of selenium (Se), with a focus on its association with oxidative stress, mitochondrial-related pathways, and apoptosis. Forty male adult albino rats were randomly assigned into four groups: control, Se, Rot-treated, and Rot+Se-treated groups. After 30 days, renal function biomarkers, oxidative stress parameters, histopathological changes, and gene expression levels of SIRT1, PGC-1α, and Nrf2 were assessed, along with apoptotic markers (cytochrome c and caspase-3). Rot administration resulted in significant renal dysfunction, oxidative stress, and tissue damage, accompanied by decreased expression of SIRT1, PGC-1α, and Nrf2 and increased apoptotic markers. Se supplementation significantly attenuated these effects, improving renal function, restoring antioxidant balance, and reducing histological alterations. These…
+
+### Satu Standar Ukur: Edukasi Talent Scouting bagi Pelatih National Paralympic Committee Indonesia (NPCII) Kabupaten Kudus
+
+Afif Bayu Eko Prasetyo, Sartono Sartono, Diyono Diyono, Mu’adz Mu’adz, Oktavy Budi Kusumawardhani · 2026-12-26 · I-Com: Indonesian Community Journal
+
+DOI 10.70609/icom.v6i4.12081 | openalex | License cc-by
+
+https://doi.org/10.70609/icom.v6i4.12081
+
+Ketepatan seleksi bakat atlet disabilitas bergantung pada mutu data tes, dan mutu data itu ditentukan oleh pemahaman pelatih sebagai penguji di lapangan. Permasalahan mitra di National Paralympic Committee Indonesia (NPCII) Kabupaten Kudus berupa belum dipastikannya keseragaman pemahaman pelatih tentang prosedur baku tes talent scouting sebelum diterapkan pada atlet. Kegiatan pengabdian ini bertujuan meningkatkan pemahaman 10 pelatih NPCI Kabupaten Kudus tentang prosedur tes talent scouting yang meliputi antropometri, koordinasi dan persepsi kinestetik, biomotor, serta kapasitas aerobik. Metode yang digunakan adalah sosialisasi dan edukasi tatap muka dengan pre-test dan post-test identik (10 soal pilihan ganda), dan peningkatan pemahaman dianalisis dengan N-Gain. Rerata skor naik dari 54,00 menjadi 85,00 dan seluruh peserta meningkat. Rerata N-Gain sebesar 0,70 (69,50%) termasuk kategori sedang atau cukup efektif. Peningkatan absolut relatif seragam (sekitar 31 poin) sehingga peserta berpengetahuan awal rendah belum menyamai penguasaan peserta lainnya. Edukasi satu sesi efektif secara moderat dan perlu dilanjutkan dengan pendampingan berjenjang serta latihan praktik lapangan.
+
+### Penguatan Literasi Kesehatan Perempuan melalui Edukasi Pencegahan Anemia: Kolaborasi Dosen dan Mahasiswa KKN Berbasis Komunitas
+
+Cindra Glorya Songli, Hermi Oppier, Asriel Asriel, Melvin Nifaan, Virgin Aidin Reawaruw · 2026-12-26 · I-Com: Indonesian Community Journal
+
+DOI 10.70609/icom.v6i4.12016 | openalex | License cc-by
+
+https://doi.org/10.70609/icom.v6i4.12016
+
+Anemia merupakan salah satu permasalahan kesehatan masyarakat yang masih menjadi perhatian, khususnya pada perempuan usia reproduktif. Rendahnya pengetahuan mengenai penyebab, faktor risiko, dampak, dan upaya pencegahan anemia dapat mempengaruhi kesadaran serta perilaku kesehatan perempuan. Kegiatan ini bertujuan memberikan edukasi kesehatan sekaligus mengidentifikasi tingkat pengetahuan mengenai anemia pada anggota perempuan Angkatan Muda Gereja Protestan Maluku (AMGPM) Ranting Ebenhaezer, Elim, dan Maranatha di Kelurahan Namasina, Kabupaten Maluku Tengah. Kegiatan dilaksanakan pada 31 Oktober 2026 melalui kolaborasi dosen dan mahasiswa Kuliah Kerja Nyata (KKN) menggunakan pendekatan edukasi kesehatan berbasis komunitas. Metode pelaksanaan meliputi persiapan materi, sosialisasi, diskusi dan tanya jawab, serta evaluasi pengetahuan menggunakan kuesioner setelah kegiatan (post-test). Jumlah peserta yang dievaluasi sebanyak 11 orang. Hasil pelaksanaan kegiatan PkM menunjukkan skor pengetahuan rata-rata sebesar 84,73, dengan skor tertinggi 96 dan terendah 64. Sebanyak 10 peserta (90,9%) memiliki tingkat pengetahuan kategori baik, sedangkan satu peserta (9,1%) berada pada kategori…
+
 ### Lifelong learning as a pathway to health literacy among adults in North Macedonia: A literature review and policy analysis
 
 Sumea Ramadani, Elena Rizova · 2026-12-26 · Balkan Research Journal
@@ -20,6 +610,16 @@ https://academia.edu.pk/index.php/Journals/article/download/1421/2326
 
 The aim of the study was to determine the impacts of individualized strength and mobility training program on physical performance among gym adepts. The increasing awareness of the synergistic effect of muscular strength and joint mobility on physical performance has pointed to the shortcomings of the classic training model that is used in most gym settings, which tend to focus on these two elements separately. This kind of separation can result in inefficiency in movement, a decreased range of motion, and increased risk of injury. This study was a study of the results of an integrated training program that incorporated strength training and specific mobility training in one structured program. A total of 30 male gym adepts between the ages of 25 and 40 years took part in the research. None of the participants was previously exposed to any structured resistance training. Standardized strength and mobility tests were used as baseline testing, and then a personalized training program was introduced depending on the movement limitations and strength capacity of the individuals. The intervention was based on the following key areas of performance such as muscular strength, endurance,…
 
+### PENGARUH PEMBERIAN SEDIAAN SNEDDS EKSTRAK ETANOL DAUN MURBEI (Morus alba L.) TERHADAP KADAR GLUKOSA PADA TIKUS PUTIH JANTAN (Rattus norvegicus)
+
+Aisa Dinda Mitra, Henityo Agung Asadi, Salsabila Aulia Putri S. · 2026-12-26 · Jurnal Ilmu Kesehatan &amp; Kebidanan Nusantara
+
+DOI 10.62710/4x72f542 | openalex | License cc-by-nc-sa
+
+https://doi.org/10.62710/4x72f542
+
+Abstract unavailable.
+
 ### Spatial Distribution and Annual Hotspot Analysis of Dengue Cases in Rattaphum District, Songkhla Province, Thailand Using Geographic Information Systems
 
 N. Tippayanate, J. Som-ard, W. Muttitanon, Y.H. Chemin · 2026-12-26 · International Journal of Geoinformatics
@@ -29,6 +629,126 @@ DOI 10.52939/ijg.v22i12(a).5340 | openalex | License cc-by
 https://doi.org/10.52939/ijg.v22i12(a).5340
 
 Dengue fever remains a recurrent arboviral threat across Southern Thailand, characterized by localized transmissions that challenge conventional vector surveillance. This retrospective spatial epidemiological investigation analyzed the geographic distribution, spatial density concentrations, and localized cluster dynamics of 736 geocoded confirmed dengue cases reported in Rattaphum District, Songkhla Province, Thailand, across a ten-year window from 2016 to 2025 [1] and [2]. Spatial disease intensity was mapped using Kernel Density Estimation (KDE; Quartic kernel, 1,200 m bandwidth, 30 m x 30 m grid resolution) with boundary buffer correction [13] and [14]. Global spatial autocorrelation was evaluated across subdistricts using annual Global Moran's I (inverse-distance spatial weights, 3,500 m cutoff threshold, 999 Monte Carlo permutations) [15], whereas micro-scale localized clusters of reported dengue incidence were detected using Anselin's Local Indicators of Spatial Association (LISA) with False Discovery
+
+### SURUNKALI GENERALIZATSIYALASHGAN PARODONTITDA OG'IZ BO'SHLIG'I MIKROBIOTSENOZINING XUSUSIYATLARI VA SO'LAK BIOMARKERLARINING ROLI
+
+Baxtiyorjon Usmonov, Baxtibek Nurmatov · 2026-12-26 · TIBBIYOT TA’LIMI VA INNOVATSIYALARI
+
+DOI 10.5281/zenodo.25639397 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639397
+
+Dolzarbligi: bemorlarda og'iz bo'shlig'ining mahalliy himoya omillari va mikrobiotsenozi o'zgarib, parodont yallig'lanish-destruktiv jarayonining og'irlashishiga olib kelishi mumkin. Maqsad: surunkali generalizatsiyalashgan parodontitli (SGP) bemorlarda so'lak va parodontal cho'ntak mikrobiotsenozi hamda so'lak biomarkerlarining xususiyatlarini o'rganish. Material va usullar: 2023–2026-yillarda 30–55 yoshli 60 nafar SGP bemori (engil va o'rta og'irlikda — 30 tadan) va 20 nafar sog'lom shaxs tekshirildi; klinik, mikrobiologik (miqdoriy ekma, lg KOE/ml), immunologik va sitokin (TNF-α, IL-1β, IL-8, IL-10) usullar qo'llanildi. Natijalar: parodontit og'irligi ortishi bilan majburiy anaeroblar umumiy soni 6,90±0,1 dan 4,93±0,19 lg KOE/ ml gacha kamaydi (p EN Background: local oral defence factors and the oral microbiocenosis are altered, which may aggravate the inflammatory-destructive process in the periodontium. Objective: to study the microbiocenosis of saliva and periodontal pockets and salivary biomarkers in patients with chronic generalized periodontitis (CGP). Materials and methods: in 2023–2026, 60 CGP patients aged 30–55 years (30 mild and 30 moderate) and 20 healthy subjects…
+
+### КЛИНИКО-МИКРОБИОЛОГИЧЕСКИЕ ОСОБЕННОСТИ ХРОНИЧЕСКОГО ГНОЙНОГО ДАКРИОЦИСТИТА И ОЦЕНКА ЭФФЕКТИВНОСТИ ЕГО КОМПЛЕКСНОГО ЛЕЧЕНИЯ
+
+Абдурахмонович Аброржон · 2026-12-26 · TIBBIYOT TA’LIMI VA INNOVATSIYALARI
+
+DOI 10.5281/zenodo.25639356 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639356
+
+Хронический гнойный дакриоцистит сопровождается постоянным слезотечением, гнойным отделяемым, дискомфортом в области внутреннего угла глаза и риском повторных воспалительных эпизодов. Цель исследования — изучить клинико-микробиологические особенности хронического гнойного дакриоцистита и оценить результаты различных подходов к его хирургическому лечению у пациентов Ферганской области. В исследование включены 132 пациента с хроническим гнойным дакриоциститом. В исследуемой выборке преобладали женщины — 91 (68,9%). Положительный результат микробиологического исследования получен в 107 (81,1%) случаях. Наиболее часто выявлялись представители рода Staphylococcus — 50 (37,9%) случаев. Через 6 месяцев функциональная эффективность лечения составила 83,3% в первой группе и 93,9% во второй (p = 0,043). Средняя выраженность слезотечения по шкале Munk снизилась до 0,8±0,1 и 0,4±0,1 балла соответственно. EN Chronic purulent dacryocystitis is characterized by persistent tearing, purulent discharge, discomfort in the area of the medial canthus, and a risk of recurrent inflammatory episodes. The aim of this study was to examine the clinical and microbiological features of chronic purulent…
+
+### КЛИНИКО-МОРФОЛОГИЧЕСКАЯ ХАРАКТЕРИСТИКА ИЗМЕНЕНИЙ КРОВИ ПРИ АРТЕРИАЛЬНОЙ ГИПЕРТЕНЗИИ И ИНФАРКТЕ МИОКАРДА
+
+Умид Усмонжон угли Мирзаев · 2026-12-26 · TIBBIYOT TA’LIMI VA INNOVATSIYALARI
+
+DOI 10.5281/zenodo.25639312 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639312
+
+В статье рассматриваются особенности морфофункциональных изменений периферической крови при артериальной гипертензии и остром инфаркте миокарда. Целью исследования явилось определение особенностей морфологических и лабораторных изменений крови у пациентов с артериальной гипертензией и острым инфарктом миокарда, а также выявление взаимосвязи между выраженностью гемореологических нарушений и клиническими показателями сердечно-сосудистого поражения. В исследование включены 160 человек из Ферганской области. В исследуемой выборке у пациентов с инфарктом миокарда отмечалось увеличение RDW-CV до 14,9±0,19% и MPV до 11,4±0,18 фл по сравнению с пациентами с изолированной артериальной гипертензией (13,8±0,16% и 10,1±0,15 фл соответственно; p &lt; 0,001). При инфаркте миокарда наблюдалось более выраженное повышение уровня лейкоцитов (10,8±0,42×10⁹/л), фибриногена (4,8±0,15 г/л) и С-реактивного белка (28,6±2,10 мг/л), что характеризует усиление системной воспалительной реакции. EN This article examines the morphofunctional changes in peripheral blood associated with arterial hypertension and acute myocardial infarction. The study aimed to identify specific morphological and laboratory blood…
+
+### КЛИНИКО-НЕЙРОФИЗИОЛОГИЧЕСКИЕ МАРКЕРЫ НАРУШЕНИЙ СНА У ДЕТЕЙ С СИНДРОМОМ ДЕФИЦИТА ВНИМАНИЯ И ГИПЕРАКТИВНОСТИ: ВЗАИМОСВЯЗЬ С ПОКАЗАТЕЛЯМИ ОБМЕНА ЖЕЛЕЗА И ЖЕЛЕЗОДЕФИЦИТНОЙ АНЕМИЕЙ
+
+Ahmedovich Ermatov Farhod · 2026-12-26 · TIBBIYOT TA’LIMI VA INNOVATSIYALARI
+
+DOI 10.5281/zenodo.25639280 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639280
+
+Особое внимание в последние годы уделяется изучению взаимосвязи нарушений сна с дефицитом железа и железодефицитной анемией (ЖДА). Железо участвует в процессах нейромедиаторного обмена, миелинизации нервных волокон и регуляции дофаминергической системы. Цель исследования — изучить клинико-нейрофизиологические особенности нарушений сна у детей с СДВГ и определить характер их взаимосвязи с показателями обмена железа и наличием железодефицитной анемии. В исследование включены 132 ребёнка в возрасте 6–12 лет с СДВГ. Оценивали характер нарушений сна, клиническую выраженность симптомов СДВГ, показатели общего анализа крови, концентрацию гемоглобина, сывороточного ферритина и сывороточного железа. Для объективной оценки структуры сна предусматривалось проведение ночной полисомнографии. Статистическую обработку планировалось выполнять с использованием критерия Стьюдента, корреляционного анализа Пирсона и оценки уровня статистической значимости. В результате исследования нарушения сна выявлены у 87 (65,9%) детей. Признаки железодефицитной анемии зарегистрированы у 34 (25,8%) обследованных, а снижение запасов железа без анемии — у 29 (22,0%). У детей с ЖДА отмечались более низкие…
+
+### MATHEMATICAL MODELING AND ROC ANALYSIS OF MULTIPARAMETRIC INTEGRAL INDICES IN THE DIFFERENTIAL DIAGNOSIS OF OBSTETRIC THROMBOTIC MICROANGIOPATHIES
+
+Zulola Radjabova · 2026-12-26 · TIBBIYOT TA’LIMI VA INNOVATSIYALARI
+
+DOI 10.5281/zenodo.25639107 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25639107
+
+Objective: To develop integral severity indices for obstetric thrombotic microangiopathies (TMAs) and evaluate their differential diagnostic accuracy. Methods: Z-standardization of 10 clinical, laboratory, Doppler, and genetic markers, ROC analysis (4-, 7-, and 10-component models), and binary logistic regression were performed. Results: All models completely discriminated normal pregnancy from TMAs (AUC = 1.000; basic index cut-off — 100% sensitivity and specificity). Within the pathology group, only the 10-component index was informative, differentiating preeclampsia from HELLP syndrome (AUC = 0.806; cut-off +1.85) and preeclampsia from catastrophic APS (AUC = 0.862; cut-off +2.50). Conclusions: Z-standardization eliminates marker multicollinearity, and the 10-component index provides accurate nosological verification of gestational TMAs. RU Цель: разработать интегральные индексы тяжести акушерских тромботических микроангиопатий (ТМА) и оценить их дифференциально-диагностическую точность. Методы: проведены Z-стандартизация 10 клинико-лабораторных, допплерометрических и генетических маркеров, ROC-анализ (4-, 7- и 10-компонентные модели) и бинарная логистическая регрессия.…
+
+### Mental Health Screening Results Using the Self Reporting Questionnaire 29 Among Pregnant Women
+
+Maria Floriana Ping, Fransiska Novita Sari, Rifaatul Laila Mahmudah, Elfina Natalia · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.4039 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.4039
+
+Abstract unavailable.
+
+### Exploring High School Students’ Perceptions of Reproductive Health in the Digital Age : a Qualitative Study
+
+Fathiyah Aulia Mumtaz, Laily Hanifah, Lusyta Puri Ardhiyanti · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3982 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3982
+
+Abstract unavailable.
+
+### Polyphenol-Rich Tamarillo Improves Postprandial Glycemic Control in Diabetic Rats Experimentally
+
+Ketut Lilik Arwati · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3961 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3961
+
+Abstract unavailable.
+
+### Comparison of Naïve Bayes and Random Forest Algorithms in Dengue Hemorrhagic Fever Classification
+
+Tria Fitri Utami, Syafri Arlis, Musli Yanto · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3948 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3948
+
+Abstract unavailable.
+
+### A Comparison of K-Means and K-Medoids Algorithms for Clustering ECG1 Interval Features
+
+Yennimar Yennimar, Enziel Enziel Saputra Dohude, Reza Alfayetd, Alexandro Binsar · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3938 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3938
+
+Abstract unavailable.
+
+### Development and Functional Validation of an Integrated Android-Based Service Application for Rumah Sehat Manna wa Salwa
+
+Indah Fitri Astuti, Muhammad Abdillah, Anton Prafanto, Rasni Alex, Riftika Rizawanti · 2026-12-26 · Buletin Poltanesa
+
+DOI 10.51967/tanesa.v27i2.3903 | openalex | License cc-by-sa
+
+https://doi.org/10.51967/tanesa.v27i2.3903
+
+Abstract unavailable.
+
+### PENGETAHUAN MENYIKAT GIGI SISWA KELAS 4-6 SDN BAJANG 02 TALUN BLITAR DENGAN PENYULUHAN VIDEO ANIMASI
+
+Fikri Ardian Aditama, I.G.A. Kusuma Astuti N.P, Silvia Prasetyowati · 2026-12-26 · EDUTECH: Jurnal Inovasi Pendidikan Berbantuan Teknologi
+
+DOI 10.51878/edutech.v7i1.18275 | openalex | License cc-by-sa
+
+https://doi.org/10.51878/edutech.v7i1.18275
+
+Abstract unavailable.
 
 ### Specific considerations for hypertension management in military tactical athletes: An opinion review for the 2026 American College of Cardiology/American Heart Association guidelines
 
@@ -279,723 +999,3 @@ DOI 10.12998/wjcc.127695 | openalex | License cc-by-nc
 https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127695&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E30B0BCE19DD7EA7E46F1DF63F3187D93357D0FAFC656D753F
 
 Abstract unavailable.
-
-### Les dimensions éthologiques de la synchronisation en musicothérapie : de l'Acceptance comme articulation entre mécanisme biologique et posture thérapeutique
-
-Virginie Pape · 2026-12-25 · HAL
-
-DOI unavailable | openalex | License cc-by
-
-https://hal.science/hal-05895251v1/file/2.Pape_Synchronisation_musicotherapie_RFM.pdf
-
-Cet article propose une lecture éthologique de la synchronisation en musicothérapie, prolongeant une réflexion initiée dans Les Musiques de la vie (Pape, 2011) sur les dimensions neuro-acoustiques de l'accordage relationnel. En s'appuyant sur des modèles issus de la biologie, oscillateurs couplés des lucioles (Mirollo &amp; Strogatz, 1990), transmission culturelle du chant des baleines à bosse (Garland et al., 2011), murmurations d'étourneaux (Reynolds, 1987), synchronisation cardiaque interspécifique en médiation équine (Callara et al., 2024) l'auteure interroge le paradoxe central qui oppose synchronisation et empathie. La thèse défendue est que la synchronisation constitue un mécanisme biologique automatique, tandis que l'empathie relève d'un choix intentionnel (de Greck et al., 2012). Le concept d'Acceptance, développé par l'auteure à partir de l'optique des fibres (angle d'acceptance), est proposé comme clé d'articulation entre ces deux dimensions. Cette approche ouvre sur une triade opérationnelle pour le musicothérapeute : Observer, Moduler, Protéger, qui permet de transformer le mécanisme de synchronisation en acte thérapeutique délibéré.
-
-### Musicothérapies et pratiques auprès des troubles des conduites alimentaires : un état des lieux en France
-
-Stéphane Scotto Di Rinaldi, Amélie Rousseau, Jean-Luc Sudres · 2026-12-25 · HAL
-
-DOI unavailable | openalex | License cc-by
-
-https://hal.science/hal-05895306v1/file/5.ok_Scotto_Rousseau_Sudres_Article.pdf
-
-Bien que des interventions non pharmacologiques et des thérapies non verbales soient disponibles pour les personnes souffrant de troubles des conduites alimentaires, elles ne sont pas encore mises en oeuvre de manière systématique et sont parfois utilisées en dernier recours, malgré leur potentiel à faciliter la communication et l'expression émotionnelle. L'objectif de cette étude est de proposer un aperçu des pratiques françaises actuelles en musicothérapie et/ou en interventions basées sur la musique. Un questionnaire a été administré à des professionnels de santé travaillant auprès de personnes souffrant de troubles des conduites alimentaires, diffusé via diverses associations, fédérations et centres de formation liés aux TCA, à la musicothérapie et à l'art-thérapie, ainsi que sur les réseaux sociaux. Les réponses ont été retenues pour les hétérogènes. Ces facteurs contribuent à une confusion persistante, à un manque de reconnaissance et à une diffusion insuffisante de la discipline. Néanmoins, malgré l'absence de recommandations émanant des autorités réglementaires, dans le champ des troubles des conduites alimentaires, la musicothérapie et les interventions basées sur la…
-
-### Réhumaniser l'adolescent antisocial placé : une clinique de la musicothérapie entre destructivité et affect, du chaos à l'écho
-
-Alexandra Hornecker · 2026-12-25 · HAL
-
-DOI unavailable | openalex | License cc-by
-
-https://hal.science/hal-05895272v1/document
-
-Cet article s'enracine dans une pratique clinique auprès d'adolescents placés au sein d'un dispositif à la croisée de la protection de l'enfance et des troubles psychiatriques graves : ces jeunes, que les institutions qualifient de « cas complexes », et qui incarnent, malgré eux, les mots « rupture » et « négatif ». Dernière chance avant l'impasse, ils arrivent chargés d'une histoire de violences subies et agies, d'échecs en cascade et d'un sentiment d'être des « mauvais objets », rejetés même par les systèmes censés les protéger. Comment exister, dès lors, en dehors du négatif ? Comment briser la compulsion de répétition quand la souffrance est indicible et le lien presque impossible ? C'est ici que la musicothérapie émerge comme espace de résistance et de transformation. Loin des sonates de Beethoven ou des préludes de Chopin, c'est dans le bruissement sonore -ces cris déformés, ces rythmes chaotiques -que se joue une clinique de l'inentendable. La musicothérapie offre alors un contrepoint : un espace où la violence n'est plus un impensé, mais un matériau à transformer. Ici, pas de partition écrite. Juste des corps qui tremblent, des instruments malmenés et ces silences qui,…
-
-### Paysage sonore et musicothérapie : de l'identité sonore à la clinique
-
-Hugo Held, Nicolas Jaud · 2026-12-25 · HAL
-
-DOI unavailable | openalex | License cc-by
-
-https://hal.science/hal-05895289v1/file/4.ok_Held-Jaud_PaysageSonore.pdf
-
-Le paysage sonore, ensemble des sons d'un environnement tel qu'il est perçu, est devenu un objet de santé étudié par l'écologie, la psychologie environnementale et la médecine. La musicothérapie, dont il relève pourtant, l'a le plus souvent réduit à un fond relaxant. Cet article propose d'en faire un médiateur thérapeutique à part entière. Nous en retraçons l'origine musicale et décrivons les usages en musicothérapie : apaisement, réminiscence, projection, contenant pour le jeu et l'improvisation, paysage sonore biographique. Deux situations cliniques, auprès d'une patiente atteinte de la maladie d'Alzheimer et en soins palliatifs, montrent comment des paysages sonores peuvent soutenir la mémoire émotionnelle, l'expression et la continuité du soi. Nous défendons une thèse : le son seul ne soigne pas, sa valeur thérapeutique s'inscrit dans la relation. Nous proposons enfin d'essaimer ces pratiques à l'échelle d'un territoire, par des parcours d'écoute sensible ouverts à l'écologie sonore.
-
-### Le humming : « chanter à soi-même »Réflexions théorico-cliniques sur une médiation vocale enmusicothérapie
-
-Agostino Trotta · 2026-12-25 · HAL
-
-DOI unavailable | openalex | License cc-by
-
-https://hal.science/hal-05895425v1/file/6.ook_Trotta_HUMMING_REVUEFRANCAISE.pdf
-
-Humming: "Singing to Oneself" Theoretical and Clinical Reflections on a Vocal Mediation in Music Therapy « Le rêve n'est pas comparable aux sons irréguliers rendus par un instrument de musique qui, au lieu d'être touché par la main d'un artiste, est atteint par l'impact d'une force extérieure. » (Freud, 1900/2003, p. XX) Agostino TROTTA Psychologue clinicien, psychothérapeute, musicothérapeute analytique et psychocriminologue. Ses travaux portent sur les médiations sonores, les fonctions thérapeutiques de la voix, la psychanalyse et la psychocriminologie. Il est l'auteur de La voix magique de la lune éternelle. Réflexions sur la voix comme médiation thérapeutique (Musica Practica, 2024) et de plusieurs publications consacrées à la musicothérapie et à la clinique de la voix. Résumé Le humming, entendu comme une vocalisation à bouche fermée sans recours au langage verbal, constitue une pratique sonore largement répandue mais encore peu étudiée dans le champ de la musicothérapie. À partir d'une articulation entre musicopsycothérapie benenzonienne, théorie psychanalytique et pratique clinique, cet article explore les fonctions thérapeutiques de cette forme particulière d'expression…
-
-### Clinical decision-making for non-vital tooth bleaching among dentists from Southern Brazil: are endodontists different?
-
-Vanessa Yasin Gonçalves, Rodrigo Bucschtein Rothfeld, Rafaela Dahmer Bercht, Daiana Elisabeth Böttcher, Rafael Chies Hartmann, Maximiliano Schünke Gomes · 2026-12-25 · Brazilian Endodontic Journal
-
-DOI 10.84063/bej.v6i1.16 | openalex | License cc-by
-
-https://doi.org/10.84063/bej.v6i1.16
-
-Aim: To investigate clinical decision-making regarding non-vital tooth bleaching (NVB) among dentists in Southern Brazil, identifying associated demographic and professional factors and comparing treatment protocols between endodontists and other specialists. Methodology: A cross-sectional survey targeted all registered dentists in Rio Grande do Sul, Brazil (n = 17,728). A structured electronic questionnaire collected demographic, educational, and clinical information on NVB indications, materials, bleaching techniques, cervical barrier protocols, follow-up, and perceived complications. Descriptive statistics, chi-square tests, and multivariable logistic regression analyses were performed. Results: Among 692 respondents, 70.8% reported performing NVB. The walking bleach technique was most frequently adopted (51.2%), followed by combined and in-office techniques. Hydrogen peroxide at 35% was the most commonly used bleaching agent (33.9%). Among dentists who performed NVB, 11.2% reported observing at least one case of external cervical root resorption associated with the procedure. Age &gt;30 years and specialization in Endodontics (OR = 2.38; 95% CI = 1.32–4.33) were independently…
-
-### Handwashing Practices among Mothers and Children and Diarrhea Incidence among Children Aged Under Five in Karangmulyan Village, Lebak, Banten, 2020
-
-Alya N Fadillah, Aznii Handria, Kayla Amalia, Nabiilah A Ghaesani, Primasti Nuryandari Putri, Ratu A. D. Sartika · 2026-12-25 · Jurnal Nasional Kesehatan Lingkungan Global
-
-DOI 10.7454/jnklg.v7i2.1061 | openalex | License unknown
-
-https://scholarhub.ui.ac.id/cgi/viewcontent.cgi?article=1061&amp;context=jurnalkeslingglobal
-
-Abstract unavailable.
-
-### Association of Personal Hygiene and Environmental Health Factors with Scabies Incidence among Juvenile Inmates at LPKA Class II Jakarta
-
-Rafie Lucky Baskoro, Laila Fitria, Ririn Arminsih Wulandari, Indry Octavia Trisnawati · 2026-12-25 · Jurnal Nasional Kesehatan Lingkungan Global
-
-DOI 10.7454/jnklg.v7i2.1059 | openalex | License unknown
-
-https://scholarhub.ui.ac.id/cgi/viewcontent.cgi?article=1059&amp;context=jurnalkeslingglobal
-
-Abstract unavailable.
-
-### Spatial Analysis of Pneumonia Incidence and Risk Factors among Children Under Five in South Tangerang, 2023
-
-Syifa Athiya Iwada · 2026-12-25 · Jurnal Nasional Kesehatan Lingkungan Global
-
-DOI 10.7454/jnklg.v7i2.1053 | openalex | License unknown
-
-https://scholarhub.ui.ac.id/cgi/viewcontent.cgi?article=1053&amp;context=jurnalkeslingglobal
-
-Abstract unavailable.
-
-### ASSOCIATION BETWEEN GESTATIONAL WEIGHT GAIN AND BIRTH WEIGHT AMONG PREGNANT WOMEN AT MAMBORO HEALTH CENTER: A CROSS-SECTIONAL STUDY
-
-William Manurung, Sumarni Sumarni, Elly Yane Bangkele, Tri Setyawati · 2026-12-25 · Jurnal Ilmu Kesehatan &amp; Kebidanan Nusantara
-
-DOI 10.62710/ee4b3r41 | openalex | License cc-by-nc-sa
-
-https://doi.org/10.62710/ee4b3r41
-
-Abstract unavailable.
-
-### Ovaxol® in PMOS: a request for clarification
-
-Vittorio Unfer · 2026-12-25 · SAP Health and Policy
-
-DOI 10.62486/shp2026522 | openalex | License cc-by
-
-https://southam.pub/journals/article/shp2026522.pdf
-
-The use of Ovaxol® in women with polyendocrine metabolic ovarian syndrome (PMOS) raises methodological, clinical, ethical and safety concerns that warrant further clarification. Discrepancies in product composition, vitamin D dosage, diagnostic criteria and the assessment of menstrual regularization may affect the interpretation of the reported findings. Furthermore, the absence of a control group, mathematical coupling and regression to the mean limit causal inference regarding improvements in insulin sensitivity. Additional information on product specifications, patient eligibility, study protocol, ethical approval, prospective registration and potential commercial involvement is necessary to ensure the appropriate interpretation of the results. These considerations highlight the importance of methodological rigor, scientific transparency and patient safety in clinical research.
-
-### Nursing care process for the implementation of comprehensive perineal care during physiological puerperium
-
-Verónica Flores Velazco, Michel Oria Saavedra, Aníbal Espinosa Aguilar, Carlos Alberto Catalán Gómez · 2026-12-25 · SAP Nursing Depths Series
-
-DOI 10.62486/nds2026445 | openalex | License cc-by
-
-https://southam.pub/journals/article/nds2026445.pdf
-
-Introduction: Physiological puerperium is a stage of maternal adaptation characterized by anatomical, physiological, and emotional changes, during which the perineal region requires specific care to promote tissue recovery, prevent complications, and enhance maternal well-being. Nursing professionals play a fundamental role through individualized interventions based on scientific knowledge and humanized care. Objective: To apply the Nursing Care Process to provide comprehensive perineal care during physiological puerperium, aimed at promoting maternal recovery, preventing complications, and strengthening self-care. Methods: A descriptive clinical study was conducted through the application of the Nursing Care Process, structured into assessment, nursing diagnosis, planning, implementation, and evaluation. The physiological, physical, educational, and emotional needs of the postpartum woman were considered, establishing interventions focused on perineal hygiene, assessment of uterine involution and tissue recovery, pain management, infection prevention, and self-care education. Results: The systematic implementation of care facilitated the identification of priority needs, the…
-
-### Nursing care for perioperative risks and complications in adult patients with femoral fractures
-
-Karina Hernández Hernández, Michel Oria Saavedra, Aníbal Espinosa Aguilar, Carlos Alberto Catalán Gómez · 2026-12-25 · SAP Nursing Depths Series
-
-DOI 10.62486/nds2026439 | openalex | License cc-by
-
-https://southam.pub/journals/article/nds2026439.pdf
-
-Introduction: Femoral fractures in adult patients represent a significant challenge in hospital care because of the risk of complications associated with the injury, surgical intervention, and recovery period. Perioperative nursing care is essential to prevent adverse events, promote patient safety, and support functional recovery. Objective: To analyze nursing care aimed at preventing, identifying, and promptly managing perioperative risks and complications in adult patients with femoral fractures. Methods: A documentary review of scientific literature on perioperative nursing care, complications associated with femoral fractures, and risk prevention strategies is proposed, considering relevant scientific publications and clinical recommendations. Results: The evidence highlights the importance of comprehensive assessment, hemodynamic monitoring, pain management, preoperative preparation, prevention of infections, thromboembolism, and pressure injuries, as well as early identification of hemorrhage, neurovascular alterations, and respiratory complications. Interdisciplinary coordination, early mobilization according to clinical indications, and continuity of care contribute to…
-
-### Nursing interventions in patients experiencing anxiety during the intraoperative period
-
-Jakelin Alameda Alameda, Michel Oria Saavedra, Aníbal Espinosa Aguilar, Carlos Alberto Catalán Gómez · 2026-12-25 · SAP Multidisciplinary Open
-
-DOI 10.62486/mo2026283 | openalex | License cc-by
-
-https://southam.pub/journals/article/mo2026283.pdf
-
-Introduction: Anxiety during the intraoperative period is an emotional response that may affect the well-being and perceived safety of surgical patients. Its management requires individualized nursing interventions based on scientific evidence and humanized care. Objective: To analyze nursing interventions in patients experiencing anxiety during the intraoperative period through the application of the Nursing Care Process and humanized care strategies. Methods: A qualitative, descriptive clinical study was conducted using a case presentation approach from April to November 2026. The unit of analysis consisted of an adult patient undergoing a surgical procedure who presented manifestations of anxiety. The assessment was structured using Marjory Gordon's eleven functional health patterns and the five stages of the Nursing Care Process, incorporating standardized classifications to establish nursing diagnoses, expected outcomes, and interventions. Results: The assessment identified worry, fear, uncertainty, restlessness, and feelings of vulnerability associated with the surgical experience. Nursing interventions focused on anxiety reduction, emotional support, therapeutic…
-
-### Roselle-chia seed oil nutraceutical mitigates ethylene glycol-induced nephrolithiasis: Associations with renin gene expression and gut microbiota
-
-Doha Abdou Mohamed, Hoda Bakr Mabrok, Enas S.K. Al-Siedy, Shaimaa El-Sayed Mohammed, Asmaa Abdelmohsen Ramadan · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.127297 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127297&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36D1D1E87F5B2C1E9358D5C5AA93570F734773674E4D999A0
-
-Abstract unavailable.
-
-### Behavior of troponin as a biomarker of myocardial injury in patients with end-stage kidney disease hospitalized for sepsis
-
-Sehar Qamar Qureshi, Rubina Naqvi, Muhammed Mubarak, Rahma Rashid, Ejaz Ahmed · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.127146 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127146&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E33F944A9340215519E6E7F0629A51CBBAD0B1016D260F9001
-
-Abstract unavailable.
-
-### Acute kidney injury after cytoreductive surgery with hyperthermic intraperitoneal chemotherapy: A clinical minireview
-
-Sandeep Kumar, Amit Kumar Malviya, Sunayna Lashkari, Ankit Jain, Sri Rama Ananta Nagabhushanam Padala, Ashutosh Kaushal, Harish Kumar, Shikha Jain et al. · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.127144 | openalex | License cc-by-nc
-
-https://doi.org/10.5527/wjn.127144
-
-Abstract unavailable.
-
-### Selective repeat computed tomography in high-grade renal trauma: A retrospective analysis in a high-volume trauma centre
-
-Giovanni Drocchi, Cecelia De Klerk, Danelo Du Plessis, Pieter Spies, Erik Rust Theron, Francesca Ambrosini, Francesco Chierigo, Julian Reinisch et al. · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.127102 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127102&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E31BABD6E8BE6BBE610E86983A5EFCF8A8DDA7098DAF3BB96B
-
-Abstract unavailable.
-
-### Effects of marinobufagenin on cellular activity, morphology, and marinobufagenin expression in human proximal tubular epithelial cells under basal and cobalt chloride-induced stress
-
-Michela Musolino, Marilena Celano, Davide Bolignano, Giuseppe Coppolino · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.127062 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127062&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3E5D1F5A4B83EAD8A7CE8C52A4D21F251AF19117AAE73530C
-
-Abstract unavailable.
-
-### Reevaluating immunoglobulin A nephropathy: Unveiling glomerular injury patterns and long-term kidney outcomes
-
-Tabassum Elahi, Muhammed Mubarak, Saima Ahmed · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.126683 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126683&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3CBA855C1236E2DCEF84FAB6C685C3E4B6AF7C56FE3B00BE6
-
-Abstract unavailable.
-
-### From reactive to predictive nephrology: A framework for precision kidney care
-
-Kirolos Eskandar · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.126514 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126514&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3F9F1CBF28AD3332B0055D0A089F075BCF84ADDAEAC6648D1
-
-Abstract unavailable.
-
-### Kidney transplantation in human immunodeficiency virus-positive patients: A paradigm shift in care
-
-Tabassum Elahi, Saima Ahmed, Muhammed Mubarak · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.125260 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125260&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E392B136819826FF94CDA2CAC90D86B3DDD86FA19B7700AC56
-
-Abstract unavailable.
-
-### Renal tuberculosis revisited: Clinical presentation and pathogenesis
-
-Mousmi Agrawal, Amit Kumar Chowhan · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.125161 | openalex | License cc-by-nc
-
-https://doi.org/10.5527/wjn.125161
-
-Abstract unavailable.
-
-### B cells as targets for managing glomerular diseases: A review of contemporary and novel therapies
-
-S. X. Wang, Mingyi Suo, Dennis Jun Wei Ooi, Ting Hui Woon, Jie Lin, Xun Lyu, Muhammad Masoom Javaid · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.125087 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125087&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E37523A1090E3A6348D9B30CE51CBBB9DA831B1D8D98B3CB73
-
-Abstract unavailable.
-
-### Thirteen boxes for comprehensive care: An evidence-informed framework for chronic review of the maintenance haemodialysis patient
-
-Hui Boon Tay, Sye Nee Tan, Weiwen Guo, Swee Ping Teh, Kay Choong See, Jie Ming Nigel Fong · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.124754 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124754&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3685919B261DA4B5F524A722F8708F42616F00AF6085E1958
-
-Abstract unavailable.
-
-### Effect of the teach-back training method on self-management and quality of life among Egyptian patients undergoing maintenance hemodialysis
-
-Ashraf Hassan Abdelmobdy, Haitham Ezzat, Abdelrahman M Abosree, Mohammed Ali Ezzat · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.124648 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=124648&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3ED1CEAE96924385A186F815C3295F92CC9CF325C2209A179
-
-Abstract unavailable.
-
-### Avoiding pitfalls in point-of-care ultrasound: Ten hemodynamic scenarios every nephrology and critical care trainee should recognize
-
-Alok Arora, Adrian P. Sequeira, Abhilash Koratala · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.123785 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123785&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3E756DC008A59F3343AF11A4C6DC692317EC22CF64369B827
-
-Abstract unavailable.
-
-### Fibroblast growth factor 23 in lupus nephritis: A promising biomarker linking renal activity and bone fragility
-
-Lucas Casagrande Passoni Lopes · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.123610 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123610&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E369252B27273E993A5305B8ED5CDBB6D4D6C32C39903815A3
-
-Abstract unavailable.
-
-### Kidney transplantation in systemic lupus erythematosus and antineutrophil cytoplasmic antibody-associated vasculitis: Challenges and clinical perspectives
-
-Tabassum Elahi, Saima Ahmed, Muhammed Mubarak · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.123149 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123149&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A34AF45364EF5A242F08771454CD239B4D18268841D7F192
-
-Abstract unavailable.
-
-### Graft survival and associated factors of failure after kidney transplantation: A 10-year single-center experience from Tunisia
-
-Syrine Tlili, Hiba Ghabi, Ikram Mami, Hayet Kaaroud, Lamia Rais, Mouhamed Karim Zouaghi · 2026-12-25 · World Journal of Nephrology
-
-DOI 10.5527/wjn.119929 | openalex | License cc-by-nc
-
-https://doi.org/10.5527/wjn.119929
-
-Abstract unavailable.
-
-### Diagnostic accuracy of saliva reverse transcription polymerase chain reaction compared with nasopharyngeal samples for SARS-CoV-2 detection in children with COVID-19 or multisystem inflammatory syndrome in children
-
-Lílian Martins Oliveira Diniz, Fabrício Freire de Melo, Aline Almeida Bentes, José Nélio Januário, Nara de Oliveira Carvalho, Raquel Medeiros de Souza, Fabian Fellipe Bueno Lemos, Walter Hamilton de Souza et al. · 2026-12-25 · World Journal of Virology
-
-DOI 10.5501/wjv.131482 | openalex | License cc-by-nc
-
-https://doi.org/10.5501/wjv.131482
-
-Abstract unavailable.
-
-### Machine learning and regression models for ten-year mortality in adults with serological hepatitis B or C exposure
-
-Ahmed Salman · 2026-12-25 · World Journal of Virology
-
-DOI 10.5501/wjv.128390 | openalex | License cc-by-nc
-
-https://doi.org/10.5501/wjv.128390
-
-Abstract unavailable.
-
-### Fragmentation and Continuity: A Systems Analysis of Multi-morbid NCD Care in Ghana's Mixed Health System
-
-Kofi Mensah-Agyapong, Kwame Gyeabour Asante, Ama Serwaa Boateng · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.18364883 | openalex | License cc-by
-
-https://zenodo.org/records/18364884/files/zenodo.18364884.pdf
-
-This conference paper presents a systems analysis of the challenges to care continuity for patients with multi-morbid non-communicable diseases (NCDs) within Ghana's pluralistic health system. The research problem centres on the detrimental impact of systemic fragmentation—characterised by siloed public and private providers, disparate financing mechanisms, and uncoordinated information systems—on patient pathways and outcomes. A rigorous qualitative, multi-method approach was employed between 2022 and 2024, comprising in-depth interviews with patients managing hypertension-diabetes co-morbidity (n=35) and key informant interviews with policymakers and clinicians (n=22), triangulated with a thematic document review of national NCD policies from 2021-2025. The findings demonstrate that fragmentation manifests concretely as duplicated diagnostics, conflicting treatment advice, and significant financial burdens due to self-referrals across sectors. Patients, particularly in urban settings, navigate a disjointed system with little formal guidance, relying on personal resources to bridge care gaps. The analysis concludes that without integrated governance and shared clinical records,…
-
-### Knowledge, Attitudes, and Practices Regarding Iron Deficiency Anaemia among School-Going Rural Adolescent Girls belongs to Rajasthan
-
-Vibhuti Sirohi, Srishti, Navita Pareek · 2026-12-25 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.18143980 | openalex | License cc-by
-
-https://zenodo.org/records/18143981/files/SSS-2512037.pdf
-
-Abstract Iron Deficiency Anaemia (IDA) remains a major public health concern among adolescent girls in rural India, largely due to nutritional deficiencies and limited healthcare knowledge. Objectives: This study aimed to assess knowledge, attitudes, and practices (KAP) regarding IDA among rural school-going adolescent girls and to examine their association with socio-demographic factors. Methods: A cross-sectional study was conducted in 2024 among 500 adolescent girls aged 12–18 years enrolled in government schools in rural Rajasthan, selected via random sampling. Data were collected using a pre-tested, structured questionnaire assessing knowledge, attitude, and preventive practices regarding IDA. Knowledge and practice scores were categorized as good, moderate, or poor, while attitudes were classified as positive or negative. Data were analyzed using SPSS v20.0. Results: Regression analysis revealed that knowledge levels were significantly higher among adolescents from nuclear families (OR=1.65, p=0.004), households with higher parental education (up to OR=2.70, p=0.001), and higher-income families (up to OR=2.01, p=0.003), whereas family size showed no significant association.…
-
-### Оценка репродуктивной функции у женщин с послеоперационным гипотиреозом после тотальной и субтотальной струмэктомии: дизайн и методология исследования
-
-Хушноза Мадвалиева · 2026-12-25 · Профилактическая медицина и здоровье
-
-DOI 10.47689/2181-3663-vol5-iss7/s-pp7-13 | openalex | License cc-by
-
-https://inscience.uz/index.php/preventive-medicine/article/download/11710/10931
-
-Surgical treatment of thyroid diseases in women of reproductive age leads to postoperative hypothyroidism, which may be accompanied by menstrual and reproductive disorders. Comparative data on the state of the reproductive system in women after total and subtotal thyroidectomy are limited. This article presents the design and methodology of a comparative study enrolling 110 women: 70 after total and 40 after subtotal thyroidectomy. The examination programme includes assessment of thyroid status (TSH, free T4, free T3, thyroid peroxidase antibodies), reproductive hormones (prolactin, LH, FSH, estradiol, progesterone), menstrual cycle characteristics and reproductive history, as well as pelvic ultrasound. Inclusion and exclusion criteria, the examination procedure, endpoints and methods of statistical analysis are described. The results are expected to clarify the relationship between the extent of surgery, the degree of hypothyroidism compensation and reproductive function, and to support an algorithm for the follow-up of women after thyroidectomy.
-
-### Особенности ранней диагностики и прогнозирования исходов гипоксического поражения ЦНС у доношенных новорождённых
-
-Иброхим Мамаризаев, Maftuna Kodirova · 2026-12-25 · Профилактическая медицина и здоровье
-
-DOI 10.47689/2181-3663-vol5-iss7/s-pp22-30 | openalex | License cc-by
-
-https://inscience.uz/index.php/preventive-medicine/article/download/11595/10933
-
-Perinatal hypoxic central nervous system (CNS) injury and hypoxic-ischaemic encephalopathy (HIE) in full-term newborns remain major contributors to neonatal morbidity, early neurological deficits, and childhood disability, highlighting the importance of early diagnosis and preventive care. This study aimed to evaluate the early clinical and neuroimaging characteristics of hypoxic CNS injury in full-term infants admitted to the neonatal department of the Samarkand Regional Children’s Multidisciplinary Medical Center and identify predictors of adverse outcomes. A total of 100 full-term neonates were enrolled and divided into three groups: a control group of 20 healthy newborns, group I comprising 40 infants with mild HIE, and group II comprising 40 infants with moderate-to-severe HIE. Clinical neurological findings, cranial ultrasonography (neurosonography), and haemodynamic parameters were analysed in relation to clinical status at discharge and prognostic risk stratification. Marked neurological depression, seizures, and sonographic signs of cerebral oedema or altered perfusion were associated with an increased risk of adverse outcomes, supporting the importance of structured…
-
-### Экспериментал артериал гипертензияда қон ва плазманинг реологик хусусиятларидаги ўзгаришлар
-
-Zukhra Sayfutdinova, Bekzod Ayubov, Khojimurod Mukhammadsodik, Nigora Sadikova, Dilfuza Makhkamova, Aziza Karimova · 2026-12-25 · Профилактическая медицина и здоровье
-
-DOI 10.47689/2181-3663-vol5-iss7/s-pp14-21 | openalex | License cc-by
-
-https://inscience.uz/index.php/preventive-medicine/article/download/11609/10932
-
-Increased blood viscosity may contribute to elevated peripheral vascular resistance, impaired microcirculation, and reduced tissue perfusion. Changes in whole blood and plasma viscosity under experimental arterial hypertension were investigated in comparison with those in intact animals. The findings underscore the need for further investigation of the rheological properties of the cellular and plasma components of blood
-
-### Клинико-диагностическая эффективность циклоплегии при астигматизме: сравнительная оценка рефракционных показателей и аккомодационного компонента
-
-Гулчехра Абдусаидова · 2026-12-25 · Профилактическая медицина и здоровье
-
-DOI 10.47689/2181-3663-vol5-iss7/s-pp1-6 | openalex | License cc-by
-
-https://inscience.uz/index.php/preventive-medicine/article/download/11711/10930
-
-Astigmatism is a common type of ametropia characterized by unequal refractive power of the optical system of the eye in different meridians. The aim of this study is to evaluate the clinical and diagnostic efficacy of cycloplegia in astigmatism based on a comparative analysis of the spherical and cylindrical components of refraction, spherical equivalent, and the position of the astigmatic axis before and after cycloplegia. The study included 120 patients from the Fergana region with various clinical forms of astigmatism. The mean value of the cylindrical component before cycloplegia was −1.12 ± 0.05 D, compared with −1.05 ± 0.05 D after cycloplegia. The difference was 0.07 ± 0.02 D (p &lt; 0.05). A change in the cylindrical component of 0.25 D or greater was observed in 38 (31.7%) patients. The mean change in the astigmatic axis was 4.8 ± 0.6°. A positive correlation was identified between the initial level of accommodative tension and changes in the spherical component of refraction (r = 0.59; p &lt; 0.001).
-
-### Sorption, Solubility and Surface Changes of Luting Cements Used in Pediatric Dentistry after Immersion in Organic Acids: An In Vitro Study
-
-Fatma Didem Altunöz, Behiye Bolgül · 2026-12-25 · Medical Science and Discovery
-
-DOI 10.36472/msd.v13i12.1435 | openalex | License cc-by
-
-https://doi.org/10.36472/msd.v13i12.1435
-
-Objective: Luting cements under preformed crowns in children are exposed to water and to organic acids from cariogenic bacteria. This in vitro study compared the sorption, solubility, and surface changes of four luting cements in distilled water, lactic acid, and propionic acid over time. Materials and Methods: Discs (10 × 2 mm; n = 6) were prepared from a conventional (Fuji I) and a resin-modified glass ionomer cement (Fuji Plus), an adhesive resin cement (Panavia V5) and a self-adhesive resin cement (Panavia SA Cement Universal). Specimens were stored in distilled water or in undiluted lactic or propionic acid for 1, 7 or 28 days at 37 °C. Sorption and solubility were determined by a modified ISO 4049 method, and surfaces were examined by scanning electron microscopy. Data were analysed with Kruskal–Wallis and Mann–Whitney U tests (α = 0.05). Results: Both glass ionomer cements showed significantly higher sorption than both resin cements in all conditions (p &lt; 0.001; 28-day values in water: 76.01 ± 2.69 µg/mm³ for Fuji I, 19.54 ± 1.46 µg/mm³ for Panavia SA). Glass ionomer cements absorbed the most in distilled water and resin cements in propionic acid. Lactic acid produced the…
-
-### VIRAL LOAD INDICATORS IN HIV INFECTION AMONG RESIDENTS OF DIFFERENT AGES AND SEX IN THE LVIV REGION
-
-Danylo Dotsenko, Світлана Вікторівна Соколенко, В. Л. Соколенко · 2026-12-25 · ГРААЛЬ НАУКИ
-
-DOI 10.36074/grail-of-science.25.12.2026.056 | openalex | License cc-by-sa
-
-https://doi.org/10.36074/grail-of-science.25.12.2026.056
-
-Abstract unavailable.
-
-### НОЗОКОМІАЛЬНІ ІНФЕКЦІЇ ЯК ПРОБЛЕМА СУЧАСНОЇ СИСТЕМИ ОХОРОНИ ЗДОРОВ’Я: ФАКТОРИ РИЗИКУ, МЕХАНІЗМИ ПОШИРЕННЯ ТА ЕПІДЕМІОЛОГІЧНИЙ НАГЛЯД
-
-Надія Оперчук, Ольга Олексіївна Іванова, Юлія Сергіївна Ісакова · 2026-12-25 · ГРААЛЬ НАУКИ
-
-DOI 10.36074/grail-of-science.25.12.2026.055 | openalex | License cc-by-sa
-
-https://doi.org/10.36074/grail-of-science.25.12.2026.055
-
-Abstract unavailable.
-
-### ЕПІДЕМІОЛОГІЧНІ РИЗИКИ, ПОВ’ЯЗАНІ З ПОРУШЕННЯМ СИСТЕМ ВОДОПОСТАЧАННЯ ТА САНІТАРІЇ В УМОВАХ НАДЗВИЧАЙНИХ СИТУАЦІЙ
-
-Руфат Бахтіярович Алієв, Анна Сергіївна Шаповалова, Нурана Фархад кизи Абишли · 2026-12-25 · ГРААЛЬ НАУКИ
-
-DOI 10.36074/grail-of-science.25.12.2026.054 | openalex | License cc-by-sa
-
-https://doi.org/10.36074/grail-of-science.25.12.2026.054
-
-Abstract unavailable.
-
-### РОЛЬ ГІСТЕРОСКОПІЇ В ДІАГНОСТИЦІ ХРОНІЧНОГО ЕНДОМЕТРИТУ
-
-Андрій Сергійович Луцький · 2026-12-25 · ГРААЛЬ НАУКИ
-
-DOI 10.36074/grail-of-science.25.12.2026.046 | openalex | License cc-by-sa
-
-https://doi.org/10.36074/grail-of-science.25.12.2026.046
-
-Abstract unavailable.
-
-### ГЕНДЕРНІ ОСОБЛИВОСТІ ВІЙСЬКОВОЇ ГІГІЄНИ: ВПЛИВ БОЙОВОГО СПОРЯДЖЕННЯ Й УМОВ СЛУЖБИ НА ЗДОРОВ’Я ЖІНОК-ВІЙСЬКОВОСЛУЖБОВИЦЬ ТА НАПРЯМИ ПРОФІЛАКТИКИ
-
-Вікторія Старусева, Diana Hostieva, Вікторія Володимирівна Левченко, Сергій Анатолійович Усенко · 2026-12-25 · ГРААЛЬ НАУКИ
-
-DOI 10.36074/grail-of-science.25.12.2026.045 | openalex | License cc-by-sa
-
-https://doi.org/10.36074/grail-of-science.25.12.2026.045
-
-Abstract unavailable.
-
-### Butterfly pea flower (Clitoria ternatea) extract as an adjunct to daily iron supplementation on hemoglobin in anemic adolescent girls: an open-label randomized controlled trial
-
-Sri Mularsih, Dewi Elliana, Titik Kurniawati · 2026-12-25 · Media Penelitian dan Pengembangan Kesehatan
-
-DOI 10.34011/jmp2k.v36i4.5119 | openalex | License cc-by-sa
-
-https://doi.org/10.34011/jmp2k.v36i4.5119
-
-Abstract unavailable.
-
-### Diabetes self-management education in discharge planning and self-efficacy in adults with diabetes mellitus: a literature review
-
-Mutiara Indah Pertiwi, Ade Cahya, Widia Lestari · 2026-12-25 · Media Keperawatan Indonesia
-
-DOI 10.26714/mki.9.4.2026.410-427 | openalex | License cc-by
-
-https://jurnal.unimus.ac.id/index.php/MKI/article/download/23015/pdf
-
-Diabetes mellitus requires continuous self-management after hospital discharge, with self-efficacy playing a crucial role in maintaining treatment adherence and preventing complications. Diabetes Self-Management Education (DSME) integrated into discharge planning may strengthen patients' confidence and self-management abilities. This narrative literature review aimed to synthesize evidence on DSME, diabetes-related discharge planning, and self-efficacy among adults with diabetes mellitus. A structured literature search was conducted in PubMed, ScienceDirect, Wiley Online Library, and Google Scholar for studies published between 2022 and 2026. Of 212 records identified, 14 studies met the inclusion criteria, including four randomized controlled trials, one quasi-experimental study, eight systematic reviews or meta-analyses, and one scoping review. Findings were synthesized thematically. Structured, nurse-led, individualized, and theory-based DSME interventions, particularly those incorporating follow-up support, were associated with improved self-efficacy and diabetes self-management behaviors. Discharge planning commonly included patient education, medication management, blood…
-
-### Nurse-led and nurse-involved interventions to support child growth and development in low- and middle-income countries: a scoping review
-
-Nurfiana Nurfiana, Ferika Indarwati · 2026-12-25 · Media Keperawatan Indonesia
-
-DOI 10.26714/mki.9.4.2026.392-409 | openalex | License cc-by
-
-https://jurnal.unimus.ac.id/index.php/MKI/article/download/22949/pdf
-
-Monitoring child growth and development is essential, particularly in low- and middle-income countries (LMICs) facing healthcare access and nutritional challenges. Nurses play an important role in promoting child development through monitoring, education, stimulation, and family empowerment. This scoping review aimed to map the types, characteristics, implementation methods, and outcomes of nurse-led or nurse-involved interventions supporting child growth and development in LMICs. The review followed the PRISMA Extension for Scoping Reviews (PRISMA-ScR) guidelines. Articles published between 2021 and 2026 were retrieved from PubMed, ScienceDirect, and Google Scholar. Of 771 records identified, six studies from Brazil, Rwanda, Bangladesh, and Indonesia met the inclusion criteria. Interventions included nurse-led home visits, mobile health (mHealth)-based growth monitoring, health education, family-based nursing, and telenursing. Reported outcomes included improvements in expressive language development, growth monitoring documentation, nutritional indicators, parental knowledge, stimulation skills, and maternal confidence. However, improvements in child growth and developmental…
-
-### Associations between nursing workload, burnout, and patient safety: a scoping review
-
-Shavira Wadya Putri Wahyudi, Kusbaryanto Kusbaryanto · 2026-12-25 · Media Keperawatan Indonesia
-
-DOI 10.26714/mki.9.4.2026.369-380 | openalex | License cc-by
-
-https://jurnal.unimus.ac.id/index.php/MKI/article/download/20834/pdf
-
-Patient safety is a fundamental component of healthcare quality, with nurses playing a critical role in maintaining safe clinical practice. However, excessive workload, inadequate staffing, and workplace stressors may contribute to burnout and compromise patient safety. This scoping review aimed to synthesize empirical evidence on the associations between nursing workload, burnout, and patient safety and identify relevant organizational factors. A literature search was conducted in the Scopus database using the Population–Concept–Context (PCC) framework, with study selection guided by predefined eligibility criteria and PRISMA-ScR guidelines. Five studies met the inclusion criteria. The findings indicated that high nursing workload and inadequate nurse-to-patient ratios were associated with increased stress and burnout. Burnout was also associated with adverse events, medication and patient identification errors, and reduced clinical performance. Organizational factors, including staffing adequacy, communication, teamwork, and institutional support, were identified as important determinants of patient safety. These findings highlight the interconnected relationships between…
-
-### Progressive muscle relaxation therapy to reduce anxiety levels in rectal cancer patients undergoing chemotherapy
-
-Sri Tanjung Rejeki, Meilita Ariayanti, Machmudah Machmudah, Nikmatul Khayati · 2026-12-25 · Media Keperawatan Indonesia
-
-DOI 10.26714/mki.9.4.2026.358-368 | openalex | License cc-by
-
-https://jurnal.unimus.ac.id/index.php/MKI/article/download/22360/pdf
-
-Rectal cancer is a type of colorectal cancer with a high incidence rate (accounting for 70% of cases). Chemotherapy treatment for colorectal cancer has physical, psychological, and social impacts, and patients often experience anxiety due to treatment side effects. Progressive Muscle Relaxation (PMR) is a non-pharmacological intervention with the potential to reduce anxiety. This study aimed to determine the effect of PMR on anxiety levels in rectal cancer patients undergoing chemotherapy. A pre-experimental research method with a one-group pretest-posttest design was employed. The study population consisted of 75 chemotherapy patients at Dr. Adhyatma Regional General Hospital (RSUD) in Semarang; a sample of 43 individuals was selected using purposive sampling. Anxiety levels were measured using the State-Trait Anxiety Inventory (Trait scale), and data were analyzed using the Wilcoxon Signed-Rank Test. PMR was administered for 15 minutes, one hour prior to morning chemotherapy sessions. The results showed that before the PMR intervention, the majority of respondents (n=18; 41.9%) fell into the moderate anxiety category, whereas after the intervention, the majority (n=20; 46.5%)…
-
-### Understanding disease and responding to symptoms: heart failure patients’ perspectives on self-care information needs
-
-Elsa Viana S, Beti Kristinawati · 2026-12-25 · Media Keperawatan Indonesia
-
-DOI 10.26714/mki.9.4.2026.346-357 | openalex | License cc-by
-
-https://jurnal.unimus.ac.id/index.php/MKI/article/download/22761/pdf
-
-Heart failure is a chronic condition that requires ongoing self-management. Patients need knowledge to understand their diagnosis, manage medications and lifestyle changes, monitor signs and symptoms, and know when to seek help. Nonetheless, there is limited understanding of patients' perspectives and experiences regarding their information needs. This study aimed to explore how patients with heart failure experience and perceive their information needs for self-care and for responding to changes in their health condition. A descriptive qualitative study was conducted at the outpatient cardiac clinic of General Hospital in Surakarta during July–August 2026. Fifteen adults with heart failure, classified as NYHA functional class II–III, were purposively recruited. Data collection and analysis proceeded iteratively, and recruitment continued until subsequent interviews no longer generated substantially new categories or relevant information. Data were collected through face-to-face semi-structured interviews and field notes. Interviews were audio-recorded with participants’ consent and analyzed by identifying meaningful statements, coding, categorizing, and developing subthemes and…
-
-### Adults and elderly patients with pulmonary tuberculosis in Surabaya: a comparative cross-sectional study
-
-Renata Primasari, Meyta Minggar Kusumasari, Florencia Desiree, Chelsea Rizky Wahyudi, Vido Vandi Syahviar, Muhammad Farel Pratama Karna · 2026-12-25 · Media Keperawatan Indonesia
-
-DOI 10.26714/mki.9.4.2026.336-345 | openalex | License cc-by
-
-https://jurnal.unimus.ac.id/index.php/MKI/article/download/22693/pdf
-
-Age-related physiological and immunological changes may influence the clinical presentation of pulmonary tuberculosis (TB), yet comparative evidence from Surabaya remains limited. This study aimed to compare the clinical characteristics, comorbidities, radiological findings, and laboratory profiles of adult and elderly patients with pulmonary TB. An analytical comparative cross-sectional study was conducted at three directly observed treatment, short-course (DOTS) network facilities in Surabaya from July to September 2026. Using consecutive sampling, 50 patients with active pulmonary TB were enrolled, comprising 25 adults and 25 elderly patients. Demographic characteristics, comorbidities, clinical manifestations, chest radiographic findings, random blood glucose, HIV status, and GeneXpert MTB/RIF results were compared between groups. Binary logistic regression was performed to identify factors independently associated with elderly group membership. Malnutrition was significantly more prevalent among elderly patients than adults (64.0% vs 16.0%; OR 9.33, 95% CI 2.43–35.84; p = 0.001). Elderly patients reported cough less frequently (24.0% vs 84.0%; OR 0.06, 95% CI 0.01–0.25; p &lt;…
-
-### Female undergraduate students' experiences and barriers in accessing mental health services: an interpretative phenomenological analysis
-
-Nana Mukti Kusuma Wardani, Wahyu Rochdiat Murdhiono, Nur Khasanah, Ririn Wahyu Widayati · 2026-12-25 · Media Keperawatan Indonesia
-
-DOI 10.26714/mki.9.4.2026.322-335 | openalex | License cc-by
-
-https://jurnal.unimus.ac.id/index.php/MKI/article/download/22635/pdf
-
-Female undergraduate students may experience overlapping developmental and academic stressors that contribute to psychological distress. Despite the availability of campus counseling services and a Healthy Campus program, a gap persists between students experiencing mental health difficulties and those seeking professional psychological support. This study aimed to explore female undergraduate students’ lived experiences of psychological distress, help-seeking behaviors, and perceived barriers to accessing campus psychological services at a private university in Indonesia. A qualitative study employing Interpretative Phenomenological Analysis (IPA) was conducted with four female undergraduate students purposively selected using Healthy Campus screening records and prior counseling service utilization. Data were collected through semi-structured, in-depth interviews guided by a researcher-developed interview protocol and analyzed using the six-step IPA framework. The findings were interpreted in relation to the Stuart Stress Adaptation Model. Three overarching themes emerged: (1) Clinical Manifestations of Psychological Distress, (2) Psychosocial and Behavioral Impacts, and (3)…
-
-### The Mother’s Knowledge and Practices of Responsive Feeding and The Nutritional Status of Toddlers With a History of Low Birth Weight
-
-Kristiawati Kristiawati, Tania Nasywa Nabilah · 2026-12-25 · Media Keperawatan Indonesia
-
-DOI 10.26714/mki.9.4.2026.312-321 | openalex | License cc-by
-
-https://jurnal.unimus.ac.id/index.php/MKI/article/download/22589/pdf
-
-Toddlers with a history of low birth weight (LBW) are particularly vulnerable to nutritional problems, and appropriate feeding practices play an important role in supporting their nutritional needs. Responsive feeding emphasizes caregivers' ability to recognize and respond to children's hunger and satiety cues. This study aimed to examine the associations between maternal knowledge, responsive feeding practices, and nutritional status among toddlers aged 6–36 months with a history of LBW. A cross-sectional observational study was conducted in March 2026 in the working area of a primary health care center in Probolinggo Regency, East Java, Indonesia. A total of 102 mothers were recruited using purposive sampling. Maternal knowledge was assessed using a responsive feeding knowledge questionnaire, feeding practices were evaluated using the Responsive Feeding Practices Assessment Tool (RFPAT), and nutritional status was assessed using WHO Anthro software. Data were analyzed using Spearman's rank correlation test with a significance level of p &lt; 0.05. The results demonstrated significant positive correlations between maternal knowledge and categorized nutritional status (ρ = 0.493; p…
-
-### Agentic Artificial Intelligence in Medical Applications and Disease Diagnosis: A Systematic Review
-
-Muhanad Abdul Elah Alkhalisy · 2026-12-25 · Iraqi Journal for Computers and Informatics
-
-DOI 10.25195/ijci.v52i2.843 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.25195/ijci.v52i2.843
-
-Abstract unavailable.
-
-### Comment on “Postoperative Intensive Care Management and Early Postoperative Outcomes Following Pancreaticoduodenectomy”
-
-Remzi Ekici · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.2035811 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.2035811
-
-Abstract unavailable.
-
-### Investigating the Impact of Cigarette Smoke Exposure on the Glucagon-like Peptide-1 and Dipeptidyl Peptidase-4 Levels in Rats
-
-Merve Uzuner, Şerif Demír, Ersin Beyazçiçek, M. Gultekin, Özge Beyazçiçek, Ali Gök · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.2004532 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.2004532
-
-Abstract unavailable.
-
-### Left-Sided Congenital Diaphragmatic Hernia in Neonates: A Four-Year Single-Center Experience
-
-Hüseyin Şimşek, Mustafa Akçalı, Mehtap Durukan Tosun, Arman Api, Şefika Aldaş · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.2003000 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.2003000
-
-Abstract unavailable.
-
-### Performance of LqSOFA, POPS, and NICE Risk Criteria for Predicting Admission in Febrile Children: A Prospective Observational Study
-
-Umit Alper Ozcan, Okşan Derinöz Güleryüz, Ayla Akça Çağlar · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.2002928 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.2002928
-
-Abstract unavailable.
-
-### Comment on “Evaluation of Vitamin D and Hematological Parameters in Pediatric Non-Scarring Alopecias”
-
-Yusuf İslam Eren · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.2000412 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.2000412
-
-Abstract unavailable.
-
-### Giant Posterior Mediastinal Calcifying Fibrous Tumor Presenting with Dysphagia and Cough: a Case Report
-
-Nİhat Berk Sarmış, Bayram Çağrı Sakarıya, Mehmet Bekir Unal, Serdar Şirzai, Keramettin İbrahim Taylan, Mustafa Kuzucuoğlu · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.1989450 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.1989450
-
-Abstract unavailable.
-
-### Peripheral Odontogenic Fibroma of Anterior Mandible: A Case with Immunohistochemical Interpretation of the Lesion Using S-100 and Ck14
-
-Manas Bajpai · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.1972917 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.1972917
-
-Abstract unavailable.
-
-### Transfusion-Associated Circulatory Overload (TACO) in a Preterm Infant Following Red Blood Cell Transfusion: A Case Report
-
-Ayşe Melike Adak, Abdullah Gündüz, Ayşen Orman, Gunay Mirzayeva, Yalçın Çelik · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.1966245 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.1966245
-
-Abstract unavailable.
-
-### Clinical Course and Neurodevelopmental Outcomes of Neonatal Seizures: A Single-Center Study
-
-Rukiye Taş, Sinan Taş, Ayşegül Danış, Mustafa Dilek · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.1961648 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.1961648
-
-Abstract unavailable.
-
-### Evaluation of Surgical Approaches in Proximal Humerus Fractures: Functional and Radiological Outcomes of Deltopectoral and Anterior Deltoid-Split Techniques
-
-Gökhan Güzel, Osman Görkem Muratoğlu, Hasan Ceylan, Cem Yıldırım, Murat Yilmaz · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.1929820 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.1929820
-
-Abstract unavailable.
-
-### Serum Interleukin-25, Pentraxin-3, Adiponectin and C-reactive protein Levels in Patients with Chronic Kidney Disease
-
-Nihayet Bayraktar, Baraa Mustafa Mohammed Shmesat, Leyla Çimen, İdris Kırhan, Mehmet Bayraktar · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.1912663 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.1912663
-
-Abstract unavailable.
-
-### The Effect of Arctium lappa L. Root Oil on Oxidative Stress and Inflammation in the Brain and Blood Following Combined Ionizing Radiation and Cr(VI) Exposure
-
-Nazerke Abugaliyeva, Marat Iztleuov, С. А. Рыжкин, Yerbolat Maratovich Iztleuov, Gaziza Smagulova, Samat Sagatovich Saparbayev, Svetlana Sakhanova · 2026-12-25 · Düzce Tıp Fakültesi Dergisi
-
-DOI 10.18678/dtfd.1907358 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.18678/dtfd.1907358
-
-Abstract unavailable.
-
-### Evaluating Reduced Auscultation Protocols for Heart Murmur Detection with a One-Dimensional Convolutional Neural Network
-
-Erdoğan Özel · 2026-12-25 · Muş Alparslan Üniversitesi Fen Bilimleri Dergisi
-
-DOI 10.18586/msufbd.2049566 | openalex | License unknown
-
-https://doi.org/10.18586/msufbd.2049566
-
-Abstract unavailable.
-
-### The Biological Evaluation of the Effects of Coumarin Sulfonate Derivative Agents on Acetylcholinesterase and Pancreatic Lipase
-
-Fuat Yetişsin, Adem Korkmaz, Ercan Bursal · 2026-12-25 · Muş Alparslan Üniversitesi Fen Bilimleri Dergisi
-
-DOI 10.18586/msufbd.1985092 | openalex | License unknown
-
-https://doi.org/10.18586/msufbd.1985092
-
-Abstract unavailable.
-
-### Effect of Infusion Techniques on Phenolic, Flavonoid and Antioxidant Properties of Melon Peel Infusions
-
-Vildan Eyiz · 2026-12-25 · Selcuk Journal of Agricultural and Food Sciences
-
-DOI 10.15316/selcukjafsci.1929501 | openalex | License cc-by-nc
-
-https://doi.org/10.15316/selcukjafsci.1929501
-
-Abstract unavailable.
-
-### EASIX in preeclampsia: severity, timing of onset, and perinatal outcomes
-
-Sevil Çiçek, Zehra Tavukçuoğlu, Bilge Kapudere, Yasemin Beyza Kaya Parspancı, Abdülkadir Turgut, Reyhan Ayaz Bılır · 2026-12-25 · Journal of Perinatal Medicine
-
-DOI 10.1515/jpm-2026-0533 | openalex | License cc-by
-
-https://doi.org/10.1515/jpm-2026-0533
-
-OBJECTIVES: To evaluate the Endothelial Activation and Stress Index (EASIX) across the clinical spectrum of preeclampsia and its association with disease severity, timing of onset, and adverse perinatal outcomes. METHODS: This retrospective observational study included 276 pregnancies (134 with preeclampsia and 142 normotensive controls) managed at a tertiary perinatology center between 1 July 2020 and 30 June 2026. EASIX was calculated as lactate dehydrogenase × serum creatinine/platelet count. Women with preeclampsia were classified by severe features and early-(&lt;34 weeks) or late-onset disease. Receiver operating characteristic analysis and multivariable logistic regression were performed. RESULTS: Median EASIX was higher in women with preeclampsia than in controls [0.74 (IQR, 0.52-1.18) vs. 0.52 (0.36-0.66); p&lt;0.001], with an AUC of 0.737 (95 % CI, 0.678-0.796). Among women with preeclampsia, EASIX was higher in those with severe features [0.93 (0.63-1.47) vs. 0.62 (0.43-0.89); p&lt;0.001; AUC, 0.690] and in early-vs. late-onset disease [0.91 (0.66-1.45) vs. 0.65 (0.46-0.94); p=0.002]. Each two-fold increase in EASIX was associated with higher odds of severe-feature disease…
-
-### The therapeutic potential of Magnolol in preeclampsia based on bioinformatics, network pharmacology, and machine learning analyses
-
-Rong Chen, Jin Yu, Linjun Wang, Xin Song, Zhen Liu · 2026-12-25 · Journal of Perinatal Medicine
-
-DOI 10.1515/jpm-2026-0276 | openalex | License cc-by
-
-https://doi.org/10.1515/jpm-2026-0276
-
-Objectives To investigate the potential role and molecular mechanisms of Magnolol, a natural compound, in preeclampsia (PE). Methods This study consisted of two distinct parts. First, integrated bioinformatics, network pharmacology, and machine learning were employed to identify the targets of Magnolol in PE. The binding affinity of Magnolol with the core target was further verified through molecular docking and molecular dynamics simulation. Second, in vitro experiments were conducted using a hypoxia/reoxygenation (H/R) cellular injury model on human placental trophoblast cells to validate the computational predictions. The effects of Magnolol and its core target were evaluated through Cell Counting Kit-8 (CCK-8) assays, western blot analysis, flow cytometry, quantitative reverse transcription polymerase chain reaction (qRT-PCR), and oxidative stress marker kits. Results In the in silico analysis, 37 overlapping targets of Magnolol and PE were identified, enriched in PI3K-Akt and MAPK signaling pathways. Machine learning screened ADAMTS5 as the core candidate target with significant upregulation in PE samples. Molecular docking showed stable Magnolol–ADAMTS5 binding…
-
-### Psoralen inhibits Ferroptosis and excessive inflammation in sepsis-induced acute lung injury by activating Nrf2
-
-Yini Song, Hai-dong Li, Fupeng Wu, Dongyang Jiang, Zichen Xie, Keyu Sun · 2026-12-25 · International Immunopharmacology
-
-DOI 10.1016/j.intimp.2026.117867 | openalex | License cc-by
-
-https://doi.org/10.1016/j.intimp.2026.117867
-
-Background and Purpose: Sepsis is a dysregulated host response-induced multiple organ dysfunction syndrome with high clinical research significance. Acute lung injury (ALI), the most common organ injury in sepsis, has an extremely high mortality rate, and effective treatment strategies are still lacking. This study aimed to explore the intervention effect and mechanism of Psoralen (PSO) on sepsis-associated ALI. Experimental Methods: Vitro experiments were conducted using MH-S cells, and an LPS-induced septic mouse model was established in vivo. The indicators of lung injury caused by sepsis were detected through RT-qPCR, Western blotting, etc. Target genes were screened based on network pharmacology and RNA-seq and verified. The mechanism was confirmed through Nrf2 gene knockdown and overexpression experiments. Key Results: PSO improved lung injury in septic mice and increased survival rate. Mechanistically, PSO combined with Nrf2, thereby inhibiting Ferroptosis and the NF-κB signaling pathway. The absence of Nrf2 weakened the protective effect of PSO, while overexpression of Nrf2 enhanced these therapeutic effects. Conclusion and Implications: Nrf2 is the core target of PSO…
