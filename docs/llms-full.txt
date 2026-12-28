@@ -4,912 +4,912 @@
 
 ## Computer Science
 
-### Transformasi Sistem Absensi untuk Administratif Kehadiram Karyawann Batam Indah
+### Privatësia diferenciale për mbrojtjen e të dhënave mjekësore: një implementim demonstrues në React
 
-Jolin Tan, Muhammad Donal Mon · 2026-12-27 · Jejak digital: Jurnal Ilmiah Multidisiplin
+Alban Aliaj · 2026-12-28 · EkoInfo-Sistem
 
-DOI 10.63822/jejakdigital.v3i1.6357 | openalex | License cc-by-nc-sa
+DOI 10.68906/umsh.ekoinfo.5.568 | openalex | License unknown
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6357
+https://journals.umsh.edu.al/ekoinfo-sistem/article/download/568/567
 
 Abstract unavailable.
 
-### Mortality of four $2\times2$ integer matrices
+### Human Resource Management Framework in Establishing Information Confidentiality Protection Systems: Evidence from XYZ Company
 
-Evgeny Naumov · 2026-12-26 · Hexagon
+Taryana Taryana · 2026-12-28 · Indonesian Journal Economic Review (IJER)
+
+DOI 10.59431/ijer.v6i4.1115 | openalex | License cc-by
+
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1115/907
+
+This study investigates Human Resource Management (HRM) frameworks in establishing information confidentiality protection systems at XYZ Company. Information confidentiality serves as a fundamental pillar of legal practice, regulated under the Advocate Code of Ethics and Law Number 27 of 2022 concerning Personal Data Protection. Employing a qualitative case study approach, data were gathered through semi-structured interviews, observation, and document analysis. Research participants comprised firm leaders, HR managers, senior advocates, and legal administration personnel. The findings demonstrate that integrated HRM practices—encompassing integrity-based recruitment, continuous ethical training, strict enforcement of confidentiality clauses, compliance-oriented performance monitoring, and structured employee offboarding—function as core mechanisms for securing information protection systems. Furthermore, the evidence indicates that technological security measures remain insufficient without robust human resource governance, as human factors represent the primary safeguard against data breaches stemming from operational negligence or deliberate violations. This research advances…
+
+### A Lévy Flight–Inspired Particle Swarm Optimization Algorithm for Enhanced Global Search
+
+Yasin Kaya, Fatih Kılıç · 2026-12-28 · JUCS - Journal of Universal Computer Science
+
+DOI 10.3897/jucs.181259 | openalex | License cc-by
+
+https://lib.jucs.org/article/181259/download/pdf/
+
+Particle Swarm Optimization (PSO) is a population-based stochastic optimization technique inspired by the collective behavior observed in biological swarms. It has been extensively utilized for global optimization across diverse engineering fields. Despite its widespread use, standard PSO often prematurely converges and stagnates in local optima due to limited global exploration. To overcome these challenges, this study proposes an enhanced PSO variant, termed PSO-LF, which incorporates a Lévy flight-based movement strategy. In this approach, weaker particles in the swarm are periodically identified and perturbed using Lévy-distributed random steps. This strategy improves exploration by enabling particles to escape local minima and investigate new, potentially optimal regions of the solution space. The effectiveness of PSO-LF is assessed using 23 established benchmark functions and compared with both conventional PSO and the Cuckoo Search (CS) algorithm, which also utilizes Lévy flights. Experimental results show that PSO-LF achieves higher optimization accuracy on 21 out of 23 benchmark functions and demonstrates substantially faster convergence. These results suggest that…
+
+### KVFuSE: Key-Value Full Schema Extractor
+
+Alexsandro Meurer Schneider, Denio Duarte, Geomar A. Schreiner, Andrei de Almeida Sampaio Braga · 2026-12-28 · JUCS - Journal of Universal Computer Science
+
+DOI 10.3897/jucs.179333 | openalex | License cc-by
+
+https://lib.jucs.org/article/179333/download/pdf/
+
+The exponential growth in the volume of data generated on the Internet has created a demand for more flexible and scalable storage systems. NoSQL databases emerged as an alter-native to the relational model, with a schemaless nature that enables data storage without strict structure. Among them, the key-value model is notable for its simplicity and high performance. However, the schemaless nature of the NoSQL model complicates the analysis of stored data. In this paper, we propose a methodology for key-value schema extraction that: parses keys into nested object representations; infers and groups schema variations for object instances; and merges these variations into a unified schema model. The resulting schema is expressed in a JSON Schema-like format. Our approach handles keys being modeled in many standard patterns, with structured or straightforward values. Experiments on real-world and synthetic datasets demonstrate that our tool recovers accurate schemas, facilitating data analysis and interoperability between different databases. The methodology assumes moderately homogeneous key naming patterns to produce accurate logical schemas, reflecting the implicit structure of the…
+
+### CSC-YOLO: Enhanced YOLOv8 Algorithm for Small Traffic Sign Detection and Recognition
+
+Chih-Hsueh Lin, Taweelap Suwattanapunkul, Lung-Jen Wang · 2026-12-28 · JUCS - Journal of Universal Computer Science
+
+DOI 10.3897/jucs.178469 | openalex | License cc-by
+
+https://lib.jucs.org/article/178469/download/pdf/
+
+The rise of autonomous vehicles highlights the need for effective accident prevention systems to overcome human limitations in vehicle control. This research proposes a novel technique, the CSC-YOLO network, which incorporates the Convolutional Block Attention Module (CBAM) into the backbone and modifies the object detection head in the YOLOv8s network to enhance the feature extraction for small objects. Additionally, we introduce the C2fC module, which collabo-rates with the C2f module and CBAM within the network’s neck to improve multi-scale feature fusion and representation learning. The CSC-YOLO algorithm specifically targets the detection of tiny and complex objects, overcoming the limitations of conventional object detection methods in small traffic sign detection. Trained and evaluated using the Tsinghua-Tencent 100K (TT100K) dataset, which contains a diverse collection of traffic sign images captured under various real-world conditions, CSC-YOLO demonstrates superior results with an increase in the F1 score of 6%, a mean Average Precision (mAP) increase of 6% at IoU 0.5, and a mAP50-95 increase of 4.8%compared to the baseline YOLOv8s. Furthermore, the proposed method has…
+
+### Extension and Evaluation of the Platform for Comparative Visualization of Algorithms and Data Structures
+
+Filip Vateha, Slavomír Šimoňák · 2026-12-28 · JUCS - Journal of Universal Computer Science
+
+DOI 10.3897/jucs.175176 | openalex | License cc-by
+
+https://lib.jucs.org/article/175176/download/pdf/
+
+This paper deals with the extension and evaluation of the existing AlgoCompare platform for comparative visualization of algorithms and data structures. The main goal was to implement a testing mode that allows teachers to assess students’ knowledge of algorithms and data structures. Analysis of existing solutions showed that most tools do not support simultaneous algorithm comparison and the testing options for students in these tools are either non-existent or limited. In addition to implementing the testing mode, the training mode was extended with a new way of practicing through questions, several new visualizations were added to the comparative mode, and several user interface improvements were made, too. The system preliminary evaluation was conducted through an experiment with students in the Data Structures and Algorithms course at the Faculty of Electrical Engineering and Informatics, Technical University of Košice, Slovakia, enrolled in the Informatics and Cybersecurity study programs. The results indicated a slightly positive impact of the application on improving students’ knowledge and showed above-average user satisfaction with the system’s usability.
+
+### Perancangan website promosi dan pemasaran produk tenun UMKM Dekranasda Provinsi Nusa Tenggara Timur menggunakan metode waterfall
+
+Natalia Magdalena R Mamulak, Resmana Lim · 2026-12-28 · INFOTECH: Jurnal Informatika &amp; Teknologi
+
+DOI 10.37373/infotech.v7i2.2457 | openalex | License cc-by-nc
+
+https://jurnal.umci.ac.id/index.php/infotech/article/download/2457/1139
+
+Abstract unavailable.
+
+### Greedy-gradient routing algorithms for optimizing data flow distribution in heterogeneous communication networks
+
+Daniil A. Tausnev, Vladimir Edreev, Sergei Gorbunov, Становов Владимир Вадимович, Konstantin Eduardovich Gaipov · 2026-12-28 · Siberian Aerospace Journal
+
+DOI 10.31772/2712-8970-2026-27-4-603-621 | openalex | License cc-by
+
+https://journals.eco-vector.com/2712-8970/article/download/721602/230523
+
+Optimal distribution of information flows in modern heterogeneous communication networks integrating terrestrial, stratospheric, and space segments is a complex scientific and technical task requiring the development of effective models, algorithms, and software tools. The uneven distribution of traffic, limited channel capacities, heterogeneity of network infrastructure, and stringent quality-of-service requirements necessitate the use of intelligent data flow management methods. Of particular relevance are the tasks of optimizing network load and total average delay time while ensuring transmission of the full volume of information. The goal of the study is to develop algorithms for optimal information flow distribution based on gradient descent methods, dynamic routing, and iterative refinement of flow allocation. Computational experiments demonstrate that all the considered algorithms solve the problem within an acceptable time for networks of up to 1000 nodes. For networks with 2000 nodes, only the quasi-greedy modification and the Karakostas algorithm were able to find solutions. At the same time, the proposed algorithms demonstrate advantages in performance and scalability…
+
+### Demographic patterns in cybersecurity culture: insights from a global organisation supporting safety-critical and critical infrastructure sectors
+
+Tita Alissa Bach, Amandine Kaiser · 2026-12-28 · Information and Computer Security
+
+DOI 10.1108/ics-06-2026-0386 | openalex | License cc-by
+
+https://doi.org/10.1108/ics-06-2026-0386
+
+Purpose This study aims to investigate demographic differences in cybersecurity culture (CSC) in a large global organisation supporting safety critical and critical infrastructure sectors to target CSC improvement. Design/methodology/approach A global CSC survey was administered to all internal and external employees (n = 21,148), with 6,502 responses (30.75%). The questionnaire evaluates nine CSC dimensions such as Password Management, Governance and Email Use. Anonymous survey responses were analysed using Kruskal–Wallis tests and Dunn’s post hoc comparisons to identify differences across demographic variables (i.e. employment, recruitment paths, managerial role, gender, age, tenure and work base). Findings CSC was broadly consistent across the organisation, with statistically significant but small to moderate demographic effects. CSC variations were observed across employment, age, recruitment paths and line managerial role. In general, full-time, internal, permanent, older employees (50+), mergers and acquisitions (M&amp;As) recruits and line managers consistently scored higher across multiple CSC dimensions. Part-time, younger, external employees and those with 6–20 years of…
+
+### A formalized proof of average-case hardness for Boolean formulas in NSUBEXP
+
+Yan Ru Pei · 2026-12-27 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08775
+
+We give a Lean proof of the qualitative average-case separation of JetBrains Research's AI Complexity Notes 4. One language in nondeterministic subexponential time has negligible uniform correlation with every polynomial-size binary formula on a common infinite set of lengths. The same lengths work for every fixed logarithmic depth bound. We obtain a polynomial-time test for explicit truth tables such that, at selected indices, at least one table passes and every passing table has large depth. A delayed search sets the time budget using only earlier indices. The tables supply challenges for checking a polynomial evaluation. If every stage has shallow circuits, the verifier can certify an entire hard truth table. At the first failure, it can certify a function whose amplification is already hard. Encoding both alternatives in the input length gives a single language without advice.
+
+### The weighted cage number n(2,5,7) is 38
+
+Joshua Wicoff · 2026-12-27 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08803
+
+We determine the minimum order of a graph with two light and five heavy edges at each vertex and minimum cycle weight seven. A packing argument rules out equality in the Moore bound. An exhaustive search then excludes the 98 possible light layers up to isomorphism at orders 34 and 36. We give three pairwise nonisomorphic weighted examples of order 38. We do not classify the minimizers.
+
+### Signed subcube expansions and proper decision tree learning
+
+Nazeeh Abdul-Hadi · 2026-12-27 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08852
+
+A linear combination of subcube indicators can vanish by cancellation. We show that if it vanishes on an increasing set of bounded positive certificate width, then short witnesses of nonvanishing give a small cover by negative certificates. We prove a weighted version by deleting one color of variables at a time and taking finite differences on the remaining faces. We give two deterministic membership-query learners producing ordinary decision trees under uniform error. For a Boolean combination of a fixed number of increasing DNFs of fixed width, the time is polynomial in the dimension, inverse error and sparsity of a signed subcube expansion. Neither representation is given. For increasing targets with a hidden hierarchy of bounded-width gates, we permit a gate to defer arbitrarily many inputs if fixing the others leaves at most three of them relevant. Their identities can depend on the fixing. This extends the previous one-input guarantee. Our running time is polynomial in the dimension, inverse error and target leaf bound when the number of undeferred passages along a path is bounded and the remaining small gates have at most logarithmic arity.
+
+### Cycle-decreasing arc reversals in tournaments through order thirteen
+
+Nazeeh Abdul-Hadi · 2026-12-27 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08856
+
+Every nontransitive tournament on at most thirteen vertices admits a single arc reversal decreasing the total number of simple directed cycles, counted once up to rotation. We prove the new case by a computer-assisted classification. At minimum semidegree four or five, orient the tournament or its converse so the minimum is attained as an outdegree. From any such vertex consider the arcs whose endpoints have at least two common out-neighbors. Exactly nine isomorphism types of marked tournaments of order thirteen fail strict decrease. All nine have proper modules, and choosing a head of maximum outdegree among the candidates always works. At order fourteen a prime tournament remaining strong after any three deletions already has a failing candidate.
+
+### Prescribing a crossing in a triangulated disk and routing paths through tetrahedralizations
+
+Nazeeh Abdul-Hadi · 2026-12-27 · Hexagon
+
+DOI unavailable | openalex | License cc-by
+
+https://hexagonmath.org/pdf/2612.08836
+
+Mark pairs of boundary sides of a triangulated disk and join them by disjoint paths of triangles. We prove that any specified interior side can be crossed when the matching is nonempty and noncrossing, the disk has no chord, and each proper path between boundary vertices has length strictly greater than the number of pairs it separates. The crossing can be the last edge of a simple path of crossed sides from the boundary. We deduce a decomposition classifying every interior side as forced, optional or unused. A geometric application gives a sufficient condition for disjoint paths covering a tetrahedralization on the given vertices, allowing polygonal facets. In a rational example with six contacts every interior side is individually optional, yet the prescribed paths cannot cover any filling of the region. Releasing one contact suffices for a Hamiltonian cycle of the full polytope.
+
+### Retract-free presentations of presentable objects
+
+Zhen Lin Low · 2026-12-27 · Hexagon
 
 DOI unavailable | openalex | License public-domain
 
-https://hexagonmath.org/pdf/2612.08015
+https://hexagonmath.org/pdf/2612.08811
 
 Abstract unavailable.
-
-### Fast Exact QR Decomposition and Gram–Schmidt Orthogonalization over the Integers
-
-Jianwei Li · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08061
-
-For an $m\times n$ integer matrix with independent columns and $b$-bit entries, we compute fraction-free QR, normalized thin QR and rational Gram--Schmidt orthogonalization (GSO) together in $\so(mn^2b)$ deterministic bit operations. This bound is worst-case optimal up to polylogarithmic factors for each factorization when the column order is fixed and entries are written separately in binary. We encode each normalized entry by its sign and its square in lowest terms. We represent projected inner products by pairings on finite abelian groups. Reversing the projections gives size reduction, while sharing them gives loose reduction. Both take $\so(n^3b)$ bit operations on square inputs, with $b$ bounding both matrices in loose reduction. In the worst case the transformation~$S$ for size reduction and the rounding coefficients~$Y$ for loose reduction each require $\Omega(n^3b)$ bits. The reduced basis alone occupies $O(n^2h)$ bits, where $h=b+\ceil{\log_2(2n)}$. For this output, each reduction takes $\so(n^{9/4+\varepsilon}(h+\lambda))$ deterministic bit operations for any fixed $0&lt;\varepsilon&lt;3/4$. The parameter $\lambda$ measures the average length of intermediate denominators and…
-
-### Monotone approximation of the permanent near the all-ones matrix: a sharp threshold, the partition principle and random formulas
-
-David Ganz · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07592
-
-We study monotone arithmetic circuits on boxes $[e^{-h},e^h]$ around the all-ones matrix, with $0 1$ this gives the minimum-size law $\log s=\Theta(nh)$ for the permanent and related families when $A'_K/\sqrt n\le h\le1$, with $A'_K$ sufficiently large. For the permanent at $h=A/\sqrt n$ with $A&gt;0$ fixed, polynomial size suffices exactly when $A\le A_K$, where $M(A_K^2/2)=K^2$ and $M(X)=\min_{0\le q\le1}(e^{Xq}+e^{X(1-q^2)})/2$. Above $A_K$ the minimum size is $\exp(\Theta(\sqrt n))$, even on the all-ones matrix and sign inputs of rank at most two. For weighted lists of permutation products, the minimum deterministic log length is $2nh+O_K(\log(n+1))$. When $nh^2\to\infty$, the minimum randomised log length for pointwise success probability $2/3$ is $nD(h)+O_K(\sqrt{nh^2})$, where $D(h)=h\coth h-1-\log(h/\sinh h)$. Under the same growth condition the rank-at-most-two randomised rate replaces $D(h)$ by $h\tanh h-\log\cosh h$. We also determine randomised circuit size up to constant factors on polynomially shrinking boxes. On every fixed positive box we obtain polynomial-size random monotone formulas and deterministic approximations with one output division for the permanent, the…
-
-### Matching after locations are revealed — Hall deficiency with uncertain positions and a shared outage budget
-
-Jaden Wong · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License unknown
-
-https://hexagonmath.org/pdf/2612.08023
-
-Abstract unavailable.
-
-### A faster deterministic algorithm for graph isomorphism
-
-Xuda Ye · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.07827
-
-For two simple undirected graphs of larger order $n$, we give a deterministic isomorphism algorithm whose bit cost is bounded by $$ n^{O\bigl(\log n/(\log\log n)^{1/4}\bigr)}. $$ It gives generators of both full automorphism groups on every input and an isomorphism whenever one exists. We obtain the fourth root by comparing the maps over a finite field relative to the choices already made along a path and correcting them simultaneously along two chains of subgroups.
-
-### NEXP is not equal to TC0. NSUBEXP is not equal to NC1
-
-Shiva Kintali · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08020
-
-We prove that "NEXP is not equal to TC0" and "NSUBEXP is not equal to NC1". Our proof uses constant-height number-on-the-forehead protocols and a deterministic exact table-summation algorithm. The summation uses ranked subset convolution, with a separate recursion to remove off-diagonal terms.
-
-### Implementasi Dashboard Analitik Berbasis AI untuk Mendukung Perencanaan Pembangunan Berbasis Data di Kecamatan Doko, Kabupaten Blitar
-
-Alfi Fadliana, Linda Anggara Wati, Ronny Susetyoko, Isbat Uzzin Nadhori, Tita Karlita, Edi Satriyanto, Ali Ridho Barakbah, Dinda Ayu Permatasari et al. · 2026-12-26 · I-Com: Indonesian Community Journal
-
-DOI 10.70609/icom.v6i4.12048 | openalex | License cc-by
-
-https://doi.org/10.70609/icom.v6i4.12048
-
-Data Potensi Desa (PODES) di Kecamatan Doko, Kabupaten Blitar, tersedia dalam tabel statis dan tersebar sehingga menyulitkan perbandingan antardesa dan penentuan prioritas program. Pengabdian ini bertujuan memperkenalkan dan melatih penggunaan dashboard analitik Ekadesa-Doko berbasis Next.js, FastAPI, Supabase, dan kecerdasan artifisial untuk mendukung penyusunan prioritas program desa berbasis data. Metode meliputi identifikasi kebutuhan, pengelompokan K-Means data PODES 2024 pada 12 kategori indikator, pengembangan sistem, serta pelatihan 64 pemangku kepentingan pada 30 Oktober 2026. Hasilnya berupa basis data terpusat 10 desa dan visualisasi 566 usaha mikro, kecil, dan menengah. Resapombo tergolong tinggi pada 8 dari 12 kategori, sedangkan enam kategori menjadi prioritas penguatan karena 9 desa tergolong rendah. Fitur kecerdasan artifisial menghasilkan rekomendasi program otomatis, mayoritas peserta teramati mampu mengoperasikan dashboard pada tugas dasar saat pelatihan, dan mitra menilainya berpotensi membantu penyusunan usulan program berbasis data.
-
-### Simüle deprem paylaşımlarında açık ve örtük anlatılan ihtiyaçların tespiti: Gömme modelleri ve büyük dil modelleri
-
-Kurban Kotan · 2026-12-26 · Pamukkale University Journal of Engineering Sciences
-
-DOI 10.65206/pajes.2064688 | openalex | License unknown
-
-https://doi.org/10.65206/pajes.2064688
-
-Abstract unavailable.
-
-### Görünmez Mimari: Algoritmaların Tüketim ve Bilgi Erişimi Davranışlarını Biçimlendirmesi
-
-Mustafa Gültepe · 2026-12-26 · Intermedia International e-journal
-
-DOI 10.56133/intermedia.1882506 | openalex | License unknown
-
-https://doi.org/10.56133/intermedia.1882506
-
-Abstract unavailable.
-
-### Multi-Sensor Tree-Species Classification in Bang Nam Phueng, Thailand: A Preliminary Evaluation of a Random-Fourier-Feature and Spatial-Attention Pipeline
-
-S. Soontornsan, A. Chidthaisong, S. Chiarakorn · 2026-12-26 · International Journal of Geoinformatics
-
-DOI 10.52939/ijg.v22i12(a).5346 | openalex | License cc-by
-
-https://doi.org/10.52939/ijg.v22i12(a).5346
-
-Tree-species classification from satellite imagery can support vegetation inventories, yet species-level discrimination remains difficult in structurally complex tropical landscapes. This study evaluates a multisensor pipeline that fuses Sentinel-2 multispectral and WorldView-3 very-high-resolution imagery with a random Fourier feature (RFF) mapping and a spatial-attention component for tree-species classification in Bang Nam Phueng, Thailand. On the held-out test split, the pipeline achieved 95.8% overall accuracy, with precision, recall, and F1-score of 95.1%, 94.7%, and 94.9%, outperforming nine baselines; the strongest baseline, LSTM, reached 93.2%. Cumulative ablation showed accuracy rising from 92.7% (CNN backbone) to 95.8% as Sentinel-2 features, WorldView-3 features, and the RFF mapping were added. For rare species, accuracy was 93.4% versus 89.8% for the best baseline. These findings suggest that combining complementary sensors with RFF embedding and spatial context is a promising approach to fine-gr
-
-### Geometry-Aware Spatial Clustering Validation with Null-Tested Local Autocorrelation
-
-Mohammed Saeed Jawad, T. Taher Alzahrani, N. Nur Fulin, H. Alhulayyil · 2026-12-26 · International Journal of Geoinformatics
-
-DOI 10.52939/ijg.v22i12(a).5342 | openalex | License cc-by
-
-https://doi.org/10.52939/ijg.v22i12(a).5342
-
-Measures of internal clustering describe cluster formation. However, they do not provide agreement with geographic attributes. This study provides a protocol to validate parameter selection processes that incorporate internal consistency, coverage, agreement with Local Indicators of Spatial Association (LISA), and perturbation stability. The algorithms DBSCAN, K-Means, HDBSCAN, and OPTICS were applied to randomly frozen samples of 10,000 crime incident locations in the city of Chicago and 10,000 global earthquake locations. Parameters were set without the aid of LISA, and the post-partition agreement with LISA at the point level was evaluated. Sensitivity analyses included variations in coordinate geometry, attribute-independent sampling, alternating selection weights, expanding candidate grids, multiple-testing correction, and geographically constrained randomization. Uncertainty in the partitions was evaluated using paired bootstrap techniques, and the references excluded model selection uncertainty and spa
-
-### Deep Learning-Based Land Use and Land Cover Mapping in Soc Trang Province, Vietnam Using Sentinel-2 Imagery and Dynamic World Labels
-
-A.T.T. Phan, L.T. Tran, N.T. Huynh · 2026-12-26 · International Journal of Geoinformatics
-
-DOI 10.52939/ijg.v22i12(a).5338 | openalex | License cc-by
-
-https://doi.org/10.52939/ijg.v22i12(a).5338
-
-Land use and land cover (LULC) information plays an important role in environmental monitoring, land resource management, and sustainable development planning. This study proposes a deep learning-based framework for provincial-scale LULC mapping in Soc Trang Province, Vietnam, using Sentinel-2 imagery at 10 m spatial resolution. Because manually labeled training data are limited, Dynamic World land cover predictions were used as pseudo-labels and further refined using a 5 × 5 majority filter and temporal consistency filtering to reduce label noise. Pixels with unstable class agreement were assigned an ignore label and excluded from model training. A semantic segmentation model based on a ConvNeXt-Small encoder combined with a Feature Pyramid Network (FPN) was trained on 256 × 256 image patches with 17 input channels, including 10 Sentinel-2 spectral bands and 7 spectral indices. Against the held-out refined Dynamic World pseudo-label reference, the model achieved an overall agreement of 91.62% and a mean Inte
-
-### Spatiotemporal Land Use Land Cover Changes on Ko Sichang Island, Thailand, Using Sentinel-2 Imagery and Machine Learning Classifiers in Google Earth Engine
-
-S. Seeboonruang · 2026-12-26 · International Journal of Geoinformatics
-
-DOI 10.52939/ijg.v22i12(a).5336 | openalex | License cc-by
-
-https://doi.org/10.52939/ijg.v22i12(a).5336
-
-Land use and land cover (LULC) changes in small island environments are important indicators of human activities, land development, and environmental transformation. Due to their limited land resources and heterogeneous landscapes, small islands require reliable spatial information to support sustainable land-use planning and environmental management. Despite the growing use of Sentinel-2 imagery for land-use/land-cover (LULC) mapping, few studies have systematically tracked multi-temporal LULC dynamics on Ko Sichang Island or evaluated classifier performance across its heterogeneous landscape. This study investigates LULC patterns and changes on Ko Sichang Island, Chon Buri Province, Thailand, using Sentinel-2 multispectral satellite imagery and supervised machine-learning classification. Three classification algorithms, namely Classification and Regression Trees (CART), Random Forest (RF), and Support Vector Machine (SVM), were evaluated to identify the most appropriate approach for mapping four LULC class
-
-### JalaUrja: Zero-Oracle Water- and Grid-Aware Spatio-Temporal Scheduling for Sustainable AI Infrastructure in India
-
-Rudra Pratap Singh · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25638992 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25638992
-
-India's hyperscale AI data centre capacity is projected to expand from ~1.57 GW (2026) to 8+ GW by 2030, with over 75% concentrated in five states and more than half located in high or extremely high water-stressed basins. Existing carbon-only cloud schedulers inadvertently amplify groundwater depletion in dry inland hubs or overload emerging coastal corridors. We present JalaUrja, a Zero-Oracle Causal Model Predictive Control (MPC) workload router coupled with a thermodynamic Direct-to-Chip Liquid Cooling (DLC) digital twin powered by live NASA POWER satellite telemetry across six Indian hubs (Mumbai, Hyderabad, Noida_NCR, Chennai, Bengaluru, Visakhapatnam). Without future job knowledge and under +/-8% weather forecast uncertainty and 3% checkpoint-restart overhead, JalaUrja enforces an 88% substation safety cap and aquifer-proportional anti-dumping constraints. Across Summer, Monsoon, and Winter telemetry and 5-seed Monte Carlo trials, JalaUrja cuts policy-weighted freshwater risk by 13.1% (+/-0.86%), shaves evening coal grid peak by 36.3% (86.6 MW), reduces CO2 by 6.1% (1492 tCO2/week), and lowers energy expenditure by INR 124.5 Lakh/week while preserving 100% SLA completion.
 
 ## Health Medicine
 
-### Transcriptomics reveals that Yang-Yin-He-Xue-Jie-Du formula promotes anal fistula healing by regulating tryptophan metabolism
+### Lean Management and Digitalization Strategy in Outpatient Services at H. Bachtiar Djafar General Hospital
 
-Xi Wang, A-yue An, Yi Feng, Da-yong Feng, Zhi-yong Bai, Jing-Wen Wang, Chun-Hui Wang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+Rosiva Lisnawaty Sihombing, Rulianda Purnomo Wibowo, Iskandarini Iskandarini · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.4240/wjgs.122107 | openalex | License cc-by-nc
+DOI 10.59431/ijer.v6i4.1063 | openalex | License cc-by
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=122107&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E31C689B5A7EDA96F424C6C1AFA6630AAF2291D5A475F0F2C0
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1063/901
 
-Abstract unavailable.
+Service standards serve as benchmarks for service delivery and references for evaluating service quality. The study aims to analyze the effectiveness of outpatient services at RSUD H. Bachtiar Djafar through the application of Lean Management principles, identify the root causes of inefficiency, and formulate digitalization strategies to improve service quality. A qualitative approach was employed through observation, interviews, and process flow mapping to assess value-added and non-value-added activities. The results indicate that the effectiveness of the medication service flow remains hindered by a high proportion of non-value-added activities, particularly waiting waste resulting from the lack of synchronization between manual processes and digital systems. Delays and inefficiencies in outpatient services are influenced by human resources, work processes, equipment, management, environmental factors, and managed materials. Digitalization strategies to enhance service effectiveness and efficiency include strengthening end-to-end Hospital Management Information System (SIMRS) integration from registration to medication dispensing, digitizing the compounding and preparation…
 
-### Edukasi DAGUSIBU untuk Meningkatkan Pengetahuan Ibu-Ibu PKK tentang Pengelolaan Obat Keluarga di Desa Tulusbesar, Kabupaten Malang
+### Nicotine chewing gum remedial approach against smoking and chewing habits
 
-Kamaliyah Syakila, Putri Rasyikah, Elga Nuriya Lovendia, Theresa Ardining Zabrina, Dona Nurrachmawati, M. Yoen Rijalul Qur’an, Annisa Ditta Felrisqi, M. Ryan Hidayat et al. · 2026-12-27 · Aksi Kita: Jurnal Pengabdian kepada Masyarakat
+J J Jain, V B Bankar, R D Bawankar, D R Mundhada · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
 
-DOI 10.63822/aksikita.v2i6.6354 | openalex | License cc-by-nc-sa
+DOI 10.55522/jmpas.v6i6.0153 | openalex | License unknown
 
-https://indojurnal.com/index.php/aksikita/article/view/6354
-
-Abstract unavailable.
-
-### Beyond comorbidity: Mental illness and metabolic dysfunction-associated steatotic liver disease
-
-Giuseppe Marano, Oksana Di Giacomi, Elena Lucia Valle, Senad Hasaj, Marianna Mazza · 2026-12-27 · World Journal of Hepatology
-
-DOI 10.4254/wjh.128218 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128218&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3E7074B26F11DE71ED1ACCB75B38539896217ED033417A00D
+https://doi.org/10.55522/jmpas.v6i6.0153
 
 Abstract unavailable.
 
-### Role of physical activity and weight reduction in the management of metabolic dysfunction-associated fatty liver disease: A review of current evidence
+### Proceso enfermero en un adulto joven consumidor de cannabis y alcohol
 
-Cristina Stasi, Ludovica Cardinali, Dafne Ferrari, Carlo Baldari · 2026-12-27 · World Journal of Hepatology
+Shonstan Cecilia Jiménez Gazca, Alicia Álvarez Aguirre · 2026-12-28 · Revista Electrónica de PortalesMedicos com
 
-DOI 10.4254/wjh.128145 | openalex | License cc-by-nc
+DOI 10.64396/v21-0246 | openalex | License cc-by
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=128145&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E39FACBE43C029EB6D0769EFDB1FFD13627B18843A99AF8F0E
+https://doi.org/10.64396/v21-0246
 
-Abstract unavailable.
+El presente proceso enfermero describe el abordaje clínico de un adulto joven con patrón de consumo habitual de cannabis y alcohol, en quien se identificó como diagnóstico prioritario Afrontamiento desadaptativo. Se implementó un plan de cuidados individualizado con estrategias cognitivo-conductuales y de promoción de la salud orientadas a fortalecer el afrontamiento adaptativo, la actividad física regular y la comunicación familiar, evaluado mediante entrevista clínica y autorreporte estructurado durante cuatro semanas. Al término del seguimiento se observaron avances parciales: el paciente incorporó estrategias funcionales de regulación emocional, inició una rutina regular de caminata y refirió eliminar el consumo de cerveza entre semana para restringirlo a los fines de semana, aunque sin cuantificación del volumen final de alcohol ni de la frecuencia final de cannabis, y con una reanudación aún básica del contacto verbal con su madre. Dentro de los límites de un estudio de caso único con seguimiento a corto plazo, esta experiencia ilustra la aplicación sistemática del razonamiento enfermero en el acompañamiento preventivo de personas que consumen sustancias.
 
-### Beyond allocation: Comprehensive management of liver transplant candidates on the waiting list
+### Pengetahuan Dan Sikap Sebagai Determinan Penggunaan Metode Kontrasepsi Jangka Panjang : Studi Cross-Sectional
 
-Raúl Fernández García, María Ángeles López Garrido, Carlos María Morales Garzón, María José Rodríguez Sicilia, Flor Nogueras López, Eduardo Redondo‐Cerezo · 2026-12-27 · World Journal of Hepatology
+Sri Wahuni, Farida Latif, Sarifudin Andi Latif · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
 
-DOI 10.4254/wjh.127349 | openalex | License cc-by-nc
+DOI 10.59435/jurdikes.v4i2.943 | openalex | License cc-by-sa
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127349&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E309F0530DAD56167DEEA239C155D555D34129C0A7730092E0
-
-Abstract unavailable.
-
-### “Beyond steatosis”: A novel concept for emerging mechanisms of pemafibrate in metabolic dysfunction-associated steatotic liver disease
-
-Ryohei Tanigawa, Shizuya Yamashita, Hidenori Arai, Yuichiro Eguchi, Hirokazu Takahashi, Andrey Belous, Atsushi Nakajima · 2026-12-27 · World Journal of Hepatology
-
-DOI 10.4254/wjh.127225 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=127225&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E31DC06A222249E0A6088027EA009AF7304C802D2120FBEBCD
+https://jurnal.padangtekno.com/index.php/jurdikes/article/download/943/700
 
 Abstract unavailable.
 
-### Composite ratios and indices of bilirubin and albumin in the clinical practice of liver disease
+### Penerapan Latihan Range Of Motion Terhadap Intoleransi Aktivitas Pada Pasien Dengan Perforasi Usus: Studi Kasus
 
-Marwan S.M. Al-Nimer · 2026-12-27 · World Journal of Hepatology
+Mutiara Putri Cahyaningrum, Edy Suprayitno · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
 
-DOI 10.4254/wjh.126823 | openalex | License cc-by-nc
+DOI 10.59435/jurdikes.v4i2.892 | openalex | License cc-by-sa
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126823&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E37604D5A4A36B8D051B756D92BAB5406AFC6E85200E07580E
-
-Abstract unavailable.
-
-### LC-Guard: An automated tool for assessing the critical view of safety in laparoscopic cholecystectomy
-
-Jie Zhang, Zhang Ji-hao, Yun-Xiuxiu Xu, Yanlong Cao, Kahaer Tuerxun, Hao Liao, Wei-Ao Sun, Xian-Yuan Wang et al. · 2026-12-27 · World Journal of Hepatology
-
-DOI 10.4254/wjh.126678 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126678&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3D0B56E17894675F5FACA554BC7CF82139F9B2A5BA9E6FCEE
+https://jurnal.padangtekno.com/index.php/jurdikes/article/download/892/659
 
 Abstract unavailable.
 
-### Multicellular liver organoids for modeling fibrogenesis in metabolic dysfunction-associated steatohepatitis: Biological insights, current limitations, and translational perspectives
+### Hubungan Gaya Hidup Sedentari Dengan Kejadian Hipertensi Pada Usia Dewasa
 
-Zi-Hao Wang · 2026-12-27 · World Journal of Hepatology
+Siti Lutfiah Rabiatul Adawiyah, Selly Aulia Dwi Okta Vinatah, Rina Puspita Sari · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
 
-DOI 10.4254/wjh.126477 | openalex | License cc-by-nc
+DOI 10.59435/jurdikes.v4i2.877 | openalex | License cc-by-sa
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126477&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E332F0394B6F23D5DA8FDB7BD34850A818EAAC61105880789F
-
-Abstract unavailable.
-
-### Gallstone ileus with transient pancreatic enzyme elevation: A case report and review of literature
-
-Xiao-Mao Gao, Yun-Fei Zhi, Ji Li, Hong Yang, Zuo-Yan Wu, Hui Xu · 2026-12-27 · World Journal of Hepatology
-
-DOI 10.4254/wjh.126350 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126350&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3BCAE2233BF454F61323C97ED98AAFF035A9C3FAD4AD23E19
+https://jurnal.padangtekno.com/index.php/jurdikes/article/download/877/667
 
 Abstract unavailable.
 
-### Lipid-mediated immune reprogramming in cirrhosis-associated immune dysfunction: Mechanisms and therapeutic opportunities
+### Hubungan Kebiasaan Mengonsumsi Makanan Tinggi Lemak Dengan Kejadian Hipertensi Pada Usia Dewasa Di Wilayah Kabupaten Serang
 
-Si-Rui Wan, Yang Song, Zeng Zhang, Pei Hao, Qing-An Xia, Kun Xia · 2026-12-27 · World Journal of Hepatology
+Agus gustiana, Siti Rochmani, Ida Faridah · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
 
-DOI 10.4254/wjh.126138 | openalex | License cc-by-nc
+DOI 10.59435/jurdikes.v4i2.807 | openalex | License cc-by-sa
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126138&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E33762FDF69741D2D3AC3732EBAB684E69ED71E508F955F54A
-
-Abstract unavailable.
-
-### Gallbladder carcinoma: Current advances in molecular pathogenesis, biomarker discovery and precision medicine
-
-Surbhi Tripathi, Bhargab Kalita, Anubhav Pandey, Mahendra Singh Rajput, Amit Kumar Dinda, Ashish Kumar Vyas · 2026-12-27 · World Journal of Hepatology
-
-DOI 10.4254/wjh.126114 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=126114&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E30B1FB3615C056516EB53DAD16A2151E5AD140DBAAA3E551A
+https://jurnalpadangtekno.com/index.php/jurdikes/article/download/807/629
 
 Abstract unavailable.
 
-### Primary care perspectives on the diagnosis and management of metabolic dysfunction-associated steatotic liver disease: A cross-sectional survey
+### Hubungan Pengetahuan Dan Sikap Dengan Perilaku Periksa Payudara Sendiri (SADARI) Pada Remaja Putri Pondok Pesantren Ta’ban
 
-Jeevin Singh Sandhu, Muskaan Sandhu, Amitoj Randhawa, Kyrsten Valentine, Kinnari Modi, Ashwini P. Mehta, Mangesh R. Pagadala, Parvez Mantry · 2026-12-27 · World Journal of Hepatology
+Siti Indriyawati, Siti Rochmani, Ida Faridah · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
 
-DOI 10.4254/wjh.125668 | openalex | License cc-by-nc
+DOI 10.59435/jurdikes.v4i2.802 | openalex | License cc-by-sa
 
-https://doi.org/10.4254/wjh.125668
-
-Abstract unavailable.
-
-### Potential roles of aromatic hydrocarbon receptors and tryptophan metabolism in alleviating liver inflammation and immune imbalance in acute-on-chronic liver failure rats
-
-Ge Zhang, Jing Li, Ruyi Zhang, Qing Lan, Jianlong Dong, Aili Wang, Yujie Quan, Weirong Wang et al. · 2026-12-27 · World Journal of Hepatology
-
-DOI 10.4254/wjh.125600 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125600&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36A5CF50C3B36390334D7BADDA28B09593ADC41B1F321696C
+https://jurnal.padangtekno.com/index.php/jurdikes/article/download/802/558
 
 Abstract unavailable.
 
-### Weighted gene co-expression network of tumor and normal liver transcriptomes identifies prognostic signature in hepatocellular carcinoma
+### Hubungan Tingkat Pengetahuan Tentang Anemia Dengan Kepatuhan Konsumsi Tablet Tambah Darah Pada Remaja Putri Di SMK Kesehatan Kabupaten Tangerang
 
-Junlong Wang, Linda L. Wong, Jian-Min Yuan, Jaideep Behari, Scott K. Kuwada, Shaoqiu Chen, Li Ma, You-Ping Deng et al. · 2026-12-27 · World Journal of Hepatology
+Sekar Bela, Siti Rochmani, Ida Faridah · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
 
-DOI 10.4254/wjh.125493 | openalex | License cc-by-nc
+DOI 10.59435/jurdikes.v4i2.801 | openalex | License cc-by-sa
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125493&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E39D65BE8C0149E2012EDCD76921B967CB93A7A42FA3031AB1
+https://jurnalpadangtekno.com/index.php/jurdikes/article/download/801/606
+
+Abstract unavailable.
+
+### Hubungan Kepatuhan Pembatasan Cairan Dengan Kejadian Hipervolemia Pada Pasien Gagal Ginjal Kronik Di Ruang Hemodialisis Rsud Undata Provinsi Sulawesi Tengah
+
+Rizky Nurwanda Nurul Aulia, Elin Hidayat, Juwita Meldasari · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
+
+DOI 10.59435/jurdikes.v4i2.1154 | openalex | License cc-by-sa
+
+https://jurnal.padangtekno.com/index.php/jurdikes/article/download/1154/719
+
+Abstract unavailable.
+
+### Karsinoma Paru Bukan Sel Kecil Lobus Superior Kiri Disertai Paralisis Pita Suara Dan Kompresi Bronkus Utama: Sebuah Laporan Kasus
+
+I Made Guna Suputra, Wayan Wahyu Semara Putra · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
+
+DOI 10.59435/jurdikes.v4i2.1095 | openalex | License cc-by-sa
+
+https://jurnal.padangtekno.com/index.php/jurdikes/article/download/1095/704
+
+Abstract unavailable.
+
+### Overall Service Quality and Positive Word-of-Mouth: The Roles of Patient Satisfaction and Health Literacy in Cardiac Treadmill Testing at a Private Specialist Clinic
+
+Ardianto Kusumajaya, Ferdi Antonio · 2026-12-28 · Indonesian Journal Economic Review (IJER)
+
+DOI 10.59431/ijer.v6i4.1095 | openalex | License cc-by
+
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1095/913
+
+This study examines the relationships among overall service quality, patient satisfaction, and positive word-of-mouth (PWOM) in cardiac treadmill testing services at a private specialist clinic in Jakarta, Indonesia. Cardiac treadmill testing is commonly used to assess heart function during physical exertion and to help identify potential coronary artery disease. Survey data from 142 patients were analyzed using partial least squares structural equation modeling (PLS-SEM), applying a disjoint two-stage approach to evaluate overall service quality as a higher-order construct comprising technical, procedural, infrastructural, personnel, and interactional quality. The findings indicate that overall service quality is positively associated with both patient satisfaction and PWOM, with patient satisfaction serving as a significant mediator. Health literacy negatively moderates the relationship between patient satisfaction and PWOM, whereas no significant moderating effect is observed on the other pathways. Additionally, a history of angina is significantly associated with PWOM. These results suggest that service quality and health literacy play distinct roles in shaping patients'…
+
+### Magnitude And Factors Associated With Formula Feeding Practice Among Health Professional Women In Health Facilities of Addis Ababa, Ethiopia
+
+Cheru Kore · 2026-12-28 · Journal of Food and Nutrition
+
+DOI 10.58489/2836-2276/056 | openalex | License cc-by
+
+https://www.mediresonline.org/secure/uploads/articles/Article-1519-20261226001152.pdf
+
+Background: Breastfeeding provides optimal nutrition and protection for infants, yet the use of formula feeding has been increasing worldwide, including in Ethiopia. Health professionals are expected to serve as role models for appropriate infant feeding practices; however, their own practices are not well studied. Objective: To assess the magnitude of formula feeding practice and associated factors among health professional mothers working in selected health facilities in Addis Ababa, Ethiopia. Methods: An institution-based cross-sectional study was conducted among health professional mothers working in the selected health facilities of Addis Ababa. Data were collected using a structured, pretested, self-administered questionnaire. The data were entered, cleaned, and analyzed using SPSS version 27. Descriptive statistics were used to summarize participant characteristics and feeding practices. Bivariate and multivariate logistic regression analyses were performed to identify factors associated with formula feeding practice. Statistical significance was declared at a p-value of less than 0.05. Results: The magnitude of formula feeding among health professional mothers was 57.3%.…
+
+### An ectopic ACTH-producing lung carcinoid
+
+Ibrahim Alali, Mhd Nezar Alsharif, Sleiman Khalil, Zaynab Alourfi · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
+
+DOI 10.55522/jmpas.v6i6.0161 | openalex | License unknown
+
+https://doi.org/10.55522/jmpas.v6i6.0161
+
+Abstract unavailable.
+
+### Ultrasonographic fetal crown–rump length (CRL) measurements vs regular last menstrual period (LMP) in estimating the day of delivery
+
+Hisham Al Hammami, Mhd Nezar Alsharif, Yaser Fawaz · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
+
+DOI 10.55522/jmpas.v6i6.0160 | openalex | License unknown
+
+https://doi.org/10.55522/jmpas.v6i6.0160
 
 Abstract unavailable.
 
 ## Economics Finance
 
-### Bauran Kebijakan Bank Indonesia di Tengah Pengetatan Moneter The Fed dan Tekanan Nilai Tukar Rupiah: Analisis Deskriptif Keputusan BI-Rate Januari–Oktober 2026
+### Inteligjenca artificiale dhe transformimi i tregut të punës: Mundësitë, rreziqet dhe perspektiva shqiptare
 
-Muh. Juwantho Lewa, Harjun Harjun, Yuniarti Ahiri, Sarah Gustira S., Rani Nur Azizah, Chantika Alifia Kusmadi · 2026-12-27 · Jurnal Ilmiah Ekonomi dan Manajemen Indonesia
+Armelina Lila, Ina Zela, Redsila Kurti · 2026-12-28 · EkoInfo-Sistem
 
-DOI 10.63822/m24f3j51 | openalex | License cc-by-nc-sa
+DOI 10.68906/umsh.ekoinfo.5.567 | openalex | License unknown
 
-https://indojurnal.com/index.php/jiemi/article/view/6352
-
-Abstract unavailable.
-
-### Methodological approaches to assessing enterprise economic security in the context of digital transformation
-
-Sergii Muravskyi, Роман Алексеевич Толпежников · 2026-12-26 · Vìsnik Marìupolʹsʹkogo deržavnogo unìversitetu Serìâ Ekonomìka
-
-DOI 10.34079/2518-1394-2025-15-30-136-145 | openalex | License unknown
-
-https://visnyk.mu.edu.ua/index.php/ekonomics/article/download/563/560
+https://journals.umsh.edu.al/ekoinfo-sistem/article/download/567/566
 
 Abstract unavailable.
 
-### Risiko Iklim dan Perbankan: Tinjauan Literatur Sistematis Atas Studi Empiris dan Agenda Bagi Indonesia
+### Inflation, Interest Rates, and Industrial Production in Indonesia: Evidence from Monthly data, 2020-2026
 
-Adli Rikanda Saputra · 2026-12-26 · Jurnal Ilmiah Multidisiplin Ilmu
+Lidyana Dinda, Muhammad Iskandarsyah Putra, Aulia Khairullah, Indra Akbar, Suprihatin Ningsih · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.69714/fqs4nz16 | openalex | License cc-by-sa
+DOI 10.59431/ijer.v6i4.980 | openalex | License cc-by
 
-https://doi.org/10.69714/fqs4nz16
+https://journal.msti-indonesia.com/index.php/ijer/article/download/980/891
 
-Abstract unavailable.
+This study examines the contemporaneous relationships between inflation, interest rates, and industrial production in Indonesia, measured by the Industrial Production Index (IPI). Using 77 monthly observations from January 2020 to May 2026, the study employs multiple linear regression with Newey–West heteroskedasticity and autocorrelation-consistent (HAC) standard errors. Unlike previous studies emphasizing dynamic monetary transmission and long-run relationships, this research provides updated empirical evidence on the joint associations of inflation and interest rates with industrial activity during the COVID-19 pandemic and the subsequent economic recovery. The findings indicate that both inflation and interest rates exhibit positive and statistically significant associations with the IPI. The model explains approximately 48.42% of the variation in industrial production, based on the adjusted R-squared. The positive interest rate relationship differs from conventional monetary transmission predictions and may reflect prevailing macroeconomic conditions and endogenous policy responses. However, these findings represent statistical associations rather than causal effects, and…
 
-### CAPITAL CYCLES, DEAL COMPOSITION AND DEAL SIZE IN INDIAN MERGERS AND ACQUISITIONS, 2019–2023: EVIDENCE FROM AGGREGATE TRANSACTION DATA
+### The Influence of ICT Development, Education, and Minimum Wages on the Labor Force Participation Rate in Indonesia
 
-Parmar Ravi Amitkumar, Laveena Tahilram Dharamwani · 2026-12-26 · EPH - International Journal of Business &amp; Management Science
+Fernanda Aprillia Hidayah, Rina Sulistyowati, Elsi Dwi Septiani, Lika Lika, Shohibul Nasrulloh, Samsul Arif · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.69023/g9ncnv35 | openalex | License cc-by
+DOI 10.59431/ijer.v6i4.1177 | openalex | License cc-by
 
-https://eijbms.com/index.php/ms/article/download/611/598
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1177/955
 
-Mergers and acquisitions (M&amp;A) are a central channel of corporate restructuring in India, yet the composition and cyclicality of deal activity in the post-2019 period, which spans the COVID-19 shock, the 2021 liquidity boom and the 2023 correction, remain under-documented in the academic literature. Using annual aggregate data on strategic deal value, private equity (PE) deal value and total deal volume for 2019–2023, this paper decomposes the Indian deal market along three dimensions: growth, composition and average deal size. Total deal value rose from US$69 billion in 2019 to a peak of US$186 billion in 2022 before correcting to US$136 billion in 2023 (CAGR 18.5%). Deal counts grew faster (CAGR 22.5%), so that average value per deal fell by about 3.3% a year, from US$122 million to US$107 million, with a pronounced mega-deal spike in 2020 (US$173 million). Strategic transactions account for 48–76% of annual value, and the strategic and PE value cycles are only weakly correlated (r = 0.20, n = 5), consistent with different drivers: balance-sheet-led consolidation by cash-rich corporates versus liquidity-sensitive financial investors. A sensitivity exercise shows that two…
+This study aims to analyze the effect of information and communication technology (ICT) development, education, and the provincial minimum wage on the Labor Force Participation Rate (LFPR) in Indonesia. The research employs a quantitative approach using secondary data from 34 provinces over the 2020–2024 period, resulting in a total of 170 observations. The analysis was conducted using a Two-Way Fixed Effects (TWFE) model with province and year fixed effects. Partial hypothesis testing used the Wild Cluster Bootstrap method, while simultaneous testing used the Wald test with cluster-based standard errors. The results show that ICT development has a negative but insignificant relationship with LFPR, whereas education and the provincial minimum wage have positive but insignificant relationships. The significance of education under conventional standard errors also does not hold when alternative inference methods are applied. Simultaneously, all three variables have no significant effect on LFPR. These findings indicate that increases in ICT, education, and the minimum wage are not always followed by an increase in labor force participation. These results suggest that their benefits…
 
-### Gangguan Pasokan Pangan dan Tekanan Inflasi: Analisis Efektivitas Kebijakan Moneter Bank Indonesia dalam Menjaga Stabilitas Harga di Indonesia
+### Unemployment, Human Development, and Regional Economic Capacity: Panel Evidence on Poverty in West Papua, Indonesia, 2018–2022
 
-Muh. Juwantho Lewa, Muh. Ilham, Jesin Ajrian, Hasbulla Rizalul Haq, Muh Fadlilahi, Irwan Hifu · 2026-12-26 · Jejak digital: Jurnal Ilmiah Multidisiplin
+Widiyarini Widiyarini, Agus Supandi, Iin Asikin, Ria Susanti Johan, Desy Septariani · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.63822/jejakdigital.v3i1.6341 | openalex | License cc-by-nc-sa
+DOI 10.59431/ijer.v6i4.1170 | openalex | License cc-by
 
-https://indojurnal.com/index.php/jejakdigital/article/view/6341
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1170/942
 
-Abstract unavailable.
+Poverty remains a persistent development challenge in West Papua, Indonesia, despite improvements in human development and regional economic capacity. This study examines the relationships between unemployment, human development, GRDP per capita, and poverty across seven regencies in West Papua during 2018–2022. Using secondary data from Statistics Indonesia (BPS), the analysis employs a balanced panel dataset comprising 35 observations. Pooled ordinary least squares, fixed effects, and random effects models are applied, complemented by year controls, cluster-robust standard errors, and sensitivity analyses. Initial random effects estimates indicate statistically significant associations between the three explanatory variables and poverty. However, these associations become statistically insignificant after incorporating year effects. The final model achieves an R² of 0.8966, with statistically significant year coefficients highlighting the relevance of temporal variation. Nevertheless, the limited number of regency clusters warrants caution in interpreting statistical significance and model explanatory power. Additional analyses reveal sensitivity to model specifications and…
 
-### Analisis Perubahan Struktur Ekonomi dan Pertumbuhan Sektor Unggulan Kabupaten Bandung 2021–2024 Menggunakan LQ dan Shift-Share
+### Youth Not in Employment, Education, or Training in Indonesian Provinces, 2021–2025: Economic Growth, Mean Years of Schooling, Provincial Minimum Wage, and Sustainable Development Goals
 
-Ika Dewi Nur Ariyanik, Maftukhatul Khoiriyah, Muhammad Fadkhul Mufid, Najwa Nur Fa'izah, Fahrizal Taufiqqurrachman · 2026-12-26 · Jejak digital: Jurnal Ilmiah Multidisiplin
+Warda Azzaniyah, Eka Hendi Andriansyah, Prattana Srisuk · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.63822/jejakdigital.v3i1.6277 | openalex | License cc-by-nc-sa
+DOI 10.59431/ijer.v6i4.1159 | openalex | License cc-by
 
-https://indojurnal.com/index.php/jejakdigital/article/download/6277/5392
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1159/943
 
-Abstract unavailable.
+Reducing the share of young people not in employment, education, or training (NEET) is central to SDG 8 (Target 8.6) and SDG 4 (Target 4.4). This study examines how economic growth, Mean Years of Schooling (MYS), and the Provincial Minimum Wage (PMW) are statistically associated with the NEET rate in Indonesian provinces during the post-pandemic period of 2021–2025. Using Statistics Indonesia (BPS) data on an unbalanced panel of 38 provinces (178 observations), we estimate a fixed-effects model with province and year effects and province-clustered standard errors. MYS is positively and significantly associated with the NEET rate, and this result holds across all robustness checks. Economic growth and PMW are not significantly associated with NEET: the negative PMW association found without year effects disappears once shocks common to all provinces are controlled for. Because the data are observational and aggregated at the provincial level, and MYS refers to the population aged 15 and above, the results represent statistical associations, not causal effects. Reducing NEET requires linking education quality with decent job creation.
 
-### Analysis of Budget Realization Based on the Value for Money Concept at the East Java Provincial Health Office
+### The Effectiveness of Human Development Policy Strategies for the Socio-Economic Development of Communities
 
-Deswita Cakra Anggraini, Risky Budianto · 2026-12-26 · PENG: Jurnal Ekonomi dan Manajemen
+Mutiara Shifa, Silvia Ekasari, Rifqah Harahap, Indra Ismayudi Tanjung, Liasulistia Ningsih · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.62710/67tqe513 | openalex | License cc-by-nc-sa
+DOI 10.59431/ijer.v6i4.1150 | openalex | License cc-by
 
-https://doi.org/10.62710/67tqe513
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1150/926
 
-Abstract unavailable.
+The strategic prioritization of human development stands as a fundamental catalyst for sustainable socio-economic progress in contemporary societies. By systematically investing in comprehensive healthcare initiatives, robust education systems, and targeted skill acquisition programs, public policy lays the necessary foundation to enhance individual capabilities and elevate overall economic productivity. This study aims to evaluate the effectiveness of human development policy strategies in fostering the socio-economic advancement of communities. To address this objective, a qualitative research approach was adopted, utilizing secondary data—specifically books and journal articles—as primary reference material. The research findings indicate that the effectiveness of human development policy strategies is measured by the extent to which investments in individual capacities, such as health, education, and standards of living, stimulate economic productivity and foster stable, inclusive socio-economic development. The key determinants of this effectiveness include the accuracy of targeting, policy integration, and equitable distribution across regions. These findings underscore the…
 
-### The Role of Public Goods in Promoting Regional Development and Economic Integration in Indonesia
+### Analysis of Electricity Consumption: Determinants of Human Development and Poverty on the Island of Java
 
-Nurlaila Syarfiah Asfo, Dillah Faradilla Hasanah, Nurul Afiqah Annas, Irma Rahmayani · 2026-12-26 · Journal of Multidisciplinary Science: MIKAILALSYS
+Della Puji Setyorini, Joko Hadi Susilo, Moh. Saiful Anam · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.58578/mikailalsys.v4i3.13242 | openalex | License unknown
+DOI 10.59431/ijer.v6i4.1142 | openalex | License cc-by
 
-https://doi.org/10.58578/mikailalsys.v4i3.13242
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1142/939
 
-Abstract unavailable.
+Electricity consumption plays a crucial role in supporting household activities and regional economic development. However, disparities in human development and poverty levels can affect people's ability to access and use electricity. Although several studies have examined the socioeconomic factors influencing energy consumption, empirical evidence on the relationship between human development, poverty, and electricity consumption across provinces on the island of Java still requires further investigation. This study analyzes the influence of the Human Development Index (HDI) and poverty on electricity consumption in six provinces on the island of Java during the 2021–2025 period, using a quantitative approach with panel data regression encompassing 30 observations—six provinces over five years—and employing the Fixed Effects Model (FEM). The results indicate that the HDI has a positive, though not statistically significant, effect on electricity consumption, with a coefficient of 1.354176 and a probability of 0.3317; thus, the first hypothesis is not confirmed. Conversely, poverty has a negative and significant effect, with a coefficient of −0.768331 and a p-value of 0.0065,…
 
-### Population Density and Economic Index Variation in Northern Jordan: Spatial Diagnostics and Geographical Validation with Machine Learning
+### Determinants of Regional Investment: An Analysis of the Environmental Quality Index, Economic Growth, and the Number of Industries on the Island of Java, 2021–2025
 
-H.M. Bani Khaled, A.M. Taran, Z.M. Makhamreh, F.A. Bani Khaled, B.M. Al-Masa’eed, A.A. Ghumaid · 2026-12-26 · International Journal of Geoinformatics
+Anisa Dian Lestari, Moehadi Moehadi, Joko Hadi Susilo, Hening Anitasari · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.52939/ijg.v22i12(a).5341 | openalex | License cc-by
+DOI 10.59431/ijer.v6i4.1141 | openalex | License cc-by
 
-https://doi.org/10.52939/ijg.v22i12(a).5341
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1141/940
 
-Population density and economic characteristics vary across Northern Jordan, but their measured associations depend on administrative scale, index construction, and spatial dependence. This cross-sectional study analysed 29 administrative units using end-2024 demographic counts, a composite economic index (CEI), climatic estimates and administrative boundary polygons. A maximum-rescaled CEI was used in global ordinary least squares (OLS) regression; geographical weights, residual Moran's I and an exploratory geographically weighted regression (GWR) were reconstructed from polygon centroids. OLS explained 78.5% of recorded density variation, although only rainfall reached conventional significance using HC3 standard errors (p = 0.040). Residual Moran's I was 0.226 (p = 0.0136) using four-nearest-neighbour weights. Adaptive Gaussian GWR (nine-neighbour bandwidth) increased fitted R² to 0.866 but did not improve leave-one-out predictive RMSE relative to OLS (514.24 versus 514.13), and a fixed-bandwidth wild-boot
+This study aims to analyze the influence of the Environmental Quality Index, economic growth, and the number of industries on the realization of domestic investment in Java. Although these factors have been discussed in relation to regional investment, their combined relationship within Java's provincial context during 2021–2025 remains relevant for further examination. The study employs a quantitative approach using a panel data regression method. Secondary data were collected from six provinces in Java — DKI Jakarta, Banten, West Java, Central Java, the Special Region of Yogyakarta, and East Java — covering the 2021–2025 period, resulting in 30 observations. These observations form a balanced panel of six provinces observed over five consecutive years. The analysis was conducted using EViews 12 software with a Fixed Effect Model (FEM). The results indicate that, individually, the Environmental Quality Index has a positive and significant effect on the realization of domestic investment, while economic growth has a positive but non-significant effect, and the number of industries has a positive and significant effect. Collectively, the three independent variables significantly…
 
-### The Behind-First End-of-Game Law: A Variance Lock, Profile-Dependent Constants, and a Smooth Counterexample
+### Gender Inequality, GRDP Per Capita at Current Prices, and Poverty as Determinants of Urbanization on the Island of Java, 2021-2025
 
-Henry Chan Jung · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+Afriska Alfiana Nillatul Laili Alfiana, Hartiningsih Astuti, Endang Endang · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.5281/zenodo.25634623 | openalex | License cc-by
+DOI 10.59431/ijer.v6i4.1140 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25634623
+https://www.journal.msti-indonesia.com/index.php/ijer/article/download/1140/938
 
-We investigate the end-of-game conjecture (Conjecture 18, Section III D, p. 12) of Lopez Diaz (arXiv:2612.33660v1) for the N-player behind-first fair-division rule: whether the final gain range D_(R) is uniformly bounded by C(v_(M − n) − v_(M − 1)) for all large M = nR. First, we prove an unconditional quadratic variance contraction and tail-lock invariant for all n ≥ 2 whose critical spread ratio ρ_(n) solves n⁴ρ² − 32ρ + 16 − n⁴ = 0, recovering Proposition 12(ii) (ρ₂ = 2) exactly at n = 2. Second, under a final-window hypothesis on the actual round spreads (δ_(r − 1)/δ_(r) ≤ ρ_(n)) together with catch-up divergence, we deduce the end-of-game law with explicit constant C(n) = √(2) n^5/28 for non-vanishing end slope, and with an explicit constant C(n, p) for polynomial flat ends satisfying f_(r)^(′)(x) ∼ −cp(1 − x)^(p − 1). Third, exact rational evaluations on (1 − x)^(p) at large R refute any profile-independent constant such as C = 4/3, yielding 47/7 and 883/15 for n = 2 (p = 3, 4) and 5 and 191/5 for n = 3 (p = 3, 4). Fourth, we disprove the conjecture as stated for every n ≥ 2 simultaneously using a single strictly decreasing C^(∞)([0, 1]) staircase flat to all orders at x =…
+This study aims to analyze the impact of the Gender Inequality Index, GRDP per capita at current prices, and the poverty rate on the urbanization rate in six provinces on the island of Java, namely DKI Jakarta, Banten, West Java, Central Java, the Special Region of Yogyakarta, and East Java, during the 2021–2025 period. A quantitative approach with panel data regression was employed. Secondary data were obtained from the Central Statistics Agency (BPS), with a total of 30 observations covering six provinces over a five-year observation period. Data analysis was conducted using EViews 12 software, involving the selection of a panel data regression model and hypothesis testing using the Fixed Effects Model (FEM) approach. The results of the study show that, partially, the Gender Inequality Index has a negative and significant effect on the urbanization rate. Gross Regional Domestic Product (GRDP) per capita at current prices also has a negative and significant effect, whereas the poverty rate has a positive but insignificant effect on the urbanization rate. Simultaneously, the Gender Inequality Index, GRDP per capita at current prices, and the poverty rate have a significant effect…
 
-### O'ZBEKISTONDA RAQAMLI BANK XIZMATLARINING RIVOJLANISH TENDENSIYALARI
+### Analysis of the Human Development Index and Economic Growth on Environmental Quality in Java Island 2021–2025: A Panel Data Regression Approach
 
-Haydarov O’ral Axmadovich · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+Dimas Surya Atmaja, Joko Hadi Susilo, Moh. Saiful Anam · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.5281/zenodo.18197218 | openalex | License cc-by
+DOI 10.59431/ijer.v6i4.1138 | openalex | License cc-by
 
-https://zenodo.org/records/18197219/files/O'.Haydarov+-+MPK+-+2025,+%E2%84%962+-+298-305+b..pdf
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1138/937
 
-Ushbu maqolada raqamli bank xizmatlarining mohiyati, ularning iqtisodiy ahamiyati hamda bank tizimida shakllanish va rivojlanish bosqichlari ilmiy-nazariy va amaliy jihatdan tahlil etilgan. Tadqiqot doirasida raqamli transformatsiya sharoitida bank xizmatlarini ko‘rsatishning an’anaviy shakllaridan raqamli platformalarga bosqichma-bosqich o‘tish jarayoni tahlil qilingan. Shuningdek, maqolada masofaviy bank xizmatlari, mobil va internet-banking tizimlarining rivojlanish tendensiyalari hamda ularning bank faoliyati samaradorligiga ta’siri ilmiy-nazariy va amaliy jihatdan yoritilgan.
+This study aims to analyze the influence of the Human Development Index (HDI) and economic growth on the Environmental Quality Index (EQI) in six provinces on Java Island during the 2021–2025 period, both partially and simultaneously. This study employs a quantitative approach using panel data regression. The data used are secondary, obtained from publications by the Central Statistics Agency (BPS) and the Ministry of Environment and Forestry, consisting of 30 observations (six provinces over five years). Data analysis was conducted through regression model selection (Chow Test and Hausman Test), classical assumption tests, and hypothesis testing using the Fixed Effect Model (FEM). The results of the FEM estimation show that, partially, the HDI has a positive and significant effect on the EQI, while economic growth has a negative but insignificant effect. Simultaneously, both the HDI and economic growth have a significant effect on the EQI. The Adjusted R-Squared value of 0.9124 indicates that 91.24% of the variation in the Environmental Quality Index can be explained by the HDI and economic growth variables, while the remaining 8.76% is explained by factors outside this study.…
 
-### Determinants of Regional Economic Growth: The Role of Population Dynamics, Poverty, and Rice Production in Gorontalo, 2018–2025
+### Digitalization and Inclusive Economic Growth: The Role of Human Capital in ASEAN Countries
 
-Mohamad Zainudin Usman, Mahludin H. Baruwadi, Herwin Mopangga, Rizan Machmud · 2026-12-26 · International Journal of Research and Review
+Sitti Fadjriyah, Nur Fadny Yuliani, Megawati Beddu, Siswati Rachman · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.52403/ijrr.20261134 | openalex | License cc-by
+DOI 10.59431/ijer.v6i4.1135 | openalex | License cc-by
 
-https://doi.org/10.52403/ijrr.20261134
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1135/982
 
-This study analyses the effects of the population growth rate, poverty, and rice production on regional economic growth in Gorontalo Province, Indonesia, where agriculture dominates the economy and poverty remains well above the national average. It uses balanced panel data from six regencies and cities over 2018–2025 (48 observations) obtained from BPS-Statistics of Gorontalo Province. Classical assumption tests were applied to all candidate models, and the preferred model was selected through the Chow, Hausman, and Lagrange Multiplier tests together with a test for period effects. The Fixed Effect Model with period effects was selected, as district-specific effects were insignificant while year effects were highly significant; an outlier dummy for Pohuwato in 2025 was added to restore the normality of residuals. The results show that poverty has a negative and significant effect on economic growth, with a one percentage point increase in the poverty rate associated with 0.042 percentage points lower growth. The population growth rate and rice production have no significant effect, although the three variables are jointly significant. Common year shocks, especially the COVID-19…
+This study examines the relationship between digitalization, human capital, and inclusive economic growth in ten ASEAN countries during 2000–2010, with particular attention to the moderating role of human capital. Digitalization is widely regarded as a driver of growth and employment, yet its benefits may not be shared automatically where skills are unevenly distributed. The analysis uses a two-way fixed effects panel model with country-clustered standard errors, estimated on World Bank EdStats data covering 99 country-years. Digitalization is measured by internet users per 100 people, and human capital by average years of schooling among the population aged 15 and above, both lagged one year; inclusiveness is proxied by the unemployment rate and the female share of the labor force. The results are largely null. Neither digitalization nor schooling is significantly associated with GDP per capita growth, while initial income shows conditional convergence (β = −6.50, p &lt; .05). Digitalization is weakly associated with higher unemployment (β = 0.84, p &lt; .10), contrary to expectations, and the negative interaction with schooling (β = −0.11, p &lt; .10) suggests that human capital dampens…
 
-### Deposit Funding and Regional Economic Output: The Mediating Role of Productive Lending at PT Bank Sulselbar
+### The Effects of Tax Socialization, Tax Sanctions, and Service Quality on Taxpayer Compliance: The Mediating Role of Tax Awareness
 
-Winner Franky Halomoan Manalu, Andriani Saputri, Kartini Kartini, Sri Sundari · 2026-12-26 · Buletin Poltanesa
+Fimaretsya Dwiningtyas, Rini Indriani, Robinson Robinson · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.51967/tanesa.v27i2.4093 | openalex | License cc-by-sa
+DOI 10.59431/ijer.v6i4.1116 | openalex | License cc-by
 
-https://doi.org/10.51967/tanesa.v27i2.4093
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1116/979
 
-Abstract unavailable.
+Taxpayer compliance is essential for ensuring sustainable regional revenue and supporting effective public financial management. This study examines the effects of tax socialization, tax sanctions, and service quality on motor vehicle taxpayer compliance, with tax awareness serving as a mediating variable in Bengkulu City, Indonesia. A quantitative explanatory approach was employed, using questionnaire data collected from 252 motor vehicle taxpayers. The data were analyzed using Partial Least Squares Structural Equation Modeling (PLS-SEM) with SmartPLS 4. The results show that tax socialization, tax sanctions, and service quality have positive and significant effects on taxpayer compliance. These three variables also positively and significantly influence tax awareness, which, in turn, has a positive and significant effect on taxpayer compliance. Furthermore, tax awareness partially mediates the relationships between tax socialization, tax sanctions, and service quality and taxpayer compliance. These findings demonstrate that taxpayer compliance is influenced not only by external factors, such as tax information, enforcement mechanisms, and service quality, but also by taxpayers'…
 
-### Management of a Sustainable Education Financing Ecosystem: Reconstruction of the Green Education Financing Model (GEFM) Based on Blended Finance for Eco-School Transformation
+### Efforts to Reduce Poverty through Government Expenditure in Aceh Province, 2020–2025
 
-Caya Caya, Haryati Arif, Rahmawati Rahmawati, Widyatmike Gede Mulawarman, Masrur Yahya · 2026-12-26 · Buletin Poltanesa
+Zainuddin Zainuddin, Cut Hamdiah, Maryam Maryam · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.51967/tanesa.v27i2.4043 | openalex | License cc-by-sa
+DOI 10.59431/ijer.v6i4.1043 | openalex | License cc-by
 
-https://doi.org/10.51967/tanesa.v27i2.4043
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1043/900
 
-Abstract unavailable.
+The purpose of this analysis is to prove the effectiveness of government expenditure in reducing poverty in Aceh Province. Poverty is one of the development problems still faced by Aceh Province. The regional government has a fiscal instrument through the Aceh Revenue and Expenditure Budget (APBA) to improve public welfare and reduce poverty. This study aims to analyze the trend of government expenditure and the number of poor people in Aceh Province during the 2020–2025 period and to examine the effectiveness of government spending policies in supporting poverty alleviation. This study employs a qualitative approach. The data were sourced from the Central Bureau of Statistics (BPS) of Aceh Province, the Aceh Financial Management Agency, and the Directorate General of Fiscal Balance of the Ministry of Finance. The results of the analysis show that the realization of Aceh government expenditure fluctuated during the study period, while the number of poor people tended to decline after increasing during the pandemic. In 2020, the number of poor people reached 814.91 thousand and rose to 834.24 thousand in 2021. The figure then declined to 806.82 thousand in 2022, 806.75 thousand in…
 
-### Does Tax Audit Moderate Sanctions, Fairness, and Understanding in MSME Tax Compliance? Evidence from Bintan
+### Internet Use, Secondary-School Enrollment, and Macroeconomic Conditions: Evidence on GDP Growth in Ten Asia-Pacific Economies, 2016–2022
 
-Teddy Haryadi, Ronia Tambunan, Lastri Anggi Fani, R. Multi Konvokesen Adiman · 2026-12-26 · Buletin Poltanesa
+Bambang Perkasa Alam, Arief Nugroho Wibowo, Indah Yuliasari, Januar Barkah, Zainal Arifin Masri · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI 10.51967/tanesa.v27i2.3984 | openalex | License cc-by-sa
+DOI 10.59431/ijer.v6i4.1013 | openalex | License cc-by
 
-https://doi.org/10.51967/tanesa.v27i2.3984
+https://www.journal.msti-indonesia.com/index.php/ijer/article/download/1013/892
 
-Abstract unavailable.
+This study examines the associations of internet use, secondary-school enrollment, investment, unemployment, and inflation with GDP growth in ten Asia-Pacific economies during 2016–2022. A balanced panel of 70 country-year observations from the World Bank’s World Development Indicators was analyzed using year fixed effects and Driscoll–Kraay standard errors; a country-and-year fixed-effects specification served as a sensitivity check. Secondary enrollment was negatively associated with GDP growth in the year-effects model (coefficient = −0.0280; p = 0.0349), whereas internet use, investment, unemployment, and inflation were not significant at the 5% level. The enrollment coefficient became positive and statistically insignificant when country fixed effects were added (coefficient = 0.0122; p = 0.6266), and none of the five explanatory variables was significant in that specification. The findings indicate that the estimated associations depend on how unobserved country differences and common shocks are modeled. As the proxies capture internet participation and enrollment rather than the quality of technology use or learning, growth-policy interpretations should remain cautious,…
+
+### Boletín RED No. 16: Cada exención del IVA cuesta puntos de tarifa: un cálculo para Colombia
+
+Jorge Aníbal Restrepo-Morales · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25425271 | openalex | License cc-by
+
+https://zenodo.org/records/25425272/files/Boletin_RED_No16_2026-12-28.pdf
+
+Boletín RED No. 16: Cada exención del IVA cuesta puntos de tarifa: un cálculo para Colombia. Producto de divulgación pública de la ciencia del Grupo de Investigación RED (Research and Enterprise Development), Facultad de Ciencias Administrativas y Económicas, Tecnológico de Antioquia – Institución Universitaria, Medellín. Boletín RED No. 16. Si en Colombia todos los productos pagaran IVA, ¿qué tarifa general daría el recaudo que hoy deja el 19 %? Con los cuadros de oferta y utilización del DANE y las declaraciones de IVA de 2024 ante la DIAN, el cálculo da una tarifa entre 15,4 y 15,6 % con todo gravado (los restaurantes siguen con su impuesto al consumo). Dejar fuera los alimentos cuesta 1,5 puntos (16,9 a 17,1 %); los servicios públicos, 0,8 a 0,9 puntos; los dos juntos llevan la tarifa a 17,9 a 18,1 %. Devolver el IVA adicional al 40 % más pobre la sube a 15,9 a 16,1 %. Cautela: el cálculo supone cuánto pagaría lo recién gravado, no lo observa; en la prueba con bienes ya gravados el modelo estimó 81 % de cumplimiento cuando se observa 65 %, y con el cumplimiento calibrado la tarifa sube unos 0,4 puntos. Nota del Grupo RED, no arbitrada. Público objetivo: estudiantes de…
 
 ## Physics Math
 
-### Machine Learning Hamiltonians for Topological Surface State Prediction and Visualization
+### A structure-preserving scheme for computing effective diffusivity and anomalous diffusion phenomena of random flows
 
-Zhaoyu Zhu, Han Sun, Zean Wang · 2026-12-27 · International Journal of Advanced AI Applications
+Tan Zhang, Zhongjian Wang, Jack X. Xin, Zhiwen Zhang · 2026-12-28 · ESAIM: Mathematical Modelling and Numerical Analysis
 
-DOI 10.5281/zenodo.24709450 | openalex | License cc-by
+DOI 10.1051/m2an/2026106 | openalex | License cc-by
 
-http://www.dawnclarity.press/index.php/ijaaa/article/view/215
+https://arxiv.org/pdf/2405.19003
 
-Machine learning models of electronic Hamiltonians provide a route to accelerating the analysis of topological materials while retaining access to wavefunctions and boundary spectra. Their usefulness for surface states, however, depends on more than agreement with bulk band energies. This review examines the connection between Hamiltonian learning, topological verification, and surface spectral visualization, with emphasis on topological semimetals. We distinguish topology classification, interatomic potential learning, and electronic Hamiltonian prediction, and discuss the roles of DeepH, DeepH-E3, HamGNN, and recent extensions including universal spin–orbit-coupled models and many-body message passing. We then outline how predicted operators can be coupled to established tight-binding and Green function methods. Particular attention is given to basis consistency, spin–orbit coupling, magnetic symmetry, surface termination, and error propagation near band crossings. TaAs, ZrSiS, and Co3Sn2S2 are discussed as physically motivated validation systems rather than as evidence of unverified machine learning performance. We propose a validation workflow that separates matrix accuracy,…
+This paper studies the normal and anomalous diffusion behavior of particles moving in random flows using a structure-preserving scheme. We develop a novel method to compute the effective diffusivity for normal diffusive random flows and establish the power law between spatial and temporal variables for cases exhibiting anomalous diffusion phenomena. To approach this problem from a Lagrangian perspective, we separate the corresponding stochastic differential equations (SDEs) into sub-problems and propose a one-step structure-preserving method to solve them. Furthermore, we employ the modified equation approach to provide a convergence analysis for calculating the effective diffusivity and compare the differences between the structure-preserving scheme and the Euler-Maruyama scheme. Moreover, we provide the error estimate for the structure-preserving scheme in calculating the power law for a series of super-diffusive random flows. Finally, we apply our method to calculate the effective diffusivity and investigate anomalous diffusion phenomena in several two-dimensional (2D) and three-dimensional (3D) random fields.
 
-### HARTLEY-FRACTIONAL-BOAS-LIKE WAVELETS: THEORY AND APPLICATIONS
+### Evaluating Linear Versus Nonlinear Predictors of Geomagnetic Storm Intensity: A Multi-Cycle Machine Learning Assessment of the Richardson–Cane ICME Catalog (1996–2024)
 
-DILIP KUMAR, S.K. GANDHI, Stanzin Dorjai · 2026-12-27 · Poincare Journal of Mathematical Physics and Applications
+Uditha Iresh Mayadunna WM · 2026-12-28 · Journal of Eco Astronomy
 
-DOI 10.46753/pjmpa.2026.v01i02.001 | openalex | License unknown
+DOI 10.63119/jea19.2026 | openalex | License cc-by-sa
 
-https://doi.org/10.46753/pjmpa.2026.v01i02.001
-
-Abstract unavailable.
-
-### Turning points of the Lieb branches in a flowing rubidium gas
-
-Teodor Banica · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08009
-
-We study the turning energies of the Lieb branches in a flowing gas. At fixed current the particle depth is strictly concave in the potential drop and the hole height is strictly convex. The normalized hole barrier converges with its first derivative to the Langer-Ambegaokar phase slip barrier. We compute the crossover from linear closing at finite coupling to the classical power $5/4$. A pair of readings on opposite sides determines the coupling and current. On the particle branch $2$ readings at any distinct positive drops also determine the gas globally. We give the exact range of the data by a computer assisted proof. An open set of hole data admits at least $3$ solutions. We compare the particle turn with the driven rubidium experiment.
-
-### A sharp density threshold for fractal uncertainty on nonconsecutive porous scales
-
-Yibo Peng, Haotian Tang, Zhihao Zheng · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License unknown
-
-https://hexagonmath.org/pdf/2612.08029
+https://ecoastronomy.edu.lk/wp-content/uploads/2026/12/JEA-19-2026.pdf
 
 Abstract unavailable.
 
-### Small coefficients and the ternary equality for the Almkvist–Zudilin numbers
+### Application of the Urysohn Operator to Public Health in Mozambique: Malaria Surveillance, Cholera, Tuberculosis, HIV/AIDS, and Hospital Planning
 
-Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+Manuel Joaquim Alves, Elena V Alves · 2026-12-28 · Journal of Physical Mathematics &amp; its Applications
 
-DOI unavailable | openalex | License cc-by
+DOI 10.47363/jpma/2026(4)173 | openalex | License unknown
 
-https://hexagonmath.org/pdf/2612.08046
-
-For the Almkvist--Zudilin sequence $a_n$ we prove that there are at most $O(1+\log\log(3X))$ positive indices $n\le X$ with $a_{3n}=a_n$. A determinant estimate applies more generally to pairs of fixed dilations. We determine the phase at the two dominant singularities and give a uniform lower bound for $|a_l|$ for $10^7\le l\le3\cdot10^{10000000}$. The only positive solution through $10^{10000000}$ is $n=1$. For $X\ge10^{30}$ at most three solutions can lie in $[X,512X^3]$. A binary congruence gives at most one solution with each prescribed odd part, and we exclude every further solution with odd part below $2^{20}$, without a bound on its power of two. An exact shifted-coefficient valuation controls the effect of varying a gap between two blocks. Every further solution must have at least eight ones in its binary expansion and at least four runs of ones. In addition, if $n=3^s m$ with $3\nmid m$, a companion valuation result forces $3^{3^s}&lt;4m$ for such a solution. Lucas congruences at large primes show moreover that, for a further solution $n$, the integers from $n-3\cdot10^6$ to $n-2$ are composite and neither $n$ nor $n-1$ is the product of a prime and an integer between $2$…
-
-### Pure unweighted PXP ground-energy estimation is StoqMA-complete
-
-Shiva Kintali · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08068
-
-The PXP Hamiltonian on a graph flips a qubit at a vertex only when all neighboring vertices are unoccupied. We prove that, on explicit simple graphs with n vertices, its ground-energy threshold problem is StoqMA-complete even with unit flip strengths, zero diagonal, and a threshold separation of at least 1/n for the energy per vertex. The ground energy is the same in the independent-set subspace and on the full Hilbert space.
-
-### Large prime factors of irreducible polynomial values
-
-Xiyu Hu · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08072
-
-Let $f\in\mathbb{Z}[T]$ be irreducible over $\mathbb{Q}$ of degree $d\ge3$. We show that there is $c_f&gt;0$ such that a positive proportion of the integers $n\in(X,2X]$ have a prime factor of $f(n)$ exceeding $X^{1+c_f}$. No monicity or Galois-theoretic hypothesis is imposed. By a reduction of Heath-Brown it suffices to produce, for a positive proportion of $n$, a divisor of $f(n)$ of size at least $X^{1+\delta}$ composed of primes at most $X$. Earlier constructions take this divisor to be a principal norm. This leads to very short exponential sums modulo values of an index form, and their treatment needed that form to factor. We instead use the norm of a small principal ideal times $k$ auxiliary primes of degree one, chosen coprime to the index form. Each auxiliary prime enters the resulting exponential sum twice, as a periodic weight and as a factor of a modular denominator. A Cauchy–Schwarz inequality over residue classes, a relaxation from primes to integers justified by positivity, and a difference together exchange the prime for a new summation variable. After $k$ exchanges, Bourgain's sum–product estimate for arbitrary moduli gives a power saving.
-
-### Brahmagupta, Brāhmasphuṭasiddhānta (628 CE). Sanskrit text after Sudhākara Dvivedin (1902), collated with a 1497 manuscript and the 1966 edition, AI-transcribed, with an English AI translation
-
-Floris Alderliefste · 2026-12-26 · Hexagon
-
-DOI unavailable | openalex | License public-domain
-
-https://hexagonmath.org/pdf/2612.07900
+https://srcpublishers.com/physical-mathematics-its-applica/article/download/8764/9086/32242
 
 Abstract unavailable.
 
-### Modular representation theory of equivariantizations
+### Impedance control by a constant electric field in solid solutions MnZn1–xCrxSb
 
-Sebastian Burciu · 2026-12-26 · Hexagon
+Аплеснин Сергей Степанович, Anton M. Kharkov, М. Н. Ситников, Olga Demidenko · 2026-12-28 · Siberian Aerospace Journal
 
-DOI unavailable | openalex | License cc-by
+DOI 10.31772/2712-8970-2026-27-4-712-720 | openalex | License cc-by
 
-https://hexagonmath.org/pdf/2612.08017
+https://journals.eco-vector.com/2712-8970/article/download/721616/230533
 
-For a finite group acting on a split semisimple category in characteristic $p$, we describe each block of the equivariantization by a twisted block of the stabilizer of a simple object. We call these \emph{inertia blocks}. We identify their Brauer pairs and saturated fusion systems and give a criterion for the fixed simple objects to generate a fusion category in the relative trace quotient. Palcoux introduced geometric $p$-blocks in his study of complex modular categories. For a Tannakian marking he constructed a relative normalizer correspondence and proved that his height-zero counting conjecture, refined by sector and twist, is equivalent to ordinary Alperin--McKay. We show how each geometric block decomposes into inertia blocks. The latter can have different fusion systems even when their defect groups coincide. We prove saturation for the geometric system and identify a constituent realizing it for principal blocks and canonically marked twisted doubles. We reduce a degree refinement to the ordinary Isaacs--Navarro conjecture and a chain-counting formula to projective Dade. Independently of these conjectures, we prove a first-moment congruence for each sector and twist.
+This study investigates materials with potential applications in radiation-hardened microelectronics – specifically, ultrafast, energy-efficient transistors based on Weyl semimetals that utilize spin degrees of freedom. The influence of a constant electric field on impedance characteristics – particularly conductivity and inductance – was determined for chromium-substituted manganese antimonide under conditions where the conservation of fermion numbers of differing chiralities is violated. Frequency-dependent measurements of the real and imaginary impedance components for the MnZn1–xCrxSb solid solution were conducted across the 80–400 K temperature range, both in the absence of an external electric field and under a 400 V/cm field. The results reveal that the resistive (active) component dominates the impedance and that the total impedance decreases in the presence of an external electric field. At low frequencies, the imaginary impedance component is negative, with capacitance providing the primary contribution; at high frequencies, ImZ(ω) exhibits a linear frequency dependence. Changes in impedance components were characterized across the 102–106 Hz frequency range. The…
 
-### A conditional disproof of Erdős’s conjecture on the multiplicity of kσ(k) (Erdős problem 1060)
+### Local tool-motion coordinates and loading coverage for sparse deformable-particle prediction
 
-Brian Yu · 2026-12-26 · Hexagon
+黃翊恆, Muzhou Hou · 2026-12-28 · Chemical Product and Process Modeling
 
-DOI unavailable | openalex | License cc-by
+DOI 10.1515/cppm-2026-0344 | openalex | License cc-by
 
-https://hexagonmath.org/pdf/2612.08060
+https://doi.org/10.1515/cppm-2026-0344
 
-Let $f(n)$ count the positive integers $k$ with $k\sigma(k)=n$, where $\sigma$ is the sum of divisors. Assuming the lower bound predicted by Bateman–Horn for one explicit family of sixty polynomials, we prove that $\limsup_{n\to\infty,\,f(n)&gt;0}\log f(n)\log\log n/\log n\ge(\log 2)/248$. This would disprove both bounds in Erdős problem 1060. The construction gives two inputs whose images have the same fixed ratio at every successful parameter. Choosing the first input at half the parameters produces a large set of equal images. The same hypothesis yields $\gg N^{1/124}/(\log N)^{120}$ primitive pairs of distinct inputs up to $N$. The main multiplicity implication, including admissibility, is formalized in Lean. The prime-counting hypothesis remains open.
+Objectives We asked how training on release and recompression and knowledge of the next tool displacement affect forecasts from sparse observations. Methods We train a graph neural network as a surrogate for elastoplastic material point method (MPM) simulations of a body compressed between two moving tools. From 128 observed material points, the network predicts motion using each point’s signed distance to each tool, the outward surface normal and the displacement prescribed for the next action. Results With twelve training trajectories, replacing six compression-and-hold trajectories with six that include release and recompression lowers the 50-step cyclic position error by 80.3 % for the local-coordinate model and 70.7 % for a model given raw tool kinematics. On the same mixed training set, the local-coordinate model has 19.4 % lower error than the raw-kinematics model. In a separate comparison, adding commanded displacement to distance and surface normal lowers error by 60.0 %. The smaller gains from resolving displacement into normal and tangential components or passing tool information between neighboring points remain statistically uncertain. On one CPU thread, a 50-step…
 
-### Supersingular primes and finite detectors for cubic and quartic binomial sums
+### Expedited growth of intermediate-mass black holes fed by repeated tidal disruption of stars
 
-Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+Yanlong Shi · 2026-12-28 · Astronomy and Astrophysics
 
-DOI unavailable | openalex | License cc-by
+DOI 10.1051/0004-6361/202664026 | openalex | License cc-by
 
-https://hexagonmath.org/pdf/2612.08050
+https://doi.org/10.1051/0004-6361/202664026
 
-For $a=-1/3$ or $-1/4$ and every nonzero rational base $m$, we classify when a finite Galois extension detects vanishing modulo $p^2$ of a truncated binomial sum. The complete lists consist of thirteen and fifteen complex multiplication parameters, respectively. At every other rational base the vanishing primes are infinite and have natural density zero. The main step concerns quadratic imaginary fields of definition. We construct odd-degree polynomials of horizontal complex multiplication isogenies at split levels two and three, identify their unpaired factor at a ramified auxiliary prime and locate their unique real root using a prime-element theorem. The argument proves infinitude of supersingular primes for each noncuspidal rational point of the Fricke quotients of levels two and three, without a reduction hypothesis at the level. At $m=1$ in both signatures all vanishing primes larger than three are inert in $\mathbb{Q}(\sqrt{-3})$.
+Intermediate-mass black holes (IMBHs) at high redshift are candidate ``seeds'' of supermassive black holes (SMBHs). Dense globular clusters could be the environment for IMBH formation, where runaway stellar and black hole collisions may ultimately produce a central IMBH. We investigated how efficiently such an IMBH can grow through repeated tidal disruption events (TDEs) and how this growth is affected by a gaseous envelope built up from the debris of disrupted stars. We performed loss-cone calculations of the rate at which stars feed the IMBH, considering the self-built gaseous envelope. Gas friction and tidal capture dominate over two-body relaxation for tightly bound orbits. For a 10^3--10^4,̊m M_⊙ IMBH in our fiducial cluster model, the mass-feeding rate is ∼ -4 ,̊m M_⊙,yr^ -1 without gas and increases by a factor of around three to five when the envelope mass is comparable to the IMBH mass. Stars more massive than the mean stellar mass dominate the mass supply. Strong mass segregation and binaries can raise the mass-feeding rate. The resulting accretion is super-Eddington for M_ ̊m BH łesssim 10^4,̊m M_⊙ but sub-Eddington for M_ ̊m BH ∼ 10^7,̊m M_⊙. If stars captured by the…
 
-### Hermann Minkowski, Diophantische Approximationen (1907). Original text with an AI translation into English
+### Infrared emission of stellar flares in the Pleiades from simultaneous K2, TESS, and NEOWISE observations
 
-Floris Alderliefste · 2026-12-26 · Hexagon
+А. А. Акопян · 2026-12-28 · Astronomy and Astrophysics
 
-DOI unavailable | openalex | License public-domain
+DOI 10.1051/0004-6361/202664025 | openalex | License cc-by
 
-https://hexagonmath.org/pdf/2612.07235
+https://doi.org/10.1051/0004-6361/202664025
+
+No survey photometry of stellar flares exists at 3--5̆m. The few existing measurements are targeted space observations of individual stars. The aim of this work was to measure the mid-infrared emission of flares of Pleiades member stars during a flare using the single 7.7,s exposures of the NEOWISE survey in the (3.4̆m) and (4.6̆m) bands. The Pleiades are the only open cluster with two epochs of simultaneous optical (K2 or TESS) and NEOWISE observations (February 2015 and August 2021). I cross-matched the flare catalogues of cluster members with all NEOWISE single exposures, and the exposures within flares were compared with the quiescent level of each star. The optical flux at each exposure was reconstructed with a cadence-integrated flare template, and blackbody flare temperatures were derived from the optical, flare fluxes. and Of the 92 flares with a clean NEOWISE exposure between -0.75 and $+2.0$,d from the optical peak, 13 had one during the flare. Two flares, one each on the M dwarfs V539 Tau and V747 Tau, brightened in both bands within 10,min of the K2 maximum, by 281 and 234 (13.5σ and 9.3σ) and by 149 and 107 (6.3σ and 2.6σ), respectively. In the first event, the…
+
+### Discovery of one of the most distant odd radio circle known to date reveals its nature as fossil active galactic nucleus lobes
+
+Sam Taziaux, Anna Ivleva, Patrik Milán Veres, Ildar I. Khabibullin, Ray P. Norris, Elena L. Marci-Boehncke, Lucas Gréaux, Anna Franckowiak et al. · 2026-12-28 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202662615 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202662615
+
+Odd radio circles (ORCs) are ring-like radio sources, first discovered in ASKAP and MeerKAT surveys, that show no emission at any other wavelength than radio. Despite several proposed formation scenarios, their physical origin is still unclear, and the small number of known examples may give a skewed picture of the underlying population. A newly detected ORC, ORC,J0400--4322, notable for both its angular small size and its high redshift, probes these circumstances directly and allowed us to test which of the proposed formation models, such as active galactic nucleus (AGN) activity, galactic outflows, or merger shocks, best matches an object at the faint, compact end of the distribution. We present a radio spectropolarimetry analysis of ORC,J0400--4322, using deep MeerKAT L-band data, complemented by an analysis of optical and mid-infrared light curves of the host galaxy and by cosmological zoom-in simulations of merger-driven shocks. The host galaxy, a red elliptical galaxy at z_ ̊m phot =0.838 is one of the most distant ORC host known. With a physical diameter of sim230,kpc, it is smaller than most ORCs, despite an unusually high radio power for its size. The spectrum is steep…
+
+### Congruence certificates for exceptions to sums of a practical number and a quadratic value
+
+Zhiquan Yuan · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25665090 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25665090
+
+Which positive integers lie in a residue class containing no sum of a practical number and a nonnegative-index value of a fixed integral quadratic with positive leading coefficient? We give a terminating test and a compulsory divisor of every witnessing modulus. We classify the witnesses minimal under divisibility and obtain a two-term counting formula when the largest prime pattern set has size at least two. For $14$ and the polynomial $11t^2-10t$, the least witness is $48$ and the number of minimal witnesses up to $X$ is asymptotic to $X\log\log X/(96\log X)$. We also identify the minimum number of unramified auxiliary primes with the critical number of a binary matroid.
+
+### Exceptional sets and multiplicities for sums of a practical number and a polygonal number
+
+Zhiquan Yuan · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25664294 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25664294
+
+For each fixed $s\ge5$, we determine a rational number $\delta_s$ such that the number of positive integers up to $X$ with no representation as a practical number plus one $s$-gonal number (index zero allowed) is $\delta_s X+O_s(\sqrt X(\log X)^{C_s})$. For any fixed $0&lt;\varepsilon&lt;1/2$, the same estimate, with a possibly larger logarithmic exponent, counts integers having fewer than $n^{1/2-\varepsilon}$ representations. The density vanishes precisely when $s\not\equiv0,4\pmod{12}$. The proof uses a large sieve to count small changes of a Chinese remainder root, averaging over one prime at a time. For general integral quadratics we give a finite test for stabilization of the local densities and determine the rate of convergence when it fails. For squares the exception density is $0.1793751344$ to ten decimal places. For octagonal numbers the exception count is $O(\sqrt X\log^2(2X))$. This does not settle the finiteness of the exceptional set.
+
+### The Largest Non-Backtracking Kemeny Constant Is Asymptotic to n³/297
+
+Sourin Chatterjee · 2026-12-27 · alphaXiv
+
+DOI 10.83249/j8zz-kg80 | openalex | License unknown
+
+https://doi.org/10.83249/j8zz-kg80
 
 Abstract unavailable.
 
-### James Clerk Maxwell, A Treatise on Electricity and Magnetism (1873), both volumes of the first edition. Text typed by the volunteers of Wikisource, corrected against the print and set in LaTeX by AI
+### One bit at an unknown deadline: Exact dimension and the cost of accessing a single spectral component
 
-Floris Alderliefste · 2026-12-26 · Hexagon
+Lazar Ciric · 2026-12-27 · alphaXiv
 
-DOI unavailable | openalex | License public-domain
+DOI 10.83249/5s20-pp33 | openalex | License unknown
 
-https://hexagonmath.org/pdf/2612.07166
+https://doi.org/10.83249/5s20-pp33
 
 Abstract unavailable.
 
-### Polynomial boundary formulas for Legendre sums and optimal truncation sets
+### Negative Averaged Null Energy on Self-Consistent Null Lines
 
-Santiago Pineda Montoya, Vedran Menđušić · 2026-12-26 · Hexagon
+Jiaxu Wen · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI unavailable | openalex | License cc-by
+DOI 10.5281/zenodo.25672244 | openalex | License cc-by
 
-https://hexagonmath.org/pdf/2612.08025
+https://doi.org/10.5281/zenodo.25672244
 
-Let $P_n$ be the Legendre polynomial normalized by $P_n(1)=1$. Over any integral domain of characteristic zero we determine when, for every positive integer $N$, the partial sum of $W(2n+1)P_n(x)$ over $0\le n&lt;N$ times a polynomial in $t=1-x$ is a combination of $P_{N-1}(x)$ and $P_N(x)$ with independently chosen polynomial coefficients in $N,t$. For nonzero $W$ depending only on its index, such a boundary exists exactly when $W(z)=zF(z^2)$. The least factor is $t^{1+\deg F}$. The boundary is unique and both coefficients have a forced symmetry. For weights polynomial in both index and $t$, finite division decides existence and gives the least factor. A version for torsion-free coefficient rings allows zero divisors. Under triangular degree bounds we characterize all finite sets of truncations that determine the boundary. In odd characteristic a single block of length $p$ decides existence for every truncation and parametrizes the boundary coefficients. The construction for individual odd powers recovers the known solution to Cui and Sun's Conjecture~2.1. After integral rescaling at two, a single endpoint suffices modulo four for every mixed polynomial weight.
+Results. Can a quantum field have negative integrated null energy along a complete achronal geodesic in the spacetime it sources? Two families of exact solutions of the four-dimensional large-N semiclassical Einstein equation give a positive answer. The integral of the null Ricci curvature equals minus one half the integral of the squared expansion. It is strictly negative for every member of both families and tends to zero from below. In the geodesically complete family the same pulse has positive integrated null energy in the flat reference metric. Method. A conformal factor depending on one null coordinate reduces the full tensor equation to a prescribed flat stress. For one Maxwell field per copy, four tilted periodic vacuum covariances and a smooth wave produce a single negative null component on an open region. Backreaction makes the selected ray complete. In the second family two Maxwell fields and a periodic massless Dirac field cancel the static vacuum stress on a transverse two-torus. Reparametrizing four photon currents and adding a positive wave covariance supplies the exact pulse. Scope. The cosmological constant is zero and the local Einstein coupling is fixed and…
 
-### Local and Global C^0-Inextendibility of Inhomogeneous Asymptotically Kasner-Like and Fournodavlos--Luk Spacetimes
+### Real sparse paving matroids in which every point lies in more multiple than simple hyperplanes
 
-Toru Tanaka · 2026-12-26 · Hexagon
+Yufeng Liu · 2026-12-27 · Hexagon
 
-DOI unavailable | openalex | License cc-by
+DOI 10.5281/zenodo.25672229 | openalex | License cc-by
 
-https://hexagonmath.org/pdf/2612.08052
+https://hexagonmath.org/pdf/2612.08887
 
-We prove local and global C^0-inextendibility results for four-dimensional smooth time-oriented Lorentzian manifolds carrying inhomogeneous, non-diagonal, zero-shift, sub-ballistic asymptotically Kasner-like singular collars g = -tau^{2 q(x)} N(tau, x)^2 dtau^2 + sum_{i,j=1}^3 A_{ij}(tau, x) tau^{alpha_i(x) + alpha_j(x)} dx^i dx^j on (0, T_0)_tau x U_sp subseteq (0, T_0) x R^3, where the exponents q, alpha_i are locally Lipschitz on U_sp with alpha_1(x) 0^+ with continuous boundary limits N_0(x_*) &gt; 0 and symmetric positive-definite A_0(x_*) at every x_* in U_sp. First, in every proper C^0 Lorentzian extension iota : (M, g) -&gt; (M_ext, g_ext) into a connected Hausdorff smooth four-manifold -- without assuming spatial isometries, spatial compactness, global hyperbolicity or future-one-connectedness of M, extension field equations, or any causality hypothesis on (M_ext, g_ext) -- the crushing future timelike boundary approaching {0} x U_sp is empty. Second, on global non-compact collars (0, T_0) x R^3 admitting integrable coordinate speed envelopes, every future-timelike curve approaching the future boundary converges to a finite singular collar point (0, x_*), yielding global…
+A hyperplane H of a matroid is called simple if H \ {e} is a flat for some e in H, and multiple otherwise. Chidiac and Hochstättler asked whether every paving matroid of rank r &gt;= 4 has r-2 points that belong to at least as many simple as multiple hyperplanes, and whether there are sparse paving matroids of rank 4 with only a subcubic number of independent hyperplanes. For all r &gt;= 3 and n &gt;= 3r^2 we give a sparse paving matroid of rank r on n elements that is representable over the real numbers, has at most binom(n-1,r-2) independent hyperplanes, and in which every point belongs to more multiple than simple hyperplanes. So the answer to the first question is negative in every rank, even for orientable matroids, and the answer to the second question is positive. The matroids come from a cyclic group and are realized on a rational curve; similar point sets are known from the study of ordinary hyperplanes. All theorems are formalized in Lean 4. The formalization uses Mathlib and the definitions of formal-papers-2021: https://github.com/wray-lee/oeis-conjectures-lean, commit 457a52c33488c96724c375c742994d209bc52e90 (directory paving-hyperplanes; axiom check in…
+
+### From FCC Space to D₄ Spacetime: Least-Time Scheduling of a Stabilizer Code
+
+Raghu Kulkarni · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25672206 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25672206
+
+We consider periodic stabilizer measurements of the face-centered-cubic (FCC) stabilizer code with Z-checks at lattice points and X-checks at octahedral holes. Each check is assigned an arbitrary measurement phase, subject to the condition that no two events are separated by less than one FCC bond in the Euclidean history. We prove that the minimum-period schedule is unique up to time translation and consists of alternating, synchronized Z- and X-rounds. The resulting event lattice is exactly D₄. Its point group has order 1152, compared with 96 at every other tick within the synchronized family. Among close-packed stackings, only face-centered cubic admits this minimum period; every other Barlow stacking has minimum period exactly 2 + √(2/3). At fixed minimum event separation, D₄ also accommodates twice as many events per unit four-volume as the hypercubic lattice and attains the four-dimensional lattice-packing bound, so the minimum-period schedule also maximizes the rate of checks per unit four-volume. The result depends on treating measurements as localized events: in the conventional ancilla-based circuit model, an interleaved schedule achieves the optimal depth of 12 CNOT…
 
 ## Engineering Climate
 
-### Ecological Significance of Rare Aquatic Plant Species in Maintaining Wetland Community Stability
+### Pengetahuan Dan Sikap Pengendara Sepeda Motor Terhadap Penggunaan Lampu Utama Siang Hari Di Kendari
 
-Mamajonov Dilshodbek Adxamovich, Sharipov Dilshodbek Shodmonjon Ugli · 2026-12-27 · Aquatic Ecosystems and Environmental Frontiers
+Sitti Rabbani Karimuna, Wa Ode Siti Zara, Hindrayinul, Rahmat Nan Saputra, Farida, Nur Lisa, Exel Halim Perdana Lolo Payun, Novita Sari et al. · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
 
-DOI 10.70102/aeef/v2i4/8 | openalex | License unknown
+DOI 10.59435/jurdikes.v4i2.1217 | openalex | License cc-by-sa
 
-https://aquaticfrontiers.com/index.php/aqu/article/download/AF240408/334/789
-
-Abstract unavailable.
-
-### Heavy metals in urban tap water of Chittagong City Corporation: levels, sources, and human health risk assessment
-
-M. Safiur Rahman, M. Safiur Rahman, Farooq Ahmed Khan, Mohammad Anwar Rahman, Md Zubair, Bilton Basak, Tanmay Das, Tasrif Nur Ariyan et al. · 2026-12-26 · Water Science &amp; Technology Water Supply
-
-DOI 10.2166/ws.2026.236 | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.5383581
+https://jurnal.padangtekno.com/index.php/jurdikes/article/download/1217/766
 
 Abstract unavailable.
 
-### Smoothness of Maximal Robust Commitment for Non-Clairvoyant Scheduling with a Predicted Order
+### Price Value, Charging Infrastructure Readiness, and Brand Image on Electric Vehicle Purchase Intention: The Moderating Role of Consumer Innovativeness
 
-Sebastian Senge · 2026-12-26 · Hexagon
+Hafish Sadiq · 2026-12-28 · Indonesian Journal Economic Review (IJER)
 
-DOI unavailable | openalex | License cc-by
+DOI 10.59431/ijer.v6i4.1107 | openalex | License cc-by
 
-https://hexagonmath.org/pdf/2612.08022
+https://journal.msti-indonesia.com/index.php/ijer/article/download/1107/912
 
-In non-clairvoyant single-machine scheduling with a predicted order of the jobs, the algorithm Maximal Robust Commitment $\MRC$ of \cite{BP26} attains the best possible trade-off between consistency $c(R)$ and robustness $R$ among deterministic algorithms. Whether its cost degrades gracefully with the prediction error was left open in \cite{BP26}. We measure the error by the inversion error $\eta=\sum(p_i-p_k)$ over the pairs predicted in the wrong order. We prove that for every $R&gt;2$ and every instance, \[ \mathrm{cost}(\MRC)\;\le\;c(R)\,\OPT+2\Ks\,\eta,\qquad \Ks=\frac{R-c(R)}{R-2}, \] and $\mathrm{cost}(\MRC)\le c(R)\,\OPT+(2\Ks-1)\,\eta$ whenever $\eta\le (R-2)\OPT/2$. The multiple of $\eta$ does not depend on the number of jobs. We also show that no multiple smaller than $\Ks$ is possible for $\MRC$: an explicit family of instances approaches $c(R)\,\OPT+\Ks\,\eta$ from below. The best multiple therefore lies in $[\Ks,2\Ks]$. The proof extends the layer-by-layer cost accounting of \cite{BP26} to an arbitrary predicted order, where the extra cost is paid by the inversions, and re-runs the comparison argument of \cite{BP26} against a target profile with a margin of size…
+Electric vehicle (EV) sales in Indonesia are accelerating; however, purchase decisions remain constrained by concerns regarding price fairness, charging infrastructure readiness, and manufacturer credibility. This study examines how price value, charging infrastructure readiness, and brand image influence EV purchase intention, and whether consumer innovativeness moderates these relationships. By integrating the Diffusion of Innovation Theory, the Value-Based Adoption Model, Signaling Theory, and the Theory of Planned Behavior, a cross-sectional online survey was conducted among 479 prospective car buyers in Greater Jakarta, Greater Bandung, Greater Surabaya, and Medan. Participants were individuals who did not own an EV but intended to purchase a car within the next 24 months. Environmental concern, subjective norms, and perceived risk were included as control variables. Data were analyzed using partial least squares structural equation modeling (PLS-SEM) via SmartPLS 4. The results indicate that price value, charging infrastructure readiness, brand image, and consumer innovativeness each have a positive and significant effect on purchase intention, with brand image emerging as…
 
-### Edukasi Pemilahan Sampah Organik dan Nonorganik melalui Bank Sampah SDN 2 Mantang
+### Study of the soil DNA extraction and recovery procedures
 
-Isnaini, Lilis Regina Putri Putri, Erni Yulianti, Nuralmujadillah, Mirnawati, Nelly Dwi Sabilia · 2026-12-26 · Kamane: Jurnal Pengabdian Masyarakat
+Hamid Kheyrodin · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
 
-DOI unavailable | openalex | License cc-by
+DOI 10.55522/jmpas.v6i6.0154 | openalex | License unknown
 
-https://sangiangglobalnusantara.or.id/KJPM/article/download/204/149
-
-Waste is one of the environmental problems that needs attention from an early age, particularly through environmental education in elementary schools. Limited understanding of the differences between organic and inorganic waste may cause improper waste management and potentially lead to environmental pollution. Waste-sorting education through a waste bank is an effort to improve students’ knowledge, skills, and environmental awareness. This article aims to describe the implementation of organic and inorganic waste-sorting education through a waste bank at SDN 2 Mantang. The activity used a participatory strategy by actively involving students in each stage. The activities included socialization, education, waste-sorting demonstrations, direct practice through the school waste bank, and evaluation through observation and question-and-answer sessions. The results showed an improvement in students’ understanding of how to distinguish and classify waste according to its type. Students became more capable of sorting waste after receiving explanations, demonstrations, and direct practice. The activity also increased students’ participation, awareness, responsibility, discipline,…
-
-### Pemberdayaan Masyarakat Berbasis Lingkungan dan Digital melalui Program PILAR di RT 36 Karang Joang
-
-Putri Gesan Prabawa Anwar, Healty Susantiningdyah, Kholiq Deliasgarin Radyantho, Ahmad Lutfi Hakim, Firson Adam Nicolas, Azwan Azwan, Rayhan Rashiq Ramadhan, Yopansyah Nabila et al. · 2026-12-26 · I-Com: Indonesian Community Journal
-
-DOI 10.70609/icom.v6i4.12039 | openalex | License cc-by
-
-https://doi.org/10.70609/icom.v6i4.12039
-
-Program PILAR (Peduli Inovasi Lingkungan Aksi Rencana) merupakan kegiatan pemberdayaan masyarakat yang dilaksanakan di RT 36 Karang Joang, Balikpapan Utara, sebagai kawasan penyangga Hutan Lindung Sungai Wain. Program ini dilatarbelakangi oleh permasalahan penumpukan limbah daun kering yang belum dimanfaatkan, rendahnya literasi digital masyarakat, serta belum tersedianya rambu keselamatan yang memadai di lingkungan setempat. Tujuan kegiatan ini adalah meningkatkan kesadaran dan kepedulian lingkungan, memperkuat keterampilan digital masyarakat, menumbuhkan budaya keselamatan sejak dini, serta menciptakan dampak lingkungan, ekonomi, dan edukatif yang berkelanjutan. Metode pelaksanaan meliputi survei lapangan, identifikasi permasalahan, pelatihan pembuatan briket berbahan limbah daun, dan pelatihan pengelolaan website serta media sosial, pemasangan dan sosialisasi safety sign di sekolah, serta evaluasi melalui observasi dan kuesioner. Hasil yang diharapkan dari kegiatan ini adalah meningkatnya kemampuan masyarakat dalam mengelola limbah organik menjadi produk berupa briket ramah lingkungan, pemanfaatan media digital sebagai sarana informasi, serta terbentuknya lingkungan sekolah…
-
-### Pemberdayaan Warga Binaan Lapas Perempuan Kelas IIA Malang melalui Pengolahan Limbah Kulit Ari Kedelai Berbasis Zero Waste
-
-Yayuk Mulyati, Rini Anggi Arista, Danang Yugo Pratomo, Imam Muhtarom, Helsi Herlinda, Oktafiana Fadilatul Khoiroh, Zahratul Ramadhini · 2026-12-26 · I-Com: Indonesian Community Journal
-
-DOI 10.70609/icom.v6i4.11979 | openalex | License cc-by
-
-https://doi.org/10.70609/icom.v6i4.11979
-
-Lapas Perempuan Kelas IIA Malang membutuhkan pembinaan keterampilan produktif untuk mendukung kemandirian warga binaan, sedangkan produksi tempe menghasilkan kulit ari kedelai yang belum dimanfaatkan optimal. Kegiatan pengabdian ini bertujuan meningkatkan pengetahuan warga binaan tentang pengolahan kulit ari kedelai menjadi produk pangan bernilai tambah berbasis zero waste. Metode meliputi analisis kebutuhan, pembuatan sampel produk oleh tim, sosialisasi, demonstrasi dan praktik pembuatan tempe (TEMPERA), sosialisasi tahapan pembuatan tepung kulit ari kedelai (Tepung Kurai) dan cookies, uji gizi, serta pelatihan manajemen usaha sederhana. Sebanyak 14 warga binaan mengikuti kegiatan. Evaluasi dilakukan melalui pre-test dan post-test untuk mengetahui peningkatan pengetahuan peserta. Hasil evaluasi menunjukkan rata-rata nilai pengetahuan meningkat dari 75,4 menjadi 91,9 (N-gain 0,67; kategori sedang). Tepung Kurai mengandung serat 33,3 g per 100 g dengan kapang/khamir &lt;10 CFU/g. Pendekatan terintegrasi ini berpotensi menjadi model pembinaan kemandirian, dengan praktik langsung pengolahan tepung dan cookies sebagai tahap lanjutan. Evaluasi lanjutan akan diarahkan pada keterampilan…
-
-### Infiltration in Three Planting Media at Two Chili Growth Phases
-
-Miftahuljannah S, Suhardi Suhardi, Mahmud Achmad, Abdul Waris · 2026-12-26 · Salaga Journal
-
-DOI 10.70124/salaga.v4i2.2337 | openalex | License cc-by-sa
-
-https://agritech.unhas.ac.id/ojs/index.php/salaga/article/download/2337/607
+https://doi.org/10.55522/jmpas.v6i6.0154
 
 Abstract unavailable.
 
-### Eriyik filament üretim yöntemi ile üretilmiş çok malzemeli PLA/TPU yapılarının mekanik ve titreşim karakteristiklerinin deneysel incelenmesi
+### Selection Stability and Spatial Uncertainty in GIS Screening for Seven Legumes in Northeastern Thailand
 
-Samet Sarioglu, Erhan Baysal, Oğuz Koçar, Nergizhan Anaç · 2026-12-26 · Pamukkale University Journal of Engineering Sciences
+A. Konsue, T. Kwuansawat, A. Sumalee, P. Soncharoen · 2026-12-28 · International Journal of Geoinformatics
 
-DOI 10.65206/pajes.2039246 | openalex | License unknown
+DOI 10.52939/ijg.v22i12(b).5359 | openalex | License cc-by
 
-https://doi.org/10.65206/pajes.2039246
+https://doi.org/10.52939/ijg.v22i12(b).5359
 
-Abstract unavailable.
+Two land suitability assessments may identify the same number of candidates yet select different sites for field verification. We examined the stability of site selection for seven legumes in northeastern Thailand using three complementary sources of evidence. We compared 149 paired field and modeled classifications from five provinces and measured list overlap under three eligibility rules. We enumerated 256 environmental score profiles and compared weights derived from the analytic hierarchy process (AHP) with two alternatives. We assigned equal weights to all criteria or exchanged the weights for precipitation and elevation. For each fixed list size, we calculated the minimum and maximum numbers of replacements across all orderings of tied profiles. We then applied the documented precipitation and elevation intervals to a separate public grid. For each cell with unambiguous ratings for both inputs, we tested all 16 combinations of drainage and slope ratings. Field and modeled classifications agreed for 117
 
-### GIS-Based Mapping and Topological Quality Control of Irrigation Networks in Fergana Region, Uzbekistan
+### Geospatial Comparison of Microplastic Abundance and Polymer Hazard in Huai Tong Waet Stream, Thailand
 
-D. Mamanazarova, S. Mirzaakhmedov, K. Khakimova, K. Khasanov, B. Abdukhalilov, Sh. Panjiev, U. Raximov · 2026-12-26 · International Journal of Geoinformatics
+S. Chaikhan, S. Thongdamrongtham, C. Labcom, R. Kotlakome, L. Boonkhao, N. Chakhamrun · 2026-12-28 · International Journal of Geoinformatics
 
-DOI 10.52939/ijg.v22i12(a).5345 | openalex | License cc-by
+DOI 10.52939/ijg.v22i12(b).5356 | openalex | License cc-by
 
-https://doi.org/10.52939/ijg.v22i12(a).5345
+https://doi.org/10.52939/ijg.v22i12(b).5356
 
-Irrigation network geodatabases are increasingly compiled from imagery, field surveys and agency records, but their topological quality is rarely measured. Published irrigation geodatabase studies usually report network length and feature counts, while connectivity errors are corrected during editing without being counted, so the reliability of the mapped network cannot be compared between layers, regions or update cycles. This study shows how a rule-based topological quality check can be built into the compilation of an irrigation geodatabase and reported in quantitative terms. Orthophotos with a ground sampling distance of 0.20 m or finer, satellite imagery, GNSS measurements, water management network schemes and cadastral data were integrated into an ArcGIS geodatabase of Fergana Region, Uzbekistan. The database contains 28,409 on-farm canals (19,568.1 km), 519 higher-order canals, 14,379 collector drains, 3,117 gauging stations and 78,531 irrigated land parcels (301.7 thousand ha). Three ArcGIS Pro topolo
+Paired observations of microplastics in sediment and surface water are scarce for small tropical streams. We compared the spatial rankings of microplastic abundance and polymer hazard at five stations in Huai Tong Waet Stream, Thailand. Triplicate samples per station and matrix were collected in September 2024 (wet conditions) and March 2025 (dry conditions). Surface water was sampled with a 300 µm net and abundance was calculated using a nominal filtered volume. Microplastics were confirmed by microscale Fourier transform infrared spectroscopy at a spectral match threshold of 90%. Of the visually sorted particles, 428 of 676 (wet) and 568 of 787 (dry) in sediment and 565 of 811 (wet) and 645 of 935 (dry) in water were confirmed. Mean abundance increased from 28.5 to 37.9 items kg⁻¹ wet weight in sediment and from 3.77 to 4.30 items m⁻³ in water. The exploratory comparisons yielded Holm-adjusted p-values of 0.123 and 0.158, respectively. Across the two events, the largest absolute increase in both matrices oc
 
-### UAV-Based Multispectral Vegetation Indices for Estimating Rice Biomass and Grain Yield under Irrigated Smallholder Field Conditions in Thailand
+### Road Network Optimisation and Estimated Emissions Savings for Electric Campus Trams at Ubon Ratchathani University, Thailand
 
-W. Rattanapichai, R. Sermsak, R. Pitakdantham, T. Darunsontaya, P. Kaewsorn, S. Skawsang · 2026-12-26 · International Journal of Geoinformatics
+S. Chaikhan, C. Labcom, W. Hanfa, S. Thongdamrongtham · 2026-12-28 · International Journal of Geoinformatics
 
-DOI 10.52939/ijg.v22i12(a).5344 | openalex | License cc-by
+DOI 10.52939/ijg.v22i12(b).5354 | openalex | License cc-by
 
-https://doi.org/10.52939/ijg.v22i12(a).5344
+https://doi.org/10.52939/ijg.v22i12(b).5354
 
-Accurate field-scale estimation of rice biomass and grain yield supports precision management in irrigated smallholder systems. However, unmanned aerial vehicle (UAV) vegetation-index models are often developed under controlled or single-site conditions, and the effect of spatial extraction scale in heterogeneous smallholder fields remains unclear. This study evaluated buffer-based extraction of UAV vegetation indices for estimating rice biomass and grain yield in nine farmer-managed irrigated plots in Suphan Buri Province, Thailand. DJI Phantom 4 Multispectral imagery was acquired at panicle initiation, and normalized difference vegetation index (NDVI), green normalized difference vegetation index (GNDVI), normalized difference red-edge index (NDRE), leaf chlorophyll index (LCI), and optimized soil-adjusted vegetation index (OSAVI) were extracted within 1, 3, and 5 m buffers around eight sampling points per plot. Ground measurements comprised total nitrogen concentration, fresh weight, and dry weight at panicle initiation, and straw weight, grain weight (14% moisture), and harvest index at harvest. The 72 spatially matched UAV–ground observations were analyzed by Pearson…
+Redesigning electric campus tram routes can reduce fleet travel while retaining existing stops. This case study compared two baseline route configurations (2022 and 2025) with a proposed four-vehicle configuration at Ubon Ratchathani University, Thailand. The network comprised 32 service stops and one shared depot. Station locations were surveyed using a handheld Global Positioning System receiver. A matrix of road driving distances from Bing Maps provided the costs for the Vehicle Routing Problem Spreadsheet Solver, which assigned stops to vehicles and sequenced their visits. The proposed sequences were traversed in the field and visualised in Google Earth. The proposed routes totalled 13.29 km per fleet circuit, compared with 28.20 km in 2022 and 27.30 km in 2025, corresponding to reductions of 52.87% and 51.32%, respectively. A fleet circuit comprises one complete circuit by each of the four vehicles. Applying a common battery energy intensity of 0.538 kWh/km and a Thai grid emission factor of 0.4750 kgCO₂
 
-### Comparing Sensor Configuration and Machine Learning Algorithms for Interpretable Sugarcane Mapping in Lower Northern Thailand
+### Integrating STIRPAT Modeling and GIS-Based Spatial Prioritization for Infectious Waste Management in Amnat Charoen Province, Thailand
 
-D. Shang, C. Umponstira, K. Iamsaard, A. Kangerd, J. Kunwilai, N. Mahavik · 2026-12-26 · International Journal of Geoinformatics
+T. Chuangchot, S. Thongdamrongtham, K. Wongpituk · 2026-12-28 · International Journal of Geoinformatics
 
-DOI 10.52939/ijg.v22i12(a).5339 | openalex | License cc-by
+DOI 10.52939/ijg.v22i12(b).5353 | openalex | License cc-by
 
-https://doi.org/10.52939/ijg.v22i12(a).5339
+https://doi.org/10.52939/ijg.v22i12(b).5353
 
-Accurate sugarcane mapping is important for agricultural management and environmental monitoring, yet classification remains challenging in heterogeneous tropical landscapes where crops exhibit overlapping spectral characteristics. Systematic evaluations that distinguish the effects of sensor configuration from classifier choice under common reference data and validation partitions, while also examining class-specific predictor contributions, remain limited for sugarcane mapping in Lower Northern Thailand. This study addressed this gap by comparing four machine learning classifiers Decision Tree, K-Nearest Neighbors, Random Forest (RF), and Gradient Tree Boosting across three input scenarios: Sentinel-1, Sentinel-2, and fused Sentinel-1/2. A reference dataset of 1,199 polygons, including 700 visually interpreted and 499 field-verified samples, was partitioned at the polygon level into Training (80%) and independent Validation (20%) Sets. Sentinel-2 substantially outperformed Sentinel-1 across all classifiers,
+Provincial infectious waste planning requires evidence on which districts account for the largest recorded quantities and whether their priority changes when waste is adjusted for population. We analyzed annual records from seven districts in Amnat Charoen Province, Thailand, during 2022–2025 (28 district-year observations). We fitted Stochastic Impacts by Regression on Population, Affluence, and Technology (STIRPAT) models, compared alternative specifications, and combined mean annual and population-adjusted waste in an equally weighted Composite Priority Index (CPI). District summaries and priority classes were displayed geographically. We also calculated provincial waste quantities under three assumed annual growth rates. The province recorded 783,660 kg over four years, of which Mueang Amnat Charoen accounted for 62.83%. In pooled ordinary least squares, gross provincial product (GPP) per capita was positively associated with recorded waste (β = 10.596, p = 0.018). GPP per capita varied only by year and w
 
-### Mapping Flood Inundation Dynamics in the Downstream Ba River Floodplain, Phu Yen Province, Vietnam, Using Multi-Temporal Sentinel-2 Imagery
+### GIS for Arsenic Surveillance in the Kok River, Northern Thailand, 2025–2026
 
-A.T.T. Phan, X.H.N. Tran, T.T. Le · 2026-12-26 · International Journal of Geoinformatics
+K. Laosupap, K. Wongpituk, P. Thammaboribal, P. Boonchoong, J. Sudsawart · 2026-12-28 · International Journal of Geoinformatics
 
-DOI 10.52939/ijg.v22i12(a).5335 | openalex | License cc-by
+DOI 10.52939/ijg.v22i12(b).5352 | openalex | License cc-by
 
-https://doi.org/10.52939/ijg.v22i12(a).5335
+https://doi.org/10.52939/ijg.v22i12(b).5352
 
-The lower Ba River floodplain in Phu Yen Province, Vietnam, contains agricultural land and settlements along the Da Rang River. Overbank flooding can inundate both, and water may remain in low-lying areas after river levels fall. This study mapped flood expansion, recession, and remaining surface water using Sentinel-2 Level-2A images acquired on 19 August 2025, 7 November 2025, and 1 January 2026. For each date, pixels with a Modified Normalized Difference Water Index (MNDWI) greater than zero were mapped as water after pixels flagged as cloud, cirrus or cloud shadow were excluded from classification. The original polygon overlay yielded 178.15 km² of mapped surface-water expansion between August and November, primarily along the Da Rang River and in adjacent lowlands, and 157.25 km² of mapped recession between November and January. Within the area observed on all three dates, 17.21 km² of the 76.41 km² newly inundated in November was still mapped as water in January. Comparison with visual interpretation at 300 stratified random locations yielded 90.9% area-weighted overall agreement. User’s accuracy for newly inundated land was 67.3%, indicating that commission error was the…
+Unequal sampling frequencies and differences in monitoring periods can bias the identification of priority locations in river water-quality surveillance. This study integrates geographic information systems (GIS) with comparative temporal analysis to examine the spatial and temporal patterns of arsenic exceedances and identify priority monitoring stations along the Kok River in northern Thailand. Government-reported surface-water monitoring data from 15 stations covering March 2025 to October 2026 were analysed using a threshold of 0.010 mg/L. Station-level observations were spatially referenced using documented geographic coordinates, and exceedance frequencies were evaluated across both individual station records and ten common monitoring rounds during which all 15 stations had reported results. Of 360 possible station-round observations, 276 (76.7%) contained classifiable results, of which 130 (47.1%) exceeded the specified threshold. In the full observation period, station KK01 recorded the highest number
 
-### ЭКОНОМИЧЕСКАЯ ОЦЕНКА ТЕХНОЛОГИЙ РАССОЛЕНИЯ ЗЕМЕЛЬ НА ОСНОВЕ ЭКСПЕРИМЕНТАЛЬНЫХ ДАННЫХ
+### Integrating Environmental Health Literacy and PM2.5 Preventive Behaviors with Geospatial Environmental Context in Thonburi District, Bangkok, Thailand
 
-Кодиров Д.Т., Широкова Ю.И., Палуашова Г.К., Садиев Фарход Фатуллоевич, Якубов М.А. · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+S. Siladlao, S. Chusuton, P. Pianjing, N. Songsin, R. Wongkongdech, K. Sriaurai, W. Kingkaew · 2026-12-28 · International Journal of Geoinformatics
 
-DOI 10.5281/zenodo.25639103 | openalex | License cc-by
+DOI 10.52939/ijg.v22i12(b).5349 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25639103
+https://doi.org/10.52939/ijg.v22i12(b).5349
 
-В данной статье представлен экономический анализ, показывающий, какую прибыль может получить фермер при использовании различных технологий промывки засолённых почв. Цель статьи: экономически оценить результаты различных технологий промывок. В статье приводятся данные по эффективности выщелачивания солей, прибавке урожая хлопчатника и прибыли землепользователя по итогам рассоления почв, в том числе с учётом стоимости воды. Приведены показатели эффективности промывок почв с экономией воды для промывки. Результаты позволяют сравнить экономические показатели рассоления почв промывкой по чекам, при наличии воды, с водосберегающими технологиями: по бороздам; с применением препарата Биосолвент; глубокого рыхления; включая промывку атмосферными осадками. Расчёт основан на экспериментальных данных по эффективности промывок, проведённых авторами в Сырдарьинской области. Установлено, что без учёта стоимости воды наиболее эффективными технологиями являются промывки по чекам лёгких почв до полного опреснения (2 dS/m), среднезасолённых — по бороздам и сильнозасолённых — по чекам с затратами воды соответственно 4–6 тыс. м³/га. С учётом затрат и стоимости воды прибыль фермера снижается и…
+Fine particulate matter with an aerodynamic diameter of 2.5 µm or less (PM2.5) is an important urban environmental health concern, particularly in densely populated areas where exposure conditions vary spatially and temporally. This study aimed to assess environmental health literacy and PM2.5 preventive behaviors among residents of Thonburi District, Bangkok, Thailand, examine the association between environmental health literacy and preventive behaviors, and integrate population based findings with the geospatial environmental context of PM2.5 exposure. A cross sectional study was conducted among 402 residents aged 18 to 60 years from seven subdistricts of Thonburi District using multistage sampling. Data were collected using a validated questionnaire assessing four dimensions of environmental health literacy and two dimensions of PM2.5 preventive behavior. Descriptive statistics, chi square tests, and Pearson’s correlation were used for statistical analysis. Geospatial environmental data from official government sources were incorporated to characterize the PM2.5 exposure context of the study area. Overall environmental health literacy was at a moderate level (mean = 3.54, SD…
 
-### Analytical Tongue-Height Optimum of an Oldham Coupling for Maximum Transmitted Torque at Prescribed Disc Diameter and Tongue Width under Tongue-Bearing, Tongue-Bending, Tongue-Shear and Slotted-Flange Torsion Limits
+### Evaluation of Infiltration Models and Seasonal Scaling Relationships from Point to Furrow Scales for Irrigation Design in a Tropical Alfisol
 
-I-Wei Tseng · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+Aliyu Salisu Ibrahim, Abdullahi Bamidele Olayemi, Muhammad Muhammad ABDULSALAM, Abubakar ADAMU, Abdulhafeez DAUDA · 2026-12-28 · Blue Nile Journal of Agricultural Research
 
-DOI 10.5281/zenodo.25637771 | openalex | License cc-by
+DOI 10.5281/zenodo.25625268 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25637771
+https://zenodo.org/records/25625269/files/BNJAR-1-2026.pdf
 
-In an Oldham coupling of prescribed central-disc diameter and tongue width, the tongue height controls a trade-off between the flank bearing area and the bending of the tongue at its root. When flank bearing, tongue-root bending, tongue-root shear, slotted-flange torsion, central-disc torsion and shaft torsion are enforced simultaneously, the attainable torque is the lower envelope of a bearing branch that rises linearly with the tongue height, a root-bending branch that falls inversely with the tongue height, and constant shear and torsion limits. Establishing the net polar section modulus of an annular flange with a diametral slot shows that the slotted-flange torsion limit does not depend on the tongue height and can only cap the envelope from above. Intersecting the bearing and root-bending branches gives the closed-form unconstrained optimum h_u = w sqrt(2 sigma_b/(3 p K_f)) for linear flank pressure and h_u = w sqrt(sigma_b/(3 p K_f)) for uniform flank pressure, both independent of the disc diameter. The attainable torque is strictly unimodal when the constant limits lie above the bearing--bending peak, and otherwise it attains its maximum on a closed plateau whose…
+Accurate characterization of soil infiltration is essential for reliable surface irrigation design, yet infiltration parameters measured at point scale may not adequately represent field-scale furrow conditions. This study evaluated four infiltration models and quantified the seasonal relationship between point-scale and furrow-scale infiltration measurements for a tropical Alfisol in the Northern Guinea Savanna of Nigeria. Field experiments were conducted at five georeferenced sites during the dry and wet seasons using double-ring infiltrometers for point-scale measurements and blocked-end furrows for field-scale measurements. Horton, Kostiakov-Lewis, Swartzendruber, and Green-Ampt models were evaluated using independent calibration and validation datasets based on root mean square error, mean absolute error, Nash-Sutcliffe efficiency (NSE), Akaike information criterion, and Bayesian information criterion. A scale-adjustment coefficient (γ), defined as the ratio of furrow-scale to point-scale terminal infiltration rate, was calculated for each site and season. The Kostiakov-Lewis model provided accurate predictions of infiltration rates, with validation NSE values of 0.90 and…
 
-### Analytical Pin-Diameter Optimum of a Transverse Pinned Shaft-and-Hub Joint for Maximum Transmitted Torque at Prescribed Shaft and Hub Diameters under Pin-Shear, Pin-Bending, Bearing and Cross-Drilled Torsion Limits
+### Quantifying Embodied Carbon in South Sudan's Road Reconstruction: A Life Cycle Assessment for the 2021–2026 Period
 
-I-Wei Tseng · 2026-12-26 · Zenodo (CERN European Organization for Nuclear Research)
+Chol Deng, James Akech, Nyamal Gatwech · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.25636659 | openalex | License cc-by
+DOI 10.5281/zenodo.18933822 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25636659
+https://zenodo.org/records/18933823/files/zenodo.18933823.pdf
 
-In a transverse pinned shaft-and-hub joint of prescribed shaft diameter and hub outer diameter, choosing the cylindrical pin diameter balances pin and bearing capacity against the torsional weakening of the cross-drilled members. When shaft-hole bearing, hub-hole bearing, pin double shear, pin bending, cross-drilled shaft torsion, and cross-drilled hub torsion are enforced simultaneously, the attainable torque is the lower envelope of four strictly increasing pin-and-bearing branches and two strictly decreasing torsional branches. Establishing the full-integral diametral-hole net polar section modulus for both the solid shaft and the hollow hub proves that this lower envelope is strictly unimodal on the open diameter-ratio interval and attains a unique global maximum where the governing rising branch meets the governing falling branch. Intersecting all rising and falling branches yields an analytical minimax representation of the unconstrained optimum, and projecting that maximizer onto admissible pin-diameter bounds gives the constrained optimum directly. Two-sided analytical bounds on the net polar section factor show that the classical linearized textbook approximation…
+{ "background": "Road infrastructure reconstruction in post-conflict regions is a critical development activity, yet its associated embodied carbon emissions remain largely unquantified, particularly in fragile states with nascent environmental governance.", "purpose and objectives": "This study aims to quantify the cradle-to-site embodied carbon of a major national road reconstruction programme, identifying the most emission-intensive life cycle stages and materials to inform low-carbon construction strategies.", "methodology": "A process-based life cycle assessment (LCA) was conducted, modelling material production, transport, and construction phases. Primary data were collected from project bills of quantities and logistics records. Emissions were calculated using $E = \\sum{i} (Mi \\times EFi) + \\sum{j} (T{j} \\times D{j} \\times EF{j})$, where $Mi$ is material mass, $EFi$ is emission factor, $Tj$ is transport type, $Dj$ is distance, and $EFj$ is transport emission factor. Uncertainty was propagated using Monte Carlo simulation.", "findings": "Material production, dominated by cement and steel, accounted for 78% of total embodied carbon (95% CI: 74–82%). The transport of…
+
+### GEOCHEMICAL ASSESSMENT OF HEAVY METAL ACCUMULATION IN THE TOPSOIL OF KOSOVO
+
+Granit Fatmir Kastrati, Flamur Sopaj, Krste Tašev, Trajce Stafılov, Robert Šajn, Musaj Paçarizi · 2026-12-28 · Geologica Macedonica
+
+DOI 10.46763/geol26402181k | openalex | License cc-by
+
+https://js.ugd.edu.mk/index.php/GEOLMAC/article/download/8630/6444
+
+Heavy metals are ubiquitous materials that serve various industrial purposes and are therefore common pollutants. In this study, the concentrations of Cr, Cu, Ni, Pb, Zn, As, Cd, and Co were determined by inductively coupled plasmaatomic emission spectrometry and inductively coupled plasma mass spectrometry. The highest minimum concentration was for Cr (43.2 mg/kg), while the lowest that of Cd (0.1 mg/kg). The highest maximum was that of Ni (1909 mg/kg). Based on the measured concentrations three pollution indices were calculated: contamination factor (CF), pollution load index (PLI), and geochemical accumulation index (Igeo). PLI ranged 1.02 8.5 for the sum of elements, whereas when only Cd, Cr, Ni, and Pb were taken, it ranged 0.94 21.15. The most extreme values of Igeo were those of Ni (6.14), Cd (5.29), and Pb (5.54). High pollution was found near major pollution sources, related to mining and energy production facilities.
+
+### Mathematical modeling of the performance characteristics of radial plain bearings: the influence of design and operational factors
+
+Olga I. Rabetskaya, Alexander E. Mityaev, I. V. Kudryavtsev, Maksim V. Kubrikov, Angelina E. Petetskaya · 2026-12-28 · Siberian Aerospace Journal
+
+DOI 10.31772/2712-8970-2026-27-4-721-728 | openalex | License cc-by
+
+https://journals.eco-vector.com/2712-8970/article/download/721617/230534
+
+The article discusses the theoretical foundations and numerical models of hydrodynamic lubrication of a radial sliding bearing. Based on the Reynolds equation and the heat balance, the distribution of pressure, lubricant layer thickness, and load-bearing characteristics in stationary and non-stationary modes is studied. The statement about the essential role of structural and operational factors in the formation of bearing capacity and friction moment is substantiated. The phenomena of the interaction of a lubricating layer with an elastic liner, the effect of surface undulation and boundary slip on pressure distributions and the minimum thickness of the film are investigated. Examples of calculated dependencies illustrating the variation of the Sommerfeld number at various eccentricities are given. The calculated dependences are given, which can be used to develop new design solutions and optimize the tribological characteristics of bearings, as well as to improve the accuracy of engineering calculations under conditions of hydrodynamic lubrication. The practical significance lies in the development of reproducible parametric optimization techniques and verifiable performance…
+
+### Comparison of applicability regions for the extremal shift method and a pd controller in spacecraft mutual pointing
+
+Ruslan T. Yaganov, Ivan A. Samylovskiy · 2026-12-28 · Siberian Aerospace Journal
+
+DOI 10.31772/2712-8970-2026-27-4-697-710 | openalex | License cc-by
+
+https://journals.eco-vector.com/2712-8970/article/download/721615/230531
+
+The aim of this study is to compare the applicability regions of two attitude control laws for mutual spacecraft pointing near the time of closest approach. A relay control law based on N. N. Krasovskii’s extremal shift method and a constrained proportional-derivative controller are considered. Both laws use the same pointing error defined by the quaternion of the shortest rotation from the body-fixed instrument axis to the line of sight, and both are subject to the same Euclidean norm constraint on the control torque. The controller parameters are first selected using independent phase-space samples and are then tested without retuning in an orbital model of the relative motion of two spacecraft. The final numerical experiment includes eight close-flyby geometries, six values of the maximum control torque, two control start times, and nine variants of the initial angular motion. Control quality is evaluated by the maximum and mean pointing errors in the critical interval around the time of closest approach, the fraction of successful cases, the time of stable entry into the tolerance region, and the integral control impulse. It is shown that, for a short preparation time,…
+
+### Loop heat pipes as an element of the spacecraft thermal control system
+
+Oleg V. Shilkin, Yu. N. Shevchenko, Aleksandr A. Kishkin, А В Делков, Зуев Александр Александрович · 2026-12-28 · Siberian Aerospace Journal
+
+DOI 10.31772/2712-8970-2026-27-4-684-696 | openalex | License cc-by
+
+https://journals.eco-vector.com/2712-8970/article/download/721614/230530
+
+Thermal management systems (TMS) based on two-phase circuits (TPCs) are currently the most promising. The advantages of such circuits include high performance, increased heat transfer coefficients, and the ability to thermally stabilize cooling systems. Compared to single-phase liquid circuits, two-phase TMSs reduce the mass, volume, and power consumption of a spacecraft. The basis for calculating a TMS TPC is the study of heat transfer processes. Generally, the goal of such calculations is to determine the performance and efficiency of the TMS. The complexity of the design and the specific characteristics of heat transfer processes (transient heat transfer processes, complex heat transfer coefficients, etc.) require sophisticated design methods, while the need for comparative analysis of various TMS TPC designs requires that such methods be sufficiently simple for operational analysis. To solve this problem, it is necessary to develop appropriate methods and algorithms that enable multivariate calculations of two-phase TMS circuits and determine the most effective design solutions. The calculation and design process of the DFC is complicated by the specific features of the DFC:…
 
 ## Social Sciences
 
-### Perlindungan Hukum bagi Perempuan Korban Kekerasan dalam Rumah Tangga
+### SOCIAL BEHAVIOR DISRUPTION AMONG MUSLIM STUDENTS DUE TO THE TIKTOK SYNDROME: A STUDY OF DIGITAL ETHICS IN ISLAMIC EDUCATION
 
-Gaitsa Zahira Shofa Ahmad, Rahmi Fitriani, Kurniati Kurniati · 2026-12-27 · Sujud: Jurnal Agama, Sosial dan Budaya
+Nury Yahdinil ‘Izzah, Nur Aisyah · 2026-12-28 · EDURELIGIA: Jurnal Pendidikan Agama Islam
 
-DOI 10.63822/jzymty98 | openalex | License cc-by-nc-sa
+DOI 10.33650/edureligia.v9i2.13082 | openalex | License cc-by-nc-sa
 
-https://ojs.indopublishing.or.id/index.php/sujud/article/view/1595
-
-Abstract unavailable.
-
-### Analisis Kualitas Buku Teks Bahasa Indonesia Kelas VII SMP Edisi Revisi 2023 dalam Kurikulum Merdeka Berdasarkan Aspek Kelayakan Isi, Kebahasaan, Penyajian, dan Kegrafikan
-
-Dita Aulia, Andi Sabrina Akila, Siti Maulida Rahmah, Wahyu Akbar, Nessa Amalatuz Zahro, Indah Ika Ratnawati · 2026-12-27 · Jejak digital: Jurnal Ilmiah Multidisiplin
-
-DOI 10.63822/jejakdigital.v3i1.6349 | openalex | License cc-by-nc-sa
-
-https://indojurnal.com/index.php/jejakdigital/article/view/6349
+https://ejournal.unuja.ac.id/index.php/edureligia/article/download/13082/pdf
 
 Abstract unavailable.
 
-### Kompetencje dorosłych zaangażowanych w działalność Kościoła katolickiego w zakresie ochrony dzieci i młodzieży: perspektywa globalna
+### Controlling the controllers: auditing regulatory performance
 
-Douglas Hugh Russell, Daryl John Higgins, Lottie Harrisa, Angela Rinaldi, Marcus Pound, Hans Zollner · 2026-12-27 · Dziecko Krzywdzone. Teoria, badania, praktyka
+Jacob Kringen, Ole Andreas Engen · 2026-12-28 · Qualitative Research in Accounting &amp; Management
 
-DOI 10.63237/mqnl6163 | openalex | License cc-by-nc-nd
+DOI 10.1108/qram-07-2025-0167 | openalex | License unknown
 
-https://testdzieckokrzywdzone.fdds.pl/index.php/DK/article/download/1034/863
-
-Abstract unavailable.
-
-### Rola standardów ochrony małoletnich w uczelni wyższej. Uwagi na tle dyskursu o instytucjonalnej formie ochrony dzieci przed przemocą.
-
-Joanna Helios, Wioletta Jedlecka · 2026-12-27 · Dziecko Krzywdzone. Teoria, badania, praktyka
-
-DOI 10.63237/hkhk9196 | openalex | License cc-by-nc-nd
-
-https://testdzieckokrzywdzone.fdds.pl/index.php/DK/article/download/1030/859
+https://doi.org/10.2139/ssrn.4790371
 
 Abstract unavailable.
 
-### ANALISIS KEEFEKTIFAN LINGKUNGAN BELAJAR DEEP LEARNING TERHADAP KEMAMPUAN LITERASI EKONOMI SISWA SMA NEGERI 3 KOTA TERNATE
+### The Concept of Wasatiyyah in Contemporary Islamic Thought: Its Role in Countering Religious Extremism and Sectarian Polarization
 
-Marlen Tjiwili, Ode Zulaeha, Jufita Umalekhoa · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
+Syed Maisoor Hussain · 2026-12-28 · Applied Linguistics Research Review
 
-DOI 10.5281/zenodo.18415747 | openalex | License cc-by
+DOI unavailable | openalex | License unknown
 
-https://zenodo.org/records/18415748/files/Jurnal%20jufita.pdf
-
-Kemampuan literasi ekonomi merupakan aspek penting dalam pembelajaran ekonomi karena berkaitan dengan kemampuan siswa dalam memahami konsep ekonomi, berpikir logis, membuat keputusan rasional, serta mampu menerapkan pengetahuan ekonomi dalam kehidupan sehari-hari. Namun, kenyataannya banyak siswa yang masih mengalami kesulitan dalam menghubungkan teori dengan praktik ekonomi yang nyata. Hal ini disebabkan oleh pendekatan pembelajaran yang masih berpusat pada guru dan bersifat hafalan, sehingga kurang memberikan ruang bagi siswa untuk berpikir kritis dan mendalam. Oleh karena itu, diperlukan inovasi dalam lingkungan belajar yang dapat menumbuhkan pemahaman konseptual serta kemampuan berpikir tingkat tinggi. Penelitian ini bertujuan untuk menganalisis keefektifan lingkungan belajar berbasis deep learning terhadap peningkatan kemampuan literasi ekonomi siswa SMA negeri 3 kota ternate. Metode penelitian yang digunakan adalah kuasi-eksperimen dengan desain pretest-posttest control group. Subjek penelitian adalah siswa kelas XI IPS SMA negeri 3 Kota Ternate, dengan pembagian dua kelompok: eksperimen dan kontrol. Kelompok eksperimen mengikuti pembelajaran dengan pendekatan deep…
-
-### Social Media and AI Dependence as Predictors of the English Academic Achievement Among Grade 11 Students
-
-Genuine Q. Palmes, James Lacsao Paglinawan · 2026-12-27 · International Journal of Research and Innovation in Social Science
-
-DOI 10.47772/ijriss.2026.101200201 | openalex | License unknown
-
-https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg2940-2957-202612_pdf.pdf
+https://arlreview.com/index.php/03/article/download/463/506
 
 Abstract unavailable.
 
-### BEYOND DETECTION: A HUMAN-CENTERED APPROACH TO INTEGRITY IN THE AGE OF GENAI
+### Aplikimi i inteligjencës artificiale për mbrojtjen e privatësisë së të dhënave: perceptimet e përdoruesve në Shqipëri
 
-Dellannia Segreti, Athena Tassis, Eunice Eunhee Jang · 2026-12-27 · International Multidisciplinary Research Journal
+Arjola Mehmeti · 2026-12-28 · EkoInfo-Sistem
 
-DOI 10.47722/imrj.2001.67 | openalex | License unknown
+DOI 10.68906/umsh.ekoinfo.5.569 | openalex | License unknown
 
-https://doi.org/10.47722/imrj.2001.67
-
-Abstract unavailable.
-
-### The Role of Artificial Intelligence in Shaping Cognitive and Social Development among School-Going Children in Uttar Dinajpur District, West Bengal
-
-Md Matiur Rahman Biswas, Abdul Monim, Md Moniruk Jaman · 2026-12-27 · EAS Journal of Psychology and Behavioral Sciences
-
-DOI 10.36349/easjpbs.2025.v07i04.009 | openalex | License cc-by-nc
-
-https://doi.org/10.36349/easjpbs.2025.v07i04.009
+https://journals.umsh.edu.al/ekoinfo-sistem/article/download/569/568
 
 Abstract unavailable.
 
-### Pertanggung Jawaban Pelaku Usaha Dalam Penyediaan MBG Sebagai Program Prioritas Pemerintah
+### Perceptimi i Gjeneratës Z në Shqipëri për një mjedis pozitiv dhe toksik pune
 
-Revo Sutanto · 2026-12-27 · UNES Law Review
+Eleni Kalemaja, Eda Tabaku · 2026-12-28 · EkoInfo-Sistem
 
-DOI 10.31933/4h7tse39 | openalex | License cc-by
+DOI 10.68906/umsh.ekoinfo.5.565 | openalex | License unknown
 
-https://review-unes.com/law/article/view/2716
-
-Program Makan Bergizi Gratis (MBG) merupakan program prioritas pemerintah yang bertujuan meningkatkan kualitas gizi masyarakat, khususnya bagi siswa, balita, ibu hamil, dan ibu menyusui. Dalam pelaksanaannya, program ini melibatkan pelaku usaha sebagai penyedia bahan pangan dan jasa pengolahan makanan. Namun, adanya dugaan kasus keracunan makanan dalam pelaksanaan MBG menunjukkan bahwa masih terdapat risiko kelalaian maupun kesengajaan yang dapat menimbulkan kerugian bagi penerima manfaat. Penelitian ini bertujuan untuk menganalisis bentuk pertanggungjawaban pelaku usaha dalam penyediaan MBG serta perlindungan hukum bagi penerima manfaat yang mengalami kerugian akibat penyediaan makanan yang tidak memenuhi standar keamanan pangan. Metode penelitian yang digunakan adalah yuridis normatif dengan pendekatan perundang-undangan dan pendekatan konseptual. Hasil penelitian menunjukkan bahwa pelaku usaha dapat dimintai pertanggungjawaban secara perdata, pidana, dan administratif apabila terbukti melakukan pelanggaran yang menyebabkan kerugian bagi konsumen. Selain itu, perlindungan hukum bagi penerima manfaat diberikan melalui upaya preventif dan represif berdasarkan ketentuan hukum…
-
-### Measuring junior high school students’ applied health-related biological knowledge in the context of the human respiratory system
-
-Insar Damopolii, Mulyadi Maruni, Nur Indah Ririn Fitriani Nasir, Elya Nusantari, Febriza Dwiranti · 2026-12-27 · Journal of Research in Instructional
-
-DOI 10.30862/jri.v6i3.247 | openalex | License cc-by-sa
-
-https://ejournal-fkip.unipa.ac.id/index.php/jri/article/download/247/146
+https://journals.umsh.edu.al/ekoinfo-sistem/article/download/565/564
 
 Abstract unavailable.
 
-### Optimizing The Role Of School Public Relations In Addressing Hate Speech And Building A Positive Image
+### Empowering Through Play: The Multifaceted Impact of Sports on the Physical, Mental, and Social Well-Being of Women
 
-Muthi'ah Rahman, Unzilah Khomairohtusshiyamah, Uryatul Hikmah, Najiburrahman, Hasan Baharun · 2026-12-26 · Jurnal At-Tarbiyat: Jurnal Pendidikan Islam
+Muhammad Hisham, Arfan Latif, Abdul Rafah Razzaq · 2026-12-28 · ACADEMIA International Journal for Social Sciences
 
-DOI 10.37758/jat.88i3.357 | openalex | License cc-by-nc-sa
+DOI 10.63056/academia.4.4.2025.2618 | openalex | License cc-by
 
-https://doi.org/10.37758/jat.88i3.357
+https://academia.edu.pk/index.php/Journals/article/download/2618/3625
+
+This study explores the impact of sports on the physical, mental, and social well-being of women. The main objective was to understand how participation in sports contributes to women's empowerment and overall quality of life. A quantitative research design was used, and data were collected from 150 women aged 18–30 years through a structured questionnaire. The findings revealed that sports positively influence women's physical fitness, energy levels, weight management, and overall health. The study also found that sports help reduce stress, improve concentration, build self-confidence, and strengthen the ability to cope with daily challenges. In addition, sports promote social interaction, community participation, leadership skills, and a sense of belonging among women. However, several barriers were identified, including cultural norms, family restrictions, financial difficulties, gender discrimination, and lack of sports facilities, which limit women's participation in sports. The study concludes that sports play a significant role in empowering women and improving their physical, mental, and social well-being. It recommends increasing awareness, providing better sports…
+
+### Humanizing Modern School Governance Through the Integration of Islamic Counseling and Al-Ghazali’s Concept of Dzauq
+
+Siti Wahyuni Siregar · 2026-12-28 · Al-Murabbi Jurnal Pendidikan Islam
+
+DOI 10.62086/al-murabbi.v4i2.1397 | openalex | License cc-by-sa
+
+https://www.jurnal.alahliyah.sch.id/index.php/AMPIS/article/download/1397/469
 
 Abstract unavailable.
 
-### Implementasi Pojok Baca Dan Kotak Misteri Cerita Sebagai Media Penguatan Literasi Siswa Di Sdn Repok Monte
+### The Contestation of Religious Authority between Teachers, Influencers, and Artificial Intelligence in Islamic Education
 
-Ilmiawan Ilmiawan, Asrilda Aeni, Niza Nurul Husna, Sakinatul Qulub, Fitrianingsih, Nurhayati, Risa Ardila Sari Sahwan · 2026-12-26 · Kamane: Jurnal Pengabdian Masyarakat
+Lazuardi Lazuardi, Muhammad Yusuf Pulungan · 2026-12-28 · Al-Murabbi Jurnal Pendidikan Islam
 
-DOI unavailable | openalex | License cc-by
+DOI 10.62086/al-murabbi.v4i2.1395 | openalex | License cc-by-sa
 
-https://sangiangglobalnusantara.or.id/KJPM/article/download/206/125
+https://www.jurnal.alahliyah.sch.id/index.php/AMPIS/article/download/1395/470
 
-Interactive, and tailored to the students’ characteristics. Based on observations at SDN Repok Monte, reading activities still require reinforcement through the provision of materials that can encourage student engagement and foster reading habits. This community service project aims to strengthen reading literacy through the implementation of a Reading Corner and a Story Mystery Box, carried out by students participating in the Community Service Program (KKN DIK) at Muhammadiyah University of Mataram, in collaboration with the school’s students and teachers. The activities included preparing materials, setting up the Reading Corner, introducing reading materials, randomly selecting stories from the Mystery Story Box, guided reading, answering questions, discussing the stories, and retelling the story’s content. Evaluation was conducted by observing student engagement and responses throughout the activities. The results of the activity showed that both media were able to create a more interactive literacy environment. Positive changes were evident in the students’ engagement in selecting reading materials, their increased confidence in retelling the story’s content in their own…
+Abstract unavailable.
 
-### Pendampingan Literasi Al-Qur’an dan Penguatan Pendidikan Keagamaan bagi Warga Binaan Perempuan di Lembaga Pemasyarakatan Kelas III Mataram
+### Batas Tanggung Jawab Guru Dalam Sistem Keamanan Pangan Program Makan Bergizi Gratis: Perspektif Tanggung Jawab Negara Dan Perlindungan Hak Pekerjaan
 
-Mardiyah Hayati, Nurul Aisah, Hikmawati, Widiarti, Irma Neni, R.Agustiawati · 2026-12-26 · Kamane: Jurnal Pengabdian Masyarakat
+Muhammad Jibran Arief, Farel AlFathan Surya, Glenn Novebrian Choky Simamora, Asep Suherman · 2026-12-28 · Jurnal Dunia Ilmu Hukum (JURDIKUM)
 
-DOI unavailable | openalex | License cc-by
+DOI 10.59435/jurdikum.v4i2.982 | openalex | License cc-by-sa
 
-https://sangiangglobalnusantara.or.id/KJPM/article/download/225/148
+https://jurnal.padangtekno.com/index.php/jurdikum/article/download/982/673
 
-This community service program aimed to support Qur'anic literacy and strengthen religious education among female inmates at the Class III Women's Correctional Institution in Mataram, Indonesia. The program was initiated in response to the partner institution's need for regular and sustainable religious mentoring activities. The program employed a participatory-educational approach through direct mentoring involving lecturers and students from the Elementary Madrasah Teacher Education Study Program at Universitas Muhammadiyah Mataram, in collaboration with community organization members. The activities were conducted every Friday for more than one year and involved more than 50 female inmates. The program consisted of three main activities: Iqra learning and tahsin through individualized reading guidance, tahfiz through Qur'anic memorization recitation and assessment, and short religious lectures (kultum) focusing on Islamic values. Program evaluation was conducted through direct observation, Qur'anic reading assessments, and memorization assessments. The results indicated observable progress in the Qur'anic reading and memorization skills of several participants. Participants…
+Abstract unavailable.
 
-### Pendampingan Pengelolaan Perpustakaan Ramah Lingkungan dalam Meningkatkan Literasi Perubahan Iklim di SDN 2 Darmaji Kopang Lombok Tengah
+### Pertanggungjawaban Hukum Perusahaan Pers Atas Pemberitaan Tidak Akurat Di Media Digital
 
-Nurin Rochayati, Sukri Hardi, Azrina Ratna Mariani, Baiq Nurhikmah, Aan Maulana, Dwi Astuti, Armi delvia oktaviani · 2026-12-26 · Kamane: Jurnal Pengabdian Masyarakat
+Fourega Lubis, Nadine Alysa Azura, Aziz Prasityo, Ayu Putriyana, Mardhatillah Suaka · 2026-12-28 · Jurnal Dunia Ilmu Hukum (JURDIKUM)
 
-DOI unavailable | openalex | License cc-by
+DOI 10.59435/jurdikum.v4i2.981 | openalex | License cc-by-sa
 
-https://sangiangglobalnusantara.or.id/KJPM/article/download/199/150
+https://jurnal.padangtekno.com/index.php/jurdikum/article/download/981/671
 
-Climate change-related literacy is an important skill that must be taught from basic education to build the character of students who care about the environment. However, the lack of limited library facilities and the lack of learning resources with ecological themes often prevent schools. This community service program aims to explain the mentoring process in managing an environmentally friendly library (Green Library) and examine its effects on increasing climate change literacy in students at SDN 2 Darmaji. The method adopted is one involving participation and education through four main steps: preparation, implementation, guidance, and evaluation and reports. This activity involved 65 students from grades 4, 5 and 6 and 11 teachers. Interventions were implemented by tidying up the library, forming an Ecological Reading Corner (Eco-Reading Corner), utilizing recycled media for information boards, as well as interactive ecological fairy tale sessions. Results from the evaluation showed a significant improvement in the understanding of students' climate literacy. The average student score rose from 47.3 in the pre-test to 84.9 in the post-test, with N-Gain scores reaching 0.71…
+Abstract unavailable.
 
-### Relevansi Prinsip Syura dan Amanah dalam Tata Kelola (Good Governance) Lembaga Pendidikan Islam: Kajian Literatur
+### Perlindungan Hukum Terhadap Korban Doxing Dalam Penyebaran Data Pribadi Melalui Media Sosial
 
-Al Farobi, Nurotun Mumtahanah · 2026-12-26 · IslamicEdu Management Journal
+Grace Oktavia Nababan, Adillah Dwi Rahmadani, Chaerly Ernanda Safitri, Ayu Putriyana, Mardhatillah · 2026-12-28 · Jurnal Dunia Ilmu Hukum (JURDIKUM)
 
-DOI 10.71259/xtcc4p95 | openalex | License cc-by-nc-sa
+DOI 10.59435/jurdikum.v4i2.978 | openalex | License cc-by-sa
 
-https://doi.org/10.71259/xtcc4p95
+https://jurnal.padangtekno.com/index.php/jurdikum/article/download/978/661
+
+Abstract unavailable.
+
+### Akses Bantuan Hukum Bagi Masyarakat Miskin Berdasarkan Undang-Undang Nomor 16 Tahun 2011 Dalam Perspektif Justice As Fairness John Rawls
+
+Fhatny Hatunnisa, Fadiah Dhealova, Naurah Afifah Nurwati, Tiansi, Emelia Kontesa · 2026-12-28 · Jurnal Dunia Ilmu Hukum (JURDIKUM)
+
+DOI 10.59435/jurdikum.v4i2.977 | openalex | License cc-by-sa
+
+https://jurnal.padangtekno.com/index.php/jurdikum/article/download/977/677
+
+Abstract unavailable.
+
+### Perspektif Ontologis Terhadap Hakikat Kepastian Hukum Dalam Penerapan Pembuktian Sederhana Pada Putusan Pengadilan Niaga Jakarta Pusat Nomor 37/Pdt.Sus-Pailit/2021/PN.Niaga.Jkt.Pst
+
+Tiara Asa Sentosa, Ghina Syakirah Darussalam, Deri Destian Toni, Muhammad Raja Ghaniyyu, Emelia Kontesa · 2026-12-28 · Jurnal Dunia Ilmu Hukum (JURDIKUM)
+
+DOI 10.59435/jurdikum.v4i2.975 | openalex | License cc-by-sa
+
+https://jurnalpadangtekno.com/index.php/jurdikum/article/download/975/669
+
+Abstract unavailable.
+
+### Harmonisasi Frasa ”Kerugian Keuangan Negara” Dalam Rezim Hukum Administrasi Negara Melalui Putusan Mahkamah Konstitusi Nomor 66/PUU-XXIV/2026
+
+Triya Indra Rahmawan, Riesta Yoashastama · 2026-12-28 · Jurnal Dunia Ilmu Hukum (JURDIKUM)
+
+DOI 10.59435/jurdikum.v4i2.915 | openalex | License cc-by-sa
+
+https://jurnal.padangtekno.com/index.php/jurdikum/article/download/915/694
+
+Abstract unavailable.
+
+### Inovasi Buy Now Pay Later (BNPL) Pada Generasi Muda: Analisis Hukum Perlindungan Konsumen Pada Risiko Over-Indebtedness
+
+Fabiola Nurul Oktavianingrum, Maria Ingrita Rindo Bupu · 2026-12-28 · Jurnal Dunia Ilmu Hukum (JURDIKUM)
+
+DOI 10.59435/jurdikum.v4i2.904 | openalex | License cc-by-sa
+
+https://jurnalpadangtekno.com/index.php/jurdikum/article/download/904/651
 
 Abstract unavailable.
