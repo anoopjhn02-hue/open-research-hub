@@ -1,5 +1,525 @@
 # Social Sciences
 
+### Social Policy Frameworks for Reducing Inequality and Promoting Inclusive Development
+
+Roohee Khan, Ashu Nayak · 2026-12-29 · International Academic Journal of Humanities
+
+DOI 10.71086/iajh/v13i4/iajh1327 | openalex | License unknown
+
+https://iaiest.com/iaj/index.php/IAJH/article/download/IAJH1327/3152
+
+Abstract unavailable.
+
+### Entrepreneurial Opportunities for Marginalized Communities through Digital Platforms
+
+Karthik Subramanian, Nandhini Ravi · 2026-12-29 · International Academic Journal of Humanities
+
+DOI 10.71086/iajh/v13i4/iajh1321 | openalex | License unknown
+
+https://iaiest.com/iaj/index.php/IAJH/article/download/IAJH1321/3146
+
+Abstract unavailable.
+
+### Climate Information, Disaster Experience, and Eco-Anxiety in Uganda: The mediating role of perceived Government response
+
+E. O. Oladunmoye, Fausat Lawal Bukola, Samod Oluwasegun Adegunle, Ernest Ochuko Okpako · 2026-12-29 · Journal of Applied Science, Information and Computing
+
+DOI 10.59568/jasic-2025-6-2-03 | openalex | License cc-by
+
+https://jasic.kiu.ac.ug/assets/articles/1768038430_climate-information-disaster-experience-and-eco-anxiety-in-uganda-the-mediating-role-of-perceived-government-response.pdf
+
+This study investigated the interactions between climate-change information, personal experience of climate disaster, perceived government response and eco-anxiety in the people living in climate-disaster-affected regions (CDAAs) in Uganda. Data were collected with the help of multistage random sampling of 459 participants belonging to highly vulnerable districts with the help of the correlational design and path analysis. This study adopted four validated scales (whereby the Cronbach alpha of every scale exceeded 0.7); exposure to climate-change information, experience disaster, perceived government response, and eco-anxiety. Findings showed that the proposed model offered great fit (CFI = .965, TLI = .952, RMSEA =.058, SRMR =.042). Information exposure (β = .394, p =.002) as well as personal experience (β =.236, p =.047) had significant direct influences on eco-anxiety. The role of perceived government response (β =.262, p =.021) also played a positive but less significant role in causing the relationship between information exposure and eco-anxiety ((indirect) β =.096, p =.001). The combination of the predictors accounted 58.8 percent of the variance in eco-anxiety and 38.5…
+
+### DEEP LEARNING APPROACH IN ENCOURAGING FAITH-BASED CRITICAL THINKING AMONG MADRASAH ALIYAH STUDENTS
+
+Ahmad Rifqi Zainul Muttaqin, Fathiyaturrahmah Fathiyaturrahmah, Imron Fauzi · 2026-12-29 · EDURELIGIA: Jurnal Pendidikan Agama Islam
+
+DOI 10.33650/edureligia.v10i3.17530 | openalex | License cc-by-nc-sa
+
+https://ejournal.unuja.ac.id/index.php/edureligia/article/download/17530/pdf
+
+Abstract unavailable.
+
+### AN ANALYSIS OF FIGURATIVE LANGUAGE ON INSIDE OUT 2 MOVIE
+
+Hapisoh Lubis, Sri Wahyuni Hasibuan, Apriyanti Hasibuan · 2026-12-29 · ELITERATE: Journal of English Linguistics and Literature Studies
+
+DOI 10.26858/eliterate.v5i1.77303 | openalex | License cc-by
+
+https://ojs.unm.ac.id/Eliterate/article/download/77303/35222
+
+This research aimed to analyze the figurative language used in the animation movie Inside Out 2. The objectives were to identify the types and functions of figurative language used by the emotion characters in the movie. The study used a descriptive qualitative method, with data collected from the movie script and dialogues spoken by characters such as Joy, Sadness, Anger, Fear, Disgust, Anxiety, Ennui, Envy, and Embarrassment. Based on Abrams’ theory, the researcher found 10 types of figurative language, including 1 metaphor, 2 similes, 13 hyperboles, 3 personifications, 2 synecdoches, 3 onomatopoeias, 1 allusion, 3 symbolisms, 4 metonymies, and 10 ironies. Furthermore, the functions were analyzed using Perrine’s theory, which includes 11 imaginative enjoyment, 3 detailed imagery, 17 emotional depth, and 11 conveying meaning in few words. The study concluded that figurative language in Inside Out 2 played an important role in expressing emotions, supporting the movie’s theme about growing up and emotional development. Keywords: Figurative language, Inside Out 2, emotional expression
+
+### Cyber Law, Data Protection, and Regulatory Challenges in Digital Business Ecosystems
+
+Rohan Iyer, Ananya Sharma · 2026-12-29 · International Academic Journal of Humanities
+
+DOI 10.71086/iajh/v13i4/iajh1328 | openalex | License unknown
+
+https://iaiest.com/iaj/index.php/IAJH/article/download/IAJH1328/3153
+
+Abstract unavailable.
+
+### SUN’IY INTELLEKTDAN FOYDALANISH SHAROITIDA INSON HUQUQLARINI HIMOYA QILISHNING KONSTITUTSIYAVIY-HUQUQIY MEXANIZMLARI: O‘ZBEKISTON VA XALQARO TAJRIBA
+
+Hilola Muhammadjonova · 2026-12-29 · Tamaddun nuri
+
+DOI 10.69691/va9fm775 | openalex | License cc-by-nd
+
+https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/4470/3041
+
+Abstract unavailable.
+
+### QOʻNGʻIROTLAR DAVRIDA XIVA XONLIGI TA’LIM TIZIMI
+
+Hilola NURIMOVA · 2026-12-29 · Tamaddun nuri
+
+DOI 10.69691/sn5n7w56 | openalex | License cc-by-nd
+
+https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/4473/3044
+
+Abstract unavailable.
+
+### MАSОFАVIY TА’LIMDАN FОYDАLАNISHNING NАZАRIY-PEDАGОGIK АSОSLАRI VА TАMОYILLАRI
+
+Oliya Nurova · 2026-12-29 · Tamaddun nuri
+
+DOI 10.69691/hx7x3t36 | openalex | License cc-by-nd
+
+https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/4477/3049
+
+Abstract unavailable.
+
+### RUSSIAN SETTLEMENTS IN THE GOLODNAYA STEPPE: FORMATION, SOCIO-ECONOMIC DEVELOPMENT, AND LIVELIHOODS OF THE POPULATION (LATE 19TH – EARLY 20TH CENTURIES)
+
+Nazira Mirzayeva · 2026-12-29 · Tamaddun nuri
+
+DOI 10.69691/h9gkam05 | openalex | License cc-by-nd
+
+https://jurnal.tamaddunnuri.uz/index.php/tnj/article/download/4472/3043
+
+Abstract unavailable.
+
+### Cuento jurídico-moral. El Último Derecho. Un cuento sobre dignidad, libertad y conciencia
+
+Felipe F. Chaneta Garau · 2026-12-29 · Venue unspecified
+
+DOI 10.69592/2990-0255-n6-segundo-semestre-2025-art-5 | openalex | License cc-by-nc-sa
+
+https://revistas.colex.es/index.php/cultusetius/article/download/606/961
+
+Abstract unavailable.
+
+### Se ha visto un true crime: diez crímenes reales sucedidos en España en plataformas de streaming
+
+José Antonio del Olmo del Olmo · 2026-12-29 · Venue unspecified
+
+DOI 10.69592/2990-0255-n6-segundo-semestre-2025-art-3 | openalex | License cc-by-nc-sa
+
+https://revistas.colex.es/index.php/cultusetius/article/download/557/957
+
+Abstract unavailable.
+
+### Análisis crítico de la regulación de las obras huérfanas (parte 1)
+
+Carlos Alonso Naya · 2026-12-29 · Venue unspecified
+
+DOI 10.69592/2990-0255-n6-segundo-semestre-2025-art-1 | openalex | License cc-by-nc-sa
+
+https://revistas.colex.es/index.php/cultusetius/article/download/489/953
+
+Abstract unavailable.
+
+### الأعراض الاكتئابية لدى النساء المعنفات بمدينة تعز في ضوء بعض المتغيرات
+
+سامي عبدالجبار عبدالحافظ جازم, فؤاد عبدالله سيف إسماعيل العيسوي · 2026-12-29 · مجلة الآداب للعلوم الانسانية - جامعة تعز
+
+DOI 10.67951/p80p4794 | openalex | License cc-by
+
+https://tuahj.org/index.php/tuahj/article/download/223/176
+
+هدف هذا البحث إلى معرفة مستوى الأعراض الاكتئابية لدى النساء المعنفات في مدينة تعز، بالإضافة إلى معرفة الفروق في مستوى الأعراض الاكتئابية لدى النساء المعنفات(عينة البحث) تبعاً لمتغيرات: الحالة الاجتماعية، والفئة العمرية، والمستوى التعليمي، وطبيعة العمل، والمستوى الاقتصادي، تكونت عينة البحث من (102) امرأة معنفة، تم اختيارهن بالطريقة العشوائية البسيطة من المراكز النسوية التابعة لمكتب الشؤون الاجتماعية والعمل بمدينة تعز، ولتحقيق أهداف البحث استخدم الباحثان قائمة بيك للاكتئاب (BDI-II)، تعريب: حمدي وآخرون(1988)، وكيفها إسماعيل(2008) على البيئة اليمنية، وتوصل البحث إلى النتائج الآتية: أن مستوى الأعراض الاكتئابية لدى النساء المعنفات في مدينة تعز جاء بمستوى متوسط، كما كشفت النتائج أيضاً عن عدم وجود فروق ذات دلالة إحصائية عند مستوى (0.05) في الأعراض الاكتئابية لدى النساء المعنفات في مدينة تعز تبعًا لمتغيرات: الحالة الاجتماعية، والفئة العمرية، والمستوى التعليمي، وطبيعة العمل، والمستوى الاقتصادي.
+
+### بيت المال في منطقة القصيم في عهد الملك عبد العزيز (1343- 1373هـ/ 1924- 1953م): تنظيماته المالية ومصارفه الإنفاقية دراسة وثائقية
+
+حمد بن محمد صالح الصيخان · 2026-12-29 · مجلة الآداب للعلوم الانسانية - جامعة تعز
+
+DOI 10.67951/jxs18007 | openalex | License cc-by
+
+https://tuahj.org/index.php/tuahj/article/download/231/184
+
+تناول هذا البحث دراسة وثائقية تحليلية للتنظيم المالي لمؤسسة بيت المال في منطقة القصيم خلال عهد الملك عبد العزيز آل سعود في الفترة الممتدة بين عامي 1343– 1373ه/ 1924- 1953م. سعى البحث إلى تسليط الضوء على آليات التحول الإداري والهيكلي لبيت المال من النمط النبوي والتقليدي المبسط إلى نمط مؤسسي حديث مرتبط بوزارة المالية والنيابة العامة بالحجاز. واعتمدت الدراسة على المنهج التاريخي التحليلي من خلال استنطاق وثائق أرشيف المملكة والصحيفة الرسمية أم القرى. وتوصل البحث إلى أن تنظيم بيوت المال في مدن القصيم الرئيسة بريدة، عنيزة، والرس قد خضع لمعايير دقيقة في اختيار الأمناء والعمال، وساهم بشكل محوري في ضبط جباية الأوعية الشرعية والرسوم المحلية، وتوجيه النفقات لدعم القطاعات العسكرية، والتعليمية، والاجتماعية، مما عزز الاستقرار والبناء المؤسسي للدولة الناشئة.
+
+### أثر المسرحة التعليمية في تنمية مهارات التعبير الشفهي في مادة اللغة العربية لتلاميذ الصف الرابع الأساسي
+
+منير محمد رضوان · 2026-12-29 · مجلة الآداب للعلوم الانسانية - جامعة تعز
+
+DOI 10.67951/fyzc8e23 | openalex | License cc-by
+
+https://tuahj.org/index.php/tuahj/article/download/226/179
+
+هدفت الدراسة إلى التعرف على أثر المسرحة التعليمية في تنمية مهارات التعبير الشفهي في مادة اللغة العربية لدى تلاميذ الصف الرابع الأساسي، واستخدمت الدراسة المنهج شبه التجريبي، وتمثل مجتمع الدراسة في جميع تلاميذ الصف الرابع الأساسي في مدارس وكالة الغوث وتشغيل اللاجئين في المحافظة الوسطى لقطاع غزة للعام الدراسي (2026)، وتم اختيار عينة الدراسة بطريقة عشوائية من صفوف الرابع الأساسي، وتم تعيين إحداهما كمجموعة تجريبية (30) تلميذاً دُرست من خلال مسرحة الدروس، والمجموعة الأخرى كمجموعة ضابطة (30) تلميذاً درست بالطريقة الاعتيادية التقليدية، وأعدت قائمة بمهارات التعبير الشفهي والتي تم من خلالها اشتقاق بطاقة ملاحظة لقياس مهارات التعبير الشفهي، كما تم إعداد دليل المعلم لتوظيف أسلوب المسرحة التعليمية، وكشفت النتائج عن وجود فروق ذات دلالة إحصائية عند مستوى دلالة (0.05) بين متوسطي درجات تلاميذ المجموعة التجريبية التي دُرست من خلال المسرحة التعليمية وأقرانهم في المجموعة الضابطة التي دُرست بالطريقة التقليدية في التطبيق البعدي لبطاقة الملاحظة، ولصالح (المجموعة التجريبية)، ووجود فروق ذات دلالة إحصائية عند مستوى دلالة (0.05) بين متوسطات تقديرات تلاميذ الصف الرابع الأساسي في مهارات التعبير الشفهي للمجموعة التجريبية في التطبيقين (القبلي، البعدي)، ولصالح (التطبيق البعدي).
+
+### التفاعل الحضاري بين المهاجرين المسلمين وأهل الحبشة في العهد النبوي
+
+أمين مهيوب عبده المخلافي · 2026-12-29 · مجلة الآداب للعلوم الانسانية - جامعة تعز
+
+DOI 10.67951/aztskn14 | openalex | License cc-by
+
+https://tuahj.org/index.php/tuahj/article/download/236/189
+
+ان هجرة المسلمين إلى الحبشة في العهد النبوي لم تكن مجرد انتقال من مكة فراراً من الاضطهاد وطلباً للأمان، بل تمثل تجربة تاريخية ذات أبعاد إنسانية واجتماعية وحضارية متعددة، تجاوزت دوافعها المباشرة المرتبطة بما تعرض له المسلمون من اضطهاد في مكة وإنما أفضت إلى اتصال مبكر بين المسلمين ومجتمع مملكة الحبشة التي عُرفت بمكانتها السياسية والدينية والتجارية في شرقي إفريقيا، وقد أتاح هذا الاتصال للمهاجرين الإقامة في بيئة تختلف عن البيئة التي نشأوا فيها من حيث الدين والعادات وأنماط الحياة، كما أتاح للمجتمع الحبشي التعرف إلى جماعة مسلمة تحمل رسالة دينية جديدة، وقِيماً اجتماعية وأخلاقية متميزة، ومن ثم فإن دراسة الهجرة إلى الحبشة لا تكتمل بالنظر إليها من زاوية توفير الحماية وحدها، بل يقتضي النظر في أبعادها الثقافية والاجتماعية والحضارية، وما نشأ عنها من مظاهر التواصل والتفاعل بين الطرفين، ولم يقتصر التفاعل الاجتماعي على الرجال بل شمل النساء، وتكشف أخبار أم حبيبة وأم سلمة وأسماء بنت عميس عن جوانب من هذه التجربة وما اتصل بها من تكوين الأسر واستمرار بعض الصلات الاجتماعية بعد العودة إلى المدينة.
+
+### تمثلات أكاديميي كلية الآداب بجامعة تعز حول عزوف الطلبة عن الالتحاق بتخصصات العلوم الإنسانية وانعكاساته على الهوية الوطنية "مقاربة سوسيولوجية".
+
+انتصار محسن الصلوي · 2026-12-29 · مجلة الآداب للعلوم الانسانية - جامعة تعز
+
+DOI 10.67951/7jaeed03 | openalex | License cc-by
+
+https://tuahj.org/index.php/tuahj/article/download/229/182
+
+هدفت الدراسة إلى التعرف على تمثلات أكاديميي كلية الآداب بجامعة تعز، حول أسباب عزوف الطلبة عن الالتحاق بتخصصات العلوم الإنسانية، ومدى تأثير هذا العزوف في تشكيل الهوية الوطنية لديهم، وتحليل انعكاساته على القيم والاتجاهات الاجتماعية، واستجلاء آراء الأكاديميين حول سبل إعادة الاعتبار لتلك التخصصات، في مرحلة التعليم الثانوي وكليات العلوم الإنسانية. واعتمدت الدراسة على المنهج النوعي والمنهج النقدي، واستخدمت أداة المقابلة المعمقة، كأداة رئيسية لجمع البيانات، من عينة قصديه عددها (16) أكاديميا، من مختلف تخصصات كلية الآداب، وخلُصت الدراسة إلى أن التعليم تحول من أداة للمعرفة، إلى نزعة نفعية وكسب مادي، وهو تحول فرضته عوامل اقتصادية (العولمة)، وعوامل سياسية (الحروب)، وإن العزوف ارتبط بقرار إلغاء القسم الأدبي في الثانوية، والذي أدى إلى تجفيف منابع كليات العلوم الإنسانية، التي تعتبر صمام أمان لهوية المجتمعات. وأن الهوية الوطنية تعاني من "هشاشة" متزايدة بسبب غياب الوعي التاريخي واللغوي لدى الأجيال الجديدة، كما أن أهداف جامعة تعز وقيمها الجوهرية، أظهرت انسجاماً شكلياً مع متطلبات القانون رقم (30) من قانون الجامعات اليمنية لعام 1997، لكنه في الواقع يفتقد إلى التفعيل للبعد الثقافي والهوياتي.
+
+### الإشكاليات السياسية المعيقة لعملية التحول الديمقراطي في اليمن
+
+فؤاد ناصر صالح البداي · 2026-12-29 · مجلة الآداب للعلوم الانسانية - جامعة تعز
+
+DOI 10.67951/663d6p59 | openalex | License cc-by
+
+https://tuahj.org/index.php/tuahj/article/download/222/175
+
+هدفت الدراسة إلى تحليل المحددات السياسية لتعثر التحول الديمقراطي في اليمن خلال الفترة (1990 – 2015م)، من خلال بحث أثر سلوك النخب السياسية، ودرجة المؤسسية الحزبية، وطبيعة النظام السياسي وآليات إدارته للتعددية السياسية. وانطلقت من فرضية مفادها أن تعثر التحول الديمقراطي لم يكن نتيجة غياب الآليات الديمقراطية، وإنما بسبب إخفاق الفاعلين السياسيين في إدارتها ضمن إطار مؤسسي توافقي، وتوصلت إلى أن هيمنة النخب على مؤسسات الدولة، وضعف مؤسسية الأحزاب، وإدارة التعددية في إطار سلطوي، أسهمت في إضعاف المؤسسات الديمقراطية وإعادة إنتاج السلطوية، الأمر الذي أدى إلى تعثر التحول الديمقراطي وانهيار العملية السياسية بحلول عام 2015م.
+
+### Kurdish Autonomy as a Bargaining Chip in Great-Power Competition over Northeast Syria: Pledged Autonomy, the Indeterminacy Premium and Its Liquidation, 2018–2026
+
+Martina Cvijanović · 2026-12-29 · Middle East Strategic Review
+
+DOI 10.65932/mesr-2026-1-6 | openalex | License cc-by
+
+https://sapcraa.com/article-preview/1617/pdf
+
+Why did Kurdish self-rule in northeast Syria survive for a decade without recognition, and why did it end within eight months of 2026? This article argues that for the United States, Russia and Turkey the autonomous administration functioned less as a cause to support or oppose than as collateral in their dealings with one another. It develops the concept of pledged autonomy, self-rule that survives because outside powers use its existence, and the threat of its removal, as security for their own bargains. Three propositions follow: pledged autonomy carries an indeterminacy premium, so its holders prefer suspension to settlement; holders spend it in slices while preserving its core; and it is liquidated at once when a substitute counterparty can give every holder what the autonomy secured. Counterfactual probes of bargaining episodes from Afrin in 2018 to the dissolution of the Syrian Democratic Forces in August 2026 support all three, and show why Kurdish re-pledging succeeded in 2019 but failed in 2026.
+
+### The Securitisation of the Red Sea after the Houthi Campaign against Commercial Shipping: The Transit Audience and Ratification by Routing at Bab el-Mandeb
+
+Athman Aliev · 2026-12-29 · Middle East Strategic Review
+
+DOI 10.65932/mesr-2026-1-5 | openalex | License cc-by
+
+https://sapcraa.com/article-preview/1616/pdf
+
+Between late 2023 and 2026 the Houthis made the southern Red Sea behave as if it were closed, although it was never blocked. This article reads the episode through the Copenhagen School and asks who accepted the Houthi securitisation, and how. Two securitisations ran in parallel. The Western move, framed around freedom of navigation, won Security Council Resolution 2722, two naval operations and air strikes, yet failed to restore traffic. The Houthi move lost every political audience outside its own constituency but changed the route. Drawing on official texts, Houthi notices to shipping, insurance listings and traffic data, the article argues that at chokepoints the decisive audience is the transit audience of operators, charterers and underwriters, whose acceptance is expressed by routing rather than by consent. This mechanism, ratification by routing, explains why a non-state actor could win the securitisation, why formal authorisation of extraordinary measures did not reverse it, and why desecuritisation has followed insurance terms and carrier decisions more closely than ceasefires.
+
+### Why Ankara and Jerusalem Compete over the Same Syrian Vacuum
+
+Slaven Knežević · 2026-12-29 · Middle East Strategic Review
+
+DOI 10.65932/mesr-2026-1-4 | openalex | License cc-by
+
+https://sapcraa.com/article-preview/1615/pdf
+
+Why have Turkey and Israel, holding opposed visions for post-Assad Syria, collided over only part of it? An analytic narrative reconstructs interaction among Israel, Turkey, Damascus and Washington from December 2024 to December 2026, using public records and a layer-by-zone coding of Syrian state capacity. Israeli force hit Syrian air bases from Palmyra to Idlib and the army when it entered the south, while large gains in central capacity, including SDF integration and the takeover of American and Russian bases, went unopposed. Turkey invested in training and ground forces and retreated whenever it approached the air layer. Deconfliction lines worked for ground forces but not for air denial. The article proposes the concept of a contested capacity band: the layer-zone cells in which rivals prefer opposite levels of a buffer state’s capacity. In Syria the band forms an inverted L, spanning air denial across most of Syria and every layer in the south. Settlement therefore requires zonal capability caps under a verifier, not territorial lines alone.
+
+### From Normalisation to Hedging: Gulf Monarchies between Washington, Beijing and Tehran
+
+Elena Sergeevna Kovaleva, Natalia Viktorovna Bondarenko · 2026-12-29 · Middle East Strategic Review
+
+DOI 10.65932/mesr-2026-1-3 | openalex | License cc-by
+
+https://sapcraa.com/article-preview/1614/pdf
+
+Between November 2025 and July 2026 Saudi Arabia obtained major non-NATO ally status, a strategic defence agreement, an F-35 commitment and a civilian nuclear agreement from Washington without recognising Israel, whereas the United Arab Emirates, which normalised in 2020, became Iran’s principal Gulf target in the 2026 war and abandoned its hedge toward Tehran. Starting from this puzzle, the article uses abductive reasoning and a paired comparison of the two monarchies, drawing on agreements, official statements, institutional analyses and peer-reviewed scholarship for 2020–2026. It develops a theory of alignment optionality: a pending, near-irreversible alignment step that a patron wants functions as a bargaining asset whose value depends on remaining unexercised. Its price is set by the patron’s demand, the holder’s credible capacity to wait or sell elsewhere, and proximity to expiry. Exercise converts the asset into a relationship carrying benefits, obligations and exposure. The framework explains why the Saudi hedge paid better than Emirati normalisation and why the war narrowed Abu Dhabi’s choices more than Riyadh’s.
+
+### Water Scarcity Is Rewriting Security Alignments in the Tigris–Euphrates Basin
+
+Elif Kaya · 2026-12-29 · Middle East Strategic Review
+
+DOI 10.65932/mesr-2026-1-2 | openalex | License cc-by
+
+https://sapcraa.com/article-preview/1613/pdf
+
+Does water scarcity reorganise security alignments in a shared river basin, and does the alignment outlast the scarcity that produced it? Using theory-testing process tracing across three dyads (Turkey–Iraq, Turkey–Syria and Iran–Iraq) and the contrast between Iraq’s record drought of 2025 and the wet year of 2026, this article proposes the concept of allocative alignment: security alignment produced by one state’s discretionary control over a resource another cannot replace. Iraq paid for Turkish releases with a ban on the PKK, a commitment to the Development Road and an oil-financed mechanism for Turkish-built water projects that fixed no volumes, and the arrangement held when flows doubled in 2026. In post-Assad Syria the sequence ran in reverse, with political realignment and control of the Euphrates dams preceding water cooperation. Between Iran and Iraq, scarcity on both sides produced friction without a bargain. Scarcity rewrites alignments only where storage-based discretion, an unenforceable downstream claim and a channel for non-water payments coincide.
+
+### Can Deterrence Survive the Loss of Proxies? Iran’s Regional Strategy after the Fall of the Assad Regime
+
+Karim Khoury · 2026-12-29 · Middle East Strategic Review
+
+DOI 10.65932/mesr-2026-1-1 | openalex | License cc-by
+
+https://sapcraa.com/article-preview/1612/pdf
+
+Between December 2024 and December 2026 Iran lost its Syrian supply corridor, saw Hezbollah’s arsenal shrink from roughly 150,000 projectiles to about 25,000, and was attacked twice on its own territory. This article asks whether deterrence organised around armed partners can outlive the infrastructure that sustained them. Using a structured focused comparison of four partners and four Iranian instruments across three phases, it advances a replenishment thesis: the deterrent value of a proxy network lies less in the firepower stored at its nodes than in the patron’s credible ability to refill them. Once the corridor was cut, value declined fastest where dependence on resupply was highest, regardless of arsenal size, while the Houthis, supplied by sea and local assembly, gained weight. Iran then substituted toward assets it owns outright, above all denial of the Strait of Hormuz. That substitution failed to prevent war in June 2025 or February 2026, yet produced intra-war bargaining power the network no longer could. Iranian coercion now works after attack, not before it.
+
+### Credentialization of Elementary Madrasah Teachers as a Mechanism of Social Closure: Limits of Professional Access through Qualification and Certification in Indonesia
+
+Sabariah Sabariah, Syavira Meysi Azhara Harahap, Nur Asyiah Nasution, Sakinah Rahmadani Nasution, Melur Sufianingrum, Melani Putri Utami · 2026-12-29 · Nizamiyah Jurnal Sains Sosial dan Multidisiplin
+
+DOI 10.64691/xa84z780 | openalex | License cc-by-nc-sa
+
+https://ejournal.albahriah-institut.org/index.php/nizamiyah/article/download/430/208
+
+Abstract unavailable.
+
+### The Curriculum for Madrasah Ibtidaiyah Teacher Education as an Arena for the Reproduction of Pedagogical Knowledge Inequality: A Social Class Habitus Perspective
+
+Sabariah Sabariah, Sekar Sila Rukmana, Herlisa Putri, Fadillah Nasution, Rahmah Aulia, Nabila Safira Tanjung · 2026-12-29 · Nizamiyah Jurnal Sains Sosial dan Multidisiplin
+
+DOI 10.64691/ev7zdw25 | openalex | License cc-by-nc-sa
+
+https://ejournal.albahriah-institut.org/index.php/nizamiyah/article/download/431/209
+
+Abstract unavailable.
+
+### Peer Social Capital and Academic Sense of Belonging in Madrasah Ibtidaiyah Teacher Education: A Conceptual Examination of Academic Social Relations
+
+Sabariah Sabariah, Dwi Syaffitri, Apfri Syah Putri, Syahrini Syahrini, Pukta Febri Fadhilah · 2026-12-29 · Nizamiyah Jurnal Sains Sosial dan Multidisiplin
+
+DOI 10.64691/9w7r2b84 | openalex | License cc-by-nc-sa
+
+https://ejournal.albahriah-institut.org/index.php/nizamiyah/article/download/432/210
+
+Abstract unavailable.
+
+### PROGRAM ASHABUL KAHFI DAN SOCIAL-BASED LEADERSHIP PROGRAM (SBLP) DALAM MENCIPATKAN KARAKTER KEPEMIMPINAN PADA PESERTA DIDIK DI SMP MUHAMMADIYAH 7 SURABAYA
+
+Almas Rizqullah, Muhammad Hambal Shafwan · 2026-12-29 · Jurnal Staika: Jurnal Penelitian dan Pendidikan
+
+DOI 10.62750/2bf02r70 | openalex | License cc-by
+
+https://jurnal.staim-paciran.ac.id/index.php/staika/article/download/161/192
+
+Rusaknya moral dan mental menjadi salah satu isu yang mendesak. Fenomena tersebut dipengaruhi juga oleh fokus sekolah pada pengetahuan umum dan etika tanpa pembentukan karakter moral. Oleh karena itu, penelitian ini menganalisis pendidikan karakter di sekolah SMP Muhamamdiyah 7 dari beberapa programnya. Dalam hal ini peneliti peneliti merumuskan 3 rumusan masalah yang diteliti di Sekolah SMP Muhammadiyah 7 Surabaya. Pokok permasalahan tersebut adalah (1) Bagaimana Pendidikan Karakter Kepemimpinan di SMP Muhammadiyah 7 Surabaya (2) Bagaimana Program Ashabul Kahfi Dan Social-Based Leadership Program (SBLP) Dalam Menciptakan Karakter Kepemimpinan Peserta Didik di SMP Muhammadiyah 7 Surabaya, (3) Hasil Program Ashabul Kahfi Dan Social-Based Leadership Program (SBLP) Dalam Menciptakan Karakter Kepemimpinan Pada Peserta Didik di SMP Muhammadiyah 7 Surabaya. Penelitian ini menggunakan pendekatan kualitatif studi kasus dengan teknik Teknik Teknik sampling purposive. Data dikumpulkan melalui observasi partisipasi, wawancara terstruktur, dan dokumentasi, kemudian divalidasi dengan triangulasi, dan dianalisis menggunakan teknik Miles and Huberman (model interaktif). Hasil dari penelitian…
+
+### Converging Futures: Library 5.0 as a Reflection of Society 5.0 Paradigms toward Intelligent, Inclusive, and Human-Driven Knowledge Environments
+
+Augustine Uzoma Madu, Ibrahim Vandi, Ifeoma Chigozie Okechuchukwu Akanu · 2026-12-29 · Journal of Applied Science, Information and Computing
+
+DOI 10.59568/jasic-2025-6-2-12 | openalex | License cc-by
+
+https://jasic.kiu.ac.ug/assets/articles/1768039870_converging-futures-library-50-as-a-reflection-of-society-50-paradigms-toward-intelligent-inclusive-and-human-driven-knowledge-environments.pdf
+
+This concept paper explores the convergence of Library 5.0 and Society 5.0, their shared goal to create intelligent, inclusive, and human-centered knowledge environments. It describes how libraries can implement the people-centric and technology-integrated principles of Society 5.0, particularly within the context of emerging knowledge societies in Sub-Saharan Africa. The study combines conceptual frameworks to create a model pertaining to Library 5.0 as a cognitive reflection of Society 5.0, drawing on adaptive systems theory, human-centered design, and knowledge ecology. Three interrelated elements, technological convergence, human-centered values, and institutional intelligence are highlighted in the model as essential instruments for transforming library systems in a way that is both ethical and sustainable. The review's findings indicate that Library 5.0 marks a paradigm shift in library evolution, where human values of empathy, inclusion, and trust are harmonised with intelligent technologies like AI, IoT, and data analytics. In evolving knowledge environments, libraries are envisioned as flexible socio-technical environments that promote resilience, digital equity, and…
+
+### Librarians’ information literacy and electronic information management on national development in the 21st century
+
+Ajibola Sunmade Gbotosho, Luqman Ayanlola Atanda, Victoria Adeola Olukayode · 2026-12-29 · Journal of Applied Science, Information and Computing
+
+DOI 10.59568/jasic-2025-6-2-11 | openalex | License cc-by
+
+https://jasic.kiu.ac.ug/assets/articles/1768039722_librarians’-information-literacy-and-electronic-information-management-on-national-development-in-the-21st-century.pdf
+
+The 21st century is often referred to as the information and knowledge era, where the ability to generate, organize, and apply information plays a crucial role in determining a nation's competitiveness. In this context, information literacy and effective electronic information management are vital to the functions of libraries and librarians, as they help shape the knowledge economy, enhance education, and encourage democratic participation. This paper presents an in-depth opinion on how the initiatives of librarians in promoting information literacy and their practices in managing electronic information contribute to national development. Utilizing theoretical frameworks such as Human Capital Theory, Knowledge Economy Theory, and Information Society Theory, it posits that librarians are key players in establishing the intellectual infrastructure necessary for sustainable development. Despite facing challenges like inadequate infrastructure, limited opportunities for professional growth, and weak policy support, the roles of librarians remain essential. The paper highlights that failing to recognize and invest in the capabilities of librarians to foster information literacy and…
+
+### Artificial Intelligence (AI) and National Development in 21st century librarians in Nigeria
+
+Ajibola Sunmade Gbotosho, Luqman Ayanlola Atanda, Victoria Adeola Olukayode · 2026-12-29 · Journal of Applied Science, Information and Computing
+
+DOI 10.59568/jasic-2025-6-2-10 | openalex | License cc-by
+
+https://jasic.kiu.ac.ug/assets/articles/1768039564_artificial-intelligence-ai-and-national-development-in-21st-century-librarians-in-nigeria.pdf
+
+Artificial Intelligence (AI) is reshaping various sectors in the 21st century, and librarianship is no exception. Libraries around the world are moving away from traditional manual systems and embracing technology-driven environments. In this new landscape, AI facilitates innovative knowledge discovery, personalized information services, and enhanced research support. In Nigeria, librarians play a crucial role in promoting literacy, education, and research, all of which are vital for national development. However, many libraries in the country face significant challenges, including inadequate infrastructure, limited funding, and a shortage of skilled personnel capable of leveraging emerging technologies. This opinion paper posits that AI presents both challenges and opportunities for Nigerian librarians as they seek to remain relevant in the digital economy. By applying modernization theory, it argues that the adoption of AI in Nigerian libraries can serve as a catalyst for growth in the knowledge economy, fostering innovation and sustainable national development. The paper explores the potential applications of AI in areas such as cataloguing, information retrieval, user…
+
+### Unmasking The Dropout Crisis: An Empirical Study of Key Determinants Among Secondary School Students in Jinja City, Uganda
+
+Musa Menya, Adekunle Olugbenga Ejidokun · 2026-12-29 · Journal of Applied Science, Information and Computing
+
+DOI 10.59568/jasic-2025-6-2-05 | openalex | License cc-by
+
+https://jasic.kiu.ac.ug/assets/articles/1768038695_unmasking-the-dropout-crisis-an-empirical-study-of-key-determinants-among-secondary-school-students-in-jinja-city-uganda.pdf
+
+Despite the implementation of Universal Secondary Education in Uganda, secondary school dropout rates remain alarmingly high, with over 35% of students failing to complete the education cycle particularly in urbanizing regions like Jinja City where socio-economic and institutional challenges converge (UBOS, 2020; MoES, 2021). This study investigates the complex and interrelated determinants of school dropout among secondary learners in Jinja City, focusing on socio-economic hardship, school-based factors, and gender-specific barriers such as menstruation and early pregnancy. Anchored in Bronfenbrenner’s ecological systems theory and Tinto’s student integration model, the research employed a descriptive cross-sectional design using both quantitative (n = 300) and qualitative (20 interviews) methods to explore dropout predictors. Statistical analysis using SPSS revealed that household poverty, distance to school, poor infrastructure, and gendered domestic responsibilities significantly influence dropout risk. Girls were found to be disproportionately affected, with menstruation-related absenteeism and adolescent pregnancy ranking as the leading causes. These findings, supported by…
+
+### Machine Learning for Job Matching, Skills Mapping and Labour Market Forecasting in e-Government Systems
+
+Michael A. Mwakajinga, Stephen Manko Wambura, Dalton Hebert Kisanga · 2026-12-29 · Journal of Applied Science, Information and Computing
+
+DOI 10.59568/jasic-2025-6-2-04 | openalex | License cc-by
+
+https://jasic.kiu.ac.ug/assets/articles/1768038585_machine-learning-for-job-matching-skills-mapping-and-labour-market-forecasting-in-e-government-systems.pdf
+
+Unemployment among Tanzanian youth remains a critical socio-economic issue despite the introduction of e-Government platforms for job facilitation. However, existing systems under the Prime Minister’s Office Labour, Youth, Employment and Persons with Disability (PMO-LYED) face inefficiencies, limited accessibility, and weak data-driven decision-making. This study was motivated by the need to address the gap by exploring how advanced technologies could strengthen employment facilitation services. The main objective was to apply machine learning (ML) techniques to improve efficiency, accuracy, and accessibility of e-Government employment systems. Specifically, the study sought to identify key challenges limiting service effectiveness, analyze the impact of inefficiencies on unemployment, integrate ML models for optimized job-matching and labour-market forecasting, and provide actionable recommendations for system enhancement. A mixed-methods design was employed, integrating surveys, interviews, and document reviews with quantitative analysis of system usage data. ML models, including Random Forests, clustering algorithms, and natural language processing, were applied to assess…
+
+### EVOLUTION OF WORK RULES IN ALBANIAN PRISONS
+
+Krenar Bardhi · 2026-12-29 · E-Journal VFU
+
+DOI 10.53606/evfu.24.861-874 | openalex | License cc-by
+
+https://ejournal.vfu.bg/index.php/vfu/article/download/395/414
+
+This study, through the use of literature and the use of secondary data, highlights some problems that are found during the approximation of legislation in the field of employment and the impact of improving the entire legal framework in the field of rehabilitation of prisoners and mainly young people who are deprived. from freedom as well as Cooperation and interaction of enterprises with institutions for the execution of criminal decisions. In this study through the analysis of the legal framework, study and analysis, we aim to build a logical bridge over the principle that Economic Integration means: "Updated legal framework, security, successful entrepreneurship, rehabilitation and integration of convicts.".
+
+### Project Ecosystem of Territorial Community as a Tool for Sustainable Post-War Recovery: Conceptual Model and Assessment Methodology
+
+Olena Omelianenko, Віталій Анатолійович Омельяненко · 2026-12-29 · Экономика: реалии времени
+
+DOI 10.5281/zenodo.25680313 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25680313
+
+This article focuses on the theoretical substantiation of the concept of a community project ecosystem, the development of methodological approach for its assessment and pilot application of this approach using the example of territorial communities of Sumy region. The concept of community project ecosystem with six dimensions has been developed. An index for the sustainable development of community project ecosystem is proposed along with scale for interpreting the maturity levels of such ecosystem. The practical application of this approach is demonstrated through examples of Boromlia and Trostianets communities. A management model for community project ecosystem has been developed, encompassing territorial diagnostics, formulation of project initiatives and assessment of their territorial impact.
+
+### Modernisation of the Organisational and Legal Mechanism of Public Governance of Ukraine's Energy Security: Balancing Martial Law Imperatives and Sustainable Development Goals
+
+Наталя Колісніченко, Вікторія Ігорівна Кривда, Галина Куспляк · 2026-12-29 · Экономика: реалии времени
+
+DOI 10.5281/zenodo.25679474 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25679474
+
+Modernisation of the organisational and legal mechanism of public governance of Ukraine’s energy security: balancing martial law imperatives and sustainable development goals. Scientific and theoretical article. The article substantiates directions for modernising the organisational and legal mechanism of public governance of Ukraine’s energy security under missile and drone strikes and sustainable development commitments. Systemic and institutional approaches, formal legal, comparative legal and structural-functional methods are applied. It is found that martial law and the state-level emergency in the power sector have concentrated powers in the Cabinet of Ministers and introduced emergency task-force governance that accelerates decisions but weakens regulatory predictability and accountability. Distributed generation and energy storage are shown to strengthen critical infrastructure resilience while advancing decarbonisation. A model of the mechanism with two governance levels and three pillars is proposed.
+
+### Mechanism for Managing Territorial Communities in Wartime: Criteria, Functions and Structure
+
+V. Chechel · 2026-12-29 · Economic journal Odessa polytechnic university
+
+DOI 10.5281/zenodo.25671344 | openalex | License cc-by
+
+https://zenodo.org/records/25671345/files/143.pdf
+
+The article summarises theoretical approaches to defining the essence of the mechanism for managing territorial communities and substantiates the relevance of studying it in wartime and during post-war recovery. The criteria of its resource and functional capacity are identified: structuredness, integration, balance, reliability, autonomy, flexibility, responsiveness and preventiveness. The functions of the mechanism are systematised, and its implementation is described in terms of management functions. Under martial law, priority is given to the criteria of reliability, responsiveness, flexibility and preventiveness, and to the protective, coordination, financial and budgetary, and reproductive functions. The structure of the mechanism is proposed, and the author’s definition of this concept is formulated.
+
+### Regional Differentiation of the Fiscal Role of the Single Tax in Ukraine's Local Budgets and its Implications for Reforming the Simplified Tax System
+
+Bohdan Slutskyi, Олена Прімєрова · 2026-12-29 · Economic journal Odessa polytechnic university
+
+DOI 10.5281/zenodo.25671021 | openalex | License cc-by
+
+https://zenodo.org/records/25671022/files/110.pdf
+
+The paper assesses the fiscal role of the single tax in the local budgets of Ukraine’s regions and its relevance for reforming the simplified tax system. Using 2022–2025 data for 23 oblasts and Kyiv city, the share is computed in comparable form, excluding the personal income tax on military pay and applying a uniform income tax retention rate. The single tax provides 15.1–15.7% of local tax revenues and 9.3–9.8% of total revenues including transfers, and in 16 of 24 regions its share deviates from the median (14.6%) by no more than 1.5 p.p. Differences stem mainly from individual entrepreneurs; the fourth-group component varies most in relative terms (up to 5 p.p.). A transparent classification yields four groups, while clustering finds no clear structure. Direct budget sensitivity to changes in the simplified regime is moderate.
+
+### Organizing the Governance of Territorial Entities in the Context of Local Self-Government Reform, European Integration, and Post-War Recovery
+
+V.F. Goryachuk, Volodymyr M. Osypov, Дмитро Дуков · 2026-12-29 · Economic journal Odessa polytechnic university
+
+DOI 10.5281/zenodo.25669500 | openalex | License cc-by
+
+https://zenodo.org/records/25669501/files/18.pdf
+
+The article defines the structure of the governance system for territorial entities and identifies its main problems. It proposes measures to improve the system by aligning powers, resources, and responsibilities, adapting how public functions are carried out, fostering solidarity that preserves incentives for local development, strengthening intermunicipal cooperation, and using digital tools to support evidence-informed decision-making. Particular attention is paid to the institutional, legal, and regulatory frameworks needed to implement these changes, as well as to the governance requirements of European integration and post-war recovery. The findings were synthesized to substantiate a mechanism for the adaptive allocation of powers and formulate proposals for improving territorial governance in the context of European integration and post-war recovery.
+
+### Administrative, disciplinary and criminal liability for offenses in the field of circulation of narcotic, psychotropic substances and their precursors (foreign experience)
+
+Oleksiy Oleksiyovych Tytarenko, Oleksandr Holovkov, Євген Щербина, H. Petrova, Yevheiia Tsymar · 2026-12-29 · Journal of Drug and Alcohol Research
+
+DOI 10.5281/zenodo.23524655 | openalex | License cc-by
+
+https://zenodo.org/records/23524656/files/JDAR-25-175307.pdf
+
+Aim: The article presents a comprehensive study of foreign approaches to bringing to administrative, disciplinary and criminal liability for offenses in the sphere of trafficking in narcotic drugs, psychotropic substances and precursors. Methods: The methodological basis of the study is a complex of general scientific and special legal methods that provide a comprehensive, systematic and objective analysis of foreign experience in bringing to administrative, disciplinary and criminal liability in the field of trafficking in narcotic drugs, psychotropic substances and their precursors. The combination of methods provided a comprehensive, balanced, and scientifically sound analysis of foreign mechanisms of legal liability in the field of drug trafficking. This allowed us to form scientifically reliable conclusions and develop practical proposals for improving Ukrainian legislation. Results: Comparative analysis allows us to identify the following key trends: Differentiation of responsibility: Decriminalization of consumption in most European Union (EU) countries and increased criminal prosecution of organized drug trafficking; administrative measures: Increased control over the…
+
+### The Limits of Legal Integration: Legitimacy and Pluralism in Supranational Orders
+
+Fabricius Marhofer Wloch · 2026-12-29 · Journal of Business Research and Reports
+
+DOI 10.47363/jbrr/2026(3)154 | openalex | License unknown
+
+https://srcpublishers.com/business-research-and-reports/article/download/8769/9089/32247
+
+Abstract unavailable.
+
+### Persuasive communication in policing and public response: implication for governance and state legitimacy
+
+Das’ad Latif, Muhammad Ahsan Samad · 2026-12-29 · Otoritas: Jurnal Ilmu Pemerintahan
+
+DOI 10.26618/ojip.v16i2.22070 | openalex | License cc-by-sa
+
+https://journal.unismuh.ac.id/index.php/Otoritas/article/download/22070/11236
+
+Abstract unavailable.
+
+### Mapping the Research Landscape of Smartphone Sensor-Based Experiments in Physics Education: A Bibliometric Study
+
+Nur Fadilah, Bambang Heru Iswanto, Widyaningrum Indrasari · 2026-12-29 · Jurnal Pendidikan Fisika
+
+DOI 10.24114/jpf.v15i2.77622 | openalex | License cc-by
+
+https://jurnal.unimed.ac.id/2012/index.php/jpf/article/download/77622/131582
+
+The use of smartphone sensors in physics education has grown significantly, with applications like Phyphox playing a central role. However, a comprehensive mapping of its research landscape remains limited. This study aims to map the research landscape of smartphone sensor-based experiments in physics education regarding country contributions, collaboration patterns, dominant themes, and temporal changes. A descriptive quantitative approach was employed using bibliometric analysis of 95 Scopus-indexed documents (77 journal articles, 18 conference papers) published between 2020 and 2025. While the primary focus is the broader use of smartphone sensors, Phyphox is specifically positioned as a key instrument. Data were analyzed using Bibliometrix/Biblioshiny in RStudio, following PRISMA 2020 guidelines. Results indicate Indonesia, Germany, and Thailand are the leading contributors, while domestic collaboration remains more prevalent than international collaboration. Keyword co-occurrence analysis reveals that research primarily focuses on using smartphones and their sensors to support physics experiments and learning, with related terms like mobile learning and e-learning also…
+
+### Pemanfaatan Laboratorium Maya sebagai Media Eksperimen Virtual untuk Mendukung Pemahaman Konsep Siswa pada Materi Usaha dan Energi
+
+Nur Qalbi, Sutrisnawati Mehora, Ana Mustika, Anggi Almirah Khusnah, Muh Zul Azis · 2026-12-29 · Jurnal Pendidikan Fisika
+
+DOI 10.24114/jpf.v15i2.77569 | openalex | License cc-by
+
+https://jurnal.unimed.ac.id/2012/index.php/jpf/article/download/77569/131579
+
+Keterbatasan ketersediaan alat dan bahan praktikum menyebabkan kegiatan eksperimen fisika, khususnya pada materi Usaha dan Energi, belum dapat dilaksanakan secara optimal. Penelitian ini bertujuan untuk mengetahui pemanfaatan laboratorium maya sebagai media eksperimen virtual dalam mendukung pemahaman konsep peserta didik pada materi Usaha dan Energi. Penelitian ini dilatarbelakangi oleh keterbatasan alat dan bahan praktikum yang menyebabkan kegiatan eksperimen fisika belum terlaksana secara optimal. Penelitian menggunakan pendekatan kuantitatif dengan desain pre-experimental, yaitu one-group pretest-posttest design. Penelitian dilaksanakan pada semester ganjil tahun ajaran 2026/2027 di salah satu SMA Negeri di Kabupaten Kolaka, dengan subjek sebanyak 36 peserta didik kelas X.B yang dipilih menggunakan teknik purposive sampling. Data dikumpulkan melalui tes pemahaman konsep berupa 10 soal uraian yang diberikan sebelum dan sesudah pembelajaran menggunakan laboratorium maya. Data dianalisis secara deskriptif dan menggunakan perhitungan normalized gain (N-Gain). Hasil penelitian menunjukkan bahwa nilai rata-rata pretest sebesar 61,75 meningkat menjadi 75,94 pada posttest, dengan…
+
+### The Effect of STEM-Based Problem Based Learning on Students’ Problem-Solving Ability in Static Fluids
+
+Raissa Ariadna Putri Josephira, Algiranto Algiranto, Merta Simbolon · 2026-12-29 · Jurnal Pendidikan Fisika
+
+DOI 10.24114/jpf.v15i2.77445 | openalex | License cc-by
+
+https://jurnal.unimed.ac.id/2012/index.php/jpf/article/download/77445/131578
+
+This quasi-experimental study compared static-fluids problem-solving scores after STEM-integrated Problem-Based Learning (PBL) and conventional instruction. Two intact Grade XI classes at SMA Negeri 2 Merauke were purposively selected, with 27 students analyzed in each class. Students completed a 10-item constructed-response test before and after instruction. Welch’s t-test found no evidence of a baseline mean difference (p = 0.763). The experimental class had higher posttest ranks (Mann–Whitney U = 189, p = 0.002) and higher normalized gain ranks (U = 140, p &lt; 0.001). Mean normalized gains were 0.6269 (moderate) in the experimental class and 0.2855 (low) in the control class. Students in the PBL–STEM class performed better on the problem-solving test in this two-class comparison.
+
+### Analysis of the Use of PhET Simulation in Physics Learning on Students' Conceptual Understanding
+
+Sintia, Dhita Thivani Linch Hutabarat, Heru Kuswanto · 2026-12-29 · Jurnal Pendidikan Fisika
+
+DOI 10.24114/jpf.v15i2.77262 | openalex | License cc-by
+
+https://jurnal.unimed.ac.id/2012/index.php/jpf/article/download/77262/131586
+
+Physics Education Technology (PhET) simulations are widely used to make abstract physics concepts accessible, yet evidence on how they support conceptual understanding remains mixed. This systematic literature review, combined with VOSviewer bibliometric mapping, examined publication trends, physics topics and research designs, PhET integration models, and the conceptual outcomes and cognitive processes reported. Following PRISMA 2020, 30 records from Scopus and ERIC (2021–2026) were mapped, and 23 empirical physics studies were synthesized through an extraction matrix and a theory-informed thematic synthesis. The term map formed four clusters centered on “student”, “concept”, and “PhET simulation”. Mechanics was the most studied topic (11 studies), followed by modern physics and astrophysics (five studies). PhET was combined with inquiry, problem- or project-based, module-based, vodcast, blended, and game-based designs. Of the 15 studies that measured conceptual understanding, 12 reported gains consistent with four pathways: visualization, real-time exploration, multiple representations, and scaffolding. However, only four used a comparison group, one found no difference from a…
+
+### Pemetaan Pemanfaatan AI-Based Assessment dalam Pembelajaran Scientific Inquiry Berbasis Budaya Melayu terhadap Hasil Belajar Fisika Mahasiswa
+
+Saima Putrini R Harahap, Amir Hamzah Nasution, Nely Kurnila · 2026-12-29 · Jurnal Pendidikan Fisika
+
+DOI 10.24114/jpf.v15i2.77218 | openalex | License cc-by
+
+https://jurnal.unimed.ac.id/2012/index.php/jpf/article/download/77218/131585
+
+Perkembangan kecerdasan buatan (AI) membuka peluang peningkatan kualitas asesmen fisika melalui pembelajaran yang mengintegrasikan penyelidikan ilmiah dan budaya lokal. Penelitian ini bertujuan memetakan pemanfaatan AI-Based Assessment dalam pembelajaran Scientific Inquiry berbasis budaya Melayu serta menganalisis perubahan hasil belajar fisika mahasiswa. Penelitian menggunakan pendekatan kuantitatif dengan desain pre-experimental one-group pretest-posttest yang melibatkan 30 mahasiswa semester II Politeknik Negeri Ketapang. Brisk Teaching digunakan untuk menganalisis jawaban dan menyiapkan umpan balik yang diverifikasi dosen. Instrumen penelitian meliputi tes hasil belajar (10 soal), lembar pemetaan AI (20 indikator), observasi keterlaksanaan (15 indikator), dan angket respons mahasiswa (20 pernyataan). Data dianalisis menggunakan statistik deskriptif, Shapiro-Wilk, paired-samples t-test, N-Gain, dan persentase. Hasil menunjukkan peningkatan signifikan hasil belajar (pretest = 56,70; posttest = 79,10; p &lt; 0,001), dengan N-Gain 0,53 (kategori sedang). Pemanfaatan AI dan keterlaksanaan pembelajaran masing-masing mencapai 90,00%, sedangkan respons mahasiswa 91,25%. Temuan…
+
+### Pengembangan E-comic Materi Gelombang Bunyi Berbasis STEM sebagai Media Pembelajaran untuk Meningkatkan Pemahaman Konsep Siswa pada Materi Gelombang Bunyi
+
+Aslamiyah Rambe, Yus Mochamad Cholily, Abdulkadir Rahardjanto, Eko Susetyarini, Lud Waluyo, Atok Miftachul Huda · 2026-12-29 · Jurnal Pendidikan Fisika
+
+DOI 10.24114/jpf.v15i2.77106 | openalex | License cc-by
+
+https://jurnal.unimed.ac.id/2012/index.php/jpf/article/download/77106/131581
+
+Pembelajaran gelombang bunyi memerlukan media konkret, menarik, dan kontekstual untuk membantu siswa memahami konsep serta menganalisis fenomena fisika. Penelitian ini bertujuan mengembangkan e-comic berbasis STEM pada materi gelombang bunyi dan menganalisis peningkatan pemahaman konsep siswa. Penelitian menggunakan metode Research and Development (R&amp;D) dengan model 4-D, meliputi define, design, develop, dan disseminate. Subjek penelitian adalah siswa kelas XI SMA Negeri 6 Padangsidimpuan. Validasi melibatkan sembilan ahli materi, media, dan bahasa. Efektivitas media diuji menggunakan quasi experiment dengan desain nonequivalent control group design. Hasil penelitian menunjukkan bahwa e-comic yang dikembangkan berkategori sangat valid dan sangat praktis berdasarkan penilaian ahli serta respons guru dan siswa. Efektivitasnya ditunjukkan oleh nilai N-Gain kelas eksperimen yang lebih tinggi dibandingkan kelas kontrol, dengan signifikansi 0,001 (p &lt; 0,05). Dengan demikian, e-comic berbasis STEM layak dan efektif digunakan sebagai media pembelajaran fisika. Pengembangan ini memberikan alternatif media pembelajaran yang kontekstual, interaktif, dan bermakna, sekaligus mendukung…
+
+### Pengaruh Model Pembelajaran REACT Terhadap Keterampilan Proses Sains Peserta Didik pada Materi Kalor
+
+Syahruddin Aritonang, Iskandar Safri Hasibuan, Nasirsah, Ainun Mardiyah Lubis · 2026-12-29 · Jurnal Pendidikan Fisika
+
+DOI 10.24114/jpf.v15i2.77103 | openalex | License cc-by
+
+https://jurnal.unimed.ac.id/2012/index.php/jpf/article/download/77103/131577
+
+Keterampilan proses sains (KPS) merupakan kemampuan penting dalam pembelajaran fisika. Penelitian ini bertujuan membandingkan KPS peserta didik yang mengikuti pembelajaran REACT dan pembelajaran konvensional pada materi kalor serta mendeskripsikan peningkatannya. Penelitian menggunakan rancangan eksperimen pretest–posttest control group dengan alokasi acak peserta didik ke dalam dua kelompok. Sebanyak 68 peserta didik dari satu kelas XI di SMA Negeri 6 Padangsidimpuan dialokasikan secara acak menjadi kelompok eksperimen dan kontrol, masing-masing 34 peserta didik. Instrumen berupa tes KPS yang diberikan sebelum dan sesudah pembelajaran. Rerata pretest kelompok eksperimen dan kontrol masing-masing sebesar 38,82 ± 9,93 dan 38,68 ± 8,54. Rerata posttest masing-masing sebesar 79,00 ± 6,65 dan 64,09 ± 4,98. Uji-t independen menunjukkan perbedaan posttest yang signifikan, t(66) = 10,468; p &lt; 0,001. Rerata N-Gain individual kelompok eksperimen sebesar 0,656 dan kelompok kontrol sebesar 0,398; keduanya termasuk kategori sedang. Hasil menunjukkan bahwa kelompok yang mengikuti pembelajaran REACT memperoleh capaian KPS lebih tinggi dalam konteks penelitian ini.
+
+### Development of Quantum Sphere: A Website-Based Interactive Simulation for Quantum Physics Learning
+
+Nabila Putri Anisa, Malia, Aji Ibnu Khair, Kharisma Sulistya Akhmadi, Rida SN Mahmudah · 2026-12-29 · Jurnal Pendidikan Fisika
+
+DOI 10.24114/jpf.v15i2.74890 | openalex | License cc-by
+
+https://jurnal.unimed.ac.id/2012/index.php/jpf/article/download/74890/131576
+
+Quantum physics involves high conceptual abstraction that frequently causes learning difficulties for undergraduate students. This study aimed to develop and evaluate the initial feasibility of Quantum Sphere, a web-based interactive simulation designed with the potential to support learning through dynamic visualization. The study utilized a Research and Development (R&amp;D) approach based on the ADDIE model, restricted to the Development stage. The platform was built using HTML, CSS, JavaScript, and hosted on GitHub Pages. Distinct from existing tools, Quantum Sphere uniquely integrates 10 installation-free browser-native simulations, theoretical content, and usage instructions within a unified interface. It features simultaneous real-time visualizations of real/imaginary wave components, probability densities, and potentials to minimize cognitive load. Product feasibility was evaluated by two experts and four peers across content, visual, interactivity, clarity, and technical dimensions. Ordinal data were transformed using the Method of Successive Intervals (MSI) and interpreted against Ideal Standard Score criteria. Results indicated all dimensions were feasible, with mean…
+
+### The symbolic dimension of privacy protection behaviour: the meaning of edited images on social media
+
+Yasunori Fukuta, Kiyoshi Murata, Yohko Orito, Vanessa Bracamonte, Takamasa Isohara · 2026-12-29 · Journal of Information Communication and Ethics in Society
+
+DOI 10.1108/jices-03-2026-0127 | openalex | License cc-by
+
+https://www.emerald.com/jices/article-pdf/doi/10.1108/JICES-03-2026-0127/12053153/jices-03-2026-0127en.pdf
+
+Purpose Research on privacy protection behaviour (PPB) has largely conceptualised privacy-protective actions as instrumental responses to perceived privacy risks. However, explicit forms of PPB on social media are often visible to others and may therefore become objects of social interpretation. This study aims to examine how explicit PPB functions not only as a means of information concealment but also as a visible communicative practice in social media interaction. Design/methodology/approach The study adopts a sequential exploratory mixed-methods design. Semi-structured interviews with Instagram users were first conducted to explore how visible privacy protection practices are interpreted in everyday communication. Insights from these interviews informed the design of a quantitative online survey (n = 508). Survey data were analysed using non-parametric tests, ordinal logistic regression and correlation analysis. Findings The findings indicate that explicit PPB performs both an instrumental and a communicative function in social media communication. While respondents overwhelmingly recognised its effectiveness in protecting privacy, a substantial proportion also associated…
+
 ### SOCIAL BEHAVIOR DISRUPTION AMONG MUSLIM STUDENTS DUE TO THE TIKTOK SYNDROME: A STUDY OF DIGITAL ETHICS IN ISLAMIC EDUCATION
 
 Nury Yahdinil ‘Izzah, Nur Aisyah · 2026-12-28 · EDURELIGIA: Jurnal Pendidikan Agama Islam
@@ -20,36 +540,6 @@ https://doi.org/10.2139/ssrn.4790371
 
 Abstract unavailable.
 
-### The Concept of Wasatiyyah in Contemporary Islamic Thought: Its Role in Countering Religious Extremism and Sectarian Polarization
-
-Syed Maisoor Hussain · 2026-12-28 · Applied Linguistics Research Review
-
-DOI unavailable | openalex | License unknown
-
-https://arlreview.com/index.php/03/article/download/463/506
-
-Abstract unavailable.
-
-### Aplikimi i inteligjencës artificiale për mbrojtjen e privatësisë së të dhënave: perceptimet e përdoruesve në Shqipëri
-
-Arjola Mehmeti · 2026-12-28 · EkoInfo-Sistem
-
-DOI 10.68906/umsh.ekoinfo.5.569 | openalex | License unknown
-
-https://journals.umsh.edu.al/ekoinfo-sistem/article/download/569/568
-
-Abstract unavailable.
-
-### Perceptimi i Gjeneratës Z në Shqipëri për një mjedis pozitiv dhe toksik pune
-
-Eleni Kalemaja, Eda Tabaku · 2026-12-28 · EkoInfo-Sistem
-
-DOI 10.68906/umsh.ekoinfo.5.565 | openalex | License unknown
-
-https://journals.umsh.edu.al/ekoinfo-sistem/article/download/565/564
-
-Abstract unavailable.
-
 ### Empowering Through Play: The Multifaceted Impact of Sports on the Physical, Mental, and Social Well-Being of Women
 
 Muhammad Hisham, Arfan Latif, Abdul Rafah Razzaq · 2026-12-28 · ACADEMIA International Journal for Social Sciences
@@ -59,26 +549,6 @@ DOI 10.63056/academia.4.4.2025.2618 | openalex | License cc-by
 https://academia.edu.pk/index.php/Journals/article/download/2618/3625
 
 This study explores the impact of sports on the physical, mental, and social well-being of women. The main objective was to understand how participation in sports contributes to women's empowerment and overall quality of life. A quantitative research design was used, and data were collected from 150 women aged 18–30 years through a structured questionnaire. The findings revealed that sports positively influence women's physical fitness, energy levels, weight management, and overall health. The study also found that sports help reduce stress, improve concentration, build self-confidence, and strengthen the ability to cope with daily challenges. In addition, sports promote social interaction, community participation, leadership skills, and a sense of belonging among women. However, several barriers were identified, including cultural norms, family restrictions, financial difficulties, gender discrimination, and lack of sports facilities, which limit women's participation in sports. The study concludes that sports play a significant role in empowering women and improving their physical, mental, and social well-being. It recommends increasing awareness, providing better sports…
-
-### Humanizing Modern School Governance Through the Integration of Islamic Counseling and Al-Ghazali’s Concept of Dzauq
-
-Siti Wahyuni Siregar · 2026-12-28 · Al-Murabbi Jurnal Pendidikan Islam
-
-DOI 10.62086/al-murabbi.v4i2.1397 | openalex | License cc-by-sa
-
-https://www.jurnal.alahliyah.sch.id/index.php/AMPIS/article/download/1397/469
-
-Abstract unavailable.
-
-### The Contestation of Religious Authority between Teachers, Influencers, and Artificial Intelligence in Islamic Education
-
-Lazuardi Lazuardi, Muhammad Yusuf Pulungan · 2026-12-28 · Al-Murabbi Jurnal Pendidikan Islam
-
-DOI 10.62086/al-murabbi.v4i2.1395 | openalex | License cc-by-sa
-
-https://www.jurnal.alahliyah.sch.id/index.php/AMPIS/article/download/1395/470
-
-Abstract unavailable.
 
 ### Batas Tanggung Jawab Guru Dalam Sistem Keamanan Pangan Program Makan Bergizi Gratis: Perspektif Tanggung Jawab Negara Dan Perlindungan Hak Pekerjaan
 
@@ -440,96 +910,6 @@ https://journal.msti-indonesia.com/index.php/ijer/article/download/1061/902
 
 Inflationary pressures stemming from the Russia-Ukraine geopolitical conflict have significantly impacted the purchasing power and consumption patterns of migrant students who manage their living expenses independently. This study aims to examine the adaptation strategies regarding the consumption behavior of migrant Economics students in response to these pressures. The study employs a qualitative approach with a transcendental phenomenological design. The research participants consisted of seven Economics students from the class of 2023 at the State University of Surabaya (UNESA) who originated from outside Surabaya and managed their financial needs independently. Data were collected through in-depth interviews, observation, documentation, self-reported financial logs, and reflexive journals. Data analysis followed Moustakas's stages: epoché, horizontalization, reduction and elimination, clustering of invariant constituents, composing textural and structural descriptions, and synthesizing the essence of experience. The results reveal six emerging themes: narrowing purchasing power; budget prioritization and management; consumption reduction, substitution, and postponement;…
 
-### Household Wealth and Diabetes Mellitus Among Adults: Evidence from the 2023 Indonesian Health Survey
-
-Siti Mar’atul Munawaroh, Tata Mahyuvi, Aquartuti Tri Darmayanti, Farahdila Mirshanti · 2026-12-28 · International Journal of Health Concord
-
-DOI 10.55018/ihc.v22.38 | openalex | License cc-by
-
-https://doi.org/10.55018/ihc.v22.38
-
-Background: Diabetes mellitus is a growing public health concern in Indonesia. Socioeconomic disparities may influence its distribution, yet the association between household wealth and diabetes mellitus remains insufficiently understood. This study aimed to examine the association between household wealth and diabetes mellitus among Indonesian adults. Methods: A cross-sectional study was conducted using secondary data from the 2023 Indonesian Health Survey (SKI 2023), involving 22,618 adults aged ≥18 years. Household wealth was assessed using an asset-based index constructed through principal component analysis (PCA) and categorized into five quintiles. Survey-weighted logistic regression was performed to estimate crude and adjusted odds ratios (ORs) with 95% confidence intervals (CIs), accounting for sociodemographic characteristics. Results: Of 22,618 participants, 3,960 (17.51%) were classified as having diabetes mellitus. Compared with the poorest wealth quintile, the middle (aOR = 1.34; 95% CI: 1.14–1.59), richer (aOR = 1.51; 95% CI: 1.28–1.80), and richest (aOR = 1.48; 95% CI: 1.24–1.77) quintiles had significantly higher odds of diabetes mellitus. Age ≥45 years (aOR =…
-
-### Raphaël Lemkin, entre el filólogo y el jurista: juris-dicciones iuspoéticas desde América Latina
-
-Julieta María Richiello · 2026-12-28 · Revista Chuy
-
-DOI 10.5281/zenodo.25638089 | openalex | License cc-by
-
-https://zenodo.org/records/25638090/files/07.%20Richiello%20-%20N%C2%B0%2021.pdf
-
-Bajo la aporía de Churchill en la BBC en 1941 para referirse al Holocausto como “a crime without a name”, el abogado y poeta argentino Julián Axat compiló y tradujo por primera vez al español los poemas perdidos y dispersos del jurista y filólogo políglota polaco Raphaël Lemkin (1900-1959) en Genocidio (2023) en dos gestos kafkianos: los manuscritos mecanografiados hallados están en inglés norteamericano y no en su lengua materna –aunque las indagaciones llevaron a encontrar textos en hebreo– y son de publicación póstuma. Axat se nutre para su investigación del trabajo liminar del jurista Philippe Sands en Calle Este-Oeste (2016), quien reconstruye la propia historia diaspórica, a la vez que jurídico-legal –juris-diccional– de la ciudad de Lviv que vio nacer los tipos de delitos de “crimenes de lesa humanidad” y de “genocidio”. Los poemas recobrados del jurista desde América Latina revelan el anverso simultáneo de la ley bajo la forma de gesto (o expediente) excepcional: ¿Cómo inscribir el tiempo del trabajo filológico-poético en el espacio de un proceso, en el tiempo de la historia de la práctica del derecho? Estos textos iuspoéticos permiten abordar prácticas para pensar la…
-
-### Sobre Parar la oreja. Notas para una política de la escucha de Gabriel Giorgi
-
-Lucila Juantorena · 2026-12-28 · Revista Chuy
-
-DOI 10.5281/zenodo.25631906 | openalex | License cc-by
-
-https://zenodo.org/records/25631907/files/12.%20Juantorena-%20N%C2%B0%2021.pdf
-
-Mucho se ha pensado el vínculo entre estética y poder desde la voz, ya sea la toma de la palabra, el testimonio, la denuncia o las políticas de la representación. Menos, sin embargo, desde la escucha. Escrito entre diciembre de 2023 y septiembre de 2025, en pleno ascenso de las ultraderechas y los neofascismos en Argentina y el mundo, Parar la oreja asume la tarea, tan sutil como urgente, de disputarle a la voz su exclusividad.
-
-### "Estilandia" o el mundo de lo impropio
-
-Daniel Link · 2026-12-28 · Revista Chuy
-
-DOI 10.5281/zenodo.25630561 | openalex | License cc-by
-
-https://zenodo.org/records/25630562/files/02.%20Link-%20N%C2%B0%2021.pdf
-
-Esta intervención fue leída en el marco de IV Simposio de la sección Cono Sur de LASA “Nuevos giros ideológicos, socioeconómicos y culturales” (Santiago de Chile, 13 al 15 de julio de 2026). En ella, Daniel Link realiza un análisis crítico del diagnóstico presentado por Russell Beale en “In Memoriam: The Academic Journal” (arXiv, 2025), estima derivaciones y plantea una respuesta orientada a sofrenar el curso de un proceso cuyas consecuencias se presentan fatales. En el plano de publicaciones académicas, propone invertir la carga de la prueba en la evaluación para evitar el amortajamiento y la burocratización, aunque se muestra justificadamente escéptico respecto de la hipótesis de Beale sobre el resurgimiento de los congresos, donde la desconfianza ante la cita clausura toda apropiación posible. Sobre esa base, Link propone nuevas inflexiones de su concepto de “ambiente estilístico” e indaga las posibilidades de apropiabilidad de los estilos bajo la noción de “Estilandia”: un ambiente estilístico que se usa sin dominio de propiedad. Desvinculado en el siglo XX del Nombre, el estilo sigue siendo una noción productiva en la medida en que permite trabajar en torno a un ambiente…
-
-### Epistemología del Cuidado Crítico Narrativo (ECCN): un marco ético-narrativo para la formación, el cuidado y la evaluación
-
-Daniela Herrera Guereca · 2026-12-28 · Trenzar
-
-DOI 10.5281/zenodo.25606836 | openalex | License cc-by
-
-https://zenodo.org/records/25606837/files/Arti%CC%81culo%205%20-%20Trenzar%2016%20(2026).pdf
-
-La Epistemología del Cuidado Crítico Narrativo (ECCN) es una propuesta teórico-práctica que integra ética, afectividad y narrativa para transformar gestos cotidianos de cuidado en conocimiento situado y legítimo. Surgida de la sistematización reflexiva de experiencias docentes, clínicas y comunitarias en diálogo con la pedagogía crítica, la ética del cuidado, la salud colectiva y las epistemologías del Sur, la ECCN articula su fundamento ontológico en la relacionalidad compleja con tres conceptos fundantes —congruencia estructural, reversibilidad metodológica y cuidado como gesto— y tres ejes ético-narrativos: cuidar, formar y evaluar. Este marco ofrece una vía para reconocer el cuidado como condición epistemológica y regenerar los vínculos humanos en las prácticas profesionales e institucionales. Palabras clave: Cuidado como gesto, Epistemología del cuidado, Epistemologías del Sur, Ética del cuidado, Narrativa, Pedagogía crítica.
-
-### Derechos Humanos, memoria y no repetición: análisis de las celdas de detención de Villa Grimaldi en la clase de matemáticas
-
-Francisca Miranda Valenzuela, Byron Zamorano Morales · 2026-12-28 · Trenzar
-
-DOI 10.5281/zenodo.25606626 | openalex | License cc-by
-
-https://zenodo.org/records/25606627/files/Arti%CC%81culo%201%20-%20Trenzar%2016%20(2026).pdf
-
-La enseñanza de la matemática en Chile suele ser descontextualizada; esto se torna un obstáculo si se considera que la Ley 20.911 y las bases curriculares exigen que todas las asignaturas contribuyan a la formación ciudadana y al fortalecimiento de los Derechos Humanos. Frente a esta desconexión, la presente investigación busca articular la educación matemática con el rescate de la memoria histórica mediante la modelación de las celdas de detención del Parque por la Paz Villa Grimaldi, antiguo centro de detención de la DINA por donde entre 1974 y 1978 pasaron cerca de 4.500 personas, de las cuales 241 siguen en la nómina de detenidos desaparecidos o ejecutados políticos. Se realizó un estudio de caso cualitativo y exploratorio en el que, mediante el análisis de guías de trabajo y cuestionarios, se examinó la experiencia desde la educación matemática crítica y la formación ciudadana. Los resultados de esta investigación permitieron resignificar nociones matemáticas, vinculándolas con reflexiones críticas sobre la dignidad humana y la vulnerabilidad. En conclusión, la matemática puede constituirse en una herramienta para problematizar realidades históricas, contribuyendo a la…
-
-### Huertas comunitarias y turismo: saberes, participación y posibilidades de transformación territorial en Ciudad Bolívar, Bogotá
-
-Geraldine Delgado Corrales, María Angélica Rojas Bernal, Aura Luz Rodríguez, Johan Felipe Rodríguez Palacio · 2026-12-28 · Trenzar
-
-DOI 10.5281/zenodo.25606266 | openalex | License cc-by
-
-https://zenodo.org/records/25606267/files/Arti%CC%81culo%202%20-%20Trenzar%2016%20(2026).pdf
-
-Este artículo analiza las percepciones de residentes de Ciudad Bolívar (Bogotá, Colombia) sobre las huertas caseras y comunitarias y su posible relación con el turismo de base comunitaria. Se examinaron descriptivamente 166 respuestas a una encuesta presencial, registradas entre el 22 de marzo y el 21 de julio de 2025. El 39,2 % indicó tener huerta; el 93,4 % consideró que podrían ser atractivos turísticos, el 92,2 % manifestó disposición a participar como guía y el 96,4 % expresó interés en recibir capacitación. Los pocos comentarios abiertos mencionaron necesidades de apoyo institucional, insumos, seguridad e infraestructura. Como no se sistematizaron el marco muestral ni el procedimiento de selección de participantes, los resultados no se presentan como representativos. Se plantea que cualquier articulación turística debe partir de decisiones comunitarias, reconocer los saberes locales y procurar una distribución justa de los beneficios. Palabras clave: agricultura urbana, Ciudad Bolívar, educación popular, huertas comunitarias, participación comunitaria, turismo de base comunitaria.
-
-### Entre aulas y territorios: la Comisión Organizadora del Encuentro Estudiantil sobre Pueblos Indígenas (COEEPI) como praxis de educación popular y pedagogía crítica
-
-María Fernanda Vargas Campos · 2026-12-28 · Trenzar
-
-DOI 10.5281/zenodo.25605556 | openalex | License cc-by
-
-https://zenodo.org/records/25605557/files/Arti%CC%81culo%204%20-%20Trenzar%2016%20(2026).pdf
-
-Este artículo combina narrativa docente y reflexión teórica sobre la Comisión Organizadora del Encuentro Estudiantil sobre Pueblos Indígenas (COEEPI), un proceso liderado por estudiantes de secundaria costarricenses desde 2022. A partir de una gira a Sepecue, Talamanca, examina la hibridez de COEEPI entre la educación popular y las pedagogías críticas escolarizadas, su apuesta por la ecología de saberes y la interculturalidad crítica frente al currículo oculto, y la gestión cultural comunitaria como dimensión práctica del trabajo transformador. Cierra con una autocrítica sobre los límites de sostener la experiencia desde el privilegio de clase, la reciprocidad con las comunidades anfitrionas y la presencia todavía parcial de las voces comunitarias y de una reflexión antipatriarcal. Palabras clave: educación popular, pedagogía crítica, interculturalidad crítica, protagonismo estudiantil, pueblos indígenas de Costa Rica, gestión cultural comunitaria.
-
-### Sexualidad, reproducción y autonomía: notas para pensar la lucha por el derecho a decidir
-
-Ybélice Briceño Linares · 2026-12-28 · Trenzar
-
-DOI 10.5281/zenodo.25604363 | openalex | License cc-by
-
-https://zenodo.org/records/25604365/files/Arti%CC%81culo%203%20-%20Trenzar%2016%20(2026).pdf
-
-En este ensayo se examinan algunos de los dilemas y tensiones que surgen en la lucha por los derechos sexuales y reproductivos, y en particular, por el aborto legal y seguro. Se parte de revisar la pertinencia de utilizar una perspectiva interseccional en estas luchas, se analizan distintos dispositivos y circunstancias que han supuesto formas de control del cuerpo y la sexualidad de las mujeres, y se explora la tensión autonomía/interdependencia que la decisión de interrupción de un embarazo puede suscitar. Se trata de un trabajo reflexivo que, si bien ha sido escrito en Ecuador desde una posición que transita entre el activismo y la investigación, puede ser útil para pensar estos asuntos en otros contextos de América Latina. Palabras clave: aborto, feminismo, derechos sexuales y reproductivos, interseccionalidad, investigación activista.
-
 ### Accountability to Affected Populations: Participation, Feedback, and Complaint Mechanisms: Post-CPA and Beyond
 
 Abraham Kuol Nyuon · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
@@ -540,106 +920,6 @@ https://zenodo.org/records/19541245/files/zenodo.19541245.pdf
 
 This article examines Accountability to Affected Populations: Participation, Feedback, and Complaint Mechanisms: Post-CPA and Beyond with a focused emphasis on Ethiopia within the field of Political Science. It is structured as a book review that organises the problem, the strongest verified scholarship, and the main analytical implications in a concise publication-ready format. The paper foregrounds the most relevant institutional, policy, or theoretical dynamics for the African context and closes with a practical conclusion linked to the core argument.
 
-### Socioeconomic Stratification and Health Inequalities in Jamaica: A Multidimensional Analysis of Chronic Morbidity, Healthcare Utilisation, and Household Expenditure
-
-Paul Andrew Bourne, PhD, DrPH · 2026-12-28 · Journal of Family Medicine and Preventive Medicine
-
-DOI 10.47363/jfmpm/2026(3)160 | openalex | License unknown
-
-https://srcpublishers.com/family-medicine-and-preventive-m/article/download/8754/9070/32193
-
-Abstract unavailable.
-
-### Determinants of Nafaqah Compliance in Indonesian Muslim Families: The Moderating Role of Religiosity
-
-Muhammad Malik Nahar, Anton Priyo Nugroho, Muhamad Syarif Hidayatulloh · 2026-12-28 · LANCAH: Jurnal Inovasi dan Tren
-
-DOI 10.35870/ljit.v5i1.10121 | openalex | License cc-by-nc-sa
-
-https://journal.lembagakita.com/ljit/article/download/10121/5785
-
-Abstract unavailable.
-
-### Satisfaction on Business Program and Career Expectation: A Study on Undergraduate Business Students in Rajshahi, Bangladesh
-
-Md. Sumon Hossain · 2026-12-28 · Canadian Journal of Business and Information Studies
-
-DOI 10.34104/cjbis.026.07740784 | openalex | License cc-by
-
-https://www.universepg.com/public/img/storage/journal-pdf/1797609895_Satisfaction_on_business_program_and_career_expectation_a_study_on_undergraduate_business_students.pdf
-
-The study investigates the level of satisfaction of undergraduate business students towards academic programmes and their career aspirations in the University of Rajshahi and Varendra University in Bangladesh. Through quantitative cross-sectional descriptive approach, the data collection process was carried out with the help of structured questionnaires among 100 students and analyzed by descriptive statistics in IBM SPSS Statistics. The results show that there is moderate level of programme satisfaction in general (M = 3.04), although relatively favorable view of market opportunities (M = 3.56), but low satisfaction towards the curriculum (M = 2.68) and teaching quality (M = 2.76). Additionally, Marketing and Entrepreneurship were identified as the two most popular specializations (28% each). Post-graduation plans included further studies as the most frequently reported option (45%). Networking, technical skills, and entrepreneurship mindset were all identified as equally important for career success (30% each). To address the low satisfaction in curriculum and teaching quality despite favorable market outlooks, university administrators and higher education authorities must…
-
-### “He Can Betray Not Only His Wife, but Worse − the Motherland”: The Politicization of Morality in Soviet Citizens’ Complaints to the Leningrad Komsomol, 1950s–1960s
-
-Arina Kolodina · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-9 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-9
-
-Abstract unavailable.
-
-### Historical Reflection in the Narrative Texts of Mikhail Lashevich, Chairman of the Siberian Revolutionary Committee
-
-Evgeniya Chirkina · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-8 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-8
-
-Abstract unavailable.
-
-### Grigory Zinoviev: Political Reputation in 1917
-
-Рауф Шумяков · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-7 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-7
-
-Abstract unavailable.
-
-### Commemoration of the Paris Commune in the Context of the Kronstadt Rebellion: Anarchist and Bolshevik Interpretations of the Revolutionary Legacy
-
-Karina Reziaeva · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-6 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-6
-
-Abstract unavailable.
-
-### The “Return” of Leon Trotsky: Vitaly Startsev’s Lectures and Their Reception (1989–1993)
-
-Vyacheslav Fisyukov · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-5 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-5
-
-Abstract unavailable.
-
-### Toward a History of Dissent in the USSR: An Underground Organization at the Tomsk Polytechnic Institute (1960s)
-
-Denis Murenko · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-4 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-4
-
-Abstract unavailable.
-
-### Examining Operational Regulations for Military Photojournalists at the 1945 Yalta Conference
-
-Galina Abramova · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-3 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-3
-
-Abstract unavailable.
-
 ### Memory of the Great Patriotic War in Novosibirsk’s Akademgorodok in the Mid-1980s: Communication Between the Scientific Community and the Authorities
 
 Galina M. Zaporozhchenko · 2026-12-28 · Historical Courier
@@ -647,156 +927,6 @@ Galina M. Zaporozhchenko · 2026-12-28 · Historical Courier
 DOI 10.31518/2618-9100-2026-6-23 | openalex | License unknown
 
 https://doi.org/10.31518/2618-9100-2026-6-23
-
-Abstract unavailable.
-
-### Soldiers from Kazakhstan in the Soviet–Finnish War of 1939–1940
-
-Aleksey Bezugolny · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-22 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-22
-
-Abstract unavailable.
-
-### Man of the Borderlands: Aleksei Burdukov and Russian-Mongolian Relations in the First Third of the 20th Century
-
-Dmitry V. Ushakov · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-21 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-21
-
-Abstract unavailable.
-
-### Claims and Distrust: Former Red Partisans of Eastern Russia and the Authorities in the 1920s−1930s
-
-A. Teplyakov · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-20 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-20
-
-Abstract unavailable.
-
-### “Stalinism Will Be Defeated”: An Article by Zinovievite Oppositionist Georgy Safarov on Lenin’s “Testament”
-
-Evgenii Sinin · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-2 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-2
-
-Abstract unavailable.
-
-### The Regional Sociopolitical Campaign Surrounding the All-Union Referendum of March 17, 1991 (A Case Study of the Arkhangelsk Region)
-
-Dmitry Prokin · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-19 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-19
-
-Abstract unavailable.
-
-### Regulatory Foundations and Practices of Upbringing (Vospitanie) in Soviet Higher Education (1917–1967)
-
-Natalia I. Churkina · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-18 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-18
-
-Abstract unavailable.
-
-### In Search of a Hero: Representations of the Arctic in Soviet Propaganda and the Arts, 1950s–1980s
-
-Kirill Boldovsky, Anastasia Konokhova · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-17 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-17
-
-Abstract unavailable.
-
-### “North Pole-1”: The Debate over Delivery Methods in the Soviet Arctic Project
-
-Maksim Kovlyagin · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-16 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-16
-
-Abstract unavailable.
-
-### “From Moscow to Lhasa, to the Worker-Peasant Masses!”: The Image of the Construction of the Turkestan-Siberian Railway in the Central Soviet Press, 1927−1930 (Based on Materials from the Izvestia)
-
-Andrey I. Savin · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-15 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-15
-
-Abstract unavailable.
-
-### “In the Name of the Leader”: The Cult of Soviet Leaders in the Toponymy of the Revolutionary Era (1917–1922)
-
-Dmitry Shishkin · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-14 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-14
-
-Abstract unavailable.
-
-### Between Ideology and Practice: Soviet Holiday Policy in the Orenburg Region in the 1920s
-
-Artem Bassak, Sergey Valentinovich Lyubichankovskiy · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-13 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-13
-
-Abstract unavailable.
-
-### “After Stalin”: “After/Post-” Terminology in Historical Research
-
-Viachaslau I. Menkouski · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-12 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-12
-
-Abstract unavailable.
-
-### Fear and Horror: Avant-Garde Artists’ Emotional Perception of the Manege Exhibition of December 1, 1962, in the Context of Thaw-Era Political Culture
-
-Tatiana E. Petrova · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-11 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-11
-
-Abstract unavailable.
-
-### “Why do the Hearts of All the Peoples of the Far East Tremble with Joy?..”: The Soviet-Japanese War in the Narratives of the Journal of the Moscow Patriarchate, 1945
-
-Evgeny Kryakin · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-10 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-10
-
-Abstract unavailable.
-
-### “Who are our Enemies?”: Agitational Trial (agitsud) of kulak and NEPman in 1924
-
-Vladimir Ilinykh, Olga Il’inykh · 2026-12-28 · Historical Courier
-
-DOI 10.31518/2618-9100-2026-6-1 | openalex | License unknown
-
-https://doi.org/10.31518/2618-9100-2026-6-1
 
 Abstract unavailable.
 
@@ -810,25 +940,15 @@ https://isjutl.com/index.php/isjutl/article/view/102
 
 Abstract unavailable.
 
-### Research Identity at the Intersection of Cultural Contexts, Inclusive Mentoring, and Equitable Participation
+### New Tools, Old Tactics: Digital Communication and Democratic Backsliding in Mexico, 2018–2024 New Tools, Old Tactics: Digital Communication and Democratic Backsliding in Mexico, 2018–2024
 
-Stanley M. Lo · 2026-12-28 · Scholarship and Practice of Undergraduate Research
+David Cortés Olivo · 2026-12-28 · Middle Atlantic Review of Latin American Studies
 
-DOI 10.18833/spur/10/1/7 | openalex | License unknown
+DOI 10.23870/marlas.587 | openalex | License cc-by
 
-https://www.cur.org/wp-content/uploads/2026/12/02-03_Lo_Introduction_SPUR_Fall26.pdf
+https://doi.org/10.23870/marlas.587
 
-Abstract unavailable.
-
-### Distinct Contributions and Joint Enterprise Between Scholarship and Practice of Undergraduate Research and Creative Activities
-
-Stanley M. Lo · 2026-12-28 · Scholarship and Practice of Undergraduate Research
-
-DOI 10.18833/spur/10/1/6 | openalex | License unknown
-
-https://www.cur.org/wp-content/uploads/2026/12/04-05_Lo_Editorial_SPUR_Fall26.pdf
-
-Abstract unavailable.
+This essay offers an interpretive reading of the communicative and political strategies deployed during Andrés Manuel López Obrador's presidency (2018–2024) through the dual lens of technopopulism and democratic backsliding. It argues that the administration's principal digital tools—the daily press conference known as the Mañanera and an intensive use of social media—functioned less as instruments of democratic transparency than as resources for legitimating a centralized, personalist project displaying functional continuities with the repertoire of Mexico's twentieth-century hegemonic party system. It proposes “digitally renovated authoritarianism” as a description of a governance repertoire rather than a regime type, linked to the illiberal drift that culminated in the judicial reform of September 2024. It also examines the narrative architecture of the “Fourth Transformation” through which policy problems were framed and institutional changes justified. Este ensayo ofrece una lectura interpretativa de las estrategias comunicativas y políticas desplegadas durante la presidencia de Andrés Manuel López Obrador (2018–2024) a través de la doble lente del tecnopopulismo y el…
 
 ### Приемы нейтрализации: теория делинквентности
 
@@ -839,116 +959,6 @@ DOI 10.17323/usp1042025121-128 | openalex | License cc-by
 https://usp.hse.ru/article/download/31464/25216
 
 В статье представлен критический анализ доминирующих социологических теорий делинквентности несовершеннолетних, в частности тех, которые основаны на концепции делинквентной субкультуры с ценностями, прямо противоположными общепринятым. Авторы, Грешем Сайкс и Дэвид Маца, оспаривают представление о том, что делинквентные личности полностью отвергают конвенциональные социальные нормы. Они утверждают, что, если бы такие личности действовали в рамках совершенно альтернативной моральной системы, они не испытывали бы чувства вины или стыда, однако эмпирические данные свидетельствуют об обратном. Для разрешения этого парадокса авторы вводят понятие приемов нейтрализации. Это набор оправданий и рационализаций, которые делинквентные личности используют для временного приостановления своей приверженности общественным ценностям, что позволяет им совершать девиантные поступки, не разрушая своих базовых моральных установок. В статье выделяются и подробно описываются пять основных приемов: отрицание ответственности, отрицание вреда, отрицание жертвы, осуждение осуждающих и апелляция к вышестоящим лояльностям. Осваивая эти приемы, индивиды могут «дрейфовать» между конвенциональным и…
-
-### Redefining Tolerance Among Indian Women: Silence, Agency, and Self-Reclamation in Abusive Marriages
-
-Aanchal Chauhan, Baiju Gopal · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.418 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/896/421
-
-Abstract unavailable.
-
-### Construct Validation of Student Tolerance Personality in Bandung Using Confirmatory Factor Analysis
-
-Muhammad Rezza Septian, Mamat Supriatna, Juntika Nurihsan, Nandang Budiman, Maya Masyita Suherman · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.417 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/945/420
-
-Abstract unavailable.
-
-### Between the Global and the National: Applied Sociological Research on Historical Memory in Contemporary Russia
-
-Timofey Bashlykov · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.413 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/1036/416
-
-Abstract unavailable.
-
-### New Contours of Migration Policy in Russia: An Analysis of Conceptual Foundations
-
-Daniil Aleksandrovich Anikin · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.411 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/1205/414
-
-Abstract unavailable.
-
-### Peaceful Offline, Polarized Online: Algorithmic Authority and Religious Moderation Disparities Among Indonesian Generation Z
-
-Ince Ahmad Zarqan, Dimas Yudistira Nugraha, Fernando Sihotang, Adli Abdillah Nababan · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.410 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/977/413
-
-Abstract unavailable.
-
-### Beyond Caste: Health, Healing, Social Support, and Christian Conversion in Rural Nepal
-
-Niranjan Babu Parajuli · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.409 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/997/412
-
-Abstract unavailable.
-
-### Deconstructing the Concept of Unified Global Hijri Calendar: A Three-Dimensional Analysis Based on Astronomy, Islamic Law, and Social Practice
-
-Abdul Mufid, Thomas Djamaluddin · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.408 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/956/411
-
-Abstract unavailable.
-
-### Beyond Belief: Religiosity, Social Order, and the Limits of Social Consensus
-
-Oksana Vladimirovna GOLOVASHINA · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.406 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/1202/408
-
-Abstract unavailable.
-
-### “Chinese Language + Vocational Skills” Through the Lens of the AGIL Model: Structural Analysis and Pathways to Sustainable Development
-
-Shuang Yu · 2026-12-28 · World Vocational and Technical Education
-
-DOI 10.1515/wvte-2026-0047 | openalex | License cc-by
-
-https://doi.org/10.1515/wvte-2026-0047
-
-“Chinese Language + Vocational Skills” represents an important initiative integrating vocational education and international Chinese language education in their joint overseas development. Over recent years, it has achieved considerable progress in expanding its reach and exploring delivery models. However, its further development faces structural challenges, including fragmentation, short-termism, and limited replicability. This study applies Talcott Parsons’s AGIL framework to examine how this educational system operates. Structural diagnosis and functional assessment reveal challenges across four dimensions. In terms of adaptation, the system has begun to address local industrial needs, but the integration of occupational cultures remains lacking. Regarding goal attainment, stakeholders’ objectives are complementary, yet an overarching collective goal is absent. In terms of integration, pronounced bottlenecks exist in the subsystems of administration, teaching staff, standards, and teaching materials. Regarding latent pattern maintenance, ambiguity surrounding shared values and cultural identity undermines the system’s long-term cohesion and resilience. These four functional…
-
-### ¿Cuánto vale el amor? Las metáforas económicas en las canciones amorosas más exitosas del Billboard Hot Latin Songs (1987–2025)
-
-璐宇 杨, Fengrong Yang, Wei Sun · 2026-12-28 · Interacción Sino-Iberoamericana / Sino-Iberoamerican Interaction
-
-DOI 10.1515/sai-2026-0025 | openalex | License cc-by
-
-https://doi.org/10.1515/sai-2026-0025
-
-Resumen Este estudio analiza cómo la música popular latina conceptualiza el valor del amor a través de metáforas económicas. El corpus está compuesto por las 39 entradas número uno de la lista anual de Billboard Hot Latin Songs entre 1987 y 2025, un período marcado por profundas transformaciones socioeconómicas en América Latina. Apoyándose en la Teoría de las Metáforas Conceptuales de Lakoff y Johnson, y en diálogo con Illouz, Barthes y Hochschild, el análisis identifica seis marcos metafóricos: AMOR ES RIQUEZA, TIEMPO DEL AMOR ES DINERO, SUFRIMIENTO POR AMOR ES DEUDA, RELACIÓN AMOROSA ES TRANSACCIÓN COMERCIAL, PERSONA AMADA ES PROPIEDAD y AMOR ES INVERSIÓN. Complementan el repertorio dos configuraciones no metafóricas: la oposición amor vs. dinero y las referencias a marcas y consumo. El análisis revela un desplazamiento desde la metaforización simbólica de la balada romántica hacia la inscripción material del dinero en el reguetón contemporáneo, en estrecha correlación con las reformas neoliberales, las crisis financieras y la economía digital de la visibilidad que han transformado el imaginario amoroso latinoamericano a lo largo de cuatro décadas.
-
-### Mutual language socialisation in contexts of onward migration: Italian Bangladeshis in East London
-
-Becky Winstanley · 2026-12-28 · Multilingua
-
-DOI 10.1515/multi-2026-0159 | openalex | License cc-by
-
-https://doi.org/10.1515/multi-2026-0159
-
-This paper examines the sociolinguistic dimensions of onward migration among Bangladeshi migrants moving from Italy to East London in the wake of the 2008 financial crisis. Drawing on ethnographic research conducted in cafés, shops and market streets in the London borough of Tower Hamlets between 2020 and 2022, the study explores how onward Bangladeshi migrants from Italy and members of British Bangladeshi communitiesnegotiate linguistic and cultural similarities and differences in everyday interactions. Although the two groups share ethnic and national backgrounds, their communicative repertoires differ, reflecting both their diverse regional origins within Bangladesh and their distinct migration trajectories. Findings show how multilingual practices drawing on Sylheti and Bangla can both reproduce and unsettle established language hierarchies, while also diversifying local repertories. They further demonstrate that despite linguistic differences, these practices offer opportunities for heritage language maintenance, amidst concerns about intergenerational language shift in Tower Hamlets. More broadly, the paper contributes to scholarship on language and mobility by highlighting…
 
 ### Zwischen Heimatschutz und Ökofaschismus. Naturschutz-Erzählungen der extremen Rechten
 
@@ -989,13 +999,3 @@ DOI 10.1108/intr-09-2026-1805 | openalex | License cc-by
 https://www.emerald.com/intr/article-pdf/doi/10.1108/INTR-09-2026-1805/12052816/intr-09-2026-1805en.pdf
 
 Purpose Internet platforms and connected-home services increasingly personalise for whole households, yet information systems frameworks assume an individual user. This study asks how the personalisation framework of Vesanen (2007) must change when the optimised unit is a multi-actor household. Design/methodology/approach A sequential, paired-position design compares a 3-round Delphi, in which 16 industry experts rated 17 personalisation parameters, with 18 interview sessions involving 21 adults from 17 Australian households, structured by the same parameters. Each parameter is classified as fully aligned, partially aligned or divergent across the two positions. Findings Seven parameters align fully and 10 partially. Households recognise most expert-anticipated benefits and costs but relocate them from the system to the relationship between members: relevance holds only within a member's own profile, and friction is placed in other households. Experts framed cross-member exposure in organisational and relational terms alike. Households framed it only as a personal boundary. The member whose data train the system need not be the member whose content changes, which shifts attention…
-
-### Educational inclusion without labour-market parity: a sequential constraints framework for gender inequality in Sri Lanka
-
-B. Anne Kanchana M. Mendis, William Cochrane, Gemma Louise Piercy · 2026-12-28 · International Journal of Social Economics
-
-DOI 10.1108/ijse-09-2026-1143 | openalex | License cc-by
-
-https://www.emerald.com/ijse/article-pdf/doi/10.1108/IJSE-09-2026-1143/12052812/ijse-09-2026-1143en.pdf
-
-Purpose This study examines why women's educational participation does not necessarily translate into equivalent labour-market outcomes. It develops the sequential constraints framework (SCF) to examine how gender inequalities align across institutionally connected education and labour-market domains in Sri Lanka. Design/methodology/approach The study uses advanced level enrolment data (2017–2023), university admissions data (2016/17–2022/23) and Sri Lanka Labour Force Survey data (2019–2024). The SCF examines four domains: educational channelling, employment allocation and status, occupational positioning and organisational authority and economic rewards. Duncan–Duncan dissimilarity indices, a managerial representation measure and Kitagawa–Das Gupta decompositions by geographic sector, age group and educational attainment are used to assess cross-domain patterns. Findings Despite women's substantial participation in higher education, gender inequalities persist across all four domains. Women remain concentrated in fields of study and employment arrangements, while strong female professional representation coexists with managerial underrepresentation and earnings disparities. The…

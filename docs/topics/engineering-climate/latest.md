@@ -1,5 +1,295 @@
 # Engineering Climate
 
+### Evaluation of SDG 11 Targets in Waste Management and Spatial Planning of Traditional Markets: An Empirical Study of the MMTC Market Area in Medan
+
+Sri Intan Nur’aini Siregar, Nasya Putri Afrida Harahap, Nazwa Bidara Al Jannah · 2026-12-29 · Nizamiyah Jurnal Sains Sosial dan Multidisiplin
+
+DOI 10.64691/8mvmng14 | openalex | License cc-by-nc-sa
+
+https://ejournal.albahriah-institut.org/index.php/nizamiyah/article/download/436/207
+
+Abstract unavailable.
+
+### 5G and Beyond: IoT Support in Next-Generation Networks
+
+Ya'u Nuhu, M M Shehu, Mohammed Maikolo, Mukhtar Musa Zakari · 2026-12-29 · Journal of Applied Science, Information and Computing
+
+DOI 10.59568/jasic-2025-6-2-06 | openalex | License cc-by
+
+https://journals.kiu.ac.ug/jasic/article/a43652700a/5g-and-beyond-iot-support-in-next-generation-networks/full-text.pdf
+
+The arrival of 5G signals the beginning of a new era of connectivity, one that has the potential to transform many sectors. The promotion of the Internet of Things (IoT), which is a vast network of interconnected devices, is central to this transformation. This article looks at the potential of 5G and its future iterations to facilitate the smooth integration of IoT, addresses the main issues and looks at future developments. It highlights the key characteristics of 5G that make it a perfect platform for the IoT, including Ultra Low Latency (ULT), enhanced Mobile Broadband (eMBB), as well as Massive Machine-to-Machine (mMTC) Communication. The paper further looks at the role of network slicing in customizing network resources to meet the specific needs of various Internet of Things applications. The paper concludes by looking at the possibilities of 6G and other technologies in enhancing the Internet of Things through advanced innovations such as artificial intelligence.
+
+### Ultrastructure of the Midgut of Tenebrio molitor Larvae Consuming Polystyrene
+
+Wafaa E. Kamal, Ahmed S. El-Ebiarie, Nancy T. Mohamed, Doaa Hassan Abdelsalam · 2026-12-29 · Egyptian Academic Journal of Biological Sciences. D, Histology and Histochemistry
+
+DOI 10.21608/eajbsd.2026.547818 | openalex | License cc-by
+
+https://doi.org/10.21608/eajbsd.2026.547818
+
+Plastic pollution is a growing environmental concern, and the ability of insects to consume and process non-biodegradable plastics has attracted increasing scientific interest. This study investigated the effects of polystyrene (PS) consumption on the midgut ultrastructure of Tenebrio molitor larvae. Larvae were divided into three dietary groups: bran and cucumber, bran with cucumber and polystyrene, and polystyrene only. The midguts were dissected and examined using light microscopy and transmission electron microscopy (TEM) to characterize cellular and ultrastructural changes associated with PS exposure. The larvae in group 1 showed a well-organized midgut epithelium with developed microvilli, normal nuclei, mitochondria, endoplasmic reticulum, and secretory structures. Larvae receiving bran with PS generally maintained a relatively organized epithelial structure, although autophagosomes, vacuoles, and putative plastic-like inclusions were observed. In contrast, larvae fed exclusively on PS exhibited more pronounced ultrastructural alterations, including disrupted microvilli, compromised cell membranes, degenerated nuclei, reduced mitochondrial development, increased…
+
+### Development and testing of an atmospheric water generation system for photovoltaic panel cleaning
+
+Ali Hasan Shah, Abdulrahman Alraeesi, Ahmed Hassan, Mohammad Shakeel Laghari · 2026-12-29 · Arab Gulf Journal of Scientific Research
+
+DOI 10.1108/agjsr-06-2025-0109 | openalex | License cc-by
+
+https://www.emerald.com/agjsr/article-pdf/doi/10.1108/AGJSR-06-2025-0109/12052902/agjsr-06-2025-0109en.pdf
+
+Purpose Atmospheric water generation (AWG) integrated with photovoltaic (PV) systems has the potential to provide a localized water source for PV cleaning in arid and semi-arid regions. This study aims to experimentally evaluate the performance of a thermoelectric-based AWG prototype mounted on a PV panel under desert climatic conditions and to assess its feasibility as a proof-of-concept system. Design/methodology/approach A 78 W thermoelectric AWG prototype was designed, fabricated, and tested during a three-day field campaign in Al Ain, United Arab Emirates (UAE). Ambient temperature, relative humidity, dew point temperature, electrical power consumption, and water production were continuously monitored. Time-series analysis was performed to examine the relationship between meteorological conditions, electrical energy input, and water yield. Findings The maximum water yield observed was 440 mL during a single day of operation, with a corresponding electrical energy consumption of 0.936 kWh, resulting in an energy intensity of 2.13 kWh L-1. Water production showed strong dependence on ambient relative humidity and dew-point temperature depression. The results demonstrate the…
+
+### Prioritization of Water-Quality Risk Pipes by Occurrence Likelihood and Consequences Using DEA-SBM
+
+Jaehee Kim, Sojin Kim, Hwandon Jun · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.85 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.85
+
+Abstract unavailable.
+
+### Impacts of Ground Reference Uncertainty and Time-Averaging Scale on Satellite Insolation Validation: Focusing on the GK-2A DSR Product
+
+Jongjin Baik, Seoyeong Ku, Seunghyun Hwang, Changhyun Jun, Kiyoung Kim, Byung-kyu Kim · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.69 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.69
+
+Abstract unavailable.
+
+### Development of Location-Based Algorithms for Estimating Individual Risk and Predicting Chemical Accident Severity
+
+Sanghun Lee, Dongeun Lee, Joonyong Roh, Jonggeon Park, Sungun Park, Seungjin Kim · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.593 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.593
+
+Abstract unavailable.
+
+### Failure Behavior of Wave-Dissipating Block Mixed with Biochar
+
+Giyeol Lee, MinJoong Kim, Yonguk Ryu · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.585 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.585
+
+Abstract unavailable.
+
+### A Study on Data Normality for Machine Learning-Based River Flow Prediction
+
+Juhwan Kim, Soojun Kim, Jinwoo Song, Hyeryeong Choi, Seonuk Baek · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.539 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.539
+
+Abstract unavailable.
+
+### Gap-Filling of Soil Moisture Data Using Spatially Interpolated Meteorological Data and Physics-Machine Learning Hybrid Models
+
+Taegyun Kim, Hyeongyun So, Mijin Jang, Hyeoncheol Yoon · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.523 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.523
+
+Abstract unavailable.
+
+### Comparison of Deep Learning Models and Effects of Wavelet-Based Feature Decomposition on Water-Level Forecasting in a Tidal River
+
+Seongcheon Kwon, Giha Lee, Younghun Kim, Chanul Choi, Mingeun Song, Jinhyeong Lee · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.509 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.509
+
+Abstract unavailable.
+
+### Effects of Variations in Roughness and Loss Coefficients on the Hydraulic Characteristics of Storm Sewers: Focusing on Drainage Areas in Seoul
+
+Changyeon Won, Inkyeong Sim, Jongpyo Park, Munmo Kim · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.497 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.497
+
+Abstract unavailable.
+
+### Determination of the Type and Capacity of Additional Flood Mitigation Facilities Using Performance Curves
+
+Dong Jun Kim, Da Hae Yu, Yang Ho Song, Jung Ho Lee · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.475 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.475
+
+Abstract unavailable.
+
+### Estimation and Application of Calibrated Head Loss Coefficients for Surcharged Three-Way Square Junction Manholes in Two-Dimensional Inundation Analysis
+
+Woo Sik Jang, Dong Jun Kim, Da Hae Yu, Yong Uk Ryu, Jung Ho Lee · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.435 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.435
+
+Abstract unavailable.
+
+### Damage Detection in a Laboratory Suspension Bridge Using an Autoencoder Trained on Intact Structural Responses
+
+Yunhak Noh, Namju Byun, Seungjun Kim · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.425 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.425
+
+Abstract unavailable.
+
+### Optimization of Alkali Activator Dosage and Curing Conditions for the Development of Cement-Free Ultra-High-Performance Concrete
+
+Taekgeun Oh, Seong Yun Woo, Jihun Song, Doo‐Yeol Yoo · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.409 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.409
+
+Abstract unavailable.
+
+### Fire Resistance Performance of Firestop Systems Applying an Active Closing Mechanism for Non-Metallic Duct Penetrations
+
+Ji-Hee Lee, Jae-Ung Sim, Kyung-Suk Cho, Nam-Hyoung Jo, Sung-Soo Kim, In-Hwan Yeo · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.319 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.319
+
+Abstract unavailable.
+
+### Ignition Boundary Characteristics of PP, PE, and PET under low Radiant Heat for Rack Fire Spread Assessment in Logistics Facilities
+
+Nam Jeon, In-Koo Kwon, Jeong-Ki Min · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.301 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.301
+
+Abstract unavailable.
+
+### Analysis of Wildfire Arrival Times and Spatial Exposure Around Wooden Cultural Heritage: The Gounsa Temple Case in the 2025 Uiseong Wildfire
+
+Jiyoung Lee, EunSong Kang, JinSang Hwang, Jisoo Lee · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.287 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.287
+
+Abstract unavailable.
+
+### Evaluation of Fire Resistance of Joints Between Gypsum-Board-Protected Paired Columns in Modular Buildings According to Gap-Filling Details
+
+Eunmi Ryu, Kyungsuk Cho, Jaekwon Ahn, In-Hwan Yeo · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.277 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.277
+
+Abstract unavailable.
+
+### Directions for Improving the Korean National Fire Classification System to Identify Lithium Battery Fires
+
+Dongkyu Hwang · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.267 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.267
+
+Abstract unavailable.
+
+### Numerical Analysis on the Effects of Lithium-Metal Battery Fires on Building Structures
+
+Donghun Seok, Seungmin Choi, Donghyeok Go, Hwiseong Kim, Yong-Ho Yoo, Jinouk Park · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.255 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.255
+
+Abstract unavailable.
+
+### Experimental Study on Flow Characteristics of Different Sprinkler Piping Configurations for Recirculation-Based Freeze Prevention
+
+Jung-Sam Im, Doo-Chan Choi, Min-Suk Kong · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.245 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.245
+
+Abstract unavailable.
+
+### CONTAM-Based Comparison of Ventilation Alternatives to Support Efficient Design Review for Electric Vehicle Fires in Mechanical Parking Garages
+
+Kwonhaeng Lee, Sunnie Haam, Seungkwan Ryu · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.231 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.231
+
+Abstract unavailable.
+
+### Comparative Analysis of Regulatory Frameworks for Preventing Vertical Fire Spread Through Exterior Wall Openings
+
+Byeong-Heun Lee · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.221 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.221
+
+Abstract unavailable.
+
+### Comparison of Heat Release and Thermal Runaway Propagation in 18650 and 21700 Cylindrical Lithium-Ion Cells
+
+Ho-Sik Han, Gyu-Hwan Cho, Hong-Seok Yun, Seung-Won Nam, Cheol-Hong Hwang · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.191 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.191
+
+Abstract unavailable.
+
+### Analysis of Flood-Prone Areas in Urban Stormwater Drainage Networks Using an SWMM-GNN Integrated Model
+
+Hye Young Seo, Pill Jae Kwak, Sung Soo Yoo, Younghan Yoon, Do Guen Yoo · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.147 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.147
+
+Abstract unavailable.
+
+### Inundation Risk Analysis and Adaptation Strategies for Sea Level Rise in Coastal Areas
+
+Younguk Kang, Minjun Kim · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.135 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.135
+
+Abstract unavailable.
+
+### Track Design Criteria for Safe Operation of Railways Sharing Existing Roads with Steep Gradients and Sharp Curves
+
+Seok Bum Hong, Ki-Young Eum, Sung Jin Lee, Sung‐Il Seo · 2026-12-28 · Korean Society of Hazard Mitigation
+
+DOI 10.9798/kosham.2026.26.6.11 | openalex | License unknown
+
+https://doi.org/10.9798/kosham.2026.26.6.11
+
+Abstract unavailable.
+
 ### Pengetahuan Dan Sikap Pengendara Sepeda Motor Terhadap Penggunaan Lampu Utama Siang Hari Di Kendari
 
 Sitti Rabbani Karimuna, Wa Ode Siti Zara, Hindrayinul, Rahmat Nan Saputra, Farida, Nur Lisa, Exel Halim Perdana Lolo Payun, Novita Sari et al. · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
@@ -19,6 +309,16 @@ DOI 10.59431/ijer.v6i4.1107 | openalex | License cc-by
 https://journal.msti-indonesia.com/index.php/ijer/article/download/1107/912
 
 Electric vehicle (EV) sales in Indonesia are accelerating; however, purchase decisions remain constrained by concerns regarding price fairness, charging infrastructure readiness, and manufacturer credibility. This study examines how price value, charging infrastructure readiness, and brand image influence EV purchase intention, and whether consumer innovativeness moderates these relationships. By integrating the Diffusion of Innovation Theory, the Value-Based Adoption Model, Signaling Theory, and the Theory of Planned Behavior, a cross-sectional online survey was conducted among 479 prospective car buyers in Greater Jakarta, Greater Bandung, Greater Surabaya, and Medan. Participants were individuals who did not own an EV but intended to purchase a car within the next 24 months. Environmental concern, subjective norms, and perceived risk were included as control variables. Data were analyzed using partial least squares structural equation modeling (PLS-SEM) via SmartPLS 4. The results indicate that price value, charging infrastructure readiness, brand image, and consumer innovativeness each have a positive and significant effect on purchase intention, with brand image emerging as…
+
+### Designing an Integrated Grievance Policy and Procedure at PT XYZ
+
+Leonardo Ardiles Auri, Aurik Gustomo · 2026-12-28 · Journal of Business Social and Technology
+
+DOI 10.59261/bustechno.v7i6.878 | openalex | License cc-by-sa
+
+https://doi.org/10.59261/bustechno.v7i6.878
+
+Abstract unavailable.
 
 ### Study of the soil DNA extraction and recovery procedures
 
@@ -90,6 +390,106 @@ https://doi.org/10.52939/ijg.v22i12(b).5349
 
 Fine particulate matter with an aerodynamic diameter of 2.5 µm or less (PM2.5) is an important urban environmental health concern, particularly in densely populated areas where exposure conditions vary spatially and temporally. This study aimed to assess environmental health literacy and PM2.5 preventive behaviors among residents of Thonburi District, Bangkok, Thailand, examine the association between environmental health literacy and preventive behaviors, and integrate population based findings with the geospatial environmental context of PM2.5 exposure. A cross sectional study was conducted among 402 residents aged 18 to 60 years from seven subdistricts of Thonburi District using multistage sampling. Data were collected using a validated questionnaire assessing four dimensions of environmental health literacy and two dimensions of PM2.5 preventive behavior. Descriptive statistics, chi square tests, and Pearson’s correlation were used for statistical analysis. Geospatial environmental data from official government sources were incorporated to characterize the PM2.5 exposure context of the study area. Overall environmental health literacy was at a moderate level (mean = 3.54, SD…
 
+### Газовый котел наружного размещения: купить в России
+
+Pavel Orlov · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25701611 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25701611
+
+Газовый котел наружного размещения: купить в России — независимый обзор характеристик, цен и условий выбора. Источник данных и полная версия: котел наружного размещения цена — полный обзор
+
+### Уличные котлы наружного размещения: документы производителя в России
+
+Denis Maksimovich Frolov · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25701232 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25701232
+
+Уличные котлы наружного размещения: документы производителя в России — независимый обзор характеристик, цен и условий выбора. Источник данных и полная версия: Документы к котлу наружного размещения — полный обзор
+
+### Mesh to Micron Conversion: Particle-Size Guide for Mineral Powders (Persian)
+
+Kani Sang Amiran (ksamiran.ir) · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25701105 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25701105
+
+Complete mesh-to-micron reference: sieve standards (ASTM/ISO/Tyler), conversion tables, D50/D97 interpretations and how mesh size drives filler performance. Full HTML article (Persian): ksamiran.ir
+
+### Analytical model for EAHE and EAT cross-check
+
+Mazin ali Mahmood Mahmood, Keng Wai Chan · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25700753 | openalex | License unknown
+
+https://doi.org/10.5281/zenodo.25700753
+
+Abstract unavailable.
+
+### Wet Air, Spotted Shells: Why the Dew Point Is the Wrong Number to Watch at the Aligner Thermoforming Station, and a Liquid-Carryover Budget in Milligrams per Event
+
+Sen Yang · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25698954 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25698954
+
+When a thermoformed clear-aligner shell comes off the model with spots, haze or a water mark, the sheet and the model get the blame first. The compressed air blown across both of them — to cool, to release, to clear dust and trimming debris — rarely gets a budget at all. When it does, the number people reach for is the pressure dew point (PDP), and the story told about it is simple: a high dew point means water vapour condenses on the shell. This report tests that story with arithmetic, finds it false for room-temperature surfaces, and builds the budget that should replace it. Using a Magnus-form saturation vapour pressure equation over liquid water, air at an assumed 7 bar absolute with a PDP of +3 °C has an atmospheric dew point of −21.57 °C after expansion to atmospheric pressure; at a PDP of +10 °C the expanded dew point is still only −15.92 °C. Vapour condensation on an assumed 22 °C surface would need a PDP of about +57.95 °C, a condition no aftercooler outlet reaches. Even a PDP of +30 °C — essentially undried air — expands to a dew point of +0.08 °C. The vapour path to a room-temperature shell is closed, with a margin of roughly 44 °C in the dried case. Water still…
+
+### The Pouch Breathes: Desiccant Mass, Film Permeation and Headspace Humidity in Sealed Clear-Aligner Packaging — a Moisture Budget for Storage
+
+Sen Yang · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25698910 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25698910
+
+A sealed clear-aligner pouch with a desiccant sachet inside is usually treated as dry by declaration. The sachet is present, the seal looks closed, and the pack goes into stock. This report asks whether that declaration survives arithmetic. A moisture budget was built for a pouch of assumed film area 0.04 m², balancing three terms that production records rarely put on the same page: water-vapour ingress through the film, the usable capacity of the desiccant at a stated internal relative humidity (RH), and the water trapped in the headspace air at sealing. Four film classes were carried as labelled scenario bands anchored to published datasheet ranges at the accelerated test condition of 38 °C and 90% RH: foil laminate 0.01–0.10, metallised film 0.5–2.0, nylon/polyethylene (PE) laminate 5–15 and thin plain PE 10–25 g/(m²·day). At the geometric mean of each band, with 1 g of silica gel at an assumed usable capacity of 0.25 g/g, the time to desiccant saturation at the datasheet condition spans a factor of about 500: roughly 198 days for foil laminate, 6.2 days for metallised film, 0.72 days for nylon/PE and 0.40 days for thin plain PE. Datasheet conditions are not storage…
+
+### A Tilted Plate Prints a Wedge: Build-Plate Levelling Error, First-Layer Gap Gradient and Dental-Model Trueness — a Levelling Acceptance Budget
+
+Sen Yang · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25698838 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25698838
+
+Levelling a resin printer's build plate is usually treated as a pass-or-fail chore: paper drag feels even, the first layer sticks, work starts. Nobody writes down what the remaining tilt costs. This report puts a price on it, in micrometres, for the case that matters in aligner production — a printed dental arch model that will seat a thermoforming sheet. The model is deliberately plain geometry. A plate tilted by an angle theta produces a height difference of span times tan(theta) across any span you care to name. Later layers in vat photopolymerisation cure in horizontal machine planes, so the tilt does not stack up through the height of the part the way intuition suggests. It lands in two places instead: a gradient in the first-layer gap, and a wedge in the base and seating plane of the finished model. With an assumed plate span of 130 mm, a corner-height error of 0.1 mm is a tilt of 0.769 mrad (0.0441 degrees), and across an assumed 70 mm arch span that wedge is 53.85 µm peak-to-valley, 15.54 µm root-mean-square about the mean plane — slightly more than one 50 µm layer. Halve the corner error and the wedge halves to 26.92 µm; let it reach 0.5 mm and the wedge is 269.23 µm, a…
+
+### Short-term noise of cesium and rubidium clocks on GPS Block IIF satellites from 1 Hz carrier phase
+
+Papex Labs · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25698478 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25698478
+
+The CODE clock product from 2010 to 2026 shows seven changes between cesium and rubidium frequency standards on six GPS Block IIF satellites. We measured the noise of the L1 carrier phase at 1 to 8 s on both sides of each change, with a cross moment between two stations that needs no atomic clock on the ground. On cesium the noise between 0.03 and 0.5 Hz is close to white frequency noise behind a first-order low-pass, with time constants of 1.9 to 2.7 s in 16 of 17 windows. On rubidium the slow noise is far lower, but a broadband floor remains. We tested with a rule fixed in advance, on windows that had not been used, whether this floor is lower on cesium. Six changes passed, one of them only under the assumed low-pass. One change, G073 in 2022, failed during an episode of extra noise that began on 17 September 2022, so we claim no general order of the floors. Phase steps of 1 to 5 cm occurred on rubidium on all six satellites. On cesium, outside this episode and the noisiest windows of G063, we found none apart from power switching. This preprint has not been peer reviewed. Project lead and contact: Ahmet Tahir Mat, Papex Labs. The paper states how AI tools were used. The…
+
+### An exact combinatorial criterion for local identifiability of series-parallel RLC one-ports
+
+Ian Hwang · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25696209 | openalex | License cc-by
+
+https://doi.org/10.5281/zenodo.25696209
+
+When does the impedance measured at the two terminals of a series-parallel network of resistors, inductors and capacitors determine the element values, at least locally, for almost every choice of positive values? This manuscript gives a recursive rule on the network tree that decides the question for every finite series-parallel RLC network, and proves that the rule is exact. The result is local and generic; it does not claim that the element values are globally unique. The archive contains the manuscript (PDF and LaTeX) with a complete written proof, a formal proof of the main theorem in Lean 4 (Lean 4.19.0, Mathlib v4.19.0) with build instructions, logs, numerical checks, and notes on earlier stages, partly in Korean. This is a preprint and has not been peer reviewed. The use of AI systems in this work is described in Section 5 of the manuscript.
+
+### Development of a Comprehensive Power Plant Lubricating Oil Systematic Analysis
+
+Vani G. D, Sunit Kumar Singh, Sh. Manish, Sh. Piyush Srivastava · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25695572 | openalex | License cc-by-nc
+
+https://doi.org/10.5281/zenodo.25695572
+
+Abstract unavailable.
+
 ### Evaluation of Infiltration Models and Seasonal Scaling Relationships from Point to Furrow Scales for Irrigation Design in a Tropical Alfisol
 
 Aliyu Salisu Ibrahim, Abdullahi Bamidele Olayemi, Muhammad Muhammad ABDULSALAM, Abubakar ADAMU, Abdulhafeez DAUDA · 2026-12-28 · Blue Nile Journal of Agricultural Research
@@ -110,6 +510,16 @@ https://zenodo.org/records/18933823/files/zenodo.18933823.pdf
 
 { "background": "Road infrastructure reconstruction in post-conflict regions is a critical development activity, yet its associated embodied carbon emissions remain largely unquantified, particularly in fragile states with nascent environmental governance.", "purpose and objectives": "This study aims to quantify the cradle-to-site embodied carbon of a major national road reconstruction programme, identifying the most emission-intensive life cycle stages and materials to inform low-carbon construction strategies.", "methodology": "A process-based life cycle assessment (LCA) was conducted, modelling material production, transport, and construction phases. Primary data were collected from project bills of quantities and logistics records. Emissions were calculated using $E = \\sum{i} (Mi \\times EFi) + \\sum{j} (T{j} \\times D{j} \\times EF{j})$, where $Mi$ is material mass, $EFi$ is emission factor, $Tj$ is transport type, $Dj$ is distance, and $EFj$ is transport emission factor. Uncertainty was propagated using Monte Carlo simulation.", "findings": "Material production, dominated by cement and steel, accounted for 78% of total embodied carbon (95% CI: 74–82%). The transport of…
 
+### The Relationship Between Physical and Mental Workload and Work Fatigue In AMDK Workers
+
+Hikmah Nur Hidayah, A. Maya Rupa Anjeli · 2026-12-28 · International Journal of Science and Environment (IJSE)
+
+DOI 10.51601/ijse.v6i4.1017 | openalex | License cc-by
+
+https://doi.org/10.51601/ijse.v6i4.1017
+
+Work fatigue can reduce alertness, productivity, and safety. This study aimed to analyze the relationship between physical and mental workload and work fatigue among bottled drinking water workers. This analytic observational study with a cross-sectional design involved 57 workers selected by total sampling. Physical workload was measured using heart rate (%CVL), mental workload using NASA-TLX, and work fatigue using the IFRC questionnaire. Data were analyzed using Spearman correlation and multiple linear regression with work section as a control variable. Most workers had moderate physical workload (78.9%), high mental workload (50.9%), and very high work fatigue (57.9%). Spearman correlation showed that physical workload was negatively correlated with work fatigue (rho = −0.325; p = 0.014), whereas mental workload was not significantly correlated (rho = 0.196; p = 0.143). After controlling for work section, mental workload was positively associated with work fatigue (B = 1.158; p &lt; 0.001), whereas physical workload was not (B = −0.071; p = 0.565). Work fatigue was associated with mental workload once differences between work sections were taken into account, but not with…
+
 ### GEOCHEMICAL ASSESSMENT OF HEAVY METAL ACCUMULATION IN THE TOPSOIL OF KOSOVO
 
 Granit Fatmir Kastrati, Flamur Sopaj, Krste Tašev, Trajce Stafılov, Robert Šajn, Musaj Paçarizi · 2026-12-28 · Geologica Macedonica
@@ -119,6 +529,106 @@ DOI 10.46763/geol26402181k | openalex | License cc-by
 https://js.ugd.edu.mk/index.php/GEOLMAC/article/download/8630/6444
 
 Heavy metals are ubiquitous materials that serve various industrial purposes and are therefore common pollutants. In this study, the concentrations of Cr, Cu, Ni, Pb, Zn, As, Cd, and Co were determined by inductively coupled plasmaatomic emission spectrometry and inductively coupled plasma mass spectrometry. The highest minimum concentration was for Cr (43.2 mg/kg), while the lowest that of Cd (0.1 mg/kg). The highest maximum was that of Ni (1909 mg/kg). Based on the measured concentrations three pollution indices were calculated: contamination factor (CF), pollution load index (PLI), and geochemical accumulation index (Igeo). PLI ranged 1.02 8.5 for the sum of elements, whereas when only Cd, Cr, Ni, and Pb were taken, it ranged 0.94 21.15. The most extreme values of Igeo were those of Ni (6.14), Cd (5.29), and Pb (5.54). High pollution was found near major pollution sources, related to mining and energy production facilities.
+
+### Building a Model for the Center of Mass Trajectory Curve in the Clean and Jerk of the Iraqi Olympic Weightlifter Ali Ammar Al-Rubaie in the (+109kg) Category
+
+Kanaan Omran Al-Rekabi, مصطفى صالح مهدي, Hussein Khamis Hussein · 2026-12-28 · Journal of Physical Education
+
+DOI 10.37359/jope.v38(4)2026.2458 | openalex | License cc-by-nc
+
+https://doi.org/10.37359/jope.v38(4)2026.2458
+
+Abstract unavailable.
+
+### Embodied Intervals: Redistributing Authorship
+
+Maria Mackinney-Valentin, Mille Almsig · 2026-12-28 · IDEA JOURNAL
+
+DOI 10.37113/ij.v23i1.657 | openalex | License unknown
+
+https://doi.org/10.37113/ij.v23i1.657
+
+Abstract unavailable.
+
+### Street Smart: Provisional Interior Tectonics
+
+Ria Bravo · 2026-12-28 · IDEA JOURNAL
+
+DOI 10.37113/ij.v23i1.639 | openalex | License unknown
+
+https://doi.org/10.37113/ij.v23i1.639
+
+Abstract unavailable.
+
+### Who Redesigns the Flooded Home? Towards Flood-Resilient Transitions as a Future Interior Design Practice in Brisbane, Australia
+
+Sophie Barfod Vuilleumier, Tanja Beer, Petra Simona Perolini · 2026-12-28 · IDEA JOURNAL
+
+DOI 10.37113/ij.v23i1.634 | openalex | License unknown
+
+https://doi.org/10.37113/ij.v23i1.634
+
+Abstract unavailable.
+
+### Movement-Led Interior Futures
+
+Ying-Lan Sertori · 2026-12-28 · IDEA JOURNAL
+
+DOI 10.37113/ij.v23i1.627 | openalex | License unknown
+
+https://doi.org/10.37113/ij.v23i1.627
+
+Abstract unavailable.
+
+### Hydroclimatic Variability and Structural Changes in Precipitation Regimes Along the Mediterranean Coast of Türkiye (1960–2025)
+
+İpek ÖZALP, Serkan Sabancı · 2026-12-28 · Süleyman Demirel Üniversitesi insan ve toplum bilimleri dergisi
+
+DOI 10.35237/suitder.1988702 | openalex | License cc-by-nc
+
+https://doi.org/10.35237/suitder.1988702
+
+Abstract unavailable.
+
+### Potential reductions in water pollutant loads and economic valuation of livestock manure resource utilization
+
+Wenjing Lei, Jiayun Chen, Yufeng Wang · 2026-12-28 · Frontiers in Sustainable Food Systems
+
+DOI 10.3389/fsufs.2026.2059121 | openalex | License cc-by
+
+https://doi.org/10.3389/fsufs.2026.2059121
+
+Introduction Manure recovery can protect water sources used for irrigation, but its potential benefits depend on management and valuation assumptions. This study asks how collection, anaerobic treatment and land application change manure-derived pollutant loads and their economic interpretation. Methods A secondary manure inventory published for 57 cities in four southeastern Chinese provinces is evaluated under a managed recovery scenario and a low-management reference. Annual loads of chemical oxygen demand (COD), ammonia nitrogen (NH₃-N) and total phosphorus (TP) are compared, alongside separate pollution-equivalent and avoided-treatment-cost valuations, conditional agricultural net-value scenarios and one-at-a-time sensitivity analysis. Results At baseline, modeled COD loads entering water bodies fall by approximately 67%, with substantial reductions in the other two pollutants. Monetary estimates differ markedly between valuation methods, while agricultural net values vary with the specified unit-value scenarios. Reference pollutant transfer and manure collection have larger modeled effects than treatment removal over the tested ranges. Discussion These findings support…
+
+### Task offloading and resource allocation strategy for 6G space–air–ground integrated networks based on propagation dynamics
+
+Yuexia Zhang, Yu Zhang, Chao Zhu · 2026-12-28 · Frontiers in Physics
+
+DOI 10.3389/fphy.2026.1961261 | openalex | License cc-by
+
+https://doi.org/10.3389/fphy.2026.1961261
+
+Introduction The integration of space-air-ground networks in 6G enables broader and more stable communication coverage. However, conventional resource management approaches have limited adaptability to the dynamic and heterogeneous characteristics of 6G edge computing networks. Methods This study proposes a propagation-dynamics-based resource management strategy. A three-layer coupled SRS collaborative task offloading propagation model is established, and an optimization problem is formulated to minimize the maximum computation delay under device resource and limited transmission power constraints. To address the non-convexity and discontinuity of the solution space, a hybrid genetic algorithm and simulated annealing (GA-SA) approach is developed. Results In the same SAGIN scenario, after 100 iterations, the proposed GA-SA algorithm reduces the maximum computation delay by approximately 3.6% and 21.9% compared with particle swarm optimization and Tabu search, respectively. Discussion The proposed strategy reduces maximum computation delay and improves resource allocation efficiency in 6G edge computing networks.
+
+### The young citizen scientist: lessons from a year-long environmental citizen science program with primary school pupils
+
+Rok Novak, María Alejandra Rubio, Cirila Jeraj, David Kocman · 2026-12-28 · Frontiers in Environmental Science
+
+DOI 10.3389/fenvs.2026.2014797 | openalex | License cc-by
+
+https://doi.org/10.3389/fenvs.2026.2014797
+
+Environmental citizen science offers opportunities for young children to engage directly with local environmental research, yet little is known about how sustained programs can be designed and adapted to support meaningful participation across different stages of the research process. This study describes The Young Citizen Scientist, an extracurricular program implemented over the 2022/2023 school year with primary school pupils initially aged 7–9 at Vodice Primary School, Slovenia. Across seven monthly sessions, pupils contributed local knowledge, helped select monitoring locations, mapped perceived environmental stressors, used low-cost air-quality and noise sensors, repeated measurements, explored measurement uncertainty, interpreted data, and communicated findings. The program was researcher-led and implemented in close collaboration with a class teacher, with activities deliberately adapted as pupils’ interests, attention, and capabilities became clearer. Evidence used to reflect on the case included researcher notes, pupil maps and posters, measurement sheets, environmental measurements, a post-program questionnaire, and teacher feedback. Participation appeared strongest…
+
+### Durability and hydraulic erosion resistance of xanthan gum–treated silty sand for bridge scour mitigation
+
+Bin Zhang, Kejun Wen · 2026-12-28 · Frontiers in Built Environment
+
+DOI 10.3389/fbuil.2026.2028350 | openalex | License cc-by
+
+https://doi.org/10.3389/fbuil.2026.2028350
+
+Bridge scour is a major threat to the stability and serviceability of bridge foundations, creating a need for sustainable and durable soil-treatment strategies. This study evaluated the environmental durability and hydraulic erosion resistance of xanthan gum (XG)-treated silty sand collected from a bridge site in Mississippi. Durability was assessed through wet–dry cycling and immersion under pH 3, 7, and 10 conditions, while hydraulic erosion resistance was evaluated using the Erosion Function Apparatus (EFA). The XG-treated soil exhibited an initial unconfined compressive strength (UCS) of about 2.7 MPa and retained about 0.55 MPa after 15 wet–dry cycles. After 28 days of immersion, the mean residual UCS ranged from about 779 kPa at pH 7 to 1,431 kPa at pH 3. EFA testing showed that XG treatment markedly reduced soil erodibility and increased the critical shear stress from 0.338 to 23.625 N/m 2, an about 70-fold increase. The erosion classification improved from high erodibility (Class II) to low erodibility (Class IV). These results show that XG-treated silty sand retains measurable residual strength after environmental exposure, while separate EFA testing demonstrates…
 
 ### Mathematical modeling of the performance characteristics of radial plain bearings: the influence of design and operational factors
 
@@ -220,6 +730,76 @@ https://journals.eco-vector.com/2712-8970/article/download/713669/230521
 
 Managing a spacecraft within a ballistically linked group involves not only active control during formation acquisition and structural maintenance but also precise attitude control. This represents a priority task in modern aerospace engineering, as pointing accuracy directly determines the operational efficiency of payload equipment, particularly laser communication terminals in coordinated satellite formations. The quaternion-based approach avoids singularities inherent in conventional Euler angles and ensures stable real-time numerical simulation of rotational dynamics. This study aims to develop an optimal attitude control algorithm based on a quaternion mathematical model that accounts for nonlinear dynamic processes. The methodology relies on Pontryagin’s maximum principle, which yields analytical expressions for optimal control torques that minimize a specified performance index under given boundary conditions. Both kinematic and full dynamic problem formulations are derived, incorporating Euler’s equations of rigid-body rotation and constraints on control inputs. The resulting two-point boundary value problems are solved using Newton’s method, ensuring rapid and precise…
 
+### Formulation of Plant-Based Surfactants from Palm Oil for Chemical EOR Injection Applications in Low-Salinity Reservoir
+
+Adrian Aufa Rachman, Ilham Ardatul Putra, Edgie Yuda Kaesti, Nur Afriana, Yudha Taufantri · 2026-12-28 · Scientific Contributions Oil and Gas
+
+DOI 10.29017/scog.v49i4.2118 | openalex | License cc-by-sa
+
+https://doi.org/10.29017/scog.v49i4.2118
+
+Abstract unavailable.
+
+### Türkiye’nin Ekolojik Ayak İzinin Ampirik Analizi: Fourier Birim Kök Testleri ile Değerlendirme
+
+Gonca Yılmaz · 2026-12-28 · Ekoist: Journal of Econometrics and Statistics
+
+DOI 10.26650/ekoist.2026.44.1777374 | openalex | License cc-by-nc
+
+https://doi.org/10.26650/ekoist.2026.44.1777374
+
+Abstract unavailable.
+
+### A Multi-Objective Distributionally Robust Optimization Model for Photovoltaic-Based Microgrid Energy Management with Physics-Informed Forecasting
+
+Erhan Baran · 2026-12-28 · Journal of Polytechnic
+
+DOI 10.2339/politeknik.1964322 | openalex | License unknown
+
+https://doi.org/10.2339/politeknik.1964322
+
+Abstract unavailable.
+
+### Searching for the Poynting Effect in Constitutive Models of Arterial Walls
+
+Osman Gültekin · 2026-12-28 · Journal of Polytechnic
+
+DOI 10.2339/politeknik.1947429 | openalex | License unknown
+
+https://doi.org/10.2339/politeknik.1947429
+
+Abstract unavailable.
+
+### Joint RSM Modeling of Flank Wear, Surface Roughness and Airborne Sound Characteristics in Dry Turning of AISI 1030 Steel
+
+Kemal Yaman · 2026-12-28 · Journal of Polytechnic
+
+DOI 10.2339/politeknik.1933968 | openalex | License unknown
+
+https://doi.org/10.2339/politeknik.1933968
+
+Abstract unavailable.
+
+### Effect of Composition Ratio on the Properties of Sintered HAp–BaTiO₃ Bioceramic Composites
+
+ŞEHRİBAN KAYALIK, Serap Gungor Koc · 2026-12-28 · Journal of Polytechnic
+
+DOI 10.2339/politeknik.1931052 | openalex | License unknown
+
+https://doi.org/10.2339/politeknik.1931052
+
+Abstract unavailable.
+
+### Climate Change Impacts On Spatial Comfort and Energy Demands: Adaptation Strategies for Office Buildings under Continental Climate Conditions
+
+Pelin Akin, Sena Işıklar Bengi · 2026-12-28 · Journal of Polytechnic
+
+DOI 10.2339/politeknik.1898502 | openalex | License unknown
+
+https://doi.org/10.2339/politeknik.1898502
+
+Abstract unavailable.
+
 ### Environmental characteristics of microplastics across different watershed settings in the Qiantang River Basin, China
 
 Yihong Zhang, Die Li, Mingzhi Liu · 2026-12-28 · Water Science &amp; Technology
@@ -299,6 +879,16 @@ DOI 10.17721/1728-2713.115.03 | openalex | License cc-by
 https://geology.bulletin.knu.ua/article/download/11601/9771
 
 Background. Military activities are a major driver of environmental degradation, contributing to land deterioration and atmospheric pollution in both rural and urban areas. The extensive environmental consequences of the war in Ukraine have stimulated research into its impacts on soil cover and the quantitative assessment of land degradation. Particular attention has been paid to evaluating soil contamination by heavy metals, identifying pollution sources, and determining contaminant migration pathways. Methods. To evaluate the effectiveness of integrating magnetic and geochemical methods for investigating war-affected soils, a study area subjected to a combined missile and drone attack in the summer of 2025 was selected. The attack caused substantial destruction and environmental contamination. The study site is located within the zone directly affected by explosions near the town of Koziatyn, in the village of Syhnal, Khmilnyk District, Vinnytsia Oblast, Ukraine. Results. The distribution of mass-specific magnetic susceptibility (χ) in the investigated soils is approximately normal, with positive skewness and an almost complete absence of background values. Elevated χ values…
+
+### Planar microwave resonant sensors for liquid characterization: a review
+
+Marco Becerra · 2026-12-28 · Selecciones Matemáticas
+
+DOI 10.17268/sel.mat.2026.02.11 | openalex | License cc-by
+
+https://doi.org/10.17268/sel.mat.2026.02.11
+
+Planar resonant microwave sensors enable the characterization of liquid samples without the need for reagents or contact electrodes, since the measurement is established from the change that the liquid produces in the electromagnetic resonance. In this work, 14 sensors based on this operating principle, published between 2017 and 2026, are reviewed. These sensors allow the measurement of complex permittivity, the detection of mixture components, acidity level, biological quantities such as cell count, potential of hydrogen (pH), and glucose concentration. The studies are analyzed from a common perspective and are compared in terms of geometry, dielectric substrate, measured parameter, sensitivity, and level of validation. Liquid permittivity measurement is identified as the most developed application: sample volumes on the order of 1~$\mu$L are handled, and errors of only a few percent are reported. For the remaining analytes (pH, cells, water and acidity in oils, and glucose), validation is less uniform and sensitivities are not directly comparable; for glucose, normalized values differ by up to two orders of magnitude. Furthermore, the quality factor (Q factor), the limit of…
 
 ### Surrogate-assisted back-analysis for real-time implementation of the observational method in deep excavations
 
@@ -390,6 +980,16 @@ https://www.emerald.com/agjsr/article-pdf/doi/10.1108/AGJSR-05-2026-0080/1205288
 
 Purpose This study presents and verifies Naqa, an affordable prototype that combines indoor air quality monitoring with personal carbon footprint estimation into a single mobile application for residents of Jubail Industrial City, Saudi Arabia. By providing users with real-time insights into both their indoor environment and environmental impact, the platform seeks to raise environmental awareness and encourage more sustainable lifestyle choices in alignment with the goals of Saudi Vision 2030. Design/methodology/approach A mixed hardware–software methodology was adopted to develop the Naqa system. Environmental sensors (MQ-135, MQ-7, VOC, and DHT-22) connected to an ESP-32 microcontroller collected real-time air quality data, converted into an indoor indicator using the EPA interpolation method. A mobile application built using React Native Expo and Firebase visualized environmental conditions and calculated users' carbon footprints based on transportation, energy use, and consumption patterns, using emission factors. Hardware verification, software testing, and informal user feedback were conducted. Findings The Naqa system detected changes in environmental conditions and…
 
+### Pre-Processing-Free Additive Manufacturing of Polyimide Aerogels for Thermal Management
+
+Bilal H. Hassan, Emily Pentzer · 2026-12-28 · ACS Applied Materials &amp; Interfaces
+
+DOI 10.1021/acsami.6c18039 | openalex | License cc-by
+
+https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c18039/69636205/am-2026-18039p.pdf
+
+Herein, we report the direct ink write (DIW) printing of polyimide aerogels by utilizing aerogel microparticles as rheology modifiers in an aerogel solution or 'sol', developing an ink with a broad window for printability. Polymer aerogels are highly porous and lightweight materials, known for their exceptional acoustic and thermal insulation, while retaining excellent compressive strengths, making aerogels ideal candidates for lightweight insulation applications. Conventional processing of aerogels requires molding, which can be costly, tedious, and present geometric constraints. DIW could overcome the limitations of molding; however, aerogel sol lacks proper rheological properties for extrusion-based printing. Attempts to create aerogel inks have made use of particle additives or partial curing of the sol, giving needed shear-thinning behavior while negatively impacting the physical and thermal properties of the printed product or the printable window. Herein, we use an emulsion to prepare polyimide aerogel microparticles that are added to an aerogel sol, producing an ink that is stable for a week and can be printed by DIW and then cured when ready. Various 3D aerogel…
+
 ### Distance-Engineered Magnetothermal−Luminescent Nanoplatforms with Thermometric Readout: Balancing Competing Functionalities
 
 Ander Barón, Karam Nader, Virginia Martínez‐Martínez, Jon Mentxaka, Henar Rojas Márquez, Izaskun Gil de Muro, Iñaki Orue, Ainara Castellanos–Rubio et al. · 2026-12-28 · ACS Applied Materials &amp; Interfaces
@@ -399,603 +999,3 @@ DOI 10.1021/acsami.6c15638 | openalex | License cc-by
 https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c15638/69633241/am-2026-15638a.pdf
 
 Integrating imaging, sensing, and therapeutic functionalities within a single nanoplatform remains a major challenge due to competing design requirements. Here, we report three types of distance-engineered luminescent nanoheaters based on rhodamine and Fe3O4 nanoparticles, where fluorophore-core separation is tuned through distinct surface coatings. Systematic variation of fluorophore loading enables identification of optimal systems in terms of fluorescence output. The largest separation is achieved by incorporating rhodamine within antibodies anchored to the outer polymer layer, allowing control over biomolecule content per nanoparticle. Fluorescence brightness is mainly governed by dye-dye interactions, while thermometric sensitivity increases with fluorophore-core distance, consistent with reduced core-induced quenching. The combined analysis of fluorescence intensity and excited-state lifetime reveals that lifetime measurements provide higher sensitivities, reaching up to 1.7% °C-1. In vitro experiments confirm efficient magnetic accumulation of all nanoarchitectures and their visualization by confocal microscopy. Magnetothermal performance is strongly influenced by the…
-
-### Thermodynamic Optimization of Two-Stage Pulse-Tube Cryocoolers and Multi-Layer Insulation (MLI) for Zero Boil-Off Cryogenic Storage
-
-Sayandeep Das · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25665304 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25665304
-
-Long-duration storage of subcooled liquid oxygen (LOX, 90 K) and liquid methane (LCH4, 111 K) in Low Earth Orbit (LEO) and during a 259-day interplanetary Mars transit requires eliminating parasitic radiative and conductive heat leaks. Extending our prior orbital depot and sloshing analyses (Das, 2026, DOIs: 10.5281/zenodo.25662900 and 10.5281/zenodo.25664524), this study formulates a minimum-mass thermodynamic optimization combining passive aluminized Kapton Multi-Layer Insulation (MLI) with an active two-stage helium pulse-tube cryocooler. Modified Lockheed MLI modeling across a 660 m2 Starship-class tank surface demonstrates that 40 reflective layers separated by Dacron spacers reduce radiative heat flux from 15.15 W/m2 to 0.75 W/m2, lowering total heat ingress from 10.0 kW to 495 W (0.65 t MLI mass). Extracting this residual 495 W at 90 K via a frictionless pulse-tube cryocooler (15% Carnot efficiency, actual COP = 0.084) requires 5.89 kW electrical input (0.383 t solar array), 0.090 t cooler mass, and a 32.0 m2 carbon-composite radiator (0.297 t) rejecting 6,385 W at 250 K. This 1.42 t hybrid Zero Boil-Off (ZBO) architecture prevents 1,050.6 t of propellant boil-off,…
-
-### Horizontal ranks in pallet loading
-
-Nazeeh Abdul-Hadi · 2026-12-27 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08851
-
-The two orientations of congruent rectangles can interact even when only one more tile separates a construction from the area bound. We consider a family of such instances with a remaining question at a single pallet height. We follow horizontal tiles by their order from the left. At certain rows a rank must cross a large part of the pallet. Successive crossings force advances on alternate sides of this rank, giving a necessary arithmetic test. A second obstruction uses the order of the vertical tiles. For the family with five backward moves and the smallest eligible long tile side, these arguments and an explicit construction determine the exact optimum. With four backward moves the construction settles the question for every eligible long side. The certificates have linear bit length and support polynomial bit-time verification and individual tile access.
-
-### Pallet loading on multiples of the long side
-
-Nazeeh Abdul-Hadi · 2026-12-27 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08847
-
-Consider packing identical rectangles with parallel axes and independent quarter turns, with the two wall lengths, the two tile lengths and the requested count given in binary. After normalization let the tile lengths be a and b=da+1. On walls divisible by b and at least ab, the area bound misses the optimum by at most one tile. When the area bound leaves b cells empty, a test using both period counts is exact on a family with both counts unbounded. In the same vacancy regime, suppose one wall is below 2ab. As we add periods ab to the other wall, the first period count giving equality is determined to within one, or we prove equality impossible at every length. The bounds coincide on several families. For example, the area bound of 801 fails for tiles of sides 8 and 17 on a board of sides 221 and 493. At the next period the bound of 1022 is attained. The proofs use a signed count of starts and constructions with direct access to any tile in polynomial bit time.
-
-### Projected columns and matched intervals in pallet loading
-
-Nazeeh Abdul-Hadi · 2026-12-27 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08866
-
-We give polynomial bit-time tests for several classes of packings of congruent rectangles, allowing quarter turns. Let the reduced tile lengths be a = (beta-1)a and 1 = abeta, with tau the least positive residue of zb modulo a for 1 &lt;= z&lt;beta. A finer test uses the actual width. Even with no full column sample, an integer projection produces a list of auxiliary intervals. Matching their endpoints to those of the vertical tiles gives a necessary condition. With at most two partially converted groups, this condition suffices at large widths. We optimize over a potentially exponential number of whole groups and give direct access to the resulting grids. Without a width threshold we also prove exact formulas using at most four grids. Counting arcs of starting residues gives an obstruction invisible to the matching alone, even with an unbounded number of groups. The unrestricted complexity question remains open.
-
-### Minimax state peaks in adaptive control
-
-Haibo Lu · 2026-12-27 · Hexagon
-
-DOI unavailable | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.08883
-
-We study fully actuated discrete-time linear systems from rest. The unknown matrix is fixed, with entries bounded in modulus by $\Delta$. Disturbances have maximum norm at most one. We minimize the worst all-time peak of the state in maximum norm over deterministic causal feedback laws based on state histories. In the plane we prove that the value is $1+2\Delta+2\Delta^2$ for every $\Delta\ge0$. Three transitions suffice for the lower bound. Our controller attains it for all time using a bounded number of real variables. The proof uses computer-assisted exact finite coverings. We characterize the optimal first actions and determine when centering the coefficient intervals is optimal. Centering each prediction interval gives the exact peak $1+2\Delta+3\Delta^2$. In every fixed dimension $n$ this rule matches the minimax growth order $\Delta^n$ as $\Delta\to\infty$. A horizon depending only on $n$ determines the minimax leading coefficient, a real algebraic number equal to eight in dimension three.
-
-### A Hybrid Artificial Intelligence-Based Framework for Cyberattack Detection and Energy Infrastructure Protection in Smart Grid Systems
-
-Udit Mamodiya, Indra Kishor, Pellakuri Vidyullatha, Mohammad Almaayah, Mohamed Chahine Ghanem · 2026-12-27 · Khwarizmia
-
-DOI 10.70470/khwarizmia/2026/013 | openalex | License cc-by
-
-https://doi.org/10.70470/khwarizmia/2026/013
-
-Smart grids are vulnerable to sophisticated cyberattacks that can affect the integrity of measurements and operational reliability, as they become more connected digitally. It is difficult to determine whether malicious activity is causing the electrical disturbances or whether they are simply electrical disturbances. In this work, a novel Reliability-Adaptive and Physics-Informed Hybrid Intelligence for Smart Grid Protection (RAPHIS-Grid) framework that combines cyberattack detection and risk-constrained protective decision-making is proposed. The framework is a hybrid of XGBoost, TCN–GRU and physics-informed consistency estimation. Reliability-Adaptive Cyber-Physical Evidence Fusion (RACEF) combines heterogeneous predictions based on the quality of observations, predictive uncertainty and distributional deviation. The Risk-Constrained Protective Decision Algorithm (RCPDA) is a method that identifies protective actions that can be taken while satisfying explicit residual-risk constraints. Evaluation includes scenario-disjoint benchmarks, baseline comparisons, ablation studies, robustness testing and statistical analysis. The scores of RACEF on the original benchmark and…
-
-### Ecological Significance of Rare Aquatic Plant Species in Maintaining Wetland Community Stability
-
-Mamajonov Dilshodbek Adxamovich, Sharipov Dilshodbek Shodmonjon Ugli · 2026-12-27 · Aquatic Ecosystems and Environmental Frontiers
-
-DOI 10.70102/aeef/v2i4/8 | openalex | License unknown
-
-https://aquaticfrontiers.com/index.php/aqu/article/download/AF240408/334/789
-
-Abstract unavailable.
-
-### Сколько стоит котельная 4 МВт под ключ?
-
-Artem Saveliev · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25672065 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25672065
-
-Сколько стоит котельная 4 МВт под ключ? — независимый обзор характеристик, цен и условий выбора. Источник данных и полная версия: Котельная 4 МВт под ключ — полный обзор
-
-### Exact Machine-Verified Trigonometric Quotient-Ring Sum-of-Squares Region-of-Attraction Certificates for Lossy 4D and 6D Grid-Forming Inverter Benchmarks
-
-Anders Houlberg · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25671780 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25671780
-
-Abstract unavailable.
-
-### Code and data for: A Bayesian Workflow for Strain-Dependent Asphalt Fatigue Characterization and Empirically Calibrated Early-Life Prediction
-
-Yuderka Trinidad, Estefania Quiroga Oquendo, Federico Gulisano · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25671414 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25671414
-
-This record contains the data and code for the paper "A Bayesian Workflow for Strain-Dependent Asphalt Fatigue Characterization and Empirically Calibrated Early-Life Prediction", by Y. Trinidad, E. Quiroga Oquendo and F. Gulisano. The data are strain-controlled four-point bending fatigue tests at 20 °C and 10 Hz on a reference SMA 11 mixture, a carbon-fiber SMA 11 mixture, and a third mixture (AC16S with 15% reclaimed asphalt pavement). The record includes the original laboratory readings, the preprocessed stiffness histories, a Jupyter notebook with the hierarchical Bayesian analysis (Python, PyMC), the archived posterior results, and the figures. The README file describes the contents and the steps to run the notebook. The files are restricted until the paper is published. The data, results and figures are licensed under CC BY 4.0 and the code under the MIT License.
-
-### Рейтинг выдвижных порогов для авто: что проверять у лучших
-
-Roman Zaitsev · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25671018 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25671018
-
-Рейтинг выдвижных порогов для авто: что проверять у лучших — независимый обзор характеристик, цен и условий выбора. Источник данных и полная версия: выдвижные пороги рейтинг — полный обзор
-
-### Лазер александритовый: цена и где купить
-
-Igor Morozov · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25670602 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25670602
-
-Лазер александритовый: цена и где купить — независимый обзор характеристик, цен и условий выбора. Источник данных и полная версия: лазер александритовый цена — полный обзор
-
-### One Millimetre of Lip Height Retains 1.84 g: Drain-Hole Diameter, Position and Drain Time versus a Weigh-In Acceptance Criterion for Hollow 3D-Printed Dental Models
-
-Sen Yang · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25668902 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25668902
-
-A hollow dental model saves resin because its interior is a cavity. That cavity is also a container, and at the end of a vat-photopolymerisation print it can hold liquid, uncured resin. The hollow-model literature measures shell thickness against accuracy and reports resin savings; trade guidance says to add drain and vent holes. Neither states how much resin stays inside as a function of hole diameter, hole position and drain time, and neither gives a retained-mass limit a laboratory can check. This report computes that budget, splitting retained resin into a pool below the drain-hole lower lip (exact geometry), a viscous wall film (Jeffreys law), and bulk liquid not yet drained (viscous plus inertial resistance in series). For the base geometry (60×50×20 mm model, 2.0 mm shell, cavity pool area 16.7 cm², density 1,100 kg/m³, viscosity 0.30 Pa·s): one millimetre of lip height retains 1.84 g, ten times the 0.18 g wall film after ten minutes. A 2 mm drain hole needs 17.4 min to drain a full cavity to 0.2 mm head; 3 mm needs 3.5 min and 4 mm 1.1 min, drain time scaling with diameter to the power −3.9. Tilting 10° toward a low-edge hole cuts a 1 mm-lip pool from 1.84 g to 0.11 g.…
-
-### On the Deformation and Failure of Viscoelastic Bodies in the Presence of a Temperature Field (English Translation of the Original 1990 Article)
-
-Latif Kh. Talybly · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25668820 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25668820
-
-This publication is an English translation of the original article by L. Kh. Talybly, published in 1990 in the journal Izvestiya Akademii Nauk SSSR. Mekhanika Tverdogo Tela, No. 2, pp. 127–139. The original manuscript was received by the editorial office on September 22, 1987. The paper presents a mathematical theory of the deformation and failure of viscoelastic bodies in the presence of a temperature field. A kinetic equation is derived to describe damage accumulation, including multistage processes, taking into account the existence of an incubation period dependent on stress and temperature. The author introduces the concept of a condition for damage initiation and derives its mathematical expression. This condition determines the time at which damage first appears under prescribed stress and temperature histories. A long-term strength criterion determining the time to failure is also obtained. Constitutive equations describing the deformation of viscoelastic materials before and after damage initiation are presented. A new general formulation of boundary-value problems is proposed, accounting for the mutual influence of deformation and damage accumulation and establishing…
-
-### How many satellites fit on one sphere? Mixed inclinations against a common inclination
-
-Yukie Maeda · 2026-12-27 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25660453 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25660453
-
-Place satellites on circular Kepler orbits of one radius R around a spherical body, and require that any two of them stay at distance at least D for all time. How many can there be? Constellations usually have one inclination per altitude. We compare this with arrangements in which the inclinations are free. Put s = D/(2R) and let N(s) be the largest number of satellites without a restriction on the inclinations. We prove 0.735 s^(−3/2) ≤ N(s) &lt; 4 s^(−2) for all 0 &lt; s ≤ 1, whereas a common inclination, whatever it is, allows at most 5 s^(−4/3) satellites for s ≤ 10^(−4); the exponent 4/3 in this case is due to Lee. Hence for all s ≤ 10^(−5) (at an altitude of 550 km, for distances up to 138 m) mixed inclinations hold more satellites than every common inclination, by a factor of at least 0.147 s^(−1/6), which is only slightly more than 1 at s = 10^(−5) but tends to infinity as s → 0. They also do for every s between 0.00157 and 0.146, which at an altitude of 550 km means all distances from 22 to 2000 km: there we give arrangements with two to nine inclinations that have more satellites than any arrangement with a common inclination can have, for example 1040 against at most 812 at…
-
-### Optimizing Building-Integrated Photovoltaics (BIPV) Retrofits in Egyptian Educational Buildings: Balancing Energy Performance and Architectural Quality
-
-Ahmed Ayman Eissa, Ahmed Ayman Elsayyad, Reem Al-Sayed Eid, Reem Bassiouny Elghannam · 2026-12-27 · Journal of Engineering Research - Egypt/Journal of Engineering Research
-
-DOI 10.21608/jer.2026.554374.1281 | openalex | License cc-by
-
-https://doi.org/10.21608/jer.2026.554374.1281
-
-Educational buildings represent approximately 18% of Egypt’s building stock and face escalating operational electricity expenditures despite Egypt’s abundant solar resource (2,000–3,000 kWh/m²/year). However, a clear research gap persists regarding localized, multi-orientation (BIPV) design frameworks that balance clean electricity generation with architectural quality in existing hot-arid university buildings. Addressing this gap within “Egypt Vision 2030” and the Integrated Sustainable Energy Strategy (ISES) to 2035 (42% renewable share), this study employs a Case study depended on empirical analytical and simulation based experimental methodology combining five-year utility bill auditing (2022–2026), with modeling (AutoCAD 2024 and Autodesk Revit 2024), and dynamic photovoltaic simulation (PVsyst) applied to the Architectural and Civil Engineering Building at Menoufia University. Audited invoices empirically demonstrate that although behavioral rationalization reduced annual electricity consumption by 28.6% to 319,200 kWh in 2026, total annual expenditure surged by 47.6% to 747,108 EGP due to tariff escalation (1.25 to 2.34 EGP/kWh). Comparative simulation of two architectural…
-
-### Complex-Valued U-Net for Pilot-Aided OFDM Channel Estimation: A Parameter Matched Comparison with Real-Valued Networks
-
-Mohamed S. Abouzeid, Yomna Shehata Alnawagy, Mahmoud Ahmed Attia, Ashraf Hassan, Ahmed Mahmoud Salem · 2026-12-27 · Journal of Engineering Research - Egypt/Journal of Engineering Research
-
-DOI 10.21608/jer.2026.550647.1268 | openalex | License cc-by
-
-https://doi.org/10.21608/jer.2026.550647.1268
-
-Accurate channel estimation is essential for reliable orthogonal frequency-division multiplexing (OFDM) communication, particularly at low and moderate signal-to-noise ratios (SNRs), where least-squares (LS) estimates are strongly degraded by noise. Most learning-based estimators process the real and imaginary parts of the channel as independent real-valued channels, which ignores the coupling between magnitude and phase. This paper presents a one-dimensional complex-valued U-Net (CVNN U-Net) that refines preamble-based LS estimates on the 52 active subcarriers of an IEEE 802.11p OFDM system. Complex convolutions tie the real and imaginary paths through shared weights, and ModReLU activations apply a learned threshold to the magnitude of each activation while preserving its phase, so the network operates directly on the complex channel response. Simulations over 0–30 dB show that the CVNN U-Net, with about 1.27 million parameters, reaches NMSE values between −11.68 dB and −31.01 dB and outperforms the LS estimator, a GNN-enhanced U-Net, and ChannelNet- and ReEsNet-style baselines at every SNR. It also outperforms an LMMSE estimator by 1.0–1.7 dB up to 15 dB, without explicit SNR…
-
-### SpikeFI: A Fault Injection Framework for Spiking Neural Networks
-
-Theofilos Spyrou, Said Hamdioui, Haralampos‐G. Stratigopoulos · 2026-12-26 · ACM Transactions on Design Automation of Electronic Systems
-
-DOI 10.1145/3875648 | openalex | License cc-by
-
-https://doi.org/10.1145/3875648
-
-Neuromorphic computing and Spiking Neural Networks (SNNs) are gaining momentum across a range of Artificial Intelligence (AI) applications, owing to their potential for energy-efficient and high-speed computation. This advantage stems from their bio-inspired design, which emulates the structure, function, and efficiency of the human brain, arguably the most powerful and sustainable computing system known. As SNNs are ultimately deployed on hardware platforms, and given the inevitability of hardware faults, it is critical to study the fault impact on SNN behavior to enable high-coverage testing and the development of effective fault tolerance strategies. In this work, we introduce SpikeFI, an automated and highly flexible fault injection framework for SNNs, built on top of the widely adopted Spike Layer Error Reassignment in Time (SLAYER) framework for SNN design, training, and simulation. SpikeFI is plug-and-play compatible with any SLAYER-based SNN and includes a comprehensive library of fault models aligned with existing literature that is also extensible. It supports injection of single or multiple faults, transient or permanent, as well as statistical fault injection. Faults…
-
-### Functional Subspace Projection for Detection of Coordinated Stealthy Attacks in Power Systems
-
-Koto Omiloli, Satish Vedula, Olugbenga Moses Anubi · 2026-12-26 · ASME Letters in Dynamic Systems and Control
-
-DOI 10.1002/alds.70016 | openalex | License cc-by-nc-nd
-
-https://arxiv.org/pdf/2607.25093
-
-Abstract unavailable.
-
-### Steering interfacial charge transfer via 2D-1D MoPS 3 -CdS heterojunctions for highly efficient visible-light-driven uranium(VI) remediation
-
-Deqian Zeng, Wei Lin, Qingru Zeng, Yimin Liu, Yuezhou Wei, Jizhou Jiang · 2026-12-26 · Nano Research
-
-DOI 10.26599/nr.2026.94909215 | openalex | License cc-by
-
-https://www.sciopen.com/local/article_pdf/10.26599/NR.2026.94909215.pdf
-
-Addressing the urgent demand for the remediation of uranium-contaminated wastewater, the development of highly efficient and stable photocatalysts capable of reducing soluble U(VI) to insoluble U(IV) is of critical significance. Herein, a stable two-dimensional-one-dimensional (2D-1D) MoPS3-CdS heterostructure was fabricated via an interfacial assembly strategy. The optimized 3% MoPS3-CdS heterojunction achieved 99.3% U(VI) removal within 15 min, exhibiting exceptional reaction kinetics, robust tolerance to coexisting ions, and excellent cycling stability. Radical-trapping experiments and electron spin resonance (ESR) measurements revealed that photogenerated electrons and superoxide radicals (·O2−) serve as the primary active species driving U(VI) reduction. The enhanced photocatalytic performance is attributed to efficient interfacial charge transfer and spatial charge separation. This mechanism was further supported by femtosecond transient absorption (fs-TAS) measurements and density functional theory (DFT) calculations, which revealed pronounced interfacial charge redistribution and provided insights into the charge-transfer characteristics of the Schottky-type…
-
-### Heavy metals in urban tap water of Chittagong City Corporation: levels, sources, and human health risk assessment
-
-M. Safiur Rahman, M. Safiur Rahman, Farooq Ahmed Khan, Mohammad Anwar Rahman, Md Zubair, Bilton Basak, Tanmay Das, Tasrif Nur Ariyan et al. · 2026-12-26 · Water Science &amp; Technology Water Supply
-
-DOI 10.2166/ws.2026.236 | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.5383581
-
-Abstract unavailable.
-
-### Toward a database for hygrothermal properties of rammed earth and compressed earth blocks
-
-Marie-Sarah Force, Antonin Fabbri, Fionn McGregor · 2026-12-26 · Journal of Building Physics
-
-DOI 10.1177/17442591261513368 | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.5202765
-
-Abstract unavailable.
-
-### A Regression Framework for Spatial Downscaling of NASA GEOS‐CF PM 2.5 Predictions in Africa Fusing Satellite Observations, Spatial Covariates, and Ground‐Based Measurements
-
-Paa Sey, Paulina Jaramillo, Albert A. Presto · 2026-12-26 · Earth and Space Science
-
-DOI 10.1029/2025ea004918 | openalex | License cc-by-nc-nd
-
-https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025EA004918
-
-Abstract unavailable.
-
-### Deep learning methods for the simulation and optimization of shallow geothermal energy systems
-
-Smajil Halilovic · 2026-12-26 · Renewable and Sustainable Energy Reviews
-
-DOI 10.1016/j.rser.2026.117851 | openalex | License cc-by
-
-https://doi.org/10.1016/j.rser.2026.117851
-
-Shallow geothermal energy (SGE) systems are crucial for decarbonizing the heating and cooling sector. Their planning, design and operation, however, rely on the simulation of heat transport in the subsurface, a task that is computationally demanding and particularly prohibitive for multi-query applications such as sensitivity analysis and optimization. Deep learning (DL) has recently emerged as a powerful means of accelerating or replacing these numerical models. This paper reviews the state of the art of DL methods for the simulation and optimization of SGE systems, with a focus on subsurface thermo-hydraulic processes rather than on above-ground system components. The existing literature is categorized by system type: closed-loop and open-loop systems; and by the applied DL methodology, the predicted quantities and the underlying numerical model. The review reveals that the field is still dominated by purely data-driven, system-level models, whereas physics-informed architectures and operator-learning approaches that explicitly resolve the subsurface remain scarce. Based on these findings, we discuss the central challenges of the field: multi-scale dynamics, well singularities,…
-
-### Infiltration in Three Planting Media at Two Chili Growth Phases
-
-Miftahuljannah S, Suhardi Suhardi, Mahmud Achmad, Abdul Waris · 2026-12-26 · Salaga Journal
-
-DOI 10.70124/salaga.v4i2.2337 | openalex | License cc-by-sa
-
-https://agritech.unhas.ac.id/ojs/index.php/salaga/article/download/2337/607
-
-Abstract unavailable.
-
-### The Pentagonal Approach to Recurrent Patellar Dislocation in Skeletally Mature Patients with Genu Valgum: A Prospective Cohort Study
-
-Javed Iqbal, Baqir Hussain, Shams U Rehman, Naeem Ullah · 2026-12-26 · Journal of Pak International Medical College
-
-DOI 10.64911/z4kbhw68 | openalex | License cc-by-nc
-
-http://jpimc.org/index.php/JPIMC/article/download/260/296
-
-Abstract unavailable.
-
-### Stem cell-derived organoids for precision and regenerative medicine: From predictive models to clinical products
-
-Dan Liu, Pei-Wei Yang, Sihui Nian · 2026-12-26 · World Journal of Stem Cells
-
-DOI 10.4252/wjsc.129856 | openalex | License cc-by-nc
-
-https://doi.org/10.4252/wjsc.129856
-
-Abstract unavailable.
-
-### Assessment of Microplastic Pollution in Surface Water in a Densely Populated Area in the Kranji River Basin
-
-Muhammad Addin Rizaldi, Eka Saul Manunel, Annastya Kinasih, Revalina Putri Juliyanti, Annisa Fitria Nurdiansari, Arih Puspita Murti, Roro Azizah, Yemima Sahmura Vividia et al. · 2026-12-26 · GEMA Lingkungan Kesehatan
-
-DOI 10.36568/gelinkes.v24i4.544 | openalex | License cc-by-sa
-
-https://gelinkes.poltekkes-surabaya.ac.id/index.php/gelinkes/article/download/544/275
-
-Abstract unavailable.
-
-### Rolltronics-enabled MoS 2 nanoscroll for efficient hydrogen evolution
-
-Yunchao Lei, Junyao Xu, Dingying Yin, Ning Sun, Longlu Wang, Xia Liu, Qiang Zhao · 2026-12-26 · Nano Research
-
-DOI 10.26599/nr.2026.94909162 | openalex | License cc-by
-
-https://www.sciopen.com/local/article_pdf/10.26599/NR.2026.94909162.pdf
-
-Rolltronics represents an emerging curvature engineering paradigm utilizing van der Waals nanoscrolls to tailor material properties beyond planar twistronic systems. Rolltronics modulation holds great promise as a new platform to advance the hydrogen evolution reaction (HER) activity of MoS2. Here, we designed 1T-MoS2 nanoscrolls via asymmetric stress induced by the different defect densities on opposite surfaces of MoS2 sheets to serve as a highly efficient HER catalyst. In the dye-sensitized photocatalytic system, Eosin Y (EY) serves as the photosensitizer and triethanolamine (TEOA) acts as the sacrificial electron donor to regenerate EY and sustain the photocatalytic cycle, the 1T-MoS2 nanoscrolls exhibited extraordinary HER activity with 24.1 mmol·g−1·h−1 under ultraviolet (UV)–visible light, which is nearly 25 times higher than that of the semiconducting pristine 2H-MoS2 nanosheets. This superior activity originates from the synergistic effects of abundant active sites exposed by S-vacancies, enhanced charge transfer from the metallic 1T phase, and optimized hydrogen adsorption free energy (ΔGH*). The improved HER activity of 1T-MoS2 nanoscrolls can be mainly attributed to…
-
-### Surface topology engineering of cathode catalyst layers for bubble management in cathode-fed PEM water electrolysis
-
-Qi Fu, Jichen Zhao, Liming Cheng, Yawen Jiang, Lin Zu, Lili Ling, Xuyan Zhao, Zhen‐Qiang Yu et al. · 2026-12-26 · Nano Research
-
-DOI 10.26599/nr.2026.94909066 | openalex | License cc-by
-
-https://www.sciopen.com/local/article_pdf/10.26599/NR.2026.94909066.pdf
-
-Proton exchange membrane water electrolysis (PEMWE) is a promising technology for regenerative oxygen generation in long-duration space missions and lunar-resource-utilization systems, where mass, volume, reliability, and auxiliary fluid-management requirements are severely constrained. Cathode-fed PEMWE offers a simplified architecture for such oxygen generation systems by supplying water from the hydrogen side and transporting it across the membrane to the oxygen-evolving anode, thereby reducing liquid-water discharge and downstream separation on the oxygen side. However, this configuration shifts the key water-management bottleneck to the cathode-membrane electrode assembly (MEA) interface, where retained H2 bubbles can block water access, disrupt liquid continuity, and restrict transmembrane water supply. Here, we develop a cathode surface topology engineering (STE) strategy to regulate gas–liquid–solid contact within the MEA interface. The patterned cathode topology weakens bubble contact-line pinning, limits lateral bubble spreading, and promotes earlier H2 bubble departure while preserving water-access pathways. Bubble-release analysis, transparent-cell visualization,…
-
-### Development of an unmanned drawbar category 8 agricultural tracked mobile power unit with an electromechanical transmission
-
-Zakhid Godzhaev, Givi Nadareishvili, Kirill Karpukhin, Sergey Karyakin, Konstantin Leksin, Saveliy Bolikov · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-713461 | openalex | License cc-by-nc-nd
-
-https://journals.eco-vector.com/0321-4443/article/download/713461/229195
-
-Abstract unavailable.
-
-### Artificial intelligence and energy management in hybrid tracked and wheeled vehicles
-
-Pablo Iturralde, Kirill Evgenievich Karpukhin, Olga Andreevna Zhdanovich, Roman Sergeevich Nikolaev · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-708202 | openalex | License cc-by-nc-nd
-
-https://journals.eco-vector.com/0321-4443/article/download/708202/226774
-
-Abstract unavailable.
-
-### Analytical model of the vibration isolation system of the operator’s seat at non-periodic external impact
-
-М. С. Корытов, Кашапова Ирина Евгеньевна, Vitaly S. Shcherbakov · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-702853 | openalex | License cc-by-nc-nd
-
-https://journals.eco-vector.com/0321-4443/article/download/702853/229198
-
-Abstract unavailable.
-
-### Ensuring the functional capability of a turbocharger bearing assembly of an internal combustion engine
-
-Ilgiz Galiev, Марат Калимуллин, N P Ayugin, Irina Troyanovskaya, Sergey Aleksandrovich Voinash, Игорь Николаевич Гарькин · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-701596 | openalex | License cc-by-nc-nd
-
-https://journals.eco-vector.com/0321-4443/article/download/701596/229424
-
-Abstract unavailable.
-
-### Trends in the development of machines for strip tillage technology
-
-Aleksandr L. Sevostyanov · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-701189 | openalex | License cc-by-nc-nd
-
-https://agriculture.hiniker.com/wp-content/uploads/2020/04/hiniker-6000cultivator-lit-8-17-18.pdf
-
-Abstract unavailable.
-
-### Study of the operation of the tractor diesel fuel supply system with water-in-oil fuel emulsions
-
-Sh. V. Buzikov, Marina V. Motovilova · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-679984 | openalex | License cc-by-nc-nd
-
-https://journals.eco-vector.com/0321-4443/article/download/679984/229146
-
-Abstract unavailable.
-
-### Review and analysis of tools for development of autonomous ground vehicle control systems
-
-Andrei M. Nazarov, Sergey Sergeevich Shadrin · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-679785 | openalex | License unknown
-
-https://doi.org/10.17816/0321-4443-679785
-
-Abstract unavailable.
-
-### Optimization of the parameter and operating modes of a working body of a subsoiler plough
-
-Божко Игорь Владимирович, Пархоменко Галина Геннадьевна, Sergey Ivanovich Kambulov, Nikita Vladimirovich Buzhinsky · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-679694 | openalex | License cc-by-nc-nd
-
-https://journals.eco-vector.com/0321-4443/article/download/679694/228636
-
-Abstract unavailable.
-
-### Optimization of the embedded software of the powerunit control system for wheeled vehicles
-
-Igor D. Chaikin, Sergey Sergeevich Shadrin · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-649352 | openalex | License cc-by-nc-nd
-
-https://journals.eco-vector.com/0321-4443/article/download/649352/226972
-
-Abstract unavailable.
-
-### Algorithms of agricultural navigation
-
-Anatolii Kaliuhnyi · 2026-12-26 · Tractors and Agricultural Machinery
-
-DOI 10.17816/0321-4443-642451 | openalex | License cc-by-nc-nd
-
-https://journals.eco-vector.com/0321-4443/article/download/642451/228821
-
-Abstract unavailable.
-
-### FSense: Non-Destructive Fruit Moisture Estimation with mmWave Radar using Transfer Learning
-
-Shabih Ul Hassan, Fahim Niaz, Zhanpeng Jin · 2026-12-26 · ACM Transactions on Internet of Things
-
-DOI 10.1145/3856823 | openalex | License cc-by-nc-nd
-
-https://dl.acm.org/doi/pdf/10.1145/3856823?download=true
-
-Abstract unavailable.
-
-### A contact mechanics-based method for sealing performance assessment of socket joints in ductile iron pipelines under combined tension and bending
-
-Zeyu Li, Suzhen Li, Renzhu Peng · 2026-12-26 · Mechanics Based Design of Structures and Machines
-
-DOI 10.1080/15397734.2026.2780765 | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.5640852
-
-Abstract unavailable.
-
-### Spatiotemporal MODIS–Google Earth Engine framework for assessing the daytime surface urban thermal environment across Indonesian tropical cities
-
-Soni Darmawan, Rika Hernawati, Muhammad Faiza Abdurrahman · 2026-12-26 · Geocarto International
-
-DOI 10.1080/10106049.2026.2769679 | openalex | License cc-by
-
-https://doi.org/10.1080/10106049.2026.2769679
-
-This study analysed daytime LST in five Indonesian tropical cities during 2003–2024 using MODIS processed in GEE. Pearson correlation, GWR and modified Mann–Kendall test with Sen’s slope related LST to the NDVI and NDWI, and LST trends were compared with built-up and population change. Mean daytime LST was highest in Jakarta (37.6 ± 1.4 °C) and lowest in Palangkaraya (28.6 ± 1.4 °C). The NDWI association was strong and uniform (r = −0.79 to −0.86), whereas NDVI weakened in dense Jakarta (r = −0.42) and Surabaya (r = −0.52). GWR out performed ordinary least squares in every city. City-mean LST showed no significant trend (Sen’s slope −0.001 to +0.023 °C yr−1, p ≥ 0.18), but within every city LST trends increased with built-up expansion, reaching +0.14 °C yr−1 in newly built-up cells. Surface moisture is thus a robust correlate of daytime urban LST, and warming is local rather than city-wide.
-
-### Empirical Determination of Full True Stress-Strain Relations for Ductile Metal Bolts Using Photogrammetry with Computer Vision
-
-Labuwatte Manathum Milindu B Jayasekara, Robert M. Foster · 2026-12-26 · Journal of Structural Engineering
-
-DOI 10.1061/jsendh.steng-16652 | openalex | License cc-by
-
-https://www.repository.cam.ac.uk/handle/1810/408572
-
-Uniaxial tensile testing of ductile metal bolts or cylindrical bars is commonly used to obtain engineering stress-strain relations, true stress-strain relations until the onset of necking, and values of true stress and strain at fracture. However, true stress-strain relations between the onset of necking and fracture are not typically obtained, and thus not reported, in experimental studies. This presents a challenge for detailed numerical modeling of such components, which require equivalent stress-strain relations—determined from complete true stress-strain relations—as inputs for constitutive models. This study presents an efficient method for empirically determining full true stress-strain relations for ductile metal bolts or cylindrical bars from standard uniaxial tensile testing, using photogrammetry and computer vision, without the need for additional specialized equipment or expensive software. The method is used to obtain empirical full true stress-strain relations for small-diameter M4 and M5 bolts. The empirical results are compared to theoretical post-necking true stress-strain relations obtained using a widely used extrapolation method through a detailed numerical…
-
-### Chiral Organic Semiconductor Single Crystals as a Platform for Chirality-Induced Spin Selectivity Studies
-
-Wanhui Li, Shaolin Du, Shiyue Sun, Ji-Kun Li, Hao-Han Lv, LONG Guankui, Shuaishuai Ding, Xiaoye Wang · 2026-12-26 · Journal of the American Chemical Society
-
-DOI 10.1021/jacs.6c21133 | openalex | License cc-by-nc-nd
-
-https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15010746/v1
-
-Abstract unavailable.
-
-### Enabling Optoelectronics in Cu2S/Co9S8 Heteroassembly
-
-Biman Jana · 2026-12-26 · Langmuir
-
-DOI 10.1021/acs.langmuir.6c06582 | openalex | License cc-by
-
-https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15010218/v1
-
-Semiconductor heteroassembly can integrate complementary properties through nanoscale interfaces, but structural integration alone does not necessarily yield optoelectronic functionality. Here, we demonstrate an optoelectronically active Cu2S/Co9S8 heteroassembly for photodetection, obtained through higher-temperature nucleation and growth conditions that promote enhanced crystallization and structural ordering of both Cu2S and Co9S8. Stability of the components and their heteroassembly formation is anticipated from crystal field theory. Structural characterization reveals crystalline Cu2S nanostructures decorated with dense 3–5 nm Co9S8 nanocrystallites, providing extensive interfacial contact. HRTEM, electron diffraction, XRD, and elemental mapping confirm the coexistence and spatial integration of the two phases. We chose acetone, a polar aprotic solvent, instead of conventionally used alcohol group containing solvents to prevent degradation of the grown nanocrystals and make uniform films with compatible interface. A vertical Cu2S/Co9S8/n-Si device exhibits broadband photoresponse with rise and fall times of 2.7 and 2.3 s, respectively. At 2 V bias, the device achieves a…
-
-### Mitigation of structural cascading failures in power distribution lines subjected to wind-induced loads and windthrown fallen trees
-
-A. H. Tajik, Saeed Sohrabi, Yousef Mohammadi Darestani, Shawn Van Hoek-Patterson, Scott Holmes · 2026-12-26 · Resilient Cities and Structures
-
-DOI 10.1016/j.rcns.2026.12.003 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1016/j.rcns.2026.12.003
-
-Abstract unavailable.
-
-### Development and performance modulation of TPI/Fe3O4 polymer with excellent magnetothermal shape memory response
-
-Tao Zhang, Zhili Zhang, Jiyi Jiang, Yue Zhang, Decai Li · 2026-12-26 · Polymer Testing
-
-DOI 10.1016/j.polymertesting.2026.109489 | openalex | License cc-by-nc-nd
-
-https://www.sciencedirect.com/science/article/pii/S014294182600406X/pdf
-
-Abstract unavailable.
-
-### Transient conduction–radiation in building enclosures using a meshfree SPH framework: Verification, nonlinear coupling, and parameter-space sensitivity
-
-Lílian Dobrowolski de Carvalho Augusto, Eduardo Tadeu Bacalhau, Helio Pedro Amaral Souto, Nathan Mendes, Sylvia Salgado, Diego Samuel Rodrigues · 2026-12-26 · Engineering Analysis with Boundary Elements
-
-DOI 10.1016/j.enganabound.2026.107277 | openalex | License cc-by
-
-https://www.sciencedirect.com/science/article/pii/S0955799726006478/pdf
-
-Surface temperatures in building enclosures couple heat conduction with surface-to-surface radiative exchange around internal obstructions. A meshfree Smoothed Particle Hydrodynamics framework is developed and verified for this transient problem with temperature-dependent conductivity. Against a 3D manufactured solution, the Brookshaw Laplacian shows a resolution-independent second-moment bias and a boundary-support deficiency; only a scalar renormalisation plus a ghost extension restores second-order operator accuracy (order 2.10). Reflected about the local surface temperature, the ghosts carry both corrections into the coupled solver, where radiation is balanced on surface particles: exchange with planar walls is conservative by construction, and an exact coupled solution is reproduced at every resolution. Partial Newton linearisation of the emission lets the implicit Crank–Nicolson iteration converge without strong sub-relaxation. The coupled field converges at observed orders 2.73 (air) and 1.41 (concrete) and at second order in time, to the limit of an independent finite volume solution; a passive solar wall reproduces its exact periodic response. Over 80 samples, a…
-
-### Comparative life cycle assessment of a novel modular molten salt thermal energy storage system for industrial heat decarbonisation
-
-Tanima Sharma, Silvia Trevisan, Rafael Guédez, Andrew R. Martin · 2026-12-26 · Energy Conversion and Management
-
-DOI 10.1016/j.enconman.2026.122566 | openalex | License cc-by
-
-https://doi.org/10.1016/j.enconman.2026.122566
-
-Decarbonisation of industrial heat supply is critical for achieving climate targets, yet the environmental performance of flexible power-to-heat systems remains insufficiently assessed at the system level. This study presents a cradle-to-grave life cycle assessment of a novel modular molten-salt-based power-to-heat system for medium-temperature industrial steam generation. Six alternative configurations are considered, including natural gas boilers, direct electric boilers (with and without storage), and parabolic trough concentrating solar thermal systems. Technology-specific sizing and hourly operating models are applied across four contrasting European electricity markets. Under continuous demand and cost-minimising dispatch, the modular storage power-to-heat system exhibits a total environmental damage of 5.41Pt/MWh th and greenhouse gas emissions of 125 kg CO 2 -eq/MWh th in Denmark. Emissions range from approximately 114 kg CO 2 -eq/MWh th in Spain to 699 in Poland, decreasing to approximately 16 and 56 with wind and solar PV electricity, respectively. Operational energy use dominates emissions under grid electricity supply. Under cost-minimising dispatch, the modular…
-
-### Electrification of construction sites with industrial BEVs: Flexibility market participation and solar PV matching through smart charging and V2G
-
-Reza Fachrizal, Mohamad Koubar, Zahra Shahroozi, Maher Azaza, Joakim Munkhammar, Hailong Li · 2026-12-26 · Energy Conversion and Management
-
-DOI 10.1016/j.enconman.2026.122530 | openalex | License cc-by
-
-https://doi.org/10.1016/j.enconman.2026.122530
-
-Electrification is expanding across several end-use sectors, including construction, where industrial battery electric vehicles are emerging as an alternative to conventional diesel-powered machinery. While construction-site electrification can reduce local emissions, it also introduces new challenges for the power grid, particularly in terms of increased electricity demand, peak loads, and interaction with intermittent renewable generation. At the same time, the large battery capacities of industrial electric vehicles create opportunities for smart charging, vehicle-to-grid (V2G) operation, energy arbitrage, and participation in ancillary-service markets. This paper presents a techno-economic assessment of a medium-sized electrified construction site using industrial battery electric vehicles. A city in central Sweden is used as the case study. The study evaluates the synergy between construction-site electrification, net-zero energy solar PV integration, smart charging, and flexibility-market participation. Four charging schemes are investigated: (1) opportunistic charging, (2) technically oriented smart charging for net-load variability minimization, (3) economically oriented…
-
-### Uncertainty, excess capacity, and port heterogeneity: Evidence from Spanish ports
-
-Ramón Núñez‐Sánchez, Soraya Hidalgo‐Gallego · 2026-12-26 · Economics of Transportation
-
-DOI 10.1016/j.ecotra.2026.100483 | openalex | License cc-by-nc
-
-https://www.sciencedirect.com/science/article/pii/S2212012226000377/pdf
-
-Abstract unavailable.
-
-### 'Water citizenship' as a commitment to demand-side policies: Evidence from a citizen science survey experiment in Australia and Germany
-
-Theresa M. Jedd, Jennifer Yarnold, Franzisca Weder · 2026-12-26 · Current Research in Environmental Sustainability
-
-DOI 10.1016/j.crsust.2026.100386 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1016/j.crsust.2026.100386
-
-Abstract unavailable.
-
-### Beyond performance Reporting: Stress testing the effects of PPG feature quality and demographic factors on model generalisability for cuffless blood pressure estimation
-
-Felipe Saldarriaga-Echeverri, Juan Arbelaez-Salazar, Panicos A. Kyriacou, Ling Li · 2026-12-26 · Biomedical Signal Processing and Control
-
-DOI 10.1016/j.bspc.2026.112168 | openalex | License cc-by
-
-https://doi.org/10.1016/j.bspc.2026.112168
-
-Handcrafted photoplethysmography (PPG) features and Machine Learning (ML) remain a dominant approach for cuffless blood pressure (BP) estimation. However, persistent concerns regarding the reliability and generalisability of these methods have led recent work to question whether PPG-derived features encode sufficient information to estimate BP. Feature extraction quality and demographic variability represent two plausible factors that may condition PPG feature expressiveness, yet their influence remains largely unexamined. We designed a controlled, subject-wise evaluated protocol using a large public dataset (PulseDB, VitalDB partition) and LightGBM to isolate and test these two factors. Instead, the protocol revealed that handcrafted PPG features lack sufficient transferable explained variance, capturing approximately 20% ± std of BP variance on unseen subjects, to reliably detect any conditioning effect, regardless of its true magnitude. Despite this, we demonstrated that PPG features explained significantly more variance than demographic predictors alone and quality-based filtering of fiducial detection substantially altered feature distributions. Yet, transferable explained…
-
-### Genetic algorithm optimisation of a combined-cycle gas turbine under tropical ambient conditions: Base-load derating and the limits of cycle re-optimisation
-
-Chong Hong Ling, Kiing Ing Wong · 2026-12-26 · Applied Thermal Engineering
-
-DOI 10.1016/j.applthermaleng.2026.134569 | openalex | License cc-by
-
-https://doi.org/10.1016/j.applthermaleng.2026.134569
-
-Combined-cycle gas turbine (CCGT) plants in equatorial climates deliver well below their ISO rating, and re-optimising the cycle for hot and humid conditions is one option for recovering the lost capacity. This paper quantifies that recovery using a genetic algorithm coupled to an OpenModelica and ThermoPower model of an M701F-class plant. To reproduce base-load operation, the firing temperature is held at 1680 K and the fuel flow is solved for each candidate, which avoids over-firing at high ambient temperature. Five design variables are optimised at each ambient temperature with the condenser pressure set by a wet cooling tower, and the re-optimised design is compared against a reference optimised for ISO. A plant optimised for ISO loses 54.6 MW (10.3%) at 32 °C and 81% relative humidity, where temperature costs 56.5 MW and humidity returns only 2.0 MW. Re-optimising for the tropical climate returns 3.8 to 5.5 MW between 30 and 38 °C. The four steam-side variables settle at the same limits in every climate, and a steam cycle built to documented plant practice shows no steam-side gain. Every design stays within the compressor outlet, turbine outlet and shaft-power limits. A…
-
-### E-biofuels emergence via thermodynamics and process assessment: the visionary legacy of Jean-Marie Seiler
-
-Guillaume Boissonnet · 2026-12-26 · Annals of Nuclear Energy
-
-DOI 10.1016/j.anucene.2026.113161 | openalex | License cc-by
-
-https://www.sciencedirect.com/science/article/pii/S0306454926010492/pdf
-
-Jean-Marie Seiler was a key contributor to advanced synthetic fuel development at CEA, pioneering thermodynamic calculations and techno-economic process assessments. He also made notable contributions to the understanding of gasification, ash behaviour and reactor technology. Although many innovations remained in internal notes, his scientific legacy is highly significant. This article reviews his foundational contributions, focusing on how thermodynamics and process assessment shaped the innovative concept of e-biofuels. First, the thermodynamic method drastically improved the accuracy of process mass and energy balances, leading to several breakthroughs such as optimal conversion parameters (1000–1500 °C and 20–30 bar). Second, he leveraged these findings to introduce the e-biofuel concept in 2003. To overcome the biomass hydrogen deficit, he proposed injecting carbon-free electrolytic hydrogen, which initial assessments showed could increase carbon yield by a factor of 2 to 3. This article demonstrates how his rigorous methodology revealed the superior efficiency of e-biofuel pathways.
-
-### Ecohydrological modeling of root zone structure effects on terrace-induced soil water redistribution
-
-Shengnan Li, Jiří Šimůnek, Ting Lu, Tiantian Zhou, Bihui Wang, Yudong Lu, Ce Zheng · 2026-12-26 · Agricultural Water Management
-
-DOI 10.1016/j.agwat.2026.111046 | openalex | License cc-by-nc
-
-https://doi.org/10.1016/j.agwat.2026.111046
-
-Abstract unavailable.
-
-### Significant airflow alterations induced by agrivoltaic systems over tall crops and their effects on plant–air convective exchanges
-
-J.‐P. Vernier, Baptiste Amiot, Sylvain Edouard, Éric Dupont, Vincent Trotin, Didier Combes, Patrick Massin · 2026-12-26 · Agricultural and Forest Meteorology
-
-DOI 10.1016/j.agrformet.2026.111698 | openalex | License cc-by
-
-https://doi.org/10.1016/j.agrformet.2026.111698
-
-Agrivoltaics, defined as the dual use of land for crop production and photovoltaic energy generation, has attracted increasing interest because of its potential to improve the microclimate for plant growth. While the yields of fruit trees and tall cereals in agrivoltaic systems are now actively studied, their complex canopy architectures complicate a comprehensive understanding of the resulting microclimate. In this work, novel developments in Computational Fluid Dynamics applied to agrivoltaics are leveraged to assess the microclimate arising from the interaction between 3D plants and photovoltaic panels. The results are noteworthy: (1) simulations incorporating quasi-2D plant geometries, as opposed to ground-based representations that constrain plant height, reveal over a threefold variation in wind speed and turbulence at plant level; (2) photovoltaic panels may reduce convection by more than a factor of two relative to open-field conditions in their respective established zones; and (3) lower panel configurations combined with tall crops may further accentuate this effect, with convective exchange resistance increasing by up to 50 % compared to elevated agrivoltaic systems.…
-
-### Experimental and Numerical Investigation of a Phase Change Material‐Based Water Cooling System: Charging–Discharging Cycle Analysis for Enhanced Water Conservation
-
-Vinay Sati, P. Srinivasan · 2026-12-26 · Energy Storage
-
-DOI 10.1002/est2.70614 | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.6051801
-
-Abstract unavailable.
-
-### Internal Defect Localization in Composites Using Sliding Spectrum Extraction of Finite Element Simulated Elastic Wavefields
-
-Hans‐Henrik von Benzon, Malcolm McGugan, Xiao Dong Chen · 2026-12-26 · Engineering Reports
-
-DOI 10.1002/eng2.71227 | openalex | License cc-by
-
-https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eng2.71227
-
-This study evaluates Sliding Spectrum Extraction (SSE) as a wavefield‐based approach for detecting and localizing defects in fiber/polymer composites using three‐dimensional (3D) finite element elastic wave propagation simulations. The two‐dimensional (2D) SSE method is applied to simulated out‐of‐plane velocity wavefields on the top surface of a composite structure. SSE identifies regions exhibiting pronounced changes in time–frequency content, which can indicate the presence of internal defects such as delamination. The time–frequency representation is obtained using the synchro squeezed Fourier transform, which sharpens the representation produced by the conventional short‐time Fourier transform. The 2D SSE method is benchmarked against the 3D Fourier‐based frequency–wavenumber filtering method and the root mean square mapping method. The methods yield comparable defect‐localization results for the simulated cases, whereas SSE offers a simpler processing workflow without requiring wavefield decomposition. A 3D extension has been developed in this study and evaluated using simulated velocity wavefields on internal planes parallel to the top and bottom surfaces. Access to these…
