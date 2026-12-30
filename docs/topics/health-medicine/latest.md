@@ -1,1001 +1,1001 @@
 # Health Medicine
 
-### Hubungan Dukungan Suami dan Pengetahuan Terhadap Penggunaan Alat Kontrasepsi
+### Clinical efficacy and adverse effects of cisapride in treating gastrointestinal motility disorders
 
-Ramayani Ramayani, Nency Agustia · 2026-12-29 · Jurnal Bidang Ilmu Kesehatan
+I Dobre, Adriana-Daniela Alistar (Vlăgioiu), Iuliana Ionaşcu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.52643/jbik.v15i4.7948 | openalex | License cc-by-sa
+DOI 10.59463/rjvs.2025.4.36 | openalex | License unknown
 
-https://ejournal.urindo.ac.id/index.php/kesehatan/article/download/7948/2532
-
-Abstract unavailable.
-
-### Healthcare Innovation and Bioethical Challenges in Emerging Digital Health Systems
-
-Pierre Laurent, Camille Moreau · 2026-12-29 · International Academic Journal of Humanities
-
-DOI 10.71086/iajh/v13i4/iajh1325 | openalex | License unknown
-
-https://iaiest.com/iaj/index.php/IAJH/article/download/IAJH1325/3150
+https://doi.org/10.59463/rjvs.2025.4.36
 
 Abstract unavailable.
 
-### أثر جودة الخدمة الصحية في رضا المرضى على المستشفيات الحكومية مدينة تعز
+### Assessment of Sea Buckthorn Oil in the Management of Thermal Burns after a Predetermined Histological Score
 
-سامية غالب سيف · 2026-12-29 · مجلة الآداب للعلوم الانسانية - جامعة تعز
+Diana Brezovan, Jelena Savici, Camil Harfaș, Maria Patricia Pîinișoara, Eugenia Dumitrescu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.67951/q8tccj92 | openalex | License cc-by
+DOI 10.59463/rjvs.2025.4.05 | openalex | License unknown
 
-https://tuahj.org/index.php/tuahj/article/download/225/178
-
-هدفت الدراسة إلى معرفة أثر جودة الخدمة الصحية على رضا المرضى بأبعادها: (الملموسية، الاعتمادية، الاستجابة، الأمان، والتعاطف) في المستشفيات الحكومية بمدينة تعز، ولتحقيق أهداف الدراسة، استخدمت الباحثة المنهج الوصفي التحليلي، وتم استخدام الاستبانة أداة للدراسة، من مجتمع الدراسة المتمثل في جميع المرضى المتلقين للخدمة في المستشفيات الحكومية بمدينة تعز. ولأن مجتمع الدراسة مجتمع مفتوح؛ تم تحديد عينة عشوائية بسيطة، ووزعت الاستبانة على (142) فردًا، وبعد فحص الاستبانات المسترجعة تبين صلاحية (137) استبانة للتحليل الإحصائي، وتم استبعاد (5) استبانات لعدم صلاحيتها للتحليل. وقد أظهرت النتائج أن واقع جودة الخدمات الصحية في المستشفيات الحكومية بمدينة تعز جاء دون المستوى المتوسط، مع تفاوت في مستوى الأبعاد؛ إذ كان بُعد (الاعتمادية) الأفضل تقييمًا، بينما جاء بُعد (التعاطف) في المرتبة الأخيرة. وقد أثبتت الدراسة بشكل قاطع وجود علاقة ارتباطية موجبة وقوية بين جودة الخدمات الصحية بأبعادها الخمسة ورضا المرضى؛ إذ كان أقوى ارتباط لبُعد الأمان، يليه بُعد الاعتمادية، فبُعد الملموسية، ثم بُعد التعاطف، وأخيرًا بُعد الاستجابة. وأثبتت الدراسة أيضًا وجود تأثير سببي قوي ودال إحصائيًا لجودة الخدمات الصحية على رضا المرضى؛ إذ فسر النموذج ما نسبته (85.1%) من التباين في رضا المرضى، وكان بُعد الأمان هو الأكثر تأثيرًا،…
-
-### Ganglión de muñeca y tratamiento de fisioterapia: revisión bibliográfica
-
-Brais Crecente Blanco, María Álvarez Justo, Sabela Meilán Vila · 2026-12-29 · Revista Electrónica de PortalesMedicos com
-
-DOI 10.64396/v21-0249 | openalex | License cc-by
-
-https://doi.org/10.64396/v21-0249
-
-El ganglión de muñeca consiste en la tumoración del tejido blando de la articulación de la muñeca y de la mano más común. Se trata de una formación quística llena de líquido gelatinoso similar al líquido sinovial; es una lesión benigna, no cancerosa, que llega a producir en múltiples ocasiones dolor de tipo mecánico, disminución del recorrido articular, de la fuerza y de la prensión, además de la preocupación estética que puede generar. El tratamiento tradicional va desde la aspiración con aguja o la cirugía abierta o artroscópica hasta una conducta más expectante y conservadora. El objetivo de esta revisión narrativa, realizada entre octubre y noviembre de 2026 en PubMed®, SciELO®, ScienceDirect® y Google Scholar® mediante descriptores DeCS/MeSH y operadores booleanos, es describir los fundamentos biomecánicos y las intervenciones de fisioterapia empleadas en el manejo conservador y postquirúrgico del ganglión de muñeca. Aunque la fisioterapia se utiliza en la práctica clínica para el control sintomático y la rehabilitación tras la cirugía, la evidencia específica mediante ensayos clínicos aleatorizados sigue siendo escasa y gran parte de las técnicas conservadoras proceden de…
-
-### Implantación de dietas texturizadas en residencias de personas mayores: revisión narrativa sobre seguridad de la deglución, estado nutricional, marcadores bioquímicos y adherencia a la práctica clínica
-
-Sonia Uson Lucea, Yubilsis Mata León, Carlos Adell Moragrega, Myriam Gasca Horna, María Arruga Murillo, Javier Vallejo Palazón · 2026-12-29 · Revista Electrónica de PortalesMedicos com
-
-DOI 10.64396/v21-0248 | openalex | License cc-by
-
-https://doi.org/10.64396/v21-0248
-
-Introducción: La disfagia orofaríngea es frecuente en personas mayores institucionalizadas y se asocia con aspiración, neumonía, deshidratación, desnutrición, dependencia para comer y menor calidad de vida. Las dietas texturizadas constituyen una estrategia habitual para reducir el riesgo de aspiración, pero su implantación y sus efectos nutricionales son variables. (1-4) Objetivo: Sintetizar la evidencia disponible sobre la implantación de dietas texturizadas en residencias de personas mayores y su relación con la seguridad de la deglución, el estado nutricional, los marcadores bioquímicos, la adherencia profesional y la experiencia del residente. Método: Se realizó una revisión narrativa de la literatura publicada entre 2015 y 2026, con búsqueda en PubMed/MEDLINE, CINAHL, Cochrane Library, Scopus, Web of Science y Embase, cuando estuvo disponible. Se priorizaron estudios realizados en residencias, centros sociosanitarios o unidades de larga estancia que evaluaran dietas texturizadas, IDDSI, líquidos espesados, formación, auditoría, enriquecimiento nutricional o suplementación oral. La búsqueda se complementó con la revisión de referencias de artículos incluidos y literatura…
-
-### Risk Factors Associated with Malnutrition among children under 5 years in Uganda
-
-Babalola Bayowa Teniola, Orly Davis Iradukunda, Abdullahi Baba Muhammed, Ibrahim Abdullahi · 2026-12-29 · Journal of Applied Science, Information and Computing
-
-DOI 10.59568/jasic-2025-6-2-07 | openalex | License cc-by
-
-https://jasic.kiu.ac.ug/assets/articles/1768039024_risk-factors-associated-with-malnutrition-among-children-under-5-years-in-uganda.pdf
-
-This study investigates the demographic, socioeconomic, and feeding practice risk factors linked to malnutrition among children under five years in Uganda, using data from the Uganda Demographic and Health Surveys (UDHS) of 2006, 2011, and 2016. A pooled cross-sectional analysis of 10,152 children under five years was conducted using nationally representative UDHS datasets. Logistic regression was used to assess associations between malnutrition indicators (stunting, wasting, and underweight) and independent variables. Malnutrition showed significant associations with child age, sex, birth interval, perceived size at birth, maternal education and BMI, household wealth index, and breastfeeding practices. Stunting emerged as the most prevalent form of malnutrition, with rural residence, low maternal education, and non-exclusive breastfeeding as key predictors. Malnutrition among under-five children in Uganda is driven by multifactorial influences. Targeted policy interventions should emphasize maternal health education, socioeconomic empowerment, and breastfeeding support.
-
-### Medical Technique Design Work of a Portable Home Hemodialysis Machine Functioning as an Artificial Kidney
-
-Emin Taner ELMAS · 2026-12-29 · Journal of Internal Medicine Research &amp; Reports
-
-DOI 10.47363/jimrr/2026(5)160 | openalex | License unknown
-
-https://srcpublishers.com/physics-optics-sciences-jpsos/article/download/2787/2882/10129
+https://doi.org/10.59463/rjvs.2025.4.05
 
 Abstract unavailable.
 
-### Lean Management and Digitalization Strategy in Outpatient Services at H. Bachtiar Djafar General Hospital
+### Study on the changes in hematological and biochemical parameters in dogs with liver diseases
 
-Rosiva Lisnawaty Sihombing, Rulianda Purnomo Wibowo, Iskandarini Iskandarini · 2026-12-28 · Indonesian Journal Economic Review (IJER)
+Marian Ghiță · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.59431/ijer.v6i4.1063 | openalex | License cc-by
+DOI 10.59463/rjvs.2025.4.01 | openalex | License unknown
 
-https://journal.msti-indonesia.com/index.php/ijer/article/download/1063/901
-
-Service standards serve as benchmarks for service delivery and references for evaluating service quality. The study aims to analyze the effectiveness of outpatient services at RSUD H. Bachtiar Djafar through the application of Lean Management principles, identify the root causes of inefficiency, and formulate digitalization strategies to improve service quality. A qualitative approach was employed through observation, interviews, and process flow mapping to assess value-added and non-value-added activities. The results indicate that the effectiveness of the medication service flow remains hindered by a high proportion of non-value-added activities, particularly waiting waste resulting from the lack of synchronization between manual processes and digital systems. Delays and inefficiencies in outpatient services are influenced by human resources, work processes, equipment, management, environmental factors, and managed materials. Digitalization strategies to enhance service effectiveness and efficiency include strengthening end-to-end Hospital Management Information System (SIMRS) integration from registration to medication dispensing, digitizing the compounding and preparation…
-
-### Nicotine chewing gum remedial approach against smoking and chewing habits
-
-J J Jain, V B Bankar, R D Bawankar, D R Mundhada · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
-
-DOI 10.55522/jmpas.v6i6.0153 | openalex | License unknown
-
-https://doi.org/10.55522/jmpas.v6i6.0153
+https://doi.org/10.59463/rjvs.2025.4.01
 
 Abstract unavailable.
 
-### Association of Field-Experience Characteristics with Prior Experience or Witnessing of Hazardous Situations and Perceptions of the Search System: A Survey of 1,100 Firefighters in Korea
+### Antileishmanial and Antibacterial Activities of Aminobenzothiazole Sulfonamides
 
-Sihyun Oh, TaeSun Kim · 2026-12-28 · Korean Society of Hazard Mitigation
+Syeda Khair-ul-Bariyah, Hidayat Ullah Khan, Shahnaz Khan, Muhammad Arshad, Ejaz Ahmed, Ahsan Sharif Ahsan Sharif, Nayab Batool, Arshad Javaid · 2026-12-30 · Planta Animalia
 
-DOI 10.9798/kosham.2026.26.6.397 | openalex | License unknown
+DOI 10.71454/pa.004.06.0309 | openalex | License unknown
 
-https://doi.org/10.9798/kosham.2026.26.6.397
-
-Abstract unavailable.
-
-### Structural Characteristics of the Disaster Medical Command System and Directions for Improving the Medical Coordination System
-
-Tae Jin Kim · 2026-12-28 · Korean Society of Hazard Mitigation
-
-DOI 10.9798/kosham.2026.26.6.175 | openalex | License unknown
-
-https://doi.org/10.9798/kosham.2026.26.6.175
+https://plantanimalia.com/index.php/journal/article/download/304/341
 
 Abstract unavailable.
 
-### Proceso enfermero en un adulto joven consumidor de cannabis y alcohol
+### OPERATIONALIZATION OF THE INTEGRAL MODEL OF HEALTH IN THE HUMAN-ENVIRONMENT ECOSYSTEM: CRITERIA, VALIDATION, AND DIGITAL BOUNDARIES
 
-Shonstan Cecilia Jiménez Gazca, Alicia Álvarez Aguirre · 2026-12-28 · Revista Electrónica de PortalesMedicos com
+К.О Надутий, Igor Naida, Yuriy Yekhanurov · 2026-12-30 · Venue unspecified
 
-DOI 10.64396/v21-0246 | openalex | License cc-by
+DOI 10.69635/mssl.2026.2.4.69 | openalex | License cc-by
 
-https://doi.org/10.64396/v21-0246
+https://sciformat.ca/journals/index.php/mssl/article/download/69/59
 
-El presente proceso enfermero describe el abordaje clínico de un adulto joven con patrón de consumo habitual de cannabis y alcohol, en quien se identificó como diagnóstico prioritario Afrontamiento desadaptativo. Se implementó un plan de cuidados individualizado con estrategias cognitivo-conductuales y de promoción de la salud orientadas a fortalecer el afrontamiento adaptativo, la actividad física regular y la comunicación familiar, evaluado mediante entrevista clínica y autorreporte estructurado durante cuatro semanas. Al término del seguimiento se observaron avances parciales: el paciente incorporó estrategias funcionales de regulación emocional, inició una rutina regular de caminata y refirió eliminar el consumo de cerveza entre semana para restringirlo a los fines de semana, aunque sin cuantificación del volumen final de alcohol ni de la frecuencia final de cannabis, y con una reanudación aún básica del contacto verbal con su madre. Dentro de los límites de un estudio de caso único con seguimiento a corto plazo, esta experiencia ilustra la aplicación sistemática del razonamiento enfermero en el acompañamiento preventivo de personas que consumen sustancias.
+The underlying integral model defines health as a dynamic state of integral human existence in interaction with the environment. This study aims to develop a conceptually coherent architecture for operationalizing this definition and a program for its subsequent empirical validation. A conceptual integrative synthesis was conducted across biopsychosocial, salutogenic, functional, capability-based, socio-ecological, humanities-based, public policy, and digital ethics approaches. The unit of analysis is the human-environment system, with the person as the primary agent in assessment and decision-making. Six interrelated criteria were developed: integrity and coherent interaction among dimensions; adaptability; maintenance and restoration of individual balance; functional capacity and agency; viability, self-realization, and generativity; and distributed responsibility. For each criterion, constructs, candidate indicators, data sources, levels of assessment, and risks of misinterpretation were identified. An operational chain linking definition, criterion, construct, indicator, data, assessment, decision, and feedback, together with a six-stage validation program, is proposed.…
 
-### EFEKTIVITAS KOMBINASI VIRGIN COCONUT OIL (VCO) DAN EKSTRAK DAUN SIRIH (Piper betle L.) TERHADAP WAKTU PENYEMBUHAN LUKA PERINEUM DERAJAT II PADA IBU POSTPARTUM PRIMIPARA
+### A RISK-BASED QUALITY ASSURANCE FRAMEWORK FOR FHIR-BASED CLINICAL APPLICATIONS: ALIGNING VERIFICATION EFFORT WITH CLINICAL CONSEQUENCE
 
-Sri Wahyuni Andris, Sri Wahyuni, Irmawati Irmawati · 2026-12-28 · Jurnal Ilmu Kesehatan &amp; Kebidanan Nusantara
+Pavlo Palamarchuk · 2026-12-30 · Venue unspecified
 
-DOI 10.62710/70sxze79 | openalex | License cc-by-nc-sa
+DOI 10.69635/mssl.2026.2.4.65 | openalex | License cc-by
 
-https://doi.org/10.62710/70sxze79
+https://sciformat.ca/journals/index.php/mssl/article/download/65/55
 
-Abstract unavailable.
+Background: Healthcare software built on the Fast Healthcare Interoperability Resources (FHIR) standard now mediates prescribing, care coordination, and patient access at national scale, yet the quality assurance practices applied to such systems remain largely undifferentiated: a defect in a practitioner-directory lookup receives the same testing attention as a defect in a medication-dispensing workflow. Objective: This paper proposes a risk-based quality assurance framework for FHIR-based clinical applications that allocates verification effort in proportion to clinical consequence. Methods: The framework was constructed through a design-science methodology from three inputs: a case series of production failure modes documented on a HIPAA-regulated telehealth platform; quantified harm evidence from federal patient-safety research, including the finding that computerized provider order entry system-related errors occur in 0.3% to 6.3% of all prescriptions; and risk-management logic adapted from ISO 14971 and healthcare failure mode and effect analysis. The framework’s behavioral layer was then exercised against four FHIR server implementations using an open-source probe as one…
 
-### Pengetahuan Dan Sikap Sebagai Determinan Penggunaan Metode Kontrasepsi Jangka Panjang : Studi Cross-Sectional
+### The Impact of Stress, Work Overload, and Sleep Deprivation on Employees’ Well-Being among Service Sector Employees in Selangor, Malaysia
 
-Sri Wahuni, Farida Latif, Sarifudin Andi Latif · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
+Vinesa Anbarasen, Hemaloshinee Vasudevan, Heinko Dona Bin Madon, Noorseha Binti Ayob, Muhammad Kristiawan, Siri Roland Xavier · 2026-12-30 · British Journal of Business Sciences
 
-DOI 10.59435/jurdikes.v4i2.943 | openalex | License cc-by-sa
+DOI 10.65687/bjbs.v2i2.1 | openalex | License cc-by
 
-https://jurnal.padangtekno.com/index.php/jurdikes/article/download/943/700
+https://metaopensciences.com/index.php/bjbs/article/download/38/38
 
-Abstract unavailable.
+This research examines the relationship between stress, work overload and sleep deprivation and employee’s wellbeing among service sector employees in Selangor. A quantitative research design used to collect data through an online survey which used a structured questionnaire. In this study, 132 responses collected but utilized 119 valid responses to conduct analysis. Statistical Package for the Social Sciences (SPSS) used to perform data analysis which included descriptive analysis and reliability testing and factor analysis and correlation analysis and multiple regression analysis. The findings revealed that employees experienced high levels of stress, work overload, and sleep deprivation, while their level of well-being was relatively low. Correlation analysis showed that all independent variables had negative relationships with employees’ well-being. However, regression results indicated that only stress and sleep deprivation had significant effects on employees’ well-being, while work overload was not significant. Among the variables, stress was identified as the strongest predictor. This study contributed to the existing literature by providing empirical evidence within the…
 
-### Penerapan Latihan Range Of Motion Terhadap Intoleransi Aktivitas Pada Pasien Dengan Perforasi Usus: Studi Kasus
+### Biomechanical and Acute Fatigue Responses to Hamstring Eccentric Quasi-Isometric Contractions at 70% and 85% of Maximal Voluntary Contraction
 
-Mutiara Putri Cahyaningrum, Edy Suprayitno · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
+Monika Doles, Marko Koren, Žiga Kozinc · 2026-12-30 · sportlogia
 
-DOI 10.59435/jurdikes.v4i2.892 | openalex | License cc-by-sa
+DOI 10.63356/spl.2026.013 | openalex | License cc-by-nc
 
-https://jurnal.padangtekno.com/index.php/jurdikes/article/download/892/659
-
-Abstract unavailable.
-
-### Hubungan Gaya Hidup Sedentari Dengan Kejadian Hipertensi Pada Usia Dewasa
-
-Siti Lutfiah Rabiatul Adawiyah, Selly Aulia Dwi Okta Vinatah, Rina Puspita Sari · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
-
-DOI 10.59435/jurdikes.v4i2.877 | openalex | License cc-by-sa
-
-https://jurnal.padangtekno.com/index.php/jurdikes/article/download/877/667
+https://doi.org/10.63356/spl.2026.013
 
 Abstract unavailable.
 
-### Hubungan Kebiasaan Mengonsumsi Makanan Tinggi Lemak Dengan Kejadian Hipertensi Pada Usia Dewasa Di Wilayah Kabupaten Serang
+### Comparative in vitro analysis of microbial colonization in implant connections
 
-Agus gustiana, Siti Rochmani, Ida Faridah · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
+Shefali Singla · 2026-12-30 · Bioinformation
 
-DOI 10.59435/jurdikes.v4i2.807 | openalex | License cc-by-sa
+DOI 10.6026/973206300229239 | openalex | License cc-by
 
-https://jurnalpadangtekno.com/index.php/jurdikes/article/download/807/629
+https://www.bioinformation.net/022/973206300229239.pdf
+
+Screw-retained implant restorations may permit microbial contamination through the screw access hole, potentially contributing to peri-implant inflammation and disease. Therefore, it is of interest to evaluate the microbial contamination of cotton, 1% CHX-treated cotton and PTFE as screw access hole plugging materials following controlled exposure to Enterococcus faecalis and Escherichia coli. Various materials, including cotton, PTFE and chlorhexidine-treated cotton, have been used to minimize this contamination, with 1% CHX-treated cotton emerging as a potential alternative to conventional cotton plugging. However, limited evidence is available regarding the comparative microbial contamination of these screw access hole plugging materials under controlled exposure to different bacterial species. Sterile cotton pellets showed significantly higher E. faecalis contamination (61%) compared with 1% CHX-treated cotton and PTFE, while PTFE showed significantly lower E. coli contamination than conventional cotton (p = 0.006).
+
+### Integrated endodontic motor apical functions: Debris extrusion and preparation time in rotary, reciprocal systems
+
+Sumit Sabharwal · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229234 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229234.pdf
+
+Apical debris extrusion (ADE) is a common concern during root canal preparation, necessitating evaluation of instrumentation systems and motor functions that may influence extrusion. Therefore, it is of interest to compare the rotary (One Shape) and reciprocating (WaveOne) file systems using auto apical stop, auto apical reverse and apical slowdown functions for ADE and preparation time. A total of 120 extracted single-rooted teeth were evaluated for apical debris extrusion and instrumentation duration. Apical slowdown produced the least ADE with both file systems (p = 0.025), while WaveOne exhibited greater extrusion than One Shape across all motor functions (p &lt; 0.001); preparation time was longest with apical slowdown and shortest with auto apical stop (p &lt; 0.001). Thus, apical slowdown and the One Shape file system were associated with lower apical debris extrusion, although apical slowdown required longer preparation time.
+
+### Effect of antioxidant treatment on composite resin bond strength to bleached enamel: An in vitro study
+
+Sneha Elizabeth John · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229219 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229219.pdf
+
+Residual oxygen following enamel bleaching can compromise immediate composite resin bonding by inhibiting polymerization. Therefore, it is of interest to evaluate the four antioxidants for improving composite resin bond strength to bleached enamel. Hence, fifty extracted permanent maxillary teeth were divided into five groups (n = 10): saline, 10% sodium ascorbate, 10% guava seed extract, 10% alpha-tocopherol and 10% rosemary combined with alpha-tocopherol. Sodium ascorbate showed the highest bond strength (144.26 +/- 6.86), followed by guava seed extract (116.56 +/- 10.02), rosemary with alpha-tocopherol (94.07 +/- 5.31), alpha-tocopherol (88.12 +/- 5.06) and saline (70.25 +/- 5.20), with significant intergroup differences (F = 178.49; p &lt; 0.001). Thus, all antioxidants improved bond strength compared with saline, with sodium ascorbate being the most effective; however, complete recovery could not be established without an unbleached control group.
+
+### Nasal and labial anthropometric comparison among young adults of Haryana and Rajasthan in India
+
+Rishi Nanda · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229215 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229215.pdf
+
+The lip-nose complex occupies the middle and lower face which varies with sex, age, ethnicity and geography. Therefore, it is of interest to compare the nasal and labial anthropometric measurements in 500 healthy young adults aged 18-25 years from Haryana and Rajasthan, using direct measurement with a digital vernier calliper with the head in the Frankfurt horizontal plane. All 13 parameters showed significant sexual dimorphism, with greater dimensions in males than females (p &lt; 0.001 for most measurements). Among men, 10 of the 13 parameters differed significantly between regions, being greater in Haryana. Hawever, among women significant regional differences were confined to nasal height, nasal length and nasal depth, which were greater in Rajasthan. These population-specific standard data useful in forensic and anthropological research as well as cosmetic and reconstructive surgery.
+
+### Tuberculosis-related inpatient mortality in South India: A prospective audit
+
+Gautamramkarthik Manohar · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229190 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229190.pdf
+
+India bears the highest global tuberculosis (TB) burden, with inpatient mortality extending beyond active pulmonary TB to include disseminated TB and post-TB structural lung disease. This prospective descriptive audit evaluated 328 inpatient deaths recorded during 2025 at Rajiv Gandhi Government General Hospital, Chennai, using National Tuberculosis Elimination Programme criteria. TB and its sequelae contributed to 148 deaths (44.7%), including active pulmonary TB (23.2%), post-TB structural lung disease (16.5%) and disseminated TB (5.5%). Respiratory failure predominated in active pulmonary TB (~62%) and post-TB lung disease (~70%), whereas septic shock was predominant in disseminated TB (~72%). Thus, data shows distinct mortality patterns and emphasise the need for category-specific interventions to strengthen TB care and improve inpatient outcomes.
+
+### Serum neurofilament light chain as a biomarker for disease progression in multiple sclerosis
+
+Ishwarya Durairaj · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229182 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229182.pdf
+
+Serum neurofilament light chain (sNfL) is a blood-based marker of neuroaxonal injury that may complement clinical and magnetic resonance imaging assessment in multiple sclerosis (MS). To describe 12-month sNfL trajectories and explore their association with disability change using a supplied 60-participant sample dataset. SNfL was recorded at baseline, 6 months and 12 months; Expanded Disability Status Scale (EDSS) change and a dataset-defined progression indicator were summarized, with paired tests and Spearman correlation. Mean sNfL increased from 15.41 +/- 5.22 pg/mL at baseline to 16.88 +/- 6.44 pg/mL at 12 months (paired t-test p=0.003); change in sNfL correlated with EDSS change (ρ=0.355, p=0.005). Thus, the dataset suggests that rising sNfL tracks worsening disability, but these findings are exploratory and require validation in a real, prospectively collected cohort.
+
+### Comparative study of serum ferritin, mean platelet volume, platelet count and neutrophil-to-lymphocyte ratio as prognostic markers in acute ischemic stroke
+
+Raghavendra Swamy Sanapala · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229171 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229171.pdf
+
+Acute ischemic stroke involves inflammatory and hematological changes that may influence neurological severity. Therefore, it is of interest to evaluate the association of serum ferritin, mean platelet volume (MPV), platelet count and neutrophil-to-lymphocyte ratio (NLR) with stroke severity. A cross-sectional observational study included 100 patients with neurological severity assessed using the National Institutes of Health Stroke Scale (NIHSS). NLR showed the strongest positive correlation with stroke severity (r = 0.454, p &lt; 0.001), followed by ferritin (r = 0.302, p = 0.002) and MPV (r = 0.276, p = 0.005), whereas platelet count showed a weak negative correlation (r = -0.195, p = 0.037). Thus, NLR, ferritin and MPV may complement clinical assessment of acute ischemic stroke, with NLR demonstrating the strongest association with neurological severity.
+
+### Erector spinae plane block versus thoracic epidural for post-thoracotomy pain: A randomized controlled trial
+
+Pankhuri Shrivastava · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229166 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229166.pdf
+
+Thoracotomy causes substantial postoperative pain and thoracic epidural analgesia (TEA) may be limited by hypotension and neuraxial-related complications. Therefore, it is of interest to compare the ultrasound-guided erector spinae plane block (ESPB) and TEA for postoperative analgesia using a 60-participant dataset. Participants were equally divided into two groups and pain scores, opioid consumption, rescue analgesia, satisfaction and adverse events were evaluated. At 24 hours, resting pain scores were 2.70 +/- 1.42 versus 2.47 +/- 1.41 (p = 0.525), while opioid consumption was 18.07 +/- 6.78 versus 16.85 +/- 6.79 mg oral morphine equivalents (p = 0.490) in the ESPB and TEA groups, respectively. Thus, both techniques showed comparable descriptive outcomes, although clinical equivalence requires confirmation through adequately powered randomized controlled trials using prospectively collected patient data.
+
+### Effect of non-surgical periodontal therapy on serum alkaline phosphatase levels in chronic periodontitis patients
+
+Liza Pathak · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229141 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229141.pdf
+
+Chronic periodontitis destroys supporting tissues, highlighting the need to evaluate biochemical markers of treatment response. Serum alkaline phosphatase (ALP) and periodontal parameters were assessed in 10 healthy controls and 30 patients followed for six months after therapy. Mean serum ALP decreased from 101.64 +/- 26.98 to 70.88 +/- 11.50 U/L at six months (p &lt; 0.001). Mean probing depth decreased from 5.65 to 3.05 mm, while clinical attachment level improved from 6.53 to 3.63 mm (both p = 0.001). Thus, serum ALP changes following non-surgical periodontal therapy and their associations with clinical periodontal parameters.
+
+### Awareness and perceptions of gingival recession among adults attending a dental hospital in Bilaspur, Chhattisgarh, India
+
+Mrunali Ukey · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229136 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229136.pdf
+
+Awareness of gingival recession may coexist with misconceptions about its causes and management. Therefore, it is of interest to assess the awareness, perceptions and treatment preferences regarding gingival recession among this adult. A cross-sectional questionnaire survey included 400 adults attending a dental hospital in Bilaspur. Although 96.5% recognised the term, 50.5% believed gingival recession was fully reversible. Treatment willingness was 82.5%, while 87.5% wanted further information and 83.0% preferred dentist-led education. Thus, high awareness coexisted with reversibility misconceptions, supporting focused, dentist-led patient education on preventive care and realistic treatment outcomes.
+
+### Interdental brushing with chlorhexidine gel in orthodontics: A randomized trial
+
+Prajakta Rao · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229126 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229126.pdf
+
+Fixed orthodontic appliances complicate plaque control and increase gingival inflammation. Hence, 114 participants received manual brushing, interdental brushing, or interdental brushing with 1% chlorhexidine gel. Plaque, gingival and bleeding indices were assessed through day 28. Bleeding changed by +6, -13 and -24 percentage points in Groups A, B and C, respectively. Thus, chlorhexidine showed high descriptive reduction, measurement and statistical inconsistencies preclude definitive efficacy comparisons.
+
+### Association of remaining dentin thickness with fracture resistance after root canal preparation: An in vitro study
+
+Jyoti Kumari · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229121 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229121.pdf
+
+Remaining dentin thickness influences the fracture resistance of endodontically treated teeth. Therefore, it is of interest to evaluate the association between residual dentin thickness and fracture resistance following root canal preparation. An in vitro study included 90 mandibular premolars divided into three groups according to postoperative dentin thickness (≥2.0, 1.5-&lt;2.0 and &lt;1.5 mm), assessed using CBCT and a universal testing machine. Fracture resistance was highest in Group I (861.45 +/- 98.34 N) and lowest in Group III (546.57 +/- 83.39 N), with a positive correlation with dentin thickness (r = 0.849, p &lt; 0.001). Thus, large dentin preservation was associated with high fracture resistance, supporting conservative root canal preparation.
+
+### Depth of cure, surface microhardness of everx posterior and filtek bulk-fill composites: An in vitro study
+
+Sonal Singh Thakur · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229116 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229116.pdf
+
+Adequate polymerization is essential for achieving optimal mechanical properties in bulk-fill resin composites. Therefore, it is of interest to compare the surface microhardness and depth of cure of Everx Posterior and Filtek Bulk Fill composites. An in vitro investigation evaluated 18 specimens across thicknesses of 2, 4 and 5 mm, with top and bottom surface Vickers hardness measurements. At 4 mm, Everex Posterior showed higher top and bottom hardness (66.99 HV and 59.18 HV) than Filtek Bulk Fill (56.78 HV and 42.29 HV), with a significant material-thickness interaction (F = 52.755, p &lt; 0.001). Thus, surface microhardness differed between materials, although comparative curing performance requires verification through corrected hardness-ratio calculations and statistical analysis.
+
+### Diagnostic accuracy of 2D strain echocardiography for coronary artery stenosis severity in non-ST elevation acute coronary syndrome
+
+Navneet Kumar Bakhla · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229094 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229094.pdf
+
+Non-ST-segment elevation acute coronary syndrome (NSTE-ACS) is common, yet conventional tools predict coronary lesion severity poorly. Global longitudinal strain (GLS) from 2D speckle-tracking echocardiography is a promising non-invasive marker of subclinical myocardial dysfunction. In this cross-sectional study, 100 NSTE-ACS patients underwent GLS assessment and coronary angiography. Lesion complexity was graded by SYNTAX score. GLS correlated negatively with SYNTAX score (ρ = -0.754, p 27 (AUC 0.877), each about 79% accurate. Thus, GLS showed good accuracy for moderate-to-severe lesion complexity and may support early non-invasive risk stratification. It should be noted that validation in larger multicentre cohorts is warranted.
+
+### Simplified pulmonary embolism severity index for in-hospital mortality prediction: A validation study
+
+M. Mujeeb Ahamed · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229083 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229083.pdf
+
+Acute pulmonary embolism (APE) is associated with substantial in-hospital mortality, necessitating reliable early risk stratification. Therefore, it is of interest to evaluate the predictive performance of the simplified Pulmonary Embolism Severity Index (sPESI) for in-hospital mortality among 100 patients with APE. Demographic characteristics, clinical parameters and six sPESI components were assessed, with mortality before hospital discharge considered the primary outcome. The sPESI demonstrated an area under the receiver operating characteristic curve (AUC) of 0.666, with 90.0% sensitivity and 31.1% specificity at the predefined threshold of ≥1. Thus, data shows the potential utility of sPESI as an initial prognostic screening instrument, although validation using an adequately powered clinical cohort is necessary.
+
+### Articaine (4%) versus lignocaine (2%) for surgical extraction of mandibular third molars - A comparative clinical study
+
+Debasish Sinha · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229073 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229073.pdf
+
+Effective pain control is the foundation of exodontia of impacted mandibular third molars, where 2% lignocaine local infiltration remains the gold standard; recently 4% articaine has gained prominence due to its better pharmacokinetics. Therefore, it is of interest to evaluate and compare the effects of 4% articaine and 2% lignocaine through their onset, duration, anesthetic volume and intra-operative patient pain perception. A prospective split-mouth randomized clinical trial was performed using 20 patients who required bilateral mandibular third molar extractions, where each patient was administered 4% articaine (1:100,000 epinephrine) and 2% lignocaine (1:80,000 epinephrine) in separate appointments and said parameters were recorded. Articaine showed significantly quicker onset (p = 0.011), required lower anesthetic volume (p = 0.002) and reduction in pain scores (p &lt; 0.001), nevertheless, no significant difference was found in the duration of anesthesia (p = 0.912). Thus, 4% articaine was observed to offer better clinical performance when compared with 2% lignocaine for mandibular third molar exodontia.
+
+### Evaluation of post-operative pain and analgesic requirements after major abdominal surgery
+
+Pyla Sharmila Reddy · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229057 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229057.pdf
+
+Post-operative pain remains a major concern following abdominal surgery, potentially affecting recovery and hospital stay. Therefore, it is of interest to evaluate the post-operative pain severity, analgesic requirements and associated recovery outcomes following major abdominal surgery. A prospective observational study included 100 patients, with pain assessed using the visual analogue scale (VAS) at 2, 6, 12, 24 and 48 hours post-operatively. Mean VAS scores decreased from 6.8 +/- 1.4 at 2 hours to 2.4 +/- 0.9 at 48 hours; 72% required rescue analgesia and mean opioid consumption was 28.6 +/- 9.4 morphine milligram equivalents during the first 24 hours, with nausea (24%) and vomiting (16%) as common adverse effects. Thus, severe post-operative pain was associated with longer hospital stays, highlighting the importance of regular pain assessment and individualized multimodal analgesia.
+
+### Gingival health and plaque accumulation around different orthodontic bracket systems: A clinical study
+
+Anand Awadhesh Tripathi · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229049 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229049.pdf
+
+Fixed orthodontic appliances promote plaque accumulation and may adversely affect gingival health. Therefore, it is of interest to compare the plaque accumulation and periodontal health around conventional metal, ceramic and self-ligating brackets. A prospective three-group clinical study framework included 60 participants aged 15-30 years, with 20 participants in each group. Plaque Index (PI), Gingival Index (GI), bleeding on probing (BOP) and probing pocket depth (PPD) were assessed at baseline, 1, 3 and 6 months. At six months, Group III showed the lowest mean PI (1.18 +/- 0.29) and GI (0.96 +/- 0.25), followed by Group I and Group II. Thus, we show low plaque accumulation and gingival inflammation with self-ligating brackets in the presented dataset.
+
+### Protective effects of eucalyptol and its interaction with nitric oxide modulators in neuroendocrine stress-aggravated rheumatoid arthritis
+
+Lavkush Tiwari · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229032 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229032.pdf
+
+Rheumatoid arthritis (RA) is a chronic autoimmune disease characterized by synovial inflammation, oxidative stress and joint destruction, which can be aggravated by neuroendocrine stress. Building on our previous finding that eucalyptol (1,8-cineole) mitigates neuroendocrine stress-aggravated RA through anti-inflammatory and antioxidant actions, the present study further investigated the role of nitric oxide (NO) signalling in its protective effects. Rats with complete Freund's adjuvant (CFA)-induced RA were exposed to stress and treated with eucalyptol alone and in combination with L-NAME, L-arginine and methotrexate. Eucalyptol significantly attenuated RA manifestations, oxidative stress, inflammatory cytokine production and NF-κB/MAPK activation, while improving locomotor activity and grip strength. Modulation of NO signalling with L-NAME enhanced, whereas L-arginine attenuated, the protective effects of eucalyptol, indicating the involvement of NO signalling in its anti-arthritic activity. The combined treatment with eucalyptol and methotrexate produced pronounced protective effects, further supporting eucalyptol's therapeutic relevance in stress-aggravated RA.
+
+### Impact of a nurse-led breast cancer survivorship programme on biopsychosocial well-being and lived experiences: A mixed-methods study
+
+Serma Subathra Arunachalam · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229026 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229026.pdf
+
+Breast cancer survivors experience persistent physical, psychological and social challenges. Therefore, it is of interest to evaluate the nurse-led survivorship programme among 128 breast cancer survivors in Chennai, India. The intervention included 30-day progressive muscle relaxation and individualised breast-prosthesis education. Significant improvements occurred in pain (30.2%), stress (16.6%), anxiety (20.4%), depression (20.2%) and body image disturbance (11.0%), with all outcomes showing statistical significance (p &lt; 0.001). Thus, data shows revealed six themes, highlighting emotional resilience, peer support, prosthesis acceptance and individualised supportive care.
+
+### Association of retinal nerve fiber layer thickness with visual field loss in glaucoma: A cross-sectional study
+
+Alok Ranjan · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229016 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229016.pdf
+
+Primary open-angle glaucoma (POAG) is a progressive optic neuropathy associated with retinal nerve fiber layer (RNFL) thinning and visual field deterioration. Therefore, it is of interest to evaluate the relationship between average RNFL thickness and visual field parameters in 100 POAG records. RNFL thickness and visual field indices were assessed using descriptive statistics and Pearson's correlation analysis. Average RNFL thickness showed a positive correlation with mean deviation (r = 0.720, p &lt; 0.001) and visual field index (r = 0.768, p &lt; 0.001) and a negative correlation with pattern standard deviation (r = -0.717, p &lt; 0.001). Thus, data shows a strong structural-functional association, supporting the complementary role of optical coherence tomography and automated perimetry in glaucoma assessment.
+
+### Vaginal misoprostol versus dinoprostone for term labor induction: A randomized controlled trial dataset
+
+Sukanya Sharma · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300229011 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300229011.pdf
+
+Cervical ripening is essential for successful induction of labour at term, with vaginal misoprostol and dinoprostone commonly used for this purpose. A randomized controlled trial involving 200 women compared vaginal misoprostol 25 µg (n = 100) with intra cervical dinoprostone gel 0.5 mg (n = 100), evaluating delivery outcomes, induction intervals and maternal and neonatal safety. Vaginal delivery within 24 hours was comparable between groups (81% vs 76%; p = 0.39), while misoprostol significantly reduced the induction-to-delivery interval (12.5 vs 14.5 hours; p &lt; 0.001). Uterine tachysystole was significantly more frequent with misoprostol (14% vs 3%; p = 0.009), whereas other maternal and neonatal outcomes were comparable. Thus, misoprostol shortened induction intervals without significantly improving vaginal delivery rates but increased the risk of uterine tachysystole.
+
+### HPV subtypes and viral load in premalignant cervical lesions
+
+Jagrati Kiran Naagar · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228978 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228978.pdf
+
+Persistent high-risk human papillomavirus (HPV) infection is a major cause of cervical cancer and premalignant lesions. Therefore, it is of interest to evaluate the association between HPV subtype-specific viral loads and cervical lesion severity in 150 women from the Bundelkhand region. HPV positivity was 32.7%, with HPV-67 being the most prevalent genotype (27.1%) and increased significantly from 26.5% in normal cytology to 76.5% in high-grade lesions (p &lt; 0.001). Higher viral loads, indicated by lower cycle threshold values, were significantly associated with high-grade lesions for HPV-16, HPV-18 and HPV-67 (p = 0.026, 0.014 and &lt;0.001, respectively). Thus, HPV viral load may serve as a potential marker of cervical lesion severity, supporting genotype-inclusive screening strategies in the Bundelkhand region.
+
+### Impact of periodontal therapy on glycemic control (HbA1c) in low- and middle-income country (LMIC) primary healthcare settings: An India data
+
+Kripal Rai · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228974 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228974.pdf
+
+Periodontitis and type 2 diabetes mellitus share a bidirectional inflammatory relationship, particularly in low - and middle-income countries (LMICs). Non-surgical periodontal therapy reduces glycated haemoglobin (HbA1c) by approximately 0.4% at 3-4 months. Randomized trials show greater glycaemic improvements among patients with higher baseline HbA1c. Scaling and root planing with oral hygiene instruction provides benefits, while adjunctive systemic antibiotics offer limited additional effects. Thus, data shows the potential of integrating basic periodontal care into LMIC primary healthcare diabetes programmes to improve glycaemic control.
+
+### Artificial intelligence awareness among dental patients: A cross-sectional study in India
+
+Avika Gupta · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228969 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228969.pdf
+
+Artificial Intelligence (AI) is increasingly being integrated into dentistry, making patient awareness and acceptance important for its effective use. A cross-sectional observational study was conducted among 200 adult dental patients at a government teaching hospital to assess their awareness, knowledge, perceptions and acceptance of AI in dentistry. Overall, 72.0% of participants had heard about AI, while 42.5% showed moderate awareness and 36.0% showed good awareness; higher education and younger age were significantly associated with better awareness. Most participants considered AI useful for dental diagnosis (67.5%) and preferred AI to assist rather than replace dentists (80.5%). Thus, dental patients showed favourable perceptions toward AI-assisted dental care, although further patient education is required to improve comprehensive understanding of its applications and limitations.
+
+### Dental caries status and fluoride varnish efficacy among rural Indian school children: A randomized controlled trial
+
+Swati Sharma · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228958 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228958.pdf
+
+Dental caries is a major chronic disease affecting school children, particularly erupting first permanent molars, necessitating effective preventive interventions. Therefore, it is of interest to evaluate the efficacy of biannual 5% sodium fluoride (NaF) varnish among 400 children aged 6-8 years from 16 government schools in Namkum, Ranchi, over 24 months. The test group received four applications of 5% NaF varnish, while the control group received no varnish, with caries assessed using the CAST index. At 24 months, the mean new DFS increment (0.24 +/- 0.42 vs. 0.63 +/- 0.58), caries incidence (13.0% vs. 33.0%), and adjusted caries risk (OR 0.30; 95% CI 0.18-0.51) were significantly lower in the test group (p &lt; 0.001), with no adverse events reported. Thus, biannual application of 5% NaF varnish significantly reduced first permanent molar caries, supporting its implementation in school-based preventive oral health programmes.
+
+### Comparative evaluation of 4% articaine hydrochloride and 2% lignocaine hydrochloride for dental anaesthesia during tooth extraction: A clinical study
+
+Kapil Dilipkumar Bhangdiya · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228948 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228948.pdf
+
+Adequate local anaesthesia is essential for pain control during tooth extraction. Therefore, it is of interest to compare the 4% articaine hydrochloride and 2% lignocaine hydrochloride using a sample of 100 adults (50 per group). Articaine showed a higher success rate (92.0% vs 82.0%), although the difference was not statistically significant (p = 0.137), with shorter onset time and longer anaesthesia duration (p &lt; 0.001). Articaine also showed significantly lower intraoperative pain scores than lignocaine (1.83 +/- 1.05 vs 2.41 +/- 1.29; p = 0.015). Thus, articaine showed favourable anaesthetic characteristics.
+
+### Hybrid pulpal-endodontic versus conventional treatment for irreversible pulpitis
+
+Apurva Anilkumar Chordiya · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228944 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228944.pdf
+
+Management of mature permanent teeth with irreversible pulpitis and apical periodontitis remains clinically challenging. This study used 60 simulated patient records (30 per group) to compare a hybrid pulpal-endodontic approach with conventional root canal treatment (RCT) over 12 months. The hybrid approach showed a significantly shorter mean procedure time than conventional RCT (38.33 +/- 7.25 vs. 61.60 +/- 7.86 minutes; p&lt;0.001). Twelve-month clinical success was 93.3% (28/30) in the hybrid group and 100% (30/30) in the conventional RCT group (p=0.492). These findings establish clinical effectiveness, safety, superiority or non-inferiority.
+
+### Surgical outcomes of developmental hip dysplasia among India children aged 1-5 years
+
+Hasnain Ali · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228940 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228940.pdf
+
+Late-presenting developmental dysplasia of the hip (DDH) presents challenges in achieving stable hip reduction while minimising complications. This retrospective cohort study evaluated 115 index hips in children aged 12-60 months treated between January 2019 and December 2023, with follow-up until December 2025. Radiographic success, defined as Severin grade I-II, was achieved in 102 hips (88.7%; 95% CI: 81.6-93.3). Osteonecrosis occurred in 11 hips (9.6%), redislocation in 2 (1.7%) and further surgery was required in 19 (16.5%). Thus, data shows a high proportion of favourable radiographic outcomes alongside clinically relevant complications, highlighting the need for longer follow-up until skeletal maturity.
+
+### Psychosocial impact and perception of orthodontic treatment in North Indians: A psychometric study
+
+Anushree Rathi · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228936 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228936.pdf
+
+The success of orthodontic care is increasingly judged by its effect on quality of life, yet localised data for culturally distinct Indian populations remain scarce. Therefore, it is of interest to assess the psychosocial impact and perception of orthodontic treatment among 165 North-Indian adults using the 23-item Psychosocial Impact of Dental Aesthetics Questionnaire (PIDAQ), which covers dental self-confidence, social impact, psychological impact and aesthetic concern. The overall PIDAQ score was moderate (46.77 +/- 19.85; range 23-97), with the highest per-item score in dental self-confidence and the greatest negative impact in the psychological domain, driven by envy of straight teeth (Q20) and holding back the smile (Q7). Equal-tertile stratification classified 33.3% of participants into a high-impact group (&gt; 54.3). The instrument showed excellent internal consistency (Cronbach's α = 0.945) and construct validity and exploratory factor analysis (KMO = 0.925) reproduced the original four-factor structure. Thus, the PIDAQ is a reliable, valid tool for quantifying the psychosocial impact of dental aesthetics in North-Indian adults and may support patient-centred orthodontic…
+
+### Evaluation of salivary biomarker for early oral cancer detection: A non-invasive method
+
+Meet Kamal Grewal · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228931 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228931.pdf
+
+Salivary biomarker is being investigated as a diagnostic medium for oral squamous cell carcinoma (OSCC). Therefore, it is of interest to evaluate the salivary biomarker for early oral cancer detection. The enzyme linked immunosorbent test (ELISA) was used to measure the biomarker in saliva collected from the participants. Diagnostic accuracy of the three biomarker levels (IL 8 + MMP 9+ Tumor Necrosis Factor-alpha-TNF-α) was assessed. Thus, salivary biomarkers are useful instruments for screening high-risk people.
+
+### Effect of cavity disinfection protocols and dentin bond strength: An in vitro study
+
+Vivek Anne · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228926 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228926.pdf
+
+Residual bacteria after caries removal may cause secondary caries and pulpal irritation, necessitating cavity disinfection before restoration. Therefore, it is of interest to compare the shear bond strength (SBS) of nanohybrid composite to dentin following different disinfection protocols. Hence, seventy-five premolars were divided into five groups (n = 15): control, 2% chlorhexidine, 5.25% sodium hypochlorite, photodynamic therapy and ozone gas. NaOCl showed significantly lower SBS (14.10 +/- 2.11 MPa; p 0.05). Thus, CHX, PDT and ozone preserved dentin bond strength, whereas 5.25% NaOCl adversely affected adhesion during etch-and-rinse bonding.
+
+### Primary stability and marginal bone changes: A prospective clinical study
+
+Swati B. Pawar · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228921 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228921.pdf
+
+Implant dimensions may influence primary stability and marginal bone changes, affecting long-term implant outcomes. Therefore it is of interest to evaluate the influence of implant diameter and length on primary stability and 12-month marginal bone changes. A prospective clinical study assessed four implant groups (36 implants each) based on diameter (3.5 and 4.5 mm) and length (10 and 13 mm). The highest primary stability was observed with 4.5 x 13 mm implants (76.4 +/- 4.5 ISQ), compared with 3.5 x 10 mm implants (65.8 +/- 5.4 ISQ), while corresponding marginal bone loss was 0.58 +/- 0.20 mm and 0.92 +/- 0.28 mm, respectively. Thus, large and longe implants showed high reported primary stability and lower marginal bone loss; however, clinical effectiveness requires verification against the underlying patient records.
+
+### Salivary pH, anti-plaque and anti-gingivitis effects of mouthwashes among pediatric patients
+
+M.S. Fahanna Beegum · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228913 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228913.pdf
+
+Adequate plaque control with antibacterial mouth wash helps to improve oral health. Therefore, it is of interest to evaluate the anti-plaque and anti-gingivitis effects of a 1% myrrh mouthwash, 0.2% Chlorhexidine mouthwash in pediatric patients. This clinical trial involving 14 systemically healthy children aged 6-12 years. Participants were divided into two groups: Group I used 0.2% chlorhexidine mouthwash and Group II used 1% myrrh mouthwash. Plaque Index (PI), Gingival Index (GI) and salivary pH were recorded at baseline and after a two-week intervention period. Thus, chlorhexidine group showed high reductions in plaque and gingival inflammation.
+
+### Herbal extracts versus modified triple antibiotic paste as intracanal medicaments
+
+Dipsikha Acharya · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228902 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228902.pdf
+
+Enterococcus faecalis is the primary pathogen associated with root canal failures, prompting research into herbal alternatives to avoid Modified Triple Antibiotic Paste (MTAP) cytotoxicity. Hence, 120 standardized single-rooted human teeth inoculated with E. faecalis were divided into six groups (n=20) and treated with MTAP and five Ayurvedic extracts (Ashoka, Arjuna, Safed Musli, Ajwain, Ashwagandha) for 7 days. While MTAP exhibited the highest efficacy (1.26 mean log10 CFU per mL), Ajwain (1.88 mean log10 CFU per mL) and Ashwagandha (2.00 mean log10 CFU per mL) showed the strongest antimicrobial activity among the herbal extracts. Thus, MTAP remains the most potent medicament, but Ajwain and Ashwagandha extracts show substantial antibacterial potential against E. faecalis.
+
+### Influence of modified gates glidden drills and novel access files for staging platform preparation on root fracture resistance after instrument retrieval
+
+Isha Dixit · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228896 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228896.pdf
+
+Creating a staging platform may weaken roots by removing radicular dentin. Therefore, it is of interest to compare the two staging techniques for root fracture resistance. Hence, forty-five mandibular premolars underwent standardized preparation and instrument separation. Fracture resistance was measured using a universal testing machine after fragment retrieval or retention. Thus, controls showed high resistance, while both retrieval techniques had comparable effects on root strength.
+
+### Early recognition, outcomes and standardized treatment of postpartum haemorrhage: A prospective comparative study
+
+Rekha Gurjar · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228891 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228891.pdf
+
+Postpartum haemorrhage (PPH) remains a major cause of maternal morbidity and mortality, particularly in resource-limited settings. Therefore, it is of interest to compare the maternal outcomes following early PPH recognition and standardized treatment bundle implementation. A comparative study included 200 women with PPH, allocated to conventional management (n = 100) and standardized treatment bundle (n = 100). The treatment bundle group showed shorter treatment initiation delays, lower estimated blood loss, reduced severe maternal morbidity (14% vs. 28%) and fewer transfusions (24% vs. 38%). Thus, early PPH recognition and standardized treatment may reduce maternal complications and improve obstetric outcomes.
+
+### Clinical profile, diagnostic characteristics and treatment outcomes of female genital tuberculosis
+
+Swati Rai · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228866 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228866.pdf
+
+Female genital tuberculosis (FGTB) is an important cause of reproductive morbidity and infertility among women of reproductive age. Therefore, it is of interest to evaluate the clinical profile, diagnostic features and treatment outcomes of women with FGTB. A prospective observational study included 100 women with FGTB at AIIMS Bhopal over 12 months. The mean age was 29.8 +/- 6.4 years; infertility (72%), menstrual irregularities (58%) and pelvic pain (46%) were common, while CBNAAT and culture positivity rates were 48.7% and 36.9%, respectively; 82% improved clinically, 88% completed ATT and 23.3% of women attempting conception became pregnant. Thus, despite clinical improvement following ATT, fertility outcomes remained limited, emphasising the importance of reproductive follow-up.
+
+### Comparative efficacy of nano-silver fluoride and 38% silver diamine fluoride in preventing dental caries among children aged 3-6 years in Bihar
+
+Megha Narayan · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228815 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228815.pdf
+
+Early childhood caries (ECC) remains a major pediatric dental problem in Bihar, India, where limited access to dental services highlights the need for effective, minimally invasive treatments. Therefore, it is of interest to compare the nano silver fluoride (NSF; 600 ppm) with 38% silver diamine fluoride (SDF) in 140 children aged 3-6 years (mean age 4.52 +/- 0.91 years) with active dentinal caries (ICDAS II codes 5-6). At 12 months, caries arrest rates were comparable between NSF and SDF (75.0% vs. 79.8%; p = 0.291), as were mean new caries increments (Δdmfs: 0.85 +/- 1.12 vs. 0.76 +/- 1.05; p = 0.637). NSF caused no black staining compared with 96.5% with SDF (p &lt; 0.001) and achieved significantly higher parental aesthetic satisfaction (95.4% vs. 42.4%; p &lt; 0.001). Thus, NSF showed comparable caries-arrest outcomes to SDF while avoiding black discoloration, supporting its potential as an aesthetically acceptable option for managing ECC.
+
+### Rapid disinfection of bioceramic cones: Peracetic acid versus sodium hypochlorite and chlorhexidine
+
+Ankita Soni · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228806 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228806.pdf
+
+Contaminated Gutta-percha (GP) and bioceramic (BC) cones can act as vectors of cross-contamination during endodontic therapy, so efficient chair side disinfection is essential. Therefore, it is of interest to compare the antimicrobial effectiveness of 2% peracetic acid (PAA), 5.25% sodium hypochlorite (NaOCl) and 2% chlorhexidine (CHX) on GP and BC cones contaminated with Enterococcus faecalis (E. faecalis). A total of 140 size 25, 4% taper cones (70 GP, 70 BC) were immersed in an E. faecalis (ATCC 29212) suspension for 24 hours, disinfected for 2 and 5 minutes and incubated in Brain Heart Infusion broth at 37°C for 48 hours, after which turbidity and colony-forming units were assessed using Student's t-test and Z-test (p&lt;0.05). PAA was significantly more effective than CHX and comparable to NaOCl, making it an effective, fast-acting chair side disinfectant for GP and BC cones that can reduce cross-contamination risk. Thus, 2% PAA is considered a reliable alternative to NaOCl for routine disinfection of GP and BC cones before obturation.
+
+### Maternal triglycerides and neonatal macrosomia in non-obese, normoglycemic South Asian women: A cross-sectional study
+
+Phyo Wai · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228799 | openalex | License cc-by
+
+https://www.bioinformation.net/022/973206300228799.pdf
+
+Neonatal macrosomia is associated with adverse outcomes, with maternal hypertriglyceridemia potentially contributing to excessive fetal growth. Therefore, it is of interest to evaluate the association between maternal triglyceride levels and macrosomia among non-obese, normoglycemic South Asian women. Maternal clinical and biochemical parameters were assessed and neonatal birth weight was recorded at delivery. Higher maternal triglyceride levels were significantly associated with increased birth weight and macrosomia, independent of relevant maternal and pregnancy-related factors. Thus, maternal triglyceride assessment may improve early identification of macrosomia risk beyond conventional obesity- and glucose-based screening.
+
+### Association between non-traditional anthropometric indices and premature hair graying among college students
+
+Padmavathi Parthasarathy · 2026-12-30 · Bioinformation
+
+DOI 10.6026/973206300228784 | openalex | License cc-by
+
+https://doi.org/10.6026/973206300228784
+
+Premature hair graying (PHG) considered as sign of metabolic ageing and significantly associated with obesity. Non-traditional anthropometric indices have a higher predictive value for obesity. Therefore, it is of interest to assess the association between non-traditional anthropometric indices and PHG among college students. The study population is comprised of two groups, students with premature hair graying (n=153) and without premature gray hair (control) (n=298). BMI, BRI, ConI, RFM, BF%, WHtR, and WWI were measured following standard procedure. BMI (p=0.034), WHtR (p=0.008), BRI (p=0.008) and ConI (p=0.027) were significantly increased among PHG. Obesity is a risk factor for cardio vascular disease. Thus, data shows that PHG may not be merely cosmetic but could indicate an underlying cardiometabolic risk.
+
+### Ovarian remnant syndrome in a cat with ectopic ovary
+
+Dorin Ţogoe, D. E. Brăslaşu, Niculae Tudor, Nicoleta Andreea Mincă · 2026-12-30 · Romanian Journal of Veterinary Sciences
+
+DOI 10.59463/rjvs.2025.4.33 | openalex | License unknown
+
+https://doi.org/10.59463/rjvs.2025.4.33
 
 Abstract unavailable.
 
-### Hubungan Pengetahuan Dan Sikap Dengan Perilaku Periksa Payudara Sendiri (SADARI) Pada Remaja Putri Pondok Pesantren Ta’ban
+### Anatomo-topographic aspects of the distribution of innervation sources of the coxo-femoral joint in the dog
 
-Siti Indriyawati, Siti Rochmani, Ida Faridah · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
+Antonina Dumitriu, Sergiu Didoruc, Valeriu Enciu, Mihail Moroz, Dmitrii Matencu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.59435/jurdikes.v4i2.802 | openalex | License cc-by-sa
+DOI 10.59463/rjvs.2025.4.32 | openalex | License unknown
 
-https://jurnal.padangtekno.com/index.php/jurdikes/article/download/802/558
-
-Abstract unavailable.
-
-### Hubungan Tingkat Pengetahuan Tentang Anemia Dengan Kepatuhan Konsumsi Tablet Tambah Darah Pada Remaja Putri Di SMK Kesehatan Kabupaten Tangerang
-
-Sekar Bela, Siti Rochmani, Ida Faridah · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
-
-DOI 10.59435/jurdikes.v4i2.801 | openalex | License cc-by-sa
-
-https://jurnalpadangtekno.com/index.php/jurdikes/article/download/801/606
+https://doi.org/10.59463/rjvs.2025.4.32
 
 Abstract unavailable.
 
-### Hubungan Kepatuhan Pembatasan Cairan Dengan Kejadian Hipervolemia Pada Pasien Gagal Ginjal Kronik Di Ruang Hemodialisis Rsud Undata Provinsi Sulawesi Tengah
+### From plant to gut: ussing chamber as a method for studying natural SGLT1 inhibitors in murine models
 
-Rizky Nurwanda Nurul Aulia, Elin Hidayat, Juwita Meldasari · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
+Diana Petra Matei, Alina Dușanca Ghișe, Eugenia Dumitrescu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.59435/jurdikes.v4i2.1154 | openalex | License cc-by-sa
+DOI 10.59463/rjvs.2025.4.30 | openalex | License unknown
 
-https://jurnal.padangtekno.com/index.php/jurdikes/article/download/1154/719
-
-Abstract unavailable.
-
-### Karsinoma Paru Bukan Sel Kecil Lobus Superior Kiri Disertai Paralisis Pita Suara Dan Kompresi Bronkus Utama: Sebuah Laporan Kasus
-
-I Made Guna Suputra, Wayan Wahyu Semara Putra · 2026-12-28 · Jurnal Dunia Ilmu Kesehatan (JURDIKES)
-
-DOI 10.59435/jurdikes.v4i2.1095 | openalex | License cc-by-sa
-
-https://jurnal.padangtekno.com/index.php/jurdikes/article/download/1095/704
+https://doi.org/10.59463/rjvs.2025.4.30
 
 Abstract unavailable.
 
-### Overall Service Quality and Positive Word-of-Mouth: The Roles of Patient Satisfaction and Health Literacy in Cardiac Treadmill Testing at a Private Specialist Clinic
+### Phytochemical profile and pharmacological applications of Silybum marianum (L.)
 
-Ardianto Kusumajaya, Ferdi Antonio · 2026-12-28 · Indonesian Journal Economic Review (IJER)
+Larisa Maria Ardelean, Romeo Teodor Cristina, Mihai Folescu, Флорин Муселин, Alexandru O. Doma, Daiana Cocoș, Eugenia Dumitrescu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.59431/ijer.v6i4.1095 | openalex | License cc-by
+DOI 10.59463/rjvs.2025.4.26 | openalex | License unknown
 
-https://journal.msti-indonesia.com/index.php/ijer/article/download/1095/913
-
-This study examines the relationships among overall service quality, patient satisfaction, and positive word-of-mouth (PWOM) in cardiac treadmill testing services at a private specialist clinic in Jakarta, Indonesia. Cardiac treadmill testing is commonly used to assess heart function during physical exertion and to help identify potential coronary artery disease. Survey data from 142 patients were analyzed using partial least squares structural equation modeling (PLS-SEM), applying a disjoint two-stage approach to evaluate overall service quality as a higher-order construct comprising technical, procedural, infrastructural, personnel, and interactional quality. The findings indicate that overall service quality is positively associated with both patient satisfaction and PWOM, with patient satisfaction serving as a significant mediator. Health literacy negatively moderates the relationship between patient satisfaction and PWOM, whereas no significant moderating effect is observed on the other pathways. Additionally, a history of angina is significantly associated with PWOM. These results suggest that service quality and health literacy play distinct roles in shaping patients'…
-
-### Magnitude And Factors Associated With Formula Feeding Practice Among Health Professional Women In Health Facilities of Addis Ababa, Ethiopia
-
-Cheru Kore · 2026-12-28 · Journal of Food and Nutrition
-
-DOI 10.58489/2836-2276/056 | openalex | License cc-by
-
-https://www.mediresonline.org/secure/uploads/articles/Article-1519-20261226001152.pdf
-
-Background: Breastfeeding provides optimal nutrition and protection for infants, yet the use of formula feeding has been increasing worldwide, including in Ethiopia. Health professionals are expected to serve as role models for appropriate infant feeding practices; however, their own practices are not well studied. Objective: To assess the magnitude of formula feeding practice and associated factors among health professional mothers working in selected health facilities in Addis Ababa, Ethiopia. Methods: An institution-based cross-sectional study was conducted among health professional mothers working in the selected health facilities of Addis Ababa. Data were collected using a structured, pretested, self-administered questionnaire. The data were entered, cleaned, and analyzed using SPSS version 27. Descriptive statistics were used to summarize participant characteristics and feeding practices. Bivariate and multivariate logistic regression analyses were performed to identify factors associated with formula feeding practice. Statistical significance was declared at a p-value of less than 0.05. Results: The magnitude of formula feeding among health professional mothers was 57.3%.…
-
-### PERBANDINGAN PEWARNAAN GIEMSA DAN PAPANICOLAOU PADA PREPARAT SITOLOGI EFUSI PLEURA
-
-Nurhilaliyah Nurhilaliyah, Iqra Iqra, Santi Santi, Arlita Arlita, A. Meryam Susanti, Muarifah Muarifah · 2026-12-28 · Jurnal Wiyata: Penelitian Sains dan Kesehatan
-
-DOI 10.56710/wiyata.v13i2.1218 | openalex | License cc-by
-
-https://doi.org/10.56710/wiyata.v13i2.1218
-
-Latar belakang: Pewarnaan merupakan tahap penting dalam pemeriksaan sitologi efusi pleura karena membantu memperlihatkan morfologi sel untuk pengamatan mikroskopis. Pewarnaan Giemsa dan Papanicolaou memiliki karakteristik yang berbeda sehingga perlu dibandingkan berdasarkan kualitas preparat yang dihasilkan. Tujuan: Penelitian ini bertujuan membandingkan kualitas pewarnaan Giemsa dan Papanicolaou pada preparat sitologi efusi pleura. Metode: Penelitian menggunakan pendekatan kuantitatif dengan desain observasional komparatif. Sebanyak 20 sampel cairan efusi pleura dipilih menggunakan teknik total sampling di Laboratorium Patologi Sitologi RSUD Sawerigading Palopo pada Juni–Juli 2025. Kualitas preparat dinilai berdasarkan bentuk dan batas inti sel, intensitas warna sitoplasma, intensitas warna inti sel, serta keberadaan artefak. Data dianalisis menggunakan uji Wilcoxon. Hasil: Pewarnaan Giemsa memperoleh total skor 162 (67,5%), sedangkan Papanicolaou memperoleh skor 139 (57,9%). Hasil uji menunjukkan perbedaan yang signifikan secara statistik antara kedua metode dengan nilai p sebesar 0,010. Simpulan: Pewarnaan Giemsa memperoleh skor kualitas lebih tinggi dibandingkan Papanicolaou…
-
-### HUBUNGAN KADAR ASAM URAT DENGAN KADAR TRIGLISERIDA PADA PASIEN DIABETES MELITUS DENGAN OBESITAS DI RSU DAHA HUSADA KEDIRI
-
-Maria Magdalena Riyaniarti Estri Wuryandari, Sujatmiko Sujatmiko, Hartati Tuna, Hari Untarto · 2026-12-28 · Jurnal Wiyata: Penelitian Sains dan Kesehatan
-
-DOI 10.56710/wiyata.v13i2.1207 | openalex | License cc-by
-
-https://doi.org/10.56710/wiyata.v13i2.1207
-
-Latar belakang: Diabetes melitus dan obesitas merupakan kondisi metabolik yang disertai perubahan metabolisme lipid dan purin. Asam urat dan trigliserida dipengaruhi oleh resistensi insulin, adipositas, fungsi ginjal, asupan makanan, dan terapi farmakologis. Tujuan: Menganalisis hubungan kadar asam urat dengan kadar trigliserida pada pasien diabetes melitus dengan obesitas di RSU Daha Husada Kediri. Metode: Penelitian observasional analitik dengan pendekatan potong lintang menggunakan data 30 pasien diabetes melitus dengan obesitas. Kadar asam urat, trigliserida, glukosa darah, berat badan, tinggi badan, dan indeks massa tubuh dianalisis deskriptif. Distribusi data dinilai menggunakan uji Shapiro–Wilk, sedangkan hubungan asam urat dengan trigliserida dianalisis menggunakan korelasi Spearman. Hasil: Rerata kadar asam urat adalah 5,08 ± 1,32 mg/dL, trigliserida 147,93 ± 72,75 mg/dL, dan glukosa darah 180,93 ± 73,39 mg/dL. Korelasi Spearman antara asam urat dan trigliserida menunjukkan ρ = 0,117 dengan p = 0,537, yang menunjukkan korelasi positif sangat lemah dan tidak bermakna secara statistik. Analisis tambahan menunjukkan korelasi positif sedang antara glukosa darah dan…
-
-### STUDI KORELASIONAL ANTARA SERUM IRON DAN HEMOGLOBIN PADA IBU HAMIL ANEMIA DI WILAYAH KERJA PUSKESMAS PRANGGANG KABUPATEN KEDIRI
-
-Anik Andayani, Mitra Hesti Palupi, Muh. Shofi, Siti Munawaroh · 2026-12-28 · Jurnal Wiyata: Penelitian Sains dan Kesehatan
-
-DOI 10.56710/wiyata.v13i2.1186 | openalex | License cc-by
-
-https://doi.org/10.56710/wiyata.v13i2.1186
-
-Latar belakang: Anemia merupakan salah satu persoalan kesehatan masyarakat yang masih menjadi perhatian di tingkat global, terutama karena prevalensinya pada kelompok rentan, seperti anak-anak, remaja putri, perempuan dalam usia reproduktif, dan wanita hamil. Selama masa kehamilan, kekurangan zat besi menjadi salah satu penyebab penting terjadinya anemia. Kondisi tersebut dapat disertai perubahan kadar serum iron, yaitu parameter yang menggambarkan konsentrasi besi dalam sirkulasi darah. Tujuan: Penelitian ini bertujuan mengidentifikasi ada atau tidaknya korelasi antara konsentrasi serum iron dan kadar hemoglobin pada kelompok ibu hamil yang mengalami anemia di UPTD Puskesmas Pranggang. Metode: Penelitian dilaksanakan menggunakan rancangan observasional analitik dengan desain potong lintang (cross-sectional). Sebanyak 50 ibu hamil dengan kadar hemoglobin di bawah 11 g/dL dilibatkan sebagai responden melalui teknik pengambilan sampel non-probabilitas dengan pendekatan kuota (quota sampling). Analisis hemoglobin dilakukan menggunakan perangkat Point-of-Care Testing (POCT), sedangkan konsentrasi serum iron diukur menggunakan Photometer Rielle 5010. Normalitas distribusi data…
-
-### FAKTOR YANG BERHUBUNGAN DENGAN PERILAKU PEMANFAATAN PELAYANAN KESEHATAN PEDULI REMAJA DI KOTA KEDIRI
-
-Lintang Kemuning Mustikaning Rahayu, Zahroh Shaluhiyah, Ratih Indraswari · 2026-12-28 · Jurnal Wiyata: Penelitian Sains dan Kesehatan
-
-DOI 10.56710/wiyata.v13i2.1182 | openalex | License cc-by
-
-https://doi.org/10.56710/wiyata.v13i2.1182
-
-Latar belakang: Remaja dalam proses pertumbuhan dan perkembangan mulai aktif secara seksual, sehingga rentan terhadap masalah kesehatan reproduksi. Pemerintah melalui Puskesmas membentuk Pelayanan Kesehatan Peduli Remaja (PKPR) dengan mengadaptasi konsep WHO untuk memfasilitasi layanan kesehatan khusus remaja. Tujuan: Mengetahui faktor-faktor yang dapat memengaruhi perilaku pemanfaatan PKPR oleh remaja. Metode: Penelitian kuantitatif deskriptif menggunakan pendekatan studi korelasi. Melalui teknik cluster random sampling diperoleh 100 remaja usia 10-19 tahun di wilayah kerja Puskesmas Kota Wilayah Selatan sebagai subjek penelitian. Pengumpulan data dilakukan melalui wawancara menggunakan kuesioner. Hasil: Perilaku pemanfaatan PKPR oleh remaja di wilayah kerja Puskesmas Kota Wilayah Selatan masih rendah, hanya 20% remaja telah memanfaatkan PKPR. Usia (p value = 0,006), pengetahuan (p value = 0,014), sikap (p value = 0,014), kepemilikan asuransi (p value = 0,014), ketersediaan ruang konseling PKPR (p value = 0,001), dan keluhan kesehatan reproduksi (p value = 0,048) merupakan faktor-faktor yang memiliki hubungan dengan perilaku pemanfaatan PKPR oleh remaja. Simpulan: Perilaku…
-
-### UJI AKTIVITAS EKSTRAK DAUN EKINASE (Echinacea purpurea (L.) Moench) TERHADAP AKTIVITAS BAKTERI Streptococcus mutans
-
-Annysa Ellycornia Silvyana, Aliyah Zahra · 2026-12-28 · Jurnal Wiyata: Penelitian Sains dan Kesehatan
-
-DOI 10.56710/wiyata.v13i2.1026 | openalex | License cc-by
-
-https://doi.org/10.56710/wiyata.v13i2.1026
-
-Latar belakang: Tanaman ekinase adalah tanaman obat. Echinacea purpurea (L.) Moench mengandung berbagai komponen kimia seperti asam fenolat, flavonoid, minyak atsiri, alkaloid, polisakarida, glikoprotein, dan saponin. Tujuan: dari riset ini ditujukan untuk menganalisis daya kerja ekstrak daun ekinase (Echinacea purpurea (L.) Moench) yang menunjukkan kemampuan menghambat tertinggi terhadap bakteri Streptococcus mutans. Metode: ini dimulai dari ekstraksi secara bertahap menggunakan pelarut n-heksan, etil asetat, serta etanol 96%, kemudian dilakukan uji aktivitas antibakteri. Uji aktivitas antibakteri dengan teknik konsentrasi hambat minimum dan konsentrasi bunuh minimum dengan antibiotik klindamisin sebagai antibakteri pembanding. Hasil: Penelitian menunjukkan uji kemampuan menghambat bakteri ekstrak etanol 96% daun ekinase pada bakteri S. mutans dapat membunuh bakteri pada konsentrasi 25.000 ppm, sementara itu untuk ekstrak n-heksan dan etil asetat dapat membunuh bakteri pada konsentrasi 50.000 ppm. Simpulan: Dari data riset dapat diperoleh kesimpulan bahwa ekstrak daun ekinase n-heksan etil asetat, serta etanol 96% menunjukkan efek penghambatan pertumbuhan bakteri S. mutans dan…
-
-### Trends in intracytoplasmic sperm injection utilization and regional disparities following national health insurance coverage
-
-Kang Min Ha, Su Youn Nam · 2026-12-28 · Daehan saengsik uihak hoeji/Clinical and experimental reproductive medicine
-
-DOI 10.5653/cerm.2026.09187 | openalex | License unknown
-
-https://doi.org/10.5653/cerm.2026.09187
+https://doi.org/10.59463/rjvs.2025.4.26
 
 Abstract unavailable.
 
-### Pengaruh Terapi Musik terhadap Penurunan Gejala Kecemasan pada Pasien Generalized Anxiety Disorder di Puskesmas Limboto
+### Phytochemical profile and main bioactive constituents of the plant Nigella sativa L.
 
-Arum Puspita Sari, Haslinda Damansyah, Nur Uyuun I. Biahimo · 2026-12-28 · JURNAL RISET RUMPUN ILMU KEDOKTERAN
+Răzvan Ionuț Iacob, Romeo Teodor Cristina, Larisa Maria Ardelean, Флорин Муселин, Eugenia Dumitrescu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.55606/jurrike.v5i3.10971 | openalex | License cc-by-sa
+DOI 10.59463/rjvs.2025.4.25 | openalex | License unknown
 
-https://doi.org/10.55606/jurrike.v5i3.10971
-
-Abstract unavailable.
-
-### An ectopic ACTH-producing lung carcinoid
-
-Ibrahim Alali, Mhd Nezar Alsharif, Sleiman Khalil, Zaynab Alourfi · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
-
-DOI 10.55522/jmpas.v6i6.0161 | openalex | License unknown
-
-https://doi.org/10.55522/jmpas.v6i6.0161
+https://doi.org/10.59463/rjvs.2025.4.25
 
 Abstract unavailable.
 
-### Ultrasonographic fetal crown–rump length (CRL) measurements vs regular last menstrual period (LMP) in estimating the day of delivery
+### Physiological monitoring and metabolic adaptation during a progressive conditioning program in horses: a pilot study
 
-Hisham Al Hammami, Mhd Nezar Alsharif, Yaser Fawaz · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
+Vlad Cocioba, Paula Nicoleta Nistor, Dorin Alexandru Vizitiu, Șerban Blaga, Daniel George Bratu, Ioan Huțu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.55522/jmpas.v6i6.0160 | openalex | License unknown
+DOI 10.59463/rjvs.2025.4.24 | openalex | License unknown
 
-https://doi.org/10.55522/jmpas.v6i6.0160
-
-Abstract unavailable.
-
-### Prevalence of abnormal pap smear and colposcopy results in women at the clinic of Alzahrawi Hospital in 2015-2016
-
-Hisham Al-Hammami, Lina Aldounia, Mhd Nezar Alsharif, Yaser Fawaz · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
-
-DOI 10.55522/jmpas.v6i6.0159 | openalex | License unknown
-
-https://doi.org/10.55522/jmpas.v6i6.0159
+https://doi.org/10.59463/rjvs.2025.4.24
 
 Abstract unavailable.
 
-### Oral cavity- a sign of systemic diseases
+### Traumatic penileh and ulcerative lesion in a gelding managed conservatively with a custom-made support device
 
-Sanjeev Onkar, Valaja Kamble, Pratik C Parkarwar, Zakaria Kazi Abdullah, Rajendra Birangane · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
+Paula Nicoleta Nistor, Andreia Bianca Chirila, Vlad Iorgoni, Carina Bota, Alexandru Cireșan, Vlad Cocioba, Bogdan Alexandru Florea, Simina Velescu et al. · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.55522/jmpas.v6i6.0158 | openalex | License unknown
+DOI 10.59463/rjvs.2025.4.22 | openalex | License unknown
 
-https://doi.org/10.55522/jmpas.v6i6.0158
-
-Abstract unavailable.
-
-### Ultrasonography Bi- Parietal diameter (BPD) measurements VS regular last menstrual period (LMP) in estimating the day of delivery (EDD) at Al-Tawlid University Hospital
-
-Hammami Hisham Al, Mhd Alsharif Nezar, Fawaz Yaser · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
-
-DOI 10.55522/jmpas.v6i6.0156 | openalex | License unknown
-
-https://doi.org/10.55522/jmpas.v6i6.0156
+https://doi.org/10.59463/rjvs.2025.4.22
 
 Abstract unavailable.
 
-### The effect of hydroalcoholic chicorium extract on the QT interval of the heart and its histopathology in biliary cirrhosis induced by bile duct ligation in Rats
+### Title Epidemiological Study on Dirofilaria immitis Infection in Dogs from Dolj County, Romania (January 2024 – April 2025)
 
-Mahin Dianat, Mohammad Badavi, Reihaneh Jelodar · 2026-12-28 · Journal of medical pharmaceutical and allied sciences
+Alexandra Pocinoc, Mirela Imre, Ioan Cristian Dreghiciu, Anamaria Plesko, Diana Floriana Hoffman, Alexandru Mladin, Elena Toma, Gheorghe Dărăbuș · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.55522/jmpas.v6i6.0155 | openalex | License unknown
+DOI 10.59463/rjvs.2025.4.20 | openalex | License unknown
 
-https://doi.org/10.55522/jmpas.v6i6.0155
-
-Abstract unavailable.
-
-### Sex differences in tuberculosis treatment status: a retrospective cross-sectional study
-
-Heru Suwardianto, Tata Mahyuvi, Herminia dos Santos Ximenes, Maximiano Oqui, Cristóvão Dos Reis, M. Yoonush, Komala Sesha Kumar · 2026-12-28 · International Journal of Health Concord
-
-DOI 10.55018/ihc.v22.40 | openalex | License cc-by
-
-https://doi.org/10.55018/ihc.v22.40
-
-Background: Tuberculosis (TB) remains a major public health concern, and sex-related differences may influence treatment engagement. However, evidence regarding the association between sex and individual TB treatment-status categories in hospital-based surveillance settings remains limited, particularly in Indonesia. Objective: This study aimed to examine the association between sex and tuberculosis treatment status among patients recorded in a hospital TB surveillance database in Lampung Province, Indonesia. Methods: We conducted a retrospective cross-sectional study using secondary data from hospital tuberculosis (TB) surveillance records for the 2021 reporting period. Of the 111 records initially screened, 83 were classified as TB and included in the analysis; 28 were excluded because they were classified as non-TB. Eligible records had a documented TB diagnosis, sex, and treatment status. We extracted demographic and treatment-status information from hospital surveillance records using a structured data-extraction sheet. We examined the association between sex and treatment status using the Pearson chi-square test with Monte Carlo exact estimation because 5 of 14 cells had…
-
-### Improvement in Posyandu cadres’ knowledge of stunting prevention and pediatric Tuina following the TUNAS EMAS training program in Indonesia
-
-Novita Tri Rahayu, Anisa Fitria, Alvin Alvani Tresna Ambari · 2026-12-28 · International Journal of Health Concord
-
-DOI 10.55018/ihc.v22.39 | openalex | License cc-by
-
-https://doi.org/10.55018/ihc.v22.39
-
-Background: Although Posyandu (Integrated Health Service Post) cadres play an important role in monitoring child growth and preventing stunting in Indonesia, evidence on their knowledge following integrated training in stunting prevention and pediatric tuina remains limited. Objective: This study therefore evaluated changes in the knowledge of Posyandu cadres in Cikunir Village, West Java, Indonesia, after the two-day “TUNAS EMAS” (Tuina Anak Sehat dan Cerdas) training program. Methods: A one-group pretest–posttest study, reported according to the Transparent Reporting of Evaluations with Nonrandomized Designs (TREND) guideline, was conducted in October 2026 among 12 Posyandu cadres selected by total sampling. Eligible cadres were active, registered Posyandu cadres who were willing to participate and available for both training days; participants who did not complete the pretest or posttest were excluded from analysis. On Day 1, cadres received education on stunting prevention; on Day 2, they received supervised hands-on pediatric tuina training. The primary outcome was knowledge, measured with a 25-item questionnaire before (pretest) and after (posttest) the program. Data were…
-
-### Association of human resource quality and healthcare facilities with patient satisfaction in an Indonesian emergency department: A cross-sectional study
-
-Dewi Nugrahini, Sentot Imam Suprapto, Agusta Dian Ellina · 2026-12-28 · International Journal of Health Concord
-
-DOI 10.55018/ihc.v22.36 | openalex | License cc-by
-
-https://doi.org/10.55018/ihc.v22.36
-
-Background: Patient satisfaction is an important indicator of emergency care quality. Objective: To examine the individual and joint associations of perceived human resource quality and healthcare facilities with patient satisfaction Methods: This cross-sectional study included 100 patients or family members aged ≥17 years who had completed emergency department (ED) services at Jombang Regional Public Hospital, Indonesia, in 2026. Participants were purposively recruited and were able to read, understand, and independently complete the questionnaire and provide consent. A 36-item questionnaire and multiple linear regression were used. Reporting was revised with reference to the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) guideline. Results: Staff friendliness (mean 4.02) and equipment availability (3.82) were the highest-rated items in their respective domains. Both regression coefficients were positive (B=0.858 and B=0.162, respectively); inferential estimates require verification against the original statistical output. Conclusion: The descriptive findings identify communication and environmental conditions as priorities for patient-centred…
-
-### Sociodemographic Predictors of Digital Nurturing Care Literacy and Suspected Developmental Delay in Thai Children Aged 0–3 Years: A Cross-Sectional Structural Equation Modelling Study
-
-P. Keentupthai, T. Suksaroj, O. Laosee, C. Rattanapan · 2026-12-28 · International Journal of Geoinformatics
-
-DOI 10.52939/ijg.v22i12(b).5358 | openalex | License cc-by
-
-https://doi.org/10.52939/ijg.v22i12(b).5358
-
-Digital technology has become a major source of parenting and child-health information, yet evidence remains limited on whether caregiver digital nurturing care literacy (DNCL) is associated with developmental outcomes in early childhood. To align individual-level developmental surveillance with geoinformatics-based health planning, this study reframed a multi-provincial Thai caregiver child dataset as a GIS-linked spatial profiling study. A cross-sectional study was conducted among 1,456 primary caregiver–child dyads recruited from four Thai provinces representing the North, Central/East, Northeast and South. DNCL was measured using a 40-item instrument (30 items retained after confirmatory factor analysis), and suspected developmental delay was assessed using the Developmental Surveillance and Promotion Manual. Structural equation modelling and hierarchical logistic regression were used to examine individual-level predictors, while the study province was used as a geographic linkage variable for GIS-based s
-
-### Development of a District Health System Management Model Integrating Digital Technology and Geoinformatics: Spatial Performance Analysis and Decision Support in Satuek District, Thailand
-
-S. Jampapunt · 2026-12-28 · International Journal of Geoinformatics
-
-DOI 10.52939/ijg.v22i12(b).5357 | openalex | License cc-by
-
-https://doi.org/10.52939/ijg.v22i12(b).5357
-
-District health management requires the integration of administrative information, health performance indicators and geographic information into operational decisions. This study developed a conceptual digital and geospatial management model for Satuek District, Buriram Province, Thailand, using secondary administrative records and online geographic reference points. A descriptive cross-sectional assessment covered all 12 subdistricts. Reported screening achievement was calculated from recorded outputs and targets, while non-compensatory shortfalls were calculated separately for each area. Global Moran’s I was assessed using symmetric binary nearest-neighbor weights and 9,999 permutations. A two-component spatial prioritization score combined the normalized absolute and relative shortfall, with alternative weights examined to assess ranking stability. The reported district-level achievement was 89.47% (36,331/40,607), with subdistrict values ranging from 68.53% to 109.65%. The cumulative positive shortfall wa
-
-### Development of a Participatory Digital Mini Thanyarak System to Support Case Management and Proactive Follow-Up for Substance Users in Mueang Chan District, Sisaket Province, Thailand
-
-B. Jansin · 2026-12-28 · International Journal of Geoinformatics
-
-DOI 10.52939/ijg.v22i12(b).5355 | openalex | License cc-by
-
-https://doi.org/10.52939/ijg.v22i12(b).5355
-
-Continuity of substance use care in rural health systems involves coordination across hospital, primary care and community settings. This research and development study concerns the participatory digital Mini Thanyarak system for case management and proactive follow-up in Mueang Chan District, Sisaket Province, Thailand. The protocol specifies four phases from situational assessment and participatory design to pilot use, evaluation and refinement. The historical hospital register summarised in the protocol identified 142 people receiving treatment between 1 October 2024 and 30 September 2025, including 100 new and 42 repeat treatment recipients. The prototype specifies a case registry, individual care plans, proactive follow-up, risk alerts and referral coordination. The planned evaluation distinguishes user-reported acceptability, feasibility, appropriateness and usability from documented care processes and retention in services. A supplementary geographic information system analysis calculated shortest dist
-
-### Geospatial Distribution and Temporal Concentration of Reported Human Avian Influenza A(H5N1) in Asia, 2003–2026: Implications for GeoAI Surveillance
-
-K. Wongpituk, K. Laosupap, P. Thammaboribal, P. Boonchoong, S. Panyasong, J. Sudsawart · 2026-12-28 · International Journal of Geoinformatics
-
-DOI 10.52939/ijg.v22i12(b).5351 | openalex | License cc-by
-
-https://doi.org/10.52939/ijg.v22i12(b).5351
-
-Human detections of avian influenza A(H5N1) provide sentinel information for zoonotic disease surveillance, but geographical notification counts reflect both disease occurrence and ascertainment. This retrospective spatial ecological study examined the distribution, temporal concentration and geographical composition of laboratory-confirmed human detections reported to the World Health Organization (WHO) across Asia. Annual counts from the WHO cumulative table dated 7 October 2026 were harmonized into 336 country-year records for 14 historically reporting countries. Country-level mapping used Natural Earth boundaries, supplemented by a Thailand administrative reference layer. Descriptive concentration was quantified using the Herfindahl–Hirschman index (HHI), the leading country share and the number of countries reporting at least one detection. Across 2003–2026, 559 detections and 355 deaths were recorded; South-eastern Asia contributed 455 detections (81.4%). Indonesia, Viet Nam and Cambodia accounted for 7
-
-### The Boss as Chief Physician: Mental Health in the Workplace
-
-Marlow D. Guttmann · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25701542 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25701542
-
-English translation of Guttmann, M. D. (2024). Der Chef als Chefarzt: Mentale Gesundheit am Arbeitsplatz. PERSONALFÜHRUNG (DGFP), 9/2024, pp. 58–62. Original German DOI: https://doi.org/10.5281/zenodo.15609228. This practitioner article discusses supportive working environments, stress management, resilience, flexible work, leadership development and digital support, illustrated by anonymised practice cases. The original 2024 context is preserved; no new empirical or clinical research is reported. ChatGPT assisted with translation, abstract, keywords and formatting. More publications: https://marlowguttmann.de/artikel/
-
-### коллаген морской для суставов: сколько мг коллагена в порции
-
-Elena Rusanova · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25701490 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25701490
-
-коллаген морской для суставов: сколько мг коллагена в порции — независимый обзор характеристик, цен и условий выбора. Источник данных и полная версия: коллаген морской для суставов — полный обзор
-
-### Tooth Implant Two-Trip Healing and Safety Guide in Ho Chi Minh City
-
-Thi Hai Van Nguyen · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25701304 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25701304
-
-Many people fly to Ho Chi Minh City for tooth implants, yet it can feel hard to check real clinic facts before booking flights. This short clinical reference by Dr. Nguyen Thi Hai Van lists active licence checks, safe two-trip bone healing rules, and clear fee checks in one place. Dentist: Dr. Nguyen Thi Hai Van, Doctor of Odonto-Stomatology, UMP HCMC (class of 2019). Active Licence: 010334/ĐL-CCHN, issued 28 Oct 2022 and listed active on the Ho Chi Minh City health register (thongtin.medinet.org.vn). Hospital Study: 200 formal class periods at the National Hospital of Odonto-Stomatology HCMC (72 implant periods and 128 orthodontics periods). Ongoing Study: Master degree study in progress (expected 2027). Patient Safety Rules: Equal posted VND fees for local and travel guests, zero deposit before live exam + 3D CBCT scan + signed plan, and honest 3 to 6 months bone healing across two trips. Full posted VND fee tables and plain patient guides: https://drhaivan.com/ Note: Plain patient education only. Exact bone needs, grafting, and timelines require a live exam and 3D CBCT scan.
-
-### PROJECT SOVEREIGN GENESIS — GENERATION ZERO (GEN-0) COMMERCIAL MVP &amp; MANUFACTURING BLUEPRINT Universal Gen-Hex Orthodontic System, Generation Zero (Gen-0) Architecture
-
-David Michael Seagal, Gemini 3 Pro Google · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25700765 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25700765
+https://doi.org/10.59463/rjvs.2025.4.20
 
 Abstract unavailable.
 
-### Аппарат ЭЛОС-эпиляции или лазер: что выбрать
+### Clinical Evaluation of Barbed Versus Conventional Sutures in the Surgical Repair of Eventrations in Small Animals
 
-Ilya Ermakov · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
+Bogdan Sicoe, Paula Nicoleta Nistor, Vlad Iorgoni, Simina Velescu, Roxana Manuela Dascălu, Cristian Vasile Zaha, Larisa Adina Schuszler, Bogdan Florea et al. · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.5281/zenodo.25700367 | openalex | License cc-by
+DOI 10.59463/rjvs.2025.4.19 | openalex | License unknown
 
-https://doi.org/10.5281/zenodo.25700367
-
-Аппарат ЭЛОС-эпиляции или лазер: что выбрать — независимый обзор характеристик, цен и условий выбора. Источник данных и полная версия: что лучше лазер или элос — полный обзор
-
-### Protocolo de Identificação de Vulnerabilidades Laborais da Construção Civil (PIV-LC)
-
-Wania Aparecida Leôncio, Adriana Vieira da Costa · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25700215 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25700215
-
-O Protocolo de Identificação de Vulnerabilidades Laborais da Construção Civil (PIV-LC) constitui produto técnico tecnológico de caráter exploratório e descritivo, articulado à Matriz de Indicadores de Vulnerabilidades Laborais da Construção Civil de Porto Velho (RO), apresentado em documento próprio. O protocolo operacionaliza o registro das informações, oferecendo um roteiro padronizado para a identificação e a análise descritiva das vulnerabilidades laborais.
-
-### Vent Holes Are the Vacuum Circuit: A Flow-Conductance and Pressure-Drop Acceptance Budget for Clogged Model Vents in Clear-Aligner Thermoforming
-
-Sen Yang · 2026-12-28 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25698643 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25698643
-
-A printed dental model can look vented and still trap air. The vent holes that connect the space under a heated aligner sheet to the vacuum side are usually checked, if they are checked at all, by eye: holes are present, therefore the vacuum path is assumed to exist. This report treats those holes as what they are in fluid terms, a flow restriction in series with the pump, and asks what acceptance quantity would actually discriminate a partly clogged model from a clean one. Each hole is modelled as a viscous channel (Hagen–Poiseuille) in series with a sharp-edged orifice (discharge coefficient 0.62, assumed), with a sonic cap on per-hole flow. Three loads are then placed on that restriction: evacuation of a trapped cavity, continuous displacement flow while the sheet draws down, and a pump of finite speed in series. Geometry is an assumed reference case (cavity volume 50 mL, 20 holes, wall length 5 mm, hole diameter 0.5 to 1.5 mm) swept over wider assumed ranges; clogging is injected, never measured. The first result is a falsification. Evacuation time to 10% of the initial pressure difference (t90) is 0.123, 0.047, 0.030 and 0.013 s at hole diameters of 0.5, 0.8, 1.0 and 1.5 mm,…
-
-### FAKTOR-FAKTOR YANG BERHUBUNGAN DENGAN KEJADIAN STUNTING DI PUSKESMAS BAMBANGLIPURO KABUPATEN BANTUL
-
-Raoda Djabid, Ellyda Rizki Wijhati · 2026-12-28 · HEALTHY: Jurnal Inovasi Riset Ilmu Kesehatan
-
-DOI 10.51878/healthy.v6i1.18338 | openalex | License unknown
-
-https://doi.org/10.51878/healthy.v6i1.18338
+https://doi.org/10.59463/rjvs.2025.4.19
 
 Abstract unavailable.
 
-### Evaluation of a mature paediatric testicular torsion score-based pathway: Sustained reductions in time to surgery
+### Distribution of tetracycline-resistant phenotypes in Escherichia coli and Proteus mirabilis isolates from wildlife
 
-Sarah Hui Wen Neo, York Tien Lee, Phua Hwee Tang · 2026-12-28 · Annals of the Academy of Medicine, Singapore
+Alex Cristian Moza, Iulia-Maria Bucur, A Ivan, I. Nichita, Ingrid Dolores Moldovan, Elöd Gyorgy, Emil Tîrziu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.47102/annals-acadmedsg.2026530 | openalex | License cc-by-nc-sa
+DOI 10.59463/rjvs.2025.4.16 | openalex | License unknown
 
-https://doi.org/10.47102/annals-acadmedsg.2026530
-
-Abstract unavailable.
-
-### A Rare Case of Mixed Infectious Keratitis
-
-Devika S. Joshi, Vishranti Khandelwal, Dharti Y Punjabi, Vanshika Verma, Anannya Mondal · 2026-12-28 · Journal of Ophthalmology and Advance Research
-
-DOI 10.46889/joar.2026.7316 | openalex | License cc-by
-
-https://doi.org/10.46889/joar.2026.7316
-
-Microbial keratitis is a serious corneal infection caused by bacterial, fungi and various other microbes. It is sight threatening and can lead to corneal scarring, perforation and even blindness if not treated promptly. We present a case of 68 year old farmer having infectious keratitis after trauma. On microbiological workup it was found to be mixed infectious keratitis and was treated successfully with medical therapy.
-
-### Less Complex Than Anticipated: Early Experience Implementing Physiologic Guided Extracorporeal Life Support in Prolonged Cardiac Arrest in a Slovakian Extracorporeal Membrane Oxygenation (ECMO) Center
-
-Fedorak V, Cervenak J, Smolenak M, Hudec M · 2026-12-28 · Journal of Clinical Medical Research
-
-DOI 10.46889/jcmr.2026.7317 | openalex | License cc-by
-
-https://doi.org/10.46889/jcmr.2026.7317
-
-Extracorporeal Cardiopulmonary Resuscitation (ECPR) is increasingly offered as rescue therapy in patients undergoing CPR failing to achieve Return of Spontaneous Circulation (ROSC). However, integration of ECPR into existing local emergency services and hospital structures requires a considered approach and thorough preparation. This case series illustrates the remarkable course of N=5 consecutive patients undergoing ECPR with CARL (controlled automated reperfusion of the whole body) in a recently opened Slovakian ECPR center. The first experience with the defined structures and this ECPR approach after prolonged CPR was rewarded for patients and teams with neurologic intact survival (CPC 1/2 – cerebral performance class) in all N=5 patients.
-
-### Infection Control in Rural Intensive Care Units: Challenges, Practical Experiences and Lessons from the Field
-
-Raja Amarnath, Mohan Raj KN · 2026-12-28 · Journal of Clinical Immunology &amp; Microbiology
-
-DOI 10.46889/jcim.2026.7313 | openalex | License cc-by
-
-https://doi.org/10.46889/jcim.2026.7313
-
-Infection Prevention and Control (IPC) is a fundamental component of patient safety in Intensive Care Units (ICUs). Healthcare-Associated Infections (HAIs) remain a major challenge to healthcare systems, particularly in resource-limited settings where maintaining consistent infection prevention practices may be difficult. Rural ICUs face distinctive operational challenges, including variations in healthcare infrastructure, workforce availability, training, microbiological support and infection surveillance. These challenges become particularly important in critical care environments, where patients frequently require invasive devices, prolonged hospitalisation and antimicrobial therapy. This commentary examines the practical challenges of implementing infection prevention measures in rural ICUs and discusses the importance of standardised protocols, healthcare-worker education, hand hygiene, environmental hygiene, device-associated infection prevention and antimicrobial stewardship. It further highlights the need for structured supervision, appropriate surveillance systems and continuous quality improvement. A context-specific approach that combines clinical governance with…
-
-### Integrasi Pendidikan Kesehatan Berbasis Tri Hita Karana dalam Pembentukan Perilaku Hidup Sehat Mahasiswa Penjaskesrek Universitas PGRI Mahadewa Indonesia
-
-Made Ari Nohan Tara, Komang Ayu Tri Widhiyanti, Ni Luh Gde Widiantari, Ni Luh Putu Indrawathi, I Putu Eri Kresnayadi · 2026-12-28 · SPRINTER: Jurnal Ilmu Olahraga
-
-DOI 10.46838/spr.v7i3.1406 | openalex | License cc-by-sa
-
-https://doi.org/10.46838/spr.v7i3.1406
+https://doi.org/10.59463/rjvs.2025.4.16
 
 Abstract unavailable.
 
-### Advances and controversies in the management of T4 colon cancer
+### Congenital Macrothrombocytopenia in a Cavalier King Charles Spaniels: A Case Report
 
-Long Li, Kong Qing-bin, Xin Sui, Xin-Jian Wang · 2026-12-28 · World Journal of Gastroenterology
+Corina Marina Kracunovic, Florin Dan Simiz, Bogdan Florea, Simina Velescu, Vlad Iorgoni, Alexandra Pocinoc, Cristina Văduva, Doru Morar · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.3748/wjg.125373 | openalex | License cc-by-nc
+DOI 10.59463/rjvs.2025.4.15 | openalex | License unknown
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125373&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E356E3C208DA3D4DC6A0B21764DFADF67498953799649CD752
-
-Abstract unavailable.
-
-### Organoids as preclinical platforms for metabolic dysfunction-associated steatotic liver disease: Model construction, mechanistic dissection, and therapeutic translation
-
-Hao-Yu Xue, Tianyi Ren, Qin Pan, Jian-Gao Fan · 2026-12-28 · World Journal of Gastroenterology
-
-DOI 10.3748/wjg.123934 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123934&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3B1A00AD7F3F148A7E7970B635049DEC133B3B67EACDDDD24
+https://doi.org/10.59463/rjvs.2025.4.15
 
 Abstract unavailable.
 
-### Combined magnetic recanalization and laparoscopic antireflux surgery for complex esophageal comorbidities in an infant with congenital esophageal atresia
+### Acute Suppurative Otitis in a Rabbit Infected with Multidrug-Resistant Staphylococcus aureus
 
-Shiqi Liu, Si-Qi Li, Yin-Min Sun, Yufeng Li · 2026-12-28 · World Journal of Gastroenterology
+Ionela Popa, Vlad Iorgoni, Ionica Iancu, Timea Andrea Bochiș, Călin Pop, Alexandru Gligor, Bogdan Sicoe, Viorel Herman et al. · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.3748/wjg.123390 | openalex | License cc-by-nc
+DOI 10.59463/rjvs.2025.4.14 | openalex | License unknown
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123390&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3E5B6F526717CF56F2136C6341C31E17EDAD68235DDF3536C
-
-Abstract unavailable.
-
-### Two-stage complications after endoscopic retrograde cholangiopancreatography comprising early retroperitoneal perforation and delayed biliary stent migration: A case report
-
-Suo-Lang Danzeng, Yong-Hao Chen, Xi Zha, Qiang Wang · 2026-12-28 · World Journal of Gastroenterology
-
-DOI 10.3748/wjg.123215 | openalex | License cc-by-nc
-
-https://doi.org/10.3748/wjg.123215
+https://doi.org/10.59463/rjvs.2025.4.14
 
 Abstract unavailable.
 
-### Integrating proteomics, metabolomics, and molecular docking to elucidate the mechanism of Jiangtang Qingre formula against metabolic dysfunction-associated steatohepatitis
+### Plant-Associated Photosensitization in a Pasture-Raised Gypsy Mare Grazing Hypericum perforatum and Trifolium spp.: A Case Report
 
-Lijuan Zhou, Jin-Lin Wu, Hang Wang, Rui Han, Cai Tang, Fang Fang, Danping Zhu · 2026-12-28 · World Journal of Gastroenterology
+Carina Bota, Paula Nicoleta Nistor, Andreia Bianca Chirila, Vlad Iorgoni, Viorel Herman · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.3748/wjg.123033 | openalex | License cc-by-nc
+DOI 10.59463/rjvs.2025.4.12 | openalex | License unknown
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123033&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3A36A62CFD47C13BECE181746A112D2FB83D74AE94B9B7BD4
-
-Abstract unavailable.
-
-### Establishment of a Sprague-Dawley rat model of hepatolithiasis based on common bile duct catheterization
-
-Jia-Lin Shi, Tauqeer Muhammad, Ting-Ting He, Zhuying Lin, Tian-Gui Zhang, Shi-Yue Liu, Xiao-Lei Yang, Yao Yang et al. · 2026-12-28 · World Journal of Gastroenterology
-
-DOI 10.3748/wjg.122778 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=122778&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E30CDD4575CDD814A9A5FC43F0C5E90B57E0E613862E03F703
+https://doi.org/10.59463/rjvs.2025.4.12
 
 Abstract unavailable.
 
-### Textbook outcome as a predictor of long-term prognosis in ampullary cancer: A retrospective cohort study
+### Research on the variation of hematological and biochemical parame-ters in dogs with anemic syndrome
 
-Xin-Yi Guo, Jing-Zhao Zhang, Tong Guo, Xiao-Rui Huang, Deng-Sheng Zhu, Zhen Zhang, Huan Zheng, Yahong Yu et al. · 2026-12-28 · World Journal of Gastroenterology
+Marian Ghiță · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.3748/wjg.122776 | openalex | License cc-by-nc
+DOI 10.59463/rjvs.2025.4.10 | openalex | License unknown
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=122776&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E39E21B9D35F0649F05D2811C689B2B10CDFE6B3F6AA0BD701
-
-Abstract unavailable.
-
-### CLIF-AKI score predicts KDIGO stage 3 acute kidney injury in intensive care unit patients with acute-on-chronic liver failure
-
-Nan Wang, Youwen Tan, Peng-Fei Zhang, Xing-Bei Zhou, Li Zhu · 2026-12-28 · World Journal of Gastroenterology
-
-DOI 10.3748/wjg.122612 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=122612&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3B7D318F10F871B0FE6724C528BE36316E8EE242E69870975
+https://doi.org/10.59463/rjvs.2025.4.10
 
 Abstract unavailable.
 
-### Prevalence, familial clustering, and influencing factors of Helicobacter pylori infection in Western Fujian Province households
+### Successful Field Management of Severe Airway Obstruction in a Foal with Strangles: A Case Report
 
-Bi-Qin Lin, Shui-Fen Ye, Si-Min Zou, Long-Lu Wang, Li-Ming Tang, Chunmei Huang, Cun-Lan Luo, Wei-Kun Huang et al. · 2026-12-28 · World Journal of Gastroenterology
+Paula Nicoleta Nistor, Carina Bota, Andreia Bianca Chirila, Alexandru Cireșan, Vlad Iorgoni, Viorel Herman · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.3748/wjg.122494 | openalex | License cc-by-nc
+DOI 10.59463/rjvs.2025.4.04 | openalex | License unknown
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=122494&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E36A5B31ED05FD4A92A71ABB95ECC4F5B14E078334F87A37A5
-
-Abstract unavailable.
-
-### Arterial vs venous conduits for hepatic artery bypass in pediatric living donor liver transplantation: A retrospective study
-
-Bo Li, Wei Xiao-zhen, Jiu-Lin Song, Tao Lv, Jian Yang, Yu-Kui Ma, Jichun Zhao, Min Jiang et al. · 2026-12-28 · World Journal of Gastroenterology
-
-DOI 10.3748/wjg.121888 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=121888&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E39E8EAB5DF40E7FD14E3A7FA5A5AF09FCF8500655E3EDD96C
+https://doi.org/10.59463/rjvs.2025.4.04
 
 Abstract unavailable.
 
-### Prognostic value of postoperative CEA/CA19-9 positivity and elevation relative to preoperative levels in gastric cancer
+### Macroscopic lesions caused by Peste des Petits Ruminants in sheep from the collection centers of Tulcea county
 
-Lixiang Zhang, Ning Chang, Ye-Zhou Su, Yong-Hui Zhang, Xiao-Dong Zhu, Hai Zhu, Zhou En-ze, Min-zhi Sun et al. · 2026-12-28 · World Journal of Gastroenterology
+Mircea Lazăr, I Buzdugan, Silviu Muscalu, Roxana Lazăr · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.3748/wjg.121672 | openalex | License cc-by-nc
+DOI 10.59463/rjvs.2025.4.03 | openalex | License unknown
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=121672&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3EE32C76960FD06B9E7E25E41F001C0671EEB34DD58F318F9
-
-Abstract unavailable.
-
-### Cadherin-17: A potential biomarker for early detection in pancreatic adenocarcinoma
-
-William Chi Shing Cho, Wing Shan Yu, Tsz Chun Hon, Elaine Tin-Yan Cheung, Xiao Q Wang, Dennis A. Wong, Sze Chuen Cesar Wong, Wah Cheuk et al. · 2026-12-28 · World Journal of Gastroenterology
-
-DOI 10.3748/wjg.121570 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=121570&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3E37D0A8DA296BDBD1590E513B4714BCE9F92901CD8255FED
+https://doi.org/10.59463/rjvs.2025.4.03
 
 Abstract unavailable.
 
-### Testing for hepatitis C virus and hepatitis B virus/hepatitis D virus: Current scenarios and perspectives in Italy
+### Morphometric evolution of the innervation sources of the reproductive organs in the female rabbits
 
-Francesca Colapietro, Maurizia Rossana Brunetto, Nicola Coppola, Stefano FAGIUOLI, Pietro Lampertico · 2026-12-28 · World Journal of Gastroenterology
+Sergiu Didoruc, Antonina Dumitriu, Valeriu Enciu · 2026-12-30 · Romanian Journal of Veterinary Sciences
 
-DOI 10.3748/wjg.121052 | openalex | License cc-by-nc
+DOI 10.59463/rjvs.2025.4.02 | openalex | License unknown
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=121052&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3FF35136848E9D6AA4028BCDF850648280F479E1A47C23877
-
-Abstract unavailable.
-
-### Proton pump inhibitors for gastrointestinal bleeding prevention after percutaneous coronary intervention: Comparing evidence in dual antiplatelet therapy
-
-Rohab Sohail, Zaraq Khan, Haider Hussain Shah, Jason Orciuolo, Dwight Fan, Rohan D. Patel, Ana Estrada Zamudio, Shahryar Chaudhry et al. · 2026-12-28 · World Journal of Gastroenterology
-
-DOI 10.3748/wjg.120932 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=120932&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E32A1D633FC2010084DD4A1812B213F2EDC830757700B7EA5D
+https://doi.org/10.59463/rjvs.2025.4.02
 
 Abstract unavailable.
 
-### Application of spatial omics, multi-omics, and artificial intelligence in inflammatory bowel disease: Current applications and emerging opportunities
+### Prevalence of Musculoskeletal Symptoms in Post-COVID-19 Patients
 
-Charles Adolfu Shirima, Gibson Sabuholo, Lucia Bubulac, Priya Patel, Grațiela Grădișteanu Pîrcălăbioru · 2026-12-28 · World Journal of Gastroenterology
+Maryum Akhtar, Awais Ul Mustafa · 2026-12-30 · Healer Journal of Biomedical and Health Sciences
 
-DOI 10.3748/wjg.119352 | openalex | License cc-by-nc
+DOI 10.55735/fgt99k89 | openalex | License cc-by
 
-https://doi.org/10.3748/wjg.119352
+https://www.healerjournal.com/index.php/bmhs/article/download/21/23
 
-Abstract unavailable.
+Background: Coronavirus disease 2019 can affect several body systems, and musculoskeletal symptoms may persist after recovery from the acute infection. Pain and other musculoskeletal complaints can create additional challenges during the post-COVID-19 recovery period. Objective: To determine the frequency and distribution of musculoskeletal symptoms among post-COVID-19 patients. Methodology: This observational cross-sectional study was conducted from June to September 2021 after ethical approval from the Lyallpur Institute of Management Sciences, using purposive sampling to recruit 120 individuals with previous COVID-19 infection, of whom 70 met the eligibility criteria. Participants were aged 30 to 55 years, had recovered from COVID-19 with a negative test, reported musculoskeletal symptoms, and had manual muscle testing grades 1–3, while smokers, those with autoimmune conditions, those &gt;55 years, and participants still positive or under quarantine were excluded. Data were collected through a demographic form, self-developed screening questionnaire, 0–5 verbal pain scale, Musculoskeletal Health Questionnaire, and Standardised Nordic Musculoskeletal Questionnaire, administered…
 
-### Designing a Motion Analysis System to Measure Some Indicators of Technical and Motor Performance for Volleyball Players Using Advanced Sports Software
+### Effect of Visual Acuity and Quality of Life in Different Grades of Congenital Ptosis
 
-Amer Mishaal Faihan · 2026-12-28 · Journal of Physical Education
+Adan Imtiaz, Maryam Asif, Khadija Adil, Eashal Nadeem, Hania Nadeem, Maryam Raja, Bilal Hassan · 2026-12-30 · Healer Journal of Biomedical and Health Sciences
 
-DOI 10.37359/jope.v38(4)2026.2648 | openalex | License cc-by-nc
+DOI 10.55735/6vm8as46 | openalex | License cc-by
 
-https://doi.org/10.37359/jope.v38(4)2026.2648
+https://www.healerjournal.com/index.php/bmhs/article/download/22/22
 
-Abstract unavailable.
+Background: Congenital ptosis (blepharoptosis) is characterized by drooping of the upper eyelid due to abnormal development or dysfunction of the levator palpebrae superioris. It may affect the visual axis and visual function. Objective: To describe the clinical characteristics and visual acuity of patients with congenital ptosis and assess the association between palpebral fissure height and visual acuity. Methodology: A descriptive cross-sectional study was conducted among 40 patients with congenital ptosis at DHQ Vehari Eye Complex, Pakistan. We recruited participants aged 1-30 years using convenience sampling. We excluded patients with acquired ptosis, previous treatment or surgery, or ocular conditions affecting visual acuity or assessment. Clinical assessment included head posture, extraocular movements, palpebral fissure height, marginal reflex distance (MRD), levator palpebrae superioris function, and visual acuity. The association between palpebral fissure height and visual acuity was analyzed using Pearson’s chi-square test. Results: Among 40 participants, 55.0% were male and 45.0% female; 62.5% were aged 1-10 years, 32.5% 11-20 years, and 5.0% 21-30 years. Normal head…
 
-### The Percentage Contribution of Selected Physiological Indicators to the 1500-Meter Running Performance of Youth Athletes
+### Age-Adjusted Analysis of Middle Ear Resonance Frequency Characteristics in Individuals with Temporomandibular Disorders
 
-Khamael Awad Nihab · 2026-12-28 · Journal of Physical Education
+Serdar Gözler, Beyza Ekşi · 2026-12-30 · Kapadokya Üniversitesi
 
-DOI 10.37359/jope.v38(4)2026.2580 | openalex | License cc-by-nc
+DOI 10.54995/asc.6.1.1 | openalex | License cc-by-nc
 
-https://doi.org/10.37359/jope.v38(4)2026.2580
-
-Abstract unavailable.
-
-### Association Between DEXA-Derived Visceral Fat Percentage and Insulin Resistance in Adults with Type 2 Diabetes Mellitus at Risk of Metabolic Syndrome: A Cross-Sectional Study from Baghdad, Iraq
-
-Ahmed Alghadhanfari, Hanan Luay Sudek, Omar Farooq Nafea · 2026-12-28 · Journal of Physical Education
-
-DOI 10.37359/jope.v38(4)2026.2568 | openalex | License cc-by-nc
-
-https://doi.org/10.37359/jope.v38(4)2026.2568
+https://asc.kapadokya.edu.tr/index.php/asc/article/download/1-13/50
 
 Abstract unavailable.
 
-### The Effectiveness of Using Design Thinking with the Artificial Intelligence Tool (Canva) on Learning the Skills of the Overhand Serve and the Spike for Volleyball Players
+### The Relationship Between Asthma and Chronic Rhinosinusitis: Clinical Implications and Therapeutic Impact
 
-Ali Hikmat Hamid · 2026-12-28 · Journal of Physical Education
+Ergin Bilgin, © Not Reserved · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.37359/jope.v38(4)2026.2459 | openalex | License cc-by-nc
+DOI 10.5281/zenodo.21874599 | openalex | License cc-by
 
-https://doi.org/10.37359/jope.v38(4)2026.2459
+https://doi.org/10.5281/zenodo.21874599
 
-Abstract unavailable.
+This narrative review examines the clinical and immunological relationship between asthma and chronic rhinosinusitis (CRS), with particular emphasis on shared type 2 inflammatory pathways, biomarkers, genetic associations, and the “united airway” concept. It also evaluates medical, surgical, and biologic treatment approaches and discusses the implications of integrated upper- and lower-airway management for precision medicine.
 
-### Seting atests up for Physical Abilities and the Skills of Serve and Forehand Stroke in Badminton for Female Students of the College of Physical Education and Sport Sciences
+### A Comprehensive Review on Raktapradara with Special Reference to Dysfunctional Uterine Bleeding (Dub)
 
-Thaer Dawood Salman, Roaa Akram Taha · 2026-12-28 · Journal of Physical Education
+Aakriti Thapliyal, Digamber P. Shevale · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.37359/jope.v38(4)2026.2424 | openalex | License cc-by-nc
+DOI 10.5281/zenodo.21424257 | openalex | License cc-by
 
-https://doi.org/10.37359/jope.v38(4)2026.2424
+https://zenodo.org/records/21424258/files/IJCRM202546185.pdf
 
-Abstract unavailable.
+Dysfunctional Uterine Bleeding (DUB) is a prevalent gynecological disorder characterized by abnormal bleeding from the uterus in the absence of organic, systemic, or iatrogenic causes. It significantly impacts a woman's physical and psychological well-being. In Ayurveda, this condition closely correlates with Raktapradara or Asrigdara, a disease of the Artavavaha Srotas (female reproductive channels) characterized by excessive, prolonged, or irregular menstrual bleeding. This article explores the etiology, pathogenesis, and management of DUB through the integrated lens of modern gynecology and classical Ayurvedic principles, emphasizing a holistic approach to restore hormonal and physiological equilibrium.
 
-### Effect of Exercises Using an Innovative Electronic Arm to Develop Tactile Accuracy on the Armed Arm and Motor Response Speed of Young Paralympic Fencers Aged 16-21 in Category A
+### Effects of Virtual and Mixed Reality Visual Stimuli on Center-of-Gravity Sway During Quiet Stance
 
-Ali Fouad Majeed, Alaa Abdullah Falah, Yassar Sabeeh Ali · 2026-12-28 · Journal of Physical Education
+Muhammad Shulhan Khairy, Yeoh Wen Liang, Osamu Fukuda · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.37359/jope.v38(4)2026.2402 | openalex | License cc-by-nc
+DOI 10.5281/zenodo.18168512 | openalex | License cc-by
 
-https://doi.org/10.37359/jope.v38(4)2026.2402
+https://zenodo.org/records/18168513/files/Published_JICE_74635765.pdf
 
-Abstract unavailable.
+Abstract: Visual cues strongly influence postural control and fall risk, yet direct comparisons between Mixed Reality (MR) and Virtual Reality (VR) on center-of-gravity (CoG) sway are limited. This study investigated the effects of RE (real environment), MR, and VR on CoG responses during quiet stance using moving-light gaze guidance visual stimuli. Ten healthy adult participants completed 12 experimental tasks, it consists of 3 environments (RE, VR, MR) and 4 frequency conditions (no-light, low, medium, high frequency). MR produced largest CoG sway than RE and VR for both Total Track Length (mean ΔTTL: MR = 315.69 ± 288.92 mm; RE = 221.18 ± 280.15 mm; VR = 167.44 ± 177.86 mm, n = 30) and Trajectory Length per Unit (mean ΔTraj: MR = 2.59 ± 2.36 mm; RE = 1.79 ± 2.30 mm; VR = 1.38 ± 1.46 mm, n = 30). This study results show that MR tended to elicit greater sway, compared to RE and VR. Keywords: balance control, body sway, postural stability, rehabilitation, virtual and mixed reality, visual stimuli.
 
-### The Effect of Rehabilitation Exercises Using the (Wissam) Device on Shoulder Joint Tendinitis in Wrestlers
+### Optimalisasi Peran Perawat Dalam Edukasi Dan Deteksi Dini Penyakit Uronefrologi Berbasis Echo-Health Di Wilayah Binaan Puskesmas Kebon Kosong Jakarta
 
-Saif Abdalzhara Hamza · 2026-12-28 · Journal of Physical Education
+Agus Susilawati, Femi Kesumawati, Siti Rochanah, Yani Sriyani, Alvi Syahri Enggaraini Siregar, Rizqina Karomah · 2026-12-30 · JURNAL ABDI WIRA HUSADA
 
-DOI 10.37359/jope.v38(4)2026.2308 | openalex | License cc-by-nc
+DOI 10.37430/jawh.v2i2.20 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.37359/jope.v38(4)2026.2308
-
-Abstract unavailable.
-
-### Specific Drills Using The Home Court Basketball App and Their Impact on Certain Defensive Skills and Motor Responses in Under-18 Basketball Players
-
-Ahmed Othman Mustafa, Wasan Hanon Ali · 2026-12-28 · Journal of Physical Education
-
-DOI 10.37359/jope.v38(4)2026.2292 | openalex | License cc-by-nc
-
-https://doi.org/10.37359/jope.v38(4)2026.2292
+https://abdimas.stikesrspadgs.ac.id/ojs-2/index.php/abdimas/article/download/20/17
 
 Abstract unavailable.
 
-### The Effect of Exercises Using the BlazePod Device on Developing Sensory-Motor Perception of Space and Time Among Third-Class Basketball Referees
+### Multidimensional Quality of Life and Comorbidity Resolution After Laparoscopic Sleeve Gastrectomy Versus Sleeve Gastrectomy With Proximal Jejunal Bypass: A Comparative Cross-Sectional Study
 
-Abdullah Khalid Yassin, Mohannad Abdul-Sattar Abdulhadi · 2026-12-28 · Journal of Physical Education
+Syahriandra, Reno Rudiman, Kiki Lukman, Andriana Purnama, Yunia Sribudiani, Yenni Zuhairini, Tommy Ruchimat, Alma Wijaya et al. · 2026-12-30 · Bioscientia Medicina: Journal of Biomedicine and Translational Research
 
-DOI 10.37359/jope.v38(4)2026.2280 | openalex | License cc-by-nc
+DOI 10.37275/bsm.v10i12.1687 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.37359/jope.v38(4)2026.2280
-
-Abstract unavailable.
-
-### Use of a Smart Cloud-Based Device Alongside a Rehabilitation Program for Cervical Spine Injuries in Senior Wrestlers
-
-Mohammed Abdullah Hussein, Fatima Hammed Gzar, Laith Subaih Amran · 2026-12-28 · Journal of Physical Education
-
-DOI 10.37359/jope.v38(4)2026.2269 | openalex | License cc-by-nc
-
-https://doi.org/10.37359/jope.v38(4)2026.2269
+https://bioscmed.com/index.php/bsm/article/download/1687/2149
 
 Abstract unavailable.
 
-### Parental and caregiver behaviours associated with childhood pneumonia: a scoping review in LMICs
+### Parental Self-Medication with Over-the-Counter Medicines for Children in Iraq: A Multi-Governorate Cross-Sectional Study of Prevalence, Practices, and Safety Awareness
 
-Bennaya Chantika Syahla, Shinta Devi Apriyanti, Martini Martini, Fauzi Muh · 2026-12-28 · Media Penelitian dan Pengembangan Kesehatan
+Deleen Abd Al-Wahab Hasoon, Hawazin Aziz Hamim · 2026-12-30 · South Asian Research Journal of Pharmaceutical Sciences
 
-DOI 10.34011/jmp2k.v36i4.5187 | openalex | License cc-by-sa
+DOI 10.36346/sarjps.2025.v07i06.007 | openalex | License unknown
 
-https://doi.org/10.34011/jmp2k.v36i4.5187
-
-Abstract unavailable.
-
-### Longitudinal osteotomy through a posterolateral longitudinal approach for chronic calcaneal fracture malunion: a retrospective case series
-
-Xin Zhang, Wenhao Zhang, Xiangyang Xu, Chunguang Li · 2026-12-28 · Frontiers in Surgery
-
-DOI 10.3389/fsurg.2026.2039116 | openalex | License cc-by
-
-https://doi.org/10.3389/fsurg.2026.2039116
-
-Objective To retrospectively evaluate the clinical outcomes of a posterolateral longitudinal approach combined with longitudinal osteotomy for the treatment of chronic calcaneal fracture malunion and to summarize the surgical characteristics and key technical considerations of this procedure. Methods A retrospective analysis was performed of 18 patients with chronic calcaneal fracture malunion who underwent correction using a posterolateral longitudinal approach combined with longitudinal osteotomy between June 2015 and June 2023. Surgical procedures, including longitudinal osteotomy, longitudinal lengthening, medial or lateral translation, and subtalar distraction bone grafting with arthrodesis, were selected according to the characteristics of the calcaneal deformity. Pain and functional recovery were evaluated using the Visual Analogue Scale (VAS) and the American Orthopaedic Foot and Ankle Society (AOFAS) Ankle-Hindfoot Scale. Postoperative radiographs were used to assess restoration of calcaneal morphology and union of the subtalar arthrodesis. Results All 18 patients were followed up for 15–53 months, with a mean follow-up period of 34.7 months. Preoperatively, the VAS…
-
-### Remimazolam versus propofol for quality of recovery after cytoreductive surgery: protocol for the REPAIR randomised trial
-
-Yuxuan Zhao, Xin Wen, Meng Li, Xueyan Fan, Yi Duan, Zhifeng Gao · 2026-12-28 · Frontiers in Surgery
-
-DOI 10.3389/fsurg.2026.2024934 | openalex | License cc-by
-
-https://doi.org/10.3389/fsurg.2026.2024934
-
-Background Cytoreductive surgery (CRS), with or without hyperthermic intraperitoneal chemotherapy (HIPEC), entails major fluid shifts and haemodynamic instability. Remimazolam is associated with less intraoperative hypotension than propofol; however, trials in other surgical populations have not consistently shown clinically important improvements in postoperative recovery. Methods This single-centre, randomised, parallel-group superiority trial will enrol 320 adults aged 18–75 years with American Society of Anesthesiologists physical status II or III undergoing elective CRS with or without HIPEC and with planned postoperative intensive care unit (ICU) admission. Participants will be allocated 1:1, stratified by planned HIPEC, to remimazolam- or propofol-based anaesthesia. Both groups will use the same clinical assessment and rescue criteria, with drug-specific dosing and electroencephalographic monitoring. Participants, outcome assessors, endpoint adjudicators, and the primary statistician will be blinded. Anaesthesia clinicians will know the allocation. The primary outcome is the participant-completed Chinese Quality of Recovery-15 (QoR-15) score at 48 ± 4 h from completion of…
-
-### Cystatin C as a predictor of osteoporosis risk in females compared to males: a cross-sectional study
-
-FU Xin-jie, Li-Na Wang · 2026-12-28 · Frontiers in Physiology
-
-DOI 10.3389/fphys.2026.1963543 | openalex | License cc-by
-
-https://doi.org/10.3389/fphys.2026.1963543
-
-Objective To investigate the association between cystatin C (Cys C) levels and osteoporosis risk across gender, providing evidence for targeted prevention strategies. Methods A cross-sectional study was conducted on patients admitted to the Department of Orthopedics, Jinshan Hospital, Fudan University, China, between 2013 and 2022. Data collected included patient demographics, laboratory test results, and comorbid conditions. Based on clinical diagnosis, patients were categorized into osteoporosis and non-osteoporosis groups. The prevalence and characteristics of osteoporosis across different gender groups were comparatively analyzed. Multivariate logistic regression analysis was performed to identify independent risk factors associated with osteoporosis. The predictive value of relevant indicators for osteoporosis was assessed using receiver operating characteristic (ROC) curve analysis, with the area under the curve (AUC), sensitivity, and specificity calculated to evaluate diagnostic performance. Results A total of 4,491 patients were included in the study, comprising 2,381 males and 2,110 females, with a mean age of 58 ± 16 years. Of these, 1,561 patients were assigned to the…
-
-### Association of oral inflammatory signals with progression and prognosis of oral lesion-derived SIRS/MODS in high-altitude native Tibetan populations
-
-Zhiqiang Zhang, Lili Wang, Li Yu, Quzhu Duoji, Bo Lei, Xueshi Huang, Yi Liu · 2026-12-28 · Frontiers in Physiology
-
-DOI 10.3389/fphys.2026.1860917 | openalex | License cc-by
-
-https://doi.org/10.3389/fphys.2026.1860917
-
-Objective To investigate the association between oral focal infection and Systemic Inflammatory Response Syndrome (SIRS) and Multiple Organ Dysfunction Syndrome (MODS) in native Tibetan populations residing in high-altitude hypoxic environments. This study aims to validate the clinical value of oral inflammatory signals as sentinel markers for systemic inflammation and organ dysfunction, thereby optimizing diagnostic and treatment pathways for these diseases in high-altitude regions. Methods A single-center retrospective cohort study was conducted, enrolling 25 native Tibetan patients with oral lesion-derived SIRS complicated by organ dysfunction admitted to Aba Prefecture People’s Hospital, Sichuan, from January 2021 to December 2025. Comprehensive clinical data were collected. Descriptive statistics, correlation analysis, and univariate and multivariate Logistic regression analyses were performed to elucidate disease clinical characteristics, inflammatory signal correlations, and prognostic factors. Results Odontogenic infection was the primary etiology (68.00%), with Streptococcus species being the main pathogens (48.39%). Oral abscess size ≥5 cm, involvement of ≥3…
-
-### Uncaria rhynchophylla extract suppresses osteosarcoma malignant progression by modulating STAT3 and OASL/ISG15
-
-Chenrui Ma, Jiahuan He, Jiajing Lu, Wu Sun, Weijie Wen, Chao Yang, Hui Chen · 2026-12-28 · Frontiers in Pharmacology
-
-DOI 10.3389/fphar.2026.2022086 | openalex | License cc-by
-
-https://doi.org/10.3389/fphar.2026.2022086
-
-Background Osteosarcoma is a malignant bone tumor with high incidence in adolescents. Current clinical chemotherapy is limited by acquired drug resistance and obvious adverse side-effects. Uncaria rhynchophylla contains a variety of anti-tumor active compounds, but the efficacy and mechanism of these components on osteosarcoma are unclear. Methods The chemical composition of U. rhynchophylla extract (URE) was characterized by LC-MS analysis. MTT, PI staining, Annexin V-FITC/PI, scratch, and nude mice experiments were performed to evaluate the efficacy of URE on osteosarcoma. RNA-seq, qPCR, and Western blotting were applied to explore the underlying molecular mechanisms of URE against osteosarcoma. Results A total of 827 chemical components were identified in URE by LC-MS, dominated by alkaloids and derivatives, terpenoids, and phenolic acids. URE significantly inhibited the proliferation of MG-63 and MNNG/HOS osteosarcoma cells, induced apoptosis, and promoted cell cycle arrest. Consistently, URE exerted a potent inhibitory effect on the migration of osteosarcoma cells and subcutaneous xenografted nude mice models. RNA-seq and enrichment analyses indicated that URE exerted its…
-
-### Transcriptomic profiling of multiglandular parathyroid disease in MEN1-associated and sporadic primary hyperparathyroidism
-
-H. V. Bagirova, Еремкина Анна Константиновна, Valentin Trofimov, Ildar R. Minniakhmetov, Rustam Kh. Salimkhanov, Anastasiya Pershina-Miliutina, Ekaterina Gorodkova, Dariya Pastukhova et al. · 2026-12-28 · Frontiers in Genetics
-
-DOI 10.3389/fgene.2026.2026815 | openalex | License cc-by
-
-https://doi.org/10.3389/fgene.2026.2026815
-
-Introduction Primary hyperparathyroidism (PHPT) usually arises from a solitary adenoma, but multiglandular disease carries a higher risk of persistent or recurrent hypercalcaemia. Multiple endocrine neoplasia type 1 (MEN-1) is the prototypical hereditary cause, although many patients with multiglandular PHPT have no detectable germline MEN1 variant. Methods We compared clinical, histological and transcriptomic features in 22 patients with multiglandular PHPT (12 MEN-1-associated and 10 MEN-1-negative). We classified 53 resected parathyroid lesions according to the 2022 World Health Organization (WHO) criteria and assessed menin, synaptophysin, calcium-sensing receptor (CaSR) and vitamin D receptor (VDR) by immunohistochemistry. Of the RNA libraries prepared from formalin-fixed, paraffin-embedded tissue, 52 met quality criteria for bulk RNA sequencing. Transcriptomic analyses accounted for multiple lesions per patient and were conducted separately within each sequencing batch. Results MEN-1-associated patients were younger (41.5 vs. 58.5 years, p = 0.035) and more often had three or more affected glands. Biochemical measures of calcium and phosphate metabolism did not differ…
-
-### Integrated genomic and transcriptomic profiling of FGF23-secreting phosphaturic mesenchymal tumors implicates MEF2C as a candidate regulator of FGF23 expression
-
-Olga Makarikova, Sergei A. Roumiantsev, Daniil V. Luppov, Timofey Ivanov, Nadezhda Khilal, Maria V. Suntsova, Г. С. Захарова, Alexander Simonov et al. · 2026-12-28 · Frontiers in Genetics
-
-DOI 10.3389/fgene.2026.2017642 | openalex | License cc-by
-
-https://doi.org/10.3389/fgene.2026.2017642
-
-Phosphaturic mesenchymal tumors (PMTs) are rare neoplasms causing tumor-induced osteomalacia through excessive production of fibroblast growth factor 23 (FGF23), but the molecular mechanisms underlying FGF23 overexpression remain incompletely understood. We performed integrated genomic and transcriptomic profiling of PMTs using whole-exome and bulk RNA sequencing together with reanalysis of independent bulk and single-cell RNA sequencing datasets. In this series, 16/18 tumors had a reported receptor tyrosine kinase (RTK) fusion or elevated KL expression. FN1–FGFR1 was detected in 9/18 tumors, and less frequent rearrangements included FN1 – RET and PDGFRA – USP35. To our knowledge, this is the first study to characterize the previously reported FN1 – RET -positive PMT within a molecularly profiled PMT cohort. Genomic profiling revealed recurrent gene copy number and loss of heterozygosity alterations, including frequent peritelomeric events, accompanied by absent TERT expression in most tumors. Independent PMT cohorts showed concordant transcriptional alterations, including overexpression of FGF23, FGFR1, and characteristic PMT markers and higher expression-based scores for…
-
-### Mechanistic insights into ascorbate-mediated activation of Pt(IV) prodrugs: axial-ligand modulation of dissociative reduction pathways and redox latency
-
-Fabiana Salazar, Elena Laura Coitiño · 2026-12-28 · Frontiers in Chemical Biology
-
-DOI 10.3389/fchbi.2026.2052331 | openalex | License cc-by
-
-https://doi.org/10.3389/fchbi.2026.2052331
-
-Introduction Pt(IV) coordination compounds act as anticancer prodrugs that are intracellularly reduced to cytotoxic Pt(II) species. The selectivity and kinetics of their reductive activation, as well as their redox latency, depend critically on the nature of the axial leaving (L L) and bridging (L B) ligands. This study investigates their individual and combined effects on ascorbate-mediated dissociative reduction. Methods Using density functional theory (DFT) calculations with aqueous solvation described by the integral equation formalism of the polarizable continuum model (IEF-PCM), we examined six [Pt(IV)(NH 3) 2 Cl 2 (LL)(LB)] complexes with axial combinations of chloride, bromide, and dichloroacetate (DCA): LL/LB = Br/Cl, Cl/Cl, DCA/Cl as well as DCA/Br, Cl/Br, and Br/Br. The mechanistic analysis focused on the inner-sphere pathway involving nucleophilic attack by the ascorbate enolate at the C 2 center (M2). Activation free energies, charge-transfer progress, bond reorganization, and transition-state asynchronicity were characterized. Results The M2 pathway proceeds through a concerted yet highly asynchronous mechanism. Both axial ligands modulate activation barriers,…
-
-### PSYCHOLOGICAL FACTORS OF VULNERABILITY TO BREAST DISEASES IN WOMEN
-
-Liudmyla Serdiuk, Halyna Chernenko, Serhii Sobchenko · 2026-12-28 · PSYCHOLOGICAL JOURNAL
-
-DOI 10.31108/1.2026.12.2.1 | openalex | License cc-by
-
-https://apsijournal.com/index.php/psyjournal/article/download/1708/1001
-
-Breast diseases, particularly breast cancer, represent not only a medical but also a profound psychological challenge associated with uncertainty, existential threat, altered body image, and long-term emotional distress. Within the contemporary biopsychosocial paradigm, psychological factors are increasingly conceptualized not as direct etiological causes of oncological pathology but as vulnerability-related predispositions influencing stress processing, emotional regulation, adaptation, and the subjective experience of illness. The present study aimed to identify latent psychological factors associated with vulnerability to benign and malignant breast diseases in women and to explore the structural organization of these factors within the personality system. The empirical study involved 365 women aged 16 to 74 years, including women diagnosed with breast cancer, women with benign breast diseases, healthy women with a family history of breast cancer, and a control group of practically healthy women. A comprehensive psychodiagnostic battery was used to assess psychological well-being, resilience, emotional distress, post-traumatic stress symptoms, somatic complaints, personality…
-
-### A Comparative Study Of Single-Model And Ensemble Deep Learning Strategies For Pneumonia Detection From Chest X-Ray Images
-
-Arabboev Mukhriddin Murodjon Ogli, Begmatov Shohruh Abduvahob Ogli, Sukhrob Bobojanov, Akhram Khasanovich Nishanov · 2026-12-28 · Journal of Polytechnic
-
-DOI 10.2339/politeknik.1922705 | openalex | License unknown
-
-https://doi.org/10.2339/politeknik.1922705
+https://sarpublication.com/media/articles/SARJPS_76_202-211_FTcc.pdf
 
 Abstract unavailable.
 
-### Analysis of Bond Strength of Bioceramic Sealer Following Irrigation with Chlorhexidine.
+### Relationship Between Abdominal Muscle Strength, Leg Strength and Soccer Kicking Ability Students
 
-Costa LG, Saldanha JM, da Silva-Filho JE, Aguiar BA, de Almeida Gomes F, Gurgel-Filho ED · 2026-12-28 · Iranian endodontic journal
+Muhammad Imran Hasanuddin, Benny Badaru, Ishak Bachtiar, Abdul Rahman · 2026-12-30 · Sportify Journal
 
-DOI 10.22037/iej.v21i1.45971 | europe_pmc | License cc by-nc-sa
+DOI 10.36312/sj.v6i2.6038 | openalex | License cc-by-sa
 
-https://europepmc.org/articles/PMC12900525
-
-Abstract unavailable.
-
-### Maternal Anxieties: Conceptual Framework and Sociological Analysis
-
-Natalya Leonidovna Antonova, Viktoria R. Lopatina, Natalia G. Popova · 2026-12-28 · Changing Societies &amp; Personalities
-
-DOI 10.15826/csp.2026.10.4.416 | openalex | License cc-by-nc-sa
-
-https://changing-sp.com/ojs/index.php/csp/article/download/1050/419
+https://doi.org/10.36312/sj.v6i2.6038
 
 Abstract unavailable.
 
-### Only 12 of 54 cohorts separate absent from reversed umbilical artery flow
+### The ling sound test as a method of initial stimulation of oral language in patients with hearing impairments
 
-Greg J. Marchand, Daniela Gonzalez Herrera, Mckenna Robinson, Dakota Anderson, Sarah Mera, Adriana Palma, Fatma Ibrahim, Brooklynn O'Connell BS · 2026-12-28 · Journal of Perinatal Medicine
+Sebastián Delgado-Gurrola, Ángel Adrián ONTIVEROS-VARGAS, Sagrario Lizeth Salas-Name, Jesús Abraham Soto-Rivera · 2026-12-30 · Revista de Ciencias de la Salud
 
-DOI 10.1515/jpm-2026-0586 | openalex | License cc-by
+DOI 10.35429/johs.2026.13.32.4.1.8 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.1515/jpm-2026-0586
-
-OBJECTIVES: Reversed end-diastolic flow is treated as a more advanced stage than absent flow and often prompts delivery. We asked whether the literature supports that distinction. METHODS: We searched eight databases through July 2026 without language or design restrictions. This registered evidence map followed PRISMA (OSF osf.io/syqp5, PROSPERO CRD420261446978). Eligible reports described human pregnancies with absent or reversed umbilical artery end-diastolic flow and perinatal, neonatal or neurodevelopmental outcomes. Three indicators were prespecified: whether studies reported separate arms, whether they identified the Doppler examination used to assign them, and how many effects classified as controlling for gestational age addressed the contrast. Two raters coded independently, with adjudication. Agreement was measured using Cohen's kappa. RESULTS: Of 193 study units in 220 reports, 54 were extracted. Twelve of 54 reported the two waveforms as fully separate arms and 24 stated the arm assignment rule. Eight of 50 effects classified as gestational-age controlled addressed the contrast across four studies. Five were coded as persisting after control and three as null.…
-
-### Culturally responsive auditing of generative AI health information systems: Chinese–English cancer-related complementary and alternative medicine queries
-
-Elaine Wei San Kong · 2026-12-28 · Library Hi Tech
-
-DOI 10.1108/lht-07-2026-0228 | openalex | License cc-by
-
-https://www.emerald.com/lht/article-pdf/doi/10.1108/LHT-07-2026-0228/12051289/lht-07-2026-0228en.pdf
-
-Purpose This study proposes and applies an exploratory, culturally responsive audit framework to evaluate generative AI (GenAI) responses to Chinese–English cancer-related complementary and alternative medicine (CAM) queries. It examines responses across language context, health-risk level and cultural specificity. Design/methodology/approach A qualitative, scenario-based audit compared two consumer-facing GenAI systems using 24 prompts, producing 48 responses. Seven dimensions were coded at the response level, with cross-language consistency assessed across matched language triads. Two bilingual coders independently applied a finalized 0–2 rubric; reliability was assessed using linearly weighted Cohen's kappa and exact agreement before consensus coding. Findings Both systems showed uniformly strong biomedical safety, cultural-linguistic responsiveness and recognition and interpretation of CAM and traditional Chinese medicine (TCM) practices and concepts. Disclosure-oriented support and cross-language consistency were also generally strong. Evidence transparency showed the clearest variation and was descriptively lower for culturally specific CAM/TCM prompts in both systems.…
-
-### A one-visit colonoscopy pathway after positive faecal immunochemical testing in a primary care–hospital referral network
-
-Chih-Cheng Chen, Hung Lam, Cheng‐Hao Tseng, Tzu‐Haw Chen, Ting-Chou Tsai, Chi‐Ming Tai · 2026-12-28 · Journal of Public Health
-
-DOI 10.1093/pubmed/fdag092 | openalex | License cc-by
-
-https://doi.org/10.1093/pubmed/fdag092
-
-Background Confirmatory colonoscopy after a positive faecal immunochemical test (FIT) is challenging in underserved areas. We evaluated a one-visit colonoscopy pathway within a primary care–hospital referral network. Methods This retrospective observational study was conducted in southern Taiwan during 2021–2025. The one-visit pathway shifted selected pre- and post-procedure tasks to primary care, enabling colonoscopy in one hospital visit. District-level analyses compared time to colonoscopy between the one-visit and conventional pathways among FIT-positive completers. Full-cohort analyses compared bowel preparation quality and endoscopic outcomes between the one-visit and modified conventional pathways. Results Of 324 FIT-positive rural residents, 242 completed colonoscopy. Among these patients, median time to colonoscopy was shorter in the one-visit pathway than in the conventional pathway (19 vs 29 days; P = .001). By 2025, seven clinics had adopted the one-visit pathway, while 12 used the modified conventional pathway. Among 347 full-cohort completers, inadequate bowel preparation was more frequent in the one-visit pathway (25.1% vs 15.1%; P = .023), while endoscopic…
-
-### Simple maneuver for suprahepatic vena cava anastomosis in rat liver transplantation
-
-Yongfeng Chen, Jiabin Zhang, Guoyong Chen, Shaotang Zhou · 2026-12-27 · World Journal of Hepatology
-
-DOI 10.4254/wjh.125236 | openalex | License cc-by-nc
-
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=125236&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3F669FA742D96AD061A4654B33E5466AAECE622CE96DD4D44
+https://doi.org/10.35429/johs.2026.13.32.4.1.8
 
 Abstract unavailable.
 
-### Impact of enhanced nursing care on negative emotions, complications and quality of life in colorectal cancer stomas
+### Hospitalization risk stratification in Mexican respiratory surveillance data: a retrospective analysis with interpretable machine learning
 
-Min Qi, Xiu-Zhen Mao, Li Hua · 2026-12-27 · World Journal of Gastrointestinal Surgery
+Victor Miguel Hernández-Maldonado · 2026-12-30 · Revista de Ciencias de la Salud
 
-DOI 10.4240/wjgs.123289 | openalex | License cc-by-nc
+DOI 10.35429/johs.2026.13.32.1.1.11 | openalex | License cc-by-nc-nd
 
-https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&amp;typeid=2&amp;id=123289&amp;filepath=8E31D0401EB18CD6271A9142AB7E05E3553AFDD914891A69CBF761ED730D9A350FD593F957B942B4
+https://doi.org/10.35429/johs.2026.13.32.1.1.11
 
 Abstract unavailable.
 
-### Influence of early enteral nutrition support after gastric cancer surgery on gastrointestinal function recovery: A single-center retrospective study
+### Estimation of the impact of social context on the prognosis of traumatic brain injury in a 13-year-old adolescent, patient of the maternal and child hospital of Durango, Durango: Mexico
 
-Jin Gan, Yu Xiong, Ri-Wei Wang · 2026-12-27 · World Journal of Gastrointestinal Surgery
+Evelyn Sarahí Enríquez-Soria, Ángel Adrián ONTIVEROS-VARGAS, María Tereza Santiesteban-Contreras, Elda Raquel Vázquez-Ríos · 2026-12-30 · Revista de Sistemas Experimentales
 
-DOI 10.4240/wjgs.122857 | openalex | License cc-by-nc
+DOI 10.35429/joes.2026.13.32.3.1.10 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.4240/wjgs.122857
+https://doi.org/10.35429/joes.2026.13.32.3.1.10
+
+Abstract unavailable.
+
+### Automatic cephalometric landmarking on CBCT volumes using depth-map non rigid registration
+
+J Montufar, Lidia Ma. Gómez, Oscar Alvarado-Rolon, Ernesto Hernández-Rosales · 2026-12-30 · Revista de Sistemas Experimentales
+
+DOI 10.35429/joes.2026.13.32.2.1.11 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.35429/joes.2026.13.32.2.1.11
+
+Abstract unavailable.
+
+### Diabetes risk analysis in Mexico via machine learning using ENSANUT 2024 Data
+
+Enrique Luna Ramírez, Jorge Soria-Cruz · 2026-12-30 · Revista de Tecnologías de la Información y Comunicaciones
+
+DOI 10.35429/jitc.2026.10.21.2.1.10 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.35429/jitc.2026.10.21.2.1.10
+
+Abstract unavailable.
+
+### Implementation gaps in workplace psychosocial risk management: evidence from a Public Educational Institution in Mexico
+
+Israel Iván Gutiérrez Muñoz, Isidro Amaro Rodríguez, Aurora Gurrola Rodríguez · 2026-12-30 · Journal of Human Resources Training
+
+DOI 10.35429/jhrt.2026.12.27.4.1.7 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.35429/jhrt.2026.12.27.4.1.7
+
+Abstract unavailable.
+
+### Educational innovation in nursing education: development of a teaching and learning strategies manual for the nursing process course
+
+Neri Garcia-Jimenez, Yaitla Aitza Reyes-Osorio, Diana Valles-Rivera, Lourdes Ramírez-Chablé · 2026-12-30 · Revista Teoría Educativa
+
+DOI 10.35429/jet.2026.10.21.4.1.9 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.35429/jet.2026.10.21.4.1.9
+
+Abstract unavailable.
+
+### Characterization of earthworm meal [Eisenia foetida] and polyethylene oxide composite films
+
+Ma. Guadalupe Heredia, J Montufar, Oscar Alvarado-Rolon, Lidia Ma. Gómez · 2026-12-30 · Revista de Aplicaciones de la Ingeniería
+
+DOI 10.35429/jea.2026.13.34.1.1.8 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.35429/jea.2026.13.34.1.1.8
+
+Abstract unavailable.
+
+### Prevalence and severity of depression in older adults
+
+Betty Sarabia-Alcocer, Lopez‐Gutierrez Tomas, Baldemar Aké-Canché · 2026-12-30 · ECORFAN Journal Republic of El Salvador
+
+DOI 10.35429/ejrs.2022.15.8.1.7 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.35429/ejrs.2022.15.8.1.7
+
+Abstract unavailable.
+
+### Identification of musculoskeletal disorders among workers at a manufacturer of illuminated advertising signs in Saucillo, Chihuahua
+
+Lilian Karina Santiesteban-Torres, Jesús Arturo Chávez Pineda, Emmanuel Morales-Chávez, José Socorro Morales-Aguilar · 2026-12-30 · ECORFAN Journal Bolivia
+
+DOI 10.35429/ejb.2026.13.23.4.1.7 | openalex | License cc-by-nc-nd
+
+https://doi.org/10.35429/ejb.2026.13.23.4.1.7
+
+Abstract unavailable.
+
+### Non-Contributory Health Insurance and Catastrophic Health Expenditure: A Structured Review of Financial Risk Protection in Nigeria
+
+Peter Oshaji, Adamu Ishaku Akyala, Joseph Maman Ibbih, Peter Adanegbe, Muhammad Bashir Aminu · 2026-12-30 · Journal of Health and Medical Sciences
+
+DOI 10.31014/aior.1994.09.04.268 | openalex | License unknown
+
+https://www.asianinstituteofresearch.org/_files/ugd/ed8b62_b07b343a280e4e1692a85196b757f18a.pdf
+
+Abstract unavailable.
+
+### Physician Communication Skills and Treatment Adherence: A Dual-Trust Mediation Model
+
+Asma Sulaiman ALmarhoobi, Figen Yeşilada, Laurine Chikodiri Nwosu · 2026-12-30 · Journal of Health and Medical Sciences
+
+DOI 10.31014/aior.1994.09.04.265 | openalex | License cc-by
+
+https://zenodo.org/records/24330706/files/jhms0758%20asma.pdf
+
+Purpose: Drawing on Trust Theory and Social Exchange Theory, this study examines the relationships among perceived physician communication, cognitive trust, emotional trust, and treatment adherence within the Omani healthcare setting. Design/methodology/approach: A cross-sectional survey design was employed, and data were collected from 423 patients who had received hospital services in Oman during the last six months. Partial least squares structural equation modelling was used for data analysis. Findings: The findings indicate that perceived physician communication has a positive relationship with treatment adherence as well as with cognitive and emotional trust. Emotional trust shows a significant positive relationship with treatment adherence, whereas cognitive trust shows no direct association. Mediation analysis reveals that emotional trust mediates the relationship between physician communication and treatment adherence, whereas cognitive trust has no mediating association. These results suggest that affective aspects of trust are more behaviourally relevant to adherence than rational evaluations of physician competence. Theoretical implications: The study advances the…
+
+### Perceived Knowledge, Motivating Factors, and Deterring Factors of Voluntary Blood Donation Practices Among Medical Students
+
+Rodolfo Marlon A. Medino III, Tiffany Siangco, Jessica Alayne B. Gular, Zachary Garret D. Bajarias, Rob Joseph C. Minglana, Guibaek Nam, Amor Dale G. Ocmeja, Frederick F. Sarmen Jr. et al. · 2026-12-30 · Journal of Health and Medical Sciences
+
+DOI 10.31014/aior.1994.09.04.263 | openalex | License cc-by
+
+https://zenodo.org/records/23447494/files/jhms0753%20rodolfo.pdf
+
+Blood donation is a life-saving act that is crucial for the survival of patients requiring transfusion. However, persistent blood shortages remain a pressing public health concern despite ongoing policies and recruitment initiatives, with the youth, particularly medical students, underutilized as potential blood donors. This study examined the factors associated with blood donation practices by assessing perceived knowledge, motivations, and barriers to inform youth-centered blood donation promotion strategies in addressing critical blood shortages. A descriptive correlational study was conducted using proportionate stratified random sampling among 200 students in a medical school in Cebu, Philippines. Data collection used a modified questionnaire on blood donation practices, perceived knowledge (α = 0.83), deterring factors (α = 0.84), and motivating factors (α = 0.93). Data were analyzed using Chi-square and Cramer’s V tests with statistical significance at p &lt; 0.05. Despite the majority having high perceived knowledge of pre-donation health screening, 67.5% had never donated blood. Only 32.5% donated, mainly when an urgent need arises in friends or relatives. Motivation levels…
+
+### Commitment to Autism Intervention Approaches and Its Relationship with Teacher Self-Efficacy and Occupational Burnout Among Saudi Teachers
+
+Ahmad Saeed Alsubihi, Nayef Bin Abed Alzaraa · 2026-12-30 · Education Quarterly Reviews
+
+DOI 10.31014/aior.1993.09.04.741 | openalex | License unknown
+
+https://doi.org/10.31014/aior.1993.09.04.741
+
+Abstract unavailable.
+
+### A Super-Responder Case with Asthma, Chronic Rhinosinusitis and Nasal Polyposis Successfully Treated with Benralizumab
+
+Eduardo Enrique Piñeyro-Beltrán · 2026-12-30 · Revista Alergia México
+
+DOI 10.29262/ram.v73i4.32 | openalex | License cc-by-nc
+
+https://api.index-360.com/static/article/pdf_1/34892/ram-34892-en-prensa.pdf
+
+Abstract unavailable.
+
+### Identification and characterization of novel genetic variants in alport syndrome using whole exome sequencing in a Saudi Arabian cohort
+
+Yousef MohammedRabaa Hawsawi, Faisal Alsulaiman, Maisa Siddiq Abduh, Mohammed Imran Khan, Bilal Muhammad Mohsin, Saeed Mohammed Alghamdi · 2026-12-30 · Journal of King Saud University - Science
+
+DOI 10.25259/jksus_1336_2025 | openalex | License cc-by-nc-sa
+
+https://jksus.org/content/185/2026/0/1/pdf/JKSUS_1336_2025.pdf
+
+Abstract unavailable.
+
+### Contribution to the analysis of the influence of basic medical coverage on access to care: The case of the social protection system model in Morocco
+
+Najia Bensed, Khaoula Belhassan · 2026-12-30 · RMd Economics Management &amp; Social Sciences
+
+DOI 10.23882/emss26420 | openalex | License cc-by-nc
+
+https://ojs.nmdjournals.org/index.php/emss/article/download/420/279
+
+Abstract unavailable.
+
+### Literacy and digital skills among older adults: Field evolution, intellectual structure, and research fronts: a bibliometric analysis
+
+Badr EL-AZHARI, Abdelghafour El Issi, Houmam LOTFI · 2026-12-30 · RMd Economics Management &amp; Social Sciences
+
+DOI 10.23882/emss26392 | openalex | License cc-by-nc
+
+https://ojs.nmdjournals.org/index.php/emss/article/download/392/280
+
+Abstract unavailable.
+
+### Role of Bates-Jenson Wound Assessment Tool (BJWAT) in Wound Management
+
+Ravi Kumar Chittoria, Nabiel Salam, Kanav Gupta, Padmalakshmi Bharathi Mohan, Jacob Antony Chakiath · 2026-12-30 · New Indian Journal of Surgery
+
+DOI 10.21088/nijs.0976.4747.17426.9 | openalex | License cc-by-nc
+
+https://rfppl.co.in/public/uploads/article_issue/1795257855_6b0175ffdce95.pdf
+
+Abstract unavailable.
+
+### Perioperative Anesthetic Challenges in Juvenile Nasopharyngeal Angiofibroma Excision: A Case Report
+
+Krishan Kumar Senapati, Tarit Chattopadhyay, Shouvanik Satpathy · 2026-12-30 · Indian Journal of Anaesthesia and Analgesia
+
+DOI 10.21088/ijaa.2349.8471.13426.6 | openalex | License cc-by-nc
+
+https://rfppl.co.in/public/uploads/article_issue/1794306456_6af2f198b9856.pdf
+
+Abstract unavailable.
+
+### A Comparative Study to Evaluate the Efficacy of Esmolol and Dexmedetomidine in Attenuation of Hemodynamic Response to Laryngoscopy in General Anesthesia
+
+Krishan Kumar Senapati, Mohua Biswas, Akash Dutta · 2026-12-30 · Indian Journal of Anaesthesia and Analgesia
+
+DOI 10.21088/ijaa.2349.8471.13426.2 | openalex | License cc-by-nc
+
+https://rfppl.co.in/public/uploads/article_issue/1794303194_6af2e4da2585f.pdf
+
+Abstract unavailable.
+
+### Batería de herramientas para la caracterización de los peligros inherentes a la exposición a radiación ionizante en médicos nucleares en Colombia
+
+Juan Sebastián Guzmán Fonseca, L Ibáñez, L. Navarrete, Lidy Yadira Cetina, Clara Margarita Giraldo Luna, Diana Carolina Sánchez Calderón, Alexandra Yepes Boada, Diana Carolina Garzón Leal · 2026-12-30 · Investigaciones en salud y trabajo
+
+DOI 10.18270/wpst.n5.18 | openalex | License cc-by-nc-nd
+
+https://repositorio.unbosque.edu.co/bitstreams/5401b2d4-65e3-4738-8752-cea07ac561a0/download
+
+Abstract unavailable.
+
+### Implementación de la realidad virtual para el entrenamiento de trabajadores en escenarios productivos
+
+Diana Carolina Garzón Leal, Angie Alejandra Castelblanco R., Sofia Garzón Cabrera, Clara Margarita Giraldo Luna, Alexandra Yepes Boada, Lidy Yadira Cetina, Diana Carolina Sánchez Calderón · 2026-12-30 · Investigaciones en salud y trabajo
+
+DOI 10.18270/wpst.n5.17 | openalex | License cc-by-nc-nd
+
+https://repositorio.unbosque.edu.co/bitstreams/3ce504d6-b28b-42f4-96a6-61ab8b92f852/download
 
 Abstract unavailable.
