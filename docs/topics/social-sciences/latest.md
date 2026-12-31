@@ -1,1001 +1,1001 @@
 # Social Sciences
 
-### Four Decades of Tree Cover and Grassland Dynamics in the Foothills of the Western Himalayas – Chamoli District of Uttarakhand, India
+### The Role of Generative Artificial Intelligence in Korean Language Learning: Applications, Challenges, and Instructional Strategies
 
-Roosen Kumar, Bishnu Pandey, Jitender Rathore, Chetna Sharma · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Yundong Wu · 2026-12-31 · Venue unspecified
 
-DOI 10.24057/2071-9388-2025-3904 | openalex | License cc-by
+DOI 10.17613/g7mbr-1s626 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.24057/2071-9388-2025-3904
+https://pub.respai.de/articles/1-2/is2-5.pdf
 
-The study investigates the dynamics of land use and land cover changes and their impacts on tree cover and grasslands in the Chamoli district of Uttarakhand over four decades (1983-2023). Using multi-temporal satellite data analysis, the research examines vegetation patterns across different elevation zones ranging from 683m to 7801m. The findings reveal significant variations in tree cover, with an initial increase from 224,027 hectares in 1983 to fluctuations leading to 323,554 hectares by 2023. Tree cover showed remarkable expansion at higher elevations, particularly in the 4149-5152m zone, increasing from 147 hectares to 44,189 hectares. This indicates significant upward migration. Grassland areas demonstrated considerable variability, expanding from 93,647 hectares in 1983 to 118,330 hectares in 2023. The study identifies a clear spatial pattern with consistently higher vegetation density in the southern region, while the northern portion exhibits notably lower coverage. This north-south vegetation gradient persists throughout the temporal sequence, suggesting underlying environmental and human influences. The research also highlights concerning trends in other land cover…
+Abstract unavailable.
 
-### AI-DIGITAL HUMAN AS A NEW CLASS OF DIGITAL LAW SUBJECT: TYPOLOGY, CRITERIA OF LEGAL PERSONHOOD, AND A REGISTRATION MODEL IN DIGITAL ECOSYSTEMS
+### AI-Enabled Decision Support Systems for Improving Public Administration Effectiveness
 
-Наталія Миколаївна Оніщенко, Oleksii V. Kostenko · 2026-12-30 · Venue unspecified
+Wei Jian, 刘美琳 · 2026-12-31 · International Academic Journal of Social Sciences
 
-DOI 10.69635/mssl.2026.2.4.63 | openalex | License cc-by
+DOI 10.71086/iajss/v13i4/iajss1327 | openalex | License unknown
 
-https://sciformat.ca/journals/index.php/mssl/article/download/63/53
+https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1327/3164
 
-This article argues for a new class of digital legal subject within AI legal-personhood doctrine — the ‘AI-digital human’ — largely unaddressed in domestic and international legal scholarship. Building on the author’s earlier three-class model of AI legal subjects and the institution of the AI-representative, the article distinguishes two different modules of the AI-digital human: Module 1 (Digiperson), a digital human as a functional reflection of a specific natural person, built on ‘red-group’ identification attributes and digitised access credentials; and Module 2 (autonomous Digihuman), reflecting no real natural person, its attributes formed referentially and tied to a functional role within a digital ecosystem. The article shows that equating a digital human with a natural person in the full scope of rights and obligations is a doctrinal error: legal status should follow an age-based logic (child—adolescent—adult) rather than mirroring the prototype’s status. Drawing on a comparative analysis of Regulation (EU) 2024/1689 (AI Act) and Regulation (EU) 2024/1183 (eIDAS 2.0), the article substantiates the need for a Digital Humans Registry as an institutional legitimation…
+Abstract unavailable.
 
-### Reconfiguring islamic criminal law in contemporary Indonesia: a socio-legal analysis through the maqāṣid al-sharīʿah framework
+### Climate Resilience and Smart Community Governance Through Digital Transformation
 
-Muhammad Ali Rusdi, Abdul Syatar, Fatmawati Hilal, Muhammad Shuhufi, Ma’adul Yaqien Makkarateng · 2026-12-30 · Otoritas: Jurnal Ilmu Pemerintahan
+Roohee Khan, Ashu Nayak · 2026-12-31 · International Academic Journal of Social Sciences
 
-DOI 10.26618/ojip.v16i2.21613 | openalex | License cc-by-sa
+DOI 10.71086/iajss/v13i4/iajss1324 | openalex | License unknown
 
-https://journal.unismuh.ac.id/index.php/Otoritas/article/download/21613/11292
+https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1324/3161
 
 Abstract unavailable.
 
-### Economic Inequality and Public Policy Interventions for Inclusive Growth
+### Islamic Education in the Digital Age: Challenges and Adaptation Strategies
 
-Ali Al-Hadidi, Noor Al-Khalaf · 2026-12-30 · International Academic Journal of Economics
+Ahmad Sodik, Muhammad Taufiq · 2026-12-31 · Zawayatul Fikr: Journal of Islamic Education
 
-DOI 10.71086/iaje/v13i4/iaje1330 | openalex | License unknown
+DOI 10.67198/zafie.v1i2.15 | openalex | License cc-by-sa
 
-https://iaiest.com/iaj/index.php/IAJE/article/download/2511/3104
+https://zawayatulfikr.shibghoh.id/index.php/zafie/article/download/15/19
 
 Abstract unavailable.
 
-### JURIDICAL CONSTRUCTION AND THE NORMATIVE DIMENSION OF THE INSTITUTIONAL SYMBOLIC SYSTEM: A STRUCTURAL-COGNITIVE ACCOUNT OF JURIDICAL COORDINATION
+### Effect of Evidence-Based Policymaking on Public Service Delivery Efficiency: Evidence from the Indian Technology Industry Policy
 
-Oleg Khalabudenko · 2026-12-30 · Venue unspecified
+Abdullah Al Jubayed · 2026-12-31 · Venue unspecified
 
-DOI 10.69635/mssl.2026.2.4.64 | openalex | License cc-by
+DOI 10.66348/jpa.26.v1.n1.a25 | openalex | License cc-by
 
-https://sciformat.ca/journals/index.php/mssl/article/download/64/54
+https://spiderpublishing.com/jpa/article/download/jpa.26.v1.n1.a25/42
 
-The article reconstructs juridical construction as the specifically juridical structural form through which the normative content of an institutional symbolic system is organised and symbolically stabilised as a reproducible configuration of differentiated positions and their normative dependencies. Two questions are separated throughout. The structural question concerns how juridically differentiated normative content is institutionally organised; the functional question concerns what such organisation may make possible for differentiated practical legal orientation. The structural reconstruction proceeds from cognitive limitation and institutional symbolic mediation to normative and juridical differentiation, and defines juridical construction through a configurational criterion rather than through the novelty of its constituent elements. The functional analysis distinguishes contextual recoverability, operability, contextual accessibility of relational normative significance, normative relatability, practically sufficient compatibility, and cognitive integration as analytically different relations, each of which can fail independently. The argument is disciplined by two…
+This study examines the relationships among Evidence-Based Policymaking (EBPM), Data Analytics Capability (DAC), Policy Implementation Quality (PIQ), and Public Service Delivery Efficiency (PSDE) in the context of the Indian technology industry. Drawing on a quantitative, cross-sectional survey of 380 policy stakeholders, including government officials, industry professionals, and consultants, the study employs Partial Least Squares Structural Equation Modeling (PLS-SEM) to test the proposed conceptual model. Results indicate that both EBPM and DAC have significant positive effects on PSDE, with PIQ partially mediating these relationships. The findings highlight the critical role of effective policy implementation in translating evidence-based and data-driven practices into enhanced service delivery outcomes. The study contributes theoretically by integrating EBPM, DAC, and implementation quality into a unified model and empirically validating their interrelationships. Practically, it underscores the importance of investing in evidence-based practices, analytical capabilities, and high-quality implementation mechanisms to improve governance performance, transparency, and citizen…
 
-### Integrative-Transformative Legal Methodology: Reconstructing Bayani, Burhani, and Irfani in National Legal Reasoning
+### Resignificando el Acompañamiento Pedagógico en la Educación Secundaria: Tensiones entre lo Formativo y lo Técnico-Administrativo en un Contexto Dominicano
 
-Ubaidila, Jasmine Fahira Maulana, Indra Kusuma Putra Wardana, Natasya Nathalia Salsabila · 2026-12-30 · Al-Hikmah: International Journal of Islamic Studies
+Sonia Margarita Pérez · 2026-12-31 · Revista Multidisciplinar Ciencia y Descubrimiento
 
-DOI 10.64540/49am2c39 | openalex | License cc-by
+DOI 10.63816/q7mp2e11 | openalex | License cc-by-nc-sa
 
-https://journal.nuspublications.or.id/alhikmah/article/download/516/406
+https://cienciaydescubrimiento.com/index.php/cyd/article/download/62/109
 
-This study aims to formulate an integrative-transformative legal methodology by reconstructing the bayani, burhani, and irfani epistemological triad within the context of national legal research and legal reasoning. The background of this study lies in the persistent gap between law as normative text and law as an instrument of substantive justice in Indonesia. Dominant normative legal research, which is strongly influenced by legal positivism, often emphasizes textual validity and formal certainty while leaving limited space for social rationality and moral-substantive considerations. Using a conceptual-philosophical legal research design with normative, conceptual, philosophical, and hermeneutical approaches, this study analyzes the epistemological foundations of bayani, burhani, and irfani and transposes them into an operational methodological framework for national legal research. The findings show that bayani can function as a normative-textual reading of legal norms, burhani as rational-empirical verification of legal effectiveness and social relevance, and irfani as structured ethical-substantive sensitivity oriented toward human dignity, public benefit, and justice. This…
+Abstract unavailable.
 
-### The Homo Sapiens digitalis in society 5.0 towards a sustainable and ethical entrepreneurship
+### Relevansi Pemikiran Legal Protection for Girl Victims of Sexual Violence Based on Trauma-Informed Justice
 
-Julio César Cuauhtémoc Carrillo Beltrán, Armando Ramírez-Jiménez, María del Carmen Llanos Ramírez, Mónica del Rocío Maldonado Bernal · 2026-12-30 · Revista de Tecnología y Educación
+Rizky Ayu, Beni Arbi Batubara, Idar Sri Afriyanti Zebua · 2026-12-31 · Jurnal Penelitian Medan Agama
 
-DOI 10.35429/jtae.2026.10.22.3.1.12 | openalex | License cc-by-nc-nd
+DOI 10.58836/jpma.v17i1.30662 | openalex | License cc-by-nc
 
-https://doi.org/10.35429/jtae.2026.10.22.3.1.12
+https://jurnal.uinsu.ac.id/index.php/medag/article/download/30662/12813
 
 Abstract unavailable.
 
-### Analyzing the Impact of Communication and Management Skills on Employability of Engineering Graduates: A Skill-Based Study
+### Rail vehicle classification and its application in dangerous goods transport
 
-Neelima D, Dara Nagaraju, Yakambram Adelli., Venu A · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Krystyna Szkudlarek, Iwona SZKUDLAREK · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.33425/3066-1226.1189 | openalex | License unknown
+DOI 10.5281/zenodo.21888286 | openalex | License cc-by-nc-nd
 
-https://sciencexcel.com/articles/yn7WSt69jBrQv5DdU5vhy2mXebIt1cYJZjVwNIDB.pdf
+https://www.sjsl.net/index.php/journal/article/view/78
 
 Abstract unavailable.
 
-### From Maritime Picture to Customs Risk Picture: Strengthening Indonesian Customs through Maritime Domain Awareness
+### MAPPING THE GLOBAL RESEARCH LANDSCAPE OF WORKING POVERTY: A BIBLIOMETRIC ANALYSIS OF “WORKING POOR” AND “IN-WORK POVERTY”
 
-Erwin Budi Afriyono, Bayu Asih Yulianto, Yusnaldi Yusnaldi · 2026-12-30 · Journal of Maritime Policy Science
+Marina Raykova, Boris Kazakov, Aleksandra Ravnachka, Velimira Stoyanova, Dessislava Poleganova · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31629/jmps.v3i3.8736 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68428-1909 | openalex | License cc-by
 
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8736/3310
+https://doi.org/10.30892/gtg.68428-1909
 
-Abstract unavailable.
+Working poverty has emerged as a persistent socio-economic paradox: employment no longer guarantees protection against poverty. Over recent decades, the concepts of the “working poor” and “in-work poverty” have gained increasing attention in academic and policy debates. Despite this growing interest, the field remains fragmented in terms of definitions, theoretical frameworks, and empirical focus. This study aims to map and systematize the global research landscape on working poverty. Specifically, it seeks to identify publication trends, key contributors, collaboration patterns, and dominant research themes. The study applies a bibliometric analysis of publications indexed in the Scopus database over the period 1978–2025 using the keywords “working poor” and “in-work poverty” in titles. After manual screening for relevance of the titles and abstracts, a final sample of 169 publications was selected. The analysis employs VOSviewer software to examine co-authorship, citation, cocitation, bibliographic coupling, and keyword co-occurrence networks. Additional indicators such as publication year, subject area, country, institutional affiliation, and funding sources are also analyzed.…
 
-### Digital Transformation of Maritime Surveillance for Combating Illegal, Unreported, and Unregulated (IUU) Fishing in Indonesia: An Integrated Conceptual Framework
+### DEMOGRAPHIC VULNERABILITY IN ROMANIA BETWEEN 1992-2025: A MULTIDIMENSIONAL ANALYSIS BASED ON A COMPOSITE INDEX
 
-Felix David Christian Pandapotan, Lukman Yudho Prakoso, Bayu Asih Yulianto · 2026-12-30 · Journal of Maritime Policy Science
+Marius I. STUPARIU, Cezar Morar, Kateryna Yuriyivna Sehida, Marcu Simion STAȘAC · 2026-12-31 · Analele Universităţii din Oradea, Seria Geografie
 
-DOI 10.31629/jmps.v3i3.8734 | openalex | License cc-by-sa
+DOI 10.30892/auog.36203-945 | openalex | License cc-by
 
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8734/3309
+https://doi.org/10.30892/auog.36203-945
 
-Abstract unavailable.
+This study analyses the demographic vulnerability of Romania's 41 counties and Bucharest Municipality over the period 1992-2025, using a panel dataset of 1,428 county-year observations. Vulnerability is treated as a multidimensional phenomenon resulting from the interaction of population ageing, the weakening of reproductive potential, natural population imbalance, and territorial mobility. Based on time series covering population by domicile, age and sex structure, births, deaths, and migration flows, a Demographic Vulnerability Index (DVI) comprising four dimensions and eight indicators is constructed. The indicators are winsorized at the 1st and 99th percentiles, min-max normalized across the entire panel, and aggregated using equal weights, while the results are tested through alternative normalization procedures and external validation against population dynamics. At the national level, the population by domicile declines from 23.13 million in 1992 to 21.67 million in 2025 (-6.29%); the share of persons aged 65 and over increases from 11.0% to 18.7%; and the ageing index rises from 48.7 to 135.4 older persons per 100 children. The 15- 24/55-64 generational replacement ratio…
 
-### Land management support for the restoration of land damaged as a result of armed aggression
+### Pengaruh Penggunaan Media Menghitung dengan Stik Ice Cream Terhadap Hasil Belajar Matematika Peserta Didik Kelas II
 
-Y. Dorosh, Sh. Ibatullin, O. Dorosh, A. Tarnoposlkyi, A. Dorosh · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Nurfajriah Nurfajriah, Rosdiana Rosdiana, Fajri Basam · 2026-12-31 · Elementar: Jurnal Pendidikan Dasar
 
-DOI 10.31548/zemleustriy2026.04.01 | openalex | License cc-by-sa
+DOI 10.15408/elementar.v3i2.35089 | openalex | License cc-by-sa
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52187/17480
+https://journal.uinjkt.ac.id/index.php/elementar/article/download/35089/pdf
 
 Abstract unavailable.
 
-### Cross-Border Interactions Of The Pskov Region In The Context Of Restrictions: Policy – Perception – Practice
+### SOCIAL MEDIA AND BIG DATA: MANAGING PRIVACY IN USER-GENERATED CONTENT
 
-Kira Alekseevna Morachevskaya, Alexander B. Sebentsov, М. С. Карпенко, Andrey V. Radikevich · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Waseem Abbas · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.24057/2071-9388-2025-4161 | openalex | License cc-by
+DOI 10.71146/jbdpm61 | openalex | License cc-by
 
-https://ges.rgo.ru/jour/article/download/4464/865
+https://jbdpm.com/index.php/journal/article/download/61/153
 
-This paper uses the ‘Policy – Perception – Practice’ approach to assess the impact of neighbourhood character dynamics and restrictions on cross-border relations in the Pskov region between 2013 and 2024. The information base includes the authors’ database of documents that regulate various aspects of cross-border interactions in Russia, over 3,000 articles from Pskov media for 2013-2024, and expert interviews with government officials, as well as semi-structured interviews with the population in the regional capital and specific border towns. The analysis found that the cross-border relations of the Pskov region are asymmetric. Before the global pandemic and the geopolitical crisis of 2022, there was an emphasis on fostering cooperation with Latvia and Estonia, a collaboration that was institutionalised. The prevailing sentiment among the population, as shown by an analysis of media discourse, was that the Baltic borderland was seen only as a source of opportunities, while the Belarusian borderland was also viewed as a source of challenges. This finding underscores the imperative for cross-border cooperation to mitigate the potential for illegal activities, competitive economic…
+The proliferation of social media platforms has led to an explosion of user-generated content (UGC), creating unprecedented opportunities for big data analytics. However, this rise also brings critical challenges related to user privacy, data ownership, and ethical considerations. This paper explores the intersection of social media and big data, emphasizing privacy concerns in managing UGC. It discusses current data practices, regulatory frameworks, privacy-enhancing technologies, and proposes future strategies for balancing innovation with privacy protection. Through a synthesis of recent studies and illustrative graphs, the paper highlights the urgent need for stronger privacy governance mechanisms to secure digital rights in the era of pervasive data collection.
 
-### Nature-Based Solutions: Assessing Urban Greenspace Availability In Iligan City, Philippines
+### BUILDING TRUST IN BIG DATA APPLICATIONS: THE ROLE OF PRIVACY AND SECURITY PRACTICES
 
-Audrey Rose A. Velayo, Peter D. Suson, Maricar M. Aguilos, Peng Zhao, Hernando Pactao Bacosa · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Hina Shahid · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.24057/2071-9388-2025-3627 | openalex | License cc-by
+DOI 10.71146/jbdpm60 | openalex | License cc-by
 
-https://ges.rgo.ru/jour/article/download/4460/861
+https://jbdpm.com/index.php/journal/article/download/60/152
 
-The continuous growth of urban areas, driven by population increase and commercial expansion, has led to urban problems like heat islands, pollution, and environmental damage. Greenspaces, defined as ‘green’ areas within cities that offer various advantages for human welfare and environmental quality, have become a vital strategy for addressing these significant urban issues. However, despite their clear advantages, the growth of greenspaces, particularly in the Philippines, is hindered by rapid urbanisation and an overemphasis on built infrastructure. Although extensive research exists on formal urban greenspaces, studies on informal greenspaces, especially within the Philippine context, have been limited. This study defines formal urban greenspaces as officially managed areas, such as parks, and informal urban greenspaces as unmanaged areas, like vacant lots or riverbanks. Surveys were conducted with 187 stakeholders from various sectors in Iligan City to identify their preferred nature-based solutions (NBS) and intervention types. GIS mapping was performed using quickOSM and Google Satellite through QGIS software version 3.4 to gather data on existing urban greenspaces per…
+Trust is a foundational pillar for the widespread adoption and success of Big Data applications across diverse sectors. However, concerns over privacy breaches, data misuse, and cybersecurity vulnerabilities pose significant barriers to fostering public confidence. This article explores how robust privacy frameworks and stringent security practices influence the building of trust in Big Data systems. It examines key strategies such as encryption, anonymization, regulatory compliance, and transparency initiatives. Empirical evidence and case studies are used to demonstrate the effectiveness of these practices in real-world settings. The study concludes by proposing a roadmap for designing trustworthy Big Data environments that align technological innovation with ethical responsibility.
 
-### "AI-INTEGRATED LEARNING MANAGEMENT SYSTEMS (LMS) : IMPACT ON PRIMARY SCHOOL STUDENT'S ACADEMIC PERFORMANCE"
+### PRIVACY AND TRANSPARENCY IN BIG DATA ANALYTICS: STRIKING THE RIGHT BALANCE
 
-Preeti Madhukar Chaudhary · 2026-12-30 · Sanchar Educational and Research Foundation, Lucknow
+Usman Tariq · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.82471/83gr8-sab65 | openalex | License cc-by
+DOI 10.71146/jbdpm58 | openalex | License cc-by
 
-https://doi.org/10.82471/83gr8-sab65
+https://jbdpm.com/index.php/journal/article/download/58/149
 
-This study investigates the effectiveness of Artificial Intelligence (AI)-enhanced Learning Management Systems (LMS) in improving academic achievement, engagement, and critical thinking among primary school students. Despite growing adoption of AI tools in educational settings, findings reveal limited measurable benefits at the primary level. A mixed-method, cross-sectional design was employed with data collected from 120 students using academic assessments, LMS usage logs, classroom observations, and teacher interviews. Regression analysis showed weak relationships between AI tools—personalized learning, adaptive assessments, and intelligent feedback—and academic performance (R = 0.091, R² = 0.008), with no significant predictors (p &gt; 0.05). Similarly, system log analyses found no significant correlations between LMS usage indicators (logins, time spent) and engagement, suggesting quantitative metrics alone cannot capture the multifaceted nature of engagement. A weak, non-significant positive correlation between personalized learning and critical thinking (r = 0.159, p = 0.082) was also observed. These findings align with existing critiques emphasizing the importance of…
+The exponential growth of big data analytics has revolutionized decision-making across industries, but it has simultaneously heightened concerns around privacy and transparency. Organizations are increasingly challenged to safeguard personal data while ensuring clarity about data practices. This article explores the intricate relationship between privacy protection and transparency obligations in big data ecosystems. It presents a detailed analysis of existing frameworks, emerging technologies, ethical dilemmas, and regulatory landscapes. By identifying best practices and suggesting future pathways, this study contributes to a balanced approach where innovation and individual rights coexist.
 
-### PROBLEMS OF CRIMINAL LAW CLASSIFICATION OF UNAUTHORIZED INTERFERENCE WITH THE OPERATION OF INFORMATION SYSTEMS
+### USER-CENTRIC APPROACHES TO BIG DATA PRIVACY: A FOCUS ON PERSONAL DATA CONTROL
 
-В. П. Любавіна, Bogdan Krymchanin · 2026-12-30 · Venue unspecified
+Zara Khan · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.69635/mssl.2026.2.4.70 | openalex | License cc-by
+DOI 10.71146/jbdpm52 | openalex | License cc-by
 
-https://sciformat.ca/journals/index.php/mssl/article/download/70/60
+https://jbdpm.com/index.php/journal/article/download/52/143
 
-This article examines theoretical and practical problems in the criminal-law classification of unauthorized interference with the operation of information systems under Article 361 of the Criminal Code of Ukraine. It explains the concept of unauthorized interference and characterizes the object, objective and subjective elements, and perpetrator of the criminal offense. The relationship between criminal-law provisions and statutory definitions of information and information and communication systems, as well as the significance of legislative amendments in cybersecurity, is analyzed. Particular attention is paid to establishing the limits of authorized access, distinguishing Articles 361, 361-1, 361-2 and 362 of the Criminal Code of Ukraine, classifying acts committed by authorized users, determining when an offense is completed, and assessing digital evidence. Based on an analysis of judicial practice and academic publications from 2024–2026, the article substantiates the need to harmonize criminal-law terminology, develop uniform criteria for assessing the absence of authorization, and improve methods for examining digital traces. Practical guidelines for legal classification…
+As the integration of Big Data technologies continues to transform industries, the management of personal data privacy has become an increasingly critical concern. This paper explores user-centric approaches to Big Data privacy, emphasizing personal data control mechanisms that empower individuals to protect their data in a digitalized world. By examining regulatory frameworks, technological innovations, and privacy tools, this article outlines the need for a more balanced approach to data collection and management, one that prioritizes user consent and autonomy. The paper further explores the role of privacy by design, encryption, and blockchain technologies in ensuring data privacy. Through a detailed analysis, the study provides actionable recommendations for improving Big Data privacy governance
 
-### THE USE OF ARTIFICIAL INTELLIGENCE IN FORENSIC SCIENCE: CHALLENGES AND PROSPECTS
+### Cultural Values and Innovation in European Companies
 
-А. М. Лазебний, Bogdan Krymchanin · 2026-12-30 · Venue unspecified
+Sebastian D. TOCAR · 2026-12-31 · CROSS-CULTURAL MANAGEMENT JOURNAL
 
-DOI 10.69635/mssl.2026.2.4.68 | openalex | License cc-by
+DOI 10.70147/c28201213 | openalex | License unknown
 
-https://sciformat.ca/journals/index.php/mssl/article/download/68/58
+https://seaopenresearch.eu/Journals/articles/CMJ2026_I2_8.pdf
 
-This article examines the opportunities and challenges associated with the use of artificial intelligence (AI) in forensic science at the stages of collecting, examining, and evaluating evidentiary information. It considers the use of machine-learning algorithms, computer vision, and language models to process digital datasets, analyse photographs and video recordings, conduct biometric comparisons, examine documents, and detect synthetically generated content. AI can accelerate information retrieval and help identify relationships between data; however, technological efficiency does not guarantee the reliability of the result. The article analyses the risks of algorithmic bias, limited explainability, errors in training data, loss of digital context, breaches in the chain of custody, and excessive reliance on automated conclusions. In light of Ukrainian legislation and European approaches, it proposes a multi-level model for verifying neural-network outputs. The model includes documenting the tool, preserving original data, independent validation, describing methodological limitations, and ensuring that the parties to proceedings have a genuine opportunity to challenge the…
+Abstract unavailable.
 
-### ALGORITHMIC GOVERNANCE AND CROSS-JURISDICTIONAL REGULATORY INTELLIGENCE: DOCTRINAL, ARCHITECTURAL, AND EMPIRICAL FOUNDATIONS
+### Rasa emërore dhe rasat e mirëfillta sipas Selman Rizës
 
-Kostiantyn Pavroz · 2026-12-30 · Venue unspecified
+Sala Ahmetaj · 2026-12-31 · Gjurmime Albanologjike
 
-DOI 10.69635/mssl.2026.2.4.66 | openalex | License cc-by
+DOI 10.66898/gja.vi51.6845 | openalex | License unknown
 
-https://sciformat.ca/journals/index.php/mssl/article/download/66/56
+https://albanica.al/gjurmealbanlogjike/article/download/6845/10118
 
-This study develops a jurisprudential, algorithmic, and systems framework for automated regulatory intelligence within the structurally fragmented administrative environment of the United States. Mechanical and HVAC regulation is used as a test domain because a single field operation may simultaneously implicate federal environmental rules, state licensing regimes, county or municipal permitting, locally adopted building codes, technician credentials, and address-specific inspection procedures. Comparative analysis of Illinois, Texas, North Carolina, and Arizona therefore treats the United States not merely as a geographical setting, but as an empirical governance laboratory for examining how artificial intelligence can mediate rules that vary by authority, location, and time. The analysis addresses three related problems. First, Home Rule, Dillon's Rule, and state preemption distribute local regulatory authority differently across the four states, creating materially different operational pathways (Baker &amp; Rodriguez, 2009; Briffault, 2018; Briffault et al., 2020; Diller, 2017; Mead, 2019; Richardson, 2011; Stahl, 2024). Second, the federal HFC phasedown and EPA Technology…
+Abstract unavailable.
 
-### Cash Transfer Programmes in India: An Analytical Study of Their Structure, Delivery Modalities, and Reach
+### The Concept of Public Welfare and Social Security in the Prophetic Era Foundations in the Prophetic Era and Their Early Institutionalization
 
-Ratul Kumar Lahan · 2026-12-30 · Venue unspecified
+Humera Naz, Muhammad Mudasir Nawaz · 2026-12-31 · Pakistan Journal of Islamic Research
 
-DOI 10.68957/ejefs-2026-118 | openalex | License cc-by
+DOI 10.66369/yjb8pq78 | openalex | License cc-by
 
-https://www.epistorapublications.com/assets/pdfs/economics/vol1-iss2/EJEFS-2026-118.pdf
+https://pjir.bzu.edu.pk/index.php/pjir/article/download/345/314
 
-This article examines the structure, modalities, and reach of Cash Transfer (CT) and Direct Benefit Transfer programs in India, highlighting their role in poverty alleviation and fulfilling the United Nations Sustainable Development Goals. Using a qualitative framework, the study synthesises data from central and state government policy documents, official portals, and peer-reviewed literature to establish a systematic typology and comparative analysis of existing schemes. At the national level, centrally sponsored schemes employ digital payment channels and Aadhaar-linked verification to deliver substantial financial aid across multiple sectors. For FY 2024–25, total central cash transfers reached ₹6,89,708 crore across 9.31 billion transactions. Major allocations go to food distribution and fertiliser subsidies, as well as key initiatives such as MGNREGS, PAHAL, PM-KISAN, and PMAY-G. In addition to central measures, state governments implement unconditional and conditional cash transfers to address regional needs. State-level interventions primarily focus on women's empowerment through universal basic income models, input support for farmers, and targeted incentives to reduce…
+The concept of a welfare state which presupposes the care of the well-being of its citizens is frequently considered a characteristically modern, twentieth-century accomplishment. This paper contends that its original ideals and institutional structures were conceptualized and practiced over fourteen hundred years ago in the city-state of Madīnah. Using qualitative content analysis of original primary sources the Qurʾān, Ṣaḥīḥ al-Bukhārī, Ṣaḥīḥ Muslim, Sunan Abī Dāwūd, the Sīrah of Ibn Hishām, and the Charter of Madīnah and drawing on peer-reviewed literature, the paper reveals four pillars of the Prophetic welfare model: (1) a theological–moral imperative that social welfare is a religious obligation; (2) an institutional framework based on the Bayt al-Māl (public treasury); (3) the constitutional principles of the Charter of Madīnah; and (4) comprehensive social-security provisions that cover the poor, orphans, widows, travellers, debtors and captives. The discussion concludes that the Prophetic framework established joint responsibility as a binding civic obligation, guaranteed basic needs, and extended protection to all inhabitants irrespective of their religious affiliation.…
 
-### From Professional Learning to Instructional Competence: Understanding the Relationship Between Professional Development Activities and Teaching Capabilities
+### مغربی تفکرات کا مسلم معاشروں پر اثرات اسلامی تعلیمات کے تناظر میں تجزیاتی مطالعہ
 
-Realyn Norico · 2026-12-30 · Student Journal of Technology and Educational Research
+Farhat Bibi, Mazhar Hussain Bhadroo, Muhammad Akram Hureri · 2026-12-31 · Pakistan Journal of Islamic Research
 
-DOI 10.65141/sjter.v3i2n7 | openalex | License cc-by
+DOI 10.66369/v58bfs21 | openalex | License cc-by
 
-https://cedjournals.com/index.php/sjter/article/download/110/73
+https://pjir.bzu.edu.pk/index.php/pjir/article/download/343/320
 
-This study examined the professional development and teaching competencies of Technology and Livelihood Education (TLE) teachers and the relationship between these variables. Findings revealed that teachers strongly agreed with the contributions of professional development activities, including seminars, training programs, mentorship, coaching, and workshops (M = 4.59–4.67). Similarly, teaching competencies in instructional practices, classroom management, content knowledge, assessment, lesson planning, and technology integration received high ratings (M = 4.58–4.68). Correlation analysis revealed significant positive relationships between training programs, coaching, and workshops and four teaching competency areas: classroom management, content knowledge, assessment, and lesson planning. However, seminar attendance and mentorship showed no significant relationships, while technology integration was not significantly associated with any professional development activity. These findings highlight the importance of structured, relevant, and practice-oriented professional development in relation to teachers' competencies. It is recommended that professional learning initiatives…
+Islam is a complete code of life that guides all aspects of human existence. It defines true progress not only in material terms but also through moral and spiritual development. This research paper presents an analytical study of the impacts of Western thoughts on the Muslim societies in the light of Islamic teachings. It highlights how the Scientific Revolution in 17th-century, Europe introduced philosophical trends that prioritized empirical observation and rationalism while marginalizing revelation, spirituality, and moral values. These intellectual developments led to materialism, secularism, atheism, and evolutionary thoughts, which significantly influenced Western civilization and later extended their effects to Muslim societies, especially during the colonial period. The study examines how these thoughts created a spiritual and moral crisis by separating religion from social, political, and educational life. As a result, concepts such as individualism, relativistic morality, materialism, and family disintegration emerged the traditional Islamic worldview. The paper argues that Islam encourages knowledge, research, and scientific inquiry. It maintains a balanced…
 
-### Beyond Policy Awareness: Examining the Relationship Between Teachers' Awareness and Institutional Responsiveness to Child Protection in Public Elementary Schools
+### Evaluation of Social Policy Programs on Poverty Reduction in Emerging Economies
 
-Shella Mae Galasi · 2026-12-30 · Student Journal of Technology and Educational Research
+Md Abdul Mahsin Tusher · 2026-12-31 · Venue unspecified
 
-DOI 10.65141/sjter.v3i2n6 | openalex | License cc-by
+DOI 10.66348/jpa.26.v1.n1.a29 | openalex | License cc-by
 
-https://cedjournals.com/index.php/sjter/article/download/109/72
+https://spiderpublishing.com/jpa/article/download/jpa.26.v1.n1.a29/46
 
-Effective child protection in schools requires not only teachers' awareness of relevant policies but also institutional mechanisms that ensure their consistent implementation. This study examined teachers' awareness of the Child Protection Policy, the level of school responsiveness to its provisions, and the relationship between these variables in public elementary schools in Quirino, Isabela, Philippines. Using a descriptive-correlational research design, the study assessed teachers' awareness and school responsiveness across 15 indicators and employed correlation analysis to determine their associations. Results revealed that teachers were very aware of the Child Protection Policy, particularly its provisions concerning bullying and the prevention of violence against children. Meanwhile, school responsiveness was rated as highly implemented, with the adoption and implementation of the policy receiving the highest rating. Correlational analysis demonstrated positive and statistically significant relationships between teachers' awareness and school responsiveness. The strongest association was observed in the School Child Protection Committee's system for identifying learners at…
+This study examines the long-run determinants of poverty reduction in BRICS economies by integrating social policy expenditure, financial inclusion, digital development, remittances, governance quality, and macroeconomic factors. Using panel data and applying advanced econometric techniques, including panel unit root tests, Pedroni cointegration analysis, FMOLS, DOLS, and Driscoll–Kraay standard errors, the study investigates both equilibrium relationships and robustness across estimators. The empirical results confirm the existence of a stable long-run cointegrating relationship among the variables. Findings consistently reveal that social policy expenditure, financial inclusion, digital development, remittances, and governance quality significantly reduce poverty, while inflation exacerbates it. Among the determinants, financial inclusion emerges as the most influential poverty-reducing factor, followed by governance quality and social policy expenditure. The results remain robust across alternative estimators, reinforcing the reliability of the findings. The study highlights the importance of an integrated policy framework combining fiscal redistribution, financial access,…
 
-### Assessing ICT Competence and Digital Skill Gaps Among Public Elementary School Teachers in Ilagan City, Isabela
+### Role of Stakeholder Engagement in Policy Implementation Success: Mediating Role of Communication Quality, Coordination Effectiveness, and Institutional Trust
 
-Rochelle Agtarap · 2026-12-30 · Student Journal of Technology and Educational Research
+Muhammad Faheem Ullah · 2026-12-31 · Venue unspecified
 
-DOI 10.65141/sjter.v3i2n5 | openalex | License cc-by
+DOI 10.66348/jpa.26.v1.n1.a28 | openalex | License cc-by
 
-https://cedjournals.com/index.php/sjter/article/download/108/71
+https://spiderpublishing.com/jpa/article/download/jpa.26.v1.n1.a28/45
 
-Information and Communication Technology (ICT) competence is essential in modern education; however, teachers may still experience difficulties in advanced digital applications. This study assessed the ICT competence of public elementary school teachers in terms of setup, maintenance, and troubleshooting; word processing; spreadsheet applications; telecommunications; video editing; and graphic design. It also examined differences in ICT competence when respondents were grouped according to age and gender. The findings revealed that teachers consistently demonstrated competence in setup, maintenance, word processing, spreadsheet applications, and telecommunications. However, limited competence was observed in video editing and graphic design, indicating gaps in multimedia production and visual content development. Significant differences across age groups were found in telecommunications, video editing, and graphic design, while no significant differences were observed in the other ICT domains. In terms of sex, significant differences were identified in setup, maintenance, troubleshooting, and telecommunications, with male teachers obtaining higher mean scores. No significant…
+This study investigates the impact of stakeholder engagement on policy implementation success in Bangladesh’s health sector, focusing on the mediating roles of communication quality, coordination effectiveness, and institutional trust. Grounded in governance and stakeholder theory, the study develops and tests a comprehensive structural model to explain how participatory mechanisms translate into effective policy outcomes. Data were collected from 460 respondents representing government health officials, healthcare providers, NGO partners, and local administrators. The analysis was conducted using Partial Least Squares Structural Equation Modeling (PLS-SEM) to examine direct, indirect, and sequential relationships among constructs. The findings reveal that stakeholder engagement has a significant positive effect on policy implementation success. Moreover, communication quality, coordination effectiveness, and institutional trust significantly mediate this relationship, forming both parallel and sequential pathways. The results further indicate that coordination effectiveness exerts the strongest direct influence on policy implementation success, while institutional trust plays a…
 
-### Earthquake Preparedness among Public Elementary School Teachers: Basis for a School-Based Disaster Risk Preparedness Program
+### Impact of Regulatory Impact Assessment on Policy Effectiveness in India: Evidence from ARDL Model
 
-Rose-Ann Viernes · 2026-12-30 · Student Journal of Technology and Educational Research
+Sunil Kumar Saha · 2026-12-31 · Venue unspecified
 
-DOI 10.65141/sjter.v3i2n4 | openalex | License cc-by
+DOI 10.66348/jpa.26.v1.n1.a27 | openalex | License cc-by
 
-https://cedjournals.com/index.php/sjter/article/download/107/70
+https://spiderpublishing.com/jpa/article/download/jpa.26.v1.n1.a27/47
 
-Effective preparedness requires not only awareness of earthquake-related hazards and safety measures but also the consistent implementation of appropriate preparedness practices. This study assessed the earthquake preparedness of public elementary school teachers in Quirino, Isabela, and examined differences according to sex, educational attainment, and years of teaching experience. The findings revealed that the respondents were predominantly female and had pursued postgraduate studies. Overall, teachers reported a very high level of earthquake preparedness. Participation in school safety and maintenance activities obtained the highest mean, while the availability of basic emergency tools and equipment received the lowest. No statistically significant differences were found in preparedness according to sex and educational attainment. However, significant differences emerged when respondents were grouped according to years of teaching experience, with teachers having 16 years or more of service demonstrating higher preparedness levels. The findings highlight the importance of sustaining school safety initiatives while strengthening the availability of emergency equipment. Future…
+This study investigates the impact of Regulatory Impact Assessment (RIA) on policy effectiveness in India by employing a time-series econometric framework. Drawing on annual data for India and incorporating key governance indicators and macroeconomic controls, the study applies the Autoregressive Distributed Lag (ARDL) bounds testing approach to examine both long-run and short-run relationships. The empirical results confirm the existence of a stable long-run equilibrium among RIA, governance quality, macroeconomic variables, and policy effectiveness. The findings reveal that RIA has a statistically significant and positive effect on policy effectiveness, indicating that systematic regulatory evaluation enhances the quality, coherence, and implementation of public policies. Governance indicators such as regulatory quality, government effectiveness, rule of law, and control of corruption also significantly contribute to improved policy outcomes. Additionally, GDP per capita and trade openness are found to strengthen policy effectiveness, highlighting the role of macroeconomic conditions in institutional performance. The Error Correction Model further confirms rapid adjustment…
 
-### Research Capability and Challenges in Conducting Research among Public Elementary School Teachers: Basis for a Research Enhancement Program
+### Influence of Policy Co-Creation with Citizens on Governance Outcomes: Evidence from Education Policy in Bangladesh
 
-Jervin Jasper Jacobe · 2026-12-30 · Student Journal of Technology and Educational Research
+Shamina Israr Tithi · 2026-12-31 · Venue unspecified
 
-DOI 10.65141/sjter.v3i2n3 | openalex | License cc-by
+DOI 10.66348/jpa.26.v1.n1.a26 | openalex | License cc-by
 
-https://cedjournals.com/index.php/sjter/article/download/106/69
+https://spiderpublishing.com/jpa/article/download/jpa.26.v1.n1.a26/43
 
-Teachers’ research capability is essential in addressing classroom concerns, improving instructional practices, and contributing to evidence-based educational decisions. However, teachers may encounter challenges in translating their research knowledge into completed research outputs. This study examined the research capability and challenges encountered by public elementary school teachers in Alcala, Cagayan, and determined whether research capability differed according to selected demographic profile. Using a descriptive-comparative research design, the study involved 60 teachers selected through proportionate stratified random sampling. Data were collected using an adapted questionnaire and analyzed using frequency, percentage, weighted mean, independent-samples t-test, and one-way analysis of variance. The findings revealed that teachers perceived themselves as capable of conducting research. Their strongest areas included formulating research hypotheses, explaining the significance of the study, and defining its scope and delimitations. However, developing conceptual paradigms, formulating research problems, identifying research gaps, and drawing evidence-based conclusions…
+This study examines the influence of citizen participation intensity and collaborative governance mechanisms on governance outcomes in the context of education policy in Bangladesh, with policy co-creation effectiveness functioning as a mediating variable. Drawing on participatory governance and co-creation perspectives, the study employs a quantitative, cross-sectional design and collects data from 460 stakeholders, including teachers, students, parents, government officials, and civil society representatives. The data were analysed using Partial Least Squares Structural Equation Modelling (PLS-SEM). The results reveal that both citizen participation intensity and collaborative governance mechanisms significantly enhance policy co-creation effectiveness, which in turn positively influences governance outcomes such as transparency, accountability, responsiveness, and service quality. Furthermore, policy co-creation effectiveness partially mediates the relationships between the antecedent variables and governance outcomes, indicating that effective integration of citizen inputs is essential for translating participation into improved governance performance. The findings contribute…
 
-### Teachers’ Perceptions of Artificial Intelligence, Technological Proficiency, and Perceived Impact of AI on Teaching and Learning: A Correlational Study among Public Elementary Teachers in the City of Ilagan, Isabela
+### भारत में पर्यावरण आंदोलनों का ऐतिहासिक विकास और राजनीतिक चेतना
 
-Marchellane Zipagan · 2026-12-30 · Student Journal of Technology and Educational Research
+डॉ. राज कुमार सिंह · 2026-12-31 · Ved International Journal of Arts, Commerce and Technology (VIJACT)
 
-DOI 10.65141/sjter.v3i2n1 | openalex | License cc-by
+DOI 10.65785/vijact.v1i1.04 | openalex | License cc-by-nc-sa
 
-https://cedjournals.com/index.php/sjter/article/download/104/67
+https://vijact.com/index.php/vijact/article/download/4/4
 
-Artificial Intelligence (AI) has the potential to enhance teaching and learning. However, effective integration requires teachers to possess adequate technological proficiency and a positive perception of its educational applications. This study examined teachers’ perceptions of AI, their level of technological proficiency, and the perceived educational implications of AI in public elementary schools in the City of Ilagan, Isabela. A quantitative descriptive-correlational research design was employed, involving 110 teachers selected through stratified random sampling during School Year 2026–2027. Data were gathered using a structured questionnaire and analyzed using frequency, percentage, weighted mean, and the Pearson Product-Moment Correlation Coefficient. Findings revealed that teachers demonstrated high technological proficiency in basic computer skills, digital literacy, and digital communication and collaboration. Teachers also expressed strong agreement regarding the perceived positive impact of AI on student engagement and learning, teaching and teacher roles, and critical thinking and collaboration. Furthermore, teachers’ perceptions of AI were positively and…
+Abstract unavailable.
 
-### Increasing Awareness of the Younger Generation on Political Participation in General Elections
+### A Sustainable ICT Framework for Remote and Hybrid Learning in India
 
-Marudut Hasugian, Firman, Muhamad Sofian · 2026-12-30 · Ipso Jure
+Kamlesh Singh, Vivek Kuma Madhesiya · 2026-12-31 · Ved International Journal of Arts, Commerce and Technology (VIJACT)
 
-DOI 10.62872/sza4qm30 | openalex | License cc-by-sa
+DOI 10.65785/vijact.v1i1.03 | openalex | License cc-by-nc-sa
 
-https://ejournal-nawalaedu.com/index.php/IJJ/article/download/2480/3423
+https://vijact.com/index.php/vijact/article/download/3/3
 
 Abstract unavailable.
 
-### Characteristics of an effective teacher: A personal reflection
+### DIGITALIZATION AND NATIONAL SECURITY IN SRI LANKA: EMERGING CYBERSECURITY CHALLENGES
 
-Korngleng Sear · 2026-12-30 · Cambodian Journal of Educational Research
+M.H.M Imran · 2026-12-31 · Journal of Defence &amp; Policy Analysis
 
-DOI 10.62037/cjer.2026.06.02.04 | openalex | License cc-by-nc-sa
+DOI 10.64701/jdpa/345/9096 | openalex | License unknown
 
-https://cjerjournal.com/index.php/cjer/article/download/180/118
+https://ir.kdu.ac.lk/bitstream/345/9096/3/JDPA%202025%20Volume%2004%20Issue%2002%20%28pages%2087-94%29.pdf
 
 Abstract unavailable.
 
-### A bibliometric analysis of research trends in theses about Cambodia
+### Media Advocacy for Environmental Protection in India: A Library-Based Review of Science Communication and Sustainable Development
 
-Udam Prang · 2026-12-30 · Cambodian Journal of Educational Research
+Sheik Mohamed, Nirmala. M, K. Prabakaran · 2026-12-31 · International Journal of Science and Society (IJSS)
 
-DOI 10.62037/cjer.2026.06.02.03 | openalex | License cc-by-nc-sa
+DOI 10.64123/ijss.v2.i2.1 | openalex | License cc-by-sa
 
-https://cjerjournal.com/index.php/cjer/article/download/183/119
+https://journal.marasofipublishing.co.id/index.php/ijss/article/download/167/172
 
 Abstract unavailable.
 
-### IMPLIKASI PENGGUNAAN KECERDASAN BUATAN DALAM MEDIA SOSIAL TERHADAP PEMBINAAN AKHLAK MASYARAKAT: ANALISIS USUL FIQH BERASASKAN SADD AL-DHARA’I DAN I‘TIBAR AL-MA’ALAT
+### Student Perceptions of Innovative Educational Approaches in the Era of Generative AI
 
-Nik Soh Nik Ahmad · 2026-12-30 · International Journal of Islam and Contemporary Affairs
+Anikó Csepregi, Andrej Rajský · 2026-12-31 · Journal of Business Sectors
 
-DOI 10.61465/jurnalyadim.v6.385 | openalex | License cc-by-nc
+DOI 10.62222/gskn4060 | openalex | License unknown
 
-https://e-jurnal.yadim.com.my/index.php/jurnal-yadim/article/download/385/182
+https://www.jobsjournal.eu/_files/ugd/a7cf91_339ee3ebc3d6445a8278a2da7687f6b3.pdf
 
 Abstract unavailable.
 
-### ISU DAN CABARAN PENDIDIKAN ISLAM DI MUKAH, SARAWAK: SATU TINJAUAN AWAL
+### The Perceived Discrimination–Psychological Distress Relationship in Adults: Published Evidence and the Potential Roles of Identity Distress and Resilience
 
-Napisah Karimah Ismail, Suhaila Zailani @ Hj Ahmad, Ammalina Dalillah Mohd Isa, Siti Khairunnisa Kamal Baharin · 2026-12-30 · International Journal of Islam and Contemporary Affairs
+Chau Minh Bao · 2026-12-31 · Venue unspecified
 
-DOI 10.61465/jurnalyadim.v6.356 | openalex | License cc-by-nc
+DOI 10.61440/jcpn.2026.v4.95 | openalex | License cc-by
 
-https://e-jurnal.yadim.com.my/index.php/jurnal-yadim/article/download/356/197
+https://doi.org/10.61440/jcpn.2026.v4.95
 
-Abstract unavailable.
+Everyday unfair treatment can unsettle belonging and accompany psychological distress, but evidence of an association does not establish the mechanism behind it. This study explores existing aggregate data and constructs a model where identity distress is a potential mediator of the relationship between identity stress and a moderator for resilience. Focused synthesis consists of an existing published analysis of the 2023 US National Health Interview Survey and basic psychological and methodological studies. Six adjusted exposure contrasts are identified, described, and used to construct hypothetical multinomial probability scenarios. High levels of discrimination have strong relationships with poor screening outcomes. Contrasts between calculated high and low exposure contrasts on the relative odds scale are in the range 2.45–3.40. Translation of these relative odds to probabilities requires knowledge of the entire distribution of outcomes in the reference case. Identity distress and resilience do not co-occur in the data that has been analyzed. Therefore, mediation and moderation are not tested. This is a testable interpretation of the existing results and a carefully designed…
 
-### I-QTMAR: PENDEKATAN TEKNOLOGI DALAM MODEL PENGAJARAN TAHFIZ DENGAN PENEKANAN TERHADAP KAEDAH BERORIENTASIKAN DAKWAH
+### Adoption by Persons of Homosexual Orientation with Reference to the Republic of Croatia
 
-Mardhiah Binti Yahaya, Hayati Hussin, Rohana Zakaria · 2026-12-30 · International Journal of Islam and Contemporary Affairs
+Matko Guštin · 2026-12-31 · Drustvena istrazivanja
 
-DOI 10.61465/jurnalyadim.v6.348 | openalex | License cc-by-nc
+DOI 10.5559/di.34.4.05 | openalex | License cc-by-nc
 
-https://e-jurnal.yadim.com.my/index.php/jurnal-yadim/article/download/348/177
+https://hrcak.srce.hr/file/496392
 
 Abstract unavailable.
 
-### A Needs Analysis of Science Learning in Sekolah Agama Bantuan Kerajaan (SABK): Teachers and Students Perspectives
+### Reviving Traditional Institutional Systems as a Strategy for Women’s Empowerment, Mental Health, and Cultural Continuity
 
-Suriyati Shamsuddin, Siti Nur Diyana Mahmud, Nurazidawati Mohamad Arsad · 2026-12-30 · International Journal of Academic Research in Progressive Education and Development
+Moakumla Longkumer · 2026-12-31 · Cultural Conflict and Integration
 
-DOI 10.6007/ijarped/v14-i4/27387 | openalex | License cc-by
+DOI 10.55121/cci.v3i2.102422 | openalex | License cc-by
 
-https://hrmars.com/papers_submitted/27387/a-needs-analysis-of-science-learning-in-sekolah-agama-bantuan-kerajaan-sabk-teachers-and-students-perspectives.pdf
+https://ojs.bilpub.com/index.php/cci/article/download/102422
 
-Science learning at the lower secondary level, particularly for Form One students, constitutes an important foundation in the development of scientific concepts, science process skills, and the formation of attitudes towards science. However, the performance of Malaysian students in international assessments such as TIMSS and PISA consistently indicates significant weaknesses in aspects of scientific reasoning, conceptual understanding, and the ability to apply knowledge in real-life situations. These challenges become more pronounced in the context of Sekolah Agama Bantuan Kerajaan (SABK), which face constraints in laboratory facilities, limited instructional time, and restricted access to suitable experimental materials. Therefore, this study aims to identify the learning needs of Science in SABK from the perspectives of teachers and students as a basis for the development of a more structured, contextual, and student-centred instructional intervention. This study employs a quantitative research design supported by qualitative data in the form of open-ended questions, involving teachers who teach form one Science as well as form one students. Data were collected through…
+This article examines the revival of Tsuki, the traditional women-centred dormitory institution of the Ao-Naga community, as a culturally grounded framework for women’s empowerment, psychosocial well-being, and cultural continuity. Historically, Tsuki functioned as an Indigenous pedagogical and relational institution through which young women were socialized into communal ethics, moral discipline, intergenerational responsibility, and collective identity. The decline of Tsuki under colonial administration, missionary expansion, formal education, and modernization disrupted Indigenous systems of mentorship, communal learning, and women-centred institutional authority. The study adopts a qualitative, theoretically informed Participatory Action Research (PAR) approach drawing on oral histories, narrative interviews, collective storytelling, participatory discussions, and community reflections involving former Tsukirs, elders, women and men who witnessed the institution, and descendants of former inmates. Rather than presenting generalized empirical claims, the article interprets participant narratives to examine the continuing social, psychological, and cultural relevance of Tsuki…
 
-### Pelatihan Produksi Konten Foto dan Video Media Sosial bagi Pengelola TBM Pojok Pustaka Majenang Cilacap
+### From Displacement to Educational Mobility: Maternal Agency, Aid, and the Long Arc of One Afghan Refugee Family’s Transformation in Pakistan
 
-Nur Muniroh, Annisa Gatri Zakinah, Amri Yahya · 2026-12-30 · PASAI: Jurnal Pengabdian kepada Masyarakat
+Muhammad Arif, Aneta Ismail, Muhammad Aqib · 2026-12-31 · Cultural Conflict and Integration
 
-DOI 10.58477/pasai.v5i2.502 | openalex | License cc-by
+DOI 10.55121/cci.v3i2.102419 | openalex | License cc-by
 
-https://journal.ypmma.org/pasai/article/download/502/386
+https://ojs.bilpub.com/index.php/cci/article/download/102419
 
-The community service activity aims to enhance the capacity of managers at TBM Pojok Pustaka in Majenang, Cilacap, in producing creative content for social media, particularly photos and videos. The partners face challenges in documenting and promoting literacy activities in the digital era, lacking technical skills in content production and social media management. The method used is participatory action research with five stages: socialization, training, technology implementation, mentoring, and evaluation. The training was conducted on August 2, 2026, at the Majenang District Hall with 33 participants. Evaluation results showed a significant increase in participants' knowledge from an average of 28.6% (pre-test) to 84.7% (post-test), an improvement of 56.1%. A total of 72.7% of participants achieved scores ≥ 80 on the post-test, exceeding the target of improving skills from 30% to 80%. The activity also provided appropriate technology packages including tripods, ring lights, microphones, and literacy books to support program sustainability. This training is recommended for replication in other community reading parks with contextual adjustments.
+This article examines how displacement, maternal agency, and educational opportunity interacted over time in the life course of one Afghan refugee family that resettled in Pakistan during the 1980s. The study asks how a widowed mother and her children navigated exile, gendered constraints, and uneven aid structures to convert schooling into long-term social and professional mobility. Methodologically, the study is a qualitative single-case study informed by narrative inquiry. The evidentiary base consists of semi-structured interviews with three members of the family, supported by personal documents, scholarship records, photographs, and contextual site observations. Rather than treating aid as a self-executing intervention, the analysis shows that access to educational opportunity depended on persistent household labour, social mediation, and the mother’s willingness to contest community expectations around women’s work and girls’ schooling. The case suggests that educational mobility in refugee settings emerges through the interaction of formal programmes and informal navigation, not from policy design alone. It also shows that refugee women’s agency is best understood…
 
-### Dinamika Pendidikan Amerika Serikat: Menelaah Sistem, Perkembangan, dan Tantangan dalam Perspektif Pendidikan Komparatif
+### Trends in the Utilization of Metaverse Technology in Media Content Production:A Second-Level Study of the Arab Experience
 
-Maulida Fitriani, Zahratun Halimah, Ferdianur, M. Amin Badali, Noval Putra Mulya, Budi yusuf · 2026-12-30 · Jurnal Aktual Pendidikan Indonesia
+Amal Nabil Badr, Tarek Ismail Mohamed, Nassereldin Abdel Qadir Osman · 2026-12-31 · Journal of Arts and Social Sciences [JASS]
 
-DOI 10.58477/api.v5i2.551 | openalex | License cc-by
+DOI 10.53542/2522-2279.1437 | openalex | License cc-by-nc-sa
 
-https://journal.ypmma.org/api/article/download/551/384
+https://doi.org/10.53542/2522-2279.1437
 
-This study examines the dynamics of education in the United States by focusing on decentralization, educational flexibility, and equity from a comparative education perspective. A qualitative library research design with descriptive-comparative analysis was employed using academic literature published between 2022 and 2026. The findings show that state and school-district autonomy creates room for curriculum and service adaptation, but its educational benefits depend on local fiscal, social, and governance capacity. Comparison with Japan highlights the role of cultural values and character education, while comparison with Germany shows the importance of institutional links between education and the world of work. The novelty of this study is an analytical framework that connects local autonomy, educational flexibility, and equity as a causal sequence rather than treating them as separate themes. In this framework, autonomy provides decision space, flexibility represents its practical expression, and equity functions as the criterion for evaluating how broadly its benefits are distributed. This synthesis distinguishes the study from descriptive comparisons that discuss governance,…
+Abstract unavailable.
 
-### Rekonstruksi Metode Pembelajaran PAI Dalam Perspektif Deep learning
+### Industrial Production in the Transition from Communism to Capitalism: A Croatian Case Study
 
-Zahratun Halimah, Maulida Fitriani, Mukmin · 2026-12-30 · Jurnal Aktual Pendidikan Indonesia
+Dorothy Spektorov McClellan, Nikola Knez · 2026-12-31 · Venue unspecified
 
-DOI 10.58477/api.v5i2.543 | openalex | License cc-by
+DOI 10.52950/ss.2026.15.1.001 | openalex | License unknown
 
-https://doi.org/10.58477/api.v5i2.543
+https://www.eurrec.org/ijoss-article-117139?download=1
 
-This study examines the reconstruction of Islamic religious education (Pendidikan Agama Islam, PAI) teaching methods through the perspective of deep learning. PAI instruction in Indonesia still tends to emphasize rote memorization and content delivery rather than the internalization of religious values into daily life. Using a descriptive qualitative approach through library research, this study analyzed scholarly articles, books, and education policy documents from academic databases such as Google Scholar and PubMed, selected through inclusion and exclusion criteria and examined using thematic content analysis. The findings show that the thoughts of KH. Ahmad Dahlan, KH. Hasyim Asy'ari, and Ki Hajar Dewantara can be reconstructed into an Islamic Deep learning paradigm that integrates cognitive, affective, and spiritual dimensions. Digital technology, adaptive learning platforms, and collaborative projects were found to strengthen conceptual understanding and critical thinking, although their success still depends on teachers' digital-pedagogical readiness. This study proposes a three-layer reconstruction model: strengthening the philosophical-value foundation, applying…
+Abstract unavailable.
 
-### Modelo organizacional para la articulación entre proyección social y responsabilidad social universitaria en universidades públicas peruanas.
+### PENGENALAN KARAKTER KOMUNIKASI ANAK USIA DINI BAGI GURU TK PL ST. PIUS X KARTINI SEMARANG
 
-Saúl Morán Cusi · 2026-12-30 · Yotantsipanko
+Tarcisia Sri Suwarti, Troeboes Troeboes, Siti Lestari, Muhammad Wahyu Widiyanto · 2026-12-31 · Jurnal Pengabdian Masyarakat
 
-DOI 10.54288/yotantsipanko.v5i2.57 | openalex | License cc-by
+DOI 10.5281/zenodo.25643763 | openalex | License cc-by-sa
 
-https://revistas.uniscjsa.edu.pe/index.php/Yotantsipanko/article/download/57/72
+https://jurnal.naiwabestscience.my.id/index.php/jupe/article/download/43/42
 
-El estudio analiza la pertinencia técnica y normativa deimplementar una Dirección de Responsabilidad SocialUniversitaria (DRSU) en universidades públicas peruanas, asícomo su posible articulación o fusión con la actual Dirección deProyección Social y Cultural (DPSC). A partir del SistemaNacional de Planeamiento Estratégico y los lineamientos delSistema Nacional de Modernización, se identificó unasuperposición funcional entre ambas áreas institucionales. Lainvestigación utilizó un análisis documental comparativo deestructuras orgánicas en 18 universidades públicas,complementado con la revisión de literatura relevante en losúltimos cinco años. Los resultados muestran que es viable crearuna DRSU adscrita al Vicerrectorado Académico como unidadestratégica transversal, o fusionarla con la DPSC dentro de unamacroestructura integrada denominada Dirección General deVinculación y Responsabilidad Social. El análisis de procesosevidenció duplicidades en programas de extensión, actividadesculturales y acciones de vinculación comunitaria. Asimismo, sedesarrolló un modelo organizacional estandarizado que optimizarecursos, reduce redundancias y fortalece la coherenciainstitucional. Se concluye…
+Abstract unavailable.
 
-### Screen use in children and adolescents: Developmental risks, benefits, and educational implications
+### Integration of Gender and Development in the Teaching and Learning Process of Public Secondary School Teachers in Binalonan, Pangasinan
 
-Hanna David · 2026-12-30 · Journal of Child Development, Exceptionality and Education
+Merigen V. Soriano · 2026-12-31 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.23879615 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.24081736 | openalex | License cc-by
 
-https://jcdee.com/index.php/jcdee/article/download/74/61
+https://zenodo.org/records/24081737/files/o1n1-16-integration-of-gender-and-development-in-the.pdf
 
-Abstract unavailable.
+This study examined the extent of integration of Gender and Development (GAD) in the teaching and learning process of public secondary school teachers in Binalonan, Pangasinan, during School Year 2025-2026. It also determined the relationship between teachers' profile variables and the extent of GAD integration, compared teachers' and school heads' perceptions, and developed a proposed capacity-building program. The study employed a quantitative- descriptive cross-sectional survey design, with a developmental component. Respondents consisted of 158 teachers selected from a population of 262 using Slovin's formula and all six school heads of the public secondary schools in the municipality. Data were gathered through survey questionnaires covering learners' development, learning delivery, learning environment, learning resources, and assessment. Teachers rated the extent of GAD integration at an overall mean of 4.00, interpreted as Great Extent, while school heads gave an overall mean of 2.97, interpreted as Moderate Extent. The computed chi-square values for educational attainment, teaching experience, and relevant GAD-related trainings were 6.32, 5.71, and 5.99, respectively;…
 
-### From anticipated language barriers to curricular misalignment: A transnational virtual exchange between Turkish and Spanish prospective teachers
+### Data Literacy Level of Senior High School Teachers in Selected Private Schools in Las Piñas City
 
-Nazlı Ceren Cirit-Işıklıgil, Ana Chapman, Tuncer Can · 2026-12-30 · Istanbul University-Cerrahpaşa - AVESIS
+Lushlee Mae P. Serrano · 2026-12-31 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.23298058 | openalex | License cc-by-sa
+DOI 10.5281/zenodo.24081716 | openalex | License cc-by
 
-https://zenodo.org/records/23298059/files/Cirit_Isikligil%202026%208-2%201-24.pdf
+https://zenodo.org/records/24081717/files/o1n1-11-data-literacy-level-of-senior-high-school-tea.pdf
 
-Abstract unavailable.
+This study determined the data literacy level of senior high school (SHS) teachers in seven selected private schools in Las Piñas City during School Year 2025-2026 and proposed a professional development program based on the findings. Using a quantitative-descriptive, correlational, and developmental research design, the study gathered survey responses from all 128 SHS teachers and seven school heads. Two questionnaires assessed teacher profiles and data literacy in data collection, data analysis, and data visualization, interpretation, and representation. Frequency counts, percentages, weighted means, the chi-square test of independence, and the t-test were used. Most teachers (70%) held a bachelor's degree, 70% had 1-10 years of teaching experience, and 68% had not attended literacy-related training in the preceding five years. Teachers rated their overall data literacy as high (overall weighted mean [OWM] = 4.00), whereas school heads rated it as moderate (OWM = 2.84). Significant relationships were reported between literacy level and educational attainment (χ2 = 6.85, p = 0.01), teaching experience (χ2 = 6.20, p = 0.01), and relevant training attendance (χ2 = 7.20, p = 0.01).…
 
-### The trajectory of educational justice in Zimbabwe's post-independence education policies and reforms (1980-2026): Implications for future educational reforms
+### THE SILENT PANDEMIC: THE PANDEMIC OF LONELINESS IN THE 21ST CENTURY
 
-Angellar Manguvo · 2026-12-30 · Journal of Child Development, Exceptionality and Education
+Hasan UZUN, SOCIOLOGICAL THEORY · 2026-12-31 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.22768513 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.21980144 | openalex | License unknown
 
-https://jcdee.com/index.php/jcdee/article/download/71/60
+https://doi.org/10.5281/zenodo.21980144
 
 Abstract unavailable.
 
-### Video and digital games: Historical controversies, benefits, and risks for children and adolescents
+### Digital transformation of civil aviation in the context of eIDAS 2.0
 
-Hanna David · 2026-12-30 · Journal of Child Development, Exceptionality and Education
+Małgorzata Żmigrodzka, Artur Miękina · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.5281/zenodo.22768009 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.21893017 | openalex | License cc-by-nc-nd
 
-https://jcdee.com/index.php/jcdee/article/download/72/59
+https://www.sjsl.net/index.php/journal/article/view/79
 
 Abstract unavailable.
 
-### From Fragmentation to Coalition: The Structural Limits of Opposition Unity in Contemporary India
+### The Dilemma of Cross-Subsidization in Rural Degree Colleges: Assessing the Impact of Non-Salary Grant Cessation on HEIS in Maharashtra
 
-Sunil Mahato, Deepshikha Shukla · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
+Naresh Nivrutti. Shetye, A. P. Mahale · 2026-12-31 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5281/zenodo.20047395 | openalex | License cc-by
+DOI 10.5281/zenodo.21823442 | openalex | License cc-by
 
-https://zenodo.org/records/20047396/files/IJCRM202646177.pdf
+https://zenodo.org/records/21823443/files/020625.pdf
 
-The development of opposition politics in India has undergone a significant change over the past few decades, especially after the emergence of a leading system of parties in the country after 2014. Although the Indian democracy has been dominated by coalition politics, the modern era has been marked by a growing fringe of opposition parties and the concentration of political power in the hands of the Bharatiya Janata Party. In its turn, a number of opposition parties have strived to build cross-cuts, the most prominent of which is the INDIA Alliance, with a view of opposing electoral hegemony and recovering competitive pluralism. These attempts have, however, been limited by structural problems such as ideological differences, fragmentation of leadership, political imbalances in regions and structural flaws in opposition parties. This paper asserts that the challenge of coherence of opposition in India is not only an interim electoral phenomenon but also a structural one that has culminated out of the changes which have been taking place in the party system, a shift in the electoral incentives and the trends in political leadership. Based on the theory of party system, the…
+Abstract The rural Maharashtra system of higher education, especially in the Konkan region is in a crisis of an unparalleled financial crisis because the state government has stopped non-salary grants. In this paper, the financial activity of 20 Higher Education Institutions (HEIs) in the Ratnagiri and Sindhudurg districts are analyzed in terms of the flow of funds between income heads and expenditure heads. The empirical test of the study is the Internal Cross-Subsidization phenomenon when institutions use excess funds obtained through student-oriented heads such as 'Examination Fees' (Ratio 0.48:1), and 'Laboratory Fees' (Ratio 0.38:1) to compensate structural deficits in operational heads such as 'Utility Expenses' (Ratio 1.22:1). Applying cash flow ratio analysis, the analysis confirms the rejection of the alternative hypothesis (H 1) that outflow heads and the sources of inflows are the same. The paper ends with the major policy recommendations, including the fact that the university fee system should be restructured, and need-based block grants should be offered to rural colleges to make sure the institutions are sustainable over the long term.
 
-### STUDI ETNOPEDAGOGI TENTANG PENDIDIKAN ANAK DALAM KELUARGA MASYARAKAT BATAK DI MEDAN DENAI BERBASIS NILAI-NILAI KEARIFAN LOKAL
+### Determinants of road transport performance in Oyo State, Nigeria: a factor analytical approach
 
-Sarah Nasution · 2026-12-30 · Jurnal Dialect
+Folorunso John Adeyi, Damilare Victor Oyewale, Frank Adekunle Mensah, Nyanayon Faghawari, Manager German Ogoun, Monday Azuka Okuoyibo · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.46576/dl.v2i2.9088 | openalex | License cc-by-nc-sa
+DOI 10.5281/zenodo.21797268 | openalex | License cc-by-nc-nd
 
-https://jurnal.dharmawangsa.ac.id/index.php/dialect/article/download/9088/5462
+https://www.sjsl.net/index.php/journal/article/view/61
 
 Abstract unavailable.
 
-### Risk Based Strategic Alignment in Higher Education: Governance, Digital Transformation, and Sustainability Outcomes
+### Logistics of war: Russo-Ukrainian war analysis (2022-2026)
 
-Noor Akhmad, Putu Kerti Nitiasih, Nyoman Trisna Herawati, Putu Nanci Riastini · 2026-12-30 · Sportify Journal
+Kacper Beleć · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.36312/sj.v6i2.5763 | openalex | License cc-by-sa
+DOI 10.5281/zenodo.21780267 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.36312/sj.v6i2.5763
+https://www.sjsl.net/index.php/journal/article/view/75
 
 Abstract unavailable.
 
-### Results of the virtual internationalization of higher education among universities in southeastern Mexico and Bogotá, Colombia
+### The resilience of Ukrainian society in wartime conditions
 
-Fidel Ramón Alcocer Martínez, Cesar Augusto Ortiz-Neira, Giselle Guillermo Chuc, Román Alberto Quijano García · 2026-12-30 · Revista de Tecnología y Educación
+Ryszard Radwański · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.35429/jtae.2026.10.22.4.1.6 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.20563133 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.35429/jtae.2026.10.22.4.1.6
+https://www.sjsl.net/index.php/journal/article/view/62
 
 Abstract unavailable.
 
-### Generative artificial intelligence and the development of English oral skills: perceptions of pre-service English language teachers
+### Human vs machine judgment in safety-critical logistics: a philosophical inquiry into trust and control
 
-Gabriel Molina-Vázquez, Luis Macario Fuentes-Favila, Nancy Mendoza-González, Teresa ORDÓÑEZ-SUÁREZ · 2026-12-30 · Revista de Tecnología y Educación
+Martyna Bąchorek, Wiktoria Izdebska, Gustaw Krakowiak · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.35429/jtae.2026.10.22.2.1.8 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.20402506 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.35429/jtae.2026.10.22.2.1.8
+https://www.sjsl.net/index.php/journal/article/view/59
 
 Abstract unavailable.
 
-### Digital well-being and technostress as factors associated with student permanence and retention in a u-learning undergraduate degree program
+### Globalization, early warning systems and pandemic response: lessons from the COVID-19 pandemic for logistical security in Europe
 
-Tomasa Miranda-Robles, José Guadalupe Sandoval-Santoyo · 2026-12-30 · Journal Schools of Economic Thought and Methology
+Martyna Bąchorek, Wiktoria Izdebska, Gustaw Krakowiak · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.35429/jsetm.2026.10.16.4.1.8 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.20402206 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.35429/jsetm.2026.10.16.4.1.8
+https://www.sjsl.net/index.php/journal/article/view/58
 
 Abstract unavailable.
 
-### Microlearning: Sustainable design learning strategy
+### Technology in Education: Transforming Teaching and Learning in the 21st Century
 
-Alejandro Higuera Zimbrón, Erika Rivera Gutiérrez, Georgina Argüello · 2026-12-30 · Journal Schools of Economic Thought and Methology
+Richa Diwan · 2026-12-31 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.35429/jsetm.2026.10.16.3.1.12 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.18676116 | openalex | License cc-by
 
-https://doi.org/10.35429/jsetm.2026.10.16.3.1.12
+https://zenodo.org/records/18676117/files/Dec.pdf
 
-Abstract unavailable.
+The 21st century is often described as the era of technology. Technological innovations have reshaped every sphere of human life, from communication and transportation to healthcare, governance, and commerce. In today’s knowledge-driven global economy, technology is considered a crucial indicator of national development. Countries that fail to adopt and integrate technological advancements struggle to compete economically and socially. Technology simplifies tasks, enhances productivity, increases efficiency, and saves time. It transforms traditional processes into faster, more reliable systems.
 
-### Adaptive learning via digital platforms for the personalization of foreign language learning
+### МЕЖДУНАРОДНЫЙ ОПЫТ ПРАВОВОГО РЕГУЛИРОВАНИЯ ЭКОНОМИЧЕСКИХ ОТНОШЕНИЙ В УСЛОВИЯХ ЦИФРОВОЙ ЭКОНОМИКИ
 
-Norma Flores-González, Vianey Castelán-Flores, Mónica Zamora-Hernández, Efigenia Flores-González · 2026-12-30 · Journal Schools of Economic Thought and Methology
+Лола Махкамова · 2026-12-31 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.35429/jsetm.2026.10.16.1.1.10 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.18264843 | openalex | License cc-by
 
-https://doi.org/10.35429/jsetm.2026.10.16.1.1.10
+https://zenodo.org/records/18264844/files/%D0%9B.%D0%9C%D0%B0%D1%85%D0%BA%D0%B0%D0%BC%D0%BE%D0%B2%D0%B0%20-%20MPK%20-%202025,%20%E2%84%962%20-%20358-364%20b._compressed.pdf
 
-Abstract unavailable.
+В статье рассматривается международный опыт правового регулирования экономических отношений в условиях цифровой экономики. Анализируются основные модели и подходы к регулированию цифровых рынков, электронной коммерции, деятельности цифровых платформ и трансграничных экономических операций. Особое внимание уделяется роли международных организаций и наднациональных институтов в формировании правовых стандартов цифровой экономики. На основе сравнительного и количественного анализа выявлены ключевые эффекты правового регулирования, включая снижение транзакционных издержек, рост цифровой торговли и повышение инвестиционной привлекательности. Сделаны выводы о целесообразности применения комбинированного подхода к правовому регулированию экономических отношений в условиях цифровизации.
 
-### Technology transfer of an institutional system for managing after-school activities
+### Effect of Formative Assessment Practices and Feedback Quality on Learning Outcomes at Secondary Level
 
-Raquel Rosas-Vega, Jhon Henry Rojas-Alonzo, Baltazar de Jesús Zapata-Arceo, Claudia Ivette Arriola-Escalante · 2026-12-30 · Journal of Systems and Educational Management
+Fahd Naveed Kausar, Anosha Haroon · 2026-12-31 · Sociology &amp; Cultural Research Review
 
-DOI 10.35429/jsem.2026.13.30.4.1.5 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.18208601 | openalex | License unknown
 
-https://doi.org/10.35429/jsem.2026.13.30.4.1.5
+https://scrrjournal.com/index.php/14/article/download/541/639
 
 Abstract unavailable.
 
-### University murals as a transformative strategy
+### DYNAMICS OF PORTFOLIO ASSESSMENT STRATEGY IN EVALUATING THE ENGLISH LANGUAGE SKILLS FOR PUPILS WITH HEARING IMPAIRMENTS IN FAKO DIVISION, SOUTH WEST REGION OF CAMEROON
 
-José Apolinar Zapata-Aguilar · 2026-12-30 · Journal of Systems and Educational Management
+Ngenwie Emilia Tanyie, Therese Mungah Shalo Tchombe · 2026-12-31 · International Journal of Developmental Issues in Education and Humanities
 
-DOI 10.35429/jsem.2026.13.30.2.1.7 | openalex | License cc-by-nc-nd
+DOI 10.5281/zenodo.18206765 | openalex | License cc-by
 
-https://doi.org/10.35429/jsem.2026.13.30.2.1.7
+https://ubueajournals.org/index.php/IJDIEH/article/view/28
 
-Abstract unavailable.
+This study examined the impact of portfolio assessment on evaluating the English language skills of pupils with hearing impairment in Fako Division, Cameroon. Portfolio assessment, as an informal and learner-centred approach, was explored within the framework of inclusive education, where traditional assessment methods often fail to adequately reflect the abilities of learners with hearing loss. The research utilised a quasi-experimental design involving pupils with hearing impairment in selected inclusive primary schools. Data were gathered through English language tests, classroom observations, and interviews with parents, teachers, head teachers, and the divisional delegate. Quantitative data were analysed using descriptive statistics, t-tests, and regression analysis, while qualitative data underwent thematic analysis. The results indicated that pupils subjected to portfolio assessment performed significantly better in English language skills than those assessed through conventional methods. Statistical analysis (SPSS t-tests and regression) showed that pupils assessed via portfolios scored notably higher on post-tests (portfolio group mean=12.78 versus control=11.14;…
 
-### Collaborative learning in virtual communities of practice mediated by social networks
+### Impact of agent’s information advantage on the efficiency and quality of contracting out: focus on goal conflict and task characteristics
 
-Norma Flores-González, Mónica Zamora-Hernández, Vianey Castelán-Flores · 2026-12-30 · Journal Health Education and Welfare
+Sabinne Lee, Hanvit Kim · 2026-12-31 · Journal of Policy Studies
 
-DOI 10.35429/jhew.2026.10.17.4.1.10 | openalex | License cc-by-nc-nd
+DOI 10.52372/jps.250360 | openalex | License cc-by-nc
 
-https://doi.org/10.35429/jhew.2026.10.17.4.1.10
+https://www.e-jps.org/download/download_pdf?pid=jps-25-e0360
 
 Abstract unavailable.
 
-### Nature of the sense of belonging in Higher Education
+### Blackboard e-learning application and students’ attitude towards environmental education concepts in university of Calabar, Nigeria
 
-Raquel Castañeda Ibarra, Laura Esther García-Gómez, Rocío Mabeline Valle Escobedo · 2026-12-30 · Journal Health Education and Welfare
+Moses Agbor AGBOREYO · 2026-12-31 · Journal of Educational Research in Developing Areas
 
-DOI 10.35429/jhew.2026.10.17.3.1.9 | openalex | License cc-by-nc-nd
+DOI 10.47434/jereda.6.4.2025.97 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.35429/jhew.2026.10.17.3.1.9
+https://jeredajournals.com/index.php/JEREDA/article/download/360/211
 
 Abstract unavailable.
 
-### Reciprocity and food sovereignty among women producers in the Sembrando Vida Program, Through the Lens of “Good Living” in the Isthmus of Tehuantepec
+### Assessing institutional capacity and coordination for disability inclusive elections in Nigeria
 
-Cynthia Cruz Carrasco, Elizabeth Porras-Osorio, Baldomero Hortencio Zárate-Nicolás, Mercedes Verónica Delgado-Torres · 2026-12-30 · Journal Health Education and Welfare
+Damilola Taiye Agbalajobi, Temitayo Isaac Odeyemi, Afeez Kolawole Shittu, Samuel Adelekan Bello, Oludele Albert Ajani, Randy Oyovwevotu Sakpere, Oyeyemi Bukola Babalola, Teniola Deborah Abe · 2026-12-31 · Journal of Educational Research in Developing Areas
 
-DOI 10.35429/jhew.2026.10.17.1.1.9 | openalex | License cc-by-nc-nd
+DOI 10.47434/jereda.6.4.2025.55 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.35429/jhew.2026.10.17.1.1.9
+https://jeredajournals.com/index.php/JEREDA/article/download/361/209
 
 Abstract unavailable.
 
-### Selection bias and women's double workday: the cost of care in Mexico
+### Effect of Use of Artificial Intelligence (AI) Chatbots on the 21st Century Skills Development of Undergraduate Students
 
-Adrián Eduardo Pech Quijano, María Eugenia López-Ponce, Ileana Mercedes Canepa Pérez · 2026-12-30 · Journal General Economics
+Wilson Osafo Apeanti, Elizabeth Naa Barnor · 2026-12-31 · International Journal on Engineering, Science and Technology
 
-DOI 10.35429/jge.2026.10.16.4.1.13 | openalex | License cc-by-nc-nd
+DOI 10.46328/ijonest.8045 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.35429/jge.2026.10.16.4.1.13
+https://ijonest.net/index.php/ijonest/article/download/8045/3256
 
 Abstract unavailable.
 
-### Model of teaching strategies for the transition from competency-based education to a humanistic educational model for social justice at TecNM
+### Professional Development Needs of Physics Teachers in the Era of Artificial Intelligence
 
-Adrián Pérez-Vázquez, Laura Vidal Reyes, María de Lourdes Torres-Madrid, Yaitla Aitza Reyes-Osorio · 2026-12-30 · Revista Teoría Educativa
+Afam Uzorka, Kagezi Kalabuki · 2026-12-31 · International journal of Technology in Education Science
 
-DOI 10.35429/jet.2026.10.21.3.1.6 | openalex | License cc-by-nc-nd
+DOI 10.46328/ijoftes.9275 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.35429/jet.2026.10.21.3.1.6
+https://ijoftes.net/index.php/ijoftes/article/download/9275/3268
 
 Abstract unavailable.
 
-### Creative and cultural entrepreneurship in Mexico: a literature review and perspectives from the creative economy
+### AI-Facilitated Formative Feedback and Students’ Classroom Engagement: A Review of Pedagogical Integration, Learning Outcomes, and Teacher-Student Interaction Dynamics
 
-Giselle Olivares-Morales, José Luis MADRIGAL-ELISEO, Ramona Elizabeth Sanlúcar-Estrada, Jesús Manuel Angulo-Castellanos · 2026-12-30 · Revista Teoría Educativa
+Zahoor Hassan, Junchao Zhang, Kamran Zaib, Sajjad Hussain, Saba Ahmad · 2026-12-31 · International journal of Technology in Education Science
 
-DOI 10.35429/jet.2026.10.21.2.1.12 | openalex | License cc-by-nc-nd
+DOI 10.46328/ijoftes.8596 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.35429/jet.2026.10.21.2.1.12
+https://ijoftes.net/index.php/ijoftes/article/download/8596/3266
 
 Abstract unavailable.
 
-### Participatory urban education and children’s perception of public space: The case of the San Pedro Housing Complex, Puebla
+### Integrating LEGO Through Engineering Design Process (EDP) Framework: Effects on STEM Students’ Conceptual Understanding and Self-Efficacy
 
-Alma Jiménez-Hernández, María Lourdes Guevara Romero, Alberto Rosendo Castillo Reyes · 2026-12-30 · Revista Teoría Educativa
+Jovy C. De Castro, Angel C. Dosado, Enrico M. Gatela, Twierlly Mae M. Nicodemus, Shane Lou R. Pascual · 2026-12-31 · International journal of Technology in Education Science
 
-DOI 10.35429/jet.2026.10.21.1.1.7 | openalex | License cc-by-nc-nd
+DOI 10.46328/ijoftes.8302 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.35429/jet.2026.10.21.1.1.7
+https://ijoftes.net/index.php/ijoftes/article/download/8302/3270
 
 Abstract unavailable.
 
-### Digital innovation for strategic decision-making in the Ministry of Foreign Affairs: integrating ERP systems, data analytics, and digital governance
+### LLMs, Neurosymbolics, Semantic AI. and Reality
 
-Aline Elliut Gómez-González, Claudia Lizethe Delgado-Torres, Fernando Núñez-Guzmán, María Isabel Camarena-Puentes · 2026-12-30 · Revista de Desarrollo Económico
+Jim Brander · 2026-12-31 · Journal of Advances in Artificial Intelligence and Machine Learning
 
-DOI 10.35429/jed.2026.13.33.3.1.18 | openalex | License cc-by-nc-nd
+DOI 10.33425/3069-8316.1011 | openalex | License unknown
 
-https://doi.org/10.35429/jed.2026.13.33.3.1.18
+https://doi.org/10.33425/3069-8316.1011
 
 Abstract unavailable.
 
-### The Role of ChatGPT in Research from a Student Perspective
+### Retrofiting A Panacea to African Public Transport Terminals Toward the Global Pandemics Mitigation
 
-Norma Flores-González, Vianey Castelán-Flores, Mónica Zamora-Hernández, Héctor Rubén Luna-Martínez · 2026-12-30 · Journal of Computational Systems and ICTs
+Jaiye Jehoshaphat Dukiya · 2026-12-31 · Stem Cell &amp; Regenerative Medicine
 
-DOI 10.35429/jcsi.2026.12.27.1.1.6 | openalex | License cc-by-nc-nd
+DOI 10.33425/2639-9512.1103 | openalex | License unknown
 
-https://doi.org/10.35429/jcsi.2026.12.27.1.1.6
+https://doi.org/10.33425/2639-9512.1103
 
 Abstract unavailable.
 
-### Academic performance evaluation incorporating applied research within the ITIC Degree Program
+### Odnos kulturne inteligencije, interkulturne osjetljivosti i učinkovitosti međukulturnih timova
 
-Manuel de Jesus Escajeda-Contreras, Ivonne Echevarría-Chan, Erika Concepción Calderón-García, Samuel Lara Escamilla · 2026-12-30 · ECORFAN Journal Spain
+Sandra Matijević, Najla Podrug, Iva Đurđek · 2026-12-31 · Notitia
 
-DOI 10.35429/ejs.2026.13.23.4.1.12 | openalex | License cc-by-nc-nd
+DOI 10.32676/n.12.1.9 | openalex | License unknown
 
-https://doi.org/10.35429/ejs.2026.13.23.4.1.12
+https://doi.org/10.32676/n.12.1.9
 
 Abstract unavailable.
 
-### Education 5.0 and cognitive inclusion: Cyber-Physical Perspectives on Neurodiversity in Higher Education
+### AI in higher education: the role of students’ value orientations, effort perceptions, and academic ethics
 
-Julio César Cuauhtémoc Carrillo Beltrán, Armando Ramírez-Jiménez, María Celina Agraz López, Liliana Macías Gonzalez · 2026-12-30 · ECORFAN Journal Spain
+Aleksandar Vučković, Ernest Vlačić, Andrea Davidović · 2026-12-31 · Notitia
 
-DOI 10.35429/ejs.2026.13.23.3.1.10 | openalex | License cc-by-nc-nd
+DOI 10.32676/n.12.1.8 | openalex | License unknown
 
-https://doi.org/10.35429/ejs.2026.13.23.3.1.10
+https://doi.org/10.32676/n.12.1.8
 
 Abstract unavailable.
 
-### Academic barriers to the publication of scientific articles among part-time [semi scholarized] students at Uacya-Uan, Mexico
+### Namjere upisa u programe formalnoga cjeloživotnog obrazovanja u Hrvatskoj: rezultati anketnog istraživanja diplomiranih studenata ekonomije i poslovne ekonomije
 
-Lorenza Feria Luján, Ricardo Gómez Álvarez, María Asunción Gutiérrez Rodríguez, Francisco Javier Hernández Ayón · 2026-12-30 · ECORFAN Journal Spain
+Ivana Vrdoljak · 2026-12-31 · Notitia
 
-DOI 10.35429/ejs.2026.13.23.2.1.10 | openalex | License cc-by-nc-nd
+DOI 10.32676/n.12.1.10 | openalex | License unknown
 
-https://doi.org/10.35429/ejs.2026.13.23.2.1.10
+https://hrcak.srce.hr/file/506792
 
 Abstract unavailable.
 
-### Digital citizen science and perceived scientific literacy among high school students: a descriptive study on participation in biodiversity activities
+### The influence of institutional policies and ChatGPT usage levels on dependence through utilization in higher education
 
-Efigenia Flores-González, Mayra Flores-González, Carlos Martínez-Osio · 2026-12-30 · ECORFAN Journal Republic of Guatemala
+Darul Prayogo, Taruga Runadi, Aryanti Fitrianingsih, Moh. Aziz Rohman · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.35429/ejrg.2026.12.20.2.1.8 | openalex | License cc-by-nc-nd
+DOI 10.31763/ijele.v8i3.3046 | openalex | License cc-by-sa
 
-https://doi.org/10.35429/ejrg.2026.12.20.2.1.8
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/3046/pdf
 
 Abstract unavailable.
 
-### Impact on education, health, and culture during the construction of the Maya Train
+### Generative AI-supported problem-based learning for enhancing computational thinking and chemistry achievement in engineering chemistry
 
-Sacramento Cruz-Doriano, María Teresita de Jesús Chi-Chan, Pedro Marcelo Mex Naal, Andrés Joel Ávila Aguilar · 2026-12-30 · ECORFAN Journal Mexico
+Widiyanti Widiyanti, Muhammad Idris Effendi, Roswina Dianawati, Fadliyanti Firdausia · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.35429/ejm.2026.17.35.6.1.11 | openalex | License cc-by-nc-nd
+DOI 10.31763/ijele.v8i3.3004 | openalex | License cc-by-sa
 
-https://doi.org/10.35429/ejm.2026.17.35.6.1.11
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/3004/pdf
 
 Abstract unavailable.
 
-### PEMBERDAYAAN PERAWAT MELALUI PENERAPAN MODUL ARIS UNTUK MENGURANGI KECEMASAN DAN DEPRESI PADA PASIEN PENYAKIT KRONIS
+### Integrating field experience and andragogy in higher education: Development and preliminary evaluation of a contextual learning model
 
-Aris Citra Wisuda, Citra Suraya, Tukimin Bin Sansuwito, Ersita Ersita, Atma Deviliawati, Santi Rosalina, Heriziana. Hz · 2026-12-30 · Jurnal Pengabdian Kepada Masyarakat Citra Delima
+Misran Rahman, Muhammad Muhdi Attaufiq · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.33862/ts64b752 | openalex | License cc-by-sa
+DOI 10.31763/ijele.v8i3.2961 | openalex | License cc-by-sa
 
-https://jurnalilmiah.ici.ac.id/index.php/JP/article/download/695/252
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2961/pdf
 
 Abstract unavailable.
 
-### Impact of Technology-Driven Management Practices on Academic Performance and Skill Development in Engineering Education
+### Evaluating psychometric properties of religious moderation among Islamic higher education students in Indonesia using Rasch analysis
 
-Unknown authors · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Rijal Firdaos, Wahyu Krisna Hidayat, Mukarramah Mustari, Zawaqi Afdal Jamil · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.33425/3066-1226.1196 | openalex | License unknown
+DOI 10.31763/ijele.v8i3.2954 | openalex | License cc-by-sa
 
-https://sciencexcel.com/articles/vJCRN1Ye2MTMgJbTmiaKAjER6K4MwsWjqr0DgUyO.pdf
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2954/pdf
 
 Abstract unavailable.
 
-### Effectiveness of AI-Based Learning Tools in Improving Engineering Mathematics Understanding
+### Research productivity and thematic trends of full professors in advancing a research university: A bibliometric study
 
-Radhika G, Sriraja Vijaya Krishna G, Ramana K M V, Srivani M · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Mohamad Erihadiana, Ilham Nurjaman, Rosihon Anwar · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.33425/3066-1226.1193 | openalex | License unknown
+DOI 10.31763/ijele.v8i3.2883 | openalex | License cc-by-sa
 
-https://sciencexcel.com/articles/9ssiVHUkazDrzzf2lUOQouu8HnTKXuvye4AaPpLn.pdf
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2883/pdf
 
 Abstract unavailable.
 
-### Technology-Enhanced English and Management Skill Training for Engineering Employability: An Experimental Study
+### Reconceptualizing assessment in teacher education: A humanistic and sustainability-oriented framework from Indonesia’s teacher professional education program
 
-Yakambram Adelli., Dara Nagaraju, Neelima D, Swapna B · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Yulius Rustan Effendi, Didik Iswahyudi, Romadhon Romadhon, Luluk Masruroh Zuhriyah · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.33425/3066-1226.1192 | openalex | License unknown
+DOI 10.31763/ijele.v8i3.2867 | openalex | License cc-by-sa
 
-https://sciencexcel.com/articles/01A7VFxPH1kqUHasjWjpuuEALlx7zYR6tw31JYgH.pdf
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2867/pdf
 
 Abstract unavailable.
 
-### Fuzzy-Based Decision Support Systems for Disaster Management in Smart Cities
+### Development of a team-based project learning model to strengthen human literacy in higher education
 
-Thirumalanayudu Yatham, Shaik Saidabi, Mamatha Devireddy · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Ramsul Yandi Nababan, Parlaungan Gabriel Siahaan, Reh Bungana Beru Perangin-angin, Surya Hadi Dharma, Julia Ivanna, Junaidi Junaidi, Cika Faradila · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.33425/3066-1226.1187 | openalex | License unknown
+DOI 10.31763/ijele.v8i3.2599 | openalex | License cc-by-sa
 
-https://sciencexcel.com/articles/brauM7CuyvTITaFE3ieVPIMRjgVV187oJr7kn7VV.pdf
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2599/pdf
 
 Abstract unavailable.
 
-### Diseño y validación de una escala para evaluar competencias socioemocionales en docentes universitarios (CSD 19)
+### Evaluating the master’s degree curriculum in the Cambodian school principal education program
 
-Jéssica Lorena Navarro Navarrete, Sergio Sanhueza Jara, Alexis Caniuqueo Vargas · 2026-12-30 · Revista Espacio Regional
+Piseth Neak, Sok Soth, Mam Socheath · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.32735/s2735-61752025000223929 | openalex | License cc-by-nc
+DOI 10.31763/ijele.v8i3.2428 | openalex | License cc-by-sa
 
-https://revistaespacioregional.ulagos.cl/en/article/download/3929/4501/5188
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2428/pdf
 
 Abstract unavailable.
 
-### Visualizing Maritime Governance Research: What Scopus Data Tells Us, with Insights into Indonesian Researches
+### Effectiveness of project-based teaching in enhancing students’ creativity for Merdeka curriculum design
 
-Tony Sardianto Nugroho, Guntur Eko Saputro, Heru Dewanto, Susilo Wardoyo · 2026-12-30 · Journal of Maritime Policy Science
+Septia Sugiarsih, Ali Mustadi, Supartinah Supartinah, Octavian Muning Sayekti, Setiawan Edi Wibowo, Mita Saputri · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.31629/jmps.v3i3.8867 | openalex | License cc-by-sa
+DOI 10.31763/ijele.v8i3.2257 | openalex | License cc-by-sa
 
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8867/3427
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2257/pdf
 
 Abstract unavailable.
 
-### Strengthening Indonesia’s Maritime Defence: Smuggling Vulnerabilities in the Dynamics of Lobster Seed Governance
+### A spiritual health model to anticipate drug use and relapse in Islamic education
 
-Widya Cadharsi, Harjo Susmoro, Agus Adriyanto · 2026-12-30 · Journal of Maritime Policy Science
+Aris Pratama, Suyadi Suyadi, Desfa Yusmaliana · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.31629/jmps.v3i3.8819 | openalex | License cc-by-sa
+DOI 10.31763/ijele.v8i3.2250 | openalex | License cc-by-sa
 
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8819/3363
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2250/pdf
 
 Abstract unavailable.
 
-### Russia's Maritime Defense Strategy in the Arctic: The Northern Sea Route and Strategic Deterrence
+### Exploring the relationship between teachers’ self- efficacy and pedagogical literacy in fostering students’ mathematical literacy
 
-Dwi Yolanda Nusantari Situmorang, Agus Adriyanto, Harjo Susmoro, Rudi Hartono · 2026-12-30 · Journal of Maritime Policy Science
+Vita Istihapsari, Afit Istiandaru, Yohanes Leonardus Sukestiyarno, Hardi Suyitno, Wardono Wardono · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.31629/jmps.v3i3.8805 | openalex | License cc-by-sa
+DOI 10.31763/ijele.v7i2.2533 | openalex | License cc-by-sa
 
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8805/3348
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/2533/pdf
 
 Abstract unavailable.
 
-### Beyond SWOT; Critiquing Managerial Approaches in Public Asset Governance Research. A Review of Al Farisi, et al. (2024)
+### GEOECONOMIC REVALUATION OF ŠIBENIK’S ROLE IN STRENGTHENING CROATIA’S POSITION IN CANTON 10 OF THE FEDERATION OF BOSNIA AND HERZEGOVINA - THE STRATEGIC IMPORTANCE OF THE CROATIAN REGIONAL CITY OF ŠIBENIK
 
-Salman Al Farisi, A. Faroby Falatehan, Dwi Rachmina, Zikrianul Fitrah · 2026-12-30 · Journal Governance Bureaucratic Review
+Marko Šarić · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31629/jgbr.v3i3.8473 | openalex | License cc-by-sa
+DOI 10.30892/rrgp.282101-402 | openalex | License cc-by
 
-https://ojs.umrah.ac.id/index.php/jgbr/article/download/8473/3432
+https://doi.org/10.30892/rrgp.282101-402
 
-Abstract unavailable.
+his paper analyzes the necessity of transforming the perception of the city of Shibenik from a predominantly tourist center into a key logistical and distribution hub for the hinterland of Western Bosnia (Canton 10). In the context of 2026, marked by the intensification of Bosnia and Herzegovina's EU accession negotiations and the redefinition of global supply chains, Shibenik is positioned as the primary maritime exit for the resource-rich areas of Livno, Tomislavgrad, and Kupres. The central thesis, supported by the author's previous research on geoeconomic pressures from the Italy–Hungary–Serbia triangle, indicates that strengthening the Šibenik–Canton 10 axis is not merely an economic interest but a national security imperative. Utilizing PEST and SWOT analyses, the paper demonstrates how strategic control of the transport route via Knin and Strmica serves as a bulwark against attempts at the regional marginalization of Croatian ports and logistical corridors. Finally, the paper proposes the implementation of a "soft power" model through the development of cross-border economic zones, whereby Shibenik becomes an instrument for the deep integration of the Croatian economic…
 
-### Institutional Resilience and Policy Praxis in Argentina’s National Institute of Public Administration
+### SPATIAL ANALYSIS OF CULTURAL HERITAGE TOURISM POTENTIAL IN THE SHEKI-ZAGATALA ECONOMIC REGION, AZERBAIJAN
 
-Tiki Virnadi Tia, Salsabila Salsabila, Christin Sitinjak, Desi Warni Waruwu · 2026-12-30 · Journal Governance Bureaucratic Review
+Emil A. Jabrayilov, Gunesh R. AGAKISHIYEVA · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31629/jgbr.v3i3.8329 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68447-1928 | openalex | License cc-by
 
-https://ojs.umrah.ac.id/index.php/jgbr/article/download/8329/3429
+https://doi.org/10.30892/gtg.68447-1928
 
-Abstract unavailable.
+This study analyzes the spatial distribution and environmental determinants of cultural heritage tourism in the ShekiZagatala economic region of Azerbaijan using Geographic Information Systems (GIS). Cultural heritage sites, including historical monuments, museums, and archaeological locations, were used as point data to evaluate spatial concentration patterns through Kernel Density Estimation (KDE). The analysis aimed to identify the main spatial clusters of cultural heritage tourism and to examine the influence of environmental and infrastructural factors on their distribution. In addition to KDE mapping, several spatial variables were integrated into the analysis, including elevation derived from a Digital Elevation Model (DEM), slope gradients, road accessibility buffers, and river proximity zones. Overlay analyses were conducted to quantify the relationship between KDE values and these environmental variables, while correlation analysis was applied to assess the influence of elevation and slope on heritage tourism density. The results reveal a polycentric spatial structure of cultural heritage tourism, with the most significant concentration located in the Sheki district,…
 
-### Information support for market conformity of the monetary valuation of agricultural land
+### URBAN PROXIMITY UNDER ANDEAN CONSTRAINTS: SPATIAL INEQUALITIES IN 15-MINUTE PEDESTRIAN ACCESSIBILITY TO PRIMARY ACTIVITY NODES IN ARMENIA, COLOMBIA
 
-I. Yurchenko · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Octavio Augusto SALAZAR-GUARÍN, Diego A. Escobar, Carlos Felipe Urazán-Bonells · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31548/zemleustriy2026.04.09 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68443-1924 | openalex | License cc-by
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52105/17434
+https://doi.org/10.30892/gtg.68443-1924
 
-Abstract unavailable.
+This research examines pedestrian accessibility to primary urban activities in an intermediate Andean city where topography and uneven land-use distribution condition proximity. The study operationalizes the 15-min. city framework through a spatial assessment of walking access to nodes associated with education, health, recreation, commerce, and the mobility system. Using QGIS and OpenRouteService (ORS), 15-min. walking isochrones were generated from 164 centroids corresponding to normative urban sectors. These isochrones were intersected with georeferenced facility layers to compute Z(x), a cumulative-opportunity indicator representing the number of reachable nodes by category. Ordinary Kriging, was then used to transform discrete centroid-based measurements into continuous accessibility surfaces. Spatial dependence was evaluated through Moran’s I, and model performance was assessed by cross-validation statistics. The results reveal a marked center–periphery gradient across all activity categories. Education and recreation show broader medium-accessibility zones and weaker polynuclear patterns, whereas health and commerce display highly concentrated structures and extensive…
 
-### Forest lands of Ukraine: challenges, legislative regulation and strategic directions of development
+### GENDER EQUITY AND CITIZENSHIP RIGHTS IN CONTEMPORARY URBAN PLANNING: A FORESIGHT-BASED SCENARIO STUDY OF IRANIAN CITIES
 
-Ye. Butenko, O. Kuznetsova · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Ebrahim Sharifzadeh Aghdam, Barat Ali Khakpoor · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31548/zemleustriy2026.04.08 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68429-1910 | openalex | License cc-by
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52141/17458
+https://doi.org/10.30892/gtg.68429-1910
 
-Abstract unavailable.
+Achieving equitable and sustainable urban development requires a gender-sensitive approach to spatial planning. This study investigates Iranian citizens’ awareness of gender and citizenship rights within urban planning processes and examines how such awareness influences inclusive urban governance. A mixed-methods approach was employed, combining a quantitative survey of 382 residents from four major cities (Tehran, Mashhad, Isfahan, and Tabriz) with qualitative insights from a Delphi panel of 50 experts in urban planning, gender studies, and public policy. For the first time in Iran, a foresightbased analytical framework integrating scenario modeling and cross-impact balance (CIB) analysis was applied to examine gender and citizenship dimensions in urban governance. Statistical analysis using one-sample t-tests revealed significant deficiencies across several indicators. The most pronounced gaps were observed in socio-cultural participation, economic inclusion, spatial accessibility, and legal literacy, all scoring below the neutral threshold and indicati ng structural barriers to gender-equitable urban development. Scenario Wizard software generated over 1.2 billion possible…
 
-### Transformation of Ukraine's land protection system under war-related impacts and post-war recovery
+### TRANSFORMING THE DARK TOURISM POTENTIAL IN AZERBAIJAN INTO SUSTAINABLE TOURISM REVENUE
 
-I. Kupriianchyk · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Alig BAGHİROV, Sakina Babashova, Ilgar SEYFULLAYEV, Fuad SELAMZADE, Naila Sultanova, Amina AGGOUNE · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31548/zemleustriy2026.04.05 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68427-1908 | openalex | License cc-by
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52048/17468
+https://doi.org/10.30892/gtg.68427-1908
 
-Abstract unavailable.
+This study examines how Azerbaijan’s dark tourism potential can be transformed into sustainable tourism revenue by identifying key strategic and institutional factors. Dark tourism, encompassing sites related to genocide, armed conflicts, and historical tragedies, represents a growing niche with significant cultural, educational, and economic implications. The research employs a comparative-analogy approach combined with SWOT analysis to evaluate Azerbaijan’s major destinations—including the Guba and Khojaly Genocide Memorial Complexes, Shusha Castle, Martyrs’ Alley, Victory Museum, Agdam Ruins, Baku Metro, and Nargin Island—against internationally recognized sites such as Auschwitz-Birkenau, Hiroshima Peace Memorial Museum, and the 9/11 Memorial. The findings reveal that although Azerbaijan possesses substantial historical assets and strong educational value, the sector is constrained by limited international recognition, underdeveloped infrastructure, and insufficient digital integration. However, significant opportunities exist through the implementation of tiered pricing strategies, guided tours, commemorative and educational programs, digital promotion, and improved…
 
-### Rationalization of land use by agribusiness enterprises within the system of post-war territorial recovery
+### SACRED PLACES IN A SHADOW AS A RESOURCE FOR THE DEVELOPMENT OF RELIGIOUS TOURISM: A CASE STUDY IN SOUTHWESTERN BULGARIA
 
-T. Kalyna, Р. Ступень, О. Ступень · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Petrana STOYKOVA, Teodora Kiryakova-Dineva · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31548/zemleustriy2026.04.04 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68416-1897 | openalex | License cc-by
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52151/17470
+https://doi.org/10.30892/gtg.68416-1897
 
-Abstract unavailable.
+This study aims to analyze less familiar Orthodox sites in Blagoevgrad District of Southwestern Bulgaria, defined here as “sacred places in a shadow” as a factor for religious tourism development, specifically through community-led charitable activities for their renovation. Observations and visual data serve as the starting point of the analysis. Next, the study applies the mixed-methods approach, integrating field observation and visual documentation of six selected sites with 34 in-depth interviews. These were conducted with adult Bulgarian citizens residing in the territory of Blagoevgrad district. The interviewees included persons directly involved in local church activities (e.g. priests, church members, lay officials (klisari)), which made it possible to outline the different aspects of the research problem. The results are contextualized through an analysis of a national representative survey (n =1283) to evaluate broader trends in religion and socialization. The findings suggest that the “sacred places in shadow” can function as vital tools for social cohesion, evidenced by localized efforts and volunteer-led renovations. These activities demonstrate that besides the…
 
-### From document compliance to integrity control: legal foundations for regulating professional ethics in land management and topographic-geodetic activity in Ukraine
+### STRATEGIC SPATIAL PLANNING FOR ENHANCING THE ECONOMIC SUSTAINABILITY OF THE TOURISM SECTOR IN GOA, INDIA
 
-Andrii Martyn, І. Колганова · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Alroy Anthony Salvador Mascarenhas, Anson Leopold Albuquerque, Moses Prakash Fernandes · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31548/zemleustriy2026.04.03 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68414-1895 | openalex | License cc-by
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52032/17380
+https://doi.org/10.30892/gtg.68414-1895
 
-Abstract unavailable.
+Tourism in Goa is concentrated along the coastal belt, generating congestion, environmental stress, and uneven spatial development. This study develops a spatial decision-support framework to identify areas where tourism pressure should be contained and areas where diversification is more feasible. The analysis uses a 1 × 1 km grid across Goa and integrates tourism amenity indicators, environmental conditions, accessibility measures, and regulatory constraints. OpenStreetMap-based tourism and service proxies, Earth observation variables, transport accessibility metrics, and governance overlays are combined to derive three decision dimensions: tourism opportunity, environmental stress, and access. Machine -learning models are used to predict a tourism-opportunity surface, referred to as the Benefit Index, and tourism presence, and these dimensions are then translated into scenario-based development classes for decongestion, diversification, cautious development, and constraint. The results indicate that tourism opportunity is highly concentrated along the coastal belt, where high benefit often coincides with elevated environmental stress and tighter regulatory constraints. In…
 
-### The digitalization of geodesy and land management as a direction for the development of modern geoinformation technologies
+### FROM IMAGES TO UNDERSTANDING: INFOGRAPHICS AS AN EFFECTIVE TOOL FOR SHAPING CHILDREN’S SPATIAL THINKING IN GEOGRAPHY
 
-M. Kunytska, A. Panasiuk, S. Iskov · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Ali Ahmad Al‐Barakat, Omayya M. Al-Hassan, Rommel Mahmoud AlAli, Ali Khalifa Atwa Abdullatif · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31548/zemleustriy2026.04.013 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68412-1893 | openalex | License cc-by
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52134/17446
+https://doi.org/10.30892/gtg.68412-1893
 
-Abstract unavailable.
+This study investigated the effectiveness of infographic-based learning in developing spatial thinking skills among primary students and examined the sustainability of these skills over time in geography learning environments. A quasiexperimental design was employed with an experimental group (n = 50) and a control group (n = 50) from private schools in the Al-Ahsa region of Saudi Arabia. Spatial thinking skills were assessed using a structured test, with pre-test scores serving as a covariate to control for initial differences between groups. Analysis of Covariance (ANCOVA) was conducted to determine the immediate impact of the intervention, while a paired samples t-test evaluated skill retention three months post-intervention. The results revealed that students in the experimental group, who received geography learning using infographics, achieved significantly higher adjusted post-test scores across all spatial thinking domains compared to their peers in control group, with large effect sizes (η² ranging from 0.64 to 0.95). These findings indicate that integrating visual and textual information through infographics facilitates meaningful learning, enhances students’ ability to…
 
-### Functional systematization and conceptual sequence of applying geoinformation methods to spatial planning tasks in territorial communities
+### PREFERENCES OF DIGITAL NOMADS: ANALYZING POPULAR DESTINATIONS AND DECISION-MAKING FACTORS THROUGH INTERACTIVE DATA VISUALIZATIONS USING PUBLIC ACCESS DATABASES
 
-I. Kolb, Y. Tkachyk · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Liza Dóra Czibulka, Emőke Kiss, Dániel Balla · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.31548/zemleustriy2026.04.012 | openalex | License cc-by-sa
+DOI 10.30892/gtg.68406-1887 | openalex | License cc-by
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52154/17472
+https://doi.org/10.30892/gtg.68406-1887
 
-Abstract unavailable.
+Digital nomadism is a rapidly spreading form of location-independent work that is fundamentally transforming the global labour market, economy, and tourism. The aim of this study is to quantitatively explore and model the destination preferences of digital nomads and to present an innovative, interactive data visualization framework. Our research analyses the structural changes of the period 2021-2024 following the logic of the PEST model (Political, Economical, Social, Technological). The study is based on a longitudinal database collected by a proprietary Python-based web scraping method from the nomads.com platform, which was analyzed using Spearman's rank correlation and multiple linear regression (OLS). The methodological innovation of the research is an interactive visualization dashboard based on the PEST framework, created with Tableau software, which enables the real-time exploration of complex decision factors and their trade-offs. Our results indicate significant restructuring of preferences. In the post-pandemic period, the social dimension, especially the quality of community life and safety, has become the most decisive attraction. The correlation coefficient…
 
-### Cartographic modeling of land ownership and use indicators by households within territorial communities of Ternopil Oblast
+### Rethinking Women’s Football Attendance in an Emerging Destination: Constraints, Marketing Awareness and Interest through a Pluriversal Lens
 
-С. Остапчук, O. Ostapchuk, О. Лазарець · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
+Mavis MPOTARINGA · 2026-12-31 · Geosport for Society
 
-DOI 10.31548/zemleustriy2026.04.010 | openalex | License cc-by-sa
+DOI 10.30892/gss.2505-155 | openalex | License cc-by
 
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52137/17450
+https://doi.org/10.30892/gss.2505-155
 
-Abstract unavailable.
+Women’s football is increasingly recognised as an important component of the sport tourism industry, with potential to diversify audiences, stimulate domestic travel, and advance gender inclusivity in emerging destinations. Yet, despite the growing interest, attendance remains inconsistent, complicating conventional measures of spectator demand. This study compared individuals who had attended women’s football matches in an emerging destination, South Africa and interested nonattendees, examining associations between attendance status, perceived financial and logistical constraints, perceived marketing awareness, and interest in the sport. A cross‑sectional online survey was used to gather data (N=378) using non‑probability convenience and self‑selected sampling methods. Data were analysed using descriptive statistics, independent‑samples t‑tests, and hierarchical binary logistic regression to compare attendees with interested non‑attendees. Findings indicate that stronger interest in women's football is significantly associated with a lower likelihood of non‑attendance, whereas perceived financial and logistical constraints and marketing awareness were not significant. Gender…
 
-### Reforming the Law on Gross Negligence Manslaughter in Healthcare within England and Wales: A Post-Pandemic Evaluation of the Williams and Hamilton Paradigm
+### Beyond the Greens: Motivations and Behaviour of Golf Event Tourists in an Emerging Destination
 
-Abdulaziz Mohammed Ramas Al Rawas · 2026-12-30 · Journal of Health and Medical Sciences
+Tracy Daniels, Tembi Maloney Tichaawa · 2026-12-31 · Geosport for Society
 
-DOI 10.31014/aior.1994.09.04.264 | openalex | License cc-by
+DOI 10.30892/gss.2501-151 | openalex | License cc-by
 
-https://zenodo.org/records/23447415/files/jhms0756%20abdulaziz.pdf
+https://doi.org/10.30892/gss.2501-151
 
-There is a deep structural crisis at the intersection of clinical medicine and criminal law in England and Wales. This paper attacks the use of the common law principle of gross negligence manslaughter (GNM) in response to involuntary clinical error and argues that the existing legal framework is driven by an unprincipled regimen of single agency fault. This approach compresses complicated, multi-factorial institutional failures into the sole criminal liability of the practitioner on duty, equating an unfortunate consequence with the blameworthy. Using a dual-axis framework that integrates doctrinal legal analysis with socio-technical systems theory and human factors engineering, this paper analyzes the institutional processes leading to and shaping key judicial decisions and considers the actual nature of health care. This study concludes that current legal approaches do not advance patient safety, and, post- pandemic, contribute to an unacknowledged, destructive diffuse risk for health professionals, ultimately inducing systematic defensive medicine, which in turn creates new safety hazards and fundamentally undermines patient- practitioner interaction. While the principle of a…
+Golf event tourism is recognised as a significant component of the sport tourism industry, distinguished as a high-profile tourism product capable of generating direct and indirect economic benefits, diversifying tourism provisions, and mitigating tourism seasonality. This holds particular salience in nascent destinations where, if strategically harnessed, golf event tourism can serve as a catalyst for economic resilience, stimulate domestic travel, and facilitate the equitable distribution of economic and social advantages. Notwithstanding these potential benefits, extant research has predominantly examined golf as a general tourism product rather than as a specific event, and has not adequately explored its attendees as drivers of domestic tourism behaviours. Consequently, the present study aimed to address this lacuna by investigating the motivations and behaviours of golf event tourists within an emerging destination. This research foregrounds the perspectives of event attendees and participants, thereby introducing a specific event-centric lens into existing golf tourism scholarship. The findings of the study reveal a multifaceted motivational framework, underscoring the…
 
-### Scholars or Citizens? Interrogating the Nexus Between Academic Excellence and Civic Engagement in Postgraduate Education at Makerere University
+### GLOBAL TFR DYNAMICS BETWEEN 1990 AND 2024: FROM DEMOGRAPHIC TRANSITION TO POST-TRANSITION UNCERTAINTIES
 
-Simeon Simon Mpanga, Irene Etomaru, Justine Namaganda · 2026-12-30 · Education Quarterly Reviews
+Ionel Muntele · 2026-12-31 · Analele Universităţii din Oradea, Seria Geografie
 
-DOI 10.31014/aior.1993.09.04.743 | openalex | License unknown
+DOI 10.30892/auog.36204-946 | openalex | License cc-by
 
-https://doi.org/10.31014/aior.1993.09.04.743
+https://doi.org/10.30892/auog.36204-946
 
-Abstract unavailable.
+Using a database of global total fertility rates (TFR) from 1990 to 2024, supplemented by various development indicators, we observe global trends and explain them through cultural and socio-economic factors. Worldwide TFR dynamics show a clear divide: low fertility (below replacement level) in much of Europe, North America, and East Asia; high fertility in sub-Saharan Africa; and moderate fertility in countries at various stages of the demographic transition. Observed variations are explained by socio-economic determinants: GDP and Human Development Index are negatively correlated with TFR, high infant mortality rates correlate positively, and greater contraceptive prevalence alongside a higher average maternal age at birth are associated with fertility declines. Cultural factors – such as dominant religion or official demographic policies – can modify overall trends, while the level of democratic freedom influences access to reproductive health information and services. These disparities reflect structural differences in socio-economic development, public health, gender equality and social policy.
 
-### Changes in Physics Student Teachers’ Teaching Competencies Following Lecturer Feedback
+### ANALYZING POST-2026 SCENARIOS FOR UKRAINIAN REFUGEES IN THE EU: IMPLICATIONS OF TEMPORARY PROTECTION DIRECTIVE EXPIRATION
 
-Dennis Luchembe, Elias Muma, Evans Lifuka · 2026-12-30 · Education Quarterly Reviews
+Irina Pop, Constantin-Vasile Ţoca, Feier Eduard Ionuț, Mykola PALINCHAK · 2026-12-31 · Analele Universităţii din Oradea, Seria Geografie
 
-DOI 10.31014/aior.1993.09.04.736 | openalex | License cc-by
+DOI 10.30892/auog.36202-944 | openalex | License cc-by
 
-https://zenodo.org/records/24331706/files/eqr1306%20dennis%20.pdf
+https://doi.org/10.30892/auog.36202-944
 
-This study examined changes in teaching competencies among physics student teachers following lecturer feedback during school-based practicum in Zambia. Guided by Hagger and McIntyre’s model of teacher development and Vygotsky’s social constructivist theory, a concurrent mixed methods design was employed. The sample comprised 25 fourth-year student teachers observed twice by five lecturers using a structured lesson observation rubric. Results indicated statistically significant improvements in selected domains, particularly teaching facilitation skills and methodology (Z = −2.62, p = .009, r = .52) and planning and preparation (Z = −2.07, p = .038, r = .42). For example, the use of teaching aids increased from M = 2.60 to M = 3.16. However, no statistically significant changes were observed in class management, communication skills, or knowledge of subject matter. Correlation analysis revealed strong relationships among competencies (e.g., ρ = .63, p &lt; .01), suggesting interconnected development. Qualitative findings showed reduced feedback frequency over time but persistent challenges, particularly in teaching facilitation (n = 31) and class management (n = 11). The findings…
+This paper examines the critical question of what will happen to approximately 4.2 million Ukrainian refugees in the European Union (EU) after the Temporary Protection Directive (TPD) expiration. Using scenario analysis, we explore three potential policy outcomes: reactivation or extension of the TPD, implementation of accelerated asylum procedures, or no special EU action. Our methodology involves a comprehensive review of EU policies, academic literature, and recent Ukrainian refugee intentions and integration data. We analyze the pros and cons of each scenario, considering both humanitarian and political factors. Key findings indicate that while the EU has extended protection until 2026, this decision does not resolve long-term issues. Each scenario presents unique challenges, including resource constraints, legal complexities, and potential geopolitical ramifications. The study concludes that the EU must balance humanitarian obligations, economic realities, and political considerations. This research contributes to the ongoing discourse on refugee protection in the EU and provides a framework for understanding potential policy directions in response to protracted displacement…
 
-### Developing and Validating a TPACK-based Knowledge Model of Pre-service Teachers for STEM Instruction
+### ANALISIS KEMAMPUAN LITERASI MATEMATIKA DITINJAU DARI PENDIDIKAN KARAKTER MANDIRI PADA SISWA DI SMP NEGERI 5 WALENRANG
 
-Hong Xuchun, Li Hongzhe, Zhang Yuting · 2026-12-30 · Education Quarterly Reviews
+Eka Pagiling, Karmila Karmila, Fahrul Basir, Taufiq Taufiq · 2026-12-31 · Pedagogy: Jurnal Pendidikan Matematika
 
-DOI 10.31014/aior.1993.09.04.735 | openalex | License cc-by
+DOI 10.30605/y84wtp42 | openalex | License cc-by
 
-https://zenodo.org/records/24331879/files/eqr1308%20hong%20.pdf
+https://e-journal.my.id/pedagogy/article/download/8233/5199
 
-STEM instruction in the digital era places complex knowledge demands on science teachers, yet few theoretically grounded STEM-TPACK models have been developed to support pre-service teacher preparation. To address the new requirements of technology-enhanced teaching, this study aimed to develop and validate an instrument assessing pre-service science teachers’ knowledge for STEM teaching based on the TPACK framework. Drawing on the original theoretical framework of TPACK, a knowledge model for STEM instruction with eight dimensions was constructed. Survey data from 195 Chinese pre-service science teachers were analyzed using exploratory factor analysis (EFA) to identify the latent factor structure. A separate sample of 208 pre-service science teachers was used for confirmatory factor analysis (CFA) to examine scale reliability and validity. The results supported an eight-factor, a 28-items model with acceptable internal consistency, convergent validity and model fit. This study provides a model for understanding and measuring pre-service teachers’ multidimensional knowledge for STEM teaching and identifying their preparation needs, thereby informing targeted teacher education…
+Penelitian ini bertujuan untuk mendeskripsikan kemampuan literasi matematika siswa ditinjau dari pendidikan karakter mandiri pada siswa. Jenis penelitian ini adalah penelitian kualitatif. Subjek dalam penelitian ini terdiri dari 3 orang siswa yaitu Subjek karakter mandiri siswa tinggi, sedang dan rendah. Instrumen utama dalam penelitian ini adalah peneliti sendiri dan instrumen pendukung yaitu angket karakter kemandirian siswa, tes kemampuan literasi matematika dan pedoman wawancara. Adapun hasil dari penelitian subjek ST dapat menyelesaikan permasalahan rutin, menyelesaikan masalah dengan konteks umum dengan mengidentifikasi aspek-aspek matematika dalam soal kemudian mengubahnya menjadi model matematika, dapat menginterpretasikan masalah dan menyelesaikannya menggunakan rumus, dapat memilih strategi, merancang dan melaksanakan prosedur matematika dengan baik dalam menyelesaikan soal, dapat bekerja secara efektif dengan model-model matematika. Subjek SD dapat menuliskan informasi dari soal yaitu dimana subjek menuliskan apa yang diketahui dan ditanyakan dari soal sehingga subjek dapat menjawab pertanyaan yang konteksnya umum dan melaksanakan prosedur rutin. Subjek SR dapat…
 
-### The Role of Hybrid Leadership in Shaping an Inclusive Educational Reality
+### MOTHER TONGUE AND ACADEMIC PERFORMANCE OF TRIBAL STUDENTS
 
-Chandolia Foteini, Valkanos Efthymios, Fragkoulis Iosif · 2026-12-30 · Education Quarterly Reviews
+Meemu Dev · 2026-12-31 · ShodhSamajik: Journal of Social Studies
 
-DOI 10.31014/aior.1993.09.04.734 | openalex | License unknown
+DOI 10.29121/shodhsamajik.v2.i2.2025.171 | openalex | License cc-by
 
-https://doi.org/10.31014/aior.1993.09.04.734
+https://shodhsamajik.com/shodhsamajik/article/download/171/190
 
-Abstract unavailable.
+Language is an important part of children’s cognitive, emotional and academic development. For tribal learners, the mother tongue is the basic language through which they understand their culture, environment and social experience. But learning and academic progress is stymied in many Indian schools, especially in tribal areas, where the medium of instruction is different from the pupils’ mother tongues. This present study is an attempt to study the effect of mother tongue on academic achievement of tribal students. The study is based on tribal communities of Anuppur district of Madhya Pradesh. This study used the descriptive survey approach. Data was collected from hundred secondary tribal students using stratified random sampling. The findings suggest that pupils taught in their mother tongue in early school years perform better in terms of comprehension, classroom participation, confidence and academic performance than those taught in a foreign language. Further, the study highlights the recommendations of National Educational Policy (NEP) 2020 and need of Mother Tongue Based Multilingual Education (MTB-MLE). The study found that tribal language education in schools can…
 
-### Perceived Employability and Student Satisfaction in Greek Higher Education: Evidence from University Students in Northern Greece
+### Gentrificación y turistificación en una ciudad patrimonio mundial: La producción de injusticia espacial en San Francisco de Campeche
 
-Christos Koutsikos, Efthymios Valkanos · 2026-12-30 · Education Quarterly Reviews
+Aida Amine Casanova Rosado · 2026-12-31 · Tiempo y Espacio
 
-DOI 10.31014/aior.1993.09.04.732 | openalex | License cc-by
+DOI 10.22320/g8a27s04 | openalex | License cc-by-nc
 
-https://zenodo.org/records/23447718/files/eqr1305%20christos%20%20%20.pdf
+https://revistas.ubiobio.cl/index.php/TYE/article/download/7901/5441
 
-Perceived employability has become increasingly relevant in higher education as students evaluate not only the quality of their academic experience but also the extent to which their studies prepare them for transition into the labour market. This study examines the relationship between perceived employability and student satisfaction among undergraduate students in Greek higher education. A quantitative cross-sectional design was employed, using a structured questionnaire administered to 210 students in their fourth year of study or beyond at public universities in Northern Greece. Perceived employability and student satisfaction were assessed using established self-report scales. The participants reported moderate levels of perceived employability (M = 3.20, SD = 0.73) and relatively high levels of student satisfaction (M = 4.79, SD = 1.73). Perceived employability was positively and significantly associated with student satisfaction (r = .541, p &lt; .001) and significantly predicted satisfaction, explaining 29.3% of its variance. No statistically significant differences in perceived employability or student satisfaction were identified according to gender or previous work…
+Abstract unavailable.
 
-### Using Songs as a Guide to Promote the Integration of Ideological and Political Education into the Curriculum, into the Mind and Heart, and to Forge the Soul: Innovation in the Reform Path of Ideological and Political Education in Higher Education Courses
+### LA INTERPRETACIÓN DEL TÉRMINO JUDICIAL PARA ACUDIR AL CONSEJO DE ESTADO EN LA FORMULACIÓN DE EXTENSIÓN DE JURISPRUDENCIA
 
-廖扬 · 2026-12-30 · Education Quarterly Reviews
+Claudia Viviana Hernández Ávila, Carolina Blanco Alvarado · 2026-12-31 · Revista Republicana
 
-DOI 10.31014/aior.1993.09.04.731 | openalex | License cc-by
+DOI 10.21017/rev.repub.1233 | openalex | License cc-by
 
-https://zenodo.org/records/23447816/files/eqr1304%20yang%20.pdf
+https://ojs.urepublicana.edu.co/index.php/revistarepublicana/article/download/1233/863
 
-With the wave of artificial intelligence (AI) technology sweeping the globe, the education sector is undergoing profound changes. This study is based on the fundamental task of implementing moral education and talent cultivation, and explores innovative paths for the reform of ideological and political education in university courses in the era of artificial intelligence. Based on the core concept of "using songs as a guide", this study innovatively proposes and practices a teaching model that integrates the core content of humanities and social science general education courses with ideological and political elements, and creates, generates, and disseminates a series of "AI fast songs" through AI technology. This model aims to solve the problems of "hard integration" and "two skins" in traditional ideological and political courses, and achieve the educational effect of "moistening things with sound" through music and art forms that young students enjoy. This article takes the author's seven songs, including "Modern Spiritual Life" and "Modern Marriage and Family," published on the "AI Fast Song Platform" and mainstream music platforms as examples to deeply analyze the…
+La extensión jurisprudencial prevista en la ley 1437 de 2011 se ha vislumbrado como un mecanismo que permite resolver problemas jurídicos entre la Administración y los Administrados. Dicho mecanismo garantiza fundamentalmente, los principios de justicia oportuna, igualdad y seguridad jurídica en los fallos judiciales. A pesar de las bondades del citado mecanismo, existen perspectivas contradictorias frente a la vinculatoriedad del precedente constitucional y la extensión jurisprudencial, lo cual, adicionado a la ambigüedad normativa frente al plazo para interponer la extensión jurisprudencial ante el Consejo de Estado, genera debate académico frente a la eficacia del referenciado mecanismo. El objetivo del presente artículo es documentar lo referente a la contabilización de términos para la presentación de la solicitud de aplicación de la extensión de jurisprudencia en sede judicial, a partir de la interpretación efectuada por la sección segunda del Consejo de Estado, del artículo 102 del Código de Procedimiento administrativo y de lo contencioso administrativo (CPACA), en concordancia con lo dispuesto por los artículos 614 y 616 del Código General del Proceso (CGP). De otro…
 
-### The Effect of Governance Principles on Organizational Efficiency and Service Delivery within the Public Sector in Oman
+### Closing Hormuz Without Closing It: Operational Openness and Risk-Mediated Sovereignty
 
-Badar Al Wahaibi, Mustafa Cangar, Figen Yeşilada · 2026-12-30 · Journal of Economics and Business
+Xufeng Zhang · 2026-12-31 · Knowledge Commons Works (Michigan State University)
 
-DOI 10.31014/aior.1992.09.04.738 | openalex | License cc-by
+DOI 10.17613/zmdjg-e8b85 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.31235/osf.io/6ys2q
+https://doi.org/10.17613/vxsk9-wbk38
 
-This study examined the effect of governance principles on organizational efficiency and service delivery within the public sector in Oman and considered the mediating role of job crafting in these relationships. The study was conducted at Muscat Municipality using a quantitative survey design. A total of 217 valid responses were collected from employees across different administrative levels and organizational units, and the proposed relationships were tested using Structural Equation Modeling (SEM) with AMOS. The findings showed that governance principles positively influence both organizational efficiency and service delivery. Job crafting also partially mediates both relationships, indicating that governance affects organizational outcomes not only through formal procedures and organizational arrangements, but also through the way employees respond to their work environment. The study contributes by linking the good governance perspective with Job Demands–Resources (JD-R) theory and by showing the role of job crafting as an employee-level mechanism between governance principles and organizational outcomes. The findings also provide practical value for public-sector managers…
+Abstract unavailable.
 
-### From K-Digital Government to Digital Development Cooperation: Can Korea's AI Governance Model Be Adapted to Bangladesh?
+### From Legal Databases to AI-Assisted Justice: A Risk-Sensitive Framework for the Application of Information Technologies in Law
 
-Md Mahbub Alam, Md Jahirul Islam · 2026-12-30 · Journal of Economics and Business
+Li Yongxin · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.31014/aior.1992.09.04.736 | openalex | License cc-by
+DOI 10.17613/zf92n-68j61 | openalex | License unknown
 
-https://zenodo.org/records/24332231/files/jeb2152%20alam.pdf
+https://philpapers.org/archive/LIFLDC.pdf
 
-The Republic of Korea has ranked among the world's most advanced digital governments for two decades and has recently enacted the AI Framework Act (2025), one of the first comprehensive national AI laws. As Korea increasingly exports its digital government model through the World Bank-Korea Digital Knowledge Centre and UNDESA technical cooperation, a pressing question is whether a model built on sustained political continuity, dense administrative capacity, and mature legal infrastructure can be adapted to a structurally different recipient. This paper examines that question for Bangladesh, combining a policy-transfer-theory-grounded transferability assessment with quantitative analysis of the complete 2003-2024 UN E-Government Development Index (EGDI) panel, the World Bank Worldwide Governance Indicators, the Oxford Insights Government AI Readiness Index, and a 2024 cross-section of 20 countries. Bangladesh's EGDI rose from 22.2% to 67.9% of Korea's between 2003 and 2024, but piecewise trend models show that convergence began only after 2014, and an exact decomposition attributes 65% of the post-2016 narrowing to telecommunication infrastructure. Over the same period…
+Abstract unavailable.
 
-### Análisis de la desinformación y manipulación informativa en procesos electorales subnacionales en Chile, 2024
+### Too Young for What? Chronological Age, Capacity, and Paternalism in Elite Sport
 
-María José Labrador Blanes, Pedro Anguita Ramírez · 2026-12-30 · Correspondencias &amp; Análisis
+Han Li · 2026-12-31 · Knowledge Commons Works (Michigan State University)
 
-DOI 10.24265/cian.2026.n24.01 | openalex | License cc-by
+DOI 10.17613/praje-gkj96 | openalex | License cc-by-nc-nd
 
-https://revistacorrespondenciasyanalisis.edu.pe/index.php/Journalcya/article/download/572/1283
+https://doi.org/10.17613/praje-gkj96
 
-This research analyzes the disinformation narratives present on social networks during the subnational elections in Chile in October 2024. The Foreign Information Manipulation and Interference (FIMI) methodological framework was employed, adapting it to the context of Chilean political culture to evaluate the integrity of the communicative ecosystem. Through a corpus of 18 units of analysis verified by Mala Espina Check (IFCN), the impact of these disorders was examined by calculating the Engagement Rate (ER), contrasting it with the averages of organic interaction on social networks. The findings reveal a low incidence of coordinated operations and an absence of automation networks (bots), suggesting informational resilience in subnational scale processes. Nevertheless, the danger of these isolated cases is discussed due to their ability to affect informed decision-making and the right to suffrage. The study concludes that, while the FIMI threat was marginal in this process, it is imperative to maintain monitoring in the face of scenarios with greater jurisdictional volatility.
+Abstract unavailable.
 
-### LIVING ON THE MARGINS OF STATE RECOGNITION: SUNDA WIWITAN INDIGENOUS BELIEVERS CONFRONTING RELIGIOUS MODERNIZATION
+### Educational Management Resilience under Low Fertility: Theoretical Construction and Adaptive Mechanisms of County-Level Education Systems in Demographic Decline
 
-Ita Rodiah · 2026-12-30 · Jurnal Al-Ijtimaiyyah
+Mengjie Wang, Guang Chen · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.22373/al-ijtimaiyyah.v12i2.37021 | openalex | License cc-by-sa
+DOI 10.17613/n0yjy-npr76 | openalex | License unknown
 
-https://jurnal.ar-raniry.ac.id/index.php/PMI/article/download/37021/13554
+https://philpapers.org/archive/WANEMR-2.pdf
 
 Abstract unavailable.
 
-### DIGITAL GOVERNANCE COMMUNICATION IN GAMPONG: COMMUNITY PARTICIPATION IN REALIZING ONE DATA ACEH THROUGH SIGAP
+### Research on Practical Dilemmas and Innovative Paths of Artificial Intelligence Empowering English Interdisciplinary Teaching
 
-Wardana Wardana, Hasan Sazali · 2026-12-30 · Jurnal Al-Ijtimaiyyah
+Li Jiang, Yang Kong · 2026-12-31 · Knowledge Commons Works (Michigan State University)
 
-DOI 10.22373/al-ijtimaiyyah.v12i2.36520 | openalex | License cc-by-sa
+DOI 10.17613/ghavp-c4z97 | openalex | License cc-by-nc-nd
 
-https://jurnal.ar-raniry.ac.id/index.php/PMI/article/download/36520/13605
+https://works.hcommons.org:3xdjx-qx575
 
 Abstract unavailable.
 
-### INTEGRATING LOCAL WISDOM INTO DA’WAH MANAGEMENT FOR INTERFAITH PEACEBUILDING: EVIDENCE FROM MUSLIM, CATHOLIC, AND CONFUCIAN RESIDENTS OF LAM BHEU, ACEH BESAR
+### Governing AI-Enabled Cultural Heritage Protection in China: Cultural Data, Authenticity, and a Risk-Based Framework
 
-Mujiburrahman Mujiburrahman, M. Aldiansyah, Norfadelah Nordin, Ummi Fa’izah Abdul Rahman, Nurol Halimatulwara’ Haji Mumin · 2026-12-30 · Jurnal Al-Ijtimaiyyah
+Li Yongxin · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.22373/al-ijtimaiyyah.v12i2.36475 | openalex | License cc-by-sa
+DOI 10.17613/91paj-r3s73 | openalex | License unknown
 
-https://jurnal.ar-raniry.ac.id/index.php/PMI/article/download/36475/13589
+https://philpapers.org/archive/LIGACZ.pdf
 
 Abstract unavailable.
 
-### PROTECTION OF FAMILIES AFFECTED BY THE MOUNT SEMERU ERUPTION: A DISASTER FIQH PERSPECTIVE ON THE MDMC LUMAJANG RESPONSE
+### Antitrust Regulation of Algorithmic "Platform-Driven Involution'': From Governing the Corporate Person to Governing the Platform Ecosystem
 
-Muhammad Rasyid Ridho, Gandung Fajar Panjalu, Salman Al Farisi, Sriyatin Shodiq, Saiful Ibnu Hamzah · 2026-12-30 · Jurnal Al-Ijtimaiyyah
+Sida Zeng · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.22373/al-ijtimaiyyah.v12i2.36334 | openalex | License cc-by-sa
+DOI 10.17613/6n004-1hh80 | openalex | License unknown
 
-https://doi.org/10.22373/al-ijtimaiyyah.v12i2.36334
+https://philpapers.org/archive/ZENARO-2.pdf
 
 Abstract unavailable.
 
-### THE ROLE OF IKATAN KELUARGA MUSLIM INDONESIA (IKMI) IN THE RESILIENCE OF MUSLIM MIGRANT FAMILIES IN SEOUL: A PERSPECTIVE BASED ON FROMA WALSH'S THEORY
+### Measuring Activity-Space Segregation with Multi-Source Big Data: A Physical--Digital Framework with Simulation Validation and a Real-Data Proof of Concept
 
-‘Aqilatuz Zulfa Adawiyyah, Salman Al Farisi, Mohammad Ikhwanuddin, Mamdukh Budiman · 2026-12-30 · Jurnal Al-Ijtimaiyyah
+Guangwei Wang · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.22373/al-ijtimaiyyah.v12i2.35602 | openalex | License cc-by-sa
+DOI 10.17613/3amkv-gav11 | openalex | License unknown
 
-https://jurnal.ar-raniry.ac.id/index.php/PMI/article/download/35602/13449
+https://philpapers.org/archive/WANMAS.pdf
 
 Abstract unavailable.
 
-### CROSS-AGENCY PUBLIC SERVICE INTEGRATION AT THE SITUBONDO PUBLIC SERVICE MALL: A WHOLE-OF-GOVERNMENT PERSPECTIVE
+### Is precarious union formation making it more difficult for women with low educational attainment to enter parenthood?
 
-Rizal Bahroni, Hadi Prayitno, Selfi Budi Helpiastuti · 2026-12-30 · Jurnal Al-Ijtimaiyyah
+Nadia Sturm, Alessandra Trimarchi, Jan Van Bavel · 2026-12-31 · Vienna Yearbook of Population Research
 
-DOI 10.22373/al-ijtimaiyyah.v12i2.35072 | openalex | License cc-by-sa
+DOI 10.1553/p-kddn-zj78 | openalex | License unknown
 
-https://jurnal.ar-raniry.ac.id/index.php/PMI/article/download/35072/13563
+https://www.austriaca.at/0xc1aa5572_0x0041995b.pdf
 
 Abstract unavailable.
 
-### The impact of digital technologies on the efficiency of public administration in Uzbekistan and Tajikistan: students' view
+### Implementation of a Deep Learning Approach with the Project Based Learning Model in the Element of Fashion Style and Design Development
 
-Рыбакова Марина Владимировна, Иванова Наталья Анатольевна · 2026-12-30 · Research Result Sociology and Management
+Umi Chasanah Turosidah, Yeri Sutopo, Sri Endah Wahyuningsih, Ade Novi Nurul Ihsani · 2026-12-31 · Journal of Vocational and Career Education
 
-DOI 10.18413/2408-9338-2026-12-4-1-4 | openalex | License unknown
+DOI 10.15294/jvce.v11i2.45302 | openalex | License cc-by
 
-https://rrsociology.ru/journal/download/4308
+https://journal.unnes.ac.id/journals/jvce/article/download/45302/8667
 
-Abstract unavailable.
+This study aims to examine the effects, improvements, and differences in the skills and work attitudes of students through the integration of a Deep Learning approach with the Project Based Learning PjBL model in the Style and Design Development element of the Fashion Design and Production subject at vocational high schools. The study employed a quasi-experimental method with a pretest posttest non-equivalent control group design. The participants consisted of 41 eleventh grade students from the Fashion Design Program at SMK Widya Praja Ungaran, including 21 students in the control class that implemented conventional PjBL and 20 students in the experimental class that implemented PjBL integrated with the Deep Learning approach. The research instruments consisted of a skills assessment rubric and a work attitude scale that had been validated by six experts using the Percentage of Agreement test. Data were analyzed using the N Gain test and the Independent Sample t Test. The findings indicate that the N Gain value of skills in the experimental class reached 65.4%, which falls within the moderate category and is higher than the control class with 53% in the less effective category.…
 
-### Digital social capital as a factor of spatial adaptation: regional communities of Russia in a new geopolitical context
+### The experiences of neurodivergent midwives in Aotearoa New Zealand: An appreciative inquiry
 
-Хрипкова Диана Вазгеновна, Кирилл Александрович Хрипков, Соловьев Дмитрий Юрьевич, Ольга Николаевна Юркова, Наталья Евгеньевна Соловьева · 2026-12-30 · Research Result Sociology and Management
+Amy Ria Taylor, Suzanne Miller, Annabel Fakhri · 2026-12-31 · New Zealand College of Midwives
 
-DOI 10.18413/2408-9338-2026-12-4-0-8 | openalex | License unknown
+DOI 10.12784/nzcomjnl.266202 | openalex | License unknown
 
-https://rrsociology.ru/journal/download/4302
+https://doi.org/10.12784/nzcomjnl.266202
 
 Abstract unavailable.

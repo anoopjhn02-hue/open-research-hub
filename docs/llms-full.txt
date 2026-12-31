@@ -4,912 +4,912 @@
 
 ## Computer Science
 
-### Majority Filter For Enhancing Pixel-Based Random Forest Land Cover Classification In Sukajaya District, Bogor Regency
+### INTEGRATING PRIVACY MANAGEMENT INTO BIG DATA LIFECYCLE: CHALLENGES AND APPROACHES
 
-Fathan Aldi Rivai, Boedi Tjahjono, Khursatul Munibah, Adenan Yandra Nofrizal · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Sara Malik · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.24057/2071-9388-2025-4183 | openalex | License cc-by
+DOI 10.71146/jbdpm59 | openalex | License cc-by
 
-https://ges.rgo.ru/jour/article/download/4467/867
+https://jbdpm.com/index.php/journal/article/download/59/150
 
-High-quality land cover data are essential for environmental policy, spatial planning, and ecosystem monitoring. However, pixel-based classification methods, while widely used due to their practicality, often suffer from salt-and-pepper noise, which undermines map reliability. This study aimed to integrate Random Forest (RF) classification and majority filtering to enhance the quality of land cover mapping in Sukajaya District, Bogor Regency. RF was applied to Sentinel-2 image data with varying numbers of trees (ntree) to determine the optimal model performance. Subsequently, majority filtering was applied to each classification result to reduce noise and improve spatial coherence. The evaluation employed multiple accuracy metrics, including User’s Accuracy (UA), Producer’s Accuracy (PA), F1-Score, Overall Accuracy (OA), and Kappa Coefficient (KC). Comprehensive accuracy increased with the ntree until reaching an optimal point. Beyond this point, additional ntree resulted in diminishing returns. Applying majority filtering as a post-processing procedure led to further improvements in classification accuracy. While majority filtering can reduce classification noise and improve the…
+The integration of privacy management into the Big Data lifecycle is crucial in ensuring the protection of sensitive data while maximizing its utility. With the increasing reliance on Big Data in various sectors, ranging from healthcare to finance, the challenge of maintaining privacy throughout the data lifecycle has grown significantly. This article explores the fundamental aspects of privacy management, challenges faced during data collection, storage, processing, and analysis, and proposes various approaches to integrate privacy mechanisms into the Big Data lifecycle. A discussion on existing privacy frameworks, regulatory compliance, and emerging technologies such as blockchain and differential privacy is presented. This paper also examines practical case studies, offering insights into best practices and potential future directions for privacy in Big Data systems.
 
-### Comparative Analysis Of Machine Learning Algorithms For Land Use And Land Cover Mapping: Case Study Of Berrechid-Settat Region, Morocco
+### Generative AI Adoption and Its Impact on Knowledge Creation and Human Creativity
 
-Youssef Laalaoui, Naïma El Assaoui, Oumaima Ouahine · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Karthik Subramanian, Nandhini Ravi · 2026-12-31 · International Academic Journal of Social Sciences
 
-DOI 10.24057/2071-9388-2025-3980 | openalex | License cc-by
+DOI 10.71086/iajss/v13i4/iajss1325 | openalex | License unknown
 
-https://ges.rgo.ru/jour/article/download/4465/866
-
-This study analyses the spatiotemporal dynamics of Land Use and Land Cover (LULC) in the Berrechid-Settat area of Morocco throughout three reference years: 2010, 2015, and 2023. Satellite images from Landsat 7 (ETM+) and Landsat 8 OLI were processed using the Google Earth Engine (GEE) platform to facilitate quick access, preprocessing, and analysis of extensive datasets. To classify LULC changes and assess the efficacy of machine learning models, Random Forest (RF), Decision Tree (DT), and Support Vector Machine (SVM) were examined. These models were used to categorise five principal LULC classes: water bodies, forests, urban regions, vegetation, and barren lands. Our findings indicated that Random Forest consistently yielded the highest classification accuracy, achieving an Overall Accuracy (OA) of 91.84% and a Kappa Coefficient (KC) of 0.86 in 2023, thereby affirming its efficacy for multi-temporal land use and land cover mapping. The Decision Tree exhibited competitive performance in 2010 (87.36% OA, a KC of 0.79) but showed diminished stability in later years. The SVM displayed middling performance, particularly excelling in the classification of urban areas (about 94%) but…
-
-### Comparison of Catastrophic Forgetting Mitigation Strategies in Continual Learning Systems
-
-V.L. Kiranmai, Krishna Reddy Seelam, Manikandan A. · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
-
-DOI 10.33425/3066-1226.1185 | openalex | License unknown
-
-https://sciencexcel.com/articles/Rx4loyE3oD1Ifz9Tw5Rj5CbZb2wnk2OtpgvzB2nw.pdf
+https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1325/3162
 
 Abstract unavailable.
 
-### PSYCHOMETRIC OPERATIONALIZATION OF FUNCTIONAL ROLES IN AUTONOMOUS MULTI-AGENT SYSTEMS BASED ON PERSONAMATRIX: AN AI TRANSITIONAL FIELD FRAMEWORK
+### SQLShield: Leakage-resistant SQL Injection Detection with Fine-tuned CodeBERT, Classical Baselines, and Cross-source Evaluation
 
-Anatoliy Drobakha, Liudmyla Lahuta · 2026-12-30 · Venue unspecified
+Mahmoud Khalid Baklizi, Mohammad Alkhazaleh, Musab Zghoul, Osama Qtaish, Loui Al Sardy · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.69635/mssl.2026.2.4.67 | openalex | License cc-by
+DOI 10.22266/ijies2026.1231.37 | openalex | License cc-by-sa
 
-https://sciformat.ca/journals/index.php/mssl/article/download/67/57
-
-Background: Autonomous LLM agents increasingly operate in shared environments where behavior depends on interaction history, role allocation, local norms, authority, and group structure. Objective: This conceptual methods paper develops a psychometric operationalization of dynamic functional roles in autonomous multi-agent systems using PersonaMatrix-derived measurement principles without attributing human psychological ontology to AI. Methods: A targeted evidence synthesis (2019–2026) was conducted across AI psychometrics, dynamic multi-agent roles, collective-field modeling, norm emergence, trajectory prediction, and anthropomorphism. Peer-reviewed sources were prioritized, while current OpenAI, METR/Redwood, Anthropic, and Moltbook materials were used as primary or emerging evidence for recent agent ecosystems. Results: The framework separates output-level stability (RSI, IDS, RCS) from role-level and field-level constructs. It proposes the Functional Role Consistency Index, Role Transition Index, Agent–Field Differentiation Index, Collective Utility Index, Norm Conflict Index, Regulatory Closure Index, and Field Role Composition Vector. Three falsifiable hypotheses test…
-
-### Artificial intelligence in prostate cancer management: Transforming diagnosis, prognosis and precision therapy
-
-Kiran Thakur · 2026-12-30 · Bioinformation
-
-DOI 10.6026/973206300228843 | openalex | License cc-by
-
-https://www.bioinformation.net/022/973206300228843.pdf
-
-Prostate cancer incidence is rapidly increasing globally and has become a foremost cause of cancer related mortality among men worldwide. Although, currently used investigative approaches have advanced significantly but still there exist challenges in the diagnosis and management of prostate cancer which continues to complicate clinical decision making and patient outcomes. Amid these challenges, artificial intelligence (AI) has emerged as a transformative technology that improves diagnosis, risk assessment and facilitates personalized management strategies throughout the continuum of prostate cancer care. Collectively, these advancements highlight the pivotal role of AI-based models in overcoming diagnostic ambiguities, streamline clinical workflows and enable individualized patient care. Thus, we review on the applications of AI in prostate cancer diagnosis, prognosis and therapeutic decision making.
-
-### Adaptive Game-Theoretic Security Protocol Negotiation Framework Using Intelligent Decision Optimization for Multi-Domain Internet Service Provider Networks
-
-Temurbek Omonboevich Rakhimov, Khikmat Rakhimboev Jumanazarovich, Tursunov Jurabek Egamberdievich, Kosimova Dilnoza Sayotovna, Zamira Beknozarova, Savetov Qaroqul Tashanovich, Iminova Nargizaxon Akramovna · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
-
-DOI 10.58346/jowua.2026.i4.219 | openalex | License unknown
-
-https://doi.org/10.58346/jowua.2026.i4.219
+https://doi.org/10.22266/ijies2026.1231.37
 
 Abstract unavailable.
 
-### Adaptive Zero-Trust Access Control for Heterogeneous Mobile Edge Computing Through Software-Defined Security Frameworks
+### Research on Attention Guidance and User Autonomy in AI-Powered Immersive Environments
 
-Raghavendra Kulkarni, T. Srikanth, P. Rajkumar, Woothukadu Thirumaran Chembian, Sivanagireddy Kalli, N.S.R. Phanindra Kumar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Mulin Qiao · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.58346/jowua.2026.i4.214 | openalex | License unknown
+DOI 10.17613/v92ad-xvp66 | openalex | License unknown
 
-https://doi.org/10.58346/jowua.2026.i4.214
-
-Abstract unavailable.
-
-### Collective Memory–Driven Autonomous Cyber Defense Through Multi-Agent Reasoning and Adaptive Threat Evolution Learning
-
-S. Sumathy, Debanga Saiki, P. Arivubrakan, Gayatri Parasa, Vasantha Bhavani, R. Juliana · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
-
-DOI 10.58346/jowua.2026.i4.212 | openalex | License unknown
-
-https://doi.org/10.58346/jowua.2026.i4.212
+https://philpapers.org/archive/QIAROA.pdf
 
 Abstract unavailable.
 
-### Quantum-Inspired Swarm Intelligence and Trust-Evolutionary Algorithms for Dynamic Routing in Trust-Aware MANETs
+### Blockchain-Based Authentication and Access Control for Secure Cloud Computing Infrastructure
 
-Pabbati Swathi, C. Madana Kumar Reddy · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Adrian Weller · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.210 | openalex | License unknown
+DOI 10.71465/csb229 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.210
+https://csbulletin.com/index.php/csb/article/download/229/337
 
-Abstract unavailable.
+Cloud computing concentrates valuable workloads behind identity services, administrative interfaces, and machine-to-machine authorization channels. Centralized access records can be difficult to reconcile across providers and may create single points of administrative failure. Blockchain-based designs offer tamper-evident policy history, shared verification, and programmable authorization, but they also introduce consensus delays, governance burdens, privacy exposure, and smart-contract risks. This narrative review evaluates an architecture in which permissioned ledger services register identity commitments and access-policy versions while sensitive attributes, credentials, and workload data remain off-chain. The paper discusses decentralized identifiers, verifiable credentials, challenge-response authentication, role- and attribute-based authorization, revocation, privacy-preserving evidence, cloud integration, and realistic security evaluation. Rather than presenting invented performance measurements, it proposes testable research questions, threat scenarios, and comparison baselines for assessing whether a ledger materially improves security over conventional identity and…
 
-### A Zero Trust Enabled Edge Intelligence Framework for Secure Healthcare Information Access and Service Management
+### Evaluating Software Quality Through Automated Testing and Predictive Defect Detection Using Machine Learning
 
-K. Malathi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Finale Doshi‐Velez · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.205 | openalex | License unknown
+DOI 10.71465/csb228 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.205
+https://csbulletin.com/index.php/csb/article/download/228/336
 
-Abstract unavailable.
+Software quality assurance increasingly depends on the ability to combine automated testing with data-driven estimates of defect risk. Conventional test suites reveal failures in executed scenarios but do not necessarily identify which untested changes are most likely to introduce faults. Machine learning models can prioritize code review and testing by learning associations between historical defect outcomes, code structure, change activity, and process characteristics. This narrative review synthesizes established research on software defect prediction and proposes a transparent evaluation framework integrating data preparation, temporal validation, calibrated prediction, risk-based test selection, and continuous monitoring. It distinguishes test effectiveness from model discrimination and emphasizes precision–recall analysis, operational cost, data leakage prevention, and human oversight. A conceptual graph illustrates how testing effort might be redistributed according to predicted risk; it does not represent measured experimental outcomes. The paper argues that machine learning should supplement rather than replace automated tests, and that deployment claims require…
 
-### Texture Attribute-Aware Deep Learning Framework for Explainable Texture Recognition and Material Classification
+### Privacy-Preserving Federated Learning for Secure Healthcare Data Analysis in Distributed Computing Environments
 
-D. Satti Babu, Atluri Srikrishna · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Andreas Holzinger · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.204 | openalex | License unknown
+DOI 10.71465/csb227 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.204
+https://csbulletin.com/index.php/csb/article/download/227/335
 
-Abstract unavailable.
+Healthcare analytics increasingly depends on geographically distributed clinical records, connected medical devices, imaging repositories, and institutional data platforms. Conventional centralized learning can increase exposure of sensitive information and amplify governance challenges when data must cross organizational boundaries. Federated learning offers a collaborative alternative in which participating sites train local models and exchange updates rather than raw records. However, model updates can still disclose private information, and operational heterogeneity can compromise accuracy, fairness, and reliability. This narrative review develops a privacy-preserving federated learning framework for secure healthcare data analysis, combining local preprocessing, identity and consent controls, secure aggregation, differential privacy, authenticated communication, robust aggregation, and continuous audit. It evaluates design trade-offs across clinical utility, confidentiality, interoperability, deployment cost, and reproducibility. The proposed framework is conceptual rather than an experimentally validated implementation; its evaluation criteria and illustrative figure are…
 
-### An Innovative QoS Feature Optimization Approach for Intelligent Web Service Ranking Using Machine Learning
+### A Lightweight Deep Learning Framework for Real-Time Cyberattack Detection in Internet of Things Networks
 
-Suneetha Yellappa, H.B. Asif Mohamed · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Marco Túlio Ribeiro · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.202 | openalex | License unknown
+DOI 10.71465/csb226 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.202
+https://csbulletin.com/index.php/csb/article/download/226/334
 
-Abstract unavailable.
+The rapid expansion of Internet of Things (IoT) networks introduces significant cybersecurity challenges because connected sensors, gateways, and embedded controllers operate with limited memory, processing capacity, and energy. Conventional intrusion detection solutions may impose computational costs that exceed the capabilities of these devices, while cloud-only analysis adds latency and creates privacy concerns. This narrative review develops a conceptual lightweight deep learning framework for real-time cyberattack detection at the IoT edge. The proposed architecture combines flow-based feature extraction, selective preprocessing, a compact one-dimensional convolutional network, calibrated risk scoring, and adaptive response at the gateway. It discusses feature selection, class imbalance, model compression, data drift, adversarial resilience, and deployment constraints. An illustrative design chart compares qualitative trade-offs between model classes; it does not represent measured experimental findings. The article outlines an evaluation protocol using reproducible train-test separation, device-aware latency measurement, and cross-dataset validation. The central conclusion…
 
-### Privacy-Preserving Federated Learning with Secure Aggregation for Cyber-Resilient Electricity Theft Detection in Smart Grid
+### Explainable Artificial Intelligence for Improving Transparency and Reliability in Automated Decision-Making Systems
 
-Dunna Nikitha Rao, R. Anandan, Parimala Venkata Krishna · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Cynthia D Rudin · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.201 | openalex | License unknown
+DOI 10.71465/csb225 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.201
+https://www.csbulletin.com/index.php/csb/article/download/225/333
 
-Abstract unavailable.
+Automated decision-making systems increasingly influence healthcare, finance, recruitment, education, public administration, and digital platforms. Although advanced machine-learning models can discover complex relationships, their opaque reasoning can obstruct auditing, contestability, and safe deployment. This narrative review examines how explainable artificial intelligence (XAI) may improve transparency and reliability by clarifying model behavior, revealing data dependencies, supporting error detection, and enabling informed human oversight. It synthesizes established work on interpretable modeling, local feature attribution, surrogate explanations, counterfactual reasoning, explanation evaluation, and governance. A conceptual assurance framework connects data provenance, predictive validation, explanation fidelity, subgroup analysis, and operational monitoring. The paper distinguishes understandable explanations from evidence that a system is accurate, robust, or fair: an attractive explanation alone does not establish reliability. A non-empirical diagram illustrates complementary assurance dimensions without implying measured results. Practical implications include…
 
-### Temporal LEAP and Adaptive Cost-Sensitive Learning (TLACS) Methods Based Physiological Behaviour Analysis of Dog
+### SECURING BIG DATA IN THE INTERNET OF THINGS (IOT): PRIVACY AND SECURITY CONSIDERATIONS
 
-Karthikeyan Selvarajan, K. Ulaga Priya · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Naveed Hussain · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.58346/jowua.2026.i4.183 | openalex | License unknown
+DOI 10.71146/jbdpm57 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.183
+https://jbdpm.com/index.php/journal/article/download/57/148
 
-Abstract unavailable.
+The Internet of Things (IoT) is transforming industries by connecting billions of devices and enabling the generation and collection of vast amounts of data, commonly referred to as Big Data. While this data presents numerous opportunities for innovation, it also raises significant privacy and security concerns. This paper explores the security and privacy challenges in securing Big Data within the IoT ecosystem, and proposes frameworks and techniques for addressing these issues. By examining existing vulnerabilities, security protocols, and emerging technologies, the study provides recommendations for ensuring data protection in the IoT environment. Key challenges such as data encryption, access control, and secure data transmission are discussed, alongside solutions like blockchain and federated learning for enhancing privacy in IoT systems.
 
-### Mobility-Aware Lightweight Quorum Consensus Enabled Blockchain Federated Learning for Secure and Low-Latency Internet of Vehicles
+### PRIVACY RISKS IN BIG DATA MINING AND MACHINE LEARNING: SOLUTIONS FOR SAFEGUARDING DATA
 
-R. Guru Deepthi, Martin Margala, Mohammed Ali Hussain, Prąsun Chakrabarti · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Salman Qureshi · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.58346/jowua.2026.i4.179 | openalex | License unknown
+DOI 10.71146/jbdpm56 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.179
+https://jbdpm.com/index.php/journal/article/download/56/147
+
+The exponential growth of big data and the rapid adoption of machine learning (ML) have introduced unprecedented opportunities for innovation but also significant privacy risks. Data aggregation, model inversion attacks, and inference threats increasingly compromise user confidentiality. This article reviews major privacy risks in big data mining and ML, explores technological and organizational solutions, and highlights future directions for ensuring data protection. Differential privacy, federated learning, encryption techniques, and policy frameworks are discussed as primary safeguards. A holistic approach combining technical, ethical, and legal strategies is emphasized to foster trust and security in data-driven systems.
+
+### ETHICAL DATA COLLECTION PRACTICES IN BIG DATA: ENSURING CONSENT AND TRANSPARENCY
+
+Zainab Aslam · 2026-12-31 · Journal of Big Data Privacy Management
+
+DOI 10.71146/jbdpm55 | openalex | License cc-by
+
+https://jbdpm.com/index.php/journal/article/download/55/146
+
+The rapid growth of big data technologies has led to significant advancements in various fields, ranging from healthcare to marketing. However, with the vast amounts of personal and sensitive information being collected, ethical concerns have emerged, particularly regarding consent and transparency. This paper explores the importance of ethical data collection practices in big data systems, emphasizing the need for informed consent, transparency in data usage, and the protection of individual privacy. We examine existing frameworks and policies, challenges in implementing ethical practices, and propose guidelines for fostering trust and accountability in big data collection. Through a comprehensive review of literature, the paper highlights strategies for mitigating privacy risks while enabling the beneficial use of big data technologies..
+
+### ASSESSING THE EFFECTIVENESS OF PRIVACY PROTECTION MEASURES IN BIG DATA SYSTEMS
+
+Fatima Hayat Shaheen Zafar · 2026-12-31 · Journal of Big Data Privacy Management
+
+DOI 10.71146/jbdpm54 | openalex | License cc-by
+
+https://jbdpm.com/index.php/journal/article/download/54/145
+
+The explosive growth of big data has heightened concerns regarding the effectiveness of privacy protection measures within these systems. This study critically evaluates various privacy-preserving techniques, frameworks, and policies implemented across big data environments. A combination of literature review, case analysis, and comparative assessment is used to measure the efficacy of encryption, anonymization, access controls, and emerging technologies like differential privacy and blockchain. Our findings suggest that while traditional measures provide foundational security, newer adaptive privacy frameworks offer greater resilience against evolving threats. This paper recommends a hybrid approach integrating technical, legal, and ethical strategies to ensure comprehensive privacy protection in big data systems.
+
+### PRIVACY PRESERVATION IN REAL-TIME BIG DATA ANALYTICS: TECHNIQUES AND CHALLENGES
+
+Ayesha Rehman · 2026-12-31 · Journal of Big Data Privacy Management
+
+DOI 10.71146/jbdpm53 | openalex | License cc-by
+
+https://jbdpm.com/index.php/journal/article/download/53/144
+
+Real-time big data analytics has become a critical component in modern technological systems, offering significant insights into various fields such as healthcare, finance, and smart cities. However, the collection, storage, and processing of massive volumes of data present significant challenges in terms of privacy preservation. This article explores various privacy-preserving techniques that are employed in real-time big data analytics and identifies the challenges associated with their implementation. By examining encryption methods, anonymization, and differential privacy, this paper aims to shed light on the balance between data utility and privacy in the context of real-time analytics. It discusses the role of regulations like GDPR and technological advancements in addressing privacy concerns.
+
+### Social Media Intelligence and Public Opinion Analysis in the Digital Society
+
+Ahmad Fauzi, Nur Aisyah · 2026-12-31 · International Academic Journal of Social Sciences
+
+DOI 10.71086/iajss/v13i4/iajss1328 | openalex | License unknown
+
+https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1328/3165
 
 Abstract unavailable.
 
 ## Health Medicine
 
-### Clinical efficacy and adverse effects of cisapride in treating gastrointestinal motility disorders
+### Comparison of Postoperative Pain Management Between Saphenous Nerve Block and High-Volume Proximal Adductor Canal Block for Arthroscopic Knee Surgery
 
-I Dobre, Adriana-Daniela Alistar (Vlăgioiu), Iuliana Ionaşcu · 2026-12-30 · Romanian Journal of Veterinary Sciences
+Ali Khatibi, Mahmood-Reza Alebouyeh, Maryam Aavin Salahian, Ali Torkaman, Poupak Rahimzadeh, Seyed Hamid Reza Faiz · 2026-12-31 · Anesthesiology and Pain Medicine
 
-DOI 10.59463/rjvs.2025.4.36 | openalex | License unknown
+DOI 10.5812/aapm-163154 | openalex | License cc-by
 
-https://doi.org/10.59463/rjvs.2025.4.36
+https://brieflands.com/journals/aapm/articles/163154.pdf
 
-Abstract unavailable.
+Background: Lower limb surgeries are typically accompanied by severe postoperative pain, and managing such pain is of great importance. Inadequate pain management can lead to serious complications such as myocardial ischemia and impaired pulmonary function. To manage pain, local anesthetic techniques have been introduced as effective methods. One of these techniques is the high-volume proximal adductor canal block (HI-PAC), in the distal third of the medial thigh, which directly targets the femoral nerve and indirectly the sciatic nerve. Methods: In this double-blind study, patients aged 30 to 70 years with American Society of Anesthesiologists (ASA) physical status I and II who underwent anterior cruciate ligament (ACL) reconstruction were divided into two groups. Both groups received general anaesthesia using the same method. The control group received an ultrasound-guided saphenous nerve block in the proximal third of the anteromedial thigh with 0.2% ropivacaine (15 mL), while the case group received a HI-PAC in the distal third of the thigh with 0.1% ropivacaine (30 mL). Pain intensity and analgesic effectiveness were evaluated at predetermined time points (baseline, 0.5, 2,…
 
-### Assessment of Sea Buckthorn Oil in the Management of Thermal Burns after a Predetermined Histological Score
+### Evidence That Sperm with Zero Percent Normal Morphology Using Strict Criteria Is Not a Clinically Important Infertility Factor
 
-Diana Brezovan, Jelena Savici, Camil Harfaș, Maria Patricia Pîinișoara, Eugenia Dumitrescu · 2026-12-30 · Romanian Journal of Veterinary Sciences
+Jerome H Check, Wendy Hourani, Donna Summers MA, S Michael, Danya Horwath MS · 2026-12-31 · Venue unspecified
 
-DOI 10.59463/rjvs.2025.4.05 | openalex | License unknown
+DOI 10.61440/jshrm.2026.v2.50 | openalex | License cc-by
 
-https://doi.org/10.59463/rjvs.2025.4.05
+https://doi.org/10.61440/jshrm.2026.v2.50
 
-Abstract unavailable.
+Almost 40 years ago sperm with &lt;4% normal morphology using strict criteria was considered such a significant abnormality that the recommendation was to consider the use of donor sperm. Over the years it became clear that low percentage of sperm with normal morphology was not a very good predictor of male subfertility. Nevertheless, there is the possibility that when there is the absence of any sperm with normal morphology (with the exception of 100% globozoospermia), this may be a factor predicting male subfertility. However, just with natural intercourse correcting a female infertility factor 4 of 10 women (40%) delivered a live baby in just 21 cycles (19.0% live delivery per cycle. Through in vitro fertilization embryo transfer with intracytoplasmic sperm injection) (IVF-ET with ICSI) resulted in fifty-two of eighty-four women (61.5%) achieving a live baby in one hundred and six transfers (49.0% per transfer), this is the usual difference in success rates with natural intercourse vs IVF-ET partly related to only one egg released in natural cycles and generally two embryos transferred in IVF-ET cycles (1.92 in this study). Thus, zero% normal morphology should not be the sole…
 
-### Study on the changes in hematological and biochemical parameters in dogs with liver diseases
+### WHAT ROLE CAN USHSOR PELOIDS AND BRINE PLAY IN SUSTAINABLE WELLNESS TOURISM? INSIGHTS FROM EASTERN KAZAKHSTAN
 
-Marian Ghiță · 2026-12-30 · Romanian Journal of Veterinary Sciences
+Myrzabay A. JETIMOV, Roza A. Mukhitdinova, Nurlybek Zinabdin, Yerkin Tokpanov, Emin Atasoy, Marko D. Petrović · 2026-12-31 · GeoJournal of Tourism and Geosites
 
-DOI 10.59463/rjvs.2025.4.01 | openalex | License unknown
+DOI 10.30892/gtg.68430-1911 | openalex | License cc-by
 
-https://doi.org/10.59463/rjvs.2025.4.01
+https://doi.org/10.30892/gtg.68430-1911
 
-Abstract unavailable.
+The Alakol Depression in Eastern Kazakhstan contains saline lakes and therapeutic mud deposits that represent valuable natural resources for wellness tourism; however, many of these deposits remain insufficiently investigated from a geoecological perspective. This study aimed to conduct a comprehensive geoecological assessment of the Ushsor peloids and brine and to evaluate their potential for sustainable wellness tourism development in the Alakol Depression. Particular attention was paid to determining the environmental safety, balneological characteristics, and recreational suitability of these natural resources under current sanitary and environmental requirements. Field investigations were conducted during 2024–2025, including systematic sampling of peloids and brine, physicochemical, hydrochemical, microbiological, and radiological analyses, and comparative assessment against sanitary and hygienic standards. The elemental composition was determined using atomic absorption spectrometry (AAS) and inductively coupled plasma optical emission spectrometry (ICP-OES), while the microstructure of the peloids was examined using scanning electron microscopy (SEM). Analytical…
 
-### Antileishmanial and Antibacterial Activities of Aminobenzothiazole Sulfonamides
+### DEVELOPING FLEXIBILITY THROUGH STATIC STRETCHING IN 8–10 YEAR OLD HANDBALL PLAYERS
 
-Syeda Khair-ul-Bariyah, Hidayat Ullah Khan, Shahnaz Khan, Muhammad Arshad, Ejaz Ahmed, Ahsan Sharif Ahsan Sharif, Nayab Batool, Arshad Javaid · 2026-12-30 · Planta Animalia
+Dana Ioana CRISTEA, Valentin Mariș, Aurelian Andrei CRISTEA, Sorin Buhaș, Anca-Cristina POP, Vlad Teodor Grosu · 2026-12-31 · Analele Universităţii din Oradea Facicula Educaţie Fizică şi Sport
 
-DOI 10.71454/pa.004.06.0309 | openalex | License unknown
+DOI 10.30892/auofefs.2026.03 | openalex | License unknown
 
-https://plantanimalia.com/index.php/journal/article/download/304/341
-
-Abstract unavailable.
-
-### OPERATIONALIZATION OF THE INTEGRAL MODEL OF HEALTH IN THE HUMAN-ENVIRONMENT ECOSYSTEM: CRITERIA, VALIDATION, AND DIGITAL BOUNDARIES
-
-К.О Надутий, Igor Naida, Yuriy Yekhanurov · 2026-12-30 · Venue unspecified
-
-DOI 10.69635/mssl.2026.2.4.69 | openalex | License cc-by
-
-https://sciformat.ca/journals/index.php/mssl/article/download/69/59
-
-The underlying integral model defines health as a dynamic state of integral human existence in interaction with the environment. This study aims to develop a conceptually coherent architecture for operationalizing this definition and a program for its subsequent empirical validation. A conceptual integrative synthesis was conducted across biopsychosocial, salutogenic, functional, capability-based, socio-ecological, humanities-based, public policy, and digital ethics approaches. The unit of analysis is the human-environment system, with the person as the primary agent in assessment and decision-making. Six interrelated criteria were developed: integrity and coherent interaction among dimensions; adaptability; maintenance and restoration of individual balance; functional capacity and agency; viability, self-realization, and generativity; and distributed responsibility. For each criterion, constructs, candidate indicators, data sources, levels of assessment, and risks of misinterpretation were identified. An operational chain linking definition, criterion, construct, indicator, data, assessment, decision, and feedback, together with a six-stage validation program, is proposed.…
-
-### A RISK-BASED QUALITY ASSURANCE FRAMEWORK FOR FHIR-BASED CLINICAL APPLICATIONS: ALIGNING VERIFICATION EFFORT WITH CLINICAL CONSEQUENCE
-
-Pavlo Palamarchuk · 2026-12-30 · Venue unspecified
-
-DOI 10.69635/mssl.2026.2.4.65 | openalex | License cc-by
-
-https://sciformat.ca/journals/index.php/mssl/article/download/65/55
-
-Background: Healthcare software built on the Fast Healthcare Interoperability Resources (FHIR) standard now mediates prescribing, care coordination, and patient access at national scale, yet the quality assurance practices applied to such systems remain largely undifferentiated: a defect in a practitioner-directory lookup receives the same testing attention as a defect in a medication-dispensing workflow. Objective: This paper proposes a risk-based quality assurance framework for FHIR-based clinical applications that allocates verification effort in proportion to clinical consequence. Methods: The framework was constructed through a design-science methodology from three inputs: a case series of production failure modes documented on a HIPAA-regulated telehealth platform; quantified harm evidence from federal patient-safety research, including the finding that computerized provider order entry system-related errors occur in 0.3% to 6.3% of all prescriptions; and risk-management logic adapted from ISO 14971 and healthcare failure mode and effect analysis. The framework’s behavioral layer was then exercised against four FHIR server implementations using an open-source probe as one…
-
-### The Impact of Stress, Work Overload, and Sleep Deprivation on Employees’ Well-Being among Service Sector Employees in Selangor, Malaysia
-
-Vinesa Anbarasen, Hemaloshinee Vasudevan, Heinko Dona Bin Madon, Noorseha Binti Ayob, Muhammad Kristiawan, Siri Roland Xavier · 2026-12-30 · British Journal of Business Sciences
-
-DOI 10.65687/bjbs.v2i2.1 | openalex | License cc-by
-
-https://metaopensciences.com/index.php/bjbs/article/download/38/38
-
-This research examines the relationship between stress, work overload and sleep deprivation and employee’s wellbeing among service sector employees in Selangor. A quantitative research design used to collect data through an online survey which used a structured questionnaire. In this study, 132 responses collected but utilized 119 valid responses to conduct analysis. Statistical Package for the Social Sciences (SPSS) used to perform data analysis which included descriptive analysis and reliability testing and factor analysis and correlation analysis and multiple regression analysis. The findings revealed that employees experienced high levels of stress, work overload, and sleep deprivation, while their level of well-being was relatively low. Correlation analysis showed that all independent variables had negative relationships with employees’ well-being. However, regression results indicated that only stress and sleep deprivation had significant effects on employees’ well-being, while work overload was not significant. Among the variables, stress was identified as the strongest predictor. This study contributed to the existing literature by providing empirical evidence within the…
-
-### Biomechanical and Acute Fatigue Responses to Hamstring Eccentric Quasi-Isometric Contractions at 70% and 85% of Maximal Voluntary Contraction
-
-Monika Doles, Marko Koren, Žiga Kozinc · 2026-12-30 · sportlogia
-
-DOI 10.63356/spl.2026.013 | openalex | License cc-by-nc
-
-https://doi.org/10.63356/spl.2026.013
+https://doi.org/10.30892/auofefs.2026.03
 
 Abstract unavailable.
 
-### Comparative in vitro analysis of microbial colonization in implant connections
+### Designing Age-Friendly Health-App Homepages: Effects of Information Density and Typographic Hierarchy 1. INTRODUCTION
 
-Shefali Singla · 2026-12-30 · Bioinformation
+Jiahe Li · 2026-12-31 · CPS Digital Library - Series of Conferences
 
-DOI 10.6026/973206300229239 | openalex | License cc-by
+DOI unavailable | openalex | License cc-by-nc-nd
 
-https://www.bioinformation.net/022/973206300229239.pdf
+https://seriesofconference.com/index.php/SCJ/article/view/806
 
-Screw-retained implant restorations may permit microbial contamination through the screw access hole, potentially contributing to peri-implant inflammation and disease. Therefore, it is of interest to evaluate the microbial contamination of cotton, 1% CHX-treated cotton and PTFE as screw access hole plugging materials following controlled exposure to Enterococcus faecalis and Escherichia coli. Various materials, including cotton, PTFE and chlorhexidine-treated cotton, have been used to minimize this contamination, with 1% CHX-treated cotton emerging as a potential alternative to conventional cotton plugging. However, limited evidence is available regarding the comparative microbial contamination of these screw access hole plugging materials under controlled exposure to different bacterial species. Sterile cotton pellets showed significantly higher E. faecalis contamination (61%) compared with 1% CHX-treated cotton and PTFE, while PTFE showed significantly lower E. coli contamination than conventional cotton (p = 0.006).
+Abstract unavailable.
 
-### Integrated endodontic motor apical functions: Debris extrusion and preparation time in rotary, reciprocal systems
+### The Role of Nurse-Led Patient Education in Improving Diabetes Self-Management and Clinical Outcomes
 
-Sumit Sabharwal · 2026-12-30 · Bioinformation
+Elena Maren Whitfield · 2026-12-31 · Journal of Clinical Practice and Health Sciences
 
-DOI 10.6026/973206300229234 | openalex | License cc-by
+DOI 10.71465/jcphs79 | openalex | License cc-by
 
-https://www.bioinformation.net/022/973206300229234.pdf
+https://jcphs.com/index.php/JCPHS/article/download/79/77
 
-Apical debris extrusion (ADE) is a common concern during root canal preparation, necessitating evaluation of instrumentation systems and motor functions that may influence extrusion. Therefore, it is of interest to compare the rotary (One Shape) and reciprocating (WaveOne) file systems using auto apical stop, auto apical reverse and apical slowdown functions for ADE and preparation time. A total of 120 extracted single-rooted teeth were evaluated for apical debris extrusion and instrumentation duration. Apical slowdown produced the least ADE with both file systems (p = 0.025), while WaveOne exhibited greater extrusion than One Shape across all motor functions (p &lt; 0.001); preparation time was longest with apical slowdown and shortest with auto apical stop (p &lt; 0.001). Thus, apical slowdown and the One Shape file system were associated with lower apical debris extrusion, although apical slowdown required longer preparation time.
+Diabetes self-management depends on repeated decisions about food, medicines, activity, monitoring, and responses to changing symptoms. Patient education can help people make these decisions, but information alone rarely resolves the practical and emotional difficulties of living with a chronic condition. This narrative review examines how nurse-led patient education can strengthen diabetes self-management and support clinical outcomes, principally among adults with type 2 diabetes. Twelve selected publications, including trials, evidence syntheses, and professional consensus documents, provide the evidence base; no new participants were recruited and no original clinical dataset was analyzed. The discussion considers educational assessment, collaborative goal setting, practical skills, psychosocial support, cultural adaptation, digital delivery, and service evaluation. Published evidence generally supports structured diabetes education, while nurse-led interventions offer a practical means of connecting learning with continuing care. However, intervention content, professional responsibilities, treatment changes, and follow-up differ substantially, limiting attribution of…
 
-### Effect of antioxidant treatment on composite resin bond strength to bleached enamel: An in vitro study
+### Artificial Intelligence in Clinical Decision-Making: Applications, Challenges, and Implications for Patient Safety
 
-Sneha Elizabeth John · 2026-12-30 · Bioinformation
+Elena Marlowe · 2026-12-31 · Journal of Clinical Practice and Health Sciences
 
-DOI 10.6026/973206300229219 | openalex | License cc-by
+DOI 10.71465/jcphs6 | openalex | License cc-by
 
-https://www.bioinformation.net/022/973206300229219.pdf
+https://jcphs.com/index.php/JCPHS/article/download/6/76
 
-Residual oxygen following enamel bleaching can compromise immediate composite resin bonding by inhibiting polymerization. Therefore, it is of interest to evaluate the four antioxidants for improving composite resin bond strength to bleached enamel. Hence, fifty extracted permanent maxillary teeth were divided into five groups (n = 10): saline, 10% sodium ascorbate, 10% guava seed extract, 10% alpha-tocopherol and 10% rosemary combined with alpha-tocopherol. Sodium ascorbate showed the highest bond strength (144.26 +/- 6.86), followed by guava seed extract (116.56 +/- 10.02), rosemary with alpha-tocopherol (94.07 +/- 5.31), alpha-tocopherol (88.12 +/- 5.06) and saline (70.25 +/- 5.20), with significant intergroup differences (F = 178.49; p &lt; 0.001). Thus, all antioxidants improved bond strength compared with saline, with sodium ascorbate being the most effective; however, complete recovery could not be established without an unbleached control group.
+Artificial intelligence is increasingly positioned as a means of supporting diagnosis, predicting deterioration, selecting treatment, and organizing clinical information. Its contribution to patient safety, however, depends on the interaction between algorithms, professionals, patients, and healthcare organizations. This narrative review examines applications of artificial intelligence in clinical decision-making and develops a safety-oriented interpretation of the challenges surrounding implementation. Selected clinical studies, methodological publications, reporting guidelines, and international ethical guidance are discussed without claiming a systematic search or pooled estimate of effectiveness. Applications in diagnostic imaging, physiological monitoring, medication management, and language-based assistance illustrate both the opportunities and the limits of current approaches. Major hazards include unrepresentative data, inappropriate outcome proxies, poor calibration, distribution shift, automation bias, alert fatigue, privacy failures, and fabricated generative outputs. A hypothetical graph demonstrates how an apparently accurate alert can have low positive predictive…
 
-### Nasal and labial anthropometric comparison among young adults of Haryana and Rajasthan in India
+### Burnout in Mental Healthcare Systems: A Multidimensional Perspective
 
-Rishi Nanda · 2026-12-30 · Bioinformation
+Elizabeth Hanukayev, Adriana Manolică · 2026-12-31 · CROSS-CULTURAL MANAGEMENT JOURNAL
 
-DOI 10.6026/973206300229215 | openalex | License cc-by
+DOI 10.70147/c28133140 | openalex | License unknown
 
-https://www.bioinformation.net/022/973206300229215.pdf
+https://seaopenresearch.eu/Journals/articles/CMJ2026_I2_2.pdf
 
-The lip-nose complex occupies the middle and lower face which varies with sex, age, ethnicity and geography. Therefore, it is of interest to compare the nasal and labial anthropometric measurements in 500 healthy young adults aged 18-25 years from Haryana and Rajasthan, using direct measurement with a digital vernier calliper with the head in the Frankfurt horizontal plane. All 13 parameters showed significant sexual dimorphism, with greater dimensions in males than females (p &lt; 0.001 for most measurements). Among men, 10 of the 13 parameters differed significantly between regions, being greater in Haryana. Hawever, among women significant regional differences were confined to nasal height, nasal length and nasal depth, which were greater in Rajasthan. These population-specific standard data useful in forensic and anthropological research as well as cosmetic and reconstructive surgery.
+Abstract unavailable.
 
-### Tuberculosis-related inpatient mortality in South India: A prospective audit
+### PREVALENCE AND PATTERNS OF SUBSTANCE ABUSE AMONG HEALTHCARE WORKERS IN ATBUTH, BAUCHI STATE, NIGERIA
 
-Gautamramkarthik Manohar · 2026-12-30 · Bioinformation
+Zakariya Zakariya, Dauda Dauda · 2026-12-31 · SRJ: International Journal of Scientific Research
 
-DOI 10.6026/973206300229190 | openalex | License cc-by
+DOI 10.68295/srj/yktu9945 | openalex | License cc-by
 
-https://www.bioinformation.net/022/973206300229190.pdf
+https://journalsrj.com/article/prevalence-and-patterns-of-substance-abuse-among-healthcare-workers-in-atbuth-bauchi-state-nigeria/pdf
 
-India bears the highest global tuberculosis (TB) burden, with inpatient mortality extending beyond active pulmonary TB to include disseminated TB and post-TB structural lung disease. This prospective descriptive audit evaluated 328 inpatient deaths recorded during 2025 at Rajiv Gandhi Government General Hospital, Chennai, using National Tuberculosis Elimination Programme criteria. TB and its sequelae contributed to 148 deaths (44.7%), including active pulmonary TB (23.2%), post-TB structural lung disease (16.5%) and disseminated TB (5.5%). Respiratory failure predominated in active pulmonary TB (~62%) and post-TB lung disease (~70%), whereas septic shock was predominant in disseminated TB (~72%). Thus, data shows distinct mortality patterns and emphasise the need for category-specific interventions to strengthen TB care and improve inpatient outcomes.
+Background: Substance abuse among healthcare workers represents a growing occupational and public health concern globally because it affects not only the wellbeing of healthcare providers but also patient safety and institutional performance. In Nigeria, limited empirical evidence exists regarding the prevalence and patterns of substance abuse among healthcare professionals, particularly within tertiary healthcare institutions. Methods: This study assessed the prevalence and patterns of substance abuse among healthcare workers at Abubakar Tafawa Balewa University Teaching Hospital (ATBUTH), Bauchi State, Nigeria. A descriptive cross-sectional study design was adopted among healthcare workers selected through stratified and simple random sampling techniques. Data were collected using a structured self-administered questionnaire addressing socio-demographic characteristics, prevalence, patterns, associated factors, and health implications of substance abuse. Data were analyzed using Statistical Package for Social Sciences version 25. Descriptive statistics including frequencies, percentages, means, and standard deviations were used for analysis, while chi-square and logistic…
 
-### Serum neurofilament light chain as a biomarker for disease progression in multiple sclerosis
+### KNOWLEDGE AND ATTITUDE OF MARRIED WOMEN TOWARDS UTILISATION OF IN-VITRO- FERTILISATION IN ABA SOUTH, ABIA STATE, NIGERIA
 
-Ishwarya Durairaj · 2026-12-30 · Bioinformation
+Nwaeze-Obinna Silverline, Adelani Wakili Tijani · 2026-12-31 · SRJ: International Journal of Scientific Research
 
-DOI 10.6026/973206300229182 | openalex | License cc-by
+DOI 10.68295/srj/sbpu6846 | openalex | License unknown
 
-https://www.bioinformation.net/022/973206300229182.pdf
+https://journalsrj.com/article/knowledge-and-attitude-of-married-women-towards-utilisation-of-in-vitro-fertilisation-in-aba-south-abia-state-nigeria/pdf
 
-Serum neurofilament light chain (sNfL) is a blood-based marker of neuroaxonal injury that may complement clinical and magnetic resonance imaging assessment in multiple sclerosis (MS). To describe 12-month sNfL trajectories and explore their association with disability change using a supplied 60-participant sample dataset. SNfL was recorded at baseline, 6 months and 12 months; Expanded Disability Status Scale (EDSS) change and a dataset-defined progression indicator were summarized, with paired tests and Spearman correlation. Mean sNfL increased from 15.41 +/- 5.22 pg/mL at baseline to 16.88 +/- 6.44 pg/mL at 12 months (paired t-test p=0.003); change in sNfL correlated with EDSS change (ρ=0.355, p=0.005). Thus, the dataset suggests that rising sNfL tracks worsening disability, but these findings are exploratory and require validation in a real, prospectively collected cohort.
+Abstract unavailable.
 
-### Comparative study of serum ferritin, mean platelet volume, platelet count and neutrophil-to-lymphocyte ratio as prognostic markers in acute ischemic stroke
+### SURVIVAL ADVANTAGE OF COMMUNITY-BASED MANAGEMENT OF ACUTE MALNUTRITION (CMAM) OVER NO TREATMENT IN A ACTIVE CONFLICT ZONE: COMPARATIVE EVIDENCE FROM DAMATURU, NORTH-EAST NIGERIA
 
-Raghavendra Swamy Sanapala · 2026-12-30 · Bioinformation
+Mudashir Lateefat · 2026-12-31 · SRJ: International Journal of Scientific Research
 
-DOI 10.6026/973206300229171 | openalex | License cc-by
+DOI 10.68295/srj/rzue6726 | openalex | License unknown
 
-https://www.bioinformation.net/022/973206300229171.pdf
+https://journalsrj.com/article/influence-of-health-education-intervention-by-nurses-on-immunization-uptake-among-mothers-with-under-five-children-in-alex-ekwueme-federal-university-teaching-hospital-abakaliki-1/pdf
 
-Acute ischemic stroke involves inflammatory and hematological changes that may influence neurological severity. Therefore, it is of interest to evaluate the association of serum ferritin, mean platelet volume (MPV), platelet count and neutrophil-to-lymphocyte ratio (NLR) with stroke severity. A cross-sectional observational study included 100 patients with neurological severity assessed using the National Institutes of Health Stroke Scale (NIHSS). NLR showed the strongest positive correlation with stroke severity (r = 0.454, p &lt; 0.001), followed by ferritin (r = 0.302, p = 0.002) and MPV (r = 0.276, p = 0.005), whereas platelet count showed a weak negative correlation (r = -0.195, p = 0.037). Thus, NLR, ferritin and MPV may complement clinical assessment of acute ischemic stroke, with NLR demonstrating the strongest association with neurological severity.
+Abstract unavailable.
+
+### EXPERIENCE OF TREATMENT FOR INFERTILITY AMONG WOMEN WHO SUCCESSFULLY BECAME PREGNANT IN THE FEDERAL MEDICAL CENTER, BAYELSA STATE
+
+Okon Glory Edet, Loveday Oghenemavwe, Ekaette Asuquo · 2026-12-31 · SRJ: International Journal of Scientific Research
+
+DOI 10.68295/srj/rsno2514 | openalex | License unknown
+
+https://journalsrj.com/article/experience-of-treatment-for-infertility-among-women-who-successfully-became-pregnant-in-the-federal-medical-center-bayelsa-state/pdf
+
+Abstract unavailable.
+
+### AWARENESS AND PERCEPTION OF FEMALE FERTILITY PRESERVATION AMONG WOMEN OF CHILDBEARING AGE IN ABUJA METROPOLIS, NIGERIA
+
+Abdulazeez Abdulazeez, Kudiratu Salihu, Faith Chinemerem Diorgu · 2026-12-31 · SRJ: International Journal of Scientific Research
+
+DOI 10.68295/srj/qsvm7561 | openalex | License unknown
+
+https://journalsrj.com/article/awareness-and-perception-of-female-fertility-ampreservation-ong-women-of-childbearing-age-in-abuja-metropolis-nigeria/pdf
+
+Abstract unavailable.
+
+### PREVALENCE OF LATE ANTENATAL CARE INITIATION AMONG PREGNANT WOMEN IN THE WA MUNICIPALITY, GHANA
+
+Kpierekoh Gladys · 2026-12-31 · SRJ: International Journal of Scientific Research
+
+DOI 10.68295/srj/ntrz1915 | openalex | License unknown
+
+https://journalsrj.com/article/prevalence-of-late-antenatal-care-initiation-among-pregnant-women-in-the-wa-municipality-ghana/pdf
+
+Abstract unavailable.
+
+### PERCEPTION OF TEACHERS AND STUDENTS ON FACTORS INFLUENCING TEACHING AND LEARNING IN COLLEGES OF NURSING AND MIDWIFERY IN NNEWI URBAN, ANAMBRA STATE
+
+Onusulu Ngozika Stella · 2026-12-31 · SRJ: International Journal of Scientific Research
+
+DOI 10.68295/srj/mxxk3669 | openalex | License unknown
+
+https://journalsrj.com/article/perception-of-teachers-and-students-on-factors-influencing-teaching-and-learning-in-colleges-of-nursing-and-midwifery-in-nnewi-urban-anambra-state/pdf
+
+Abstract unavailable.
 
 ## Economics Finance
 
-### Foreign Loan Financing for Indonesia’s Defense Modernization: Fiscal and Strategic Risks, Procurement Governance, and Industrial Self-Reliance
+### Ecosystem Banking: Redefining Banking Services in an Interconnected World
 
-Okky Anugerah Sakti, Guntur Eko Saputro, Muliahadi Tumanggor · 2026-12-30 · Journal of Maritime Policy Science
+Ragib Mammadli · 2026-12-31 · Journal of Business Sectors
 
-DOI 10.31629/jmps.v3i3.8775 | openalex | License cc-by-sa
+DOI 10.62222/pefm4824 | openalex | License cc-by
 
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8775/3325
+https://www.jobsjournal.eu/_files/ugd/a7cf91_28c93670d8cc4462b13f8750a1b3b6e9.pdf
 
-Abstract unavailable.
+Research background: The rapid digital transformation of the banking industry is accelerating the emergence of ecosystem banking as a new strategic paradigm in global finance. Technologies such as fintech, artificial intelligence (AI), open banking, and application programming interfaces (APIs) have transformed traditional banks into interconnected digital platforms. Furthermore, growing customer demand for fast, personalised, and integrated mobile banking services, together with evolving regulatory policies, is further increasing the importance of the ecosystem banking model. Purpose of the article: This study aims to identify the main drivers of banking ecosystem development and assess their effects on competitiveness, operational efficiency, profitability, innovation, and customer satisfaction in the banking sector. It also analyses differences among banking ecosystem models in Europe, Asia, and North America. Methods: The study adopts a mixed-methods approach combining quantitative and qualitative methods. Descriptive statistics and multiple regression models are used to analyse the relationship between ecosystem integration and bank performance indicators. The empirical…
 
-### Behavioral Finance Models for Understanding Investor Decision Patterns
+### Overeducation and Earnings in Croatia: Evidence from PIAAC
 
-Thomas De Smet, Elise Peeters · 2026-12-30 · International Academic Journal of Economics
+Marija Bečić · 2026-12-31 · Drustvena istrazivanja
 
-DOI 10.71086/iaje/v13i4/iaje1328 | openalex | License unknown
+DOI 10.5559/di.34.4.03 | openalex | License cc-by-nc
 
-https://iaiest.com/iaj/index.php/IAJE/article/download/2509/3102
-
-Abstract unavailable.
-
-### Industrial Competition and Innovation Dynamics in Technology-Based Economies
-
-Ahmed Khan, Ayesha Malik · 2026-12-30 · International Academic Journal of Economics
-
-DOI 10.71086/iaje/v13i4/iaje1327 | openalex | License unknown
-
-https://iaiest.com/iaj/index.php/IAJE/article/download/2508/3101
+https://hrcak.srce.hr/file/497859
 
 Abstract unavailable.
 
-### Renewable Energy Firms In Transition: Environmental Returns And Policy Synergies Under Saudi Vision 2030
+### AI Screening in Venture Capital: Signal Visibility, Founder Adaptation, and the Dual-Channel Erosion of Innovation Diversity
 
-Mohammed Alharithi, Chokri Zehri · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Ruifeng Zhong · 2026-12-31 · CPS Digital Library - Series of Conferences
 
-DOI 10.24057/2071-9388-2025-4028 | openalex | License cc-by
+DOI unavailable | openalex | License cc-by-nc-nd
 
-https://ges.rgo.ru/jour/article/download/4456/857
-
-We examine how renewable energy strategies under Saudi Arabia’s Vision 2030 drive environmental sustainability in fossil fuel-dependent economies. The study analysed data from 42 firms (2012–2023) using the Generalised Method of Moments (GMM) and Impulse Response Functions (IRFs). Our findings indicate that a 1% increase in clean energy investment results in a 6.3–8.1% reduction in climate emissions and a 10.2–16.3% decrease in water challenges. A 1% increase in clean energy use lowers emissions by 5.4–7.6% and water stress by 3.2–11.4%. Policy integration amplifies outcomes. Oil-sector firms leverage scale for renewable projects while non-oil sectors face pressures from oil price volatility. IRFs confirm sustained environmental gains from renewable adoption. The study advocates integrated policies, including subsidy reallocation, lowwater renewables, and oil-sector engagement, to align economic diversification with sustainability. It also emphasises the need to address agricultural water inefficiencies and industrial energy intensity.
-
-### Government revenue structure and implications for fiscal sustainability in the European Union context
-
-Costinela Forțea, Valentin Marian Antohi, Nicoleta Bărbuță‐Mișu, L. Georgescu, Monica Laura Zlati · 2026-12-30 · Journal of Entrepreneurship and Sustainability Issues
-
-DOI 10.9770/s6925995976 | openalex | License cc-by
-
-https://jssidoi.org/jesi/article/download/1500
-
-This study examines how the composition of government revenues shapes fiscal sustainability in the 27 European Union Member States over the period 2000–2022. Against the backdrop of demographic ageing, economic volatility, and structural transitions, the paper evaluates the relative contribution of major revenue sources to overall fiscal capacity. Using an unbalanced panel dataset, a multiple linear regression model is estimated with total government revenue as a share of GDP as the dependent variable and direct taxes, indirect taxes, social contributions, and non-tax revenues as key explanatory variables. The results indicate that personal income taxes and general sales taxes are the most influential drivers of government revenue, while compulsory social contributions provide a stable supporting role in financing welfare systems. Corporate income taxes and non-tax revenues exhibit positive but more limited effects. The findings offer policy-relevant evidence on the design of resilient revenue structures and support current European debates on sustainable and equitable fiscal frameworks.
-
-### Choosing an investment strategy for retirement portfolios under regulatory constraints: evidence from the Eurozone
-
-Péter Tóth, Jana Zausinová · 2026-12-30 · Journal of Entrepreneurship and Sustainability Issues
-
-DOI 10.9770/j8353583372 | openalex | License cc-by
-
-https://jssidoi.org/jesi/article/download/1499
-
-This paper examines whether a systematic strategy combining short-term price momentum (the tendency of recently strong-performing stocks to keep outperforming) with long-term price reversal (the tendency of long-term underperforming stocks to rebound) can generate significant, risk-adjusted outperformance for Eurozone equity investors, with particular relevance for the financial sustainability of retirement provision under EU pension regulation (IORP II, PEPP). Using 155 large- and mid-cap Eurozone stocks (2000–2025), we construct monthly-rebalanced portfolios combining a 12-month momentum signal with a 5-year price-reversal proxy, filtered by proximity to each stock's 52-week high and weighted inversely to volatility. The sample is split into in-sample (2005–2017) and out-of-sample (2018–2025) periods around the MiFID II structural break, with performance further decomposed across four market regimes. Results are assessed using standard asset-pricing models and robust statistical tests, alongside sensitivity checks on transaction costs, portfolio size, and signal window length. The strategy delivers a significant out-of-sample gross return of 11.61% annually, but its excess…
-
-### The impact of geopolitical risk and economic policy uncertainty on corporate cash holdings in Saudi Arabia
-
-Muhannad Abdulaziz Alyousef, Fahad Alrobai, Maged Mostafa Albaz, Aref M. Eissa, Arafat Hamdy, Ismail G. Mohammed · 2026-12-30 · Journal of Entrepreneurship and Sustainability Issues
-
-DOI 10.9770/j5493283498 | openalex | License cc-by
-
-https://jssidoi.org/jesi/article/download/1489
-
-The research aims to examine the impact of geopolitical risk (GPR) and economic policy uncertainty (EPU) on corporate cash holdings (CHs) within the Saudi context. Additionally, it investigates the moderating role of sales growth (SG) in conditioning these macro-uncertainty relationships. Using a quantitative approach, we analysed data on 123 listed firms in the Saudi financial market (TADAWUL) from 2011 to 2024, extracted from Bloomberg Lab, employing four statistical models. Our findings revealed that: (1) geopolitical risk and economic policy uncertainty explained 16.2% to 17.6% of the variation in cash holdings. (2) Economic policy uncertainty shows no significant impact on cash holdings. In contrast, geopolitical risk exhibits a significant U-shaped curve across the total sample. (3) Firms with positive sales growth experience a positive impact of economic policy uncertainty on cash holdings. In contrast, firms with positive sales growth make a right shift in the turning point for the U-shape nexus between geopolitical risk and cash holdings from 0.33 to 0.24, indicating that positive sales growth limits the negative impact of geopolitical risk on cash holdings. In addition,…
-
-### Convergence analysis based on the socio-economic security index: Central and Eastern European countries in the EU
-
-Stanislavs Vaisla, Olga Lavrinenko, Alina Danileviča, Oksana Kovzele, Wiesława Lizińska, Krzysztof Krukowski · 2026-12-30 · Journal of Entrepreneurship and Sustainability Issues
-
-DOI 10.9770/f7966967886 | openalex | License cc-by
-
-https://jssidoi.org/jesi/article/download/1507
-
-The most intensive global studies on convergence were carried out in the 1980s and 1990s. However, in certain Central and Eastern European countries, this topic became popular upon their accession to the EU, as these countries became beneficiaries of the cohesion policy – a regional policy of the European Union aimed at increasing the level of economic, social, and territorial cohesion. The article discusses the aspect of convergence based on the Socio-Economic Security Index in the EU countries. Ensuring socio-economic security has become one of the main goals of both domestic and foreign policies not only in the countries of Central and Eastern Europe (CEE), but also in other EU countries. Initiatives in this area have been undertaken with full awareness of the changes occurring in the international arena. The lack of a unified framework for assessing socio-economic security complicates the processes of economic stabilization and territorial development. The concept of economic security is complex, multifaceted, and has many distinctive features. Therefore, the use of a multifactor approach in assessing economic security is justified in the research. The aim of the article is…
-
-### Building and validation of an index of national economies’ adaptation outcomes to global crises
-
-M. Z. Kazhyken, Zubirash Smagulova, Gulmira Nurzhanova, Gulzhan Kadyrova, Gulnara Lesbayeva, Temirbek Ussenbayev · 2026-12-30 · Journal of Entrepreneurship and Sustainability Issues
-
-DOI 10.9770/f4679639542 | openalex | License cc-by
-
-https://jssidoi.org/jesi/article/download/1495
-
-Global crises demonstrate that national economies differ substantially not only in the depth of the initial downturn but also in their capacity to restore economic activity, employment, price stability, and social welfare. Despite the extensive literature on economic resilience, institutional quality, and crisis-response policies, the quantitative assessment of the ultimate outcomes of adaptation remains insufficiently developed. This study aims to develop and empirically validate the Adaptive Outcomes Index (AOI), a composite index designed to comparatively assess the adaptation outcomes of national economies relative to their own pre-crisis baselines. The conceptual framework distinguishes adaptability as the potential capacity to respond to change, adaptation as the process through which this capacity is realized, and adaptation outcomes as the actually achieved changes in welfare. The index is tested using data for 33 countries covering the 2008–2009 global financial crisis and the COVID-19 crisis. AOI-Core incorporates changes in real GDP per capita, the unemployment rate, inflation, and the Gini coefficient, while AOI-Open additionally captures changes in real exports. The…
-
-### Dynamics of Gold Prices: A Study of Price Volatility and Trends in India
-
-Sreeja Gopal · 2026-12-30 · International Academic Journal of Economics
-
-DOI 10.71086/iaje/v13i4/iaje1341 | openalex | License unknown
-
-https://iaiest.com/iaj/index.php/IAJE/article/download/IAJE1341/3180
+https://seriesofconference.com/index.php/SCJ/article/view/866
 
 Abstract unavailable.
 
-### Financial Market Contagion and Risk Transmission Across Global Economies
+### Analyzing Farmers' Awareness and Perceptions of Digital Financial Services (DFS): A Step Towards Digital Agricultural Financing
 
-Arasuraja Ganesan · 2026-12-30 · International Academic Journal of Economics
+Marcus Olaitan Ogunfolaju, Tijani Abdulhamid Ahmed, Ebenezer Ayorinde Kolawole, F. O. Oyibo, A.I. Eti-Ukwu, Jones Adebola Akangbe · 2026-12-31 · International Journal of agricultural science, research and technology in extension and education systems
 
-DOI 10.71086/iaje/v13i4/iaje1333 | openalex | License unknown
+DOI 10.71505/ijasrt.2025.1211332 | openalex | License cc-by
 
-https://iaiest.com/iaj/index.php/IAJE/article/download/IAJE1333/3107
+https://doi.org/10.71505/ijasrt.2025.1211332
 
-Abstract unavailable.
+Digital Financial Services (DFS) have the potential to revolutionize access to financial resources for smallholder farmers in Nigeria, thereby improving financial inclusion. This study examined farmers’ awareness, perceptions, and use of Digital Financial Services (DFS) as a pathway toward strengthening digital agricultural financing in North-Central Nigeria. Specifically, the study identified the types of DFS available to farmers, assessed their awareness of these services, analyzed farmers’ perceptions of DFS, and examined the determinants of their perception. A multistage sampling procedure was used to select respondents, and data were analyzed using descriptive statistics and multiple linear regression. Findings revealed varying levels of awareness across DFS types. Agent banking services recorded the highest awareness (61.8%), while mobile-based microloan services had the lowest (21.4%). In terms of usage, POS (90.4%) and ATMs (90.3%) were the most widely used, whereas e-wallet adoption remained relatively low (43.8%). Perception analysis showed that most farmers viewed DFS as easy to use, beneficial for farm financial management, and capable of improving convenience and…
 
-### Econometric Modeling of Inflation, Interest Rates, and Economic Growth Trend
+### Assessing Willingness to Pay for Sustainable Tourism Attributes and Their Welfare Implications for Local Economies
 
-Karthik Subramanian, Nandhini Ravi · 2026-12-30 · International Academic Journal of Economics
+Alieva Makhbuba Toychievna, Markhabo Tursunova, Nazarov Farhodjon Allaberdiyevich, Shakhnoza Rakhmatova, Nurullo Tursunov, Akram Toshtemirov, Otabek Khayritdinov, Xilola Sultanova · 2026-12-31 · International Academic Journal of Science and Engineering
 
-DOI 10.71086/iaje/v13i4/iaje1332 | openalex | License unknown
+DOI 10.71086/iajse/v13i4/iajse13151 | openalex | License unknown
 
-https://iaiest.com/iaj/index.php/IAJE/article/download/2513/3106
-
-Abstract unavailable.
-
-### Economic Impact Assessment of Digital Currency Adoption in Global Markets
-
-Rohan Iyer, Ananya Sharma · 2026-12-30 · International Academic Journal of Economics
-
-DOI 10.71086/iaje/v13i4/iaje1326 | openalex | License unknown
-
-https://iaiest.com/iaj/index.php/IAJE/article/download/2507/3100
+https://iaiest.com/iaj/index.php/IAJSE/article/download/IAJSE13151/3547
 
 Abstract unavailable.
 
-### Life insurance crimes: motives and typical schemes
+### Modeling Regional Tourism Economic Resilience Under Demand Shocks Using Dynamic Panel Data Analysis
 
-Solani Zimkhitha, Afika Fikiswa Magadla-Mateyise · 2026-12-30 · Insights into Regional Development
+Azamatova Nozima, Dilrabo Islomova, Sitora Berdieva, Zarifa Normurodova, Karimova Nargiza, Nodira R. Makhkamova, Muhammadjon Zufarov · 2026-12-31 · International Academic Journal of Science and Engineering
 
-DOI 10.70132/m6482385624 | openalex | License cc-by
+DOI 10.71086/iajse/v13i4/iajse13148 | openalex | License unknown
 
-https://jssidoi.org/ird/article/download/300
+https://iaiest.com/iaj/index.php/IAJSE/article/download/IAJSE13148/3537
 
-This research article aims to explore the perceptions of female life insurance policyholders toward life insurance-related crimes. The significance of insurance is that indemnity and related payments significantly help society replace lost or damaged assets and funding incurred or potential financial liabilities after a tragic event. Employing a qualitative research approach, the study used non-numerical methods to gain in-depth insights into participants' perspectives and experiences. Twenty participants were selected using snowball sampling, and data were collected through unstructured interviews, allowing for flexibility and the identification of emerging themes. Thematic and narrative analyses were employed to interpret the data, focusing on individual stories to uncover patterns and meanings. Results revealed that buying insurance policies for people known to be sickly and unhappy has become economically beneficial, given the increasing take-up of insurance policies in South Africa. This research contributes to understanding the intersection of crime and life insurance, highlighting the importance of addressing vulnerabilities in insurance systems to protect policyholders.
+Abstract unavailable.
 
-### MAPPING GLOBAL KNOWLEDGE NETWORKS AND SCIENTIFIC ADVANCEMENTS IN INDIRECT TAXATION FOR FISCAL GOVERNANCE AND SME RESILIENCE TOWARD SUSTAINABLE BUSINESS PERFORMANCE
+### Evaluating Risk Return Performance and Macroeconomic Determinants of Indian Gold ETFs Using Regression GARCH and EGARCH Volatility Models
 
-Hijattulah Abdul-Jabbar, Abd Rahim Romle, Zainol Bidin, Mohd Hafiz Mansor · 2026-12-30 · Archives for Technical Sciences
+Manickavasagam Theivanayaki, M. Ganeshwari, Raji Jennet, R. Radhamani, A. Deepika, K. Iyyappan · 2026-12-31 · International Academic Journal of Science and Engineering
 
-DOI 10.70102/afts.2026.1837.609 | openalex | License cc-by-nc
+DOI 10.71086/iajse/v13i4/iajse13145 | openalex | License unknown
 
-https://arhivzatehnickenauke.com/article/1511/pdf/download
+https://iaiest.com/iaj/index.php/IAJSE/article/download/IAJSE13145/3530
+
+Abstract unavailable.
+
+### Trends and Developments in the Hungarian Pension System: An Assessment of the 2010–2025 Reforms
+
+Krisztina Katalin Helfenbein · 2026-12-31 · CROSS-CULTURAL MANAGEMENT JOURNAL
+
+DOI 10.70147/c28187200 | openalex | License other-oa
+
+https://dea.lib.unideb.hu/bitstreams/0db2b015-6846-4c8c-a3cf-073f4cd0cba7/download
+
+Abstract unavailable.
+
+### Selection to Value Creation in Bolt-On Acquisitions: A Multi-Stage Configurational Framework
+
+Csanád Makkai · 2026-12-31 · CROSS-CULTURAL MANAGEMENT JOURNAL
+
+DOI 10.70147/c28175186 | openalex | License other-oa
+
+https://dea.lib.unideb.hu/bitstreams/b5db7e71-7815-4072-b784-ac98ee622fa3/download
+
+Abstract unavailable.
+
+### Consumer Behavior Characteristics and Cultural Aspects in Marketing Israel’s Public Housing
+
+Amihay Magar · 2026-12-31 · CROSS-CULTURAL MANAGEMENT JOURNAL
+
+DOI 10.70147/c28117132 | openalex | License unknown
+
+https://seaopenresearch.eu/Journals/articles/CMJ2026_I2_1.pdf
+
+Abstract unavailable.
+
+### REMITTANCES, GROWTH AND CO₂ EMISSIONS IN ASIAN AND NORTH AFRICAN ECONOMIES: A PANEL ARDL (MG, PMG, DFE) AND WESTERLUND COINTEGRATION APPROACH
+
+Muzaffar Mehmood, Amna, Amnan Javaid, Umar Ashfaq · 2026-12-31 · Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences
+
+DOI 10.68156/pxx3m420 | openalex | License cc-by
+
+https://iijhmss.com/IIJHMSS/index.php/IIJHMSS/article/download/593/609
+
+Remittances are an important source of external income for many developing economies, but research is inconclusive on whether they raise growth and whether they reduce or increase carbon emissions. Using observed World Bank data for eight remittance-receiving Asian and North African economies over 2000-2021, we ask how far the answers depend on the method used. The analysis proceeds in stages, starting with cross-sectional dependence and CIPS unit-root tests, followed by bootstrap panel cointegration tests, Mean Group, Pooled Mean Group, and Dynamic Fixed Effects estimators, and ending with fixed-effects models with wild cluster bootstrap inference. The tests find no stable long run relationships, so the evidence rests on short run dynamics. Changes in remittances are not meaningfully correlated with GDP per capita growth or with CO₂ emissions per capita, whether we control for common year effects, omit any single country, lag remittances or enlarge the sample. The only nominally significant remittance coefficient (growth, excluding 2020–2021) loses significance once corrected for multiple testing, and neither financial development nor renewable energy alters this result. There…
+
+### INANCIAL AUTONOMY AND SOCIO-ECONOMIC EMPOWERMENT OF WOMEN THROUGH CASH TRANSFERS: A STUDY OF BISP BENEFICIARIES IN PUNJAB, PAKISTAN
+
+Niaz Ahmad, Zahira Batool, Nazia Malik, Saira Siddiqui · 2026-12-31 · Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences
+
+DOI 10.68156/k36f1769 | openalex | License cc-by
+
+https://iijhmss.com/IIJHMSS/index.php/IIJHMSS/article/download/503/524
+
+Direct cash payments to women are likely to enhance their financial autonomy and overall empowerment, although there is mixed evidence on the impact of the Benazir Income Support Programme (BISP) in Pakistan. This study aims to investigate the socio-economic empowerment and financial independence of the BISP beneficiaries' women in Punjab, as well as the factors that predict the empowerment of BISP beneficiaries' women in Punjab. The survey was a cross-sectional survey carried out on 600 female beneficiaries using multistage sampling from the Faisalabad, Multan and Rawalpindi Divisions. Descriptive statistics, chi square and gamma tests and multiple linear regression were used to analyse the data. Beneficiaries noted that they used the transfer primarily for their daily needs (80.8% of them always used the transfer for this purpose), with a lower proportion of beneficiaries saying they regularly saved with the transfer (44.3%), that they felt ready to start a business by borrowing from the transfer (45.3%) or by participating in a financial literacy programme (40.0%), and that it was adequate to support women's basic needs (39.7%). Financial autonomy (γ = .712), process…
+
+### GEO-ECONOMICS IN PRACTICE: EVALUATING INSTITUTIONAL AND SECURITY BOTTLENECKS IN CPEC PHASE-II
+
+Muhammad Abbas Hassan, Alishba Aslam · 2026-12-31 · Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences
+
+DOI 10.68156/659tr804 | openalex | License cc-by
+
+https://iijhmss.com/IIJHMSS/index.php/IIJHMSS/article/download/499/520
+
+The next phase of the China-Pakistan Economic Corridor (CPEC) is CPEC Phase-II, which is being implemented under five upgraded corridors of geo-economics namely Growth, Livelihood Improvement, Innovation, Green Development and Regional Connectivity, and is an important test of geo-economics in practice. In the second phase (Phase-II) of CPEC, the government-to-government concessional loan and the energy projects under sovereign guarantee will be complemented with the impetus of business-to-business (B2B) industrial relocation and Special Economic Zones (SEZs), agricultural modernization, mineral extraction, and digital integration. The research design adopted in this study is qualitative research design with interpretivist-constructivist research paradigm, which is considered as a qualitative basic research. This study uses qualitative research design with interpretivist-constructivist research paradigm as a qualitative basic research which is considered as a qualitative research design anchored in interpretivist-constructivist paradigm. The research exploits purposive sampling and criterion-based sampling, doctrinal policy analysis, six-phase reflexive thematic analysis of the…
+
+### Performance Determinants of Commercial Banks in Bangladesh: Evidence on Credit Risk, Capital Strength, and Diversification Strategies
+
+Md. Masud Karim, Mijanur Rahman, Mst. Forida Yeasmin · 2026-12-31 · Journal of Business Studies University of Rajshahi
+
+DOI 10.68117/jbs.2026.v15i1.a1 | openalex | License cc-by-nc
+
+https://journal.ru.ac.bd/business/article/download/2026.v15i1.a1/164
+
+Abstract unavailable.
+
+### Revenue Diversification and Bank Profitability: A Panel Data Analysis of DSE-Listed Pre-Merger Private Commercial Banks in Bangladesh
+
+Zinat Sultana, A H M Ziaul Haq, Md. Esharul Haque Tutul · 2026-12-31 · Journal of Business Studies University of Rajshahi
+
+DOI 10.68117/jbs.2026.v14i2.a8 | openalex | License cc-by-nc
+
+https://journal.ru.ac.bd/business/article/download/2026.v14i2.a8/166
 
 Abstract unavailable.
 
 ## Physics Math
 
-### Towards regional STEM capability via data-driven interdisciplinary learning
+### Kissing Number of Codes: A Survey
 
-Thabisa T. Maqoqa, Vuyokazi Momoti · 2026-12-30 · Insights into Regional Development
+Yi Liu, Wei Kuang Cheng, Olivier Rioul, Sylvain Guilley, Patrick Solé · 2026-12-31 · Galois Journal of Algebra
 
-DOI 10.70132/d2427524927 | openalex | License cc-by
+DOI 10.65908/gja.2026.8375.1020 | openalex | License unknown
 
-https://doi.org/10.70132/d2427524927
-
-Data-intensive work increasingly connects life sciences, mathematics and regional development. However, curricula frequently separate biological understanding from the statistical, computational and modelling practices through which contemporary biological evidence is produced and evaluated. This systematic literature review synthesises 29 empirical studies published between 2008 and 2025 that explicitly integrated life-science learning with mathematics, statistics, quantitative modelling, bioinformatics or data inquiry. The review followed PRISMA 2020 principles and used a structured search, transparent eligibility criteria, an adapted quality appraisal and framework synthesis consistent with Synthesis Without Meta-analysis guidance. Four questions examined pedagogical designs, learning outcomes, enabling conditions, and regional development implications. Across secondary, community college, and university settings, the most consistently productive designs used authentic or realistically complex data, embedded quantitative reasoning within consequential biological questions, and required movement among tables, graphs, equations, and verbal explanations. They provided repeated…
-
-### Analysis of Multi-Dimensional Nonlinear Mathematical Physics Equations Traveling Wave Solutions and Initial Edge Value Problems
-
-Tao Wang, Gan Yang, Jin Yang, Pengtao Chen, Xiuping Liu · 2026-12-30 · Engineering and Its Applications
-
-DOI 10.66833/eia-2026-0003 | openalex | License unknown
-
-https://cervantes.erdospublish.org/archive/2026/eia.2026.3.issue-1/EIA.2026.1.00003/Analysis_of_Multi-Dimensional_Nonlinear_Mathematical_Physics_Equations_Traveling_Wave_Solutions_and_Initial_Edge_Value_Problems.pdf
+https://gja.intrasci.net/article_25199_8c7228219b23699f256dea45ba5cdf13.pdf
 
 Abstract unavailable.
 
-### Stochastic Stability of a One-Sided Vibro-Impact System Excited by Real Noise
+### Practical Research on the Synergy of CV/DV Quantum Key Distribution and Physical-Layer Security: Device Defect Tolerance, Optical-Fiber Chaotic Keys, and QNSC Synchronized Scheduling
 
-Wenchao Sun, Dongfang Li · 2026-12-30 · Engineering and Its Applications
+Zhihai Zhao · 2026-12-31 · CPS Digital Library - Series of Conferences
 
-DOI 10.66833/eia-2026-0001 | openalex | License unknown
+DOI unavailable | openalex | License cc-by-nc-nd
 
-https://cervantes.erdospublish.org/archive/2026/eia.2026.3.issue-1/EIA.2026.1.00001/Stochastic_stability_of_a_one-sided_vibro-impact_system.pdf
-
-Abstract unavailable.
-
-### إسهامات العلماء في تطوير علم الفلك: عن طريق الرصد والتقويم والازياج
-
-مثنى حمد, سعد عبد الحليم · 2026-12-30 · مجلة دراسات في التاريخ والآثار
-
-DOI 10.65074/bzecsd53 | openalex | License cc-by
-
-https://jcoart.uobaghdad.edu.iq/index.php/2075-3047/article/download/2088/1589
-
-جاء اختيارنا للموضوع (اسهامات العلماء في علم الفلك عن طريق الرصد والتقويم والازياج)، الذي بيَّنا فيه تعريف علم الفلك لغةً واصطلاحاً فضلاً عن سيرة كل من محمد بن موسى الخوارزمي، وحبش الحاسب، والبتاني ثم تطرقنا فيه إلى أبرز الإسهامات العلمية عن طريق الرصد والتقويم والازياج، إذ انتقل الفلكيون من مرحلة النظرية الفلسفية إلى مرحلة الرصد المنظم، وتطوير الآلات، فاخترع العلماء أداوت الرصد الدقيقة وطوروها مثل الاسطرلاب، والآلات ذات الربع، وارتبط علم الفلك في العالم الإسلامي بالحياة اليومية، فبرع العلماء في حساب أوقات الصلاة وتحديد القبلة ورصد أهلة الشهور، ومكنت الازياج الفلكيين من حساب مواقع الأجرام السماوية لأزمنة مستقبلية، واشهرها زيج الصابي للبتاني.
-
-### PENDAMPINGAN ANALISIS DATA KUANTITATIF BERBASIS SPSS UNTUK MENDUKUNG PENYUSUNAN SKRIPSI MAHASISWA
-
-Nugroho Prasetya Adi, Aryadi Nursantoso, Zhul Fahmy Hasani · 2026-12-30 · Jurnal Abdimas Akademika
-
-DOI 10.63864/r4xwte94 | openalex | License cc-by-nc-sa
-
-https://ejournal.aks-akk.id/index.php/JAA/article/view/389
+https://seriesofconference.com/index.php/SCJ/article/view/849
 
 Abstract unavailable.
 
-### Enhancing Cancer Dynamics Simulation Leveraging Levenberg-Marquardt Backpropagation Neural Network with Numerical Computing Framework
+### The Evolution of Automotive LiDAR Technology: A Comprehensive Review
 
-Zawar Hussain, Muhammad Sulaiman, فیضان احمد · 2026-12-30 · Journal of Innovative Research in Mathematical and Computational Sciences
+Zichen Xu · 2026-12-31 · CPS Digital Library - Series of Conferences
 
-DOI 10.62270/jirmcs.v5i2.71 | openalex | License cc-by
+DOI unavailable | openalex | License cc-by-nc-nd
 
-https://doi.org/10.62270/jirmcs.v5i2.71
-
-In the current study, a set of four coupled nonlinear ordinary differential equations is investigated to understand the time-dependent dynamics of interactions between cancer cells, the immune system, anti-PD-L1 antibodies, and interleukin-10 (IL-10). From a mathematical perspective, the solution of two different parameter regions of the proposed model is performed using the widely used fourth-order Runge-Kutta (RK4) method for generating high-quality reference solutions. These numerical solutions are considered as supervised data for training the Levenberg-Marquardt backpropagation neural network (LMB-NN) to solve the solution profile of the coupled nonlinear ordinary differential equation system. MSE, regression analysis, and error histogram analysis are the basic tools for evaluating the performance of the neural network using independent training, validation, and testing data sets. Since the average MSE is of the order 10-12 - 10-15, it can be said that there is very good agreement between the solutions of the RK4 method and the LMB-NN. The mean values of the test MSE for the examined examples are 4.90×10-12, 1.52×10-14, and 3.75×10-15, respectively. Moreover, the error…
-
-### SHeN-ABM: A Socially Heterogeneous Adaptive-Network Agent-Based Model of Epidemic Dynamics under Local and Global Risk Perception
-
-Jacob P. Cherian, Jubilant J Kizhakkethottam · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
-
-DOI 10.58346/jowua.2026.i4.340 | openalex | License unknown
-
-https://doi.org/10.58346/jowua.2026.i4.340
+https://seriesofconference.com/index.php/SCJ/article/view/826
 
 Abstract unavailable.
 
-### Quantum Key Distribution Integration Framework for Securing Future Internet Backbone Communication Links
+### Distributions Modulo One of Slowly Varying Functions of Primes
 
-Pooja Ashok Shelar, Parul Yadav, Nithya Muthu, Shaik Valli Haseena, Arvind Kumar Pandey, E. Shalini, Manni Sruthi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Arno Berger, Matthew Jamie Liu · 2026-12-31 · Uniform distribution theory
 
-DOI 10.58346/jowua.2026.i4.175 | openalex | License unknown
+DOI 10.66833/udt-2026-0008 | openalex | License unknown
 
-https://doi.org/10.58346/jowua.2026.i4.175
-
-Abstract unavailable.
-
-### Adaptive Quantum Secure Satellite Image Transmission Using Deep Reinforcement Learning and Post Quantum Cryptographic Optimization
-
-N D Veena, M. D. Anithadevi, Kantharaju, Vidyalakshmi Krishne Gowda · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
-
-DOI 10.58346/jowua.2026.i4.143 | openalex | License unknown
-
-https://doi.org/10.58346/jowua.2026.i4.143
+https://cervantes.erdospublish.org/archive/2026/udt.2026.21.openvl/UDT.2026.1.00008/distributions-modulo-one-of-slowly-varying-functions-of-primes.pdf
 
 Abstract unavailable.
 
-### Noise levels and social perception on bus rapid transit Mi Macro Calzada in Guadalajara, Jalisco, Mexico
+### Chronological Synthesis of the Vālmīki Rāmāyaṇa: Reconciling Solar Expiry Limits with Lunar Phase Drift via the Continuous-Glide Mechanics of the Vedāṅga Jyotiṣa
 
-María Azucena Arellano Avelar, Martha Georgina Orozco Medina, Arturo Figueroa-Montaño, Javier Omar Martínez Abarca · 2026-12-30 · Journal Urban-Rural and Regional Economy
+Ravi Prakash Arya · 2026-12-31 · Vedic Science
 
-DOI 10.35429/jurre.2026.10.16.1.1.10 | openalex | License cc-by-nc-nd
+DOI 10.66718/vsj.v28.i4.09 | openalex | License cc-by
 
-https://doi.org/10.35429/jurre.2026.10.16.1.1.10
+https://www.vedicscience.net/_downloads/ae79b589da3891fe6cf0e07fb8347c70
+
+A major challenge in ancient Indian chronology is reconciling the textual data of the Vālmīki Rāmāyaṇa regarding Prince Rāma’s return from exile with modern cultural traditions. The text logs his return on the Pañcamī Tithi exactly upon completing a 14-year decree (Yuddha Kāṇḍa 124.1), traditionally calculated as the spring month of Caitra. Conversely, pan-Indian tradition commemorates his return during the autumn month of Kārtika (Diwali). This paper resolves this discrepancy by demonstrating that the Vālmīki Rāmāyaṇa preserves an ancient astronomical layer matching the continuous-glide, non-repetitive intercalary mechanics of the Vedāṅga Jyotiṣa. By treating intercalary months (Adhimāsas) as nameless numerical runtime blocks rather than hard seasonal resets, the standard 12 lunar month names naturally drift against the solar cycle. Mathematical modeling shows that over 14 solar years (168 solar months), the lunar calendar accumulates exactly 152.32 days (~5.15 lunar months) of retrograde drift. Consequently, when the absolute solar decree expires at the initialization of Solar Month 169, the corresponding lunar position has shifted down the zodiac wheel to land precisely on the…
+
+### Principles of the Quantum World: The Vaiśeṣika Categories as an Ontology for Quanta, Composition, and Persistence
+
+Satinder Singh Malik · 2026-12-31 · Vedic Science
+
+DOI 10.66718/vsj.v28.i4.05 | openalex | License cc-by
+
+https://www.vedicscience.net/_downloads/0ee53d7b6471bd20c79a9d11e6886ac3
+
+The six categories of the Vaiśeṣika Sūtra of Kaṇāda, substance, attribute, action, generality, particularity and inherence, are used as a comparative ontology for quantum theory. Twelve principles are taken from sūtras of the critical edition, each paired with established physics and with the finding that would count against the reading as distinct from the physics. They include a substrate with measurable properties; one rule of potentiality, neither attribute nor action (the Born rule, the same for every kind); a least measure that is eternal while its bearers are created and destroyed; composition by number, magnitude and arrangement, checked for hydrogen to 1 × 10 !"" u; persistence in three tiers; inheritance of attributes in two classes, those carried through every process and those that heat produces anew, matched to gauge charges and to the thermally violated baryon and lepton numbers; number relative to a counting; and inherence as non-separability. The categories place six interpretations of quantum theory side by side and decide one disputed question: in Bohmian mechanics the universal wave function cannot be a substance. The formation of five particles is set out as a…
+
+### The Layered Sky: Archaeo-Astronomical Stratigraphy, Maga Redactions, and the Dual Identity of Varāhamihira
+
+Ravi Prakash Arya · 2026-12-31 · Vedic Science
+
+DOI 10.66718/vsj.v28.i4.01 | openalex | License cc-by
+
+https://www.vedicscience.net/_downloads/08228ae674df41edf22ed500fa231b22
+
+This paper addresses the long-standing chronological paradox in Indian historiography regarding the polymath Varāhamihira. While mainstream Western Indology fixes his era uniformly to the 6th Century CE (c. 505 CE), objective astronomical calculations of the solstitial coordinates recorded in the Bṛhat Saṃhitā and Pañcasiddhāntikā point to an empirical observational epoch of 639 BCE . Conversely, the text's linguistic layers, temple architecture codes, and the heavy presence of Greek horoscopic loanwords in the Bṛhat Jātaka belong to the post-Alexandrian 6th Century CE. This paper resolves this 1,140-year contradiction by demonstrating that the texts are "living manuals." The pristine mathematical core belongs to Varāhamihira I (639 BCE) , which was later systematically redacted, updated, and expanded during the post-Gupta era by Varāhamihira II , a brilliant solar priest of the Maga Brāhmaṇa lineage who used the ancient astronomic.
+
+### Perspectives on Cryptographically Relevant Quantum Computing: Integer Factoring, Discrete Logarithm Problems
+
+C. E. Veni Madhavan · 2026-12-31 · Galois Journal of Algebra
+
+DOI 10.65908/gja.2026.8668.1078 | openalex | License cc-by
+
+https://gja.intrasci.net/article_25236_78ea22b6de9c90b6baaa8328518c05c8.pdf
+
+We present our perspectives on the current status of, integer factoring and discrete logarithm, algorithms underlying the strength of classical public-key cryptography protocols used in key-exchange, encryption and digital signatures. We present an expository overview of the algebraic, number-theoretic and algorithmic principles behind the canonical, powerful algorithms used in the factoring of large, composite RSA modulii. These cover the two main ideas of group order based methods, and quadratic congruence based methods. We provide the resource estimates for the record breaking factoring based on the general number field sieve. Next we present an overview of the algorithmic theory of quantum computation behind, the polynomial time Shor's quantum algorithm for, period finding in hidden subgroup structure problems. This algorithm has played a key role in advancing post-quantum cryptography, and also in the exciting, contemporary developments in quantum computing, networking, sensing, and materials science as a whole. Latest advances in quantum computing rest on a variety of physics, engineering, algorithms, compilation, hardware, software techniques. There are several tradeoffs…
+
+### Codeword Error Probability of Multiple-Burst-Error-Correcting Codes on Fritchman Channel
+
+Achal Agarwal, Pankaj Kumar Das · 2026-12-31 · Galois Journal of Algebra
+
+DOI 10.65908/gja.2026.8625.1071 | openalex | License cc-by
+
+https://gja.intrasci.net/article_25237_0d6c3328aca8283a680588b4b4ea566e.pdf
+
+In this paper, we present the performance of codes correcting m-repeated bursts of length b (fixed) on a 3-state Fritchman channel having two good states and one bad state. We evaluate the codeword error probability of such codes on the Fritchman channel and compare them with the other multiple burst error correcting codes considering different burst length and code length. Additionally, the computational complexity of codeword error probability is also discussed.
+
+### Reciprocal Complementary Distance Eigenvalues and Energy of Some Classes of Graphs
+
+Kuruba Ashoka, Bolle Parvathalu · 2026-12-31 · Galois Journal of Algebra
+
+DOI 10.65908/gja.2026.8511.1045 | openalex | License cc-by
+
+https://gja.intrasci.net/article_25235_9d42d7587d22e1d36d009e89d4a2de98.pdf
+
+For a graph Γ that is connected, the RCD-eigenvalues are defined as the eigenvalues of its reciprocal complementary distance matrix RCD(Γ). The sum of the absolute values of these eigenvalues is called the RCD-energy, denoted by ℰRCD(Γ). Two connected graphs of the same order with equal RCD-energy are said to be RCD-equienergetic. In this work, we study the RCD-spectra of l-fold and strong l-fold graphs. We establish relationships between the RCD-energies of the l-fold graphs and strong l-fold graphs concerning the RCD-energy of the original graph Γ. Notably, the RCD-energy of these graph types exhibits dependence on the diameter of the original graph involved. Furthermore, we present instances of graphs that demonstrate equienergetic properties concerning the adjacency and reciprocal complementary distance matrices.
+
+### On the number of roots of linearised polynomial and classes of cubic Boolean functions with good nonlinearity of order two
+
+Ruchi Telang Gode · 2026-12-31 · Galois Journal of Algebra
+
+DOI 10.65908/gja.2026.8506.1042 | openalex | License cc-by
+
+https://gja.intrasci.net/article_25239_c8abeb065f097f73f7d1cecb33ed6da7.pdf
+
+It is widely recognised that determining a precise lower bound for the nonlinearity of order two for a general class of cubic monomial Boolean functions is a challenging problem. This paper explores for a given integer n ≥ 4, some values of integers s, t where n &gt; s &gt; t ≥ 1 for which cubic monomial Boolean functions having the form Tr1n(μx2s+2t+1), μ ∈ 𝔽2n* possess sharper lower bounds on their nonlinearity of order two. The functions obtained are worth considering for securing symmetric cryptosystems against various quadratic approximation attacks and fast algebraic attacks. The paper also explicitly characterises the parameter configurations (n, s, t, μ) under which the first-order derivative of the function Tr1n(μx2s+2t+1) collapses into an affine mapping. In addition, it is shown that the subclass given by the form Tr13t(μx22t+2t+1) has zero nonlinearity of order two when μ ∈ 𝔽23t* satisfies the condition μ22t + μ2t + μ = 0.
+
+### Constant dimension subspace codes via echelon-Ferrers linkage construction
+
+Ramesh Kumar, Sheo Kumar Singh · 2026-12-31 · Galois Journal of Algebra
+
+DOI 10.65908/gja.2026.8503.1041 | openalex | License cc-by
+
+https://gja.intrasci.net/article_25158_856821bd2b5bc9082efb1f81f17ea132.pdf
+
+The construction of (n, d, k)q constant dimension subspace codes (CDCs) of the maximum possible size over 𝔽q is a basic problem in subspace coding. The echelon-Ferrers construction is one of the most adaptable and efficient methods for creating large CDCs across a wide range of parameters n, d, k, and q. This study presents a combination of the linkage and echelon–Ferrers constructions, utilizing suitable identifying vectors to generate 35 new CDCs with relatively larger sizes for d = 4 and k = 3. Consequently, new and improved lower bounds for several Aq(n, d, k) are established, exceeding prior best-known results.
+
+### Codes of length 18 over Non-Abelian Groups
+
+Sudesh Sehrawat, Manju Pruthi · 2026-12-31 · Galois Journal of Algebra
+
+DOI 10.65908/gja.2026.8489.1038 | openalex | License unknown
+
+https://gja.intrasci.net/article_25196_caf086cb95d6a70f6a0fda05f4e9cc97.pdf
 
 Abstract unavailable.
 
-### A comparative analysis of the Box-Cox and Johnson transformation systems for random variables with a Beta Distribution
+### On Additive and Non-Additive Entropies of Continuous Random Variables
 
-Alejandra Yáñez-Vázquez · 2026-12-30 · Journal of Quantitative and Statistical Analysis
+Himanshu Bhatt, Dhiraj Kumar Singh · 2026-12-31 · Galois Journal of Algebra
 
-DOI 10.35429/jqsa.2026.13.30.2.1.6 | openalex | License cc-by-nc-nd
+DOI 10.65908/gja.2026.8407.1024 | openalex | License cc-by
 
-https://doi.org/10.35429/jqsa.2026.13.30.2.1.6
+https://gja.intrasci.net/article_25155_2ad3359808b5f313661461e2ed10cc06.pdf
 
-Abstract unavailable.
+This paper investigates the maximization of the Havrda-Charvat α-entropy for continuous random variables under various constraints. A general form of the probability density function that maximizes this entropy subject to a set of moment constraints is derived. This solution is then applied to three fundamental cases. For a random variable on a finite interval, the entropy is maximized by the uniform distribution. For a non-negative random variable with a specified mean, the maximizing distribution is shown to be a Pareto Type II (Lomax) distribution, valid for the entropy order 1/2 &lt; α &lt; 1. Finally, for a random variable with a specified second moment, the maximum entropy distribution is a scaled Student's t-distribution, which holds for 1/3 &lt; α &lt; 1. The explicit forms of the maximizing distributions and the corresponding maximum entropy values are presented for each scenario, extending the principle of maximum entropy to this generalized framework.
 
-### Status of a research group focused on Generalized Integral Theory
+### Regularizing and Solving the Navier-Stokes Equations via Elmas’s Theory of Thermodynamics (The Fifth Law): A Vectorial Momentum-Entropy Coupling Approach for Turbulent and Non-Newtonian Flows
 
-Francisco J. Mendoza-Torres, Juan H. Arredondo · 2026-12-30 · Journal Mathematical and Quantitative Methods
+Emin Taner ELMAS · 2026-12-31 · Journal of Material Sciences and Engineering Technology
 
-DOI 10.35429/jmqm.2026.10.16.4.1.7 | openalex | License cc-by-nc-nd
+DOI 10.61440/jmset.2026.v4.126 | openalex | License cc-by
 
-https://doi.org/10.35429/jmqm.2026.10.16.4.1.7
+https://doi.org/10.61440/jmset.2026.v4.126
 
-Abstract unavailable.
-
-### Machine Learning-Supported Heat Transfer Prediction Using Differential Equation-Based Models
-
-Srivani M, Ramana K M V, Radhika G, G Sriraja Vijaya Krishna G · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
-
-DOI 10.33425/3066-1226.1191 | openalex | License unknown
-
-https://sciencexcel.com/articles/ZQhM8gZUuAESCKzRIUZbjGmNQwPCuYASuVsbsxsR.pdf
-
-Abstract unavailable.
-
-### Numerical algorithm for solving an inverse problem for a parabolic equation with point sources
-
-Sergey Grigor'evich Pyatkov, Шморган Сергей Андреевич · 2026-12-30 · Вестник Югорского государственного университета
-
-DOI 10.18822/byusu20260485-91 | openalex | License cc-by-sa
-
-https://vestnikugrasu.org/byusu/article/download/706524/229855
-
-Abstract unavailable.
-
-### On exact solutions for unsteady gradient flows of a viscous incompressible fluid in a channel
-
-Evgenii Yu. Prosviryakov, Kristina Vladimirovna Gubareva · 2026-12-30 · Вестник Югорского государственного университета
-
-DOI 10.18822/byusu20260478-84 | openalex | License cc-by-sa
-
-https://vestnikugrasu.org/byusu/article/download/717407/229854
-
-Abstract unavailable.
+The three-dimensional incompressible Navier-Stokes equations remain one of the most formidable unsolved problems in mathematical physics, primarily due to the uncontrolled nonlinear energy cascade generated by the convective acceleration term (u · ∇) u at high Reynolds numbers, which raises the risk of finite-time singularities (blow-up) and mathematical non-uniqueness. Traditional formulations rely on scalar viscosity and classical equilibrium thermodynamics, failing to account for the directional, multi-scale entropy generation occurring within turbulent eddies and non-Newtonian boundary layers. This paper proposes a novel thermodynamic regularization and solution framework by coupling the classical Navier-Stokes momentum equations with ELMAS’s Theory of Thermodynamics (the proposed Fifth Law). By decomposing total fluid energy (Et = Ep + En + Ec) and mass (Mt = Mp + Mn + Mc) into constructive (positive), dissipative (negative), and homeostatic (neutral) vectorial states, this approach introduces an ELMAS Vectorial Feedback Force (F_ ev) directly into the momentum conservation equation. We derive the thermodynamic link between F_ev and local volumetric entropy generation…
 
 ## Engineering Climate
 
-### Projection Of Regional Climate Change For 2023–2064 In The Northern Part Of The Western Russian Arctic: A Support For Russian Railways
+### CFD simulation of turbulent aerodynamics of a hummingbird wing for gliding micro-UAVs
 
-Andrey Gennadievich Kostianoy, A. A. Gvishiani, Sergey A. Lebedev, Igor Naymovich Rozenberg, Roman KRASNOPEROV, Irina A. Dubchak, Sofia A. Gvozdik, Olga Shevaldysheva et al. · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+M J Akbar, O Anwar Bég, Tasveer Anwar Bég, Muhammad Mubashir Bhatti, Ali Kadir, Sireetorn Kuharat · 2026-12-31 · University of Salford Institutional Repository (University of Salford)
 
-DOI 10.24057/2071-9388-2025-4179 | openalex | License cc-by
+DOI 10.22059/jcamech.2025.406447.1694 | openalex | License cc-by
 
-https://doi.org/10.24057/2071-9388-2025-4179
+https://salford-repository.worktribe.com/file/4804994/1/Published%20Version
 
-Observed climate change has significantly impacted land transportation infrastructure, including roads, railways, bridges, seaport facilities, runways, and other components. It also affects traffic management and the efficiency of the transport system, influencing maintenance costs, travel safety, and traffic flow speeds. This issue is particularly critical for the Arctic Zone of the Russian Federation (AZRF), which is undergoing rapid economic development. Despite its expanding technological infrastructure, the region remains highly vulnerable to the impacts of climate change. A comprehensive assessment of these environmental risks is essential to ensure sustainable regional growth. Observed and projected changes in temperature and humidity generally have adverse effects on the condition and operation of transportation infrastructure. The primary types of negative impacts linked to climate change have already emerged, and these trends are expected to intensify by the mid-21st century. This paper analyses projected climate change in the Western Russian Arctic for 2023–2064. Using the CNRM-CM6-1-HR model from Phase 6 of the Coupled Model Intercomparison Project (CMIP6), it…
+Inspired by biological designs for micro-UAVs, a computational study is conducted of turbulent flow on a hummingbird wing, in gliding flight, while simplifying complex morphological details such as individual feather structure. The general planform, aspect ratio and chord distribution are all considered. This simplification ensures that the computational model remains focused on capturing key aerodynamic mechanisms without introducing unnecessary geometric complexity that would increase computational cost. ANSYS FLUENT has been adopted to conduct CFD simulations with the k-epsilon turbulence model. The computations show that the hummingbird inspired wing generates consistent lift and stable flow patterns across all tested velocities, though the magnitude of lift and drag vary depending on inlet speed. At 5 m/s, the wing achieves a modest lift output with minimal drag, indicating efficient aerodynamic behaviour under low-speed conditions. At 10 m/s, lift production increases significantly, with the flow visualisations showing stronger velocity gradients and pressure differentials across the wing surfaces. At 15 m/s, lift is maximised, though this is accompanied by an increase in…
 
-### Applicability Of NBR And dNBR Indices In Assessment Of Pyrogenic Transformation And Post-Fire Forest Regeneration: Case Study Of Southeastern Siberia Coniferous Forests
+### Effects of inadequate road infrastructure on cargo handling efficiency at Onne Port, Nigeria
 
-Zhanna Atutova, Elena A. Rasputina · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Frank Adekunle Mensah, Folorunso John Adeyi, Damilare Victor Oyewale, Monday Azuka Okuoyibo, Manager German Ogoun · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.24057/2071-9388-2025-3963 | openalex | License cc-by
+DOI 10.5281/zenodo.21189235 | openalex | License cc-by-nc-nd
 
-https://ges.rgo.ru/jour/article/download/4455/856
-
-This study evaluated the reliability of the Normalised Burn Ratio (NBR) and its differenced variant (dNBR) for assessing burnt areas and post-fire forest recovery. The research was conducted in the pine forests of the Tunka Depression (Southwestern Cisbaikalia), focusing on areas affected by a 2010 wildfire. Field data consisted of annual geobotanical observations from 2014 to 2022, which documented plant community regeneration across varying degrees of fire severity. Remote sensing analysis utilised Landsat 7 imagery (30 m resolution) between 2009 and 2022. Approximately 500 cloudfree NBR values were extracted from the USGS Landsat 7 Level 2, Collection 2, Tier 1 dataset using the Google Earth Engine platform. We assessed the spatiotemporal dynamics of these indices alongside the geobotanical parameters. The results confirm the effectiveness of NBR and dNBR for mapping burnt areas and determining initial fire severity. For detecting recent burns, mid-growing season imagery was most informative. Regarding post-fire regeneration analysis, springtime dNBR data were most reliable, as the influence of herbaceous cover on the spectral signal is minimised compared to the peak growing…
-
-### Energy Economics and Market Transition Towards Sustainable Development
-
-Roohee Khan, Ashu Nayak · 2026-12-30 · International Academic Journal of Economics
-
-DOI 10.71086/iaje/v13i4/iaje1331 | openalex | License unknown
-
-https://iaiest.com/iaj/index.php/IAJE/article/download/2512/3105
+https://www.sjsl.net/index.php/journal/article/view/60
 
 Abstract unavailable.
 
-### Deep Q-Network Based Adaptive Handover Decision for Ultra-Reliable V2N Communication in 5G Networks
+### DESIGN OF A MODULAR DATA ACQUISITION HARDWARE SYSTEM FOR LABORATORY MEASUREMENTS
 
-Ruchi Banarjee, Vineet Kumar, S. Seethaladevi, Mridula Gupta, Ila Shridhar Savant, Sunil Thakur, R. Devarajan, Lokesh Ravilla · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Syed Muhammad Shakir Bukhari · 2026-12-31 · Journal of Engineering Education and Practice
 
-DOI 10.58346/jowua.2026.i4.165 | openalex | License unknown
+DOI unavailable | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.165
+https://journaleep.com/index.php/JEEP/article/download/47/51
 
-Abstract unavailable.
+A modular data acquisition (DAQ) hardware system that is designed, developed, and evaluated for flexible laboratory measurement applications is presented here. The system proposed is intended to enable the acquisition of a multichannel signal with high accuracy, with the option to replace or add individual modules for signal conditioning, conversion, and communication depending on the experimental requirements. The design incorporates flexible analog signal input, signal conditioning circuits, analog-to-digital conversion, a processing and control unit, and a digital communication port to transfer data to a host computer. Various operating conditions have been tested for the representative voltage and temperature sensor-level input signals. The results indicated that there was good acquisition performance, low measurement error, and consistent response between channels and stable performance over the frequencies of sampling tested. The increase in the noise level made most laboratory measurements possible, and the system was sufficiently linear between the applied and the measured signals. More channels were added to the system, and the system still achieved a reasonable sampling…
 
-### Fiscal neutrality and adoption of hybrid vehicles: analysis of the vehicle registry in Nayarit, 2018-2024
+### SIGNAL INTEGRITY ANALYSIS IN HIGH-SPEED MULTILAYER PRINTED CIRCUIT BOARDS
 
-Ricardo Gómez Álvarez, Ignacio Maldonado Bernal, Carlos Felipe Castro-Castañeda, Francisco Jesús Ortega-Fernandez · 2026-12-30 · ECORFAN Journal Mexico
+Muhammad Ahmed Raza, Usman Javed · 2026-12-31 · Journal of Engineering Education and Practice
 
-DOI 10.35429/ejm.2026.17.35.7.1.8 | openalex | License cc-by-nc-nd
+DOI unavailable | openalex | License cc-by
 
-https://doi.org/10.35429/ejm.2026.17.35.7.1.8
+https://journaleep.com/index.php/JEEP/article/download/46/50
 
-Abstract unavailable.
+Signal integrity has become an important issue in designing high-speed multilayer printed circuit boards (PCBs) as the operating frequency and data transfer rate of today's electronic systems have increased. This study highlights the most significant signal integrity issues that arise with the high-speed multilayer PCB interconnections, such as discontinuities in impedance, reflections, crosstalk, propagation delay, insertion loss, return loss, and waveform distortion. For different frequencies, trace lengths, spacing, and impedance, the four types of multilayer PCB transmission structures were examined to see how they affect the signal. Controlled-impedance routing, reference-plane continuity, differential signaling, and trace-spacing optimization were given special attention. The results indicate that an increase in operating frequency and an increase in length of interconnect degrade the signal. The presence of increased near-end and far-end crosstalk was determined for reduced spacing between adjacent traces and increased overshoot, undershoot, and reflected signal component for poor impedance matching. The quality of the waveforms was greatly improved, and the transmission…
 
-### Marine Spatial Use Control, Blue Carbon, and Maritime Security in Indonesia: A Scoping Review
+### THERMAL ANALYSIS OF PRINTED CIRCUIT BOARDS UNDER HIGH-CURRENT OPERATING CONDITIONS
 
-Yeni Rahmawati, Muhammad Risahdi, Ferdinand Hasudungan Siagian · 2026-12-30 · Journal of Maritime Policy Science
+Muhammad Taha Ilyas · 2026-12-31 · Journal of Engineering Education and Practice
 
-DOI 10.31629/jmps.v3i3.8748 | openalex | License cc-by-sa
+DOI unavailable | openalex | License cc-by
 
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8748/3314
+https://journaleep.com/index.php/JEEP/article/download/44/48
 
-Abstract unavailable.
+When electronic systems are designed for high currents, the thermal performance of printed circuit boards (PCBs) becomes an important design issue. Too much current passing too many copper traces can cause substantial joule heating, which causes the components to heat up, create hot spots, cause material damage, and decrease system reliability. Thermal behavior of the PCB structures operating under different electrical and geometrical conditions is investigated in this work. It evaluates the temperature distribution of the PCB under the conditions of different operating durations, copper thickness, copper trace width, current magnitude, and thermal-via configurations. From results, it is seen that the temperature of the board increases as current increases as the power dissipated increases because of the resistance of the board. The thicker and wider copper traces will decrease thermal resistance and keep excess temperature rise to a minimum, and thermal vias will enhance heat transfer from critical areas to other layers of the board. Also, the increase in temperature is higher with higher current, as seen in the simulated results, particularly for narrow traces. Thus, the…
 
-### Snow Cover Pollution By Potentially Toxic Elements In Small And Medium-Sized Industrial Cities: Case Of Sverdlovsk Region, Russia
+### Characterization of isolated strains of microorganisms from mineral, mountain and spring waters from France, Italy, England, South Korea, Japan, Netherlands, Austria, Spain, Singapore, Germany, Switzerland, Greece, Turkey, Dubai, Serbia and Bulgaria
 
-Andrew Shevchenko, Andrian Anatol’evich SELEZNEV, V. M. Glukhov, Ilia Yarmoshenko, Georgy P. Malinovsky, Н. В. Иванчукова · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Nedyalka Valcheva · 2026-12-31 · Venue unspecified
 
-DOI 10.24057/2071-9388-2025-3746 | openalex | License cc-by
+DOI 10.70977/joor/2026(1)101 | openalex | License unknown
 
-https://ges.rgo.ru/jour/article/download/4453/854
-
-This study aims to develop and validate a method for assessing urban air pollution by analysing undisturbed snow cover in residential areas of small and medium-sized industrial cities in Sverdlovsk Region, Russia: Kachkanar, Serov, Verkhnyaya Pyshma, and Alapaevsk. Snow samples were collected in each city. The proposed approach is based on the analysis of the most contaminated solid fraction of snow (particles &gt;2 µm and filtrate). This method has shown effectiveness in identifying pollutants and their sources. It is also more cost-efficient and offers better material accessibility than the approach that analyses both dissolved ( 0.45 µm) snow phases. The balanced set of qualitative and quantitative indicators includes the physical and chemical properties of snow, the accumulation intensity of PTEs, the calculation of indices (I geo, EF, PI, PI sum, PI avg, and PI Nemerow), dust load, and geochemical associations. Snow’s physical and chemical properties were influenced by natural conditions. Low mineralisation and suspended solids were mostly composed of calcium and magnesium bicarbonates and sulfates. Snow pH was slightly alkaline in Serov and mildly alkaline in other cities.…
-
-### Digital Maturity and Port Performance in an Emerging Economy : The Conditioning Roles of Digital Skills and Port Community Governance
-
-Rim BELMEJDOUB, Ali ABOULHASSANE, Hassan EL AISSAOUI · 2026-12-30 · RMd Economics Management &amp; Social Sciences
-
-DOI 10.23882/emss26407 | openalex | License cc-by-nc
-
-https://ojs.nmdjournals.org/index.php/emss/article/download/407/277
+https://doi.org/10.70977/joor/2026(1)101
 
 Abstract unavailable.
 
-### PENINGKATAN LITERASI LINGKUNGAN MELALUI PELATIHAN PENGELOLAAN SAMPAH TERPADU DI KELURAHAN TANAH TINGGI
+### The Intersection of Artificial Intelligence, National Security, and Geopolitical Competition
 
-Rasmi Hi Panu, Musnawati Dode, Yusri Juma, Tamalia, Ibrahim Husni, Eko Purnomo · 2026-12-30 · Maco'ou : Jurnal Pengabdian Masyarakat
+Folorunsho Adeola, Elevane Dave · 2026-12-31 · Journal of Applied Finance and Economic Policy
 
-DOI unavailable | openalex | License unknown
+DOI 10.66795/jafep47 | openalex | License cc-by-nc-sa
 
-https://e-journal.unkhair.ac.id/index.php/Macoou/article/download/641/417
-
-Abstract unavailable.
-
-### Blue Economy and Marine Sustainability
-
-V.U. Shamila · 2026-12-30 · International Academic Journal of Economics
-
-DOI 10.71086/iaje/v13i4/iaje1336 | openalex | License unknown
-
-https://iaiest.com/iaj/index.php/IAJE/article/download/IAJE1336/3175
+https://journals.ifasra.com/index.php/jafep/article/download/47/55
 
 Abstract unavailable.
 
-### Evaluating the Reliability of Biological Trait Indicators for Detecting Subtle Environmental Changes
+### Digital Twin-Based Operations Planning and Cost Reduction in Smart Manufacturing Firms
 
-Bahodir Abdullajonovich Kuchkarov, Kodirov Alijon Nuralievich · 2026-12-30 · Aquatic Ecosystems and Environmental Frontiers
+Salman Ahmed · 2026-12-31 · Economic Trends and Business Review
 
-DOI 10.70102/aeef/v4i4/af260432 | openalex | License unknown
+DOI 10.66382/etbr2.68 | openalex | License cc-by-nc-nd
 
-https://aquaticfrontiers.com/index.php/aqu/article/download/AF260432/336/792
-
-Abstract unavailable.
-
-### Mapping Ecological Connectivity among Isolated Freshwater Habitats Using Landscape-Based Spatial Analysis
-
-Felix Bauer, Clara Hoffmann · 2026-12-30 · Aquatic Ecosystems and Environmental Frontiers
-
-DOI 10.70102/aeef/v4i4/af260431 | openalex | License unknown
-
-https://aquaticfrontiers.com/index.php/aqu/article/download/AF260431/332/782
+https://etbrjournal.com/index.php/journal/article/download/68/65
 
 Abstract unavailable.
 
-### Development of a Multi-Indicator Assessment Framework for Evaluating Ecological Recovery in Polluted Lakes
+### Optimized BiLSTM-Based Short-Term Prediction of BeiDou Satellite Clock Bias for High-Precision GNSS Applications
 
-Thomas Bakker, Noor Visser · 2026-12-30 · Aquatic Ecosystems and Environmental Frontiers
+Safyan Jameel, Muhammad Shaheer, Syed Farhad Shah Bukhari, Aishwarya Shahi Thakuri · 2026-12-31 · Journal of Robotics Research
 
-DOI 10.70102/aeef/v4i4/af260430 | openalex | License unknown
+DOI 10.64820/aepjrr.32.34.46.122026 | openalex | License cc-by-sa
 
-https://aquaticfrontiers.com/index.php/aqu/article/download/AF260430/330/774
-
-Abstract unavailable.
-
-### Identifying Early Ecological Disturbance Signals through Functional Shifts in Freshwater Microbial Communities
-
-Mateusz Król, Zofia Lis · 2026-12-30 · Aquatic Ecosystems and Environmental Frontiers
-
-DOI 10.70102/aeef/v4i4/af260429 | openalex | License unknown
-
-https://aquaticfrontiers.com/index.php/aqu/article/download/AF260429/328/769
+https://doi.org/10.64820/aepjrr.32.34.46.122026
 
 Abstract unavailable.
 
-### Integrating Satellite-Derived Vegetation Indices and Field Observations for Monitoring Seasonal Wetland Changes
+### Smart Textile Using Embroidered Cu-Zn-Coated Aramid Threads for ECG Monitoring
 
-Turki Al-Hassan, Maha Al-Fahad · 2026-12-30 · Aquatic Ecosystems and Environmental Frontiers
+Maham Sajjad, Muhammad Uzair Shokat, Xinwang Cao · 2026-12-31 · Journal of Electrical and Electronics Research
 
-DOI 10.70102/aeef/v4i4/af260428 | openalex | License unknown
+DOI 10.64820/aepjeer.32.1.6.122026 | openalex | License cc-by-sa
 
-https://aquaticfrontiers.com/index.php/aqu/article/download/AF260428/326/762
+https://doi.org/10.64820/aepjeer.32.1.6.122026
 
 Abstract unavailable.
+
+### Effective use of electronic warfare during humanitarian operations
+
+Suranga Pilimatalawwe · 2026-12-31 · Journal of Defence &amp; Policy Analysis
+
+DOI 10.64701/jdpa/345/9441 | openalex | License unknown
+
+https://ir.kdu.ac.lk/bitstream/345/9441/1/5%20EFFECTIVE%20USE%20OF%20ELECTRONIC%20WARFARE.pdf
+
+Abstract unavailable.
+
+### The Impact of Quality Management Methods and Tools on the Profitability of Manufacturing Enterprises: Sectoral Differences across Manufacturing Industries
+
+Pavol Gejdoš, Marek Potkány, Krzysztof Knop, Nikolay Neykov · 2026-12-31 · Journal of Business Sectors
+
+DOI 10.62222/hlof5221 | openalex | License unknown
+
+https://www.jobsjournal.eu/_files/ugd/a7cf91_4e3d7901c876484b9a2d274971fb885d.pdf
+
+Abstract unavailable.
+
+### Are we thinking green? Determinants of green purchasing intention among the elderly towards green vehicles in sub-Saharan Africa
+
+James Adu Peprah, Richmond Yeboah, Haitham Maarouf, Roopal Shrivastava · 2026-12-31 · Journal of Business Sectors
+
+DOI 10.62222/emix7210 | openalex | License unknown
+
+https://www.jobsjournal.eu/_files/ugd/a7cf91_26c8e384b2484e499902744f9f541dea.pdf
+
+Abstract unavailable.
+
+### Probabilistic Representation and Monte Carlo Solution of Initial–Boundary Value Problems for the Advection–Diffusion Equation in Air Pollution Modelling
+
+Matyokub Bakoev · 2026-12-31 · Venue unspecified
+
+DOI 10.61440/oajmcs.2026.v1.08 | openalex | License unknown
+
+https://doi.org/10.61440/oajmcs.2026.v1.08
+
+Abstract unavailable.
+
+### Children and Adults. Information for Physicians and Parents. Prophylaxis of Disorders and Illnesses of Hips, Knees, Feet, Spine, Shoulders. Presentation in 17 Points.
+
+Tomasz Karski, Jacek Karski · 2026-12-31 · Venue unspecified
+
+DOI 10.61440/jghsm.2026.v2.62 | openalex | License cc-by
+
+https://doi.org/10.61440/jghsm.2026.v2.62
+
+Importance is proper and early diagnosis of pediatric musculoskeletal disorders. Pathological changes can be associated with Minimal Brain Dysfunction (MBD), in Syndrome of Contracture and Deformities (SofCD), also connected with overloading, for example, in the Syndrome of Standing ‘at Ease’ on the Right Leg (discovered by T. Karski in 1997). Early and comprehensive therapy of children is essential for good and pain free function in adulthood. In the article are presented simple rules of prophylaxis not only for children but also for adults. All problems are described in 17 points and illustrations are based on my / our Scientific Research in 1995 – 2026/2027 (Figures 1-12) [1-55].
 
 ## Social Sciences
 
-### Four Decades of Tree Cover and Grassland Dynamics in the Foothills of the Western Himalayas – Chamoli District of Uttarakhand, India
+### The Role of Generative Artificial Intelligence in Korean Language Learning: Applications, Challenges, and Instructional Strategies
 
-Roosen Kumar, Bishnu Pandey, Jitender Rathore, Chetna Sharma · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Yundong Wu · 2026-12-31 · Venue unspecified
 
-DOI 10.24057/2071-9388-2025-3904 | openalex | License cc-by
+DOI 10.17613/g7mbr-1s626 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.24057/2071-9388-2025-3904
-
-The study investigates the dynamics of land use and land cover changes and their impacts on tree cover and grasslands in the Chamoli district of Uttarakhand over four decades (1983-2023). Using multi-temporal satellite data analysis, the research examines vegetation patterns across different elevation zones ranging from 683m to 7801m. The findings reveal significant variations in tree cover, with an initial increase from 224,027 hectares in 1983 to fluctuations leading to 323,554 hectares by 2023. Tree cover showed remarkable expansion at higher elevations, particularly in the 4149-5152m zone, increasing from 147 hectares to 44,189 hectares. This indicates significant upward migration. Grassland areas demonstrated considerable variability, expanding from 93,647 hectares in 1983 to 118,330 hectares in 2023. The study identifies a clear spatial pattern with consistently higher vegetation density in the southern region, while the northern portion exhibits notably lower coverage. This north-south vegetation gradient persists throughout the temporal sequence, suggesting underlying environmental and human influences. The research also highlights concerning trends in other land cover…
-
-### AI-DIGITAL HUMAN AS A NEW CLASS OF DIGITAL LAW SUBJECT: TYPOLOGY, CRITERIA OF LEGAL PERSONHOOD, AND A REGISTRATION MODEL IN DIGITAL ECOSYSTEMS
-
-Наталія Миколаївна Оніщенко, Oleksii V. Kostenko · 2026-12-30 · Venue unspecified
-
-DOI 10.69635/mssl.2026.2.4.63 | openalex | License cc-by
-
-https://sciformat.ca/journals/index.php/mssl/article/download/63/53
-
-This article argues for a new class of digital legal subject within AI legal-personhood doctrine — the ‘AI-digital human’ — largely unaddressed in domestic and international legal scholarship. Building on the author’s earlier three-class model of AI legal subjects and the institution of the AI-representative, the article distinguishes two different modules of the AI-digital human: Module 1 (Digiperson), a digital human as a functional reflection of a specific natural person, built on ‘red-group’ identification attributes and digitised access credentials; and Module 2 (autonomous Digihuman), reflecting no real natural person, its attributes formed referentially and tied to a functional role within a digital ecosystem. The article shows that equating a digital human with a natural person in the full scope of rights and obligations is a doctrinal error: legal status should follow an age-based logic (child—adolescent—adult) rather than mirroring the prototype’s status. Drawing on a comparative analysis of Regulation (EU) 2024/1689 (AI Act) and Regulation (EU) 2024/1183 (eIDAS 2.0), the article substantiates the need for a Digital Humans Registry as an institutional legitimation…
-
-### Reconfiguring islamic criminal law in contemporary Indonesia: a socio-legal analysis through the maqāṣid al-sharīʿah framework
-
-Muhammad Ali Rusdi, Abdul Syatar, Fatmawati Hilal, Muhammad Shuhufi, Ma’adul Yaqien Makkarateng · 2026-12-30 · Otoritas: Jurnal Ilmu Pemerintahan
-
-DOI 10.26618/ojip.v16i2.21613 | openalex | License cc-by-sa
-
-https://journal.unismuh.ac.id/index.php/Otoritas/article/download/21613/11292
+https://pub.respai.de/articles/1-2/is2-5.pdf
 
 Abstract unavailable.
 
-### Economic Inequality and Public Policy Interventions for Inclusive Growth
+### AI-Enabled Decision Support Systems for Improving Public Administration Effectiveness
 
-Ali Al-Hadidi, Noor Al-Khalaf · 2026-12-30 · International Academic Journal of Economics
+Wei Jian, 刘美琳 · 2026-12-31 · International Academic Journal of Social Sciences
 
-DOI 10.71086/iaje/v13i4/iaje1330 | openalex | License unknown
+DOI 10.71086/iajss/v13i4/iajss1327 | openalex | License unknown
 
-https://iaiest.com/iaj/index.php/IAJE/article/download/2511/3104
-
-Abstract unavailable.
-
-### JURIDICAL CONSTRUCTION AND THE NORMATIVE DIMENSION OF THE INSTITUTIONAL SYMBOLIC SYSTEM: A STRUCTURAL-COGNITIVE ACCOUNT OF JURIDICAL COORDINATION
-
-Oleg Khalabudenko · 2026-12-30 · Venue unspecified
-
-DOI 10.69635/mssl.2026.2.4.64 | openalex | License cc-by
-
-https://sciformat.ca/journals/index.php/mssl/article/download/64/54
-
-The article reconstructs juridical construction as the specifically juridical structural form through which the normative content of an institutional symbolic system is organised and symbolically stabilised as a reproducible configuration of differentiated positions and their normative dependencies. Two questions are separated throughout. The structural question concerns how juridically differentiated normative content is institutionally organised; the functional question concerns what such organisation may make possible for differentiated practical legal orientation. The structural reconstruction proceeds from cognitive limitation and institutional symbolic mediation to normative and juridical differentiation, and defines juridical construction through a configurational criterion rather than through the novelty of its constituent elements. The functional analysis distinguishes contextual recoverability, operability, contextual accessibility of relational normative significance, normative relatability, practically sufficient compatibility, and cognitive integration as analytically different relations, each of which can fail independently. The argument is disciplined by two…
-
-### Integrative-Transformative Legal Methodology: Reconstructing Bayani, Burhani, and Irfani in National Legal Reasoning
-
-Ubaidila, Jasmine Fahira Maulana, Indra Kusuma Putra Wardana, Natasya Nathalia Salsabila · 2026-12-30 · Al-Hikmah: International Journal of Islamic Studies
-
-DOI 10.64540/49am2c39 | openalex | License cc-by
-
-https://journal.nuspublications.or.id/alhikmah/article/download/516/406
-
-This study aims to formulate an integrative-transformative legal methodology by reconstructing the bayani, burhani, and irfani epistemological triad within the context of national legal research and legal reasoning. The background of this study lies in the persistent gap between law as normative text and law as an instrument of substantive justice in Indonesia. Dominant normative legal research, which is strongly influenced by legal positivism, often emphasizes textual validity and formal certainty while leaving limited space for social rationality and moral-substantive considerations. Using a conceptual-philosophical legal research design with normative, conceptual, philosophical, and hermeneutical approaches, this study analyzes the epistemological foundations of bayani, burhani, and irfani and transposes them into an operational methodological framework for national legal research. The findings show that bayani can function as a normative-textual reading of legal norms, burhani as rational-empirical verification of legal effectiveness and social relevance, and irfani as structured ethical-substantive sensitivity oriented toward human dignity, public benefit, and justice. This…
-
-### The Homo Sapiens digitalis in society 5.0 towards a sustainable and ethical entrepreneurship
-
-Julio César Cuauhtémoc Carrillo Beltrán, Armando Ramírez-Jiménez, María del Carmen Llanos Ramírez, Mónica del Rocío Maldonado Bernal · 2026-12-30 · Revista de Tecnología y Educación
-
-DOI 10.35429/jtae.2026.10.22.3.1.12 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.35429/jtae.2026.10.22.3.1.12
+https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1327/3164
 
 Abstract unavailable.
 
-### Analyzing the Impact of Communication and Management Skills on Employability of Engineering Graduates: A Skill-Based Study
+### Climate Resilience and Smart Community Governance Through Digital Transformation
 
-Neelima D, Dara Nagaraju, Yakambram Adelli., Venu A · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Roohee Khan, Ashu Nayak · 2026-12-31 · International Academic Journal of Social Sciences
 
-DOI 10.33425/3066-1226.1189 | openalex | License unknown
+DOI 10.71086/iajss/v13i4/iajss1324 | openalex | License unknown
 
-https://sciencexcel.com/articles/yn7WSt69jBrQv5DdU5vhy2mXebIt1cYJZjVwNIDB.pdf
-
-Abstract unavailable.
-
-### From Maritime Picture to Customs Risk Picture: Strengthening Indonesian Customs through Maritime Domain Awareness
-
-Erwin Budi Afriyono, Bayu Asih Yulianto, Yusnaldi Yusnaldi · 2026-12-30 · Journal of Maritime Policy Science
-
-DOI 10.31629/jmps.v3i3.8736 | openalex | License cc-by-sa
-
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8736/3310
+https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1324/3161
 
 Abstract unavailable.
 
-### Digital Transformation of Maritime Surveillance for Combating Illegal, Unreported, and Unregulated (IUU) Fishing in Indonesia: An Integrated Conceptual Framework
+### Islamic Education in the Digital Age: Challenges and Adaptation Strategies
 
-Felix David Christian Pandapotan, Lukman Yudho Prakoso, Bayu Asih Yulianto · 2026-12-30 · Journal of Maritime Policy Science
+Ahmad Sodik, Muhammad Taufiq · 2026-12-31 · Zawayatul Fikr: Journal of Islamic Education
 
-DOI 10.31629/jmps.v3i3.8734 | openalex | License cc-by-sa
+DOI 10.67198/zafie.v1i2.15 | openalex | License cc-by-sa
 
-https://ojs.umrah.ac.id/index.php/jmps/article/download/8734/3309
-
-Abstract unavailable.
-
-### Land management support for the restoration of land damaged as a result of armed aggression
-
-Y. Dorosh, Sh. Ibatullin, O. Dorosh, A. Tarnoposlkyi, A. Dorosh · 2026-12-30 · Zemleustrìj kadastr ì monìtorìng zemelʹ
-
-DOI 10.31548/zemleustriy2026.04.01 | openalex | License cc-by-sa
-
-https://journals.nubip.edu.ua/index.php/Zemleustriy/article/download/52187/17480
+https://zawayatulfikr.shibghoh.id/index.php/zafie/article/download/15/19
 
 Abstract unavailable.
 
-### Cross-Border Interactions Of The Pskov Region In The Context Of Restrictions: Policy – Perception – Practice
+### Effect of Evidence-Based Policymaking on Public Service Delivery Efficiency: Evidence from the Indian Technology Industry Policy
 
-Kira Alekseevna Morachevskaya, Alexander B. Sebentsov, М. С. Карпенко, Andrey V. Radikevich · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Abdullah Al Jubayed · 2026-12-31 · Venue unspecified
 
-DOI 10.24057/2071-9388-2025-4161 | openalex | License cc-by
+DOI 10.66348/jpa.26.v1.n1.a25 | openalex | License cc-by
 
-https://ges.rgo.ru/jour/article/download/4464/865
+https://spiderpublishing.com/jpa/article/download/jpa.26.v1.n1.a25/42
 
-This paper uses the ‘Policy – Perception – Practice’ approach to assess the impact of neighbourhood character dynamics and restrictions on cross-border relations in the Pskov region between 2013 and 2024. The information base includes the authors’ database of documents that regulate various aspects of cross-border interactions in Russia, over 3,000 articles from Pskov media for 2013-2024, and expert interviews with government officials, as well as semi-structured interviews with the population in the regional capital and specific border towns. The analysis found that the cross-border relations of the Pskov region are asymmetric. Before the global pandemic and the geopolitical crisis of 2022, there was an emphasis on fostering cooperation with Latvia and Estonia, a collaboration that was institutionalised. The prevailing sentiment among the population, as shown by an analysis of media discourse, was that the Baltic borderland was seen only as a source of opportunities, while the Belarusian borderland was also viewed as a source of challenges. This finding underscores the imperative for cross-border cooperation to mitigate the potential for illegal activities, competitive economic…
+This study examines the relationships among Evidence-Based Policymaking (EBPM), Data Analytics Capability (DAC), Policy Implementation Quality (PIQ), and Public Service Delivery Efficiency (PSDE) in the context of the Indian technology industry. Drawing on a quantitative, cross-sectional survey of 380 policy stakeholders, including government officials, industry professionals, and consultants, the study employs Partial Least Squares Structural Equation Modeling (PLS-SEM) to test the proposed conceptual model. Results indicate that both EBPM and DAC have significant positive effects on PSDE, with PIQ partially mediating these relationships. The findings highlight the critical role of effective policy implementation in translating evidence-based and data-driven practices into enhanced service delivery outcomes. The study contributes theoretically by integrating EBPM, DAC, and implementation quality into a unified model and empirically validating their interrelationships. Practically, it underscores the importance of investing in evidence-based practices, analytical capabilities, and high-quality implementation mechanisms to improve governance performance, transparency, and citizen…
 
-### Nature-Based Solutions: Assessing Urban Greenspace Availability In Iligan City, Philippines
+### Resignificando el Acompañamiento Pedagógico en la Educación Secundaria: Tensiones entre lo Formativo y lo Técnico-Administrativo en un Contexto Dominicano
 
-Audrey Rose A. Velayo, Peter D. Suson, Maricar M. Aguilos, Peng Zhao, Hernando Pactao Bacosa · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Sonia Margarita Pérez · 2026-12-31 · Revista Multidisciplinar Ciencia y Descubrimiento
 
-DOI 10.24057/2071-9388-2025-3627 | openalex | License cc-by
+DOI 10.63816/q7mp2e11 | openalex | License cc-by-nc-sa
 
-https://ges.rgo.ru/jour/article/download/4460/861
+https://cienciaydescubrimiento.com/index.php/cyd/article/download/62/109
 
-The continuous growth of urban areas, driven by population increase and commercial expansion, has led to urban problems like heat islands, pollution, and environmental damage. Greenspaces, defined as ‘green’ areas within cities that offer various advantages for human welfare and environmental quality, have become a vital strategy for addressing these significant urban issues. However, despite their clear advantages, the growth of greenspaces, particularly in the Philippines, is hindered by rapid urbanisation and an overemphasis on built infrastructure. Although extensive research exists on formal urban greenspaces, studies on informal greenspaces, especially within the Philippine context, have been limited. This study defines formal urban greenspaces as officially managed areas, such as parks, and informal urban greenspaces as unmanaged areas, like vacant lots or riverbanks. Surveys were conducted with 187 stakeholders from various sectors in Iligan City to identify their preferred nature-based solutions (NBS) and intervention types. GIS mapping was performed using quickOSM and Google Satellite through QGIS software version 3.4 to gather data on existing urban greenspaces per…
+Abstract unavailable.
 
-### "AI-INTEGRATED LEARNING MANAGEMENT SYSTEMS (LMS) : IMPACT ON PRIMARY SCHOOL STUDENT'S ACADEMIC PERFORMANCE"
+### Relevansi Pemikiran Legal Protection for Girl Victims of Sexual Violence Based on Trauma-Informed Justice
 
-Preeti Madhukar Chaudhary · 2026-12-30 · Sanchar Educational and Research Foundation, Lucknow
+Rizky Ayu, Beni Arbi Batubara, Idar Sri Afriyanti Zebua · 2026-12-31 · Jurnal Penelitian Medan Agama
 
-DOI 10.82471/83gr8-sab65 | openalex | License cc-by
+DOI 10.58836/jpma.v17i1.30662 | openalex | License cc-by-nc
 
-https://doi.org/10.82471/83gr8-sab65
+https://jurnal.uinsu.ac.id/index.php/medag/article/download/30662/12813
 
-This study investigates the effectiveness of Artificial Intelligence (AI)-enhanced Learning Management Systems (LMS) in improving academic achievement, engagement, and critical thinking among primary school students. Despite growing adoption of AI tools in educational settings, findings reveal limited measurable benefits at the primary level. A mixed-method, cross-sectional design was employed with data collected from 120 students using academic assessments, LMS usage logs, classroom observations, and teacher interviews. Regression analysis showed weak relationships between AI tools—personalized learning, adaptive assessments, and intelligent feedback—and academic performance (R = 0.091, R² = 0.008), with no significant predictors (p &gt; 0.05). Similarly, system log analyses found no significant correlations between LMS usage indicators (logins, time spent) and engagement, suggesting quantitative metrics alone cannot capture the multifaceted nature of engagement. A weak, non-significant positive correlation between personalized learning and critical thinking (r = 0.159, p = 0.082) was also observed. These findings align with existing critiques emphasizing the importance of…
+Abstract unavailable.
 
-### PROBLEMS OF CRIMINAL LAW CLASSIFICATION OF UNAUTHORIZED INTERFERENCE WITH THE OPERATION OF INFORMATION SYSTEMS
+### Rail vehicle classification and its application in dangerous goods transport
 
-В. П. Любавіна, Bogdan Krymchanin · 2026-12-30 · Venue unspecified
+Krystyna Szkudlarek, Iwona SZKUDLAREK · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.69635/mssl.2026.2.4.70 | openalex | License cc-by
+DOI 10.5281/zenodo.21888286 | openalex | License cc-by-nc-nd
 
-https://sciformat.ca/journals/index.php/mssl/article/download/70/60
+https://www.sjsl.net/index.php/journal/article/view/78
 
-This article examines theoretical and practical problems in the criminal-law classification of unauthorized interference with the operation of information systems under Article 361 of the Criminal Code of Ukraine. It explains the concept of unauthorized interference and characterizes the object, objective and subjective elements, and perpetrator of the criminal offense. The relationship between criminal-law provisions and statutory definitions of information and information and communication systems, as well as the significance of legislative amendments in cybersecurity, is analyzed. Particular attention is paid to establishing the limits of authorized access, distinguishing Articles 361, 361-1, 361-2 and 362 of the Criminal Code of Ukraine, classifying acts committed by authorized users, determining when an offense is completed, and assessing digital evidence. Based on an analysis of judicial practice and academic publications from 2024–2026, the article substantiates the need to harmonize criminal-law terminology, develop uniform criteria for assessing the absence of authorization, and improve methods for examining digital traces. Practical guidelines for legal classification…
+Abstract unavailable.
+
+### MAPPING THE GLOBAL RESEARCH LANDSCAPE OF WORKING POVERTY: A BIBLIOMETRIC ANALYSIS OF “WORKING POOR” AND “IN-WORK POVERTY”
+
+Marina Raykova, Boris Kazakov, Aleksandra Ravnachka, Velimira Stoyanova, Dessislava Poleganova · 2026-12-31 · GeoJournal of Tourism and Geosites
+
+DOI 10.30892/gtg.68428-1909 | openalex | License cc-by
+
+https://doi.org/10.30892/gtg.68428-1909
+
+Working poverty has emerged as a persistent socio-economic paradox: employment no longer guarantees protection against poverty. Over recent decades, the concepts of the “working poor” and “in-work poverty” have gained increasing attention in academic and policy debates. Despite this growing interest, the field remains fragmented in terms of definitions, theoretical frameworks, and empirical focus. This study aims to map and systematize the global research landscape on working poverty. Specifically, it seeks to identify publication trends, key contributors, collaboration patterns, and dominant research themes. The study applies a bibliometric analysis of publications indexed in the Scopus database over the period 1978–2025 using the keywords “working poor” and “in-work poverty” in titles. After manual screening for relevance of the titles and abstracts, a final sample of 169 publications was selected. The analysis employs VOSviewer software to examine co-authorship, citation, cocitation, bibliographic coupling, and keyword co-occurrence networks. Additional indicators such as publication year, subject area, country, institutional affiliation, and funding sources are also analyzed.…
+
+### DEMOGRAPHIC VULNERABILITY IN ROMANIA BETWEEN 1992-2025: A MULTIDIMENSIONAL ANALYSIS BASED ON A COMPOSITE INDEX
+
+Marius I. STUPARIU, Cezar Morar, Kateryna Yuriyivna Sehida, Marcu Simion STAȘAC · 2026-12-31 · Analele Universităţii din Oradea, Seria Geografie
+
+DOI 10.30892/auog.36203-945 | openalex | License cc-by
+
+https://doi.org/10.30892/auog.36203-945
+
+This study analyses the demographic vulnerability of Romania's 41 counties and Bucharest Municipality over the period 1992-2025, using a panel dataset of 1,428 county-year observations. Vulnerability is treated as a multidimensional phenomenon resulting from the interaction of population ageing, the weakening of reproductive potential, natural population imbalance, and territorial mobility. Based on time series covering population by domicile, age and sex structure, births, deaths, and migration flows, a Demographic Vulnerability Index (DVI) comprising four dimensions and eight indicators is constructed. The indicators are winsorized at the 1st and 99th percentiles, min-max normalized across the entire panel, and aggregated using equal weights, while the results are tested through alternative normalization procedures and external validation against population dynamics. At the national level, the population by domicile declines from 23.13 million in 1992 to 21.67 million in 2025 (-6.29%); the share of persons aged 65 and over increases from 11.0% to 18.7%; and the ageing index rises from 48.7 to 135.4 older persons per 100 children. The 15- 24/55-64 generational replacement ratio…
+
+### Pengaruh Penggunaan Media Menghitung dengan Stik Ice Cream Terhadap Hasil Belajar Matematika Peserta Didik Kelas II
+
+Nurfajriah Nurfajriah, Rosdiana Rosdiana, Fajri Basam · 2026-12-31 · Elementar: Jurnal Pendidikan Dasar
+
+DOI 10.15408/elementar.v3i2.35089 | openalex | License cc-by-sa
+
+https://journal.uinjkt.ac.id/index.php/elementar/article/download/35089/pdf
+
+Abstract unavailable.
+
+### SOCIAL MEDIA AND BIG DATA: MANAGING PRIVACY IN USER-GENERATED CONTENT
+
+Waseem Abbas · 2026-12-31 · Journal of Big Data Privacy Management
+
+DOI 10.71146/jbdpm61 | openalex | License cc-by
+
+https://jbdpm.com/index.php/journal/article/download/61/153
+
+The proliferation of social media platforms has led to an explosion of user-generated content (UGC), creating unprecedented opportunities for big data analytics. However, this rise also brings critical challenges related to user privacy, data ownership, and ethical considerations. This paper explores the intersection of social media and big data, emphasizing privacy concerns in managing UGC. It discusses current data practices, regulatory frameworks, privacy-enhancing technologies, and proposes future strategies for balancing innovation with privacy protection. Through a synthesis of recent studies and illustrative graphs, the paper highlights the urgent need for stronger privacy governance mechanisms to secure digital rights in the era of pervasive data collection.
+
+### BUILDING TRUST IN BIG DATA APPLICATIONS: THE ROLE OF PRIVACY AND SECURITY PRACTICES
+
+Hina Shahid · 2026-12-31 · Journal of Big Data Privacy Management
+
+DOI 10.71146/jbdpm60 | openalex | License cc-by
+
+https://jbdpm.com/index.php/journal/article/download/60/152
+
+Trust is a foundational pillar for the widespread adoption and success of Big Data applications across diverse sectors. However, concerns over privacy breaches, data misuse, and cybersecurity vulnerabilities pose significant barriers to fostering public confidence. This article explores how robust privacy frameworks and stringent security practices influence the building of trust in Big Data systems. It examines key strategies such as encryption, anonymization, regulatory compliance, and transparency initiatives. Empirical evidence and case studies are used to demonstrate the effectiveness of these practices in real-world settings. The study concludes by proposing a roadmap for designing trustworthy Big Data environments that align technological innovation with ethical responsibility.
+
+### PRIVACY AND TRANSPARENCY IN BIG DATA ANALYTICS: STRIKING THE RIGHT BALANCE
+
+Usman Tariq · 2026-12-31 · Journal of Big Data Privacy Management
+
+DOI 10.71146/jbdpm58 | openalex | License cc-by
+
+https://jbdpm.com/index.php/journal/article/download/58/149
+
+The exponential growth of big data analytics has revolutionized decision-making across industries, but it has simultaneously heightened concerns around privacy and transparency. Organizations are increasingly challenged to safeguard personal data while ensuring clarity about data practices. This article explores the intricate relationship between privacy protection and transparency obligations in big data ecosystems. It presents a detailed analysis of existing frameworks, emerging technologies, ethical dilemmas, and regulatory landscapes. By identifying best practices and suggesting future pathways, this study contributes to a balanced approach where innovation and individual rights coexist.
+
+### USER-CENTRIC APPROACHES TO BIG DATA PRIVACY: A FOCUS ON PERSONAL DATA CONTROL
+
+Zara Khan · 2026-12-31 · Journal of Big Data Privacy Management
+
+DOI 10.71146/jbdpm52 | openalex | License cc-by
+
+https://jbdpm.com/index.php/journal/article/download/52/143
+
+As the integration of Big Data technologies continues to transform industries, the management of personal data privacy has become an increasingly critical concern. This paper explores user-centric approaches to Big Data privacy, emphasizing personal data control mechanisms that empower individuals to protect their data in a digitalized world. By examining regulatory frameworks, technological innovations, and privacy tools, this article outlines the need for a more balanced approach to data collection and management, one that prioritizes user consent and autonomy. The paper further explores the role of privacy by design, encryption, and blockchain technologies in ensuring data privacy. Through a detailed analysis, the study provides actionable recommendations for improving Big Data privacy governance

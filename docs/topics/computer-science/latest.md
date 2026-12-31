@@ -1,1001 +1,1001 @@
 # Computer Science
 
-### Majority Filter For Enhancing Pixel-Based Random Forest Land Cover Classification In Sukajaya District, Bogor Regency
+### INTEGRATING PRIVACY MANAGEMENT INTO BIG DATA LIFECYCLE: CHALLENGES AND APPROACHES
 
-Fathan Aldi Rivai, Boedi Tjahjono, Khursatul Munibah, Adenan Yandra Nofrizal · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Sara Malik · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.24057/2071-9388-2025-4183 | openalex | License cc-by
+DOI 10.71146/jbdpm59 | openalex | License cc-by
 
-https://ges.rgo.ru/jour/article/download/4467/867
+https://jbdpm.com/index.php/journal/article/download/59/150
 
-High-quality land cover data are essential for environmental policy, spatial planning, and ecosystem monitoring. However, pixel-based classification methods, while widely used due to their practicality, often suffer from salt-and-pepper noise, which undermines map reliability. This study aimed to integrate Random Forest (RF) classification and majority filtering to enhance the quality of land cover mapping in Sukajaya District, Bogor Regency. RF was applied to Sentinel-2 image data with varying numbers of trees (ntree) to determine the optimal model performance. Subsequently, majority filtering was applied to each classification result to reduce noise and improve spatial coherence. The evaluation employed multiple accuracy metrics, including User’s Accuracy (UA), Producer’s Accuracy (PA), F1-Score, Overall Accuracy (OA), and Kappa Coefficient (KC). Comprehensive accuracy increased with the ntree until reaching an optimal point. Beyond this point, additional ntree resulted in diminishing returns. Applying majority filtering as a post-processing procedure led to further improvements in classification accuracy. While majority filtering can reduce classification noise and improve the…
+The integration of privacy management into the Big Data lifecycle is crucial in ensuring the protection of sensitive data while maximizing its utility. With the increasing reliance on Big Data in various sectors, ranging from healthcare to finance, the challenge of maintaining privacy throughout the data lifecycle has grown significantly. This article explores the fundamental aspects of privacy management, challenges faced during data collection, storage, processing, and analysis, and proposes various approaches to integrate privacy mechanisms into the Big Data lifecycle. A discussion on existing privacy frameworks, regulatory compliance, and emerging technologies such as blockchain and differential privacy is presented. This paper also examines practical case studies, offering insights into best practices and potential future directions for privacy in Big Data systems.
 
-### Comparative Analysis Of Machine Learning Algorithms For Land Use And Land Cover Mapping: Case Study Of Berrechid-Settat Region, Morocco
+### Generative AI Adoption and Its Impact on Knowledge Creation and Human Creativity
 
-Youssef Laalaoui, Naïma El Assaoui, Oumaima Ouahine · 2026-12-30 · GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY
+Karthik Subramanian, Nandhini Ravi · 2026-12-31 · International Academic Journal of Social Sciences
 
-DOI 10.24057/2071-9388-2025-3980 | openalex | License cc-by
+DOI 10.71086/iajss/v13i4/iajss1325 | openalex | License unknown
 
-https://ges.rgo.ru/jour/article/download/4465/866
+https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1325/3162
 
-This study analyses the spatiotemporal dynamics of Land Use and Land Cover (LULC) in the Berrechid-Settat area of Morocco throughout three reference years: 2010, 2015, and 2023. Satellite images from Landsat 7 (ETM+) and Landsat 8 OLI were processed using the Google Earth Engine (GEE) platform to facilitate quick access, preprocessing, and analysis of extensive datasets. To classify LULC changes and assess the efficacy of machine learning models, Random Forest (RF), Decision Tree (DT), and Support Vector Machine (SVM) were examined. These models were used to categorise five principal LULC classes: water bodies, forests, urban regions, vegetation, and barren lands. Our findings indicated that Random Forest consistently yielded the highest classification accuracy, achieving an Overall Accuracy (OA) of 91.84% and a Kappa Coefficient (KC) of 0.86 in 2023, thereby affirming its efficacy for multi-temporal land use and land cover mapping. The Decision Tree exhibited competitive performance in 2010 (87.36% OA, a KC of 0.79) but showed diminished stability in later years. The SVM displayed middling performance, particularly excelling in the classification of urban areas (about 94%) but…
+Abstract unavailable.
 
-### Comparison of Catastrophic Forgetting Mitigation Strategies in Continual Learning Systems
+### SQLShield: Leakage-resistant SQL Injection Detection with Fine-tuned CodeBERT, Classical Baselines, and Cross-source Evaluation
 
-V.L. Kiranmai, Krishna Reddy Seelam, Manikandan A. · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Mahmoud Khalid Baklizi, Mohammad Alkhazaleh, Musab Zghoul, Osama Qtaish, Loui Al Sardy · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.33425/3066-1226.1185 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.37 | openalex | License cc-by-sa
 
-https://sciencexcel.com/articles/Rx4loyE3oD1Ifz9Tw5Rj5CbZb2wnk2OtpgvzB2nw.pdf
+https://doi.org/10.22266/ijies2026.1231.37
 
 Abstract unavailable.
 
-### PSYCHOMETRIC OPERATIONALIZATION OF FUNCTIONAL ROLES IN AUTONOMOUS MULTI-AGENT SYSTEMS BASED ON PERSONAMATRIX: AN AI TRANSITIONAL FIELD FRAMEWORK
+### Research on Attention Guidance and User Autonomy in AI-Powered Immersive Environments
 
-Anatoliy Drobakha, Liudmyla Lahuta · 2026-12-30 · Venue unspecified
+Mulin Qiao · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.69635/mssl.2026.2.4.67 | openalex | License cc-by
+DOI 10.17613/v92ad-xvp66 | openalex | License unknown
 
-https://sciformat.ca/journals/index.php/mssl/article/download/67/57
+https://philpapers.org/archive/QIAROA.pdf
 
-Background: Autonomous LLM agents increasingly operate in shared environments where behavior depends on interaction history, role allocation, local norms, authority, and group structure. Objective: This conceptual methods paper develops a psychometric operationalization of dynamic functional roles in autonomous multi-agent systems using PersonaMatrix-derived measurement principles without attributing human psychological ontology to AI. Methods: A targeted evidence synthesis (2019–2026) was conducted across AI psychometrics, dynamic multi-agent roles, collective-field modeling, norm emergence, trajectory prediction, and anthropomorphism. Peer-reviewed sources were prioritized, while current OpenAI, METR/Redwood, Anthropic, and Moltbook materials were used as primary or emerging evidence for recent agent ecosystems. Results: The framework separates output-level stability (RSI, IDS, RCS) from role-level and field-level constructs. It proposes the Functional Role Consistency Index, Role Transition Index, Agent–Field Differentiation Index, Collective Utility Index, Norm Conflict Index, Regulatory Closure Index, and Field Role Composition Vector. Three falsifiable hypotheses test…
+Abstract unavailable.
 
-### Artificial intelligence in prostate cancer management: Transforming diagnosis, prognosis and precision therapy
+### Blockchain-Based Authentication and Access Control for Secure Cloud Computing Infrastructure
 
-Kiran Thakur · 2026-12-30 · Bioinformation
+Adrian Weller · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.6026/973206300228843 | openalex | License cc-by
+DOI 10.71465/csb229 | openalex | License cc-by
 
-https://www.bioinformation.net/022/973206300228843.pdf
+https://csbulletin.com/index.php/csb/article/download/229/337
 
-Prostate cancer incidence is rapidly increasing globally and has become a foremost cause of cancer related mortality among men worldwide. Although, currently used investigative approaches have advanced significantly but still there exist challenges in the diagnosis and management of prostate cancer which continues to complicate clinical decision making and patient outcomes. Amid these challenges, artificial intelligence (AI) has emerged as a transformative technology that improves diagnosis, risk assessment and facilitates personalized management strategies throughout the continuum of prostate cancer care. Collectively, these advancements highlight the pivotal role of AI-based models in overcoming diagnostic ambiguities, streamline clinical workflows and enable individualized patient care. Thus, we review on the applications of AI in prostate cancer diagnosis, prognosis and therapeutic decision making.
+Cloud computing concentrates valuable workloads behind identity services, administrative interfaces, and machine-to-machine authorization channels. Centralized access records can be difficult to reconcile across providers and may create single points of administrative failure. Blockchain-based designs offer tamper-evident policy history, shared verification, and programmable authorization, but they also introduce consensus delays, governance burdens, privacy exposure, and smart-contract risks. This narrative review evaluates an architecture in which permissioned ledger services register identity commitments and access-policy versions while sensitive attributes, credentials, and workload data remain off-chain. The paper discusses decentralized identifiers, verifiable credentials, challenge-response authentication, role- and attribute-based authorization, revocation, privacy-preserving evidence, cloud integration, and realistic security evaluation. Rather than presenting invented performance measurements, it proposes testable research questions, threat scenarios, and comparison baselines for assessing whether a ledger materially improves security over conventional identity and…
 
-### Adaptive Game-Theoretic Security Protocol Negotiation Framework Using Intelligent Decision Optimization for Multi-Domain Internet Service Provider Networks
+### Evaluating Software Quality Through Automated Testing and Predictive Defect Detection Using Machine Learning
 
-Temurbek Omonboevich Rakhimov, Khikmat Rakhimboev Jumanazarovich, Tursunov Jurabek Egamberdievich, Kosimova Dilnoza Sayotovna, Zamira Beknozarova, Savetov Qaroqul Tashanovich, Iminova Nargizaxon Akramovna · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Finale Doshi‐Velez · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.219 | openalex | License unknown
+DOI 10.71465/csb228 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.219
+https://csbulletin.com/index.php/csb/article/download/228/336
 
-Abstract unavailable.
+Software quality assurance increasingly depends on the ability to combine automated testing with data-driven estimates of defect risk. Conventional test suites reveal failures in executed scenarios but do not necessarily identify which untested changes are most likely to introduce faults. Machine learning models can prioritize code review and testing by learning associations between historical defect outcomes, code structure, change activity, and process characteristics. This narrative review synthesizes established research on software defect prediction and proposes a transparent evaluation framework integrating data preparation, temporal validation, calibrated prediction, risk-based test selection, and continuous monitoring. It distinguishes test effectiveness from model discrimination and emphasizes precision–recall analysis, operational cost, data leakage prevention, and human oversight. A conceptual graph illustrates how testing effort might be redistributed according to predicted risk; it does not represent measured experimental outcomes. The paper argues that machine learning should supplement rather than replace automated tests, and that deployment claims require…
 
-### Adaptive Zero-Trust Access Control for Heterogeneous Mobile Edge Computing Through Software-Defined Security Frameworks
+### Privacy-Preserving Federated Learning for Secure Healthcare Data Analysis in Distributed Computing Environments
 
-Raghavendra Kulkarni, T. Srikanth, P. Rajkumar, Woothukadu Thirumaran Chembian, Sivanagireddy Kalli, N.S.R. Phanindra Kumar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Andreas Holzinger · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.214 | openalex | License unknown
+DOI 10.71465/csb227 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.214
+https://csbulletin.com/index.php/csb/article/download/227/335
 
-Abstract unavailable.
+Healthcare analytics increasingly depends on geographically distributed clinical records, connected medical devices, imaging repositories, and institutional data platforms. Conventional centralized learning can increase exposure of sensitive information and amplify governance challenges when data must cross organizational boundaries. Federated learning offers a collaborative alternative in which participating sites train local models and exchange updates rather than raw records. However, model updates can still disclose private information, and operational heterogeneity can compromise accuracy, fairness, and reliability. This narrative review develops a privacy-preserving federated learning framework for secure healthcare data analysis, combining local preprocessing, identity and consent controls, secure aggregation, differential privacy, authenticated communication, robust aggregation, and continuous audit. It evaluates design trade-offs across clinical utility, confidentiality, interoperability, deployment cost, and reproducibility. The proposed framework is conceptual rather than an experimentally validated implementation; its evaluation criteria and illustrative figure are…
 
-### Collective Memory–Driven Autonomous Cyber Defense Through Multi-Agent Reasoning and Adaptive Threat Evolution Learning
+### A Lightweight Deep Learning Framework for Real-Time Cyberattack Detection in Internet of Things Networks
 
-S. Sumathy, Debanga Saiki, P. Arivubrakan, Gayatri Parasa, Vasantha Bhavani, R. Juliana · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Marco Túlio Ribeiro · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.212 | openalex | License unknown
+DOI 10.71465/csb226 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.212
+https://csbulletin.com/index.php/csb/article/download/226/334
 
-Abstract unavailable.
+The rapid expansion of Internet of Things (IoT) networks introduces significant cybersecurity challenges because connected sensors, gateways, and embedded controllers operate with limited memory, processing capacity, and energy. Conventional intrusion detection solutions may impose computational costs that exceed the capabilities of these devices, while cloud-only analysis adds latency and creates privacy concerns. This narrative review develops a conceptual lightweight deep learning framework for real-time cyberattack detection at the IoT edge. The proposed architecture combines flow-based feature extraction, selective preprocessing, a compact one-dimensional convolutional network, calibrated risk scoring, and adaptive response at the gateway. It discusses feature selection, class imbalance, model compression, data drift, adversarial resilience, and deployment constraints. An illustrative design chart compares qualitative trade-offs between model classes; it does not represent measured experimental findings. The article outlines an evaluation protocol using reproducible train-test separation, device-aware latency measurement, and cross-dataset validation. The central conclusion…
 
-### Quantum-Inspired Swarm Intelligence and Trust-Evolutionary Algorithms for Dynamic Routing in Trust-Aware MANETs
+### Explainable Artificial Intelligence for Improving Transparency and Reliability in Automated Decision-Making Systems
 
-Pabbati Swathi, C. Madana Kumar Reddy · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Cynthia D Rudin · 2026-12-31 · Computer Science Bulletin
 
-DOI 10.58346/jowua.2026.i4.210 | openalex | License unknown
+DOI 10.71465/csb225 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.210
+https://www.csbulletin.com/index.php/csb/article/download/225/333
 
-Abstract unavailable.
+Automated decision-making systems increasingly influence healthcare, finance, recruitment, education, public administration, and digital platforms. Although advanced machine-learning models can discover complex relationships, their opaque reasoning can obstruct auditing, contestability, and safe deployment. This narrative review examines how explainable artificial intelligence (XAI) may improve transparency and reliability by clarifying model behavior, revealing data dependencies, supporting error detection, and enabling informed human oversight. It synthesizes established work on interpretable modeling, local feature attribution, surrogate explanations, counterfactual reasoning, explanation evaluation, and governance. A conceptual assurance framework connects data provenance, predictive validation, explanation fidelity, subgroup analysis, and operational monitoring. The paper distinguishes understandable explanations from evidence that a system is accurate, robust, or fair: an attractive explanation alone does not establish reliability. A non-empirical diagram illustrates complementary assurance dimensions without implying measured results. Practical implications include…
 
-### A Zero Trust Enabled Edge Intelligence Framework for Secure Healthcare Information Access and Service Management
+### SECURING BIG DATA IN THE INTERNET OF THINGS (IOT): PRIVACY AND SECURITY CONSIDERATIONS
 
-K. Malathi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Naveed Hussain · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.58346/jowua.2026.i4.205 | openalex | License unknown
+DOI 10.71146/jbdpm57 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.205
+https://jbdpm.com/index.php/journal/article/download/57/148
 
-Abstract unavailable.
+The Internet of Things (IoT) is transforming industries by connecting billions of devices and enabling the generation and collection of vast amounts of data, commonly referred to as Big Data. While this data presents numerous opportunities for innovation, it also raises significant privacy and security concerns. This paper explores the security and privacy challenges in securing Big Data within the IoT ecosystem, and proposes frameworks and techniques for addressing these issues. By examining existing vulnerabilities, security protocols, and emerging technologies, the study provides recommendations for ensuring data protection in the IoT environment. Key challenges such as data encryption, access control, and secure data transmission are discussed, alongside solutions like blockchain and federated learning for enhancing privacy in IoT systems.
 
-### Texture Attribute-Aware Deep Learning Framework for Explainable Texture Recognition and Material Classification
+### PRIVACY RISKS IN BIG DATA MINING AND MACHINE LEARNING: SOLUTIONS FOR SAFEGUARDING DATA
 
-D. Satti Babu, Atluri Srikrishna · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Salman Qureshi · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.58346/jowua.2026.i4.204 | openalex | License unknown
+DOI 10.71146/jbdpm56 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.204
+https://jbdpm.com/index.php/journal/article/download/56/147
 
-Abstract unavailable.
+The exponential growth of big data and the rapid adoption of machine learning (ML) have introduced unprecedented opportunities for innovation but also significant privacy risks. Data aggregation, model inversion attacks, and inference threats increasingly compromise user confidentiality. This article reviews major privacy risks in big data mining and ML, explores technological and organizational solutions, and highlights future directions for ensuring data protection. Differential privacy, federated learning, encryption techniques, and policy frameworks are discussed as primary safeguards. A holistic approach combining technical, ethical, and legal strategies is emphasized to foster trust and security in data-driven systems.
 
-### An Innovative QoS Feature Optimization Approach for Intelligent Web Service Ranking Using Machine Learning
+### ETHICAL DATA COLLECTION PRACTICES IN BIG DATA: ENSURING CONSENT AND TRANSPARENCY
 
-Suneetha Yellappa, H.B. Asif Mohamed · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Zainab Aslam · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.58346/jowua.2026.i4.202 | openalex | License unknown
+DOI 10.71146/jbdpm55 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.202
+https://jbdpm.com/index.php/journal/article/download/55/146
 
-Abstract unavailable.
+The rapid growth of big data technologies has led to significant advancements in various fields, ranging from healthcare to marketing. However, with the vast amounts of personal and sensitive information being collected, ethical concerns have emerged, particularly regarding consent and transparency. This paper explores the importance of ethical data collection practices in big data systems, emphasizing the need for informed consent, transparency in data usage, and the protection of individual privacy. We examine existing frameworks and policies, challenges in implementing ethical practices, and propose guidelines for fostering trust and accountability in big data collection. Through a comprehensive review of literature, the paper highlights strategies for mitigating privacy risks while enabling the beneficial use of big data technologies..
 
-### Privacy-Preserving Federated Learning with Secure Aggregation for Cyber-Resilient Electricity Theft Detection in Smart Grid
+### ASSESSING THE EFFECTIVENESS OF PRIVACY PROTECTION MEASURES IN BIG DATA SYSTEMS
 
-Dunna Nikitha Rao, R. Anandan, Parimala Venkata Krishna · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Fatima Hayat Shaheen Zafar · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.58346/jowua.2026.i4.201 | openalex | License unknown
+DOI 10.71146/jbdpm54 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.201
+https://jbdpm.com/index.php/journal/article/download/54/145
 
-Abstract unavailable.
+The explosive growth of big data has heightened concerns regarding the effectiveness of privacy protection measures within these systems. This study critically evaluates various privacy-preserving techniques, frameworks, and policies implemented across big data environments. A combination of literature review, case analysis, and comparative assessment is used to measure the efficacy of encryption, anonymization, access controls, and emerging technologies like differential privacy and blockchain. Our findings suggest that while traditional measures provide foundational security, newer adaptive privacy frameworks offer greater resilience against evolving threats. This paper recommends a hybrid approach integrating technical, legal, and ethical strategies to ensure comprehensive privacy protection in big data systems.
 
-### Temporal LEAP and Adaptive Cost-Sensitive Learning (TLACS) Methods Based Physiological Behaviour Analysis of Dog
+### PRIVACY PRESERVATION IN REAL-TIME BIG DATA ANALYTICS: TECHNIQUES AND CHALLENGES
 
-Karthikeyan Selvarajan, K. Ulaga Priya · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Ayesha Rehman · 2026-12-31 · Journal of Big Data Privacy Management
 
-DOI 10.58346/jowua.2026.i4.183 | openalex | License unknown
+DOI 10.71146/jbdpm53 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.183
+https://jbdpm.com/index.php/journal/article/download/53/144
 
-Abstract unavailable.
+Real-time big data analytics has become a critical component in modern technological systems, offering significant insights into various fields such as healthcare, finance, and smart cities. However, the collection, storage, and processing of massive volumes of data present significant challenges in terms of privacy preservation. This article explores various privacy-preserving techniques that are employed in real-time big data analytics and identifies the challenges associated with their implementation. By examining encryption methods, anonymization, and differential privacy, this paper aims to shed light on the balance between data utility and privacy in the context of real-time analytics. It discusses the role of regulations like GDPR and technological advancements in addressing privacy concerns.
 
-### Mobility-Aware Lightweight Quorum Consensus Enabled Blockchain Federated Learning for Secure and Low-Latency Internet of Vehicles
+### Social Media Intelligence and Public Opinion Analysis in the Digital Society
 
-R. Guru Deepthi, Martin Margala, Mohammed Ali Hussain, Prąsun Chakrabarti · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Ahmad Fauzi, Nur Aisyah · 2026-12-31 · International Academic Journal of Social Sciences
 
-DOI 10.58346/jowua.2026.i4.179 | openalex | License unknown
+DOI 10.71086/iajss/v13i4/iajss1328 | openalex | License unknown
 
-https://doi.org/10.58346/jowua.2026.i4.179
+https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1328/3165
 
 Abstract unavailable.
 
-### A Generative AI Powered Synthetic Data Augmentation Scheme for Rare Event Detection in Industrial WSNs
+### An Algebraic Approach of Multilayer Color Image Cryptosystems via Permutation-Substitution Groups and Chaotic Maps
 
-Mamatha Vayelapelli, P. Pushpalatha, A. Alli, Suma Sidramappa Hosamani, Pradyut Anand, A. Murugan, Gagan Tiwari, Mittapalli Premchandh · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Deep Singh, Sandeep Kumar, Anirban Mallick · 2026-12-31 · Galois Journal of Algebra
 
-DOI 10.58346/jowua.2026.i4.178 | openalex | License unknown
+DOI 10.65908/gja.2026.8519.1049 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.178
+https://gja.intrasci.net/article_25187_43a4d135b5225238f2adbf88dc810a6b.pdf
 
-Abstract unavailable.
+In this manuscript, an algebra-based image encryption scheme is presented, in which the application of an S-box derived from quadratic polynomial mappings over the ring ℤ256, chaotic maps, and an algebraically enriched random matrix affine cipher is included. The algebraic foundation of the utilized RMAC is rooted in the ring of integers modulo n, specifically ℤ256, which represents the pixel intensity space for an 8-bit grayscale image. Our approach is to first encrypt the image using an S-box; further, to enhance security, we apply chaotic maps such as the tent map and logistic map. The final encryption layer utilizes a random matrix affine cipher, framing the encryption process as a sequence of linear and non-linear operations over finite algebraic structures. We have used the high non-linearity property of the S-box and the pseudo-randomness property of chaotic maps in order to make our system robust. To check the robustness of our system, we have run security analysis tests, histogram and chi-square analysis, alongside standard metrics such as MSE (𝓔ms), PSNR (𝓡sn), and SSIM (ηss). We further assessed its robustness against active threats through noise, occlusion, and…
 
-### A Programmable Data Plane Architecture for Intent-Based Networking in Software Defined 6G Systems
+### NeevAs An AEAD Design for Lightweight Cryptography
 
-Jyoti Mahur, R. Sankarganesh, Beena Snehal Uphale, Shailendra Kumar Sinha, Arivukkodi R, Kollathur Sudheer, Kajal Sanjay Diwate · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Varsha Jarali, Hari Preeth S, Khushboo Bussi, Shashi Kant Pandey · 2026-12-31 · Galois Journal of Algebra
 
-DOI 10.58346/jowua.2026.i4.174 | openalex | License unknown
+DOI 10.65908/gja.2026.8413.1026 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.174
+https://gja.intrasci.net/article_25157_2810641ad4fe0ef85b460df52d7a48e8.pdf
 
-Abstract unavailable.
+Authenticity and confidentiality are crucial for maintaining a secure information infrastructure. Confidentiality prevents unauthorized disclosure, while authenticity ensures origin of the data. Authenticated encryption ensures both simultaneously by protecting data from access and verifying integrity. This paper presents a NeevAs cipher suite offering authenticated encryption with associated data (AEAD) and hashing, based on a sponge-based duplex construction. The scheme included concurrent absorption, a novel sponge method, where associated data is absorbed into the capacity part and plaintext into the rate part simultaneously. This reduces permutation calls typically required for associated data processing compared to existing sponge based designs. In the NeevAs cipher suite, the modified Neeva hash function generates the security tag, and the Ascon S-box provides efficiency and resistance against differential and boomerang attacks. The design targets lightweight cryptography, minimizing permutation calls to enhance efficiency and reduce resource consumption, making it well-suited for resource-constrained devices.
 
-### Semantic Web Ontology Driven Service Discovery and Composition for Knowledge Grid Enabled Future Networks
+### Recent Advances and Challenges in Intelligent ICT Systems: A Comprehensive Review
 
-R. Gokulsundar, Deeksha, Prem Nath Suman, Shanthi Vairavan, Vundela Swathi, Omkar Mahesh Manav, A. Paul Praveen, Himanshu Makhija · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Ankit Maurya · 2026-12-31 · Ved International Journal of Arts, Commerce and Technology (VIJACT)
 
-DOI 10.58346/jowua.2026.i4.173 | openalex | License unknown
+DOI 10.65785/vijact.v1i1.02 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.58346/jowua.2026.i4.173
+https://vijact.com/index.php/vijact/article/download/2/1
 
 Abstract unavailable.
 
-### A Lightweight Agent-Based Middleware for Coordinating Distributed Services in Ubiquitous IoT Platforms
+### EFM2: An Enhanced Sensor Fusion and Path-Tracking Control Framework for Omnidirectional Automated Guided Vehicles
 
-P. Sagayaraj, Nyalam Ramu, Pandurang Pralhadrao Todsam, Rahul Kumar Singh, S. Loganathan, C.V. Swetha, Mamatha Vayelapelli · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Ata Jahangir Moshayedi, Arash Sioofy Khoojine, Amir Sohail Khan, Atany Shuvam Roy, Dangling Xu, Yibin Xie, Zeashan Hameed Khan, Mehran Emadi Andani · 2026-12-31 · Journal of Robotics Research
 
-DOI 10.58346/jowua.2026.i4.170 | openalex | License unknown
+DOI 10.64820/aepjrr.32.8.33.122026 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.170
+https://doi.org/10.64820/aepjrr.32.8.33.122026
 
 Abstract unavailable.
 
-### Continual Learning Framework for Evolving Context Recognition in Pervasive Wearable Computing Systems
+### Human Pose Recognition for Real-Time Applications in Surveillance Systems
 
-Dipti Nitin Dixit, Budigi Prabhaka, M. Jagadeeswaran, Murigendrayya M Hiremath, Shabanam Bano, Prem Sagar Sharma, G. Uma Maheswari, Pochampalli Deepthi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Syed Farhad Shah Bukhari, Asma Rahman, Safyan Jameel, Muhammad Shaheer · 2026-12-31 · Journal of Robotics Research
 
-DOI 10.58346/jowua.2026.i4.168 | openalex | License unknown
+DOI 10.64820/aepjrr.32.47.53.122026 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.168
+https://doi.org/10.64820/aepjrr.32.47.53.122026
 
 Abstract unavailable.
 
-### Age-of-Information Aware Energy Harvesting MAC Protocol for Ultra-Low-Power Industrial IoT Sensors
+### A lightweight Gaussian-based framework for real-time facial expression enhancement in 3D avatar systems
 
-G. Rajasekar, Shubham Sharma, Mayank Deep Khare, Ayush Gandhi, B. Saraswathi, Shubhi Goyal, Shweta Ishwar Gadave, Arjit Tomar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Muhammad Shaheer, Safyan Jameel, Syed Farhad Shah Bukhari, Asma Rahman · 2026-12-31 · Journal of Robotics Research
 
-DOI 10.58346/jowua.2026.i4.159 | openalex | License unknown
+DOI 10.64820/aepjrr.32.1.7.122026 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.159
+https://doi.org/10.64820/aepjrr.32.1.7.122026
 
 Abstract unavailable.
 
-### Degradation-Aware Dual-View Specialist Fusion for Dependable Lightweight Face Authentication on Edge Surveillance Devices
+### GraphRAG, LightRAG, and Linear RAG: A Reproducible Benchmark for Multi-Hop Question Answering
 
-V. Sudha, R. Rajasekhar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Vigneshwarr Venkatesan · 2026-12-31 · Journal of Electrical and Electronics Research
 
-DOI 10.58346/jowua.2026.i4.151 | openalex | License unknown
+DOI 10.64820/aepjeer.32.7.15.122026 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.151
+https://doi.org/10.64820/aepjeer.32.7.15.122026
 
 Abstract unavailable.
 
-### Human-Centered Design of Information Systems for Enhanced User Experience and Accessibility
+### Bio-Inspired Routing Approaches for Flying Ad-Hoc Networks: A Comprehensive Review
 
-Uktamxon Axmedova, Gulrukh Norbekova, Qozoqboy Yuldoshev, Юлдуз Аманова, Oyistakhon Usmonova, Kholmuradova Leyla Eshkuvatovna, Dilnavoz Raxmatova · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Ali Muayed Fadhil, Emad Almohammed, Alaas Al-Ibadi · 2026-12-31 · Journal of Electrical and Electronics Research
 
-DOI 10.58346/jowua.2026.i4.125 | openalex | License unknown
+DOI 10.64820/aepjeer.32.27.35.122026 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.125
+https://doi.org/10.64820/aepjeer.32.27.35.122026
 
 Abstract unavailable.
 
-### A BERT-Based NLP Model for Multilingual Academic Text Assessment and Learning Analytics
+### Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions
 
-Mavjuda Mardievna Bolibekova, Xuriyat Xudoymurodova, Doniyor Gadayev, Sabohat Abdullaevna Hashimova, Zarina Usmonova, Oʻgʻiloy Bozorova, Хамза Хаитов · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Muralidharan Lakshmanan · 2026-12-31 · Journal of Electrical and Electronics Research
 
-DOI 10.58346/jowua.2026.i4.123 | openalex | License unknown
+DOI 10.64820/aepjeer.32.21.26.122026 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.123
+https://doi.org/10.64820/aepjeer.32.21.26.122026
 
 Abstract unavailable.
 
-### Cross-Lingual Knowledge Extraction from Multilingual Educational Corpora Using Transformer-Based AI Models
+### Machine Learning for Intrusion Detection and Prevention Systems: A Review of Approaches and Challenges
 
-Khusniddin Ruziyev, Dadabayeva Shirin, Kasimova Dildora Xusanovna, Orif G'aniyev, Marguba KURBONOVA, Zubaydullo Izomovich Rasulov, Muyassar Akhmedova · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Khayal Farzaliyev · 2026-12-31 · Journal of Electrical and Electronics Research
 
-DOI 10.58346/jowua.2026.i4.121 | openalex | License unknown
+DOI 10.64820/aepjeer.32.16.20.122026 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.121
+https://doi.org/10.64820/aepjeer.32.16.20.122026
 
 Abstract unavailable.
 
-### NLP-Based Extraction Algorithm for Clinical Knowledge Mining Systems for Network Trouble-Ticket Analysis
+### Leveraging Artificial Intelligence for Cervical Cancer Screening Support in Low-Resource Settings: A Visual Deep Learning Approach
 
-Murod Normuminov, Ozodbek Ziyodulla o'g'li Eshmo'minov, Nadira Gulyamova, Jalilov Olimjon Mukhidinovich, Vazira Ochilova, Faiza Nurmatova, Dilfuzakhon Kozokboeva · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Ibrahima Madourou Moubarak · 2026-12-31 · Venue unspecified
 
-DOI 10.58346/jowua.2026.i4.120 | openalex | License unknown
+DOI 10.61440/jccr.2026.v4.45 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.120
+https://doi.org/10.61440/jccr.2026.v4.45
 
-Abstract unavailable.
+Background: Visual inspection can be used in cervical screening pathways, but interpretation is subjective and depends on image quality and operator experience. Artificial intelligence (AI) may provide decision support by assessing image usability and highlighting visual patterns for professional review. Objective: To describe the design, demonstrated prototype functions, and evaluation needs of IFONCOM AI, a visual deep-learning decision-support system intended for cervical screening workflows in low-resource settings. Methods: This technical report is based on the project presentation and screenshots of the software interface. The proposed workflow includes image acquisition, image-quality assessment, visual analysis, suspicious-region highlighting, and a separate statistical navigation module. The presentation reports a planned image collection of 6,000 images, a 25% image-rejection rate, and a 70:30 training/test split among retained images. These figures have not been independently audited, and another slide refers to an independent test phase of approximately 500–800 images; this discrepancy requires reconciliation. Results: The supplied prototype screenshots demonstrate an…
 
-### Bayesian Inference Algorithm for Medical Risk Prediction in Healthcare Analytics for Network Security Systems
+### Neural Approximation of Fractal Interpolation Functions: A Fair Comparison Between Multilayer Perceptron and Classical Interpolation Methods
 
-Абдурашидов А.А., Elina Tovmasyan, Meri Lipartiya, Abdulxamid Abduvaliyev, Gulrux Xolmurodova, Karamat Kilicheva, Zulxumor Xatamovna Bannopova · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Mohanad Aljanabi, Adil AL-Rammahi, Athraa Dheyaa · 2026-12-31 · International Journal of Computational Methods and Experimental Measurements
 
-DOI 10.58346/jowua.2026.i4.118 | openalex | License unknown
+DOI 10.56578/ijcmem140401 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.118
+https://library.acadlore.com/IJCMEM/2026/14/4/IJCMEM_14.04_01.pdf
 
-Abstract unavailable.
+Fractal interpolation functions (FIFs) are useful when an interpolated response must retain irregular or self-similar structure. Neural networks approach the same problem from a different direction: they learn a nonlinear mapping from data. This paper studies whether a multilayer perceptron (MLP) can predict FIF-derived time-series responses when all methods are judged from the same information. The numerical study contains 24 cases, formed by applying 12 prescribed vertical-scaling patterns to the Mackey–Glass series and an oscillatory sunspot time series. Multilayer perceptron with fractal interpolation function (MLP-FIF) attains an average root mean squared error (RMSE) of 0.4834, mean absolute error (MAE) of 0.3649, and the coefficient of determination \(R^2\) of 0.7148, with the lowest RMSE in 19 of the 24 cases. Its average RMSE is 74.85% below Sparse Cubic Spline and 40.69% below Piecewise Cubic Bézier under this protocol. Engineering transfer is examined separately using 133 measured head-acceleration observations from a simulated motorcycle-impact experiment. Those measurements define the five interpolation anchors of an affine FIF with four subintervals (\(N=4\)) using…
 
-### Attention-Based Deep Learning Model for Clinical Text Summarization Systems for Network Alarm Systems
+### Beyond technical controls: an integrated cybersecurity behavior-law framework for sociotechnical risk management
 
-Feruza Nazarova, Yoqutkhon Najmiddinova, Mashkura Sayliyeva, Ma'diyeva Adiba, Ulugbek Khalmuminov, Розанна Абдуллаева, Sevarakhon Nazarova · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Sharon L. Burton, David P. Harvie · 2026-12-31 · Scientific Journal of Safety and Logistics
 
-DOI 10.58346/jowua.2026.i4.117 | openalex | License unknown
+DOI 10.5281/zenodo.24303131 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.58346/jowua.2026.i4.117
+https://www.sjsl.net/index.php/journal/article/view/83
 
 Abstract unavailable.
 
-### Sequential Shared-LoRA Adaptation of BERT Across Heterogeneous Text-Classification Domains: A Continual-Learning Study
+### Fully Analogue Approach to Signal Encryption with Chua’s Circuit
 
-M. Dyva Sugnana Rao, B. Vishnu Vardhan · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Matthew Barraclough, Jaheem Townes, Larissa Mitchell, Kelly Pender, Shoshana Shapiro, Mohammad Zunoubi · 2026-12-31 · International Journal on Engineering, Science and Technology
 
-DOI 10.58346/jowua.2026.i4.115 | openalex | License unknown
+DOI 10.46328/ijonest.8926 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.58346/jowua.2026.i4.115
+https://ijonest.net/index.php/ijonest/article/download/8926/3257
 
 Abstract unavailable.
 
-### Smart Business Ecosystems Enabled by Ubiquitous Computing for Customer Value Creation
+### Teaching Data Cleaning in Machine Learning: A Misconception-Driven Pedagogical Framework for Explainable and Ethical Data Preprocessing
 
-S. Saroja Devi, M. Manimekala, Ajay Kushwaha, Chandramowleeswaran Gnanasekaran, I. Darshana, Anupa Sinha · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Feyzi Kaysi, Serdar Yilmaz, Canan Akay · 2026-12-31 · International journal of Technology in Education Science
 
-DOI 10.58346/jowua.2026.i4.112 | openalex | License unknown
+DOI 10.46328/ijoftes.9586 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.58346/jowua.2026.i4.112
+https://ijoftes.net/index.php/ijoftes/article/download/9586/3269
 
 Abstract unavailable.
 
-### Artificial Intelligence-Driven Personalized Advertising in Wireless Mobile Networks
+### E-Learning in Vietnam: Fact and Solution
 
-Tejaswini, D. Yobu, Sourabh Rungta, T.A. Archana, J. Saivijayalakshmi, Ashu Nayak · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Nguyen Thi Kim Hoa, Pham Thanh Nga · 2026-12-31 · Journal of Advances in Artificial Intelligence and Machine Learning
 
-DOI 10.58346/jowua.2026.i4.100 | openalex | License unknown
+DOI 10.33425/3069-8316.1007 | openalex | License unknown
 
-https://doi.org/10.58346/jowua.2026.i4.100
+https://doi.org/10.33425/3069-8316.1007
 
 Abstract unavailable.
 
-### Blockchain-Assisted Autonomous Identity Management for Mobile Internet Ecosystems
+### AI-Assisted Identity and Access Threat Detection Using the AITIR Framework for Public-Sector Cybersecurity Environments
 
-M.P. Revathi, Ibragimov Ulmas Rakhmanovich, A. Subash, Rahul Mishra, Pradeepini Gera, Sardorbek Isroilov · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Md Sazzad Hossain, Sheikh Md Faysal, Md Abu Kawsar Prodhan Hemal, Subha Shamarukh · 2026-12-31 · Journal of Computer Science and Technology Studies
 
-DOI 10.58346/jowua.2026.i4.091 | openalex | License unknown
+DOI 10.32996/jcsts.2025.7.12.62 | openalex | License cc-by
 
-https://doi.org/10.58346/jowua.2026.i4.091
+https://al-kindipublisher.com/index.php/jcsts/article/download/12916/11600
 
-Abstract unavailable.
+In public-sector cybersecurity, the password has become the prize. Agencies have moved their services into the cloud and now hand out access to employees, contractors, and members of the public alike, and that change has dragged the fight off the network perimeter and onto the credential itself. We describe AITIR, short for Adaptive Identity-and-access Threat Intelligence and Response, a layered machine-learning framework that watches for identity-based attacks as they happen and coordinates a response inside the governance rules agencies already have to follow. Three models share the detection work: a gradient-boosted classifier reads each access attempt, a bidirectional sequence model reads the order of an account's actions, and a graph-based behavior-analytics module flags the moment a session drifts away from an identity's usual company. Sitting on top of them, an explainable triage layer passes only the high-confidence, well-justified alerts to a person. To test the design, we assembled a corpus of about 14.8 million authentication and access events, part public benchmark data and part synthetic identity telemetry, and pushed credential stuffing, password spraying, privilege…
 
-### Quantum-Resistant Lightweight Authentication Protocol for Resource-Constrained Mobile Devices
+### Pelatihan Pemanfaatan Aplikasi Slido Untuk Pembelajaran Interaktif Siswa di Kelas Sekolah Madrasah, Bekasi
 
-T.S. Umamaheswari, Shweta Bandhekar, P. Aravindan, E. Karthikeyan, Uma Shankari Srinivasan, P. Suganya · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Tyas Kartika Sari, Dianing Novita Nurmala Putri, Singgi Fadly, Tri Swasono Adi · 2026-12-31 · Cendekia Jurnal Pengabdian Masyarakat
 
-DOI 10.58346/jowua.2026.i4.087 | openalex | License unknown
+DOI 10.32503/cendekia.v8i2.8815 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.087
+https://ejournal.uniska-kediri.ac.id/index.php/CENDEKIA/article/download/8815/3614
 
 Abstract unavailable.
 
-### Semantic Communication Framework for Energy-Aware Ubiquitous Edge Computing
+### Massive open online courses: Trends shaping online education
 
-N V Krishnamoorthy, Varsha Yadav, Puneet Krishna Sharma, N Saranya, Vinay Sampatrao Mandlik, A. Karthick Kumar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Marija Pokos Lukinec, Dragutin Kermek · 2026-12-31 · International Journal of Education and Learning
 
-DOI 10.58346/jowua.2026.i4.086 | openalex | License unknown
+DOI 10.31763/ijele.v8i3.3065 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.086
+https://pubs2.ascee.org/index.php/ijele/article/viewFile/3065/pdf
 
 Abstract unavailable.
 
-### Zero-Trust Multi-Layer Authentication Architecture for Next-Generation Wireless Mobile Networks
+### A Comparative Evaluation of Selective FP32 and INT8 Poultry Fecal-image Classifiers under Classwise Risk Screening
 
-Kothapalli Mandakini, Bhawna Janghel Rajput, S. Keerthana, S. Revathi, S. Gayathri, M.P. Revathi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Nafiatun Sholihah, Majid Rahardi, Sundari, Ferian Fauzi Abdulloh · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.085 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.76 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.085
+https://doi.org/10.22266/ijies2026.1231.76
 
 Abstract unavailable.
 
-### Federated Knowledge Graph Learning for Privacy-Preserving Mobile Service Recommendation
+### AEGIS-Net: An Imbalance-aware CNN–Attention-BiLSTM Framework for Multi-class IoT Intrusion Detection with Cross-dataset Evaluation
 
-P. Ranjana, Namrata Verma, I. Hariharan, S. Saroja Devi, M. A. P. Manimekalai, Nidhi Mishra · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Vinaykumar N Soni, Ashwini Kumar Jha · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.084 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.75 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.084
+https://doi.org/10.22266/ijies2026.1231.75
 
 Abstract unavailable.
 
-### Self-Evolving Edge Intelligence Framework for Context-Aware Ubiquitous Computing Environments
+### A Hybrid Federated Reinforcement Learning and Game-theoretic Framework for Energy-aware Clustering and Fault Diagnosis in IoT-enabled Wireless Sensor Networks
 
-J. Kumar, Satyadharma Bharti, Maria Sampooranam, A. Selwin Mich Priyadharson, Shailendra Narayan Singh, Ashu Nayak · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Lateef Abd Zaid Qudr · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.083 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.74 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.083
+https://doi.org/10.22266/ijies2026.1231.74
 
 Abstract unavailable.
 
-### Vision Transformer-Based Edge Image Analytics for Intelligent Traffic Monitoring
+### Near-duplicate Leakage in Fine-art Classification: A Leakage-controlled Evaluation Protocol and Multi-Seed Benchmark with Perceptual Hash Deduplication
 
-Prabhanjan Pradipkumar More, Priyadarshani Shivkumar Mali, Bhagyashree Krishnarao Jagtap, N. Vedavathi, Shaik Hasane Ahammad, Ergashev Bunyod Shokir Ugli · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Haitham Qutaiba Ghadhban · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.081 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.71 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.081
+https://doi.org/10.22266/ijies2026.1231.71
 
 Abstract unavailable.
 
-### Self-Healing Edge Intelligence for Reliable IoT Service Delivery
+### Eleven Detectors on Eleven Corpora: A Seeded Cross-dataset Benchmark for IoT and IIoT Intrusion Detection
 
-P. Mageswari, Sourabh Rungta, T. Kavi Priya, Lekshmy Premachandran Ladha, Shaik Hasane Ahammad, Anupa Sinha · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Layla A. Al Hak, Dhahir Abdulhade Abdulah · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.079 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.70 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.079
+https://doi.org/10.22266/ijies2026.1231.70
 
 Abstract unavailable.
 
-### Cross-Layer Performance Benchmarking of Network Simulation Platforms for Agricultural Wireless Sensor Networks
+### Open-set and Hierarchical Lithology Recognition from Rock Photographs for Detecting Unseen Rock Types across Two Public Image Collections
 
-Jency Jose, J. Sandeep · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Nidhal Becheikh, Boutheyna Belhaj Bettaieb, Taoufik S. Saidani, Refka Ghodhbani, Yahia Said · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.076 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.69 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.076
+https://doi.org/10.22266/ijies2026.1231.69
 
 Abstract unavailable.
 
-### Predictive Temporal Modeling with Dilated Convolution–Mamba for Resilient IoT Data Streaming and Cloud Flow Management
+### ReCal-GR: Recovery-aware Generative Remediation with Assistance-intensity Control
 
-N. Javed, Yogesh Rajkumar Ramalingam · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Mohamed Khoual, Zineb Elkaimbillah, Ahmed Ettalbi · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.068 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.68 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.068
+https://doi.org/10.22266/ijies2026.1231.68
 
 Abstract unavailable.
 
-### A Lightweight Cryptographic Framework with Multi-Token Authentication Integrated Behavior-Based Attack Detection for Secure Communication in IoMT
+### FedChain-BiGRU: An AI-driven Federated Deep Learning Framework for IoMT Intrusion Detection
 
-Divya Midhunchakkaravarthy, V. Pavani, Vejendla Lakshman Narayana · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Amina Atiya Dawood, Balasem Allawi Hussain, Tahseen Ali Wotaifi, Hasanain Ali Al Essa · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.062 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.67 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.062
+https://doi.org/10.22266/ijies2026.1231.67
 
 Abstract unavailable.
 
-### LACE-Net for Automated Left Ventricular Segmentation in Echocardiography Using Lightweight Attention-Based Contextual Learning
+### SCS-Mamba: Spectral-curriculum Sharpness-aware Optimization With a Gated State-space Network for Few-epoch Hyperspectral Image Classification
 
-G Balaraju, Aravindhan Kurunthachalam · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Pooja Dahiya, Kavita Rathi · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.059 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.66 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.059
+https://doi.org/10.22266/ijies2026.1231.66
 
 Abstract unavailable.
 
-### Edge Intelligent Cervical Cancer Pre-Screening System Using Lightweight Deep Learning on Smartphone Captured Colposcopy Images
+### PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents
 
-Arumugam Suresh, S Sadagopan, R. Kavitha, U. Anis Fathima, Deepak Patidar, S.K Kiruba · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Kranthi Kumar Gunda, Geetha Arjunan · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.056 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.65 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.056
+https://doi.org/10.22266/ijies2026.1231.65
 
 Abstract unavailable.
 
-### Privacy Preserving Cloud Enabled Multimodal Data Fusion Framework for Remote Alzheimer’s Disease Progression Tracking in Smart Home Environments
+### A Low-bit Quantization and Pose Evaluation of a Video Diffusion Transformer against the Noise Floor
 
-Bharati Pandurang Kawade, R. Shanthi, G. Durgadevi, D.S. Chandra Sekaran, Kuppusami Baskaran, Amit Kumar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Alaa Abdullah Albaghdadi, Ahmad Reza Naghsh‐Nilchi · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.053 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.64 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.053
+https://doi.org/10.22266/ijies2026.1231.64
 
 Abstract unavailable.
 
-### Ambient Assisted Living Platform with Federated Edge Intelligence for Non-Intrusive Cognitive Decline Monitoring in Alzheimer’s Patients
+### Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning
 
-H S Gururaja, S. Nandhineeswari, Natarajan Muninathan, Ashok Bhansali, P. Vasanthi, Sanjiv Rao Godla · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Mahmoud Gamal, Mennat Allah Mohamed Ahmed, Eman Mohamed Ahmed Hamdallah, Nermeen Mahmoud Kashef · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.051 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.63 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.051
+https://doi.org/10.22266/ijies2026.1231.63
 
 Abstract unavailable.
 
-### Streaming Data Analytics Pipeline for Real Time Behavioral Pattern Mining in Wearable Body Sensor Network Deployments
+### A U-Mamba-DLKA Framework with Artificial Rabbits Optimization for Automated Liver CT Image Segmentation
 
-Arivukkodi R, M. Parisa Beham, C. Menaka, S. Rama Sree, Ramaswamy Velmurugan, Rakesh Kumar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Janisha A, R Mathusoothana S Kumar · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.048 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.62 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.048
+https://doi.org/10.22266/ijies2026.1231.62
 
 Abstract unavailable.
 
-### Knowledge Graph Driven Semantic Data Fusion for Heterogeneous Sensor Streams in Pervasive Ambient Intelligence Environments
+### RPP-FL: A Robust and Privacy-aware Federated Learning Framework for IIoT Anomaly Detection under Non-IID Data and Poisoning Attacks
 
-R. Yogheesha, A. Brahmananda Reddy, V. Dhanalakshmi, Sridevi Gamini, R. Tamilselvi, N. Herald Anantha Rufus · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Hiba Jasim Hadi, Ammar Awad Mutlag, Zaid Jasim Al-Araji, Balqees Talal Hasan, Fahad Ahmed Shaban · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.047 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.61 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.047
+https://doi.org/10.22266/ijies2026.1231.61
 
 Abstract unavailable.
 
-### Autonomous Workload Migration Framework Using Predictive Analytics for Seamless Mobility in Multi-Access Edge Cloud Systems
+### DMSA-KANet: Improving Breast Cancer Segmentation in Mammography through Deep Supervision Multi-scale Attention and Kolmogorov-Arnold Networks
 
-G. Durgadevi, K. Anitha, Nitish Bhardwaj, A. Selwin Mich Priyadharson, A. Phani Sridhar, R. Kalpana · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Dyah Titisari, Andrew Prasetyo, Eko Mulyanto Yuniarno, I Ketut Eddy Purnama, Mauridhi Hery Purnomo · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.046 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.57 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.046
+https://doi.org/10.22266/ijies2026.1231.57
 
 Abstract unavailable.
 
-### Privacy Preserving Context Aware Service Recommendation Using Federated Learning Across Smart Space Cloud Platforms
+### Evaluation Protocol Matters More Than Model Choice: A Simulated-data Study of Intrusion Detection from Raw Network Metadata Under a Preserved Class Prior
 
-G. Visalaxi, R. Harshini, Asheesh Tiwari, R. Rathivarshini, S. Rama Sree, R. Julian Menezes · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Musab B. Alzghoul, Mahmoud Khalid Baklizi, Mohammad Alkhazaleh, Osama Qtaish · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.045 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.56 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.045
+https://doi.org/10.22266/ijies2026.1231.56
 
 Abstract unavailable.
 
-### Serverless Elastic Inference Architecture for Deploying Lightweight Deep Learning Models in Resource Constrained Mobile Cloud Environments
+### Bushbaby Optimization Algorithm: A Nature-inspired Metaheuristic Optimization Approach for Engineering Applications
 
-T. Harikrishna, E. Shalini, Nikhil Govil, S Monika, Makineedi Raja Babu, Aanandha Saravanan Kumar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Zeinab Montazeri, Mohammad Dehghani, Raed Abu Zitar, Omar Almomani, Widi Aribowo, Om Parkash Malik, Kei Eguchi · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.044 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.55 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.044
+https://doi.org/10.22266/ijies2026.1231.55
 
 Abstract unavailable.
 
-### Latency Aware Task Offloading Optimization Using Deep Reinforcement Learning in Mobile Edge Cloud Computing Continuum
+### YourPose-CNN: A Multi-Head Mask-Guided Unified Framework for Head Pose Estimation Using ZetaLite U-Net
 
-V. Rasikha, B. Saraswathi, Juginder Pal Singh, S. Padmini, Sanjiv Rao Godla, Velmurugan Ayyamperumal · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Shet Reshma Prakash, V N Manju · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.043 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.54 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.043
+https://doi.org/10.22266/ijies2026.1231.54
 
 Abstract unavailable.
 
-### Attention Based Temporal Convolutional Networks for Real-Time Intrusion Detection in Mobile Ad Hoc Network Traffic Streams
+### A Graph Neural Network Approach for Joint Security and Performance Management
 
-J. Manikandan, Sabaria Swaminathan, Devendra Kumar, R. Mouleeshuwarapprabu, Divya Lalita Sri Jalligampala, Ponmurugan Panneer Selvam · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Abeer E. Abed, Yousra Abdul Alsahib S. Aldeen · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.042 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.50 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.042
+https://doi.org/10.22266/ijies2026.1231.50
 
 Abstract unavailable.
 
-### Reinforcement Learning Driven Dynamic Spectrum Allocation with Energy Harvesting Awareness in Cognitive Radio Sensor Networks
+### NRGA-Net: Noise-residual Guided Attention Network for Local Manipulation Detection and Localization in Satellite Imagery
 
-Sonu Lal, Hemalatha Sekar, A. Phani Sridhar, Diwakar Agarwal, Shanthi Vairavan, A. Rosi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Haidar Raad Shakir, Asmaa Sadiq Abdul Jabar · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.040 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.49 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.040
+https://doi.org/10.22266/ijies2026.1231.49
 
 Abstract unavailable.
 
-### Convolutional Neural Network Based Cross Layer Signal Quality Prediction for Adaptive Transmission Optimization in Mobile Mesh Networks
+### Codec-conditioned Image Hiding under a Matched Training Budget: Evidence from JPEG, WebP, HEIF and AVIF Recompression
 
-Kovvuri N Bhargavi, Hemant Sharma, K. Babu, Vinay Kumar Deolia, N. R. P. Nivetha, V. Mangaiyarkarasi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Mohammed Tali Almalchy, Murtadha A. Alazzawi, Ahmed Al-Shammari, Imad Ali Hasoon, Mustafa Sabah Taha · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.039 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.47 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.039
+https://doi.org/10.22266/ijies2026.1231.47
 
 Abstract unavailable.
 
-### Federated Deep Learning with Non-IID Data Partitioning for Distributed Anomaly Detection Across Heterogeneous Wireless Sensor Nodes
+### MVST: A Multi-view Spatio-temporal Transformer for Skill-aware Tennis Stroke Recognition from Skeleton Sequences
 
-S. Rama Sree, Jamvant Omkar, K. Vinoth, Aasheesh Shukla, Rajashri CK, Kiruthikadevi Kulandaivelu · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Ibnu Asror, Maman Abdurohman, Bayu Erfianto, Achmad Rizal · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.038 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.46 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.038
+https://doi.org/10.22266/ijies2026.1231.46
 
 Abstract unavailable.
 
-### Autonomic Self-Healing Service Recovery Architecture for Fault-Tolerant Ubiquitous Commerce Transaction Processing in Embedded Wearable Consumer Payment System Environments
+### ArabAgentHallu: Towards Benchmarking Hallucination Judgment and Attribution in Arabic LLM Based Agents
 
-Senthil Kumar Subburaj, Khushbu Kriplani, P. B. Edwin Prabhakar, K Kanchana, Praveen Mittal, D. Ferlin Deva Shahila · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Nadia Mahmood Hussien, Salah Taha Allawi, Basim K. Abbas · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.037 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.45 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.037
+https://doi.org/10.22266/ijies2026.1231.45
 
 Abstract unavailable.
 
-### Privacy-Preserving Federated Anomaly Detection Framework Against Fraudulent Transaction Security Threats in Resource-Constrained Mobile Banking and Financial Service Deployments
+### DTW-RL: Adaptive Routing Evaluation Interval Algorithm for Stable and Reliable RPL in Mobile IoT Networks
 
-Blessie Pathmu, A.S. Kannan, Ajitesh Kumar, Sree Devi K, G. Gayathri, T. Vijayanandh · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Aditya Wijayanto, Imas Sukaesih Sitanggang, Sri Wahjuni, Hendra Rahmawan · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.036 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.44 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.036
+https://doi.org/10.22266/ijies2026.1231.44
 
 Abstract unavailable.
 
-### Intelligent Multi Agent Reinforcement Learning Based Resource Access and Interference Mitigation for Adaptive Inventory Coordination in Cognitive Wireless Supply Chain Management Networks
+### Civet Optimization Algorithm: A Novel Metaheuristic Optimization Approach for Global Numerical Optimization
 
-A. Ajitha, P.R. Suryakumar, Hemalatha Sekar, P. Ambika, Md. Mohammad Shareef, Rachit Mittal · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Zeinab Montazeri, Mohammad Dehghani, Raed Abu Zitar, Yazeed Alsarhan, Widi Aribowo, Om Parkash Malik, Kei Eguchi · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.035 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.43 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.035
+https://doi.org/10.22266/ijies2026.1231.43
 
 Abstract unavailable.
 
-### Blockchain-Anchored Decentralized Trust Management Framework for Secure Multi-Party Financial Transaction Authorization in Urban Digital Commerce and Banking Networks
+### Cross-attention Guided CNN-Transformer-GNN Architecture for Multi-class Disaster Image Classification
 
-P. Sathiyabama, K. Gunasundari, S. Anandhi, Sunil Kumar, V. Sivakamy, R. Preetha Rajendran · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Rekha M. Pillai, S. Suprakash · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.034 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.40 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.034
+https://doi.org/10.22266/ijies2026.1231.40
 
 Abstract unavailable.
 
-### Middleware Architecture for Dependable Context-Aware Customer Service Orchestration and Personalized Marketing Delivery in Ambient Intelligence Smart Retail Space Environments
+### Attainable-performance Bounds from Label Conflict in Multiclass Network Intrusion Detection: A Controlled Evaluation on UNSW-NB15
 
-R. Vichitra, V. Saravanan, S. Esthar, K. Samundeeswari, K. Kavithamani, Avnish Sharma · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Zahraa Mohammed Hasan · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.033 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.39 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.033
+https://doi.org/10.22266/ijies2026.1231.39
 
 Abstract unavailable.
 
-### Graph Neural Network-Driven Insider Threat Detection and Confidential Information Leakage Prevention in Mobile Enterprise Human Resource Data Management Platforms
+### A Hierarchical Event-then-Severity Cascade for Crash-severity Grading from Crowdsourced Dashcam Video
 
-P. Vijayalakshmi, Utkal Khandelwal, G. Arvind Kumar, C. Ezhilazhagan, G. Pushpalakshmi, R. Jeevajothi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Mittal Darji, Nikhil N. Gondaliya · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.032 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.34 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.032
+https://doi.org/10.22266/ijies2026.1231.34
 
 Abstract unavailable.
 
-### Autonomous Knowledge Management Architecture Using Semantic Web Ontologies for Seamless Organizational Information Handoff and Strategic Decision Support in Multinational Enterprise Networks
+### HeartFedGAT: An Explainable Federated Multi-scale CNN-Graph Attention Network with Protected Model-update Transmission for Heart Disease Prediction
 
-A. Brahmananda Reddy, Om Prakesh, R. Dhanuvarshan, T. Sumathi, S. Amulu Priya, V.S Sheeja · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Anagha Achuthan, A Saritha · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.031 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.30 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.031
+https://doi.org/10.22266/ijies2026.1231.30
 
 Abstract unavailable.
 
-### Lightweight Attribute-Based Authentication and Key Agreement Protocol for Privacy-Preserving Customer Identity Verification in Ubiquitous Wearable Digital Banking Service Systems
+### Nilgai Optimization Algorithm: A New Metaheuristic Optimization Approach for Solving Standard Benchmark and Engineering Design Problems
 
-P. Maheswari, Rajesh Kumar, K. Kumar, Rathnamala S, U. Esakkiammal, R. Manjula · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Zeinab Montazeri, Mohammad Dehghani, Raed Abu Zitar, Yazeed Alsarhan, Widi Aribowo, Kei Eguchi · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.030 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.28 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.030
+https://doi.org/10.22266/ijies2026.1231.28
 
 Abstract unavailable.
 
-### Energy-Aware Federated Learning Framework for Intelligent Employee Context Recognition and Adaptive Workload Scheduling in Distributed Enterprise Human Resource Management Systems
+### A Blockchain-based Decentralized Deep Matrix Factorization Recommender System
 
-Madhavan Babu, Kondru Ayyappa Swamy, K. G. Parthiban, Priya Kamalakannan, P. Jyothi, J. Hannah Monisha · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Ahmed M. Saheb, Huda Naji Nawaf · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.028 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.25 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.028
+https://doi.org/10.22266/ijies2026.1231.25
 
 Abstract unavailable.
 
-### A Frangi Filter-Assisted Comparative Framework for HOG-SVM and CNN-Based Face Recognition
+### A Graph-enhanced Multimodal Transformer Framework for Continuous Sign Language Recognition and Gloss-assisted Translation
 
-Enas Muzaffer Jamel, Asmaa Abdul-Razzaq Al-Qaisi, Qutaiba J Altai · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Chaithra A S, Asha K H · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.027 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.24 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.027
+https://doi.org/10.22266/ijies2026.1231.24
 
 Abstract unavailable.
 
-### An Accurate Fingerprint-Based Gender Classification Model Using a Deep Learning Approach
+### Fast Discrete Orthogonal Stockwell Transform-driven Local-global Temporal Modelling with Attention-enhanced Dual-stage BiLSTM for Accurate Age and Gender Recognition from Speech
 
-Alaa Fares Alsafo, Shirin Muataz Mohammed Sideek, Hiba Dhiya Ali Basheer, Mustafa Sabah Taha · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Hassan Muhammad Al-Qurayshi, Mohammad Asadpour, Saeid Pashazadeh · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.026 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.21 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.026
+https://doi.org/10.22266/ijies2026.1231.21
 
 Abstract unavailable.
 
-### An Adaptive Context-Aware Computing Framework for Digital Transformation and High School Performance
+### Adaptive Cognitive Graph Fusion Framework for Proactive APT Defense in Federated Edge Networks
 
-Any Sayekti, Harjanto Prabowo, Agustinus Bandur, Viany Utami Tjhin · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Wasan Hashim J. Al Masoody, Abeer Abd Alhameed Alsallami, Mayasah R. Abdali · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.023 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.20 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.023
+https://doi.org/10.22266/ijies2026.1231.20
 
 Abstract unavailable.
 
-### Privacy Preserving Federated Honey Badger Optimized U Net Framework for Secure Multicenter Malaria Diagnosis Using Microscopic Blood Smear Images
+### A Lightweight Depthwise CNN with Efficient Attention Optimized by Chinese Pangolin Algorithm for Accurate and Low-latency IoMT intrusion Detection
 
-R. Saranya, N. Herald Anantha Rufus · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+M P Sowbhagya, Potukuchi Ramadevi, Renuka Vinod Chimankare, Prakash Gadipelli, Valeti Nagarjuna, Ankita Avthankar, Nitesh N. Nikam, Senthil Kumar Jagatheesaperumal et al. · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.020 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.19 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.020
+https://doi.org/10.22266/ijies2026.1231.19
 
 Abstract unavailable.
 
-### A Human-Centric Artificial Intelligence Framework for Understanding Emotional Resilience Through Literary Text Analysis of “Wake Up, Life Is Calling”
+### Markhor Optimization Algorithm: A Novel Metaheuristic Algorithm for Solving Optimization Problems
 
-M. Sangeetha, Shobha Ramaswamy, Aarti Varshney, Karthiyayini Murugesan, U. Premkumar, P. Nirmala · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Zeinab Montazeri, Mohammad Dehghani, Raed Abu Zitar, Omar Almomani, Kei Eguchi · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.018 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.13 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.018
+https://doi.org/10.22266/ijies2026.1231.13
 
 Abstract unavailable.
 
-### Combining Traditional Image Processing and Deep Learning for Accurate Lung Tumor Detection and Segmentation
+### Where Does the Agreement Come from? An Agreement-source Test for Rank-order Key Transport on Commodity Wi-Fi RSSI
 
-Mohammed Sabbih Hamoud Al-Tamimi, Maryam A. Yasir, Fatima Hassan Fadel, Zahraa H. Abed · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Riyadh Hadinah Ahtar Lakadimu, Mike Yuliana, Tita Karlita, Nailul Muna, Hendri Darmawan, Moch. Zen Samsono Hadi, Gallyndra Fatkhu Dinata, Refa Firgiyanto et al. · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.016 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.12 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.016
+https://doi.org/10.22266/ijies2026.1231.12
 
 Abstract unavailable.
 
-### Evolutionary Arctic Fox Algorithm-Optimized Lightweight Fractal-Ghost Temporal Networks for Real-Time Network Intrusion Detection
+### AgentShield Hybrid Runtime Firewall Architecture for Secure Tool Governance in Agentic Large Language Model Systems
 
-V. Jeyakumar, R. Karthik · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Uday Kareem Hussein Al-Saadi, Azhar Hasan Nsaif, Nada Abdulkareem Hameed · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.015 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.11 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.015
+https://doi.org/10.22266/ijies2026.1231.11
 
 Abstract unavailable.
 
-### Interactive Sign Language Translation for Deaf and Hard-of-Hearing Users Using Computer Vision and Large Language Models
+### Event Classification in Distributed Acoustic Sensing Data: Multi-representation Feature Engineering with Leakage-controlled Benchmarking
 
-P. Praveena, B. Sujatha · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Reeyan Afzal Khan, Shuhaida Mohamed Shuhidan, Izzatdin Abdul Aziz, Mohd Safuwan Bin Shahabudin, Irving Vitra Paputungan · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.014 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.08 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.014
+https://doi.org/10.22266/ijies2026.1231.08
 
 Abstract unavailable.
 
-### Hybrid Attention Mechanism and Adaptive Grey Wolf Optimization based Stacked Ensemble for Reliable Software Defect Prediction
+### Adversarial Graph Neural Diffusion for Zero-Day Network Anomaly Detection: A Controlled Evaluation
 
-Prashanth Kumar Bolisetty, Midhunchakkaravarthy Janarthanan, D. Shanthi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Hayder Kareem Algabri, Zaid Ibrahim Rasool, Wafaa Sallal Abbood · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.012 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.07 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.012
+https://doi.org/10.22266/ijies2026.1231.07
 
 Abstract unavailable.
 
-### Deep Learning Based Medical Diagnosis Within a Blockchain-Secured Health Information System
+### PDC-Mask R-CNN: Pixel Difference Convolution for Enhanced Instance Segmentation of Multi-label Oral Lesions in Intraoral RGB Images
 
-G. Kanimozhi, M. Prakash, N. Senthil Madasamy, D. Elisabeth Susan, Bharati B. Pannyagol, N. Suresh Kumar · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Saiful Ulya, Muljono Muljono, Heru Agus Santoso, Ruri Suko Basuki, Liftia Layyinatus Syifa, Deshinta Arrova Dewi · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.006 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.06 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.006
+https://doi.org/10.22266/ijies2026.1231.06
 
 Abstract unavailable.
 
-### Internet-Based Medical Decision Support System Using Reinforcement Learning for Adaptive Brain Tumor Screening
+### SHAP-initialised Binary Grey Wolf Optimisation for Feature Selection in Network Intrusion Detection: When Importance-Proportional Seeding Fails
 
-N. Deena Nepolian, M. Mary Synthuja Jain Preetha, K. S. Vijula Grace · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Nawar T. Thannon, Inas Amjed Almani, Fahad Ahmed Shaban, Balqees Talal Hasan, Zaid Jasim Al-Araji, Muna Fadhil Hussein · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.005 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.05 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.005
+https://doi.org/10.22266/ijies2026.1231.05
 
 Abstract unavailable.
 
-### A Blockchain-Enabled Secure Framework for Transparent Supply Chain Management and Information Sharing
+### SHAP-based Feature Stability Analysis for High-dimensional IoT Intrusion Detection Using Deep Neural Network
 
-Chennaiah Kate, Deepak Kumar, Purude Vaishali Narayanrao, Shivanadhuni Spandana, Padma N Joshi, Ravi N.Ch. · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Praveen Shivanna, Priti Mishra · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.004 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.04 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.004
+https://doi.org/10.22266/ijies2026.1231.04
 
 Abstract unavailable.
 
-### Trust-Aware Cloud-IoT Framework for Continuous Remote Health Monitoring and Diagnosis
+### Explainable Transformer-based Severity Classification of Indonesian Public Service Complaints
 
-J. Biju, T.R.V. Anandharajan, B. Keerthi Samhitha, A. Noble Mary Juliet, M. Kalyana Sundaram, Kirti Hemant Wanjale · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Délcio Silva, Deffa Rahadiyan · 2026-12-31 · International journal of intelligent engineering and systems
 
-DOI 10.58346/jowua.2026.i4.003 | openalex | License unknown
+DOI 10.22266/ijies2026.1231.03 | openalex | License cc-by-sa
 
-https://doi.org/10.58346/jowua.2026.i4.003
+https://doi.org/10.22266/ijies2026.1231.03
 
 Abstract unavailable.
 
-### An Attention-Driven Encoder–Decoder Framework with Multi-Kernel Feature Learning for DDoS Attack Detection and Mitigation
+### Agentic RAG: A Local-First Hybrid Retrieval and Source-Grounded Study Workspace
 
-S. Bhaggiaraj, K. Saravanan, A. Vishnuprasath, M. Preethi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Gangadhara G H, Akash Channappa Doddamani, Ganesh Naik K B, Deva Hari Krishna, M Ajay Kumar · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.58346/jowua.2026.i4.002 | openalex | License unknown
+DOI 10.22214/ijraset.2026.86204 | openalex | License unknown
 
-https://doi.org/10.58346/jowua.2026.i4.002
+https://doi.org/10.22214/ijraset.2026.86204
 
 Abstract unavailable.
 
-### Web system for the administration of users and processes in a cab company
+### A Dual-Biometric-Bound Mathematical Cryptographic Key Generation and Document Protection
 
-José Miguel Barrón-Adame, Joel Quintanilla-Domínguez, Benjamín Ojeda-Magaña, José Alfredo Aguirre Puente · 2026-12-30 · Journal of Technology and Innovation
+Sandeep Sengupta · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.35429/jti.2026.13.31.1.1.12 | openalex | License cc-by-nc-nd
+DOI 10.22214/ijraset.2026.86072 | openalex | License unknown
 
-https://doi.org/10.35429/jti.2026.13.31.1.1.12
+https://doi.org/10.22214/ijraset.2026.86072
 
 Abstract unavailable.
 
-### Determinant factors in the teaching-learning process of software development: An AI-Assisted analysis
+### A YOLO26-Based Real-Time Object Detection System for Automated Municipal Solid Waste Segregation
 
-Juan Carlos VAZQUEZ-BRINDIS, Helga Karina Tolano Gutiérrez, Erika Ercilia Vázquez Moreno, Laura Olivia Amavizca Váldez · 2026-12-30 · Revista de Tecnología y Educación
+Janhavi Chandekar, Sayali Kohale, Palak Khonde, Prajakta Ghyar, Rihal Kalbende · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.35429/jtae.2026.10.22.1.1.8 | openalex | License cc-by-nc-nd
+DOI 10.22214/ijraset.2026.86070 | openalex | License unknown
 
-https://doi.org/10.35429/jtae.2026.10.22.1.1.8
+https://doi.org/10.22214/ijraset.2026.86070
 
 Abstract unavailable.
 
-### Digital literacy in rural communities in costa rica: evaluation of a contextualized training experience for adults
+### RedFlow: A Secure Blood Supply Ecosystem with Decentralized Donor Verification and Traceability
 
-Roberto Morales-Hernández, Rodolfo Echandi-Pacheco · 2026-12-30 · Journal Schools of Economic Thought and Methology
+Prajwal K. L., Mounesh H., Sania Nadaf, Sanjay Y. P., Lakshmi K C · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.35429/jsetm.2026.10.16.2.1.9 | openalex | License cc-by-nc-nd
+DOI 10.22214/ijraset.2026.86058 | openalex | License unknown
 
-https://doi.org/10.35429/jsetm.2026.10.16.2.1.9
+https://doi.org/10.22214/ijraset.2026.86058
 
 Abstract unavailable.
 
-### Use of mobile devices and their relationship with academic performance and student behavior in Business Management Engineering students at the Instituto Tecnológico de Nuevo León
+### Design and Implementation of Trace-It: A Fiat-Native Donation Traceability System with Asynchronous Blockchain Audit Anchoring
 
-Elisa Hernández-Saldívar, Magaly Oyervides-Villarreal, Maricela Ríos-Castillo, Clara Maria Villarreal-Benavides · 2026-12-30 · Revista de Sociología Contemporánea
+Aaditya Singh, Aarush Jain, Aditya Sontakke, Aniket Iyer · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.35429/jocs.2026.13.32.2.1.11 | openalex | License cc-by-nc-nd
+DOI 10.22214/ijraset.2026.86052 | openalex | License unknown
 
-https://doi.org/10.35429/jocs.2026.13.32.2.1.11
+https://doi.org/10.22214/ijraset.2026.86052
 
 Abstract unavailable.
 
-### Technological innovation and community knowledge management as a regional development strategy: the case of the Sembrando Vida program in Chontalpa, Tabasco
+### AI-Powered Decentralized Cyber Threat Intelligence Network Using Blockchain and Explainable AI
 
-Lucila Jáuregui Wade, Jucelly Castro-De la Cruz, Hortensia Eliseo-Dantés, José Eliseo · 2026-12-30 · Journal Labor and Demographic economics
+M Vaishnavi, Punitha M, Sinchana Hegde, B Vihas · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.35429/jlde.2026.10.16.3.1.8 | openalex | License cc-by-nc-nd
+DOI 10.22214/ijraset.2026.86051 | openalex | License unknown
 
-https://doi.org/10.35429/jlde.2026.10.16.3.1.8
+https://doi.org/10.22214/ijraset.2026.86051
 
 Abstract unavailable.
 
-### Evaluation of an Application for Student Attendance Management
+### A Contactless Wellness Pipeline with a Controlled Study of Cross-Modal HRV Adaptation for Stress Detection
 
-Yolanda Marysol Escorza-Sánchez, Héctor Eduardo Mendoza Espinoza, José Gadiel Fuentes-Trejo, Jessica Baltazar-Ñonthe · 2026-12-30 · Revista de Tecnologías de la Información
+Meheer Shukla, Gopal Gawande · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.35429/jit.2026.13.33.4.1.11 | openalex | License cc-by-nc-nd
+DOI 10.22214/ijraset.2026.86050 | openalex | License unknown
 
-https://doi.org/10.35429/jit.2026.13.33.4.1.11
+https://doi.org/10.22214/ijraset.2026.86050
 
 Abstract unavailable.
 
-### Diagnostic capability in automated processes using exceptions, functional validations, and traceability: an experimental study
+### CyberShield: Advancing Digital Trust through Intelligent Scam Detection and Evidence Integrity
 
-Ricardo Burciaga-Alarcón, Laura Cristina Vázquez de los Santos, Teresita de Jesús Meléndez-Silva, Cristian Acevedo-Rodríguez · 2026-12-30 · Revista de Tecnologías de la Información
+Apoorva I U, Maruthi J, Lohith Kumar R, Gowreesha H B · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.35429/jit.2026.13.33.2.1.9 | openalex | License cc-by-nc-nd
+DOI 10.22214/ijraset.2026.86046 | openalex | License unknown
 
-https://doi.org/10.35429/jit.2026.13.33.2.1.9
+https://doi.org/10.22214/ijraset.2026.86046
 
 Abstract unavailable.
 
-### Design and evaluation of the user experience in an immersive web system
+### Decentralized Voting System Using Ethereum Blockchain
 
-Nancy P. Flores-Azcanio, Jorge Daniel González-Hernández, Ivonne Echevarría-Chan, Hugo Ortiz-Quiroga · 2026-12-30 · ECORFAN Journal Mexico
+Arshiya Shaikh, Mohammadi Noorain Gadekar, Meraj Alam Khan, Meghanathasingh Hajeri, Syed Gilani Pasha · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.35429/ejm.2026.17.35.2.1.6 | openalex | License cc-by-nc-nd
+DOI 10.22214/ijraset.2026.86036 | openalex | License unknown
 
-https://doi.org/10.35429/ejm.2026.17.35.2.1.6
+https://doi.org/10.22214/ijraset.2026.86036
 
 Abstract unavailable.
 
-### Automated Detection of Counterfeit Indian Currency by Xception CNN and Edge Image Capture with ESP32
+### Hand Gesture Controlled Light System Using Arduino UNO, Python and MediaPipe
 
-Shubhankar Pandey, Meera Singh · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Aishwarya Raviraj Vedpathak, Aniket Nitin Tandale, Ranjeet Baban Patil, Abhishek Ajit Jadhav · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.33425/3066-1226.1197 | openalex | License unknown
+DOI 10.22214/ijraset.2026.86006 | openalex | License unknown
 
-https://sciencexcel.com/articles/fLiOrbHnVmTryVEhkcnCZPuOw6lrnBH6cD6YGYep.pdf
+https://doi.org/10.22214/ijraset.2026.86006
 
 Abstract unavailable.
 
-### Analyzing the Role of Edge Computing in Enhancing AI Applications in Healthcare
+### Local Criteria for Joint Continuity in Rees Quotients of Topological Ternary Semigroups
 
-Syeda Farhath Begum, Sannnella Prabhaker, Pradeep K Athira · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Archana Kumari, Bharti Kumari · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.33425/3066-1226.1188 | openalex | License unknown
+DOI 10.22214/ijraset.2026.85965 | openalex | License unknown
 
-https://sciencexcel.com/articles/neVkikMwhkcT38HYxYELroWfp0I0j0EtmUm2Y7ew.pdf
+https://doi.org/10.22214/ijraset.2026.85965
 
 Abstract unavailable.
 
-### Fuzzy Logic in Adaptive Learning Systems For Personalized Education
+### A Comparative Review on: Al-Powered Real-Time Multilingual Internet Voice-Calling System
 
-Koneti Krishnaiah, Mounika Reddy Tallapally, Sivaiah Tata · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Archana Ugale, Mukund Thorat, Rohit Mali, Sayali Shinde, Paritosh Shirsath · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.33425/3066-1226.1186 | openalex | License unknown
+DOI 10.22214/ijraset.2026.85858 | openalex | License unknown
 
-https://sciencexcel.com/articles/DwrLIEaKdRfqSgj0d8sACh5ynB45u4SIlJtkqLfI.pdf
+https://doi.org/10.22214/ijraset.2026.85858
 
 Abstract unavailable.
 
-### Evaluating Continual Learning Techniques in Edge AI for Real-Time Applications
+### A Comparative Review on: Intelligent Data Cleaning, Transformation and Visualization Using the AI-Powered Auto Cleanser System
 
-Farheen Sultana, Mohd Zabih, Janardhan Golla · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Archana Ugale, Krunal Kadu, Prem Chavan, Ishwari Bhorkade, Vishal Bhabad · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
 
-DOI 10.33425/3066-1226.1184 | openalex | License unknown
+DOI 10.22214/ijraset.2026.85797 | openalex | License unknown
 
-https://sciencexcel.com/articles/zfQQlWhvVxDnjNBbqgWNqqpUZC1Vdsf9KAdBbY1T.pdf
+https://doi.org/10.22214/ijraset.2026.85797
 
 Abstract unavailable.
 
-### Lifelong Learning in AI: A Fuzzy Logic-Based Approach to Knowledge Retention
+### NUISS: A User-Centered Prototype for International Student Administrative Support
 
-Koneti Krishnaiah, Kasi Sailaja, Sivaiah Tata · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Juanjuan Huang, Cuicui Li · 2026-12-31 · Venue unspecified
 
-DOI 10.33425/3066-1226.1183 | openalex | License unknown
+DOI 10.17613/px901-kjq73 | openalex | License cc-by-nc-nd
 
-https://sciencexcel.com/articles/NN6SqIvl30RBuTV2UQFT1yh99kcCf2ncEGBjbJbx.pdf
+https://pub.respai.de/articles/1-1/is1-10.pdf
 
 Abstract unavailable.
 
-### Graph-Based Cryptographic Encoding and Epidemiological Modeling via Even Felicitous Labeling
+### SOAR: Smooth Online Activation Routing for Stable Neural Learning from Evolving Streams
 
-Narayanan NL, Gayathri S, Jamal Barakath, Avinash N, Nanthitha MM, Sampoornam M, Vikraman Balaji · 2026-12-30 · Journal of Computational Mathematica
+Sizhen Niu · 2026-12-31 · Venue unspecified
 
-DOI 10.26524/cm240 | openalex | License cc-by
+DOI 10.17613/nzztb-q4520 | openalex | License cc-by-nc-nd
 
-https://shcpub.in/index.php/cm/article/download/491/279
+https://pub.respai.de/articles/1-2/is2-3.pdf
 
-In this work, we have identifified a way for encoding a secret message utilizing the GMJ (Graph Message Jumbled) Code and even felicitous labeling on fifive-star graphs K1,σ1 ∪ K1,σ2 ∪ K1,σ3 ∪ K1,σ4 ∪ K1,σ5 . For every star graph, we give two examples and use a Java program to apply alphabetical techniques to the Corona Number and Triangular Number. A strategy for labeling an even felicitous graph and flflowchart is provided for transforming plaintext into ciphertext (Picture Coding). Furthermore, we demonstrate an innovative application of these graph labeling techniques to epidemiological modeling through a detailed analysis of the SIR (Susceptible-Infected-Recovered) epidemic model on star networks. The paper shows how felicitous labeling can encode varying transmission probabilities and infection states, providing insights for targeted public health interventions. This interdisciplinary approach bridges cryptography, graph theory, and epidemiology, offffering both secure communication methods and practical disease spread modeling frameworks.
+Abstract unavailable.
 
-### Detailed Proposed Algorithm: Symmetric Encryption and Decryption Using Eulerian Circuits in Simple Graphs
+### Algorithmic Justice and Responsible AI Journalism: A Comparative Communication Policy Perspective in East Asia
 
-Yashmin Banu, Biplab Kumar Rath, Debasis Gountia · 2026-12-30 · Journal of Computational Mathematica
+Renxiudi Huang, Linjia Bai · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.26524/cm239 | openalex | License cc-by
+DOI 10.17613/jchtw-w2z97 | openalex | License unknown
 
-https://shcpub.in/index.php/cm/article/download/490/278
+https://philpapers.org/archive/HUAAJA.pdf
 
-This paper proposes a novel symmetric-key encryption scheme using simple weighted graphs and Eulerian circuits. Unlike NP-complete Hamiltonian cycle methods, it employs polynomial-time Eulerian circuits via Hierholzer‘s algorithm. Plaintext is mapped to a weighted graph using a secret key. An Eulerian circuit generates a dynamic key and Euler Tour Matrix. Encryption uses matrix multiplications with a shared upper triangular key and modular reduction. Decryption reverses the operations using matrix inverses. Statistical tests confirm strong diffusion and randomness. The scheme provides better efficiency and scalability than traditional Hamiltonian-based approaches.
+Abstract unavailable.
 
-### SUBVERSI TRAUMA EKOLOGIS: DIALEKTIKA WHIMSICAL-TRAGIC DAN KONDISI BATAS DEFAMILIARISASI DALAM KAMPANYE VISUAL ANTI-PERBURUAN GAJAH SUMATERA: SUBVERTING ECOLOGICAL TRAUMA: THE WHIMSICAL-TRAGIC DIALECTIC AND THE BOUNDARY CONDITIONS OF DEFAMILIARISATION IN A SUMATRAN ELEPHANT ANTI-POACHING VISUAL CAMPAIGN
+### Construction of an Automated Quality Control Model for Industrial Waste Gas Online Monitoring Data Based on Unsupervised Learning
 
-Roland Ananda, Maissya Nabilla · 2026-12-30 · Jurnal Seni dan Reka Rancang: Jurnal Ilmiah Magister Desain
+Tao Lin · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.25105/jsrr.v9i3.27865 | openalex | License cc-by-nc-sa
+DOI 10.17613/g1ft7-d9j25 | openalex | License unknown
 
-https://e-journal.trisakti.ac.id/index.php/jsrr/article/download/27865/15193
+https://philpapers.org/archive/LINCOA-4.pdf
 
 Abstract unavailable.
 
-### PENGUKURAN TINGKAT USABILITY SAKI DESAIN INDUSTRI DJKI: STUDY EMPIRIS DAN REKOMENDASI PERBAIKAN ANTARMUKA: USABILITY MEASUREMENT OF SAKI INDUSTRIAL DESIGN DJKI: EMPIRICAL STUDY AND INTERFACE IMPROVEMENT RECOMMEDATIONS
+### Regulating the Frontier: Model-Level Evidence from the EU AI Act
 
-Yuke Indra Kristanto, Elda Franzia Jasjfi, Achmad Syarief · 2026-12-30 · Jurnal Seni dan Reka Rancang: Jurnal Ilmiah Magister Desain
+Han Li · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.25105/jsrr.v9i3.25688 | openalex | License cc-by-nc-sa
+DOI 10.17613/bqzbv-24862 | openalex | License unknown
 
-https://e-journal.trisakti.ac.id/index.php/jsrr/article/download/25688/15187
+https://philpapers.org/archive/LIRTFO.pdf
 
 Abstract unavailable.
 
-### STRATEGI KREATIF RANCANGAN MEDIA PROMOSI BERBASIS AUGMENTED REALITY UNTUK MENINGKATKAN INTERAKSI PELANGGAN: STUDI KASUS PT. MAGNA MULIA MANDIRI: CREATIVE STRATEGY OF AUGMENTED REALITY BASED PROMOTION MEDIA DESIGN TO IMPROVE CUSTOMER INTERACTION: CASE STUDY OF PT. MAGNA MULIA MANDIRI
+### HF-CAM: A Hard Prototype Anchored Concept Activation Mapping for Interpretable Deep Learning
 
-Fransiskus Xaverius Chrisendi Wemaf, Wegig Murwonugroho, Agung Eko Budiwaspada · 2026-12-30 · Jurnal Seni dan Reka Rancang: Jurnal Ilmiah Magister Desain
+Yuan Liu · 2026-12-31 · PhilPapers (PhilPapers Foundation)
 
-DOI 10.25105/jsrr.v9i3.22203 | openalex | License cc-by-nc-sa
+DOI 10.17613/bbkgt-6jj79 | openalex | License unknown
 
-https://e-journal.trisakti.ac.id/index.php/jsrr/article/download/22203/15185
+https://philpapers.org/archive/LIUHAH.pdf
 
 Abstract unavailable.
 
-### Augmented reality and purchase intention in e-commerce: An integrative review of cognitive, affective and trust mechanisms
+### The Sociolinguistics of Machine Identity: LLM Personality and Ideology Propagation
 
-Abderrahmane Berahal, Sara Lebbar · 2026-12-30 · RMd Economics Management &amp; Social Sciences
+Guangni Li · 2026-12-31 · Venue unspecified
 
-DOI 10.23882/emss26415 | openalex | License cc-by-nc
+DOI 10.17613/90v07-0pa54 | openalex | License cc-by-nc-nd
 
-https://ojs.nmdjournals.org/index.php/emss/article/download/415/297
+https://pub.respai.de/articles/1-2/is2-4.pdf
 
 Abstract unavailable.
 
-### Multi-criteria mathematical model of a heterogeneous fog computing environment for the industrial internet of things
+### The Effectiveness of Digital Drawing Video Tutorials as Instructional Media
 
-Alexey V. Popov, A. S. Luk’yanov · 2026-12-30 · Вестник Югорского государственного университета
+Savira Damayanti, Dwi Widjarnako, Muh Fakhrihul Na'am · 2026-12-31 · Journal of Vocational and Career Education
 
-DOI 10.18822/byusu20260469-77 | openalex | License cc-by-sa
+DOI 10.15294/jvce.v11i2.45431 | openalex | License cc-by
 
-https://vestnikugrasu.org/byusu/article/download/717771/229853
+https://journal.unnes.ac.id/journals/jvce/article/download/45431/8668
 
-Abstract unavailable.
+Students have difficulty understanding the complex techniques of digital drawing without a clear and interactive visual guide. Video tutorials as media are an alternative solution that can provide the visualization in step-by-step and learning flexibility in accordance with students' individual learning pace. This study aims to analyze the effectiveness of video tutorials for using Adobe Illustrator as instructional media. The study used a quasi-experimental design. The subjects of the study were 11th-grade students majoring in Fashion Design at SMK Islam Sudirman 1 Ambarawa, consisting of two classes: XI Tabus 1 with 30 students and X Tabus 2 with 30 students. The techniques for collecting data were a validation sheet from media and material experts, a digital drawing skill test (posttest), and student and teacher questionnaires. Data were analyzed using descriptive statistics and an independent sample t-test to measure the effectiveness of the media. The results of the effectiveness test showed a significant difference in student skills between the experimental and control groups, as reflected in the mean posttest score. The statistical test showed a significance value [0.000]…
 
-### Comprehensive method of qualimetry of the information resource of the automated system
+### ANALYSIS OF GEOMETRIC ACCURACY OF GAOFEN-7 SATELLITE SCENES
 
-Алексей Валерьевич Богомолов, Прохоров Михаил Александрович · 2026-12-30 · Вестник Югорского государственного университета
+Krzysztof Szczepański, Krzysztof Bakuła · 2026-12-31 · Archives of Photogrammetry Cartography and Remote Sensing
 
-DOI 10.18822/byusu20260446-53 | openalex | License cc-by-sa
+DOI 10.14681/apcrs-2025-002 | openalex | License unknown
 
-https://vestnikugrasu.org/byusu/article/download/716978/229851
+https://doi.org/10.14681/apcrs-2025-002
 
 Abstract unavailable.
