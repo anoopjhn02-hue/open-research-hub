@@ -1,5 +1,1630 @@
 [
   {
+    "id": "doi:10.5829/ije.2027.40.02b.17",
+    "title": "Balanced Risk Assessment and Management in Development of Hard-To-Recover Reserves Using Example of Heavy Oil",
+    "authors": [
+      "Т. В. Семенова",
+      "I. O. Sokolov",
+      "Л. В. Медведева",
+      "Elena Katysheva"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "International Journal of Engineering",
+    "abstract": "Depletion of conventional oil fields and increasing requirements for the economic justification of investment projects enhance the significance of developing hard-to-recover reserves, including heavy oil, which is characterized by technological complexity, high energy intensity, and multifactor uncertainty. This study proposes a balanced risk assessment framework that integrates Monte Carlo simulation with a Mamdani-type fuzzy inference system. Quantitative project parameters are modeled as random variables, while poorly formalized geological, technical, operational, environmental, social, and political-regulatory risks are aggregated into an integral fuzzy risk index. The proposed framework is tested using open data for a heavy oil project and four integration variants: a baseline Monte Carlo model without fuzzy risk adjustment, a model with risk-adjusted mean values, a model with risk-adjusted standard deviations, and a combined model. The fuzzy inference system produced a high integral risk index, Rhtr = 0.782. In the baseline model, expected NPV was −1.79 billion USD and the probability of negative NPV was 66.52%. When the integral risk index was incorporated through shifts…",
+    "doi": "10.5829/ije.2027.40.02b.17",
+    "open_access_url": "https://www.ije.ir/article_243825_2be9a31b500786277f44c509f204a9d1.pdf",
+    "landing_url": "https://doi.org/10.5829/ije.2027.40.02b.17",
+    "cited_by_count": 5,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.5705/ss.202023.0348",
+    "title": "Fisher's Combined Probability Test for Cross-Sectional Independence in Panel Data Models with Serial Correlation",
+    "authors": [
+      "Hongfei Wang",
+      "Binghui Liu",
+      "Long Feng",
+      "Yanyuan Ma"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Statistica Sinica",
+    "abstract": "",
+    "arxiv_url": "https://arxiv.org/abs/2309.08543",
+    "doi": "10.5705/ss.202023.0348",
+    "open_access_url": "http://dx.doi.org/10.5705/ss.202023.0348",
+    "landing_url": "https://doi.org/10.5705/ss.202023.0348",
+    "cited_by_count": 5,
+    "license": null
+  },
+  {
+    "id": "doi:10.54946/wilm.12297",
+    "title": "Necessary and Sufficient No-Arbitrage Conditions for the SSVI/S3 Volatility Curve",
+    "authors": [
+      "Timothy Klassen"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Wilmott",
+    "abstract": "",
+    "doi": "10.54946/wilm.12297",
+    "open_access_url": "https://doi.org/10.2139/ssrn.2725700",
+    "landing_url": "https://doi.org/10.54946/wilm.12297",
+    "cited_by_count": 4,
+    "license": null
+  },
+  {
+    "id": "doi:10.5705/ss.202024.0339",
+    "title": "Nonparametric Spatial Modeling towards the Mode",
+    "authors": [
+      "Tao Wang",
+      "Weixin Yao"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Statistica Sinica",
+    "abstract": "",
+    "doi": "10.5705/ss.202024.0339",
+    "open_access_url": "https://doi.org/10.5705/ss.202024.0339",
+    "landing_url": "https://doi.org/10.5705/ss.202024.0339",
+    "cited_by_count": 1,
+    "license": null
+  },
+  {
+    "id": "doi:10.5705/ss.202024.0106",
+    "title": "On Runs Tests for Directional Data and Their Local and Asymptotic Optimality Properties",
+    "authors": [
+      "Maxime Boucher",
+      "Christian Francq",
+      "Yuichi Goto",
+      "Thomas Verdebout"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Statistica Sinica",
+    "abstract": "",
+    "doi": "10.5705/ss.202024.0106",
+    "open_access_url": "https://doi.org/10.5705/ss.202024.0106",
+    "landing_url": "https://doi.org/10.5705/ss.202024.0106",
+    "cited_by_count": 1,
+    "license": null
+  },
+  {
+    "id": "doi:10.47654/v31y2027i1p1-24",
+    "title": "Fragile Peace, Fractured Lives: How Geopolitical Risk Shapes Human Well-Being in BRICS",
+    "authors": [
+      "Mosab I. Tabash",
+      "Umar Farooq",
+      "Suzan Sameer Issa",
+      "Abdurrahman Hakim",
+      "Zokir Mamadiyarov"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Advances in Decision Sciences",
+    "abstract": "",
+    "doi": "10.47654/v31y2027i1p1-24",
+    "open_access_url": "https://iads.site/wp-content/uploads/2026/09/Fragile-Peace-Fractured-Lives-How-Geopolitical-Risk-Shapes-Human-Well-Being-in-BRICS.pdf",
+    "landing_url": "https://doi.org/10.47654/v31y2027i1p1-24",
+    "cited_by_count": 1,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7255328556",
+    "title": "ANALISIS PELUANG DAN ANCAMAN/TANTANGAN PERDAGANGAN INTERNASIONAL INDONESIA DI KAWASAN ASIA: STUDI KASUS HUBUNGAN DAGANG DAN INVESTASI INDONESIA–TIONGKOK PADA SEKTOR HILIRISASI NIKEL",
+    "authors": [
+      "Maulana Fajri"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Economics and Business",
+    "abstract": "This study aims to analyse the opportunities, threats and challenges faced by Indonesia in international trade with Asian countries, with China as the primary focus of the study due to its position as Indonesia’s largest trading and investment partner in the region. The study employs a qualitative descriptive method using a library research approach, supported by secondary data from the Central Statistics Agency (BPS) and the Ministry of Trade of the Republic of Indonesia for the period 2024–2026. The research findings indicate that Indonesia–China trade relations present significant opportunities through the expansion of export markets for nickel and iron and steel downstream products, increased foreign direct investment (FDI) in the mineral processing and electric vehicle battery industries, and the utilisation of the ASEAN–China Free Trade Area (ACFTA) and Regional Comprehensive Economic Partnership (RCEP) schemes. However, these relations also face various challenges, such as increasing dependence on imports of raw materials and capital goods, a non-oil and gas trade deficit, reliance on foreign technology and capital, uncertainty regarding investment policy, and risks to…",
+    "doi": "",
+    "open_access_url": "https://ojs.merivamedia.com/zakatuna/article/view/62",
+    "landing_url": "https://ojs.merivamedia.com/zakatuna/article/view/62",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "https://openalex.org/W7255284045",
+    "title": "PENGARUH KEBIJAKAN MONETER GLOBAL TERHADAP STABILITAS RUPIAH DI ERA KETIDAKPASTIAN GLOBAL",
+    "authors": [
+      "Puja Maha Fatekha",
+      "Fitri Kurniawati"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Economics and Business",
+    "abstract": "This study aims to analyze the impact of global monetary policy, specifically changes in the Fed Funds Rate (FFR) by the Federal Reserve, on the stability of the Indonesian Rupiah (IDR/USD) exchange rate, inflation, and Indonesia's foreign exchange reserves in the era of global uncertainty for the 2020–2026 period. Utilizing a quantitative approach with the Vector Autoregression (VAR) method, Granger causality test, and Forecast Error Variance Decomposition (FEVD), this research simultaneously integrates the Quantity Theory of Money, Keynesian Theory of Money Demand, and the Mundell-Fleming Model. The empirical results indicate that FFR shocks have a significant impact and rapid transmission on Rupiah volatility in the short term, mediated by capital outflows. Through FEVD analysis, The Fed's policy contributes a persistent volatility to Indonesia's foreign exchange reserves due to market intervention measures by Bank Indonesia. Furthermore, the Granger causality test confirms a strong one-way relationship running from the FFR to domestic macroeconomic indicators. Policy recommendations emphasize the importance of Bank Indonesia's policy mix through the optimization of Islamic…",
+    "doi": "",
+    "open_access_url": "https://ojs.merivamedia.com/zakatuna/article/view/64",
+    "landing_url": "https://ojs.merivamedia.com/zakatuna/article/view/64",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "https://openalex.org/W7255106774",
+    "title": "Pemberdayaan Pelaku Usaha Mikro melalui Implementasi Aplikasi Pakar UMKM Berbasis Model Hibrida dan Explainable Artificial Intelligence untuk Meningkatkan Kesiapan Akses Pembiayaan",
+    "authors": [
+      "Andi Patappari",
+      "Muhammad Fadli",
+      "A. Armada Hadi Pratama"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Jurnal Pengabdian Masyarakat Universitas Lamappapoleonro",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://jurnal.abdimas.unipol.ac.id/index.php/pengabdian-jurnal/article/view/149",
+    "landing_url": "https://jurnal.abdimas.unipol.ac.id/index.php/pengabdian-jurnal/article/view/149",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7250286601",
+    "title": "The Development Compression Trap: A Framework for Understanding Uneven Development Trajectories",
+    "authors": [
+      "Ljupco Kocarev",
+      "Aleksandar Dedinec",
+      "Thierry Warin",
+      "Aleksandar Stojkov"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Réflexion (HEC Montréal)",
+    "abstract": "This paper introduces the Development Compression Trap, a condition in which rapid macroeconomic progress outpaces institutional, social, and ecological capacity, producing fragile development. Unlike the middle-income trap, the Development Compression Trap captures structural misalignments between quantitative expansion and qualitative depth across institutions, human capital, and environmental governance. A multi-dimensional framework combining compression indicators, European Union benchmarking, and Data Envelopment Analysis is applied across four domains: human capital, growth, environment and energy, and infrastructure and institutions. Macedonia is used as the primary case study, complemented by a comparative assessment of Serbia, Montenegro, Bulgaria, Romania, Croatia, Slovenia, the European Union average, and Denmark. The results reveal persistent compression, including education expansion without quality, Gross Domestic Product growth without productivity gains, and environmental reforms without enforcement. Data Envelopment Analysis results confirm that outcomes underperform relative to inputs, indicating systemic inefficiencies.",
+    "doi": "",
+    "open_access_url": "https://www.sdewes.org/jsdewes/pid14.0768",
+    "landing_url": "https://www.sdewes.org/jsdewes/pid14.0768",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "https://openalex.org/W7250185320",
+    "title": "Sowing Digital Seeds on Ancestral Soil: Indigenous Knowledge, AI Adoption, Value Co-Production and Green Innovation in Sustainable Finance",
+    "authors": [
+      "Wynn Gemini Rajula",
+      "Zheng He",
+      "Shadrach Twumasi Ankrah"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "AIS Electronic Library (AISeL)",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://aisel.aisnet.org/context/itd_forthcoming/article/1042/viewcontent/auto_convert.pdf",
+    "landing_url": "https://aisel.aisnet.org/itd_forthcoming/38",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7250174749",
+    "title": "The Asymmetric Impact of Financial Technology and Population Growth on Poverty in Asia: A Panel Quantile Approach",
+    "authors": [
+      "Pham Tien Dat",
+      "Tran Thi Le Hien",
+      "Tran Thi Kim Oanh"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "AIS Electronic Library (AISeL)",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://aisel.aisnet.org/context/itd_forthcoming/article/1037/viewcontent/auto_convert.pdf",
+    "landing_url": "https://aisel.aisnet.org/itd_forthcoming/43",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7250159033",
+    "title": "Digital Finance and Coordinated Development of Green Innovation: Mechanism Identification and Spatial Spillovers",
+    "authors": [
+      "Zihan Lin",
+      "Zhenning Zhu"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "AIS Electronic Library (AISeL)",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://aisel.aisnet.org/context/itd_forthcoming/article/1038/viewcontent/auto_convert.pdf",
+    "landing_url": "https://aisel.aisnet.org/itd_forthcoming/42",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "https://openalex.org/W7250146110",
+    "title": "Can Demand-Side Digitalisation Policies Foster Financial Inclusion? Evidence from Experiences of Demonetisation and COVID-19 in India",
+    "authors": [
+      "Tingxi Ma"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "AIS Electronic Library (AISeL)",
+    "abstract": "",
+    "doi": "",
+    "open_access_url": "https://aisel.aisnet.org/context/itd_forthcoming/article/1039/viewcontent/auto_convert.pdf",
+    "landing_url": "https://aisel.aisnet.org/itd_forthcoming/41",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.83952/mdaj.2027.1.1.4",
+    "title": "The Low-Cost Carrier Ascendancy in India: An Empirical Evaluation",
+    "authors": [
+      "Krishna Lok Singh"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Multi-Disciplinary Aviation Journal",
+    "abstract": "This study presents a quantitative assessment of the evolution and operating characteristics of low-cost carriers (LCCs) in the Indian aviation market using secondary data from regulatory agencies, government sources, airline disclosures, industry reports, and published literature. The analysis examines market development, fleet strategy, aircraft utilization, passenger load factors, unit operating costs, ancillary revenues, and factors affecting financial sustainability. Particular attention is given to the relationship between operational efficiency and the external cost environment, including aviation turbine fuel expenditure, taxation, airport infrastructure, and competitive pressures. Indian carriers are compared with selected international LCC benchmarks, including Ryanair and AirAsia, where comparable secondary data are available. The findings indicate that fleet standardization, high aircraft utilization, network scale, capacity management, and ancillary revenue generation are important characteristics of the Indian LCC operating model. However, operational efficiency does not necessarily translate into sustained profitability, as airline financial outcomes remain…",
+    "doi": "10.83952/mdaj.2027.1.1.4",
+    "open_access_url": "https://doi.org/10.83952/mdaj.2027.1.1.4",
+    "landing_url": "https://doi.org/10.83952/mdaj.2027.1.1.4",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.69569/jip.2026.548",
+    "title": "Bank Deposit Behavior and Intentions Among Banked and Unbanked Adults",
+    "authors": [
+      "Loremie Camilan",
+      "Marissa Quezon"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Interdisciplinary Perspectives",
+    "abstract": "",
+    "doi": "10.69569/jip.2026.548",
+    "open_access_url": "https://jippublication.com/index.php/jip/article/download/4179/1648",
+    "landing_url": "https://doi.org/10.69569/jip.2026.548",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.69569/jip.2026.252",
+    "title": "Economic Resilience through Financial Literacy: A Mixed-Methods Study of High-Value Crop Farmers",
+    "authors": [
+      "Nhel Jay Artajo",
+      "Cherry Ann Roxas"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Interdisciplinary Perspectives",
+    "abstract": "",
+    "doi": "10.69569/jip.2026.252",
+    "open_access_url": "https://jippublication.com/index.php/jip/article/download/4176/1645",
+    "landing_url": "https://doi.org/10.69569/jip.2026.252",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.65040/remeje.2027.01.v03n31.26",
+    "title": "إشكالية ترشيد النفقات العمومية في فترة الأزمة: دراسة في أدوار قواعد التدبير المالي وأهمية اعتماد المحاسبة التحليلية: حالة المغرب",
+    "authors": [
+      "بلماحي سهام",
+      "مسعودي يونس"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Revue Marocaine des Etudes Juridiques et Economiques",
+    "abstract": "",
+    "doi": "10.65040/remeje.2027.01.v03n31.26",
+    "open_access_url": "https://www.remeje.ma/uploads/admin-media/c10eb2df866c09636243f265bc749a469ee3787a.pdf",
+    "landing_url": "https://doi.org/10.65040/remeje.2027.01.v03n31.26",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.65040/remeje.2027.01.v03n31.06",
+    "title": "النظام القانوني لـ «مركز عمان المالي العالمي» ودوره في تعزيز الجاذبية الاستثمارية والحوكمة الاقتصادية في سلطنة عمان",
+    "authors": [
+      "بن ناصر بن حمد السلماني سعود"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Revue Marocaine des Etudes Juridiques et Economiques",
+    "abstract": "",
+    "doi": "10.65040/remeje.2027.01.v03n31.06",
+    "open_access_url": "https://www.remeje.ma/uploads/admin-media/d4ae41f1ca2bef9fd3fd52225dc848e8417f83e0.pdf",
+    "landing_url": "https://doi.org/10.65040/remeje.2027.01.v03n31.06",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.63822/jejakdigital.v3i1.6398",
+    "title": "Dinamika Ketimpangan Wilayah Antarprovinsi di Indonesia: Pendekatan Indeks Williamson dan Tipologi Klassen (2016–2025)",
+    "authors": [
+      "Dian Risa Saputri",
+      "Dania Agustina Dewi",
+      "Adya Destyandra",
+      "Dinda Ayu Pasyavinata",
+      "Fahrizal Taufiqqurrachman"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Jejak digital: Jurnal Ilmiah Multidisiplin",
+    "abstract": "",
+    "doi": "10.63822/jejakdigital.v3i1.6398",
+    "open_access_url": "https://indojurnal.com/index.php/jejakdigital/article/download/6398/5450",
+    "landing_url": "https://indojurnal.com/index.php/jejakdigital/article/view/6398",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.63775/gfbatf43",
+    "title": "Decarbonization trajectories in the Baltic States: Structural bottlenecks and the pace to 2050",
+    "authors": [
+      "Beyza GÜDEK",
+      "Ignas Mikalauskas"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Transformations and Sustainability",
+    "abstract": "",
+    "doi": "10.63775/gfbatf43",
+    "open_access_url": "https://journals.cpsa.lt/ts/article/download/46/52",
+    "landing_url": "https://doi.org/10.63775/gfbatf43",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61838/kman.lsda.481",
+    "title": "Economic Analysis of Negotiation as a Method of Dispute Resolution in Commercial Contracts, with Emphasis on Contractual Liability",
+    "authors": [
+      "Morteza Ali Daei Ahmadi",
+      "Vahid Ghasemi Ahd",
+      "Seyed Vahid Lajevardi"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Legal Studies in Digital Age",
+    "abstract": "",
+    "doi": "10.61838/kman.lsda.481",
+    "open_access_url": "https://jlsda.com/index.php/lsda/article/download/481/422",
+    "landing_url": "https://doi.org/10.61838/kman.lsda.481",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61838/kman.jtesm.517",
+    "title": "Designing Production Prosperity Strategies from the Perspective of Planning and Research and Development Affairs in Industrial Enterprises Active in the Auto Parts Manufacturing Industry",
+    "authors": [
+      "Ali Asghar Rezazadeh",
+      "Houshang Taghizadeh",
+      "Majid Bagherzadeh Khajeh"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Tiknuluzhī dar kār/āfarīnī va mudīriyyat-i istrātizhīk",
+    "abstract": "",
+    "doi": "10.61838/kman.jtesm.517",
+    "open_access_url": "https://www.journaltesm.com/index.php/journaltesm/article/download/517/494",
+    "landing_url": "https://doi.org/10.61838/kman.jtesm.517",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61838/kman.jtesm.495",
+    "title": "Econometric Analysis of Productivity Drivers in the Cement Industry: A Technology-Oriented Approach to Entrepreneurship and Strategic Management",
+    "authors": [
+      "Reza Abbasi Bakhtiari",
+      "Arshad Farahmandian",
+      "Mohammad Hasan Abdollahi"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Tiknuluzhī dar kār/āfarīnī va mudīriyyat-i istrātizhīk",
+    "abstract": "",
+    "doi": "10.61838/kman.jtesm.495",
+    "open_access_url": "https://www.journaltesm.com/index.php/journaltesm/article/download/495/487",
+    "landing_url": "https://doi.org/10.61838/kman.jtesm.495",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61838/jhrlp.345",
+    "title": "Analysis of the Impact of Bilateral Monetary Agreements and Digital Currencies on International Oil and Gas Trade",
+    "authors": [
+      "Javad Sarafraz"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Historical Research, Law and Policy",
+    "abstract": "",
+    "doi": "10.61838/jhrlp.345",
+    "open_access_url": "https://jhrlp.com/index.php/jhrlp/article/download/345/362",
+    "landing_url": "https://doi.org/10.61838/jhrlp.345",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61838/jhrlp.277",
+    "title": "The Cognitive Social Harm of Inflation in the Islamic Republic of Iran",
+    "authors": [
+      "Mohammad Jahanbakhshi",
+      "Hossein Gholamidoun",
+      "Amin Jafari",
+      "Farshad Momeni"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Historical Research, Law and Policy",
+    "abstract": "",
+    "doi": "10.61838/jhrlp.277",
+    "open_access_url": "https://jhrlp.com/index.php/jhrlp/article/download/277/240",
+    "landing_url": "https://doi.org/10.61838/jhrlp.277",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61838/jhrlp.268",
+    "title": "The Effects of Domestic Policies of Governments Before and After the Revolution in Alignment with the Command Economy Model",
+    "authors": [
+      "Shahram Mohammadi",
+      "Hasan Eivazzadeh",
+      "Malek Zolghadr"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Historical Research, Law and Policy",
+    "abstract": "",
+    "doi": "10.61838/jhrlp.268",
+    "open_access_url": "https://jhrlp.com/index.php/jhrlp/article/download/268/227",
+    "landing_url": "https://doi.org/10.61838/jhrlp.268",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61838/jhrlp.240",
+    "title": "The Dual Impact of International Sanctions and FATF Requirements on the Independence and Effectiveness of Government Financial Supervision in Iran’s Public Law System",
+    "authors": [
+      "Mohammad Reza Mohseni Bandpey",
+      "Ehsan Aghamohammadaghaee",
+      "Fathollah Rahimi",
+      "Keyvan Sedaghati"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Historical Research, Law and Policy",
+    "abstract": "",
+    "doi": "10.61838/jhrlp.240",
+    "open_access_url": "https://jhrlp.com/index.php/jhrlp/article/download/240/202",
+    "landing_url": "https://doi.org/10.61838/jhrlp.240",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61838/jhrlp.207",
+    "title": "An Analysis of the Effects of Tax Exemptions on Taxpayers and the Government",
+    "authors": [
+      "Ali Dakhili",
+      "Abdolreza Barzegar",
+      "Amir Mohammad Sediqian"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Historical Research, Law and Policy",
+    "abstract": "",
+    "doi": "10.61838/jhrlp.207",
+    "open_access_url": "https://jhrlp.com/index.php/jhrlp/article/download/207/209",
+    "landing_url": "https://doi.org/10.61838/jhrlp.207",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.61799/2216-0388.2337",
+    "title": "Resiliencia empresarial, adaptación digital y seguimiento estratégico de micro y pequeñas empresas en la frontera colombo-venezolana",
+    "authors": [
+      "Raquel Irene Laguado Ramírez",
+      "Fanny Yurley Hernández Villamizar",
+      "Miguel Omar Urbina Manrique"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Mundo FESC",
+    "abstract": "",
+    "doi": "10.61799/2216-0388.2337",
+    "open_access_url": "https://www.fesc.edu.co/Revistas/OJS/index.php/mundofesc/article/download/2337/1710",
+    "landing_url": "https://doi.org/10.61799/2216-0388.2337",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.58745/riber_16-1_694-710",
+    "title": "Balancing Risk and Efficiency: Optimal Capital Adequacy Insights for Vietnam’s Banking Sector Using Two-Stage DEA",
+    "authors": [],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Review of Integrative Business and Economics Research",
+    "abstract": "",
+    "doi": "10.58745/riber_16-1_694-710",
+    "open_access_url": "https://doi.org/10.58745/riber_16-1_694-710",
+    "landing_url": "https://doi.org/10.58745/riber_16-1_694-710",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.5829/ije.2027.40.07a.20",
+    "title": "Sectoral Loan Allocation in Multi-branch Banking Networks by Offline Multi-agent Reinforcement Learning",
+    "authors": [
+      "Y. Allahyari Emamzadeh",
+      "S. Haji Yakhchali",
+      "Reza R. Tavakkoli-Moghaddam"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "International Journal of Engineering",
+    "abstract": "This study develops an offline multi-agent reinforcement learning framework for optimizing sector-level loan budget allocations across a multi-branch banking network operating under capital stress. Motivated by the mismatch between branch scale and capital adequacy observed in Iranian banks, the proposed approach models each branch as an autonomous agent that selects continuous allocation vectors across six lending sectors while a centralized critic evaluates joint actions based on profitability, credit risk dynamics, collection performance, and diversification penalties. The use of a softmax Gaussian policy ensures economically interpretable allocations that sum to 1, while Conservative Q-learning stabilizes value estimation in the absence of online exploration. Using 20 branches of Refah Bank over 108 periods, three reward-based variants are trained and compared. Results show that historical allocations are highly skewed and dominated by extreme concentration, whereas the learned policies consistently generate smoother and more balanced sector distributions. The first approach yields the strongest performance, converting negative historical Q estimates into positive predicted…",
+    "doi": "10.5829/ije.2027.40.07a.20",
+    "open_access_url": "https://www.ije.ir/article_246259_63479078bda885e63f1b01942f684969.pdf",
+    "landing_url": "https://doi.org/10.5829/ije.2027.40.07a.20",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.57230/ejplt271glap",
+    "title": "Innovazione tecnologica, modello sviluppista e aiuti di Stato",
+    "authors": [
+      "Giovanni Luchena",
+      "Alessandra Poliseno"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "European Journal of Privacy Law & Technologies",
+    "abstract": "",
+    "doi": "10.57230/ejplt271glap",
+    "open_access_url": "https://universitypress.unisob.na.it/ojs/index.php/ejplt/article/download/2446/2000",
+    "landing_url": "https://doi.org/10.57230/ejplt271glap",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-nd"
+  },
+  {
+    "id": "doi:10.5705/ss.202024.0167",
+    "title": "On Efficient Estimation for Value-at-Risk via Location-Scale Time Series Models",
+    "authors": [
+      "Chaoxu Lei",
+      "Qianqian Zhu"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Statistica Sinica",
+    "abstract": "",
+    "doi": "10.5705/ss.202024.0167",
+    "open_access_url": "http://dx.doi.org/10.5705/ss.202024.0167",
+    "landing_url": "https://doi.org/10.5705/ss.202024.0167",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.5705/ss.202024.0035",
+    "title": "An Automatic MDDM-Based Test for Martingale Difference Hypothesis",
+    "authors": [
+      "Chen Zhong",
+      "Guochang Wang"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Statistica Sinica",
+    "abstract": "",
+    "doi": "10.5705/ss.202024.0035",
+    "open_access_url": "http://dx.doi.org/10.5705/ss.202024.0035",
+    "landing_url": "https://doi.org/10.5705/ss.202024.0035",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.5705/ss.202022.0397",
+    "title": "Localizing Multivariate CAViaR",
+    "authors": [
+      "Xiu Xu",
+      "Yegor Klochkov",
+      "Li Chen",
+      "Wolfgang Karl Härdle"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Statistica Sinica",
+    "abstract": "",
+    "doi": "10.5705/ss.202022.0397",
+    "open_access_url": "https://doi.org/10.5705/ss.202022.0397",
+    "landing_url": "https://doi.org/10.5705/ss.202022.0397",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.5530/jppcm.20270070",
+    "title": "Financial Toxicity and Drug-Related Problems on Quality of Life in Cancer Care",
+    "authors": [
+      "Vemula Jyothi",
+      "Sudarsanam Mounika",
+      "Kethireddy Pradeep",
+      "Kolapalli Prasanthi",
+      "Shaik Faizan Ali"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Pharmacy Practice and Community Medicine",
+    "abstract": "**Background:** Cancer treatment often imposes a substantial financial burden on patients, commonly described as financial toxicity. This financial burden and the complexity of anticancer medications may increase the risk of Drug-Related Problems (DRPs) and negatively affect the patient's Quality of Life (QoL). Improving patient-centered oncology care requires evaluating these factors. **Objectives:** The purpose of this study was to use standardized assessment tools to evaluate financial toxicity, identify drug-related issues, and investigate how they relate to quality of life among cancer patients. **Materials and Methods:** Prospective observational research was conducted over six months in the oncology department of a tertiary care teaching hospital. Consecutive sampling was used to recruit 150 adult cancer patients undergoing chemotherapy, targeted therapy, or supportive care. Financial toxicity was measured using the Comprehensive Score for Financial Toxicity (COST-FACIT) questionnaire, while health-related quality of life was measured using the Functional Assessment of Cancer Therapy-General (FACT-G) scale. Drug-related problems were categorized and identified using the…",
+    "doi": "10.5530/jppcm.20270070",
+    "open_access_url": "https://www.jppcm.org/article/13/1/89.pdf",
+    "landing_url": "https://doi.org/10.5530/jppcm.20270070",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.54946/wilm.12296",
+    "title": "Martingales in Practice, Part II: Stochastic Integrals Are Not Time Integrals",
+    "authors": [
+      "Xuan Feng"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Wilmott",
+    "abstract": "",
+    "doi": "10.54946/wilm.12296",
+    "open_access_url": "https://doi.org/10.2139/ssrn.7567221",
+    "landing_url": "https://doi.org/10.54946/wilm.12296",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.54946/wilm.12295",
+    "title": "A Monetary Theory of Governed Signals: Towards a Reflexive and Cognitive Refinancing System",
+    "authors": [
+      "Thierry H. Brutman"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Wilmott",
+    "abstract": "",
+    "doi": "10.54946/wilm.12295",
+    "open_access_url": "https://doi.org/10.2139/ssrn.5433398",
+    "landing_url": "https://doi.org/10.54946/wilm.12295",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.54216/jier.050103",
+    "title": "Trade Openness and Environmental Sustainability in Armenia: An Empirical Analysis of CO2 Emissions (2001–2024)",
+    "authors": [
+      "Narine H. Khalatyan"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of International Economics Research",
+    "abstract": "This paper examines the relationship between international trade openness, economic development, and environmen-tal sustainability in Armenia during 2001–2024. The main objective is to identify the relationship between trade openness, GDP per capita, and carbon dioxide (CO2) emissions. The study uses annual statistical data from the World Bank and applies descriptive statistical analysis, trend analysis, and multiple linear regression. The results demonstrate that Armenia experienced substantial growth in international trade and economic activity during the research period, accompanied by an overall increase in CO2 emissions per capita. However, the dynamics of these indicators were not uniform. The regression analysis revealed a positive but statistically insignificant relationship between trade openness and CO2 emissions. In contrast, GDP per capita demonstrated a positive and statistically significant association with carbon emissions. The regression model explained approximately 89.4% of the variation in the logarithm of CO2 emissions. The findings suggest that the environmental consequences of Armenia’s economic development cannot be explained by trade openness alone. The…",
+    "doi": "10.54216/jier.050103",
+    "open_access_url": "https://www.americaspg.com/article/4534/pdf/stream",
+    "landing_url": "https://doi.org/10.54216/jier.050103",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.54216/jier.050101",
+    "title": "Trade Barriers Within a Customs Union: Export Vulnerability and Market Adjustment in Armenia",
+    "authors": [
+      "Diana R. Galoyan"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of International Economics Research",
+    "abstract": "This paper examines Armenia’s reliance on the EAEU market and the impact of Russia’s 2026 trade restrictions on Armenian export patterns. It covers the full range of Armenian merchandise exports from 2015 to 2025 and looks at a number of specific developments in agricultural trade in 2026. The analysis is based on a range of statistical and comparative techniques to assess the geographical structure of exports, levels of market concentration and shifts in the pattern of destinations. The Herfindahl-Hirschman Index is used as a measure of the level of concentration of exports within the EAEU. The results show that Russia continues to be Armenia’s dominant trading partner in the EAEU, taking up around 92% of Armenia’s total exports to EAEU countries in 2025. The degree of dependence is particularly pronounced in the case of vegetables, fish and fruit with Russian market shares of 98%, 97% and 93% respectively. The trade restrictions introduced in 2026 were accompanied by a fall in agricultural exports and a change in the geographical pattern of those exports. Some exporters have shifted their products to Georgia, Uzbekistan and other countries. The data available do not allow us to…",
+    "doi": "10.54216/jier.050101",
+    "open_access_url": "https://www.americaspg.com/article/4530/pdf/stream",
+    "landing_url": "https://doi.org/10.54216/jier.050101",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.54216/ajbor.150102",
+    "title": "Purpose-Specific Financial Analytics for Entrepreneurial Credit Market Screening",
+    "authors": [
+      "Samandarboy Sulaymanov",
+      "Olimjonov Abbosjon Olimjonovich"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "American Journal of Business and Operations Research",
+    "abstract": "A lender choosing markets for small-enterprise finance may use account ownership as a shortcut for credit demand. This article asks whether that shortcut identifies places where adults report borrowing to start or operate a business. We analyze the 2024 country estimates in the World Bank’s Global Findex Database 2025: 98 economies with complete business borrowing, account, formal-channel borrowing and formal saving measures. Account ownership and business borrowing are negatively associated across those economies (Spearman ρ = −0.220). An account-only model has a leave-one-economy-out mean absolute error of 5.529 percentage points, close to a constant forecast (5.580); adding formal-channel borrowing barely changes it. Adding formal saving reduces error to 4.700 points, although individual country errors remain substantial. Fifteen economies fall simultaneously above the sample’s upper quartile of business borrowing and below its median account ownership. In 40 economies with paired gender estimates, men have higher business borrowing in 19 and women in 21; account gender gaps do not reproduce a uniform enterprise-credit gap. These are country-level diagnostics of reported…",
+    "doi": "10.54216/ajbor.150102",
+    "open_access_url": "https://www.americaspg.com/article/4522/pdf/stream",
+    "landing_url": "https://doi.org/10.54216/ajbor.150102",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.54216/ajbor.150101",
+    "title": "When Tariff Averages Misrank Markets: A Business Intelligence Audit of WTO 2025 Profiles",
+    "authors": [
+      "Seyfettin Artan"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "American Journal of Business and Operations Research",
+    "abstract": "Procurement teams often rank destination markets using a single published tariff average. Whether that ordering survives a change of measurement is a practical question for business intelligence. We audit the 2025 World Tariff Profiles, retaining 101 economies with matching 2024 most-favoured-nation (MFN) applied tariffs, reported trade-weighted tariffs, and 2023 import totals. A reproducible screen compares simple and trade-weighted averages, ranking changes, duty-free subheading shares, and the share of subheadings facing duties above 15%. The median simple average is 7.5% and the median trade-weighted average is 6.9%; the within-economy weighted-minus-simple median is −0.6 percentage points. Thirty-five economies differ by at least two points. With ties retained at each top-25 cutoff, 28 economies qualify under the simple rate and 26 under the weighted rate, but only 20 qualify under both. Türkiye falls from 17.3% to 7.0%, whereas Dominica rises from 10.7% to 15.9%. Disagreement persists among larger import markets: 13 of 31 economies with at least US$50 billion in 2023 imports have a gap of two points or more. A layered dashboard should therefore trigger product-level…",
+    "doi": "10.54216/ajbor.150101",
+    "open_access_url": "https://www.americaspg.com/article/4521/pdf/stream",
+    "landing_url": "https://doi.org/10.54216/ajbor.150101",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.5281/zenodo.25788780",
+    "title": "BUXORO VILOYATIDA RO'YXATGA OLINGAN VA BAHOLANGAN ISHSIZLIK O'RTASIDAGI TAFOVUT",
+    "authors": [
+      "Temurbek Baxodirovich Salimov"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "abstract": "Maqolada Buxoro viloyatida mahalliy mehnat organlarida rasman ro'yxatga olingan ishsizlar soni bilan statistik baholangan ishsizlar soni o'rtasidagi tafovut 2010–2025 yillar uchun rasmiy ma'lumotlar asosida tahlil qilingan. Ro'yxatga olinganlarning baholangan ishsizlar sonidagi ulushi (qamrov koeffitsiyenti) hisoblanib, respublika va boshqa hududlar bilan solishtirilgan. 2024 yilda viloyatda taxminan 45,1 ming ishsizdan atigi 2 909 kishi (6,5 %) ro'yxatga olingan; bu ko'rsatkich 14 hudud orasida eng yuqori bo'lsa-da, ishsizlarning 93 foizdan ortig'i davlat bandlik xizmatlari hisobidan tashqarida qolmoqda. Shu davrda viloyatda bandlik darajasi 2010 yildagi 74,5 foizdan 2021–2022 yillarda 67,2 foizgacha pasayib, 2025 yilda 70,8 foizga qayta ko'tarilgan. Hududlararo panel ma'lumotlarida (2021–2024) qamrov koeffitsiyenti kambag'allik darajasi bilan ijobiy bog'liq (r = 0,44). Natijalar ishsizlarni hisobga olish tizimini kengaytirish va ro'yxat ma'lumotlarini tanlama tadqiqotlar bilan muvofiqlashtirish zarurligini ko'rsatadi.",
+    "doi": "10.5281/zenodo.25788780",
+    "open_access_url": "https://doi.org/10.5281/zenodo.25788780",
+    "landing_url": "https://doi.org/10.5281/zenodo.25788780",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.5281/zenodo.25776968",
+    "title": "The Joule Protocol (v1.0): An Open-Source Thermodynamic Monetary System",
+    "authors": [
+      "369 Jiang"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "abstract": "For two centuries, monetary theory has oscillated between two fundamentally opposed doctrines: the Currency School, which seeks to constrain money creation through artificial supply restrictions to simulate scarcity and prevent inflation, and the Banking School, which insists credit must expand elastically in response to the demands of real economic activity. Yet neither offers a sufficient account of systemic financial instability. Both frameworks underestimate the capacity of non-bank institutions and shadow banking networks to create credit independently of conventional monetary aggregates and traditional banking balance sheets. Through bills of exchange, repo chains, collateral rehypothecation, and synthetic financial instruments, financial obligations can proliferate far beyond the apparent boundaries of the regulated perimeter whenever base money is either artificially rigid or privately hoardable with positive risk-free carry. Simultaneously, the prospective emergence of Artificial Superintelligence (ASI), high-efficiency solar conversion, and controlled nuclear fusion disrupts both wage-based income distribution and the pre-industrial premise of energy scarcity, raising…",
+    "doi": "10.5281/zenodo.25776968",
+    "open_access_url": "https://doi.org/10.5281/zenodo.25776968",
+    "landing_url": "https://doi.org/10.5281/zenodo.25776968",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.5281/zenodo.25768889",
+    "title": "Aprendizaje no supervisado para el agrupamiento de datos catastrales",
+    "authors": [
+      "Carolina Herrera Mendoza",
+      "Jesús Reyes-Acosta",
+      "Rosa María Valdovinos Rosas",
+      "Francisco Zepeda Mondragón"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "abstract": "La planeación urbana en México enfrenta grandes desafíos relacionados con la disponibilidad y calidad de la información dentro de los portales de transparencia gubernamental, en cuyos datos se pueda evidenciar la dinámica del mercado inmobiliario, situación que limita la toma de decisiones basadas en evidencia científica para el diseño de políticas de suelo y vivienda. El presente estudio tiene por objetivo analizar los patrones de segmentación del mercado inmobiliario utilizando datos catastrales de acceso público de la alcaldía Álvaro Obregón de la Ciudad de México mediante la aplicación de algoritmos de aprendizaje no supervisado (ANS). Para ello, se procesó un conjunto de datos original con 173,022 registros catastrales con información sobre superficie de terreno, superficie de construcción, año de construcción, uso del suelo, entre otros, aplicando el algoritmo K-Medias, donde se aplicaron técnicas de reducción de dimensionalidad. Los hallazgos muestran que los algoritmos de ANS son una herramienta valiosa para comprender la complejidad de la dinámica territorial del suelo urbano; no obstante, existen limitaciones inherentes a la información catastral pública, para la…",
+    "doi": "10.5281/zenodo.25768889",
+    "open_access_url": "https://zenodo.org/records/25768890/files/01%20Aprendizaje%20no%20supervisado%20para%20el%20agrupamiento%20de%20datos%20catastrales%20caso%20%C3%81lvaro%20Obreg%C3%B3n.pdf",
+    "landing_url": "https://doi.org/10.5281/zenodo.25768889",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.5281/zenodo.25721450",
+    "title": "TALAB VA TAKLIF TAHLILI ASOSLARI: NAZARIYA VA AMALIY HISOB-KITOBLAR",
+    "authors": [
+      "Urunbayeva Yulduz Pirnazarovna",
+      "Munisa Davronova"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "abstract": "Maqolada talab va taklif qonunlari, ularga ta'sir etuvchi omillar hamda bozor muvozanatining shakllanishi yoritilgan. Shartli meva bozori misolida muvozanat narxi va hajmi hisoblanib, talab va taklif siljiganda ular qanday o'zgarishi ko'rsatilgan. Davlat tomonidan narx chegaralari o'rnatilishining taqchillik, ortiqcha taklif va jamiyat farovonligiga ta'siri, soliq yukining taqsimlanishi baholanib, tavsiyalar berilgan.",
+    "doi": "10.5281/zenodo.25721450",
+    "open_access_url": "https://zenodo.org/records/25721451/files/TALAB-VA-TAKLIF-TAHLILI-ASOSLARI-NAZARIYA-VA-AMALIY-HISOB-KITOBLAR.pdf",
+    "landing_url": "https://doi.org/10.5281/zenodo.25721450",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.5281/zenodo.25694265",
+    "title": "BOZOR HOKIMIYATI SHAROITIDA NARX BELGILASH TAMOYILLARI",
+    "authors": [
+      "Urunbayeva Yulduz Pirnazarovna",
+      "Bobomurod Fayzullayev"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "abstract": "Maqolada bozor hokimiyatiga ega firmaning narx belgilash tamoyillari yoritilgan. Shartli kinoteatr misolida foydani maksimallashtiruvchi narx, Lerner indeksi va narx diskriminatsiyasining natijalari hisoblangan. Xarajat o'zgarganda hamda bozorga yangi firmalar kirganda narx qanday o'zgarishi ko'rsatilib, tadbirkorlar va davlat siyosati uchun tavsiyalar berilgan.",
+    "doi": "10.5281/zenodo.25694265",
+    "open_access_url": "https://zenodo.org/records/25694266/files/BOZOR-HOKIMIYATI-SHAROITIDA-NARX-BELGILASH-TAMOYILLARI.pdf",
+    "landing_url": "https://doi.org/10.5281/zenodo.25694265",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.5281/zenodo.24790820",
+    "title": "The financial \"bubble\" and risks in investments in artificial intelligence-based technologies in the U.S. stock market during 2023-2026: The case of NVIDIA and the market correction triggered by DeepSeek in january 2025",
+    "authors": [
+      "Людмила Федевич",
+      "Nataliia PETRYSHYN",
+      "Zinoviy Berezivskyy",
+      "Олексій Заярнюк"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Clío. Revista de Historia, Ciencias Humanas y Pensamiento Crítico.",
+    "abstract": "",
+    "doi": "10.5281/zenodo.24790820",
+    "open_access_url": "https://revistaclio.es/index.php/edicionesclio/article/view/1115",
+    "landing_url": "https://revistaclio.es/index.php/edicionesclio/article/view/1115",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.5281/zenodo.24372622",
+    "title": "A ARBITRAGEM NA RESOLUÇÃO DE CONFLITOS SOB A ÓTICA DA ANÁLISE ECONÔMICA DO DIREITO: ENTRE O LITÍGIO E EFICIÊNCIA",
+    "authors": [
+      "Marlone Maira Rosa",
+      "Paulo Júnior Trindade dos Santos"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Revista de Derecho, Cultura y Proceso: de la complejidad social a la experiencia jurídica",
+    "abstract": "O presente artigo aborda a arbitragem sob a perspectiva da Análise Econômica do Direito, inserindo-a no contexto dos mecanismos de resolução de conflitos e da reconfiguração do sistema de justiça contemporâneo. Tem como objetivo demonstrar como a arbitragem se consolida como instrumento eficiente de solução de disputas, a partir da aplicação de critérios econômicos como redução de custos de transação, celeridade e previsibilidade das decisões. A metodologia adotada é qualitativa, de natureza teórico-analítica, com base no método dialético, utilizando revisão bibliográfica de autores nacionais e internacionais, bem como análise documental de dados institucionais e normativos. Os resultados evidenciam que a ampliação de mecanismos não estatais de resolução de conflitos, especialmente a arbitragem, contribui para a racionalização do sistema de justiça, promovendo soluções mais eficientes e compatíveis com a natureza dos litígios, sobretudo nas relações patrimoniais disponíveis. Conclui-se que a integração entre a Análise Econômica do Direito e a arbitragem permite uma abordagem estratégica do conflito, orientada pela eficiência e pela melhor alocação de recursos, consolidando-se…",
+    "doi": "10.5281/zenodo.24372622",
+    "open_access_url": "https://zenodo.org/records/24372623/files/Rosa-Santos_Arbitragem-e-AED.pdf",
+    "landing_url": "https://doi.org/10.5281/zenodo.24372622",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.5281/zenodo.22108120",
+    "title": "Microcrédito en Colombia: factores determinantes de la cartera y desafíos estructurales para la inclusión financiera de la economía informal",
+    "authors": [
+      "Anggie Ximena Giraldo-Tunjo",
+      "Edison Perozo"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Clío. Revista de Historia, Ciencias Humanas y Pensamiento Crítico.",
+    "abstract": "",
+    "doi": "10.5281/zenodo.22108120",
+    "open_access_url": "https://revistaclio.es/index.php/edicionesclio/article/view/1033",
+    "landing_url": "https://revistaclio.es/index.php/edicionesclio/article/view/1033",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.5281/zenodo.21885993",
+    "title": "Modelo invisible: análisis bibliométrico de la banca comunal, el microemprendimiento y la inclusión financiera digital (Scopus, 2011–2026)",
+    "authors": [
+      "Elsye Teresa Cobo Litardo",
+      "Nivaldo Apolonides Vera Valdiviezo",
+      "Elizabeth Juliana Núñez Bartolomé"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Clío. Revista de Historia, Ciencias Humanas y Pensamiento Crítico.",
+    "abstract": "",
+    "doi": "10.5281/zenodo.21885993",
+    "open_access_url": "https://revistaclio.es/index.php/edicionesclio/article/view/1028",
+    "landing_url": "https://revistaclio.es/index.php/edicionesclio/article/view/1028",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-sa"
+  },
+  {
+    "id": "doi:10.47654/v31y2027i1p70-99",
+    "title": "Interest Rate Risk and Farm Financial Vulnerability: A Quantile Connectedness Analysis of the U.S. Farm Sector",
+    "authors": [
+      "Mohammad Ismile Hossain",
+      "Bhanu Suraj Malla",
+      "Omar AlHussainan",
+      "Chaleun Vongmileuth",
+      "Bisharat Hussain Chang"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Advances in Decision Sciences",
+    "abstract": "",
+    "doi": "10.47654/v31y2027i1p70-99",
+    "open_access_url": "https://iads.site/wp-content/uploads/2026/11/Interest-Rate-Risk-and-Farm-Financial-Vulnerability-A-Quantile-Connectedness-Analysis-of-the-U.S.-Farm-Sector.pdf",
+    "landing_url": "https://doi.org/10.47654/v31y2027i1p70-99",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.47654/v31y2027i1p100-146",
+    "title": "Exploring the Interconnections and Risk Evaluation of G7 Banking Sector Indices: New Insights from a Rolling-Window Quantile VAR Approach",
+    "authors": [
+      "Dirin Mchirgui",
+      "Salha Ben Salem"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Advances in Decision Sciences",
+    "abstract": "",
+    "doi": "10.47654/v31y2027i1p100-146",
+    "open_access_url": "https://iads.site/wp-content/uploads/2026/12/Exploring-the-Interconnections-and-Risk-Evaluation-of-G7-Banking-Sector-Indices-New-Insights-from-a-Rolling-Window-Quantile-VAR-Approach.pdf",
+    "landing_url": "https://doi.org/10.47654/v31y2027i1p100-146",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.4314/just.v45i1.3",
+    "title": "Estimating the Actuarial Funding Towards the Micro Pension Scheme in Ghana, A Hybrid of The Multiple Decrement Model and the Markov Process Model",
+    "authors": [
+      "Alfred Obeng-Tawiah",
+      "Akoto Yaw Omari-Sasu",
+      "Maxwell Akwasi Boateng",
+      "Isaac Adjei Mensah"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Science and Technology (Ghana)",
+    "abstract": "The issue of the financial sustainability of the micro pension scheme of Ghana based on the adequacy of the contribution rates to meet the benefit obligations is a matter of great concern. This study estimated the actuarial funding requirements of Ghana’s Micro Pension Scheme through the use of hybrid Multi-Decrement Model and Multi-state Markov Process approach. A multiple decrement model and Markov process model were used to develop a more integrated approach towards examining the actuarial funding requirements in Ghana’s Micro Pension Scheme. By incorporating the various decrement causes such as retirement, disability, withdrawal on volition, death, and the stochastic nature of the transition of the workers, a dynamic analysis of the pension contributions was realized. Using the Entry Age Normal Cost Method actuarial funding requirements were estimated to emphasize on meeting contributions in beneficiaries’ working years. The Actuarial Present Value of Benefits, APV (B), from Obeng-Tawiah A et al. (2025) was applied to estimate the Normal Cost Percent, P, and the Actuarial Present Value of Contributions, APV (C). The results revealed that it was cost-effective for contributors…",
+    "doi": "10.4314/just.v45i1.3",
+    "open_access_url": "https://www.ajol.info/index.php/just/article/download/337402/323069",
+    "landing_url": "https://doi.org/10.4314/just.v45i1.3",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.35870/emt.v11i1.8534",
+    "title": "Pengaruh Green Financing, Working Capital Efficiency, dan Board Size terhadap Sustainable Financial Performance: Subsektor Heavy Constructions & Civil Engineering",
+    "authors": [
+      "Abidzar Al Ghifari",
+      "Ratna Dumilah"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Jurnal EMT KITA",
+    "abstract": "This study aims to examine the effect of Green Financing (GF), Working Capital Efficiency (WCE), and Board Size (BOSZ) on Sustainable Financial Performance (SFP) in Heavy Constructions & Civil Engineering subsector companies listed on the Indonesia Stock Exchange for the 2020–2024 period. The study uses a quantitative approach with 30 observations from six companies selected through purposive sampling. The analysis was conducted using panel data regression with EViews 14 and the Fixed Effect Model (FEM) as the selected model. The results show that Green Financing has a positive and significant relationship with SFP, with a coefficient of 2.093665 and a p-value of 0.0054. Conversely, Working Capital Efficiency and Board Size do not show a significant relationship with SFP. Simultaneously, the model shows significance with an F-statistic of 9.383572 and a p-value of 0.000019. The Adjusted R² value of 0.698132 indicates that the model is able to explain 69.81% of the variation in SFP, while 30.19% is explained by other factors outside the research model.",
+    "doi": "10.35870/emt.v11i1.8534",
+    "open_access_url": "https://journal.lembagakita.com/emt/article/download/8534/5374",
+    "landing_url": "https://doi.org/10.35870/emt.v11i1.8534",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.35870/emt.v11i1.8491",
+    "title": "Analisis Manajemen Risiko Internal dan Eksternal terhadap Profitabilitas melalui Efisiensi Operasional Perbankan pada Bank Swasta Milik Asing Periode 2020–2024",
+    "authors": [
+      "Reza Nugraha",
+      "Rachmawaty Rachmawaty",
+      "Ifa Nurmasari"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Jurnal EMT KITA",
+    "abstract": "This research was conducted to determine and analyze the influence of liquidity risk (LDR), credit risk (NPL), and the Economic Policy Uncertainty (EPU) Index on profitability (ROA), mediated by banking operational efficiency (BOPO). The research focuses on the Foreign-Owned Private Banking Sector listed under the Financial Services Authority (OJK) during the 2020–2024 period. The analytical techniques include descriptive statistical analysis, panel data regression. Hypothesis testing was performed through the F-test, t-test, and coefficient of determination. The results partially indicate that liquidity risk does not have a significant effect on profitability, with a probability value of 0,0587 (p > Sig 0,05). Conversely, credit risk and the Economic Policy Uncertainty Index are found to significantly influence profitability, with probability values of 0,0310 and 0,0003, respectively (p Sig 0,05). In contrast, credit risk and the Economic Policy Uncertainty Index significantly affect operational efficiency, with probability values of 0,0420 and 0,0020, respectively (p < Sig 0,05). Simultaneously, all independent variables exert a significant influence on profitability, with a…",
+    "doi": "10.35870/emt.v11i1.8491",
+    "open_access_url": "https://journal.lembagakita.com/emt/article/download/8491/5350",
+    "landing_url": "https://doi.org/10.35870/emt.v11i1.8491",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.3346/jkms.2027.42.e37",
+    "title": "Geographic Variation in Healthcare Expenditure Across 246 Districts in Korea: Warranted or Unwarranted?",
+    "authors": [
+      "Sanghyun Cho",
+      "Haibin Bai",
+      "Jin Hwan Kim",
+      "Youngs Chang",
+      "Jin Yong Lee",
+      "Jin-Seok Lee"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Korean Medical Science",
+    "abstract": "",
+    "doi": "10.3346/jkms.2027.42.e37",
+    "open_access_url": "https://doi.org/10.3346/jkms.2027.42.e37",
+    "landing_url": "https://doi.org/10.3346/jkms.2027.42.e37",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.32870/myn.vi60.8472",
+    "title": "Macroeconomic analysis and decision-making",
+    "authors": [
+      "Juan Gaytán Cortés"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Mercados y Negocios",
+    "abstract": "",
+    "doi": "10.32870/myn.vi60.8472",
+    "open_access_url": "https://mercadosynegocios.cucea.udg.mx/index.php/MYN/article/download/8472/7045",
+    "landing_url": "https://doi.org/10.32870/myn.vi60.8472",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.32870/myn.vi60.8140",
+    "title": "Corporate Governance, Ownership Structure, Macroeconomic Conditions, and Firm Value: Evidence from Thailand and Vietnam",
+    "authors": [
+      "Suthat Wongsakulchai",
+      "Adisak Laosirirat",
+      "Suttirat Susutti"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Mercados y Negocios",
+    "abstract": "",
+    "doi": "10.32870/myn.vi60.8140",
+    "open_access_url": "https://mercadosynegocios.cucea.udg.mx/index.php/MYN/article/download/8140/7043",
+    "landing_url": "https://doi.org/10.32870/myn.vi60.8140",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.32870/myn.vi60.8120",
+    "title": "Remittances and Stochastic Volatility in Foreign Exchange Option Pricing: A Garman–Kohlhagen–Heston Model",
+    "authors": [
+      "Guillermo Sierra Juárez",
+      "Mauricio Ramírez Grajeda"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Mercados y Negocios",
+    "abstract": "",
+    "doi": "10.32870/myn.vi60.8120",
+    "open_access_url": "https://mercadosynegocios.cucea.udg.mx/index.php/MYN/article/download/8120/7041",
+    "landing_url": "https://doi.org/10.32870/myn.vi60.8120",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.32870/17ave038",
+    "title": "Análisis de la convergencia del consumo de energías renovables y la influencia de factores económicos y medioambientales: evidencia empírica para países APEC (1995-2023)",
+    "authors": [
+      "Mario Gómez",
+      "Blanca Esthela Barrera Flores"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "México y la Cuenca del Pacífico",
+    "abstract": "",
+    "doi": "10.32870/17ave038",
+    "open_access_url": "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/download/948/1662",
+    "landing_url": "https://doi.org/10.32870/17ave038",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.32738/jeppm-2025-301",
+    "title": "Influence of Knowledge Spillover Effect of Industrial Transfer on Regional Economic Development and Gap",
+    "authors": [
+      "Huijuan Sun",
+      "Ning Bai"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Engineering, Project, and Production Management",
+    "abstract": "",
+    "doi": "10.32738/jeppm-2025-301",
+    "open_access_url": "https://doi.org/10.32738/jeppm-2025-301",
+    "landing_url": "https://doi.org/10.32738/jeppm-2025-301",
+    "cited_by_count": 0,
+    "license": "cc-by-nc-nd"
+  },
+  {
+    "id": "doi:10.32604/ee.2026.088402",
+    "title": "Data-Driven Decarbonization: Clustering of National CO2 Emission Profiles and Economic Indicators for Sustainable Energy Transitions",
+    "authors": [
+      "Asma Aldossari",
+      "Batool Alhajji",
+      "Rofidah Hanbzaza",
+      "Md Ehtesamul Haque",
+      "Md Kamrul Islam",
+      "Mostafa Sameer"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Energy Engineering",
+    "abstract": "",
+    "doi": "10.32604/ee.2026.088402",
+    "open_access_url": "https://www.techscience.com/energy/online/detail/28773/TSP_EE_88402.pdf",
+    "landing_url": "https://doi.org/10.32604/ee.2026.088402",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.32604/ee.2026.085626",
+    "title": "Modelling the Dynamics between Life Expectancy, Economic Growth, Renewable Energy Transition, and Carbon Footprints in BRICS Economies",
+    "authors": [
+      "Şeyma Çalışkan Çavdar",
+      "Festus Víctor Bekun"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Energy Engineering",
+    "abstract": "",
+    "doi": "10.32604/ee.2026.085626",
+    "open_access_url": "https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_EE_85626/TSP_EE_85626.pdf",
+    "landing_url": "https://doi.org/10.32604/ee.2026.085626",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.26867/se.2027.v16.401",
+    "title": "Innovación docente y del aprendizaje en la ciencia económica tras la síntesis neoclásica y ante la inteligencia artificial",
+    "authors": [
+      "Antonio Sánchez‐Bayón"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Semestre Económico",
+    "abstract": "Esta revisión de los fundamentos económicos sirve para ofrecer respuesta a una serie de paradojas interconectadas que envuelven el declive de la síntesis neoclásica y preparan ante la incertidumbre de la postglobalización y el avance de la inteligencia artificial. Para su análisis se recurre a una comparación de marcos teóricos y metodológicos entre las escuelas de la síntesis neoclásica y su alternativa. Como resultado, no sólo se sabrá cómo resolver las citadas paradojas (de la prosperidad, de la ciencia económica y de la singularidad), sino también cómo superar el cuasi-monopolio educativo y profesional de la síntesis neoclásica a la vez que se capacita en el correcto manejo de la inteligencia artificial y su integración en el aula y preparación para el trabajo",
+    "doi": "10.26867/se.2027.v16.401",
+    "open_access_url": "https://semestreeconomico.unap.edu.pe/index.php/revista/article/download/401/416",
+    "landing_url": "https://doi.org/10.26867/se.2027.v16.401",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.21608/jsst.2026.554479.2408",
+    "title": "دور الإنفاق العام في تعزيز ريادة الأعمال مع الإشارة إلى مصر",
+    "authors": [
+      "أحمد حلمي ابراهيم احمد قنديل"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "مجلة البحوث المالیة والتجاریة",
+    "abstract": "",
+    "doi": "10.21608/jsst.2026.554479.2408",
+    "open_access_url": "https://doi.org/10.21608/jsst.2026.554479.2408",
+    "landing_url": "https://doi.org/10.21608/jsst.2026.554479.2408",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/jsst.2026.532585.2393",
+    "title": "Underwriting Concentration and Its Relationship with Financial Stability Indicators in Egyptian Insurance Companies: An Empirical Study Using Panel Data",
+    "authors": [
+      "Sayed Ismail"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "مجلة البحوث المالیة والتجاریة",
+    "abstract": "",
+    "doi": "10.21608/jsst.2026.532585.2393",
+    "open_access_url": "https://doi.org/10.21608/jsst.2026.532585.2393",
+    "landing_url": "https://doi.org/10.21608/jsst.2026.532585.2393",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.522418.1403",
+    "title": "العوامل المحددة لعجز الميزان التجاري في مصر: تحليل قياسي باستخدام نموذج (ARDL) خلال الفترة (1991-2024)",
+    "authors": [
+      "منار عبد العليم عبد العزيز أحمد",
+      "شيرين عادل نصير",
+      "معتز محمد عبد الكريم"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.522418.1403",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.522418.1403",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.522418.1403",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.520107.1400",
+    "title": "دور المشروعات الصغيرة والمتوسطة في تعزيز تنافسية الصناعة المحلية في مصر: دراسة تحليلية للفترة 2015–2025",
+    "authors": [
+      "محمد رمضان",
+      "محمد رمضان أحمد حسين"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.520107.1400",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.520107.1400",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.520107.1400",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.518233.1397",
+    "title": "أثر تكنولوجيا المعلومات والاتصالات على التوظف في القطاع الصناعي في مصر خلال الفترة (2000- 2024)",
+    "authors": [
+      "روان محمد السيد عبداللطيف",
+      "ميادة عبد العزيز أحمد عبد العزيز",
+      "أحمد مجدی علی عبد الحلیم"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.518233.1397",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.518233.1397",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.518233.1397",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.507534.1390",
+    "title": "أثر السياسات الحمائية الجديدة والتوترات الجيوسياسية على حجم التجارة الدولية في دول مجلس التعاون الخليجي خلال الفترة (2000-2024)",
+    "authors": [
+      "Amany Salah Elmaghzangy"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.507534.1390",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.507534.1390",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.507534.1390",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.506334.1387",
+    "title": "The Impact of Participation in Global Value Chains on Economic Growth in a middle eastren countries during the period 1990-2018",
+    "authors": [
+      "هاجر محمد عبدالوهاب قناوي"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.506334.1387",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.506334.1387",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.506334.1387",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.502082.1383",
+    "title": "محددات الابتكار دراسة تطبيقية على الاقتصاد المصري خلال الفترة (1990- 2024)",
+    "authors": [
+      "إيمان أحمد أحمد عوض",
+      "مها فؤاد زغلول"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.502082.1383",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.502082.1383",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.502082.1383",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.500916.1382",
+    "title": "الأثر التفاعلي المشروط للاستثمار الأجنبي المباشر والنمو الصناعي على التعقيد الاقتصادي في مصر: تحليل ARDL",
+    "authors": [
+      "Marwa Mohamed Ali Moustafa",
+      "Hagar Ibrahim Ahmed Omar"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.500916.1382",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.500916.1382",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.500916.1382",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.499397.1381",
+    "title": "أثر ركائز اقتصاد المعرفة على النمو الاقتصادي في دول مختارة من منطقة (MENA) دراسة تحليلية قياسية",
+    "authors": [
+      "منى ربيع عبد الفتاح السيد",
+      "ولاء عبدالله عبدالله البلتاجى"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.499397.1381",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.499397.1381",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.499397.1381",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.486728.1371",
+    "title": "أثر استهلاك الطاقة المتجددة وكفاءتها على النمو الاقتصادي في مصر خلال الفترة من 2000-2021",
+    "authors": [
+      "وائل شحاته عبد الحميد فودة",
+      "محمد عبد الواحد إسماعيل حسن"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.486728.1371",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.486728.1371",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.486728.1371",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.473505.1362",
+    "title": "The Political Economy of China’s BRI in Africa: An Analysis of Trade and Economic Relations",
+    "authors": [
+      "رانيا صلاح الدين محمود معاذ معاذ"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.473505.1362",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.473505.1362",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.473505.1362",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.21608/esalexu.2026.447353.1345",
+    "title": "The Impact of Fiscal Policy on Sustainable Economic Growth in Egypt: A Dynamic Econometric Analysis in Light of Vision 2030",
+    "authors": [
+      "صباح صلاح احمد محمد صلاح احمد"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "المجلة العلمية لکلية الدراسات الإقتصادية و العلوم السياسية",
+    "abstract": "",
+    "doi": "10.21608/esalexu.2026.447353.1345",
+    "open_access_url": "https://doi.org/10.21608/esalexu.2026.447353.1345",
+    "landing_url": "https://doi.org/10.21608/esalexu.2026.447353.1345",
+    "cited_by_count": 0,
+    "license": "cc-by-nc"
+  },
+  {
+    "id": "doi:10.18576/jsap/160104",
+    "title": "Integrating AI-Driven with Digital Empowerment and Sustainable Governance Efficiency in Insurance Risk Management",
+    "authors": [
+      "M. A. Haroun",
+      "Mohamed Nasr Saeed",
+      "M. L. Cherbi",
+      "E. A. A. Hassan",
+      "M. G. Kadoura",
+      "M. Saad",
+      "E. H. Musa"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Journal of Statistics Applications & Probability",
+    "abstract": "",
+    "doi": "10.18576/jsap/160104",
+    "open_access_url": "https://www.naturalspublishing.com/files/published/l5lx3i9n53t61c.pdf",
+    "landing_url": "https://doi.org/10.18576/jsap/160104",
+    "cited_by_count": 0,
+    "license": null
+  },
+  {
+    "id": "doi:10.17654/74141148",
+    "title": "FORECASTING OF HEALTH CLAIMS FROM GENERAL DISEASE: A CASE STUDY OF AN INSURANCE COMPANY IN THAILAND",
+    "authors": [
+      "Kannat Na Bangchang"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Far East Journal of Mathematical Sciences (FJMS)",
+    "abstract": "This study aims to identify the factors associated with health insurance claims for general illnesses and to compare the predictive performance of various prediction models for such claims. The study evaluates three prediction models: Multiple Linear Regression, Decision Tree, and Random Forest. The study uses demographic and health insurance > claims data from 9,950 policyholder cases obtained from a life insurance company in Thailand. The results indicated that illness type, policyholder age, and occupation are among the important factors associated with claim amounts. Among the three models, Random Forest achieved the best predictive performance, with an R-squared value of 0.3896, RMSE of 0.9576, MSE of 0.9170, and MAE of 0.7497. Decision Tree ranked second, while Multiple Linear Regression produced the lowest predictive performance. The findings suggest that Random Forest can be useful for forecasting health insurance claims and supporting risk management, financial planning, and resource allocation in insurance operations. Nevertheless, the moderate explanatory power of the best-performing model indicates that additional predictors may be needed to improve predictive accuracy.",
+    "doi": "10.17654/74141148",
+    "open_access_url": "https://pphmjopenaccess.com/fejms/article/download/7414?v=18019",
+    "landing_url": "https://doi.org/10.17654/74141148",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.17654/73021128",
+    "title": "ANALYSIS OF FACTORS INFLUENCING THE PROBABILITY OF PURCHASING CARBON CREDIT INSURANCE BY COMPANIES LISTED ON THE STOCK EXCHANGE OF THAILAND",
+    "authors": [
+      "Kannat Na Bangchang"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Far East Journal of Mathematical Sciences (FJMS)",
+    "abstract": "This study examines the financial and environmental factors associated with the probability that companies listed on the Stock Exchange of Thailand will purchase carbon credit insurance. The research is motivated by the increasing importance of climate risk management and carbon pricing mechanisms in the transition toward a low-carbon economy. Using firm-level data from 2022 to 2024, the study integrates statistical and machine learning approaches to analyze > corporate decision-making under environmental and financial uncertainty. Logistic regression is employed to estimate the association between explanatory variables and the likelihood of purchasing carbon credit insurance, while a random forest model is used to evaluate predictive performance and the relative importance of the explanatory variables. The independent variables include financial indicators, environmental indicators, and industry characteristics. The results indicate that environmental variables, particularly greenhouse gas emissions per employee and carbon intensity relative to firm assets, have high relative importance in predicting the purchase decision. The random forest model achieved an accuracy of 75% and…",
+    "doi": "10.17654/73021128",
+    "open_access_url": "https://doi.org/10.17654/73021128",
+    "landing_url": "https://doi.org/10.17654/73021128",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.17654/70511125",
+    "title": "EXPORT PORTFOLIO COMPOSITION, UNCERTAINTY TRANSMISSION, AND GDP DYNAMICS: A STOCHASTIC FACTOR MODEL FRAMEWORK",
+    "authors": [
+      "Matthew James Turay",
+      "Antony Ngunyi",
+      "Jane Akinyi Aduda",
+      "Ananda Omutokoh Kube"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Far East Journal of Theoretical Statistics",
+    "abstract": "The composition and diversity of a nation's export basket influence both growth and susceptibility to external shocks, yet standard macroeconomic models typically treat exports as a single aggregate in the national income identity. Using 46 years of Kenyan data (1980-2025), with the core estimation window spanning 1996-2022, this study develops and empirically tests a stochastic, export-driven GDP framework. GDP growth is decomposed into a deterministic term representing portfolio-weighted sectoral trend growth and a stochastic term representing common global shocks transmitted through sector-specific loadings. Feasible Generalized Least Squares is used to estimate five systematic factors across six HS-level export sectors: commodity-price volatility, global demand, exchange-rate movements, global economic policy uncertainty, and total factor productivity. A Student- \\(t\\) copula is employed to capture cross-sectoral residual dependence. The export-portfolio problem is reformulated as a Second-Order Cone Program, with Conditional Value-at-Risk adopted as a coherent measure of downside GDP risk. Four findings stand out. First, export concentration, measured by the…",
+    "doi": "10.17654/70511125",
+    "open_access_url": "https://pphmjopenaccess.com/fejts/article/download/7051?v=17283",
+    "landing_url": "https://doi.org/10.17654/70511125",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.17654/68581128",
+    "title": "THEORY OF \\(k\\)-FACTOR GEGENBAUER INTEGRATED SEASONAL GARCH MODELS WITH \\(\\boldsymbol{\\alpha}\\)-STABLE INNOVATIONS",
+    "authors": [
+      "M M G Bertrand Lohouess",
+      "F A M Keïta",
+      "Ouagnina Hili",
+      "A Kâ Diongue"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Far East Journal of Theoretical Statistics",
+    "abstract": "This theoretical paper introduces the \\(k\\)-factor Gegenbauer integrated seasonal GARCH model with symmetric \\(\\alpha\\)-stable innovations, of stability index \\(\\alpha \\in(1,2)\\) (the \\(k\\)-factor GISGARCH-S \\(\\alpha\\) S model), for time series that jointly exhibit conditional heteroscedasticity, long memory, cyclical or seasonal dependence, and heavy-tailed fluctuations. We define the proposed process and establish conditions under which it admits a unique causal moving-average representation and an invertible autoregressive representation. The corresponding coefficient recursions are derived, while the proofs are provided in the appendices. We then present numerical illustrations based on truncated moving-average representations. Simulated trajectories, sequential empirical-variance plots, normalized periodograms, modified sample autocorrelations, and heteroscedasticity diagnostics illustrate the behaviors suggested by the model under selected parameter configurations. These numerical results are exploratory and are intended to support the theoretical analysis and motivate further conjectures.",
+    "doi": "10.17654/68581128",
+    "open_access_url": "https://pphmjopenaccess.com/fejts/article/download/6858?v=18587",
+    "landing_url": "https://doi.org/10.17654/68581128",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.1590/1984-92302025v34n0003en",
+    "title": "Governance and Development Management in Brazil (2003-2014): Development, Institutions Pathways, and Economic Conventions",
+    "authors": [
+      "Rômulo Carvalho Cristaldo",
+      "Airton Pinto de Moura"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Organizações & Sociedade",
+    "abstract": "Decision-making processes aimed at changing the material conditions of a national system, often referred to as development, are among the most discussed issues in contemporary political and academic circles, mainly in the so called developing countries. The core of this discussion lies in how different interest arrangements and capacities emerge in structuring narratives about reality, and specific management and governance forms. This study provides an assessment on economic development management and governance processes, by adopting the Brazilian experience under the Workers' Party (Partido dos Trabalhadores, PT) administrations from 2003 to 2014 as case study. The study followed a historical approach based on descriptive-analytical procedures. Theoretically, the study combined world-systems analysis, the development theory and the theory of conventions to introduce how different development pathways are made operational through different development conventions turned concrete through specific managerial and governance practices. Empirically, this study draws on the analysis of the main federal government policies and programs throughout the herein addressed timeframe to find…",
+    "doi": "10.1590/1984-92302025v34n0003en",
+    "open_access_url": "https://www.scielo.br/j/osoc/a/NcGTBWnGHzTcVSVSq95j3Jh/?lang=en&format=pdf",
+    "landing_url": "https://doi.org/10.1590/1984-92302025v34n0003en",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.1590/1808-057x20262570",
+    "title": "Dynamic correlations of equity market and economic policy uncertainty in South America",
+    "authors": [
+      "Cláudio Marcelo Edwards Barros",
+      "Luiz Fernando Gresczyszin"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Revista Contabilidade & Finanças",
+    "abstract": "This study examines the dynamic relationship between economic policy uncertainty (EPU) and equity markets in Brazil, Chile, and Argentina within the context of presidential elections and political episodes from 2010 to 2025. While the literature establishes a negative correlation between policy uncertainty and equity returns, it relies on low-frequency data that cannot capture the immediate market response to high-stakes political episodes. The dynamic conditional correlation (DCC)-generalized autoregressive conditional heteroscedasticity model was used to estimate time-varying correlations between 5-year credit default swap (CDS) spreads and equity indices. To address endogeneity, two-stage least squares was used to examine how presidential elections and political episodes affect these correlations. The Argentine sample is shorter (July 2023 to August 2025) due to data availability for that country. High-frequency analysis revealed a persistent negative co-movement between EPU and equity markets across all three countries. Electoral episodes and social commotions generate statistically significant shifts in DCCs, with the intensity and persistence of these effects varying across…",
+    "doi": "10.1590/1808-057x20262570",
+    "open_access_url": "https://preprints.scielo.org/index.php/scielo/preprint/download/17523/35947",
+    "landing_url": "https://doi.org/10.1590/1808-057x20262570",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.1590/1808-057x20262512",
+    "title": "The hidden cost of zombification: Zombie firms and corporate policy distortions in emerging markets",
+    "authors": [
+      "Alberto Granzotto",
+      "Igor Bernardi Sonza",
+      "Guilherme Kirch",
+      "Wilson Toshiro Nakamura"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Revista Contabilidade & Finanças",
+    "abstract": "This study examines how zombie status and zombie prevalence are associated with key corporate financial decisions in 25 emerging market economies over 2002-2021. While prior literature focuses on advanced economies, evidence for emerging markets remains limited, particularly regarding cross-country heterogeneity and the systemic effects of zombification on non-zombie firms. Using firm-level data, we estimate three-level hierarchical models (time-firm-country) to disentangle firm- and country-level effects, complemented by robustness checks. Zombie status is associated with lower investment, lower dividends, lower cash holdings, higher borrowing costs, higher market risk, and higher research and development. Importantly, a higher country-level share of zombie firms is also associated with changes in the financial decisions of non-zombie firms, indicating spillover effects. These findings document the hidden cost of zombification, reflected in its impact on otherwise healthy firms. Zombification is associated with broader financial distortions affecting both distressed and healthy firms. By emphasizing its systemic and cross-country nature, the study provides insights for…",
+    "doi": "10.1590/1808-057x20262512",
+    "open_access_url": "https://preprints.scielo.org/index.php/scielo/preprint/download/17267/35264/36103",
+    "landing_url": "https://doi.org/10.1590/1808-057x20262512",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
+    "id": "doi:10.1590/1808-057x20252290.en",
+    "title": "Short-termism and debt cost under bullish market sentiment",
+    "authors": [
+      "Kléber Formiga Miranda",
+      "Márcio André Veras Machado"
+    ],
+    "published_date": "2027-01-01",
+    "domain": "economics-finance",
+    "source": "openalex",
+    "venue": "Revista Contabilidade & Finanças",
+    "abstract": "This paper investigates the relationship between investor sentiment, short-termism, and the cost of debt in the Brazilian capital market. Specifically, it examines whether investor sentiment amplifies the impact of short-termism on debt costs and whether short-term-oriented firms can effectively reduce financing costs by exploiting optimistic market conditions. The study addresses a gap in the literature by exploring how investor sentiment interacts with short-termism in shaping corporate financing behavior, particularly in emerging markets characterized by weaker governance and limited information quality. By highlighting the limited role of sentiment and the importance of investment horizon in debt pricing, this study contributes to the behavioral corporate finance literature and offers empirical evidence from a market context often overlooked in global studies. The findings suggest that prioritizing long-term fundamentals over sentiment-driven strategies helps firms lower borrowing costs. This has implications for managers, investors, and policymakers seeking to foster financial stability and sustainable value creation through governance aligned with long-term strategic…",
+    "doi": "10.1590/1808-057x20252290.en",
+    "open_access_url": "https://www.scielo.br/j/rcf/a/QjFy9QbBvZrnKTkKwg7pCGc/?lang=en&format=pdf",
+    "landing_url": "https://doi.org/10.1590/1808-057x20252290.en",
+    "cited_by_count": 0,
+    "license": "cc-by"
+  },
+  {
     "id": "doi:10.62222/pefm4824",
     "title": "Ecosystem Banking: Redefining Banking Services in an Interconnected World",
     "authors": [
@@ -34,23 +1659,6 @@
     "license": "cc-by-nc"
   },
   {
-    "id": "https://openalex.org/W7252363289",
-    "title": "AI Screening in Venture Capital: Signal Visibility, Founder Adaptation, and the Dual-Channel Erosion of Innovation Diversity",
-    "authors": [
-      "Ruifeng Zhong"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "CPS Digital Library - Series of Conferences",
-    "abstract": "",
-    "doi": "",
-    "open_access_url": "https://seriesofconference.com/index.php/SCJ/article/view/866",
-    "landing_url": "https://seriesofconference.com/index.php/SCJ/article/view/866",
-    "cited_by_count": 0,
-    "license": "cc-by-nc-nd"
-  },
-  {
     "id": "doi:10.71505/ijasrt.2025.1211332",
     "title": "Analyzing Farmers' Awareness and Perceptions of Digital Financial Services (DFS): A Step Towards Digital Agricultural Financing",
     "authors": [
@@ -73,109 +1681,6 @@
     "license": "cc-by"
   },
   {
-    "id": "doi:10.71086/iajse/v13i4/iajse13151",
-    "title": "Assessing Willingness to Pay for Sustainable Tourism Attributes and Their Welfare Implications for Local Economies",
-    "authors": [
-      "Alieva Makhbuba Toychievna",
-      "Markhabo Tursunova",
-      "Nazarov Farhodjon Allaberdiyevich",
-      "Shakhnoza Rakhmatova",
-      "Nurullo Tursunov",
-      "Akram Toshtemirov",
-      "Otabek Khayritdinov",
-      "Xilola Sultanova"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "International Academic Journal of Science and Engineering",
-    "abstract": "",
-    "doi": "10.71086/iajse/v13i4/iajse13151",
-    "open_access_url": "https://iaiest.com/iaj/index.php/IAJSE/article/download/IAJSE13151/3547",
-    "landing_url": "https://doi.org/10.71086/iajse/v13i4/iajse13151",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.71086/iajse/v13i4/iajse13148",
-    "title": "Modeling Regional Tourism Economic Resilience Under Demand Shocks Using Dynamic Panel Data Analysis",
-    "authors": [
-      "Azamatova Nozima",
-      "Dilrabo Islomova",
-      "Sitora Berdieva",
-      "Zarifa Normurodova",
-      "Karimova Nargiza",
-      "Nodira R. Makhkamova",
-      "Muhammadjon Zufarov"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "International Academic Journal of Science and Engineering",
-    "abstract": "",
-    "doi": "10.71086/iajse/v13i4/iajse13148",
-    "open_access_url": "https://iaiest.com/iaj/index.php/IAJSE/article/download/IAJSE13148/3537",
-    "landing_url": "https://doi.org/10.71086/iajse/v13i4/iajse13148",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.71086/iajse/v13i4/iajse13145",
-    "title": "Evaluating Risk Return Performance and Macroeconomic Determinants of Indian Gold ETFs Using Regression GARCH and EGARCH Volatility Models",
-    "authors": [
-      "Manickavasagam Theivanayaki",
-      "M. Ganeshwari",
-      "Raji Jennet",
-      "R. Radhamani",
-      "A. Deepika",
-      "K. Iyyappan"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "International Academic Journal of Science and Engineering",
-    "abstract": "",
-    "doi": "10.71086/iajse/v13i4/iajse13145",
-    "open_access_url": "https://iaiest.com/iaj/index.php/IAJSE/article/download/IAJSE13145/3530",
-    "landing_url": "https://doi.org/10.71086/iajse/v13i4/iajse13145",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.70147/c28187200",
-    "title": "Trends and Developments in the Hungarian Pension System: An Assessment of the 2010–2025 Reforms",
-    "authors": [
-      "Krisztina Katalin Helfenbein"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "CROSS-CULTURAL MANAGEMENT JOURNAL",
-    "abstract": "",
-    "doi": "10.70147/c28187200",
-    "open_access_url": "https://dea.lib.unideb.hu/bitstreams/0db2b015-6846-4c8c-a3cf-073f4cd0cba7/download",
-    "landing_url": "https://doi.org/10.70147/c28187200",
-    "cited_by_count": 0,
-    "license": "other-oa"
-  },
-  {
-    "id": "doi:10.70147/c28175186",
-    "title": "Selection to Value Creation in Bolt-On Acquisitions: A Multi-Stage Configurational Framework",
-    "authors": [
-      "Csanád Makkai"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "CROSS-CULTURAL MANAGEMENT JOURNAL",
-    "abstract": "",
-    "doi": "10.70147/c28175186",
-    "open_access_url": "https://dea.lib.unideb.hu/bitstreams/b5db7e71-7815-4072-b784-ac98ee622fa3/download",
-    "landing_url": "https://doi.org/10.70147/c28175186",
-    "cited_by_count": 0,
-    "license": "other-oa"
-  },
-  {
     "id": "doi:10.70147/c28117132",
     "title": "Consumer Behavior Characteristics and Cultural Aspects in Marketing Israel’s Public Housing",
     "authors": [
@@ -191,190 +1696,6 @@
     "landing_url": "https://doi.org/10.70147/c28117132",
     "cited_by_count": 0,
     "license": null
-  },
-  {
-    "id": "doi:10.68156/pxx3m420",
-    "title": "REMITTANCES, GROWTH AND CO₂ EMISSIONS IN ASIAN AND NORTH AFRICAN ECONOMIES: A PANEL ARDL (MG, PMG, DFE) AND WESTERLUND COINTEGRATION APPROACH",
-    "authors": [
-      "Muzaffar Mehmood",
-      "Amna",
-      "Amnan Javaid",
-      "Umar Ashfaq"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences",
-    "abstract": "Remittances are an important source of external income for many developing economies, but research is inconclusive on whether they raise growth and whether they reduce or increase carbon emissions. Using observed World Bank data for eight remittance-receiving Asian and North African economies over 2000-2021, we ask how far the answers depend on the method used. The analysis proceeds in stages, starting with cross-sectional dependence and CIPS unit-root tests, followed by bootstrap panel cointegration tests, Mean Group, Pooled Mean Group, and Dynamic Fixed Effects estimators, and ending with fixed-effects models with wild cluster bootstrap inference. The tests find no stable long run relationships, so the evidence rests on short run dynamics. Changes in remittances are not meaningfully correlated with GDP per capita growth or with CO₂ emissions per capita, whether we control for common year effects, omit any single country, lag remittances or enlarge the sample. The only nominally significant remittance coefficient (growth, excluding 2020–2021) loses significance once corrected for multiple testing, and neither financial development nor renewable energy alters this result. There…",
-    "doi": "10.68156/pxx3m420",
-    "open_access_url": "https://iijhmss.com/IIJHMSS/index.php/IIJHMSS/article/download/593/609",
-    "landing_url": "https://doi.org/10.68156/pxx3m420",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.68156/k36f1769",
-    "title": "INANCIAL AUTONOMY AND SOCIO-ECONOMIC EMPOWERMENT OF WOMEN THROUGH CASH TRANSFERS: A STUDY OF BISP BENEFICIARIES IN PUNJAB, PAKISTAN",
-    "authors": [
-      "Niaz Ahmad",
-      "Zahira Batool",
-      "Nazia Malik",
-      "Saira Siddiqui"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences",
-    "abstract": "Direct cash payments to women are likely to enhance their financial autonomy and overall empowerment, although there is mixed evidence on the impact of the Benazir Income Support Programme (BISP) in Pakistan. This study aims to investigate the socio-economic empowerment and financial independence of the BISP beneficiaries' women in Punjab, as well as the factors that predict the empowerment of BISP beneficiaries' women in Punjab. The survey was a cross-sectional survey carried out on 600 female beneficiaries using multistage sampling from the Faisalabad, Multan and Rawalpindi Divisions. Descriptive statistics, chi square and gamma tests and multiple linear regression were used to analyse the data. Beneficiaries noted that they used the transfer primarily for their daily needs (80.8% of them always used the transfer for this purpose), with a lower proportion of beneficiaries saying they regularly saved with the transfer (44.3%), that they felt ready to start a business by borrowing from the transfer (45.3%) or by participating in a financial literacy programme (40.0%), and that it was adequate to support women's basic needs (39.7%). Financial autonomy (γ = .712), process…",
-    "doi": "10.68156/k36f1769",
-    "open_access_url": "https://iijhmss.com/IIJHMSS/index.php/IIJHMSS/article/download/503/524",
-    "landing_url": "https://doi.org/10.68156/k36f1769",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.68156/659tr804",
-    "title": "GEO-ECONOMICS IN PRACTICE: EVALUATING INSTITUTIONAL AND SECURITY BOTTLENECKS IN CPEC PHASE-II",
-    "authors": [
-      "Muhammad Abbas Hassan",
-      "Alishba Aslam"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences",
-    "abstract": "The next phase of the China-Pakistan Economic Corridor (CPEC) is CPEC Phase-II, which is being implemented under five upgraded corridors of geo-economics namely Growth, Livelihood Improvement, Innovation, Green Development and Regional Connectivity, and is an important test of geo-economics in practice. In the second phase (Phase-II) of CPEC, the government-to-government concessional loan and the energy projects under sovereign guarantee will be complemented with the impetus of business-to-business (B2B) industrial relocation and Special Economic Zones (SEZs), agricultural modernization, mineral extraction, and digital integration. The research design adopted in this study is qualitative research design with interpretivist-constructivist research paradigm, which is considered as a qualitative basic research. This study uses qualitative research design with interpretivist-constructivist research paradigm as a qualitative basic research which is considered as a qualitative research design anchored in interpretivist-constructivist paradigm. The research exploits purposive sampling and criterion-based sampling, doctrinal policy analysis, six-phase reflexive thematic analysis of the…",
-    "doi": "10.68156/659tr804",
-    "open_access_url": "https://iijhmss.com/IIJHMSS/index.php/IIJHMSS/article/download/499/520",
-    "landing_url": "https://doi.org/10.68156/659tr804",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.68117/jbs.2026.v15i1.a1",
-    "title": "Performance Determinants of Commercial Banks in Bangladesh: Evidence on Credit Risk, Capital Strength, and Diversification Strategies",
-    "authors": [
-      "Md. Masud Karim",
-      "Mijanur Rahman",
-      "Mst. Forida Yeasmin"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Business Studies University of Rajshahi",
-    "abstract": "",
-    "doi": "10.68117/jbs.2026.v15i1.a1",
-    "open_access_url": "https://journal.ru.ac.bd/business/article/download/2026.v15i1.a1/164",
-    "landing_url": "https://doi.org/10.68117/jbs.2026.v15i1.a1",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.68117/jbs.2026.v14i2.a8",
-    "title": "Revenue Diversification and Bank Profitability: A Panel Data Analysis of DSE-Listed Pre-Merger Private Commercial Banks in Bangladesh",
-    "authors": [
-      "Zinat Sultana",
-      "A H M Ziaul Haq",
-      "Md. Esharul Haque Tutul"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Business Studies University of Rajshahi",
-    "abstract": "",
-    "doi": "10.68117/jbs.2026.v14i2.a8",
-    "open_access_url": "https://journal.ru.ac.bd/business/article/download/2026.v14i2.a8/166",
-    "landing_url": "https://doi.org/10.68117/jbs.2026.v14i2.a8",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.68117/jbs.2026.v14i2.a6",
-    "title": "Liquidity Risk and Profitability of Commercial Banks: The Case of Bangladesh",
-    "authors": [
-      "Md. Abdur Rashed Kabir",
-      "Md. Masud Karim",
-      "Md. Ashikul Islam",
-      "Md. Mizanur Rahman"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Business Studies University of Rajshahi",
-    "abstract": "",
-    "doi": "10.68117/jbs.2026.v14i2.a6",
-    "open_access_url": "https://journal.ru.ac.bd/business/article/download/2026.v14i2.a6/161",
-    "landing_url": "https://doi.org/10.68117/jbs.2026.v14i2.a6",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.66896/asset.1.04.2026.58",
-    "title": "DIGITAL DIVIDE AND EXPENDITURE INEQUALITY ACROSS INDONESIAN PROVINCES: A CONVERGENCE PERSPECTIVE",
-    "authors": [
-      "Nurul Ittaqullah"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Accounting Student Series on Emerging Trends",
-    "abstract": "",
-    "doi": "10.66896/asset.1.04.2026.58",
-    "open_access_url": "https://acspublish.com/asset/article/download/58/57",
-    "landing_url": "https://doi.org/10.66896/asset.1.04.2026.58",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.66896/asset.1.04.2026.54",
-    "title": "KOMPOSISI RELATIF PEREKONOMIAN SULAWESI TENGGARA DALAM KURUN WAKTU 2015-2025",
-    "authors": [
-      "Zainuddin"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Accounting Student Series on Emerging Trends",
-    "abstract": "",
-    "doi": "10.66896/asset.1.04.2026.54",
-    "open_access_url": "https://acspublish.com/asset/article/download/54/52",
-    "landing_url": "https://doi.org/10.66896/asset.1.04.2026.54",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.66896/asset.1.04.2026.52",
-    "title": "PERANAN SEKTOR PRIMER TERHADAP PERTUMBUHAN EKONOMI DI PROVINSI SULAWESI TENGGARA",
-    "authors": [
-      "Puspa"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Accounting Student Series on Emerging Trends",
-    "abstract": "",
-    "doi": "10.66896/asset.1.04.2026.52",
-    "open_access_url": "https://acspublish.com/asset/article/download/52/50",
-    "landing_url": "https://doi.org/10.66896/asset.1.04.2026.52",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.66718/vsj.v28.i4.03",
-    "title": "Beyond Deterrence: Vedic–Kautilyan Ethics-Based Tax Compliance and the Dispelling of the Compliance Paradox",
-    "authors": [
-      "Balbir S. Sihag"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Vedic Science",
-    "abstract": "The tax compliance literature has, since Allingham and Sandmo (1972), Sihag (1973) and Srinivasan (1970), evolved along three broad strands: deterrence, behavioral psychology, and moral motivation to explain the manufactured tax compliance paradox. First, it is shown that there was no tax compliance paradox, and it arose simply due to an oversight. Second, brief reviews of the existing tax compliance theories is provided to indicate that (i) the Prospect Theory of tax compliance is incomplete because it lacks a credible reference point; (ii) guilt cost theory is implausible since guilt is felt after the fact, (iii) broadly speaking amoral (utility-maximizing) taxpayers do not experience guilt; and (iv) moral dissonance cost theory of tax compliance is misperceived as ethical since it considers ethics just a parameter, not a principle and additionally it is empirically insignificant. Third, this paper advances a novel theoretical framework grounded in two ancient Indian philosophical traditions — Vedic ethics and Kautilyan ethical and efficient governance — to explain and resolve the compliance paradox.",
-    "doi": "10.66718/vsj.v28.i4.03",
-    "open_access_url": "https://www.vedicscience.net/_downloads/a414775c53136a9a62443f6e94f7ddfd",
-    "landing_url": "https://doi.org/10.66718/vsj.v28.i4.03",
-    "cited_by_count": 0,
-    "license": "cc-by"
   },
   {
     "id": "doi:10.66563/wy42y036",
@@ -394,231 +1715,6 @@
     "license": "cc-by-nc"
   },
   {
-    "id": "doi:10.66382/etbr2.67",
-    "title": "Buy-Now-Pay-Later Usage, Household Debt Stress, and Financial Literacy among Young Consumers",
-    "authors": [
-      "Muhammad Adeel Hassan",
-      "Sana Iqbal"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Economic Trends and Business Review",
-    "abstract": "",
-    "doi": "10.66382/etbr2.67",
-    "open_access_url": "https://etbrjournal.com/index.php/journal/article/download/67/64",
-    "landing_url": "https://etbrjournal.com/index.php/journal/article/view/67",
-    "cited_by_count": 0,
-    "license": "cc-by-nc-nd"
-  },
-  {
-    "id": "doi:10.66382/etbr2.65",
-    "title": "Digital Tax Administration, Compliance Behavior, and Revenue Mobilization in Developing Economies",
-    "authors": [
-      "Hamza Siddiqui"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Economic Trends and Business Review",
-    "abstract": "",
-    "doi": "10.66382/etbr2.65",
-    "open_access_url": "https://etbrjournal.com/index.php/journal/article/download/65/62",
-    "landing_url": "https://etbrjournal.com/index.php/journal/article/view/65",
-    "cited_by_count": 0,
-    "license": "cc-by-nc-nd"
-  },
-  {
-    "id": "doi:10.66348/jefa.26.a124",
-    "title": "Economic Freedom and Banking Sector Development: Evidence from Bangladesh",
-    "authors": [
-      "Sanjay Bhattacharjee",
-      "Bithe Rani Aich"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Economics and Financial Affairs",
-    "abstract": "Persistent governance challenges, regulatory inefficiencies, and macroeconomic instability continue to constrain Bangladesh’s banking sector. This study examines the effect of economic freedom on banking sector development while accounting for macroeconomic, trade, and financial determinants. Unlike previous studies relying on individual banking indicators, the study constructs a comprehensive Banking Sector Development (BSD) index using Principal Component Analysis (PCA) based on credit expansion, return on assets, and return on equity. Using annual time-series data from 2000–2024, the Vector Autoregression (VAR) model is employed to examine dynamic relationships, while Fully Modified Ordinary Least Squares (FMOLS) is used to assess long-run robustness. The findings indicate that economic freedom positively and significantly influences banking sector development. GDP growth also promotes BSD, whereas inflation and interest rates negatively affect banking performance. The results support Economic Freedom Theory and Financial Development Theory and highlight the importance of regulatory quality, macroeconomic stability, efficient credit allocation, and market-oriented reforms for…",
-    "doi": "10.66348/jefa.26.a124",
-    "open_access_url": "https://journals.spiderpublishing.com/jefa/article/download/jefa.26.a124/111",
-    "landing_url": "https://doi.org/10.66348/jefa.26.a124",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.66348/jefa.26.a117",
-    "title": "Financial Inclusion, Economic Insecurity, and Anti-Immigrant Attitudes: Comparative Evidence from Ghana and South Africa",
-    "authors": [
-      "Mohammed Tanko"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Economics and Financial Affairs",
-    "abstract": "This research explores the link between financial inclusion and anti-immigrant sentiment in Ghana and South Africa and the mediation effect of economic insecurity. A Principal Component Analysis of the data was used to produce composite indices for the 4,800 respondents nationwide in Round 10 of Afrobarometer (N=4,800), and analysed using Ordinary Least Squares (OLS) regressions, ordered logit models and mediation analysis with 5,000 bootstrap replications. The empirical results indicate that financial inclusion has a statistically significant direct effect on the anti-immigrant attitudes (β=-0.248, p<0.01). Economic insecurity is a large partial mediator (25.8% of the total effect, β=-0.062, p<0.01). In addition, moderation models show that there is a country-level variation in the level of anti-immigrant attitudes: Anti-immigrant attitudes are much more strongly reduced by financial inclusion in South Africa than in Ghana. This paper's primary novel contribution is to broaden the financial inclusion literature beyond just macroeconomic measures to also capture the social externalities and intergroup dynamics of inclusion. Combining the three theories of Financial Inclusion,…",
-    "doi": "10.66348/jefa.26.a117",
-    "open_access_url": "https://journals.spiderpublishing.com/jefa/article/download/jefa.26.a117/114",
-    "landing_url": "https://doi.org/10.66348/jefa.26.a117",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.65246/iecone.v41.899",
-    "title": "The Impact of Special Economic Zones on Tax Revenue in Indonesia",
-    "authors": [
-      "Jordhi Mirza Rozaki",
-      "Khoirunurrofik"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "IECON",
-    "abstract": "",
-    "doi": "10.65246/iecone.v41.899",
-    "open_access_url": "https://jurnal.amertainstitute.com/index.php/IECON/article/view/899",
-    "landing_url": "https://jurnal.amertainstitute.com/index.php/IECON/article/view/899",
-    "cited_by_count": 0,
-    "license": "cc-by-nc-nd"
-  },
-  {
-    "id": "doi:10.64939/snx.1.1.0002",
-    "title": "Resource Rich, City Poor? Natural Resource Dependence and Sustainable Cities in South Asia",
-    "authors": [
-      "Sanista Manandhar"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "",
-    "abstract": "South Asia is urbanizing rapidly while remaining dependent on natural resources, yet whether this dependence helps or hinders sustainable cities is largely unexplored. The analysis uses a reported balanced panel of eight South Asian countries over 2000–2024 to examine the association between natural resource dependence and the national SDG11 composite, conditional on economic development and industrialization. Preliminary tests indicate cross-sectional dependence, slope heterogeneity and a mix of I(0) and I(1) variables. The pooled mean group ARDL model estimates a negative long-run association between resource dependence and SDG11 performance. The short-run coefficient is imprecisely estimated. Static feasible generalized least squares yields a negative within-country association. Method of moments quantile regression yields more negative resource-rent point estimates at higher conditional quantiles, but the evidence is insufficient to establish cross-quantile differences. Industrialization is also negatively associated with the composite in the baseline model. The estimates are observational and should be interpreted in light of the common long-run slope restriction, possible…",
-    "doi": "10.64939/snx.1.1.0002",
-    "open_access_url": "https://doi.org/10.64939/snx.1.1.0002",
-    "landing_url": "https://doi.org/10.64939/snx.1.1.0002",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.64701/jdpa/345/9439",
-    "title": "Growing chinese influence in the indian ocean region: impact on trade and security of Sri Lanka",
-    "authors": [
-      "D M T N Dissanayake"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Defence & Policy Analysis",
-    "abstract": "",
-    "doi": "10.64701/jdpa/345/9439",
-    "open_access_url": "https://ir.kdu.ac.lk/bitstream/345/9439/1/3%20GROWING%20CHINESE%20INFLUENCE%20IN%20THE%20INDIAN%20OCEAN%20REGION.pdf",
-    "landing_url": "https://doi.org/10.64701/jdpa/345/9439",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.64587/noonsj.v26ii.8395",
-    "title": "دور المراقب المالي في ترشيد الانفاق العام: دراسة ميدانية على مراقبات الخدمات المالية اجدابيا، البريقة، الزويتينة سلطان، انتلاث البيضان",
-    "authors": [
-      "سليمان بالحسن محمد",
-      "إبراهيم عبدالكريم بومويس"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "NOON Scientific Journal",
-    "abstract": "هدفت هذه الدراسة الى معرفة دور المراقب المالي في ترشيد الانفاق العام للدولة في ليبيا، ولتحقيق هذا الهدف تم استخدام المنهج الحديث الذي يجمع بين الاستقراء والاستنباط من خلال استخدام أسلوب الدراسة الميدانية لعينة من المراقبين الماليين، مساعدي المراقبين الماليين، رؤساء اقسام المراجعة الداخلية، رؤساء اقسام الخزينة، وغيرهم من المهنيين، ببلديات اجدابيا، البريقة، الزويتينة سلطان، انثلاث البيضان. وتم تجميع البيانات بواسطة استمارة الاستبيان، وقد توصلت الدراسة الى وجود دور حقيقي للمراقب المالي في ترشيد الانفاق العام من خلال المساهمة بخيرة وتأهيل المراقب المالي، والإجراءات والأساليب التي يطبقها في أداء مهامه، بالإضافة الى التدريب المهني المستمر، أيضا تساهم وزارة المالية في دعم المراقب المالي والزامة باللوائح والقوانين الي تمكنه من العمل على ترشيد الانفاق العام، واوصت الدراسة بزيادة الاهتمام بدور المراقب المالي في ترشيد الانفاق العام، ودعم المراقب المالي من وزارة المالية بالإضافة الى تطوير التشريعات والنظم ذات العلاقة بالموازنة العامة للدولة.",
-    "doi": "10.64587/noonsj.v26ii.8395",
-    "open_access_url": "https://doi.org/10.64587/noonsj.v26ii.8395",
-    "landing_url": "https://doi.org/10.64587/noonsj.v26ii.8395",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.64587/noonsj.v26ii.4859",
-    "title": "ECONOMIC EVALUATION AND DPSA CONTRACTUAL ANALYSIS OF THE NC8A MATURE OIL FIELD IN LIBYA: BASE CASE AND POLYMER EOR COMPARATIVE STUDY",
-    "authors": [
-      "Fatima G. Alhone",
-      "Ghiath Hamed"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "NOON Scientific Journal",
-    "abstract": "Economic evaluation plays a vital role in investment decision-making and contractual framework design within the petroleum industry. This paper presents a focused economic and contractual analysis of the NC8A mature oil field located in the Ghadames Basin, Libya, based on the field's most representative reserve estimate derived from Decline Curve Analysis. The study evaluates the field's economic viability through key financial indicators—Net Present Value (NPV), Profitability Index (PI), and Internal Rate of Return (IRR)—tested at discount rates of 10%, 12%, and 15%. A Development Production Sharing Agreement (DPSA) model is applied under two contractual scenarios with different profit-sharing ratios (60/40 and 50/50) and variable A- and B-factor settings. A comparative evaluation of a polymer flooding Enhanced Oil Recovery (EOR) development scenario is then presented to assess how EOR materially alters the contractual balance and economic outcomes for both the state party and the contractor. Results demonstrate that the A-factor parameter is the dominant variable governing profit allocation in the base case, whereas the SP share ratio and cost-sharing structure become dominant…",
-    "doi": "10.64587/noonsj.v26ii.4859",
-    "open_access_url": "https://doi.org/10.64587/noonsj.v26ii.4859",
-    "landing_url": "https://doi.org/10.64587/noonsj.v26ii.4859",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.62527/joiv.10.6-2.7092",
-    "title": "GIS-Based Visual Analytics for Transparent, Climate-Adjustable Flood and Landslide Insurance Pricing in Malaysia",
-    "authors": [
-      "Nazrul Chowdhury",
-      "Badariah Solemon"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "JOIV: International Journal on Informatics Visualization",
-    "abstract": "",
-    "doi": "10.62527/joiv.10.6-2.7092",
-    "open_access_url": "https://doi.org/10.62527/joiv.10.6-2.7092",
-    "landing_url": "https://doi.org/10.62527/joiv.10.6-2.7092",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.62222/dijg7113",
-    "title": "Financial Resilience of Manufacturing SMEs: Managerial Perceptions in Times of Crisis",
-    "authors": [
-      "Anna Blajer-Gołębiewska",
-      "Sulemana Bankuoru Egala",
-      "Zora Petráková"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Business Sectors",
-    "abstract": "Research background: Financial resilience reflects the ability of small and medium-sized enterprises (SMEs) to withstand, adapt to, and recover from external shocks while maintaining financial stability and business continuity. Manufacturing SMEs are particularly vulnerable to crises because of supply chain disruptions, liquidity constraints, and fluctuations in market demand, making financial resilience a critical determinant of long-term survival and competitiveness. Existing research suggests that financial resilience is influenced by factors such as financial performance, access to capital, managerial capabilities, and adaptive strategic responses during periods of economic uncertainty. Purpose of the article: The aim of this article is to examine the relationships between two major crisis phenomena—the COVID-19 pandemic and the Russia–Ukraine war—and the perceived financial resilience of manufacturing SMEs in the Visegrad Group (V4) countries, based on the subjective assessments of enterprise owners and managers. Methods: Respondents were defined as owners or managers of SMEs. The research sample consisted of 377 manufacturing enterprises operating in the V4 countries that…",
-    "doi": "10.62222/dijg7113",
-    "open_access_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_e74a6efa910f48039e02c65ed5dfd49b.pdf",
-    "landing_url": "https://doi.org/10.62222/dijg7113",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.62197/qtts2373",
-    "title": "LA TONTINE ENTRE AUTONOMISATION ECONOMIQUE ET RENEGOCIATION DE POSITION DES FEMMES DANS LA GOUVERNANCE : L’EXEMPLE DE LA COMMUNE RURALE DE PELENGANA /SEGOU",
-    "authors": [],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Kurukan Fuga",
-    "abstract": "",
-    "doi": "10.62197/qtts2373",
-    "open_access_url": "https://revue-kurukanfuga.net/wp-content/uploads/2026/12/13-Art-Kurukanfuga-Dec-2026-TOGOLA-KAWELE-1.pdf",
-    "landing_url": "https://doi.org/10.62197/qtts2373",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.62197/pgfr8116",
-    "title": "ANALYSE DE LA RELATION ENTRE TRANSFORMATION STRUCTURELLE ET CROISSANCE ECONOMIQUE DANS LE CAS DU MALI",
-    "authors": [],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Kurukan Fuga",
-    "abstract": "",
-    "doi": "10.62197/pgfr8116",
-    "open_access_url": "https://revue-kurukanfuga.net/wp-content/uploads/2026/12/5-Art-Kurukanfuga-Sept-2026.-Abdoulaye-Toure-.pdf",
-    "landing_url": "https://doi.org/10.62197/pgfr8116",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
     "id": "doi:10.59588/2350-8329.1628",
     "title": "Term at Risk Estimation: Results for the Philippines",
     "authors": [
@@ -634,552 +1730,6 @@
     "landing_url": "https://doi.org/10.59588/2350-8329.1628",
     "cited_by_count": 0,
     "license": null
-  },
-  {
-    "id": "doi:10.5897/jat2026.0703",
-    "title": "Assessing the impact of tax education, Tax Morale and Tax Awareness on Tax Non-Compliance: Evidence from undergraduate business students in an emerging economy",
-    "authors": [
-      "Osei Addo Salomey",
-      "Martinson Erica",
-      "Osei Nancy",
-      "Adams Justina",
-      "Obenteng Kingsley",
-      "Osei Konadu Selina"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Accounting and Taxation",
-    "abstract": "This study examines the influence of tax education (TE), tax morale (TM), and tax awareness (TA) on tax non-compliance (TNC) among undergraduate business students in Ghana and assesses the moderating role of voluntary tax compliance (VTC). Using a quantitative correlational design, data were collected from 300 undergraduate business students in Ghana. The findings show that TE, TM, TA, and VTC are negatively associated with TNC at the bivariate level. However, the robust regression results indicate that the most important substantive finding is the significant moderating effect of VTC on the relationship between TE and TNC. This study contributes to the tax accounting literature by extending deterrence-based explanations to a student population and highlighting the value of combining TE with voluntary compliance orientation in shaping future taxpayer behaviour.",
-    "doi": "10.5897/jat2026.0703",
-    "open_access_url": "https://academicjournals.org/journal/JAT/article-full-text-pdf/B6BAE0C75242",
-    "landing_url": "https://doi.org/10.5897/jat2026.0703",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.55636/ppid06040020",
-    "title": "The Value of the Infectious Disease Specialist: Clinical Impact, Economic Contribution, and a Roadmap for Improved Compensation",
-    "authors": [
-      "Brian P. Harting",
-      "Russell M. Petrak"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Private Practice Infectious Disease",
-    "abstract": "Infectious disease (ID) physicians have long provided demonstrable value to patients, healthcare systems, and the broader community. Over more than 25 years of peer-reviewed literature, ID specialists have been associated with reduced mortality, shorter hospital stays, lower costs, and improved antimicrobial stewardship outcomes. Despite this well-documented clinical and economic impact, ID physicians remain among the lowest-compensated internal medicine subspecialists in the United States. This paper synthesizes the historical and contemporary evidence for the value of ID physicians, with particular attention to private practice, and proposes a framework for practice models that align compensation with demonstrated value. Key domains include directive clinical care, outpatient parenteral antimicrobial therapy (OPAT), antimicrobial stewardship, infection prevention, emerging pathogen management, and lifestyle considerations unique to the specialty.",
-    "doi": "10.55636/ppid06040020",
-    "open_access_url": "https://www.ppidjournal.com/wp-content/uploads/2026/10/The-Value-of-the-Infectious-Disease-Specialist.pdf",
-    "landing_url": "https://doi.org/10.55636/ppid06040020",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.53649/al-iqtishad.v8i1.2558",
-    "title": "Relevansi Pemikiran Al-Maqrizi terhadap Pengendalian Inflasi dan Ketimpangan Ekonomi di Indonesia",
-    "authors": [
-      "Nurul Fadila",
-      "Shahibul Wasilah"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Jurnal I TIBAR",
-    "abstract": "",
-    "doi": "10.53649/al-iqtishad.v8i1.2558",
-    "open_access_url": "https://e-journal.uqi.ac.id/index.php/aliqtishad/article/download/2558/843",
-    "landing_url": "https://e-journal.uqi.ac.id/index.php/aliqtishad/article/view/2558",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.53649/al-iqtishad.v8i1.2549",
-    "title": "Pengaruh Digitalisasi Informasi dan Aksesibilitas Si PANDAI terhadap Stabilitas Harga Pangan: Perspektif Ekonomi Islam",
-    "authors": [
-      "Yeni Susanti",
-      "Arifa Pratami",
-      "Ismail Ismail"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Jurnal I TIBAR",
-    "abstract": "",
-    "doi": "10.53649/al-iqtishad.v8i1.2549",
-    "open_access_url": "https://e-journal.uqi.ac.id/index.php/aliqtishad/article/download/2549/821",
-    "landing_url": "https://e-journal.uqi.ac.id/index.php/aliqtishad/article/view/2549",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25683767",
-    "title": "Environmental, Energy and Climate Economics: Challenges, Opportunities and Sustainable Development in India",
-    "authors": [
-      "Nilima Rajaram Mirajkar"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Environmental, Energy and Climate Economics is an important branch of economics that examines the relationship between economic activities, energy consumption, environmental quality and climate change. Rapid industrialization, urbanization, population growth and increasing consumption of natural resources have created serious environmental challenges across the world. Climate change, global warming, air pollution, deforestation, water scarcity and biodiversity loss have become major concerns for sustainable economic development. India is experiencing rapid economic growth, which has increased its demand for energy, transportation, industrial production and infrastructure. Although conventional energy sources continue to play an important role in economic activities, excessive dependence on fossil fuels creates environmental problems. Renewable energy sources such as solar, wind, hydropower and bioenergy provide opportunities to achieve sustainable development. The present study examines the relationship between environmental sustainability, energy consumption and economic growth in India. It also analyses the role of renewable energy, environmental policies, carbon pricing, green…",
-    "doi": "10.5281/zenodo.25683767",
-    "open_access_url": "https://zenodo.org/records/25683768/files/030606.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25683767",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25621006",
-    "title": "Insurance MIS-selling: A Global Review of Structural Drivers, Measurement Challenges and Regulatory Responses with Special Reference to India",
-    "authors": [
-      "Babasaheb Yashvant Saymote"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "This study examines the determinants, consequences, measurement challenges and regulatory responses to insurance mis-selling, with particular reference to India. It uses a structured narrative literature review supported by thematic synthesis and official statistics. Evidence from insurance recommendation audits suggests that financial incentives can influence advice, but survey findings on individual determinants are mixed. Complaints, policy lapsation and penalties are incomplete indicators of actual misconduct. Product-specific regulation may change selling patterns without necessarily reducing overall misconduct. The proposed Structural–Measurement–Regulatory (SMR) framework connects structural determinants with measurement limitations and three possible regulatory outcomes: reduction, persistence and displacement. It provides a basis for empirical research and evaluation of Indian reforms. The review identifies research priorities for measuring suitability, consumer harm and the effects of regulatory intervention.",
-    "doi": "10.5281/zenodo.25621006",
-    "open_access_url": "https://zenodo.org/records/25621007/files/030607.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25621006",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25565951",
-    "title": "Cointegration Analysis of India's Debt",
-    "authors": [
-      "Debesh Bhowmik"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "The paper examined long run the association between India’s central government debt (% of GDP), nominal exchange rate of rupee against US Dollar and current account balance by using Johansen cointegration and vector error correction model during the specified period of 19752025. Moreover, the paper found out linear trend, cyclical trend and seasonal variation of debt (% GDP) of India. The paper revealed that debt (% of GDP) has positive association with exchange rate of rupee and negative association with current account balance which were significant at 5% level. This model is stable but nonstationary as well as cointegrating equation is diverging away from equilibrium. The debt (% of GDP) line is cyclically trend showing seasonal variation of inverse v shaped.",
-    "doi": "10.5281/zenodo.25565951",
-    "open_access_url": "https://zenodo.org/records/25565952/files/Paper%207%20Dr.%20Debesh%20Bhowmik.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25565951",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25517872",
-    "title": "Predictive Causality among Bitcoin, Gold, and the BIST100 Index",
-    "authors": [
-      "Mert Yalçin"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "The aim of this study is to examine the short-term causal relationships among Bitcoin, gold, and the BIST100 index using daily data from 1 March 2024 to 27 February 2026. This study employs the correlation test, the unit root tests, the lag length selection criteria, the autocorrelation (LM) test, the Vector Autoregression (VAR) model, the Granger causality test, the Forecast Error Variance Decomposition (FEVD) test and the Rolling Window Granger Causality Test. The results reveal a unidirectional causal relationship from Bitcoin to BIST100. However, no unidirectional causal relationship from BIST100 to Bitcoin is detected. Furthermore, gold does not show a causal relationship with Bitcoin or BIST100. By the Forecast Error Variance Decomposition test, it is shown that the magnitude of the causal relationship from Bitcoin to BIST100 is limited. By the rolling window Granger causality test, the causal relationship from Bitcoin to BIST100 was found to be significant at 5% level in the windows whose last observation was in the timeframe between March and August 2025. The test also revealed that the other causal relationships were either temporary or insignificant.",
-    "doi": "10.5281/zenodo.25517872",
-    "open_access_url": "https://doi.org/10.5281/zenodo.25517872",
-    "landing_url": "https://doi.org/10.5281/zenodo.25517872",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25517316",
-    "title": "Türkiye'nin Türk Cumhuriyetlerine İhracatı: Karmaşıklık Endeksiyle Genişletilmiş Çekim Modeli Analizi",
-    "authors": [
-      "Ömer Tanju Durusoy"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Bu çalışma, Türkiye’nin beş Türk cumhuriyetine 2005–2024 dönemindeki mal ihracatında ortak ülkenin ekonomik karmaşıklığının gelir ve ticaret maliyetlerinin ötesinde bilgi taşıyıp taşımadığını inceler. Panel, kaynak serilerinden doğrudan elde edilen 100 ülke-yıl gözleminden oluşmaktadır. En küçük kareler (OLS) ve Poisson sözde en çok olabilirlik (PPML) tahminleri, havuzlanmış, ülke etkili ve ülke ile yıl etkili modellerde karşılaştırılmıştır. Ortak ülke geliri, tüm modellerde ihracatla pozitif ilişkilidir. Ortak ülke Ekonomik Karmaşıklık Endeksi (ECI) katsayısı, havuzlanmış tahminlerde pozitifken ülke ve yıl etkileri birlikte kullanıldığında iki yöntemde de istatistiksel olarak anlamlı değildir. Bulgular, bu beş pazarda karmaşıklığın bağımsız bir ihracat belirleyicisi olarak kullanılmasını desteklememektedir.",
-    "doi": "10.5281/zenodo.25517316",
-    "open_access_url": "https://doi.org/10.5281/zenodo.25517316",
-    "landing_url": "https://doi.org/10.5281/zenodo.25517316",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25517133",
-    "title": "Determinants of Carry Trade Investments: An ARDL Model Analysis for Türkiye",
-    "authors": [
-      "Sercan KIRIK",
-      "Fatih KONAK"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Carry trade investments, which involve borrowing in a low-interest-rate currency and holding a long position in a higher-yielding currency, are among the primary drivers of capital flows to emerging economies. Using the ARDL bounds test, this study examines the relationship between non-residents' holdings of government domestic debt securities and equities in Türkiye and the policy rate differential between the Central Bank of the Republic of Türkiye and the US Federal Reserve, the VIX index, the CDS spread, the logarithmic exchange rate return, and exchange rate return volatility over 2010–2024. The findings reveal no long-run relationship, while both bond and equity holdings are associated with exchange rate movements in the short run. Accordingly, it can be argued that capital flows into Türkiye are highly sensitive to exchange rate risk, a key element of carry trade strategies, and that maintaining exchange rate stability is of considerable importance.",
-    "doi": "10.5281/zenodo.25517133",
-    "open_access_url": "https://doi.org/10.5281/zenodo.25517133",
-    "landing_url": "https://doi.org/10.5281/zenodo.25517133",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25516769",
-    "title": "Veri Temelli Vergi Denetimi ve Risk Analitiği: Türkiye'de KURGAN Sisteminin Yapısal Rolü",
-    "authors": [
-      "Demirtaş Sevdenur"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Bu çalışma, Türkiye'de kayıt dışı ekonomi ve sahte belge kullanımıyla mücadelede dijital denetim araçlarının rolünü, Vergi Denetim Kurulu tarafından 1 Ekim 2025 tarihinde uygulamaya alınan Kuruluş Gözetimli Analiz (KURGAN) sistemi çerçevesinde, nitel doküman ve politika/hukuk analiziyle ele almaktadır. Kayıt dışı ekonomi ve sahte belge kullanımı, kamu gelirlerinde kayba yol açmanın ötesinde vergi adaletini zedeleyen ve ekonomik sistemde haksız rekabet yaratan yapısal sorunlardır. Bu sistem, sahte belgeyle mücadelede klasik, sonradan müdahaleye dayalı denetim modelinden veri analitiği ve risk odaklı yaklaşıma geçişi temsil etmektedir. Bulgular, KURGAN'ın denetimi zamanlama, yöntem ve yaklaşım eksenlerinde dönüştürme potansiyeli taşıdığını; buna karşın algoritmik şeffaflık, bilgi isteme yazılarının hukuki niteliği ve kamuya açık performans verisinin sınırlılığı bakımından önemli belirsizlikler içerdiğini göstermektedir. Genel olarak değerlendirildiğinde, dijital risk analiz sisteminin önemli bir araç olmakla birlikte, sürdürülebilir başarının güçlü hukuki güvenceler ve gönüllü uyumu destekleyen yapısal politikalarla mümkün olacağı vurgulanmıştır.",
-    "doi": "10.5281/zenodo.25516769",
-    "open_access_url": "https://doi.org/10.5281/zenodo.25516769",
-    "landing_url": "https://doi.org/10.5281/zenodo.25516769",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25516726",
-    "title": "Impact of Digital Payments on Transaction Costs, Sales, and Financial Inclusion of Micro-Vendors in Rural Weekly Markets: A Study of Selected Markets in Solapur District",
-    "authors": [
-      "Sachin Ashok Mane"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "The expansion of digital payment systems in the Indian economy has brought about significant changes in the nature of financial transactions. In particular, digital payment facilities such as the Unified Payments Interface (UPI), mobile banking, QR codes, and other electronic payment methods have encouraged cashless transactions. The impact of these developments is not limited to the urban economy but is also extending to small traders, street vendors, and micro-vendors operating in rural weekly markets. The primary objective of this research is to examine the potential impact of digital payments on transaction costs, sales transactions, and financial inclusion among micro-vendors in rural weekly markets. The study focuses on rural weekly markets in Solapur district. A descriptive and analytical research approach has been adopted, drawing upon secondary data from the Reserve Bank of India, the National Payments Corporation of India, the Economic Survey of India, and other relevant official reports. Digital payments have the potential to improve cash management, the availability of change, transaction record-keeping, and access to financial services. At the same time, challenges…",
-    "doi": "10.5281/zenodo.25516726",
-    "open_access_url": "https://zenodo.org/records/25516727/files/030605.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25516726",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25516663",
-    "title": "Renewable Energy Transition, Fossil-Fuel Dependence and Food Security: Evidence on the Energy–Food Nexus in Emerging Economies",
-    "authors": [
-      "Eche Nwachukwu Austine"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "This study investigates the role of renewable energy transition in mitigating the impact of oil price shocks on food security, for a sample of 31 emerging economies, for the period 2000-2024. Food security is measured by the prevalence of undernourishment, so higher values indicate worse food security. To investigate the relationship, we use Panel Local Projections, threshold, asymmetry decomposition and Panel NARDL estimators. Based on the data available, the effective local projection sample is drawn from 31 countries and consists of 491-584 observations (2002-2020). Brent oil price shocks do not significantly affect food security, whilst renewable energy has no significant mitigating effect in the Local Projection estimates. Whilst individual asymmetric coefficients are significant, there is no evidence to reject symmetry at the 5% significance level. The threshold models highlight potential 15 and 19% renewable share thresholds. However, the central region only includes 46 observations from just 6 countries, meaning that these thresholds could be specific to our sample. PMG results imply there may be long-run abatement responses for renewable shares in excess of approximately…",
-    "doi": "10.5281/zenodo.25516663",
-    "open_access_url": "https://doi.org/10.5281/zenodo.25516663",
-    "landing_url": "https://doi.org/10.5281/zenodo.25516663",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25516273",
-    "title": "Finansal Kriz Modelleri Perspektifinden 1929 Dünya Ekonomik Buhranı ve 2008 Küresel Finans Krizinin Karşılaştırmalı Analizi",
-    "authors": [
-      "Bedriye Güneş"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Bu çalışma, temel dört nesil finansal kriz modelinin 1929 Dünya Ekonomik Buhranı ile 2008 Küresel Finans Krizi’nin oluşum, derinleşme ve yayılma süreçlerini açıklama gücünü karşılaştırmalı tarihsel analiz yöntemi ile açıklamaktır. Analiz; 1929 için borsa çöküşü ve 1930-1933 bankacılık krizlerini, 2008 içinse 2007’de ABD mortgage piyasasında başlayıp 2009’a uzanan süreci kapsamaktadır. ABD’deki finansal kırılmalar merkeze alınırken uluslararası aktarım kanalları da incelenmiştir. Her model-kriz eşleşmesi; tetikleyici mekanizma, yayılma kanalı ve sistemik etki açısından tarihsel bulgularla değerlendirilmiştir. Bu bulgular; birinci nesil modellerin 1929 için orta düzey, 2008 için düşük, ikinci nesil modellerin 1929 ve 2008 için orta düzey, üçüncü ve dördüncü modellerin ise her iki kriz için yüksek düzeyde açıklandığı ortaya çıkmıştır. Sonuçta krizler; tek bir üstün modelden çok, tarihsel, katmanlı ve kurumsal bağlama göre tamamlayıcı mekanizmalarla açıklanabilmektedir.",
-    "doi": "10.5281/zenodo.25516273",
-    "open_access_url": "https://doi.org/10.5281/zenodo.25516273",
-    "landing_url": "https://doi.org/10.5281/zenodo.25516273",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25476106",
-    "title": "Artificial Intelligence in Financial Decision-Making: Transforming the Landscape of Financial Management in India",
-    "authors": [
-      "Tehreem Mukhtar Duste",
-      "Safwan Irfan Chougle"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25476106",
-    "open_access_url": "https://zenodo.org/records/25476107/files/030649.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25476106",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25475303",
-    "title": "MSMEs and Sustainable Development in India: Employment Generation and Livelihood Opportunities",
-    "authors": [
-      "Dnyaneshwar Manik Nagargoje",
-      "Sadashiv Sitaram Mengal"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25475303",
-    "open_access_url": "https://zenodo.org/records/25475304/files/030645.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25475303",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25474087",
-    "title": "Digitalisation And Income Tax Compliance Behaviour: How Individual Tax Payers in India Are Affected",
-    "authors": [
-      "Chandan Kumar"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25474087",
-    "open_access_url": "https://zenodo.org/records/25474088/files/030641.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25474087",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25473486",
-    "title": "The Arthashastra of Modern Enterprise: Chanakya Neeti, Entrepreneurial Execution, And the Architecture of National Economic Policy",
-    "authors": [
-      "Pramoda H. L."
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25473486",
-    "open_access_url": "https://zenodo.org/records/25473487/files/030639.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25473486",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25472729",
-    "title": "Accounting And Taxation: The Role of Digital Accounting Systems in Tax Compliance and Organisational Performance",
-    "authors": [
-      "Dhanyakumar Venkannavar",
-      "Ganesha Acharya B"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25472729",
-    "open_access_url": "https://zenodo.org/records/25472730/files/030636.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25472729",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25472590",
-    "title": "A Study on The Use of Technology by Investors While Investing in Mutual Funds",
-    "authors": [
-      "Bhautik S Ruparel"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25472590",
-    "open_access_url": "https://zenodo.org/records/25472591/files/030635.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25472590",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25472091",
-    "title": "Artificial Intelligence and Economic Growth in India: An Empirical Assessment of Productivity and Employment",
-    "authors": [
-      "Smridhi Vohra"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25472091",
-    "open_access_url": "https://zenodo.org/records/25472093/files/030634.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25472091",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25416578",
-    "title": "Marketing Strategies for NBFCs in Mumbai, Maharashtra Region Using Cloud Computing",
-    "authors": [
-      "Dnyaneshwar Raosaheb Gaikwad"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25416578",
-    "open_access_url": "https://zenodo.org/records/25416579/files/030626.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25416578",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25415555",
-    "title": "Artificial Intelligence in Digital Banking: Opportunities and Challenges",
-    "authors": [
-      "Ramesh Nagnath Dhotre"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25415555",
-    "open_access_url": "https://zenodo.org/records/25415556/files/030618.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25415555",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25413654",
-    "title": "Direction Of India's Foreign Trade in Post-Reform Period (1990–91 To 2020–21)",
-    "authors": [
-      "Champawati Wagh",
-      "Nanasaheb Lavand"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25413654",
-    "open_access_url": "https://zenodo.org/records/25413655/files/030613.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25413654",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25410976",
-    "title": "Networking Outcomes: Analyzing How Master of Business Administration Alumni Networks Drive Early-Stage Startup Funding and Venture Capital Access for Graduates",
-    "authors": [
-      "Dhanraj Kalgi",
-      "Jaideep Hire",
-      "Girish Deore"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "",
-    "doi": "10.5281/zenodo.25410976",
-    "open_access_url": "https://zenodo.org/records/25410977/files/030608.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25410976",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25087722",
-    "title": "Trade Intensity, Complementarity and Indicative Trade Potential between India and the United States: Evidence from the Post-Reform Period (1991–2023)",
-    "authors": [
-      "Sarjeet Kumar",
-      "Abhishek Danu",
-      "Riya Vats"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "This study looks at the intensity, structural complementarity and indicative potential of the India-US Merchandise trade for the period 1991 to 2023. It utilizes the annual World Integrated Trade Solution (WITS) data for aggregation of flows and 16 broad product groups by the following indices: Export Intensity Index (EII), Import Intensity Index (III), Trade Complementarity Index (TCI) and Indicative Trade Potential (ITP). The export intensity of India rose from 0.633 in 1991 to 1.281 in 2023 and crossed the threshold of one in 21 of the 33 years under consideration, while the import intensity of India rose from 0.441 to 0.786 and it crossed the threshold of one in only 2 years. The trade complementarity for Indian exports increased from 43.04 to 66.17 while trade complementarity for US exports rose from 53.85 to 72.54. The gaps for 2023 are US$355.61 billion and US$632.02 billion, respectively (provisional indicative figures). These accounting benchmarks are not projections of trade that is commercially viable. The results provide evidence of the increasing structural compatibility does not necessarily lead to strong relative trade intensity. Realized trade orientation,…",
-    "doi": "10.5281/zenodo.25087722",
-    "open_access_url": "https://zenodo.org/records/25087723/files/030601.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25087722",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25008579",
-    "title": "Macroeconomic Stability and Economic Growth: Challenges and Policy Perspectives in Emerging Economies",
-    "authors": [
-      "Shital Nana Kolekar"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Macroeconomic stability is a fundamental prerequisite for achieving sustainable economic growth and long-term development. Emerging economies face several macroeconomic challenges, including inflation, unemployment, fiscal deficits, public debt, exchange rate volatility, external financial shocks and income inequality. These challenges influence investment decisions, production activities, financial market performance and the overall economic environment. In an increasingly interconnected global economy, maintaining macroeconomic stability has become more complex due to geopolitical uncertainties, international trade disruptions, commodity price fluctuations and changing global financial conditions. The present study examines the relationship between macroeconomic stability and economic growth in emerging economies. It critically analyses the role of monetary policy, fiscal policy, exchange rate management, financial sector development and structural reforms in promoting economic stability and sustainable growth. The study adopts a descriptive and analytical research methodology based on secondary data obtained from international institutions, including the International Monetary…",
-    "doi": "10.5281/zenodo.25008579",
-    "open_access_url": "https://zenodo.org/records/25008580/files/030604.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25008579",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.25007595",
-    "title": "Digital Entrepreneurship and Financial Inclusion: A Pathway to Economics Empowerment of Rular Women in India",
-    "authors": [
-      "Jitendra Kumar Sharma"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Rural women in India have historically faced multi-dimensional barriers to economic participation, driven by deeply entrenched socio-cultural norms, restricted mobility, and limited access to formal productive resources. In recent years, the intersection of digital entrepreneurship and financial inclusion has emerged as a disruptive paradigm capable of bypassing these traditional constraints. Driven by the rapid proliferation of affordable smartphones, cheap internet data, and nationwide institutional architectures such as the Pradhan Mantri Jan Dhan Yojana (PMJDY), Unified Payments Interface (UPI), and the Self-Help Group-Bank Linkage Programme (SHG-BLP), rural women are transitioning from passive economic beneficiaries to active digital agents. This research paper evaluates how digital financial inclusion acts as a catalyst for rural women’s entrepreneurial micro-enterprises, thereby facilitating comprehensive economic empowerment. Through an analysis of current institutional mechanisms, digital literacy interventions, and structural socio-technical barriers, this study delineates a conceptual framework for sustainable economic scaling. The paper concludes with actionable…",
-    "doi": "10.5281/zenodo.25007595",
-    "open_access_url": "https://zenodo.org/records/25007596/files/030603.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.25007595",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.24620294",
-    "title": "Inclusive Digital Payments through Cooperative Banks : Preparing Rural Pune for a Cashless Future",
-    "authors": [
-      "Bhimaji Kashiba Bhor",
-      "Monali Prasanna Bangale"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Summary With the rise of Aadhaar Enabled Payment System ( AePS), RuPay cards and other digital platforms , digital payments have become a key component of India’s financial transformation , with the availability of formal financial services increasing . Cooperative banks are of particular importance in rural areas , given their local presence , their connections with farmers , small traders , savings groups and rural households . This paper examines the role of cooperative banks in promoting inclusive digital payments and assesses how rural Pune can be prepared for a more digitally - enabled and less cash - dependent financial environment . The study is primarily based on secondary data from the Reserve Bank of India ( RBI), National Payments Corporation of India ( NPCI), NABARD and selected academic studies . The analysis considers the growth of digital - payment infrastructure in India , indicators of financial inclusion , adoption of UPI and technology initiatives undertaken by rural cooperative financial institutions . The RBI’s Digital Payments Index has increased from 100 in March 2018 to 445 in March 2024 . 50 and increased to 465.33 in September 2024 , indicating a…",
-    "doi": "10.5281/zenodo.24620294",
-    "open_access_url": "https://zenodo.org/records/24620295/files/010309.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.24620294",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.23976822",
-    "title": "A Study on GST 2.0 and Consumer Welfare Assessing Inflation Household Savings and Inclusive Growth in Post-Reform India",
-    "authors": [
-      "Shakti Prathaban"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "abstract": "Abstract This study explores the impacts of the adoption of GST 2.0 in India on consumer welfare, i.e., in as far as family savings patterns, inflation rates, and economic growth in a way that is inclusive and sustainable are concerned since the changes have come into effect in 2025. The two-level tax structure, which included a 5 percent tax on necessities and an 18 percent tax on the average consumer products, and all taxes imposed on the basic services provided by life-saving medicines and insurance covers were eliminated; all of these simplified the complicated tax system in India. After a rigorous analysis involving CPI statistics, household expenditure surveys, and industry-specific reports, we were presented with notable and varied findings in most areas. Our results show that despite the daily needs of milk and paneer, the price adjustment was more or less moderate; the consumer durables, like air conditioners and shoes, were subject to significant changes in prices. Looking at the trends in family expenditure, the families realized a substantial savings on building materials (11.1%), insurance premiums (20%), and healthcare expenses (14.3%). Although the households did…",
-    "doi": "10.5281/zenodo.23976822",
-    "open_access_url": "https://zenodo.org/records/23976823/files/030601.pdf",
-    "landing_url": "https://doi.org/10.5281/zenodo.23976822",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.5281/zenodo.23705380",
-    "title": "Economic security of the state, within the state, and of an economic organization: definitional dilemmas and a relational model",
-    "authors": [
-      "Maria Pawlak"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Scientific Journal of Safety and Logistics",
-    "abstract": "",
-    "doi": "10.5281/zenodo.23705380",
-    "open_access_url": "https://www.sjsl.net/index.php/journal/article/view/81",
-    "landing_url": "https://www.sjsl.net/index.php/journal/article/view/81",
-    "cited_by_count": 0,
-    "license": "cc-by-nc-nd"
   },
   {
     "id": "doi:10.5281/zenodo.21444732",
@@ -1234,113 +1784,6 @@
     "license": "cc-by"
   },
   {
-    "id": "doi:10.52153/oaj0142224",
-    "title": "Central Banks and Monetary Policy: The Interest Rate Choices",
-    "authors": [
-      "Janek Ratnatunga"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "The Journal of Applied Management Accounting Research",
-    "abstract": "",
-    "doi": "10.52153/oaj0142224",
-    "open_access_url": "https://doi.org/10.52153/oaj0142224",
-    "landing_url": "https://doi.org/10.52153/oaj0142224",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.47116/apjcri.2026.12.84",
-    "title": "The Impact of Foreign Ownership on Corporate Financing Constraints: The Roles of ESG Performance and Innovation Performance",
-    "authors": [
-      "Binghui Helen Wu",
-      "Guangqing Yang",
-      "Qingfeng Zhang"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Asia-pacific Journal of Convergent Research Interchange",
-    "abstract": "",
-    "doi": "10.47116/apjcri.2026.12.84",
-    "open_access_url": "http://apjcriweb.org/content/vol12no12/84.pdf",
-    "landing_url": "https://doi.org/10.47116/apjcri.2026.12.84",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.47116/apjcri.2026.12.73",
-    "title": "Analysis of Success Rates by NFL Stadium Characteristics : Focusing on Pass, Rush, and Field Goal Plays",
-    "authors": [
-      "Min Joo Kim",
-      "Da In Lee",
-      "Ji-Young Chung"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Asia-pacific Journal of Convergent Research Interchange",
-    "abstract": "",
-    "doi": "10.47116/apjcri.2026.12.73",
-    "open_access_url": "http://apjcriweb.org/content/vol12no12/73.pdf",
-    "landing_url": "https://doi.org/10.47116/apjcri.2026.12.73",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.47116/apjcri.2026.12.16",
-    "title": "Measurement of the Business Cycle Using Bayesian Gibbs-sampling Method",
-    "authors": [
-      "Kapje Park"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Asia-pacific Journal of Convergent Research Interchange",
-    "abstract": "",
-    "doi": "10.47116/apjcri.2026.12.16",
-    "open_access_url": "http://apjcriweb.org/content/vol12no12/16.pdf",
-    "landing_url": "https://doi.org/10.47116/apjcri.2026.12.16",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.37905/geojpg.v5i2.43041",
-    "title": "Analisis Pola Persebaran Puskesmas Berbasis Sistem Informasi Geografis dengan Metode Nearest Neighbour di Kabupaten Kapuas",
-    "authors": [
-      "Diandra Puan Azzahra"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Geosfera: Jurnal Penelitian Geografi",
-    "abstract": "Kapuas Regency in Central Kalimantan Province covers 17,070.39 km² across 17 districts, with contrasting tidal southern and non-tidal northern areas. Declining health screening and maternal and child health services in 2025 call for equitable distribution of health facilities across this vast region, while community health centers (puskesmas) are often preferred for their proximity to homes. Their spatial distribution can be examined through the geographical concept of pattern. This study aims to analyze the distribution pattern of puskesmas in Kapuas Regency using Geographic Information System (GIS)-based nearest neighbour analysis in QGIS. The data comprised coordinates of 26 puskesmas and the regency's administrative boundary polygon. Coordinates were tabulated in Microsoft Excel and processed using the QGIS nearest neighbour analysis tool. The automatic output showed an observed mean distance of 9,853.38 m, expected mean distance of 14,002.73 m, NNI of 0.70, and Z-score of −2.89. Recalculation using the actual polygon area yielded an NNI of 0.77 and a Z-score of −2.24, indicating a clustered pattern at the 95% confidence level. Descriptively, based on a division at 2°S…",
-    "doi": "10.37905/geojpg.v5i2.43041",
-    "open_access_url": "https://ejurnal.ung.ac.id/index.php/geojpg/article/download/43041/15145",
-    "landing_url": "https://ejurnal.ung.ac.id/index.php/geojpg/article/view/43041",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.34208/ejatsm.v6i4.3553",
-    "title": "KETIDAKPASTIAN KEBIJAKAN FISKAL, NILAI TUKAR, DAN SUKU BUNGA DALAM DINAMIKA INDEKS HARGA SAHAM GABUNGAN",
-    "authors": [
-      "Dinda Surya Pratiwi",
-      "Mirna Amirya"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "E-Jurnal Akuntansi TSM",
-    "abstract": "",
-    "doi": "10.34208/ejatsm.v6i4.3553",
-    "open_access_url": "https://www.jurnaltsm.id/index.php/EJATSM/article/download/3553/2072",
-    "landing_url": "https://doi.org/10.34208/ejatsm.v6i4.3553",
-    "cited_by_count": 0,
-    "license": "cc-by-sa"
-  },
-  {
     "id": "doi:10.32676/n.12.1.7",
     "title": "Structural heterogeneity of European Union member states: a multivariate analysis and structural divergence index (2015–2024)",
     "authors": [
@@ -1357,418 +1800,6 @@
     "landing_url": "https://doi.org/10.32676/n.12.1.7",
     "cited_by_count": 0,
     "license": null
-  },
-  {
-    "id": "doi:10.30892/gtg.68470-1951",
-    "title": "DIGITAL PAYMENT USE AND PERCEIVED ENVIRONMENTAL BENEFITS AMONG HOUSEHOLDS IN A TOURISM-ORIENTED MOUNTAIN ECONOMY: A CASE STUDY OF SIKKIM, EASTERN HIMALAYA, INDIA",
-    "authors": [
-      "Kvetoslava Matlovičová",
-      "Santosh Sharma",
-      "Keshar Psd. SHARMA",
-      "Prabuddh Kumar Mishra",
-      "Aparna RAI"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "GeoJournal of Tourism and Geosites",
-    "abstract": "Digital payment systems are increasingly embedded in tourism-oriented mountain economies, yet their environmental implications at the household level remain insufficiently understood. This study examines the relationship between digital payment practices, socio-economic and infrastructural characteristics, and perceived environmental benefits among households in Gangtok and its surrounding areas in Sikkim, Eastern Himalaya, India. A quantitative cross-sectional survey used a structured questionnaire administered to 200 households across urban, semi-urban and rural settings. Descriptive statistics and ordinary least squares regression were used to examine household digital payment practices and the factors associated with perceived environmental benefits. Among surveyed households, 81% had internet access, 69% preferred digital payment methods, and the average digital payment frequency was 5.78 transactions per week. Digital payment frequency was positively and significantly associated with perceived environmental benefits (coefficient = 0.105, p < 0.001). Preference for digital payments, internet access, educational attainment and monthly household income also exhibited positive…",
-    "doi": "10.30892/gtg.68470-1951",
-    "open_access_url": "https://doi.org/10.30892/gtg.68470-1951",
-    "landing_url": "https://doi.org/10.30892/gtg.68470-1951",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.30892/gtg.68445-1926",
-    "title": "WAGE TRANSPARENCY, SKILL DEMAND AND LABOUR MARKET STRUCTURE IN TOURISM: A COMPARATIVE ANALYSIS OF ONLINE JOB ADVERTISEMENTS IN HUNGARY, ROMANIA AND SLOVAKIA",
-    "authors": [
-      "Marcell Kupi"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "GeoJournal of Tourism and Geosites",
-    "abstract": "The study aims to examine the structural characteristics of tourism labour demand in three Central and Eastern European countries through online job advertisements. The main objective is to identify how wage transparency, occupational composition, digital skill requirements, and spatial concentration differ across national tourism labour markets and which factors explain numerical wage disclosure in tourism job postings. The empirical analysis is based on 1,551 publicly available tourismrelated job advertisements collected through web scraping from the leading online job platforms of the three countries: Profession.hu (Hungary), eJobs.ro (Romania), and Profesia.sk (Slovakia). The study applies descriptive statistics, logistic regression, multinomial classification, text mining, and territorial concentration indicators (HHI, Gini coefficient) to examine wage disclosure, sectoral composition, skill demand, and spatial distribution. The results show significant cross-country differences in wage transparency: Slovak tourism job advertisements display substantially higher numerical wage disclosure, while Romanian postings show lower effective salary transparency under strict numerical…",
-    "doi": "10.30892/gtg.68445-1926",
-    "open_access_url": "https://doi.org/10.30892/gtg.68445-1926",
-    "landing_url": "https://doi.org/10.30892/gtg.68445-1926",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.30892/gtg.68421-1902",
-    "title": "DO TOURIST ARRIVALS AND ECONOMIC COMPLEXITY DRIVE LONG-TERM ECONOMIC GROWTH IN RCEP COUNTRIES? NEW EMPIRICAL EVIDENCE USING POOL MEAN GROUP",
-    "authors": [
-      "Azmafazilah Jauhari",
-      "Amirah Atiqah YAHAYA",
-      "Norlida Hanim Mohd Salleh",
-      "Trisetia Wijijayanti"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "GeoJournal of Tourism and Geosites",
-    "abstract": "This study aims to revisit the debate on the tourism-growth nexus, emphasising the importance of tourism and environmental sustainability in shaping long-term economic growth. The analysis particularly applies to Regional Comprehensive Economic Partnership (RCEP) policymakers who aim to optimise tourism’s economic potential while addressing environmental concerns. Mainly, this study empirically analyses the impact of tourism, carbon (CO2) emissions, economic complexity (ECI), and foreign direct investment (FDI) on economic performance, measured by GDP per capita using data from 14 RCEP countries (Australia, Cambodia, China, Indonesia, Japan, Laos, Malaysia, Myanmar, New Zealand, Singapore, South Korea, Thailand, and Vietnam) from 1995–2022. To address the objectives, we employ a panel-ARDL estimator, specifically the Pooled Mean Group (PMG). The main findings indicate the existence of long-run cointegration between all the selected variables. The PMG results confirm the positive impacts of tourism, ECI, FDI, and carbon emissions on economic growth in RCEP countries within the period under study. In the short term, only tourism and carbon emissions show significant effects, while…",
-    "doi": "10.30892/gtg.68421-1902",
-    "open_access_url": "https://doi.org/10.30892/gtg.68421-1902",
-    "landing_url": "https://doi.org/10.30892/gtg.68421-1902",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.30892/gtg.68409-1890",
-    "title": "THE IMPACT OF RESEARCH AND DEVELOPMENT COSTS ON THE OPERATIONAL PROFITS OF JORDANIAN COMPANIES",
-    "authors": [
-      "Baker Akram Falah Jarah",
-      "Zaid Ibrahim Yousef Gharaibeh",
-      "Hisham Jadallah Mansour Shakhatreh",
-      "Murad Ali Ahmad Al-Zaqeba",
-      "Farouq Ahmad Faleh Alazzam",
-      "Tayseer Ali Al-Momani"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "GeoJournal of Tourism and Geosites",
-    "abstract": "Research and development drive competitive advantage but requires substantial investments that can constrain profitability. This study examines the impact of R&D costs on the operating profits of Jordanian pharmaceutical companies listed in ASE from 2015-2022. Financial data across five major players is analysed using multiple regression techniques using EViews. The results reveal a statistically significant positive relationship whereby a 1% increase in R&D spending as a proportion of revenue enhances the profit margin by 0.17%. However, when controlled for company size, the R&D impact becomes insignificant, indicating scale-based barriers. But incorporating age and sales growth factors restores significance, suggesting life cycle contingent effects. However, R&D displays a contingent profitable influence depending on organizational context. Thus, for further research can support optimal resource allocation towards differentiated research initiatives across market segments. Quantifying input-output mechanisms and delineating cost thresholds promises to nurture the pharmaceutical innovation ecosystem. This paper offers specific insights for pharmaceutical leaders to optimize…",
-    "doi": "10.30892/gtg.68409-1890",
-    "open_access_url": "https://doi.org/10.30892/gtg.68409-1890",
-    "landing_url": "https://doi.org/10.30892/gtg.68409-1890",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.30892/gtg.68407-1888",
-    "title": "AIR TRAVEL DEMAND UNDER INTERMODAL COMPETITION: A STRUCTURAL ANALYSIS OF AIR–RAIL CHOICE IN LAO PEOPLE’S DEMOCRATIC REPUBLIC",
-    "authors": [
-      "Sakkarin Nonthapot",
-      "Angwara Nasoontorn",
-      "Champa Lattanasouvannaphonh",
-      "Somkhuan XAYAVONG",
-      "Sukanya Sirimat"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "GeoJournal of Tourism and Geosites",
-    "abstract": "This study aims to investigate the structure of air travel demand under intermodal competition in Lao PDR. Unlike prior studies that examine isolated relationships, this research conceptualizes travel demand as a sequential decision-making process linking service evaluation, travel decision, passenger satisfaction, and behavioral intention. The study uses primary data collected from 343 passengers and applies Structural Equation Modeling (SEM) with the Weighted Least Squares Mean and Variance Adjusted (WLSMV) estimator to examine the relationships among Air travel effectiveness (EFF), Air travel decision (AIR), Passenger satisfaction (SAT), and Behavioral intention (REV). The results indicate that Air travel effectiveness (EFF) has a positive and statistically significant effect on Air travel decision (AIR), while Air travel decision (AIR) significantly influences Passenger satisfaction (SAT). In contrast, Air travel effectiveness (EFF) does not have a statistically significant direct effect on Passenger satisfaction (SAT). Furthermore, Passenger satisfaction (SAT) has a positive and statistically significant effect on Behavioral intention (REV), confirming a hierarchical and…",
-    "doi": "10.30892/gtg.68407-1888",
-    "open_access_url": "https://doi.org/10.30892/gtg.68407-1888",
-    "landing_url": "https://doi.org/10.30892/gtg.68407-1888",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.30892/gss.2506-156",
-    "title": "The Geography of Euroleague Basketball: Spatial Inequality, Travel Exposure and Home-Court Advantage in a Transnational League",
-    "authors": [
-      "Marius I. STUPARIU",
-      "Ioan FEFLEA",
-      "Janina-Maria GHERDAN"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Geosport for Society",
-    "abstract": "This study conceptualizes the EuroLeague as a transnational urban network and tests whether spatial position and nominal travel distance are associated with competitive outcomes. The design integrates three empirical layers: (i) a longitudinal spatial panel covering the league-format era from 2016-17 to 2025-26; (ii) a completed 2025- 26 cross-section of 20 clubs in 17 nominal urban nodes and 11 countries; and (iii) a game-level model based on 1,943 available regular-season games from seven analytically retained seasons between 2016-17 and 2024-25. Great-circle distances were calculated between standardized club-city coordinates. Territorial concentration was assessed with the Herfindahl-Hirschman Index (HHI), spatial inequality with a normalized Structural Travel Burden Index, and home-win probability with logistic regression controlling for pre-game Elo difference, rest-day difference and season effects, with two-way cluster-robust inference by home and away team. The 2025-26 network had a mean pairwise distance of 1,765 km; Dubai Basketball increased the contemporaneous mean by 17.8% relative to the same network without Dubai and had a mean opponent distance of 4,163 km,…",
-    "doi": "10.30892/gss.2506-156",
-    "open_access_url": "https://doi.org/10.30892/gss.2506-156",
-    "landing_url": "https://doi.org/10.30892/gss.2506-156",
-    "cited_by_count": 0,
-    "license": "cc-by"
-  },
-  {
-    "id": "doi:10.26710/sbsee.v8i4.4224",
-    "title": "Financial Connectivity, Trade Openness, and Economic Transformation: Catalysts for Sustainable Economic Development",
-    "authors": [
-      "Muhammad Adnan Afzal",
-      "Muhammad Toseef Aslam",
-      "Gohar Mahmood"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Sustainable Business and Society in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/sbsee.v8i4.4224",
-    "open_access_url": "https://doi.org/10.26710/sbsee.v8i4.4224",
-    "landing_url": "https://doi.org/10.26710/sbsee.v8i4.4224",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/sbsee.v8i4.4179",
-    "title": "Resource Curse in South Asian Countries (India, Pakistan and Sri Lanka)",
-    "authors": [
-      "Kulsoom Zahara Kiyani",
-      "Sadaf Shahab",
-      "Muhammad Tariq Mahmood"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Sustainable Business and Society in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/sbsee.v8i4.4179",
-    "open_access_url": "https://doi.org/10.26710/sbsee.v8i4.4179",
-    "landing_url": "https://doi.org/10.26710/sbsee.v8i4.4179",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/sbsee.v8i4.4148",
-    "title": "Beyond Access to Stability: Unveiling the Nonlinear Dynamics of Financial Inclusion, Tourism and Financial Stability in Developing Economies",
-    "authors": [
-      "Maliha Azhar",
-      "Kalsoom Akhtar"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Sustainable Business and Society in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/sbsee.v8i4.4148",
-    "open_access_url": "https://doi.org/10.26710/sbsee.v8i4.4148",
-    "landing_url": "https://doi.org/10.26710/sbsee.v8i4.4148",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/sbsee.v8i4.4146",
-    "title": "Do Human Capital and Labour-Market Conditions Explain Economic Growth in South Asia? Comparative Evidence from Five Economies",
-    "authors": [
-      "Sobia Naheed",
-      "Saba Shaukat",
-      "Sabeen Siddiqui",
-      "Ayesha Babar"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Sustainable Business and Society in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/sbsee.v8i4.4146",
-    "open_access_url": "https://doi.org/10.26710/sbsee.v8i4.4146",
-    "landing_url": "https://doi.org/10.26710/sbsee.v8i4.4146",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/sbsee.v8i4.4099",
-    "title": "Financial Development and Business Growth in South Africa: Evidence from Stock Market Capitalization and the Moderating Role of Regulatory Quality",
-    "authors": [
-      "Wole Muri ADEDOKUN"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Sustainable Business and Society in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/sbsee.v8i4.4099",
-    "open_access_url": "https://doi.org/10.26710/sbsee.v8i4.4099",
-    "landing_url": "https://doi.org/10.26710/sbsee.v8i4.4099",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/jafee.v12i4.4207",
-    "title": "Cash Flow Volatility and Corporate Cash Holdings: The Moderating Role of Asset Tangibility in Chinese Nonfinancial Firms",
-    "authors": [
-      "Waseem Sajjad",
-      "Mudassir Sajjad",
-      "Momal Khalid"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Accounting and Finance in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/jafee.v12i4.4207",
-    "open_access_url": "https://publishing.globalcsrc.org/ojs/index.php/jafee/article/download/4207/2282",
-    "landing_url": "https://doi.org/10.26710/jafee.v12i4.4207",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/jafee.v12i4.4193",
-    "title": "Momentum and Contrarian Returns in Cryptocurrency Investments",
-    "authors": [
-      "Shah Saeed Hassan Chowdhury",
-      "Rashida Sharmin"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Accounting and Finance in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/jafee.v12i4.4193",
-    "open_access_url": "https://doi.org/10.26710/jafee.v12i4.4193",
-    "landing_url": "https://doi.org/10.26710/jafee.v12i4.4193",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/jafee.v12i4.4159",
-    "title": "Motor Insurance and Macroeconomic Development in Emerging Economies: Strategic Role of Motor Insurance in Enhancing Nigeria’s Economic Stability",
-    "authors": [
-      "Moses OLORUNSOLA"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Accounting and Finance in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/jafee.v12i4.4159",
-    "open_access_url": "https://doi.org/10.26710/jafee.v12i4.4159",
-    "landing_url": "https://doi.org/10.26710/jafee.v12i4.4159",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/jafee.v12i4.4158",
-    "title": "Corporate Governance and Performance of Deposit Money Banks in Nigeria",
-    "authors": [
-      "Wole Muri ADEDOKUN"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Accounting and Finance in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/jafee.v12i4.4158",
-    "open_access_url": "https://doi.org/10.26710/jafee.v12i4.4158",
-    "landing_url": "https://doi.org/10.26710/jafee.v12i4.4158",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/jafee.v12i4.4149",
-    "title": "Financial Inclusion and Systemic Stability: Unpacking the Moderating Role of Institutional Quality in Developing Economies",
-    "authors": [
-      "Maliha Azhar",
-      "Kalsoom Akhtar"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Accounting and Finance in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/jafee.v12i4.4149",
-    "open_access_url": "https://doi.org/10.26710/jafee.v12i4.4149",
-    "landing_url": "https://doi.org/10.26710/jafee.v12i4.4149",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/jafee.v12i4.4120",
-    "title": "Profitability Consequences of Employee Turnover: Governance as a Boundary Condition in an Emerging Market",
-    "authors": [
-      "Muhammad Moaz Tariq Bajwa",
-      "Sana Hayat"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Accounting and Finance in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/jafee.v12i4.4120",
-    "open_access_url": "https://doi.org/10.26710/jafee.v12i4.4120",
-    "landing_url": "https://doi.org/10.26710/jafee.v12i4.4120",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26710/jafee.v12i4.4061",
-    "title": "Beyond Financial Literacy: The Knowledge-behaviour Paradox in Investment Decision-making among Accounting and Finance Academics in Zimbabwe",
-    "authors": [
-      "Tawona Matrokisi Chindara",
-      "Muwani Trust Tipedze"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Journal of Accounting and Finance in Emerging Economies",
-    "abstract": "",
-    "doi": "10.26710/jafee.v12i4.4061",
-    "open_access_url": "https://doi.org/10.26710/jafee.v12i4.4061",
-    "landing_url": "https://doi.org/10.26710/jafee.v12i4.4061",
-    "cited_by_count": 0,
-    "license": "cc-by-nc"
-  },
-  {
-    "id": "doi:10.26552/ems.2026.2.123-137",
-    "title": "Interest-rate pass-through to the corporate sector: The interest burden of agricultural, industrial and construction enterprises in Czechia, Romania and Slovakia, 2017–2024",
-    "authors": [
-      "Ádám Török",
-      "Boris Popesko",
-      "Tereza Albertova"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Ekonomicko-manazerske spektrum",
-    "abstract": "",
-    "doi": "10.26552/ems.2026.2.123-137",
-    "open_access_url": "https://doi.org/10.26552/ems.2026.2.123-137",
-    "landing_url": "https://doi.org/10.26552/ems.2026.2.123-137",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.26552/ems.2026.2.1-15",
-    "title": "Capital Structure Across the Corporate Life Cycle: Bibliometric analysis",
-    "authors": [
-      "Lucia Michalkova",
-      "Velga Vēvere"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Ekonomicko-manazerske spektrum",
-    "abstract": "",
-    "doi": "10.26552/ems.2026.2.1-15",
-    "open_access_url": "https://doi.org/10.26552/ems.2026.2.1-15",
-    "landing_url": "https://doi.org/10.26552/ems.2026.2.1-15",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.22214/ijraset.2026.86033",
-    "title": "AI-Based Financial Fraud Detection and Risk Management in Indian Banking: Opportunities, Challenges and Management Perspectives",
-    "authors": [
-      "Harsh Udavant"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "International Journal for Research in Applied Science and Engineering Technology",
-    "abstract": "",
-    "doi": "10.22214/ijraset.2026.86033",
-    "open_access_url": "https://doi.org/10.22214/ijraset.2026.86033",
-    "landing_url": "https://doi.org/10.22214/ijraset.2026.86033",
-    "cited_by_count": 0,
-    "license": null
-  },
-  {
-    "id": "doi:10.1108/sar-05-2026-0055",
-    "title": "Local government debt and stock liquidity: the mediating roles of information asymmetry and investor sentiment",
-    "authors": [
-      "Lin Song",
-      "Sidra Zia",
-      "Radwan Hussien Alkebsee",
-      "Chaudhary Saad Ullah Hussain"
-    ],
-    "published_date": "2026-12-31",
-    "domain": "economics-finance",
-    "source": "openalex",
-    "venue": "Revista de Contabilidad",
-    "abstract": "Purpose This study examines the impact of local government debt (LGD) on stock liquidity (STLQ). It also investigates the mediating roles of information asymmetry and investor sentiment. Design/methodology/approach This study uses a sample of Chinese listed firms on the Shanghai and Shenzhen Stock Exchanges over the period 2015–2023. Firm-fixed effect regression analysis is used to examine the relationship between LGD and STLQ, while sequential mediation analysis is conducted to explore the indirect effects through information asymmetry and investor sentiment. In Addition, it examines the moderating effects of state ownership and economic policy uncertainty. Findings The results reveal a significant negative association between LGD and STLQ, indicating that a high level of LGD reduces STLQ. The sequential mediation analysis further shows that LGD increases information asymmetry by worsening the corporate information environment and reporting opacity. Increased information asymmetry subsequently weakens investor perception, which ultimately decreases STLQ. The findings also indicate that the negative effect of LGD on STLQ is more pronounced among non-state-owned enterprises…",
-    "doi": "10.1108/sar-05-2026-0055",
-    "open_access_url": "https://doi.org/10.1108/sar-05-2026-0055",
-    "landing_url": "https://doi.org/10.1108/sar-05-2026-0055",
-    "cited_by_count": 0,
-    "license": "cc-by"
   },
   {
     "id": "doi:10.1108/rcf-06-2026-0019",
@@ -1800,7 +1831,7 @@
     "venue": "Journal of International Economics and Management",
     "abstract": "Purpose This article introduces the concept of the biological endowment curse: international trade exposes land-abundant countries to invasive alien species in proportion to their specialisation, progressively eroding the very factor endowment that generates their comparative advantage – a dynamic cost absent from received trade theory. Using a tractable log-Cobb–Douglas framework, the article establishes existence and stability of long-run endowment equilibria, derives closed-form Nash and cooperative solutions to a two-country biosecurity game and shows that both countries under-invest in inspection effort relative to the cooperative benchmark, and characterises the structure of self-enforcing international agreements, with implications for Sanitary and Phytosanitary (SPS) reform. Design/methodology/approach The article develops two discrete-time dynamic models with Cobb–Douglas endowment dynamics and logarithmic utility, a structure that yields closed-form solutions. First, a single-country model establishes existence, uniqueness and global stability of the long-run healthy endowment via a fixed-point and monotonicity argument, with comparative statics in import pressure and…",
     "doi": "10.1108/jiem-06-2026-0138",
-    "open_access_url": "https://doi.org/10.1108/jiem-06-2026-0138",
+    "open_access_url": "https://www.emerald.com/jiem/article-pdf/doi/10.1108/JIEM-06-2026-0138/12056020/jiem-06-2026-0138en.pdf",
     "landing_url": "https://doi.org/10.1108/jiem-06-2026-0138",
     "cited_by_count": 0,
     "license": "cc-by"

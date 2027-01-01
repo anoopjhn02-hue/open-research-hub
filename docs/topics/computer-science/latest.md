@@ -1,1001 +1,1001 @@
 # Computer Science
 
-### INTEGRATING PRIVACY MANAGEMENT INTO BIG DATA LIFECYCLE: CHALLENGES AND APPROACHES
+### Feynman–Kac-flow: inference steering of conditional flow matching to an energy-tilted posterior
 
-Sara Malik · 2026-12-31 · Journal of Big Data Privacy Management
+Konstantin Mark, Leonard Galustian, Maximilian P.-P. Kovar, Esther Heid · 2027-01-01 · Digital Discovery
 
-DOI 10.71146/jbdpm59 | openalex | License cc-by
+DOI 10.1039/d6dd00258g | openalex | License cc-by
 
-https://jbdpm.com/index.php/journal/article/download/59/150
+https://pubs.rsc.org/dd/article-pdf/doi/10.1039/D6DD00258G/15081873/d6dd00258g.pdf
 
-The integration of privacy management into the Big Data lifecycle is crucial in ensuring the protection of sensitive data while maximizing its utility. With the increasing reliance on Big Data in various sectors, ranging from healthcare to finance, the challenge of maintaining privacy throughout the data lifecycle has grown significantly. This article explores the fundamental aspects of privacy management, challenges faced during data collection, storage, processing, and analysis, and proposes various approaches to integrate privacy mechanisms into the Big Data lifecycle. A discussion on existing privacy frameworks, regulatory compliance, and emerging technologies such as blockchain and differential privacy is presented. This paper also examines practical case studies, offering insights into best practices and potential future directions for privacy in Big Data systems.
+Conditional Flow Matching (CFM) represents a fast and high-quality approach to generative modelling, but methods for steering CFM during inference toward energy- or reward-tilted distributions remain underdeveloped. For diffusion models, Feynman-Kac (FK) steering provides a flexible particle-based framework for such inference-time control. In this work, we derive FK steering for CFM and show how stochastic inference can be incorporated while preserving the underlying probability path. We evaluate our approach on a set of synthetic tasks, including the generation of tilted distributions in a high-dimensional space, which is a particularly challenging case for steering approaches. We then apply Feynman-Kac steered CFM to the problem of generating transition states of chemical reactions consistent with the stereochemistry of the given reactant and product, leading to geometric constraints of the viable reaction pathways connecting reactants and products. We further apply FK to steer a pretrained model towards low forces on the semiempirical g-xTB potential energy surface. FK steering improves transition state generation from reactant and product SMILES alone without retraining while…
 
-### Generative AI Adoption and Its Impact on Knowledge Creation and Human Creativity
+### Estimating Shapley Effects in Big-Data Emulation and Regression Settings using Bayesian Additive Regression Trees
 
-Karthik Subramanian, Nandhini Ravi · 2026-12-31 · International Academic Journal of Social Sciences
+Akira Horiguchi, Matthew T. Pratola · 2027-01-01 · Statistica Sinica
 
-DOI 10.71086/iajss/v13i4/iajss1325 | openalex | License unknown
+DOI 10.5705/ss.202024.0318 | openalex | License unknown
 
-https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1325/3162
+https://doi.org/10.5705/ss.202024.0318
 
 Abstract unavailable.
 
-### SQLShield: Leakage-resistant SQL Injection Detection with Fine-tuned CodeBERT, Classical Baselines, and Cross-source Evaluation
+### Consistent Community Detection in Multi-Layer Networks with Heterogeneous Differential Privacy
 
-Mahmoud Khalid Baklizi, Mohammad Alkhazaleh, Musab Zghoul, Osama Qtaish, Loui Al Sardy · 2026-12-31 · International journal of intelligent engineering and systems
+Yaoming Zhen, Shirong Xu, Junhui Wang · 2027-01-01 · Statistica Sinica
 
-DOI 10.22266/ijies2026.1231.37 | openalex | License cc-by-sa
+DOI 10.5705/ss.202023.0287 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.37
+https://doi.org/10.5705/ss.202023.0287
 
 Abstract unavailable.
 
-### Research on Attention Guidance and User Autonomy in AI-Powered Immersive Environments
+### Efficient Learning of DAG Structures in Heavy-tailed Data
 
-Mulin Qiao · 2026-12-31 · PhilPapers (PhilPapers Foundation)
+Wei Zhou, Xueqian Kang, Wei Zhong, Junhui Wang · 2027-01-01 · Statistica Sinica
 
-DOI 10.17613/v92ad-xvp66 | openalex | License unknown
+DOI 10.5705/ss.202024.0199 | openalex | License unknown
 
-https://philpapers.org/archive/QIAROA.pdf
+https://doi.org/10.5705/ss.202024.0199
 
 Abstract unavailable.
 
-### Blockchain-Based Authentication and Access Control for Secure Cloud Computing Infrastructure
+### Multiscale Autoregression on Adaptively Detected Timescales
 
-Adrian Weller · 2026-12-31 · Computer Science Bulletin
+Rafal Baranowski, Yining Chen, Piotr Fryźlewicz · 2027-01-01 · Statistica Sinica
 
-DOI 10.71465/csb229 | openalex | License cc-by
+DOI 10.5705/ss.202023.0017 | openalex | License unknown
 
-https://csbulletin.com/index.php/csb/article/download/229/337
+https://doi.org/10.5705/ss.202023.0017
 
-Cloud computing concentrates valuable workloads behind identity services, administrative interfaces, and machine-to-machine authorization channels. Centralized access records can be difficult to reconcile across providers and may create single points of administrative failure. Blockchain-based designs offer tamper-evident policy history, shared verification, and programmable authorization, but they also introduce consensus delays, governance burdens, privacy exposure, and smart-contract risks. This narrative review evaluates an architecture in which permissioned ledger services register identity commitments and access-policy versions while sensitive attributes, credentials, and workload data remain off-chain. The paper discusses decentralized identifiers, verifiable credentials, challenge-response authentication, role- and attribute-based authorization, revocation, privacy-preserving evidence, cloud integration, and realistic security evaluation. Rather than presenting invented performance measurements, it proposes testable research questions, threat scenarios, and comparison baselines for assessing whether a ledger materially improves security over conventional identity and…
+Abstract unavailable.
 
-### Evaluating Software Quality Through Automated Testing and Predictive Defect Detection Using Machine Learning
+### Project Prometheus: Bridging the Intent Gap in Agentic Program Repair via Reverse-Engineered Executable Specifications
 
-Finale Doshi‐Velez · 2026-12-31 · Computer Science Bulletin
+Yongchao Wang, Zhiqiu Huang · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.71465/csb228 | openalex | License cc-by
+DOI 10.32604/cmc.2026.092039 | openalex | License unknown
 
-https://csbulletin.com/index.php/csb/article/download/228/336
+https://www.techscience.com/cmc/online/detail/29174/TSP_CMC_92039.pdf
 
-Software quality assurance increasingly depends on the ability to combine automated testing with data-driven estimates of defect risk. Conventional test suites reveal failures in executed scenarios but do not necessarily identify which untested changes are most likely to introduce faults. Machine learning models can prioritize code review and testing by learning associations between historical defect outcomes, code structure, change activity, and process characteristics. This narrative review synthesizes established research on software defect prediction and proposes a transparent evaluation framework integrating data preparation, temporal validation, calibrated prediction, risk-based test selection, and continuous monitoring. It distinguishes test effectiveness from model discrimination and emphasizes precision–recall analysis, operational cost, data leakage prevention, and human oversight. A conceptual graph illustrates how testing effort might be redistributed according to predicted risk; it does not represent measured experimental outcomes. The paper argues that machine learning should supplement rather than replace automated tests, and that deployment claims require…
+Abstract unavailable.
 
-### Privacy-Preserving Federated Learning for Secure Healthcare Data Analysis in Distributed Computing Environments
+### What DINO saw: ALiBi positional encoding reduces positional bias in Vision Transformers
 
-Andreas Holzinger · 2026-12-31 · Computer Science Bulletin
+Moritz Pawlowsky, Antonis Vamvakeros, Alexander R. E. Weiss, Anja Bielefeld, Samuel J. Cooper, Ronan Docherty · 2027-01-01 · Digital Discovery
 
-DOI 10.71465/csb227 | openalex | License cc-by
+DOI 10.1039/d6dd00612d | openalex | License cc-by
 
-https://csbulletin.com/index.php/csb/article/download/227/335
+https://doi.org/10.1039/d6dd00612d
 
-Healthcare analytics increasingly depends on geographically distributed clinical records, connected medical devices, imaging repositories, and institutional data platforms. Conventional centralized learning can increase exposure of sensitive information and amplify governance challenges when data must cross organizational boundaries. Federated learning offers a collaborative alternative in which participating sites train local models and exchange updates rather than raw records. However, model updates can still disclose private information, and operational heterogeneity can compromise accuracy, fairness, and reliability. This narrative review develops a privacy-preserving federated learning framework for secure healthcare data analysis, combining local preprocessing, identity and consent controls, secure aggregation, differential privacy, authenticated communication, robust aggregation, and continuous audit. It evaluates design trade-offs across clinical utility, confidentiality, interoperability, deployment cost, and reproducibility. The proposed framework is conceptual rather than an experimentally validated implementation; its evaluation criteria and illustrative figure are…
+Vision transformers (ViTs) - especially feature foundation models like DINOv2 - learn rich representations useful for many downstream tasks. However, architectural choices (such as positional encoding) can lead to these...
 
-### A Lightweight Deep Learning Framework for Real-Time Cyberattack Detection in Internet of Things Networks
+### Inference for Delay Differential Equations Using Manifold-Constrained Gaussian Processes
 
-Marco Túlio Ribeiro · 2026-12-31 · Computer Science Bulletin
+Yuxuan Zhao, Samuel W. K. Wong · 2027-01-01 · Statistica Sinica
 
-DOI 10.71465/csb226 | openalex | License cc-by
+DOI 10.5705/ss.202024.0213 | openalex | License unknown
 
-https://csbulletin.com/index.php/csb/article/download/226/334
+http://dx.doi.org/10.5705/ss.202024.0213
 
-The rapid expansion of Internet of Things (IoT) networks introduces significant cybersecurity challenges because connected sensors, gateways, and embedded controllers operate with limited memory, processing capacity, and energy. Conventional intrusion detection solutions may impose computational costs that exceed the capabilities of these devices, while cloud-only analysis adds latency and creates privacy concerns. This narrative review develops a conceptual lightweight deep learning framework for real-time cyberattack detection at the IoT edge. The proposed architecture combines flow-based feature extraction, selective preprocessing, a compact one-dimensional convolutional network, calibrated risk scoring, and adaptive response at the gateway. It discusses feature selection, class imbalance, model compression, data drift, adversarial resilience, and deployment constraints. An illustrative design chart compares qualitative trade-offs between model classes; it does not represent measured experimental findings. The article outlines an evaluation protocol using reproducible train-test separation, device-aware latency measurement, and cross-dataset validation. The central conclusion…
+Abstract unavailable.
 
-### Explainable Artificial Intelligence for Improving Transparency and Reliability in Automated Decision-Making Systems
+### Empirical Risk Minimization for Losses without Variance
 
-Cynthia D Rudin · 2026-12-31 · Computer Science Bulletin
+Guanhua Fang, Ping Li, Gennady Samorodnitsky · 2027-01-01 · Statistica Sinica
 
-DOI 10.71465/csb225 | openalex | License cc-by
+DOI 10.5705/ss.202023.0329 | openalex | License unknown
 
-https://www.csbulletin.com/index.php/csb/article/download/225/333
+https://doi.org/10.5705/ss.202023.0329
 
-Automated decision-making systems increasingly influence healthcare, finance, recruitment, education, public administration, and digital platforms. Although advanced machine-learning models can discover complex relationships, their opaque reasoning can obstruct auditing, contestability, and safe deployment. This narrative review examines how explainable artificial intelligence (XAI) may improve transparency and reliability by clarifying model behavior, revealing data dependencies, supporting error detection, and enabling informed human oversight. It synthesizes established work on interpretable modeling, local feature attribution, surrogate explanations, counterfactual reasoning, explanation evaluation, and governance. A conceptual assurance framework connects data provenance, predictive validation, explanation fidelity, subgroup analysis, and operational monitoring. The paper distinguishes understandable explanations from evidence that a system is accurate, robust, or fair: an attractive explanation alone does not establish reliability. A non-empirical diagram illustrates complementary assurance dimensions without implying measured results. Practical implications include…
+Abstract unavailable.
 
-### SECURING BIG DATA IN THE INTERNET OF THINGS (IOT): PRIVACY AND SECURITY CONSIDERATIONS
+### Addressing Label Noise in Causation Classification via Kernel Embeddings
 
-Naveed Hussain · 2026-12-31 · Journal of Big Data Privacy Management
+Pingbo Hu, Grace Y. Yi · 2027-01-01 · Statistica Sinica
 
-DOI 10.71146/jbdpm57 | openalex | License cc-by
+DOI 10.5705/ss.202023.0202 | openalex | License unknown
 
-https://jbdpm.com/index.php/journal/article/download/57/148
+https://doi.org/10.5705/ss.202023.0202
 
-The Internet of Things (IoT) is transforming industries by connecting billions of devices and enabling the generation and collection of vast amounts of data, commonly referred to as Big Data. While this data presents numerous opportunities for innovation, it also raises significant privacy and security concerns. This paper explores the security and privacy challenges in securing Big Data within the IoT ecosystem, and proposes frameworks and techniques for addressing these issues. By examining existing vulnerabilities, security protocols, and emerging technologies, the study provides recommendations for ensuring data protection in the IoT environment. Key challenges such as data encryption, access control, and secure data transmission are discussed, alongside solutions like blockchain and federated learning for enhancing privacy in IoT systems.
+Abstract unavailable.
 
-### PRIVACY RISKS IN BIG DATA MINING AND MACHINE LEARNING: SOLUTIONS FOR SAFEGUARDING DATA
+### CLOUD SECURITY AND RESILIENCE: PRINCIPLES AND BEST PRACTICES
 
-Salman Qureshi · 2026-12-31 · Journal of Big Data Privacy Management
+Augustine Chidiebere Onuora, Goodluck Ikwudiuto Emereonye · 2027-01-01 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.71146/jbdpm56 | openalex | License cc-by
+DOI 10.5281/zenodo.20737148 | openalex | License cc-by
 
-https://jbdpm.com/index.php/journal/article/download/56/147
+https://zenodo.org/records/20737149/files/CLOUDSECURITYANDRESILIENCE-PRINCIPLESANDBESTPRACTICES.pdf
 
-The exponential growth of big data and the rapid adoption of machine learning (ML) have introduced unprecedented opportunities for innovation but also significant privacy risks. Data aggregation, model inversion attacks, and inference threats increasingly compromise user confidentiality. This article reviews major privacy risks in big data mining and ML, explores technological and organizational solutions, and highlights future directions for ensuring data protection. Differential privacy, federated learning, encryption techniques, and policy frameworks are discussed as primary safeguards. A holistic approach combining technical, ethical, and legal strategies is emphasized to foster trust and security in data-driven systems.
+The rise in the demand for cloud computing services has made it a thing of importance tomake its security and resilience an importance topic. Cloud computing offers substantialbenefits to its users: the ability to store and access massive amounts of data, on-demanddelivery of computing services, the capability to widely share information, and the scalabilityof resource usage. Every business patronizing the cloud should be assured that its investmentin migrating to the cloud is worthwhile. This Paper presents overview of Cloud Computing,its efficient architectures and applications. Also, several important features and challenges forcloud computing environments including availability, security and resilience was x-rayed. Finally, Principles and best practices for a secured and a resilient cloud were also considered.
 
-### ETHICAL DATA COLLECTION PRACTICES IN BIG DATA: ENSURING CONSENT AND TRANSPARENCY
+### Responsible AI Governance in Iran: A Program-Theory Evaluation of the National Artificial Intelligence Strategy
 
-Zainab Aslam · 2026-12-31 · Journal of Big Data Privacy Management
+Mohammad Masoumi Godarzi, Amin Poyanrad · 2027-01-01 · Journal of Historical Research, Law and Policy
 
-DOI 10.71146/jbdpm55 | openalex | License cc-by
+DOI 10.61838/jhrlp.389 | openalex | License cc-by-nc
 
-https://jbdpm.com/index.php/journal/article/download/55/146
+https://jhrlp.com/index.php/jhrlp/article/download/389/371
 
-The rapid growth of big data technologies has led to significant advancements in various fields, ranging from healthcare to marketing. However, with the vast amounts of personal and sensitive information being collected, ethical concerns have emerged, particularly regarding consent and transparency. This paper explores the importance of ethical data collection practices in big data systems, emphasizing the need for informed consent, transparency in data usage, and the protection of individual privacy. We examine existing frameworks and policies, challenges in implementing ethical practices, and propose guidelines for fostering trust and accountability in big data collection. Through a comprehensive review of literature, the paper highlights strategies for mitigating privacy risks while enabling the beneficial use of big data technologies..
+Abstract unavailable.
 
-### ASSESSING THE EFFECTIVENESS OF PRIVACY PROTECTION MEASURES IN BIG DATA SYSTEMS
+### Scalable Community-Enriched Graph Representation Learning for Group-Level Anomaly Detection in Financial Transactions
 
-Fatima Hayat Shaheen Zafar · 2026-12-31 · Journal of Big Data Privacy Management
+Zahra Nourollah, Mohsen Rezvani, Mahsa Zahedi · 2027-01-01 · International Journal of Engineering
 
-DOI 10.71146/jbdpm54 | openalex | License cc-by
+DOI 10.5829/ije.2027.40.03c.10 | openalex | License cc-by
 
-https://jbdpm.com/index.php/journal/article/download/54/145
+https://www.ije.ir/article_244501_3a7d2b9ced875bc18af66a56be41a325.pdf
 
-The explosive growth of big data has heightened concerns regarding the effectiveness of privacy protection measures within these systems. This study critically evaluates various privacy-preserving techniques, frameworks, and policies implemented across big data environments. A combination of literature review, case analysis, and comparative assessment is used to measure the efficacy of encryption, anonymization, access controls, and emerging technologies like differential privacy and blockchain. Our findings suggest that while traditional measures provide foundational security, newer adaptive privacy frameworks offer greater resilience against evolving threats. This paper recommends a hybrid approach integrating technical, legal, and ethical strategies to ensure comprehensive privacy protection in big data systems.
+Identifying suspicious subnetworks in financial transaction systems is crucial for preventing fraud and mitigating institutional risks. However, detecting organized illicit activities remains challenging because of evolving network structures and sophisticated concealment strategies that intentionally obscure connectivity to bypass topology-driven detection. This study presents FinCEG-Net, a scalable framework for group-level anomaly detection. It comprises three stages: (1) Transaction Graph Construction, modeling monetary flows as a directed attributed graph; (2) Community-Enriched Graph Representation Learning, where graph representation learning is employed to estimate semantic edge affinities that guide community structuring. This process enables the discovery of latent illicit structures, which are groups that are topologically sparse yet behaviorally cohesive, thereby mitigating structural bias in density-driven clustering. The representation is further enriched through an Institution-Enriched Group Graph (IEGG), which integrates interbank relationships to enhance cross-institution information propagation. (3) Suspicious Subnetwork Detection, where a supervised classifier…
 
-### PRIVACY PRESERVATION IN REAL-TIME BIG DATA ANALYTICS: TECHNIQUES AND CHALLENGES
+### Bayesian Inference of Spatially Varying Correlations via the Thresholded Correlation Gaussian Process
 
-Ayesha Rehman · 2026-12-31 · Journal of Big Data Privacy Management
+Moyan Li, Lexin Li, Jian Kang · 2027-01-01 · Statistica Sinica
 
-DOI 10.71146/jbdpm53 | openalex | License cc-by
+DOI 10.5705/ss.202023.0312 | openalex | License unknown
 
-https://jbdpm.com/index.php/journal/article/download/53/144
+https://doi.org/10.5705/ss.202023.0312
 
-Real-time big data analytics has become a critical component in modern technological systems, offering significant insights into various fields such as healthcare, finance, and smart cities. However, the collection, storage, and processing of massive volumes of data present significant challenges in terms of privacy preservation. This article explores various privacy-preserving techniques that are employed in real-time big data analytics and identifies the challenges associated with their implementation. By examining encryption methods, anonymization, and differential privacy, this paper aims to shed light on the balance between data utility and privacy in the context of real-time analytics. It discusses the role of regulations like GDPR and technological advancements in addressing privacy concerns.
+Abstract unavailable.
 
-### Social Media Intelligence and Public Opinion Analysis in the Digital Society
+### Spatial Strategies, Not Actions: Vector-Quantized Geodesics as Tools for LLM-Driven Agents
 
-Ahmad Fauzi, Nur Aisyah · 2026-12-31 · International Academic Journal of Social Sciences
+Gabriel Turinici · 2027-01-01 · Computer Modeling in Engineering &amp; Sciences
 
-DOI 10.71086/iajss/v13i4/iajss1328 | openalex | License unknown
+DOI 10.32604/cmes.2027.094224 | openalex | License cc-by
 
-https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1328/3165
+https://www.techscience.com/CMES/online/detail/29520/TSP_CMES_94224.pdf
 
-Abstract unavailable.
+Large language model (LLM) based agents are often criticized for lacking spatial understanding and mainly exploiting statistical text patterns. We investigate their spatial comprehension through an architecture combining geometrical tools with an LLM serving as a high-level orchestrator in a grid-world environment. The agent first collects geodesic trajectories, which are then vector-quantized to extract a small set of representative prototypes. Offline, the LLM associates a natural language description with each prototype, which turns it into a tool. Online, the LLM chooses the appropriate tool conditioned on the current partial observation and goal, and primitive actions execute the multi-step trajectory associated with the chosen tool. From an agentic AI perspective, this approach separates learning into two levels: tool discovery handled through unsupervised quantization of trajectories, while reasoning and decision-making are handled by the LLM. We test the approach in a partially observable, dynamic 2D grid environment with an open vision-language model (Qwen3.6-35B-A3B). Without geometric tools, a non-reasoning configuration reaches the goal in 2% of 100 episodes. Adding…
 
-### An Algebraic Approach of Multilayer Color Image Cryptosystems via Permutation-Substitution Groups and Chaotic Maps
+### SchemaGuard: Structure-Aware Detection of Tool-Poisoning and Skill-File Attacks in the LLM Agent Tool Supply Chain
 
-Deep Singh, Sandeep Kumar, Anirban Mallick · 2026-12-31 · Galois Journal of Algebra
+Salam Al-E’mari, Yousef K. Sanjalawe, Muder Almiani, Sharif Naser Makhadmeh · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.65908/gja.2026.8519.1049 | openalex | License cc-by
+DOI 10.32604/cmc.2026.089268 | openalex | License unknown
 
-https://gja.intrasci.net/article_25187_43a4d135b5225238f2adbf88dc810a6b.pdf
+https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_CMC_89268/TSP_CMC_89268.pdf
 
-In this manuscript, an algebra-based image encryption scheme is presented, in which the application of an S-box derived from quadratic polynomial mappings over the ring ℤ256, chaotic maps, and an algebraically enriched random matrix affine cipher is included. The algebraic foundation of the utilized RMAC is rooted in the ring of integers modulo n, specifically ℤ256, which represents the pixel intensity space for an 8-bit grayscale image. Our approach is to first encrypt the image using an S-box; further, to enhance security, we apply chaotic maps such as the tent map and logistic map. The final encryption layer utilizes a random matrix affine cipher, framing the encryption process as a sequence of linear and non-linear operations over finite algebraic structures. We have used the high non-linearity property of the S-box and the pseudo-randomness property of chaotic maps in order to make our system robust. To check the robustness of our system, we have run security analysis tests, histogram and chi-square analysis, alongside standard metrics such as MSE (𝓔ms), PSNR (𝓡sn), and SSIM (ηss). We further assessed its robustness against active threats through noise, occlusion, and…
+Abstract unavailable.
 
-### NeevAs An AEAD Design for Lightweight Cryptography
+### RACE-SOC: Risk-Constrained Auditable Coordination Evaluation for LLM-Based Multi-Agent Security Operations
 
-Varsha Jarali, Hari Preeth S, Khushboo Bussi, Shashi Kant Pandey · 2026-12-31 · Galois Journal of Algebra
+Yi Lv, Cheng Wang · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.65908/gja.2026.8413.1026 | openalex | License cc-by
+DOI 10.32604/cmc.2026.088835 | openalex | License unknown
 
-https://gja.intrasci.net/article_25157_2810641ad4fe0ef85b460df52d7a48e8.pdf
+https://www.techscience.com/files/onlinefirst/2026/10.8/TSP_CMC_88835/TSP_CMC_88835.pdf
 
-Authenticity and confidentiality are crucial for maintaining a secure information infrastructure. Confidentiality prevents unauthorized disclosure, while authenticity ensures origin of the data. Authenticated encryption ensures both simultaneously by protecting data from access and verifying integrity. This paper presents a NeevAs cipher suite offering authenticated encryption with associated data (AEAD) and hashing, based on a sponge-based duplex construction. The scheme included concurrent absorption, a novel sponge method, where associated data is absorbed into the capacity part and plaintext into the rate part simultaneously. This reduces permutation calls typically required for associated data processing compared to existing sponge based designs. In the NeevAs cipher suite, the modified Neeva hash function generates the security tag, and the Ascon S-box provides efficiency and resistance against differential and boomerang attacks. The design targets lightweight cryptography, minimizing permutation calls to enhance efficiency and reduce resource consumption, making it well-suited for resource-constrained devices.
+Abstract unavailable.
 
-### Recent Advances and Challenges in Intelligent ICT Systems: A Comprehensive Review
+### Cross-Dataset Evaluation of Transformer-Based Architectures for Abstractive News Summarization
 
-Ankit Maurya · 2026-12-31 · Ved International Journal of Arts, Commerce and Technology (VIJACT)
+Mian Muhammad Danyal, Sarwar Shah Khan, Afsheen Khalid, Jamal Shah, Muzammil Khan, Jawad Ahmad Khan, Syed Qamrun Nisa, Ghadah Aldehim et al. · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.65785/vijact.v1i1.02 | openalex | License cc-by-nc-sa
+DOI 10.32604/cmc.2026.086083 | openalex | License unknown
 
-https://vijact.com/index.php/vijact/article/download/2/1
+https://www.techscience.com/files/onlinefirst/2026/10.10/TSP_CMC_86083/TSP_CMC_86083.pdf
 
 Abstract unavailable.
 
-### EFM2: An Enhanced Sensor Fusion and Path-Tracking Control Framework for Omnidirectional Automated Guided Vehicles
+### FedMamba-Guard: Federated Mamba State Space Models for Lightweight Anomaly Detection in 6G-Enabled Edge IoT Networks
 
-Ata Jahangir Moshayedi, Arash Sioofy Khoojine, Amir Sohail Khan, Atany Shuvam Roy, Dangling Xu, Yibin Xie, Zeashan Hameed Khan, Mehran Emadi Andani · 2026-12-31 · Journal of Robotics Research
+Mohammed Moawad Alenazi · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.64820/aepjrr.32.8.33.122026 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.084968 | openalex | License unknown
 
-https://doi.org/10.64820/aepjrr.32.8.33.122026
+https://www.techscience.com/cmc/online/detail/28735/TSP_CMC_84968.pdf
 
 Abstract unavailable.
 
-### Human Pose Recognition for Real-Time Applications in Surveillance Systems
+### Compression-Resilient Deepfake Detection for AI-Assisted Social Media Content Monitoring: Feature-Level Fusion of ResNet50 and EfficientNet-B0 with a Learnable Visibility Matrix
 
-Syed Farhad Shah Bukhari, Asma Rahman, Safyan Jameel, Muhammad Shaheer · 2026-12-31 · Journal of Robotics Research
+Samir Qaisar Ajmi, Mahmood Deypir, Razieh Farazkish, Ali Broumandnia · 2027-01-01 · AI and Tech in Behavioral and Social Sciences
 
-DOI 10.64820/aepjrr.32.47.53.122026 | openalex | License cc-by-sa
+DOI unavailable | openalex | License cc-by-nc
 
-https://doi.org/10.64820/aepjrr.32.47.53.122026
+https://journals.kmanpub.com/index.php/aitechbesosci/article/download/5856/11452
 
 Abstract unavailable.
 
-### A lightweight Gaussian-based framework for real-time facial expression enhancement in 3D avatar systems
+### Deep and Ensemble Learning for IoT Network Intrusion Detection: Comparative Performance and Deployment Considerations for AI-Enabled Connected Environments
 
-Muhammad Shaheer, Safyan Jameel, Syed Farhad Shah Bukhari, Asma Rahman · 2026-12-31 · Journal of Robotics Research
+Sadiq Sahip Majeed, Mahmood Deypir, Razieh Farazkish, Ali Broumandnia · 2027-01-01 · AI and Tech in Behavioral and Social Sciences
 
-DOI 10.64820/aepjrr.32.1.7.122026 | openalex | License cc-by-sa
+DOI unavailable | openalex | License cc-by-nc
 
-https://doi.org/10.64820/aepjrr.32.1.7.122026
+https://journals.kmanpub.com/index.php/aitechbesosci/article/download/5855/11450
 
 Abstract unavailable.
 
-### GraphRAG, LightRAG, and Linear RAG: A Reproducible Benchmark for Multi-Hop Question Answering
+### Fuzz3:Entropy as a Third Oracle
 
-Vigneshwarr Venkatesan · 2026-12-31 · Journal of Electrical and Electronics Research
+Karine Even-Mendoza, Janine Obiri, Aidan Dakhama, Phil McMinn, William B. Langdon · 2027-01-01 · Research Portal (King's College London)
 
-DOI 10.64820/aepjeer.32.7.15.122026 | openalex | License cc-by-sa
+DOI unavailable | openalex | License cc-by
 
-https://doi.org/10.64820/aepjeer.32.7.15.122026
+https://kclpure.kcl.ac.uk/ws/files/373666859/H_Fuzz_1_.pdf
 
-Abstract unavailable.
+Fuzz testing finds security issues and improves robustness, however it has only two implicit test oracles: timeout and crash. Information theory gives a third: entropy, which is generic, low cost and widely applicable. Fuzz3 is programming language agnostic, treating software as a black box, searching its input space based on entropy distributions. Applied to 6 open source software, it found 4 bugs, 2 of which has already been fixed since we reported it to the original developers.
 
-### Bio-Inspired Routing Approaches for Flying Ad-Hoc Networks: A Comprehensive Review
+### VFL-Searcher:Optimizing Stealthy Adversarial Dominating Inputs
 
-Ali Muayed Fadhil, Emad Almohammed, Alaas Al-Ibadi · 2026-12-31 · Journal of Electrical and Electronics Research
+Pichsereyvattana Chan, Karine Even-Mendoza, Harel Berger · 2027-01-01 · Research Portal (King's College London)
 
-DOI 10.64820/aepjeer.32.27.35.122026 | openalex | License cc-by-sa
+DOI unavailable | openalex | License cc-by
 
-https://doi.org/10.64820/aepjeer.32.27.35.122026
+https://kclpure.kcl.ac.uk/ws/files/373658806/VFL_SSBSE_1_.pdf
 
-Abstract unavailable.
+Vertical Federated Learning (VFL) preserves privacy by splitting features across participants, yet the exchange of intermediate embeddings creates a unique attack surface. We investigate VFL security through Search-Based Software Engineering (SBSE) and propose VFL-Searcher, a search-based framework for systematically auditing the robustness of VFL. Our methodology treats adversarial synthesis as a multi-objective search problem, allowing researchers to automatically discover the Pareto-optimal trade-offs between attack impact and bypass capability. Unlike gradient-based methods, our approach treats the attack as a multi-objective optimization problem, simultaneously maximizing classification impact and minimizing detectability against anomaly detectors. Evaluation across four datasets and five detection algorithms shows that VFL-Searcher achieves near-perfect success in undefended settings and maintains significantly higher stealth against robust detectors compared to baseline attacks.
 
-### Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions
+### ApkFuzz:Search-Based Fuzzing for Android APK Vulnerability Discovery
 
-Muralidharan Lakshmanan · 2026-12-31 · Journal of Electrical and Electronics Research
+Karine Even-Mendoza, Aidan Dakhama, Harel Berger · 2027-01-01 · Research Portal (King's College London)
 
-DOI 10.64820/aepjeer.32.21.26.122026 | openalex | License cc-by-sa
+DOI unavailable | openalex | License cc-by
 
-https://doi.org/10.64820/aepjeer.32.21.26.122026
+https://kclpure.kcl.ac.uk/ws/files/373075664/APKFuzz_5_.pdf
 
-Abstract unavailable.
+While most work focuses on executable code, AndroidManifest.xml, serves as the primary entry point for application metadata and permission logic. Yet, it is often overlooked, making it a high-trust, low-scrutiny attack surface. We present ApkFuzz, an AFL-based fuzzer with bit-level mutations targeting the encoded region of AndroidManifest.xml in the APK file. We have identified 9 issues that cause crashes and enable Denial-of-Service (DoS) attacks in core tools, including Google’s apksigner and the widely used research tool DroidBot.
 
-### Machine Learning for Intrusion Detection and Prevention Systems: A Review of Approaches and Challenges
+### AI-Powered Cyberbullying Detection and Prevention for Safer Digital Spaces
 
-Khayal Farzaliyev · 2026-12-31 · Journal of Electrical and Electronics Research
+Soumiya Marichelvan, Aitizaz Ali, Uzair Ali · 2027-01-01 · Jordanian Journal of Informatics and Computing
 
-DOI 10.64820/aepjeer.32.16.20.122026 | openalex | License cc-by-sa
+DOI 10.63180/jjic.thestap.2027.1.1 | openalex | License cc-by
 
-https://doi.org/10.64820/aepjeer.32.16.20.122026
+https://thestap.blob.core.windows.net/jjic/articles/published/598498753554.pdf
 
-Abstract unavailable.
+This research aims to address the growing issue of cyberbullying, particularly among youth, by developing an AI-powered system for real-time detection and prevention on digital platforms. The research focuses on understanding the various forms of cyberbullying and their detrimental effects on mental health. Using the Agile system development methodology, the research will follow an iterative process involving design, development, and testing phases to create a reliable detection tool. The system is intended to identify harmful online behaviour and alert parents or guardians promptly. Preliminary results suggest that the tool will feature an intuitive user interface and effective algorithms capable of detecting abusive interactions. This research is significant, as it proposes a technological solution to a pressing social issue, aiming to enhance the safety and well-being of young people online. Additionally, the research aligns with SDG 16 Peace, Justice, and Strong Institutions by contributing to the protection of children from online harm and promoting safer, more just digital environments.
 
-### Leveraging Artificial Intelligence for Cervical Cancer Screening Support in Low-Resource Settings: A Visual Deep Learning Approach
+### Assessment of the Effects of IT Infrastructure Automation and Technical Web Optimization on Operational Performance and User Experience in Mining and Steel Supply Chain Industries: A Case Study of Bahar Trade Company
 
-Ibrahima Madourou Moubarak · 2026-12-31 · Venue unspecified
+Amin Jamali, Mohammad Reza Badami · 2027-01-01 · Management Strategies and Engineering Sciences
 
-DOI 10.61440/jccr.2026.v4.45 | openalex | License cc-by
+DOI 10.61838/msesj.477 | openalex | License cc-by-nc
 
-https://doi.org/10.61440/jccr.2026.v4.45
+https://doi.org/10.61838/msesj.477
 
-Background: Visual inspection can be used in cervical screening pathways, but interpretation is subjective and depends on image quality and operator experience. Artificial intelligence (AI) may provide decision support by assessing image usability and highlighting visual patterns for professional review. Objective: To describe the design, demonstrated prototype functions, and evaluation needs of IFONCOM AI, a visual deep-learning decision-support system intended for cervical screening workflows in low-resource settings. Methods: This technical report is based on the project presentation and screenshots of the software interface. The proposed workflow includes image acquisition, image-quality assessment, visual analysis, suspicious-region highlighting, and a separate statistical navigation module. The presentation reports a planned image collection of 6,000 images, a 25% image-rejection rate, and a 70:30 training/test split among retained images. These figures have not been independently audited, and another slide refers to an independent test phase of approximately 500–800 images; this discrepancy requires reconciliation. Results: The supplied prototype screenshots demonstrate an…
+Abstract unavailable.
 
-### Neural Approximation of Fractal Interpolation Functions: A Fair Comparison Between Multilayer Perceptron and Classical Interpolation Methods
+### A Recommender System for Developing Marketing Strategies for Online Products Based on Sentiment Analysis of User Reviews Using Deep Learning Algorithms
 
-Mohanad Aljanabi, Adil AL-Rammahi, Athraa Dheyaa · 2026-12-31 · International Journal of Computational Methods and Experimental Measurements
+Maryam Golmeshki, Alireza Farokh Bakht Foomani, Mohammad Taleghani, Narges Delafrooz · 2027-01-01 · Tiknuluzhī dar kār/āfarīnī va mudīriyyat-i istrātizhīk
 
-DOI 10.56578/ijcmem140401 | openalex | License cc-by
+DOI 10.61838/kman.jtesm.535 | openalex | License cc-by-nc
 
-https://library.acadlore.com/IJCMEM/2026/14/4/IJCMEM_14.04_01.pdf
+https://www.journaltesm.com/index.php/journaltesm/article/download/535/555
 
-Fractal interpolation functions (FIFs) are useful when an interpolated response must retain irregular or self-similar structure. Neural networks approach the same problem from a different direction: they learn a nonlinear mapping from data. This paper studies whether a multilayer perceptron (MLP) can predict FIF-derived time-series responses when all methods are judged from the same information. The numerical study contains 24 cases, formed by applying 12 prescribed vertical-scaling patterns to the Mackey–Glass series and an oscillatory sunspot time series. Multilayer perceptron with fractal interpolation function (MLP-FIF) attains an average root mean squared error (RMSE) of 0.4834, mean absolute error (MAE) of 0.3649, and the coefficient of determination \(R^2\) of 0.7148, with the lowest RMSE in 19 of the 24 cases. Its average RMSE is 74.85% below Sparse Cubic Spline and 40.69% below Piecewise Cubic Bézier under this protocol. Engineering transfer is examined separately using 133 measured head-acceleration observations from a simulated motorcycle-impact experiment. Those measurements define the five interpolation anchors of an affine FIF with four subintervals (\(N=4\)) using…
+Abstract unavailable.
 
-### Beyond technical controls: an integrated cybersecurity behavior-law framework for sociotechnical risk management
+### Designing a Strategic Model of Human–Autonomous Intelligent Agent Synergy for Developing Entrepreneurial Capabilities and Organizational Innovation in Knowledge-Based Businesses
 
-Sharon L. Burton, David P. Harvie · 2026-12-31 · Scientific Journal of Safety and Logistics
+Mohammad Hossein Khodabakhshi · 2027-01-01 · Tiknuluzhī dar kār/āfarīnī va mudīriyyat-i istrātizhīk
 
-DOI 10.5281/zenodo.24303131 | openalex | License cc-by-nc-nd
+DOI 10.61838/kman.jtesm.534 | openalex | License cc-by-nc
 
-https://www.sjsl.net/index.php/journal/article/view/83
+https://www.journaltesm.com/index.php/journaltesm/article/download/534/562
 
 Abstract unavailable.
 
-### Fully Analogue Approach to Signal Encryption with Chua’s Circuit
+### Toward Strategic Artificial Intelligence Capabilities for Intelligent Strategic Management: A Capability Framework Developed Through a Modified Delphi Study
 
-Matthew Barraclough, Jaheem Townes, Larissa Mitchell, Kelly Pender, Shoshana Shapiro, Mohammad Zunoubi · 2026-12-31 · International Journal on Engineering, Science and Technology
+Hasan Fadhil AL-Thabhawee, Nasrin Razi, Mohammad Faryabi, Sajjad Naghdi · 2027-01-01 · Tiknuluzhī dar kār/āfarīnī va mudīriyyat-i istrātizhīk
 
-DOI 10.46328/ijonest.8926 | openalex | License cc-by-nc-sa
+DOI 10.61838/kman.jtesm.526 | openalex | License cc-by-nc
 
-https://ijonest.net/index.php/ijonest/article/download/8926/3257
+https://www.journaltesm.com/index.php/journaltesm/article/download/526/554
 
 Abstract unavailable.
 
-### Teaching Data Cleaning in Machine Learning: A Misconception-Driven Pedagogical Framework for Explainable and Ethical Data Preprocessing
+### Developing a Strategic Model for the Use of Blockchain Technology: A Qualitative Study
 
-Feyzi Kaysi, Serdar Yilmaz, Canan Akay · 2026-12-31 · International journal of Technology in Education Science
+Kaveh Mangoli Kahtuee, Hamid Esmaeeli, Narges Norouzi, Razieh Keshavarzfard · 2027-01-01 · Tiknuluzhī dar kār/āfarīnī va mudīriyyat-i istrātizhīk
 
-DOI 10.46328/ijoftes.9586 | openalex | License cc-by-nc-sa
+DOI 10.61838/kman.jtesm.516 | openalex | License cc-by-nc
 
-https://ijoftes.net/index.php/ijoftes/article/download/9586/3269
+https://www.journaltesm.com/index.php/journaltesm/article/download/516/493
 
 Abstract unavailable.
 
-### E-Learning in Vietnam: Fact and Solution
+### Application of Ontology in Data Governance and Knowledge Management in Artificial Intelligence-Based Organizations
 
-Nguyen Thi Kim Hoa, Pham Thanh Nga · 2026-12-31 · Journal of Advances in Artificial Intelligence and Machine Learning
+Zahra Razmi, Zahra Tanha · 2027-01-01 · Tiknuluzhī dar kār/āfarīnī va mudīriyyat-i istrātizhīk
 
-DOI 10.33425/3069-8316.1007 | openalex | License unknown
+DOI 10.61838/kman.jtesm.499 | openalex | License cc-by-nc
 
-https://doi.org/10.33425/3069-8316.1007
+https://www.journaltesm.com/index.php/journaltesm/article/download/499/495
 
 Abstract unavailable.
 
-### AI-Assisted Identity and Access Threat Detection Using the AITIR Framework for Public-Sector Cybersecurity Environments
+### The Role of Artificial Intelligence in Situational Crime Prevention with an Emphasis on Privacy Challenges
 
-Md Sazzad Hossain, Sheikh Md Faysal, Md Abu Kawsar Prodhan Hemal, Subha Shamarukh · 2026-12-31 · Journal of Computer Science and Technology Studies
+Alireza Kamali, Mahmoud Ashrafy, Yasin Saeedi · 2027-01-01 · Journal of Historical Research, Law and Policy
 
-DOI 10.32996/jcsts.2025.7.12.62 | openalex | License cc-by
+DOI 10.61838/jhrlp.351 | openalex | License cc-by-nc
 
-https://al-kindipublisher.com/index.php/jcsts/article/download/12916/11600
+https://jhrlp.com/index.php/jhrlp/article/download/351/285
 
-In public-sector cybersecurity, the password has become the prize. Agencies have moved their services into the cloud and now hand out access to employees, contractors, and members of the public alike, and that change has dragged the fight off the network perimeter and onto the credential itself. We describe AITIR, short for Adaptive Identity-and-access Threat Intelligence and Response, a layered machine-learning framework that watches for identity-based attacks as they happen and coordinates a response inside the governance rules agencies already have to follow. Three models share the detection work: a gradient-boosted classifier reads each access attempt, a bidirectional sequence model reads the order of an account's actions, and a graph-based behavior-analytics module flags the moment a session drifts away from an identity's usual company. Sitting on top of them, an explainable triage layer passes only the high-confidence, well-justified alerts to a person. To test the design, we assembled a corpus of about 14.8 million authentication and access events, part public benchmark data and part synthetic identity telemetry, and pushed credential stuffing, password spraying, privilege…
+Abstract unavailable.
 
-### Pelatihan Pemanfaatan Aplikasi Slido Untuk Pembelajaran Interaktif Siswa di Kelas Sekolah Madrasah, Bekasi
+### From Authorship to Accountability - Rethinking Copyright Governance for AI-Generated Art
 
-Tyas Kartika Sari, Dianing Novita Nurmala Putri, Singgi Fadly, Tri Swasono Adi · 2026-12-31 · Cendekia Jurnal Pengabdian Masyarakat
+Blegina HASKO BEZO · 2027-01-01 · Jus &amp; Justicia
 
-DOI 10.32503/cendekia.v8i2.8815 | openalex | License cc-by-sa
+DOI 10.58944/yorr4398 | openalex | License cc-by-nc
 
-https://ejournal.uniska-kediri.ac.id/index.php/CENDEKIA/article/download/8815/3614
+https://uet.edu.al/jus-justicia/wp-content/uploads/2026/10/From-Authorship-to-Accountability-Rethinking-Copyright-Governance-for-AI-Generated-Art.pdf
 
 Abstract unavailable.
 
-### Massive open online courses: Trends shaping online education
+### No Species Is an Island, Entire of Itself: Genetic Speciation Algorithm with Interplay among Species
 
-Marija Pokos Lukinec, Dragutin Kermek · 2026-12-31 · International Journal of Education and Learning
+Vasilii A. Gromov, Majid Sohrabi, A. M. Fathollahi-Fard · 2027-01-01 · International Journal of Engineering
 
-DOI 10.31763/ijele.v8i3.3065 | openalex | License cc-by-sa
+DOI 10.5829/ije.2027.40.05b.13 | openalex | License cc-by
 
-https://pubs2.ascee.org/index.php/ijele/article/viewFile/3065/pdf
+https://www.ije.ir/article_245399_a1043295b9b79be96bd90d347185e177.pdf
 
-Abstract unavailable.
+This paper, with a particular emphasis on Genetic Algorithm (GA), proposes a novel approach that integrates clustering mechanisms, predator-prey dynamics, and a distinctive selection strategy for generating subsequent populations. The proposed evolutionary algorithm, referred to as Genetic Speciation Algorithm with Interplay Among Species (GSAIS), is comprehensively evaluated against several variants of GAs as well as a set of widely adopted state-of-the-art optimization algorithms, recognized among the top-performing winners of recent Congress on Evolutionary Computation (CEC) competitions. This thorough comparative study is performed using the most well-established benchmark functions, covering unimodal, multimodal, hybrid, and composition optimization landscapes. The experiments are conducted on medium-, and large-scale problem instances to evaluate the robustness, scalability, convergence behavior, and solution quality of GSAIS across diverse optimization scenarios. The GSAIS achieved rank 2nd, and 1st against the competitors in medium- and large- scale benchmark problems, respectively based on the Friedman Test with receiving 40.3% of top ranking along all instances based on…
 
-### A Comparative Evaluation of Selective FP32 and INT8 Poultry Fecal-image Classifiers under Classwise Risk Screening
+### Optimizing Cooling Mode Switchovers in Green Data Centers via a SC Metric and TRNSYS-PSO Simulation
 
-Nafiatun Sholihah, Majid Rahardi, Sundari, Ferian Fauzi Abdulloh · 2026-12-31 · International journal of intelligent engineering and systems
+Yanhui Geng · 2027-01-01 · International Journal of Engineering
 
-DOI 10.22266/ijies2026.1231.76 | openalex | License cc-by-sa
+DOI 10.5829/ije.2027.40.04a.16 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.76
+https://www.ije.ir/article_244487_c1e015d581d2ee7e24dd8427d0dd2015.pdf
 
-Abstract unavailable.
+Driven by the demand for green and efficient data center cooling, this study develops a rack-level rear-door heat pipe (RDHP) cooling system and proposes a comprehensive metric SC by integrating Power Usage Effectiveness (PUE), Water Usage Effectiveness (WUE), Carbon Usage Effectiveness (CUE), and scoring components from the Chinese green data center standard GB/T 44989-2024. Optimizing the switchover between free, hybrid, and mechanical cooling modes is critical for improving the energy efficiency and reducing the carbon footprint of data centers. A delimiting temperature (Tdelimit) of 17°C was established to optimally balance enhanced free cooling utilization with operational safety, ensuring server inlet temperatures remained within the limits. The switchover temperatures were optimized for four climatically diverse Chinese cities using TRNSYS simulations coupled with the GenOpt tool and a Particle Swarm Optimization algorithm. Results show that SC-oriented optimization effectively prolongs free cooling duration, reduces PUE, WUE, and CUE simultaneously, and outperforms empirical temperature settings. Also, the SC metric presents higher sensitivity than single indicators,…
 
-### AEGIS-Net: An Imbalance-aware CNN–Attention-BiLSTM Framework for Multi-class IoT Intrusion Detection with Cross-dataset Evaluation
+### Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review
 
-Vinaykumar N Soni, Ashwini Kumar Jha · 2026-12-31 · International journal of intelligent engineering and systems
+Ehsan Abedini, Mohsen Nickray, Amir Jalaly Bidgoly · 2027-01-01 · International Journal of Engineering
 
-DOI 10.22266/ijies2026.1231.75 | openalex | License cc-by-sa
+DOI 10.5829/ije.2027.40.03c.17 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.75
+https://www.ije.ir/article_244843_5b6e22532af7c5bb9b301d8bdf809e31.pdf
 
-Abstract unavailable.
+Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, their adaptability to dynamic and complex network environments remains limited. Reinforcement learning (RL) offers a promising solution due to its adaptive, data-driven nature and ability to optimize performance through interaction with the environment. This study presents a comprehensive survey of RL-based congestion control algorithms, categorizing and comparing existing research across four key dimensions: 1. the RL algorithms used (e.g., Q-learning, Deep RL, POMDP); 2. the parameters defined as state, action, and reward; 3. the simulation platforms employed (e.g., NS-3, Pantheon, Mininet); and 4. performance outcomes. The analysis highlights dominant trends in algorithm selection, parameter usage, and implementation environments. Our findings confirm that RL-based approaches often outperform traditional methods in terms of throughput, delay, fairness, and adaptability. Finally, we outline the current research gaps and propose directions for…
 
-### A Hybrid Federated Reinforcement Learning and Game-theoretic Framework for Energy-aware Clustering and Fault Diagnosis in IoT-enabled Wireless Sensor Networks
+### Deployment of Deep Learning for Monitoring Size Distribution of Concrete Aggregates
 
-Lateef Abd Zaid Qudr · 2026-12-31 · International journal of intelligent engineering and systems
+Ali Mohammad Rajabi, M. Eghdami · 2027-01-01 · International Journal of Engineering
 
-DOI 10.22266/ijies2026.1231.74 | openalex | License cc-by-sa
+DOI 10.5829/ije.2027.40.03c.14 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.74
+https://www.ije.ir/article_244592_d842448bc31dd963057c14822b8ed611.pdf
 
-Abstract unavailable.
+Grain size distribution is a key parameter in aggregate classification systems and in empirical estimation of various engineering parameters. Determining this parameter is essential for evaluating the mechanical properties of concrete, and regular monitoring is mandatory. In industry, this parameter is traditionally monitored using sieve sets, which entail time, financial, and skilled personnel constraints. Deep learning, leveraging hierarchical and automatic feature extraction, provides a tool for overcoming these limitations. Therefore, this study aims to design deep learning-based models for the classification and monitoring of coarse concrete aggregates with high accuracy. Two databases of 1,957 images of coarse concrete aggregates with different weight percentages were created for training and testing the models. Two classification systems were developed a 15-class model based on the ASTM C33 standard and a 3-class model based on grain size and industrial usage enabling rapid classification and monitoring of coarse concrete aggregates from images without sieve testing. Among the architectures employed, the proposed DenseNet architecture with a weighted approach achieved the…
 
-### Near-duplicate Leakage in Fine-art Classification: A Leakage-controlled Evaluation Protocol and Multi-Seed Benchmark with Perceptual Hash Deduplication
+### Pseudo-Motion Aided Still-Image Human Activity Recognition Using a Modified EfficientNet Network
 
-Haitham Qutaiba Ghadhban · 2026-12-31 · International journal of intelligent engineering and systems
+Mitra Pourhasan, Abdolhossein Fathi · 2027-01-01 · International Journal of Engineering
 
-DOI 10.22266/ijies2026.1231.71 | openalex | License cc-by-sa
+DOI 10.5829/ije.2027.40.03c.09 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.71
+https://www.ije.ir/article_244192_bb59b9f8716e0243963b87b675e0dd16.pdf
 
-Abstract unavailable.
+Human Activity Recognition (HAR) from a single image is difficult because the model does not have real motion information. Most still-image HAR methods depend only on appearance features, which makes it challenging to distinguish actions that look similar. Without any temporal signals, the network may fail to focus on the parts of the body that are likely to move. In this work, we explore a simple idea for introducing a structural prior derived from image gradients. We create a pseudo-motion map using Sobel-based gradients that highlight strong edges and high-frequency regions. These regions correspond to strong structural variations that are theoretically related to areas where motion cues would be informative in a temporal setting. We add this map as a fourth channel to the RGB image, so the model receives both appearance and an estimated motion signal. To take advantage of this representation, we modify EfficientNet-B3 by adding a four-channel stem and an Enhanced Squeeze block for better feature weighting. The entire model remains lightweight, fully end-to-end, and requires no videos, optical flow, or extra annotations. The results indicate that injecting a simple structural…
 
-### Eleven Detectors on Eleven Corpora: A Seeded Cross-dataset Benchmark for IoT and IIoT Intrusion Detection
+### Federated Transfer Learning with Ensemble-Based Optimized Client Weighting for Binary Brain Tumor Detection from MRI Images
 
-Layla A. Al Hak, Dhahir Abdulhade Abdulah · 2026-12-31 · International journal of intelligent engineering and systems
+Mehran Sheikhi Karizaki, Hassan Farsi, Sajad Mohamadzadeh · 2027-01-01 · International Journal of Engineering
 
-DOI 10.22266/ijies2026.1231.70 | openalex | License cc-by-sa
+DOI 10.5829/ije.2027.40.02b.19 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.70
+https://www.ije.ir/article_243969_3d6a81dfee0a069e6099682c9a6e5409.pdf
 
-Abstract unavailable.
+Accurate brain tumor detection from MRI is clinically important, but centralized deep learning is often constrained by privacy concerns and data-sharing restrictions. Federated learning (FL) addresses this limitation by enabling collaborative training without transferring raw client data; however, heterogeneous client distributions can reduce aggregation effectiveness. This study proposes a federated transfer learning framework with ensemble-based optimized client weighting for binary brain tumor detection using the Figshare MRI dataset. Three clients locally fine-tune an ImageNet-pretrained ResNet50 model, while a server-side Random Forest meta-learner estimates adaptive aggregation weights from client tumor probability predictions on a separate validation set. These weights are used for weighted parameter aggregation, and an RF-smoothed variant is also evaluated to reduce excessive weight concentration. On the held-out test set, the proposed RF-weighted aggregation achieved 96.33% accuracy, 98.33% sensitivity, 94.33% specificity, 96.40% Tumor F1-score, 99.18% ROC-AUC, and 99.50% average precision. Compared with FedAvg, it improved accuracy by 2.50 percentage points, specificity…
 
-### Open-set and Hierarchical Lithology Recognition from Rock Photographs for Detecting Unseen Rock Types across Two Public Image Collections
+### An Efficient Branch-and-Bound Algorithm for Exact Clustering via Relational Decisions
 
-Nidhal Becheikh, Boutheyna Belhaj Bettaieb, Taoufik S. Saidani, Refka Ghodhbani, Yahia Said · 2026-12-31 · International journal of intelligent engineering and systems
+P. Heidari, Jamal Arkat, Fardin Ahmadizar · 2027-01-01 · International Journal of Engineering
 
-DOI 10.22266/ijies2026.1231.69 | openalex | License cc-by-sa
+DOI 10.5829/ije.2027.40.02b.10 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.69
+https://www.ije.ir/article_243451_eeebb83818b1b5dd82371898114bb5ae.pdf
 
-Abstract unavailable.
+Clustering is a fundamental technique in data analysis. Its main goal is grouping observations into distinct subsets based on similarities. However, algorithm complexity has encouraged researchers to seek new approaches for modeling and solving clustering problems. Pairwise Clustering refers to the set of decisions that determine whether two observations are assigned to the same cluster. Cluster assignment, in contrast, refers to assigning data to specific clusters. This paper proposes an innovative branch-and-bound method to solve the clustering problem. It utilizes the Pairwise Clustering concept to efficiently explore the solution space, helping to identify and prevent duplicate solutions. As a result, the number of implicitly computed solutions is greatly reduced, and algorithm speed increases. Unlike traditional methods, the proposed solution reduces the solution space by maintaining a constant number of observations while increasing the number of clusters. This feature allows the algorithm to perform well in problems with many clusters. The Iris dataset is used to evaluate the proposed algorithm. Computational experiments indicate that it achieves optimal clustering results…
 
-### ReCal-GR: Recovery-aware Generative Remediation with Assistance-intensity Control
+### The Population and Personalized Areas Under the Receiving Operating Characteristic Curve
 
-Mohamed Khoual, Zineb Elkaimbillah, Ahmed Ettalbi · 2026-12-31 · International journal of intelligent engineering and systems
+Haben Michael, Lü Tian · 2027-01-01 · Statistica Sinica
 
-DOI 10.22266/ijies2026.1231.68 | openalex | License cc-by-sa
+DOI 10.5705/ss.202024.0100 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.68
+http://dx.doi.org/10.5705/ss.202024.0100
 
 Abstract unavailable.
 
-### FedChain-BiGRU: An AI-driven Federated Deep Learning Framework for IoMT Intrusion Detection
+### Bio-Inspired Cyber Defense: Enhancing Intrusion Detection through the Waterwheel Plant Optimization Algorithm
 
-Amina Atiya Dawood, Balasem Allawi Hussain, Tahseen Ali Wotaifi, Hasanain Ali Al Essa · 2026-12-31 · International journal of intelligent engineering and systems
+Nilufar Ismailova · 2027-01-01 · Journal of Artificial Intelligence and Metaheuristics
 
-DOI 10.22266/ijies2026.1231.67 | openalex | License cc-by-sa
+DOI 10.54216/jaim.120106 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.67
+https://doi.org/10.54216/jaim.120106
 
-Abstract unavailable.
+Artificial intelligence (AI) is increasingly embedded in the administrative core of higher education institutions (HEIs), reshaping how academic leaders plan, allocate resources, and evaluate performance. Yet empirical evidence on whether AI-enabled decision-making actually improves institutional outcomes remains fragmented. This study examines the relationship between AI adoption, data-driven decision-making, perceived usefulness, trust and transparency, AI governance maturity, and institutional performance among administrators in Central Asian, South Asian, Southeast Asian, and MENA higher-education institutions. Using a cross-sectional quantitative design (N = 236), descriptive statistics, Pearson correlation, multiple linear regression, and one-way ANOVA were applied to test the hypothesized relationships. Data-driven decision-making emerged as the strongest predictor of institutional performance (β = 0.52, p &lt; .001), followed by perceived usefulness (β = 0.29, p &lt; .001) and AI governance maturity (β = 0.21, p &lt; .001); trust and transparency contributed a smaller but significant effect (β = 0.13, p = .005). Notably, raw AI adoption lost statistical significance once these…
 
-### SCS-Mamba: Spectral-curriculum Sharpness-aware Optimization With a Gated State-space Network for Few-epoch Hyperspectral Image Classification
+### A Hybrid Grey Wolf and Dipper-Throated Optimizer for Engineering Design Optimization
 
-Pooja Dahiya, Kavita Rathi · 2026-12-31 · International journal of intelligent engineering and systems
+Mohamed Saber, Faustino D. Reyes · 2027-01-01 · Journal of Artificial Intelligence and Metaheuristics
 
-DOI 10.22266/ijies2026.1231.66 | openalex | License cc-by-sa
+DOI 10.54216/jaim.120101 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.66
+https://www.americaspg.com/article/4497/pdf/stream
 
-Abstract unavailable.
+Optimization plays a fundamental role in engineering design, enabling cost reduction, performance enhancement, and constraint satisfaction. Metaheuristic algorithms such as the Grey Wolf Optimizer (GWO) and Dipper-Throated Optimizer (DTO) have been widely used for solving complex optimization problems. However, standalone algorithms often suffer from premature convergence and limited exploration capabilities, necessitating the development of hybrid approaches. This chapter introduces a novel hybrid algorithm, GWO+DTO, which combines the exploratory strength of GWO with the exploitative efficiency of DTO to improve optimization performance. The effectiveness of GWO+DTO is evaluated on two benchmark engineering problems: the Pressure Vessel Design Problem and the Tension/Compression Spring Design Problem, comparing its results with standalone GWO and DTO. Experimental findings demonstrate that the hybrid approach achieves superior performance, obtaining the best cost of 5950.28 in the pressure vessel problem and 0.01266 in the spring design problem, outperforming the individual algorithms in accuracy and efficiency. Additionally, GWO+DTO requires fewer function evaluations,…
 
-### PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents
+### SmartTutor-GPT: An AI-Driven Intelligent Tutoring System Using ChatGPT for Enhancing Personalized Learning in Online Education Platforms
 
-Kranthi Kumar Gunda, Geetha Arjunan · 2026-12-31 · International journal of intelligent engineering and systems
+Alcardo · 2027-01-01 · International Journal of Artificial Intelligence and Education Technology
 
-DOI 10.22266/ijies2026.1231.65 | openalex | License cc-by-sa
+DOI 10.54216/ijaiet.060102 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.65
+https://www.americaspg.com/article/4487/pdf/stream
 
-Abstract unavailable.
+In the current era, the rapid evolution of artificial intelligence has opened doors to combining education with cutting-edge AI capabilities. However, prominent online learning platforms like Coursera and Udemy have not yet tapped into this synergy. This paper proposes an intelligent tutoring system that leverages AI innovations such as ChatGPT to enhance the online learning experience and improve student performance. To achieve this, the paper use the OpenAI interface to interact with ChatGPT, employing a suite of frameworks including React, Spring Boot, and Flask for a seamless front-end and back-end service delivery. On the infrastructure front, the robust capabilities of AWS, Kubernetes, Docker, and Jenkins is employed to facilitate continuous integration and continuous deployment (CICD). To assess the effectiveness of our system, we use a combination of A/B tests, tree tests, and questionnaires. These methods are complemented by stress tests and monitoring mechanisms to ensure reliability. While the proposed system satisfied the majority of functional and non-functional requirements, the experimental group demonstrated greater learning gains than the control group, with…
 
-### A Low-bit Quantization and Pose Evaluation of a Video Diffusion Transformer against the Noise Floor
+### Evaluating Credit Score Explanations in Lending Decisions and Risk Management
 
-Alaa Abdullah Albaghdadi, Ahmad Reza Naghsh‐Nilchi · 2026-12-31 · International journal of intelligent engineering and systems
+Serkan Yılmaz Kandir, Murat İsmet HASEKİ · 2027-01-01 · American Journal of Business and Operations Research
 
-DOI 10.22266/ijies2026.1231.64 | openalex | License cc-by-sa
+DOI 10.54216/ajbor.150106 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.64
+https://www.americaspg.com/article/4526/pdf/stream
 
-Abstract unavailable.
+Credit score explanations can influence lending reviews, exception handling, and customer communication, yet an explanation may change under resampling, recommend an infeasible action, or fail to illuminate the approval decision. This structured review examines the evidence needed to use explanations in lending and risk management. Thirty-eight journal studies published from 2023 through January 2026 were coded by method family, information setting, validation design, and decision connection. The evidence spans interpretable scores and rules, post hoc attributions, counterfactuals, stability tests, fairness audits, and decision-oriented comparators. It does not support a single ranking of methods: studies examine different properties on different applicant populations, and few identify the incremental effect of an explanation on an underwriter’s action or an applicant’s outcome. Four comparisons organize the findings. Predictive discrimination does not establish explanation fidelity; plausible local reasons may not survive changes in training data; a score-changing counterfactual may be unattainable; and similar attributions do not imply equal lending outcomes. We develop a…
 
-### Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning
+### Mapping explainability and energy efficiency in TinyML-based real-time health monitoring using wear-able and Internet of medical things devices: A scoping review
 
-Mahmoud Gamal, Mennat Allah Mohamed Ahmed, Eman Mohamed Ahmed Hamdallah, Nermeen Mahmoud Kashef · 2026-12-31 · International journal of intelligent engineering and systems
+Elly Warni, Muhammad Rizal H · 2027-01-01 · Healthcare Engineering
 
-DOI 10.22266/ijies2026.1231.63 | openalex | License cc-by-sa
+DOI 10.5267/j.ijdns.2026.25 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.63
+https://doi.org/10.5267/j.ijdns.2026.25
 
 Abstract unavailable.
 
-### A U-Mamba-DLKA Framework with Artificial Rabbits Optimization for Automated Liver CT Image Segmentation
+### Economic utility-based product combination mining for cross-selling and inventory prioritization in healthcare distribution
 
-Janisha A, R Mathusoothana S Kumar · 2026-12-31 · International journal of intelligent engineering and systems
+Ayub Prasetyo, Firda Amalia · 2027-01-01 · Healthcare Engineering
 
-DOI 10.22266/ijies2026.1231.62 | openalex | License cc-by-sa
+DOI 10.5267/j.ijdns.2026.23 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.62
+https://doi.org/10.5267/j.ijdns.2026.23
 
 Abstract unavailable.
 
-### RPP-FL: A Robust and Privacy-aware Federated Learning Framework for IIoT Anomaly Detection under Non-IID Data and Poisoning Attacks
+### Multi-label clinical procedure prediction from electronic medical record using ensemble method
 
-Hiba Jasim Hadi, Ammar Awad Mutlag, Zaid Jasim Al-Araji, Balqees Talal Hasan, Fahad Ahmed Shaban · 2026-12-31 · International journal of intelligent engineering and systems
+Mutiara Auliya Khadija, Ery Permana Yudha, Wahyu Nurharjadmo, Mila Rosyida Uswatunnisa · 2027-01-01 · Healthcare Engineering
 
-DOI 10.22266/ijies2026.1231.61 | openalex | License cc-by-sa
+DOI 10.5267/j.ijdns.2026.20 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.61
+https://doi.org/10.5267/j.ijdns.2026.20
 
 Abstract unavailable.
 
-### DMSA-KANet: Improving Breast Cancer Segmentation in Mammography through Deep Supervision Multi-scale Attention and Kolmogorov-Arnold Networks
+### Addressing imbalanced medical data classification using integrated balanced random forest with na-ture-inspired metaheuristics
 
-Dyah Titisari, Andrew Prasetyo, Eko Mulyanto Yuniarno, I Ketut Eddy Purnama, Mauridhi Hery Purnomo · 2026-12-31 · International journal of intelligent engineering and systems
+Farbod Farhangi · 2027-01-01 · Healthcare Engineering
 
-DOI 10.22266/ijies2026.1231.57 | openalex | License cc-by-sa
+DOI 10.5267/j.ijdns.2026.17 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.57
+https://doi.org/10.5267/j.ijdns.2026.17
 
-Abstract unavailable.
+Despite the increasing integration of artificial intelligence (AI) into healthcare, further advances in AI-based frameworks are necessary to ensure their reliable and effective clinical application. One of the key challenges in developing robust machine learning models for medical applications is the presence of imbalanced datasets. While metaheuristic optimization methods have demonstrated potential for enhancing machine learning performance, their application to imbalanced medical data remains comparatively underexplored. This study investigates four natureinspired optimization algorithms-Bat Algorithm (BA), Genetic Algorithm (GA), Grey Wolf Optimization (GWO), and Whale Optimization (WO)-for improving Random Forest (RF) classification across four imbalanced medical datasets covering breast tumor diagnosis, heart failure survival prediction, mammographic microcalcification detection, and diabetes classification. According to the F1-score results, GWO produced the largest performance improvements, ranging from 0.060 to 0.256, followed by WO (0.045-0.229),GA (0.036-0.214), and BA (0.036-0.203). The validation analysis further demonstrated the strong convergence behavior and…
 
-### Evaluation Protocol Matters More Than Model Choice: A Simulated-data Study of Intrusion Detection from Raw Network Metadata Under a Preserved Class Prior
+### Directional Robustness Asymmetry in Indonesian Sarcasm Detection: A Cross-Platform Evaluation of IndoRoBERTa on X and Reddit
 
-Musab B. Alzghoul, Mahmoud Khalid Baklizi, Mohammad Alkhazaleh, Osama Qtaish · 2026-12-31 · International journal of intelligent engineering and systems
+Marcellinus Brendan Hananta, Wiwin Sulistyo · 2027-01-01 · Jurnal JTIK (Jurnal Teknologi Informasi dan Komunikasi)
 
-DOI 10.22266/ijies2026.1231.56 | openalex | License cc-by-sa
+DOI 10.35870/jtik.v11i1.7711 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.56
+https://journal.lembagakita.com/jtik/article/download/7711/4963
 
-Abstract unavailable.
+Sarcasm can reverse sentence polarity, making it one of the hardest problems in natural language processing and a persistent obstacle to reliable sentiment analysis on social media, where models are often deployed on platforms they were not trained on. Research on Indonesian sarcasm has largely stayed within a single domain or tested transfer in only one direction, leaving the cross-domain robustness of the IndoRoBERTa family on the IdSarcasm benchmark unclear. This study measures and compares the cross-domain robustness of IndoRoBERTa-small and IndoRoBERTa-base, with IndoBERT as a baseline, across X (Twitter) and Reddit, using the F1 gap (ΔF1) after cleaning anonymization artifacts, adding a data-size control, and running Stratified 5-Fold cross-validation. The results reveal a one-sided asymmetry: X → Reddit transfer is far more fragile (ΔF1 0.345–0.400) than Reddit → X (0.135–0.240), failing by missing sarcasm (false negatives) rather than over-flagging it (false positives). Practically, training on the context-rich domain (Reddit) and choosing IndoRoBERTa-base give the most reliable cross-platform sarcasm detection, with direction-specific mitigation recommended for robust…
 
-### Bushbaby Optimization Algorithm: A Nature-inspired Metaheuristic Optimization Approach for Engineering Applications
+### Intelligent Decorative Images Design Based on Improved GAN and Stitch Data
 
-Zeinab Montazeri, Mohammad Dehghani, Raed Abu Zitar, Omar Almomani, Widi Aribowo, Om Parkash Malik, Kei Eguchi · 2026-12-31 · International journal of intelligent engineering and systems
+Le Wang · 2027-01-01 · Journal of Engineering, Project, and Production Management
 
-DOI 10.22266/ijies2026.1231.55 | openalex | License cc-by-sa
+DOI 10.32738/jeppm-2026-211 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.22266/ijies2026.1231.55
+https://doi.org/10.32738/jeppm-2026-211
 
 Abstract unavailable.
 
-### YourPose-CNN: A Multi-Head Mask-Guided Unified Framework for Head Pose Estimation Using ZetaLite U-Net
+### Cluster Analysis of College Students' Physical Education Behavior Based on a Hybrid Algorithm of K-means and DBSCAN
 
-Shet Reshma Prakash, V N Manju · 2026-12-31 · International journal of intelligent engineering and systems
+Hailong Zhang · 2027-01-01 · Journal of Engineering, Project, and Production Management
 
-DOI 10.22266/ijies2026.1231.54 | openalex | License cc-by-sa
+DOI 10.32738/jeppm-2026-0017 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.22266/ijies2026.1231.54
+https://doi.org/10.32738/jeppm-2026-0017
 
 Abstract unavailable.
 
-### A Graph Neural Network Approach for Joint Security and Performance Management
+### Knowledge-Enhanced Semantic Reasoning Model for Implicit Sentiment Recognition
 
-Abeer E. Abed, Yousra Abdul Alsahib S. Aldeen · 2026-12-31 · International journal of intelligent engineering and systems
+Yuhui Sun, Feng Tian · 2027-01-01 · Journal of Engineering, Project, and Production Management
 
-DOI 10.22266/ijies2026.1231.50 | openalex | License cc-by-sa
+DOI 10.32738/jeppm-2025-345 | openalex | License cc-by-nc-nd
 
-https://doi.org/10.22266/ijies2026.1231.50
+https://doi.org/10.32738/jeppm-2025-345
 
 Abstract unavailable.
 
-### NRGA-Net: Noise-residual Guided Attention Network for Local Manipulation Detection and Localization in Satellite Imagery
+### Human Activity Recognition Based on Wrist PPG and Accelerometer Spectrograms with a Lightweight 2D CNN
 
-Haidar Raad Shakir, Asmaa Sadiq Abdul Jabar · 2026-12-31 · International journal of intelligent engineering and systems
+Minh Nhut Ho, Hieu Trung Nguyen, Lua Thi Ngo, Kien Nguyen · 2027-01-01 · Computer Modeling in Engineering &amp; Sciences
 
-DOI 10.22266/ijies2026.1231.49 | openalex | License cc-by-sa
+DOI 10.32604/cmes.2027.094626 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.49
+https://www.techscience.com/CMES/online/detail/29484/TSP_CMES_94626.pdf
 
-Abstract unavailable.
+Human activity recognition (HAR) using wearable sensors has gained considerable attention in health monitoring and safety applications. Conventional approaches often rely on time-series features derived from photoplethysmography (PPG) and accelerometer (ACC) signals; however, such representations frequently yield limited classification accuracy, especially with wrist-worn data affected by motion and contact artifacts. Additionally, most existing HAR models are trained and tested in subject-dependent settings, leading to limited generalization. Under subject-independent protocols such as leave-one-subject-out (LOSO), their performance degrades considerably. To address these challenges, we propose a spectrogram-based training approach, as spectrogram representations have been shown in prior studies to capture richer time-frequency patterns. Specifically, we design a lightweight framework that converts both PPG and tri-axial ACC signals into spectrograms, normalizes channel amplitudes with an input batch normalization layer, and processes them using a compact two-dimensional convolutional neural network (2D CNN). Our training procedure incorporates class weights in the loss function…
 
-### Codec-conditioned Image Hiding under a Matched Training Budget: Evidence from JPEG, WebP, HEIF and AVIF Recompression
+### A Lightweight Transformer-Based Network Intrusion Detection Method with Potential Application to UAV Networks
 
-Mohammed Tali Almalchy, Murtadha A. Alazzawi, Ahmed Al-Shammari, Imad Ali Hasoon, Mustafa Sabah Taha · 2026-12-31 · International journal of intelligent engineering and systems
+Xuan Wu, Peng Wang, Yafei Song, Deyang Tian, Keyang Huang, Xiaodan Wang · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.47 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.091625 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.47
+https://www.techscience.com/files/onlinefirst/2026/10.19/TSP_CMC_91625/TSP_CMC_91625.pdf
 
 Abstract unavailable.
 
-### MVST: A Multi-view Spatio-temporal Transformer for Skill-aware Tennis Stroke Recognition from Skeleton Sequences
+### MvPatRec: Viewpoint-Aware Collaborative Attention via Textual Prompt for Multi-View Patent Recognition
 
-Ibnu Asror, Maman Abdurohman, Bayu Erfianto, Achmad Rizal · 2026-12-31 · International journal of intelligent engineering and systems
+Longlong Jia, Fei Wang, Jianjun Chen, Dongsheng Wang · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.46 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.091006 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.46
+https://www.techscience.com/cmc/online/detail/28754/TSP_CMC_91006.pdf
 
 Abstract unavailable.
 
-### ArabAgentHallu: Towards Benchmarking Hallucination Judgment and Attribution in Arabic LLM Based Agents
+### Issue Report Text-Based Prediction of Software Bug Resolution Outcomes Using RoBERTa
 
-Nadia Mahmood Hussien, Salah Taha Allawi, Basim K. Abbas · 2026-12-31 · International journal of intelligent engineering and systems
+Jing Min Chua, Wong Jee Keen Raymond, Anis Salwa Mohd Khairuddin, Chee‐Onn Chow · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.45 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.090775 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.45
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_90775/TSP_CMC_90775.pdf
 
 Abstract unavailable.
 
-### DTW-RL: Adaptive Routing Evaluation Interval Algorithm for Stable and Reliable RPL in Mobile IoT Networks
+### Pattern-Aware Reliable Inference with Transformer-Based Representations for Multimodal Affective Computing under Missing Modalities
 
-Aditya Wijayanto, Imas Sukaesih Sitanggang, Sri Wahjuni, Hendra Rahmawan · 2026-12-31 · International journal of intelligent engineering and systems
+Chao Duan, Wei Ji, Xiaoyong Mei, Wenlong Zhang, Yulin Huang · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.44 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.090477 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.44
+https://www.techscience.com/files/onlinefirst/2026/9.30/TSP_CMC_90477/TSP_CMC_90477.pdf
 
 Abstract unavailable.
 
-### Civet Optimization Algorithm: A Novel Metaheuristic Optimization Approach for Global Numerical Optimization
+### FedCGVR: Communication-Efficient Federated Causal Gating and Visual Retrieval for Trustworthy Multi-Agent Learning
 
-Zeinab Montazeri, Mohammad Dehghani, Raed Abu Zitar, Yazeed Alsarhan, Widi Aribowo, Om Parkash Malik, Kei Eguchi · 2026-12-31 · International journal of intelligent engineering and systems
+Yong Ding, Jiarui Ruan, 紫宁 尹, Jie Chen · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.43 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089874 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.43
+https://www.techscience.com/files/onlinefirst/2026/10.3/TSP_CMC_89874/TSP_CMC_89874.pdf
 
 Abstract unavailable.
 
-### Cross-attention Guided CNN-Transformer-GNN Architecture for Multi-class Disaster Image Classification
+### A Deep Neural Network Watermarking Method against Trigger Set Leakage and Model Extraction
 
-Rekha M. Pillai, S. Suprakash · 2026-12-31 · International journal of intelligent engineering and systems
+Xiangbing Li, Yong Liu, Li Peng, Zeyun Shi, Haibo Huang, Xuehuan Jiang · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.40 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089813 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.40
+https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_CMC_89813/TSP_CMC_89813.pdf
 
 Abstract unavailable.
 
-### Attainable-performance Bounds from Label Conflict in Multiclass Network Intrusion Detection: A Controlled Evaluation on UNSW-NB15
+### 3DKMT: Data-Asset DNA Differential K-Anonymity Multi-Layer Traceability Blockchain Mechanism
 
-Zahraa Mohammed Hasan · 2026-12-31 · International journal of intelligent engineering and systems
+Jiazheng Zhang, Shouwei Li, Guijun Zheng, Wei Wei · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.39 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089662 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.39
+https://www.techscience.com/files/onlinefirst/2026/10.10/TSP_CMC_89662/TSP_CMC_89662.pdf
 
 Abstract unavailable.
 
-### A Hierarchical Event-then-Severity Cascade for Crash-severity Grading from Crowdsourced Dashcam Video
+### Leakage-Aware Hyperparameter Optimization for Software Defect Prediction Using Harris Hawks Optimization
 
-Mittal Darji, Nikhil N. Gondaliya · 2026-12-31 · International journal of intelligent engineering and systems
+Nasser Allheeib, Summrina Kanwal · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.34 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089536 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.34
+https://www.techscience.com/files/onlinefirst/2026/10.13/TSP_CMC_89536/TSP_CMC_89536.pdf
 
 Abstract unavailable.
 
-### HeartFedGAT: An Explainable Federated Multi-scale CNN-Graph Attention Network with Protected Model-update Transmission for Heart Disease Prediction
+### Reversible Data Embedding in Encrypted Images Using a Bit-Flipping Strategy and Adaptive Sparse Bit Sequence Compression Technique
 
-Anagha Achuthan, A Saritha · 2026-12-31 · International journal of intelligent engineering and systems
+Quang-Hoa Le, Van-At Pham, Minh-Thai Pham, Linh-Giang Nguyen, Thu-Thuy Trieu · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.30 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089465 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.30
+https://www.techscience.com/files/onlinefirst/2026/10.16/TSP_CMC_89465/TSP_CMC_89465.pdf
 
 Abstract unavailable.
 
-### Nilgai Optimization Algorithm: A New Metaheuristic Optimization Approach for Solving Standard Benchmark and Engineering Design Problems
+### An Enhanced Osprey Optimization Algorithm for Benchmark Function Evaluation and FOPID Tuning for BLDC Motor Control
 
-Zeinab Montazeri, Mohammad Dehghani, Raed Abu Zitar, Yazeed Alsarhan, Widi Aribowo, Kei Eguchi · 2026-12-31 · International journal of intelligent engineering and systems
+Smail Bazi, Tahar Boukra, Yakoub Bazi, Redha Benzid, Mohamad Mahmoud Alrahhal · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.28 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089441 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.28
+https://www.techscience.com/files/onlinefirst/2026/10.3/TSP_CMC_89441/TSP_CMC_89441.pdf
 
 Abstract unavailable.
 
-### A Blockchain-based Decentralized Deep Matrix Factorization Recommender System
+### Evolving to Evade: Exposing and Mitigating LLM-Assisted Persona Camouflage in Social Bot Detection
 
-Ahmed M. Saheb, Huda Naji Nawaf · 2026-12-31 · International journal of intelligent engineering and systems
+Zhenyuan Wang, Lixin Ji, Shuxin Liu · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.25 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089346 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.25
+https://www.techscience.com/files/onlinefirst/2026/9.23/TSP_CMC_89346/TSP_CMC_89346.pdf
 
 Abstract unavailable.
 
-### A Graph-enhanced Multimodal Transformer Framework for Continuous Sign Language Recognition and Gloss-assisted Translation
+### DASHNet: Detail-Anchored Semantic Hierarchy Network for Real-Time Road Scene Segmentation
 
-Chaithra A S, Asha K H · 2026-12-31 · International journal of intelligent engineering and systems
+Xi Lu, Byung‐Won Min · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.24 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089313 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.24
+https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_CMC_89313/TSP_CMC_89313.pdf
 
 Abstract unavailable.
 
-### Fast Discrete Orthogonal Stockwell Transform-driven Local-global Temporal Modelling with Attention-enhanced Dual-stage BiLSTM for Accurate Age and Gender Recognition from Speech
+### EviGraphRAG: Constraint-Verified Retrieval-Augmented Question Answering over Event Knowledge Graphs
 
-Hassan Muhammad Al-Qurayshi, Mohammad Asadpour, Saeid Pashazadeh · 2026-12-31 · International journal of intelligent engineering and systems
+Yuteng Sun, Su Yang, Xu An Wang · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.21 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089159 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.21
+https://www.techscience.com/cmc/online/detail/28352/pdf
 
 Abstract unavailable.
 
-### Adaptive Cognitive Graph Fusion Framework for Proactive APT Defense in Federated Edge Networks
+### Cost-Constrained Incentive Mechanism for Federated Learning
 
-Wasan Hashim J. Al Masoody, Abeer Abd Alhameed Alsallami, Mayasah R. Abdali · 2026-12-31 · International journal of intelligent engineering and systems
+Shihong Wu, Zhenbin Guo, Yuchuan Luo, Shaojing Fu, Ming Xu · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.20 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089135 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.20
+https://www.techscience.com/files/onlinefirst/2026/9.28/TSP_CMC_89135/TSP_CMC_89135.pdf
 
 Abstract unavailable.
 
-### A Lightweight Depthwise CNN with Efficient Attention Optimized by Chinese Pangolin Algorithm for Accurate and Low-latency IoMT intrusion Detection
+### AnoTGOL: A Training-Free Generation and Automatic Annotation Framework for Power Transformer Ground Oil Leakage Images
 
-M P Sowbhagya, Potukuchi Ramadevi, Renuka Vinod Chimankare, Prakash Gadipelli, Valeti Nagarjuna, Ankita Avthankar, Nitesh N. Nikam, Senthil Kumar Jagatheesaperumal et al. · 2026-12-31 · International journal of intelligent engineering and systems
+Wenqing Zhao, Rongyao Chen · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.19 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.089091 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.19
+https://www.techscience.com/files/onlinefirst/2026/10.16/TSP_CMC_89091/TSP_CMC_89091.pdf
 
 Abstract unavailable.
 
-### Markhor Optimization Algorithm: A Novel Metaheuristic Algorithm for Solving Optimization Problems
+### Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation
 
-Zeinab Montazeri, Mohammad Dehghani, Raed Abu Zitar, Omar Almomani, Kei Eguchi · 2026-12-31 · International journal of intelligent engineering and systems
+Hasanur Rahman Shishir, Nazmun Nahar, Rahat Uddin Azad, Tanjim Mahmud, Md Sifat Hossain, Karl Andersson · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.13 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088937 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.13
+https://www.techscience.com/files/onlinefirst/2026/10.16/TSP_CMC_88937/TSP_CMC_88937.pdf
 
 Abstract unavailable.
 
-### Where Does the Agreement Come from? An Agreement-source Test for Rank-order Key Transport on Commodity Wi-Fi RSSI
+### A Federated Nested Ensemble Learning Framework for Robust, Privacy-Aware Network Traffic Classification
 
-Riyadh Hadinah Ahtar Lakadimu, Mike Yuliana, Tita Karlita, Nailul Muna, Hendri Darmawan, Moch. Zen Samsono Hadi, Gallyndra Fatkhu Dinata, Refa Firgiyanto et al. · 2026-12-31 · International journal of intelligent engineering and systems
+Anjali Mahendran Shubhashni, Kirubavathi Ganapathiyappan, Rania M. Ghoniem, Abdulrahman Mohammed Alamoudi, Salil Bharany, Ateeq Ur Rehman · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.12 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088903 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.12
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_88903/TSP_CMC_88903.pdf
 
 Abstract unavailable.
 
-### AgentShield Hybrid Runtime Firewall Architecture for Secure Tool Governance in Agentic Large Language Model Systems
+### MTDDAPT: Multi-Modal Text Distribution-Aware Deep Adversarial Prompt Tuning for Robust Vision-Language Representation Learning
 
-Uday Kareem Hussein Al-Saadi, Azhar Hasan Nsaif, Nada Abdulkareem Hameed · 2026-12-31 · International journal of intelligent engineering and systems
+Chao Li, Zhehua Tian, Caichang Ding, Yunqian Liao, Zhiwei Ye · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.11 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088857 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.11
+https://www.techscience.com/files/onlinefirst/2026/9.24/TSP_CMC_88857/TSP_CMC_88857.pdf
 
 Abstract unavailable.
 
-### Event Classification in Distributed Acoustic Sensing Data: Multi-representation Feature Engineering with Leakage-controlled Benchmarking
+### Leakage-Aware Explainable Two-Stage Framework for Behavioral Darknet and Encrypted-Traffic Classification
 
-Reeyan Afzal Khan, Shuhaida Mohamed Shuhidan, Izzatdin Abdul Aziz, Mohd Safuwan Bin Shahabudin, Irving Vitra Paputungan · 2026-12-31 · International journal of intelligent engineering and systems
+Sunawar Khan, Ateeq Ur Rehman, Salil Bharany, Muhammad Adnan Khan, Rania M. Ghoniem, Pooja Verma, Jeewan Singh · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.08 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088640 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.08
+https://www.techscience.com/files/onlinefirst/2026/10.16/TSP_CMC_88640/TSP_CMC_88640.pdf
 
 Abstract unavailable.
 
-### Adversarial Graph Neural Diffusion for Zero-Day Network Anomaly Detection: A Controlled Evaluation
+### CSS-GCN: A Complementarity–Synergy-Enhanced Sparsified Graph Convolutional Network for Automatic Modulation Recognition
 
-Hayder Kareem Algabri, Zaid Ibrahim Rasool, Wafaa Sallal Abbood · 2026-12-31 · International journal of intelligent engineering and systems
+Fanyu Xu, Yao Wang, Yang Wang, Wei Wang, Peiying Zhang, Fan Zhou · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.07 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088633 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.07
+https://www.techscience.com/files/onlinefirst/2026/10.19/TSP_CMC_88633/TSP_CMC_88633.pdf
 
 Abstract unavailable.
 
-### PDC-Mask R-CNN: Pixel Difference Convolution for Enhanced Instance Segmentation of Multi-label Oral Lesions in Intraoral RGB Images
+### Particle Filter Track-Before-Detect with Dynamic Noise Estimation
 
-Saiful Ulya, Muljono Muljono, Heru Agus Santoso, Ruri Suko Basuki, Liftia Layyinatus Syifa, Deshinta Arrova Dewi · 2026-12-31 · International journal of intelligent engineering and systems
+Xiaoting Pan, Tingfeng He, Meiyu Tang, Yan Zhang, Fei Cai · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.06 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088562 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.06
+https://www.techscience.com/files/onlinefirst/2026/10.19/TSP_CMC_88562/TSP_CMC_88562.pdf
 
 Abstract unavailable.
 
-### SHAP-initialised Binary Grey Wolf Optimisation for Feature Selection in Network Intrusion Detection: When Importance-Proportional Seeding Fails
+### Hardware-Efficient Vision Transformer Inference via Feed-Forward Network Redesign and Normalization
 
-Nawar T. Thannon, Inas Amjed Almani, Fahad Ahmed Shaban, Balqees Talal Hasan, Zaid Jasim Al-Araji, Muna Fadhil Hussein · 2026-12-31 · International journal of intelligent engineering and systems
+Hyunkyu Park, Sangbo Park, Hyungwon Kim · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.05 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088556 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.05
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_88556/TSP_CMC_88556.pdf
 
 Abstract unavailable.
 
-### SHAP-based Feature Stability Analysis for High-dimensional IoT Intrusion Detection Using Deep Neural Network
+### Privacy-Aware and Explainable Federated Learning Model for Software Defect Prediction
 
-Praveen Shivanna, Priti Mishra · 2026-12-31 · International journal of intelligent engineering and systems
+Abdulaziz Alhumam · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.04 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088522 | openalex | License unknown
 
-https://doi.org/10.22266/ijies2026.1231.04
+https://www.techscience.com/files/onlinefirst/2026/10.6/TSP_CMC_88522/TSP_CMC_88522.pdf
 
 Abstract unavailable.
 
-### Explainable Transformer-based Severity Classification of Indonesian Public Service Complaints
+### Interchangeable Sensing Scheduling for Edge-Native Spectrum Orchestration in 5G-Advanced and 6G Networks
 
-Délcio Silva, Deffa Rahadiyan · 2026-12-31 · International journal of intelligent engineering and systems
+Sami Salih, Imadeldin Elsayed Elmutasim, Izzeldin Mohamed, Alia Al-Shidi, Ala Eldin Awouda · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22266/ijies2026.1231.03 | openalex | License cc-by-sa
+DOI 10.32604/cmc.2026.088500 | openalex | License cc-by
 
-https://doi.org/10.22266/ijies2026.1231.03
+https://www.techscience.com/cmc/online/detail/29272/TSP_CMC_88500.pdf
 
-Abstract unavailable.
+Fixed-allocation and loosely coordinated cooperative sensing are structurally inadequate for 5G-Advanced and emerging 6G networks, treating spectrum sensing and allocation as decoupled processes that cannot jointly satisfy primary-user protection, service-level agreements, and edge-native latency constraints. This paper develops an edge-native Spectrum-as-a-Service framework based on Interchangeable Spectrum Sensing Scheduling (ISSS), in which service-aware spectrum allocation is the decision variable of a single per-interval formulation at the network edge, and the allocation induces the sensing pattern and its overhead through an interchangeable exclusion rule. A formal per-interval optimization problem is formulated, and its structural properties are established analytically: a per-interval computational-complexity bound proving edge feasibility; a closed-form sensing-overhead result whose ratio to cooperative sensing vanishes asymptotically with coordination density; an exact-optimality condition for the greedy allocation, established through a matroid argument under band-symmetric valuation and service-independent regulatory eligibility; and an existence result establishing…
 
-### Agentic RAG: A Local-First Hybrid Retrieval and Source-Grounded Study Workspace
+### Medical Deepfake Detection with Multiscale Spatial Transformers and Cross-Attention
 
-Gangadhara G H, Akash Channappa Doddamani, Ganesh Naik K B, Deva Hari Krishna, M Ajay Kumar · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Fizza Bukhari, Amna Sarwar, Saira Andleeb Gillani, Asma Sattar, Maryam Bukhari, Hyungjoon Kim, Seungmin Rho · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86204 | openalex | License unknown
+DOI 10.32604/cmc.2026.088461 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86204
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_88461/TSP_CMC_88461.pdf
 
 Abstract unavailable.
 
-### A Dual-Biometric-Bound Mathematical Cryptographic Key Generation and Document Protection
+### A Geometry-Constrained Multi-View Triangulation Framework for Real-Time 3D Breathing-Zone Localization in AI-Driven Indoor Exposure Assessment
 
-Sandeep Sengupta · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Yixiang Yuan, Bin Zhang · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86072 | openalex | License unknown
+DOI 10.32604/cmc.2026.088440 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86072
+https://www.techscience.com/files/onlinefirst/2026/10.13/TSP_CMC_88440/TSP_CMC_88440.pdf
 
 Abstract unavailable.
 
-### A YOLO26-Based Real-Time Object Detection System for Automated Municipal Solid Waste Segregation
+### An Improved T-Distribution-Based Chaotic Black-Winged Kite Algorithm for Three-Dimensional Cooperative Path Planning of Multiple UAVs
 
-Janhavi Chandekar, Sayali Kohale, Palak Khonde, Prajakta Ghyar, Rihal Kalbende · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Wenli Lei, Yang Xu, Tianwu Yao, Wenlong Tao · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86070 | openalex | License unknown
+DOI 10.32604/cmc.2026.088322 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86070
+https://www.techscience.com/files/onlinefirst/2026/10.3/TSP_CMC_88322/TSP_CMC_88322.pdf
 
 Abstract unavailable.
 
-### RedFlow: A Secure Blood Supply Ecosystem with Decentralized Donor Verification and Traceability
+### Transformer-Enhanced Actor-Critic Reinforcement Learning for Simulation-Based Autonomous Spot-Welding Control of Robotic Manipulators
 
-Prajwal K. L., Mounesh H., Sania Nadaf, Sanjay Y. P., Lakshmi K C · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Amandyk Tuleshov, Balnur Kenjayeva, Akniyet Shaimardanov · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86058 | openalex | License unknown
+DOI 10.32604/cmc.2026.088246 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86058
+https://www.techscience.com/files/onlinefirst/2026/10.16/TSP_CMC_88246/TSP_CMC_88246.pdf
 
 Abstract unavailable.
 
-### Design and Implementation of Trace-It: A Fiat-Native Donation Traceability System with Asynchronous Blockchain Audit Anchoring
+### ValuChain: A Secure IoT-Blockchain Framework for Tamper Detection, Authenticity Verification, and Traceability in Smart Logistics
 
-Aaditya Singh, Aarush Jain, Aditya Sontakke, Aniket Iyer · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Bader Alharbi, Mohammed Balfaqih · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86052 | openalex | License unknown
+DOI 10.32604/cmc.2026.088106 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86052
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_88106/TSP_CMC_88106.pdf
 
 Abstract unavailable.
 
-### AI-Powered Decentralized Cyber Threat Intelligence Network Using Blockchain and Explainable AI
+### HT-FairGNN: High-Threshold Fairness for Graph Neural Networks via Soft Survival-Function Alignment
 
-M Vaishnavi, Punitha M, Sinchana Hegde, B Vihas · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Hua Tan, Zhongyi Zhai, Lingzhong Zhao, Shike Long · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86051 | openalex | License unknown
+DOI 10.32604/cmc.2026.087784 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86051
+https://www.techscience.com/files/onlinefirst/2026/10.13/TSP_CMC_87784/TSP_CMC_87784.pdf
 
 Abstract unavailable.
 
-### A Contactless Wellness Pipeline with a Controlled Study of Cross-Modal HRV Adaptation for Stress Detection
+### Path Sensitive Seed Optimization for Fuzzing via LLMs
 
-Meheer Shukla, Gopal Gawande · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Mengqi Kang, Changyou Xing, Guomin Zhang, Lihua Song · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86050 | openalex | License unknown
+DOI 10.32604/cmc.2026.087761 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86050
+https://www.techscience.com/files/onlinefirst/2026/10.3/TSP_CMC_87761/TSP_CMC_87761.pdf
 
 Abstract unavailable.
 
-### CyberShield: Advancing Digital Trust through Intelligent Scam Detection and Evidence Integrity
+### Key Recovery from Embedded Symmetric-Cipher Key Schedules via Sequential Peeling on Lagrangian Submanifolds
 
-Apoorva I U, Maruthi J, Lohith Kumar R, Gowreesha H B · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Victoria Mellor, Fahad Ahmad · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86046 | openalex | License unknown
+DOI 10.32604/cmc.2026.087642 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86046
+https://www.techscience.com/files/onlinefirst/2026/10.20/TSP_CMC_87642/TSP_CMC_87642.pdf
 
 Abstract unavailable.
 
-### Decentralized Voting System Using Ethereum Blockchain
+### VERA: Verifiable Tool-Augmented Multimodal Reasoning with Uncertainty-Guided Verification
 
-Arshiya Shaikh, Mohammadi Noorain Gadekar, Meraj Alam Khan, Meghanathasingh Hajeri, Syed Gilani Pasha · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Sahil Tripathi, Manaswi Kulahara, Zeeshan Ashraf, Khadija Parwez, Mrim M. Alnfiai, Reemiah Muneer Alotaibi · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86036 | openalex | License unknown
+DOI 10.32604/cmc.2026.087623 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86036
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_87623/TSP_CMC_87623.pdf
 
 Abstract unavailable.
 
-### Hand Gesture Controlled Light System Using Arduino UNO, Python and MediaPipe
+### Enhancing Visual SLAM in High-Dynamic Scenes via Adaptive Semantic-Geometric Fusion
 
-Aishwarya Raviraj Vedpathak, Aniket Nitin Tandale, Ranjeet Baban Patil, Abhishek Ajit Jadhav · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Jing Hao, Gaochao Yang, Baoguo Yu, Pengfei Liu · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.86006 | openalex | License unknown
+DOI 10.32604/cmc.2026.087334 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86006
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_87334/TSP_CMC_87334.pdf
 
 Abstract unavailable.
 
-### Local Criteria for Joint Continuity in Rees Quotients of Topological Ternary Semigroups
+### Towards Training-Free Long-Form Image Captioning: A Divide-and-Conquer Strategy
 
-Archana Kumari, Bharti Kumari · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Linkai Zhu, Chaofan Li, Lu Yang, Changpu Meng, Lu Liu · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.85965 | openalex | License unknown
+DOI 10.32604/cmc.2026.087313 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.85965
+https://www.techscience.com/cmc/online/detail/28370/pdf
 
 Abstract unavailable.
 
-### A Comparative Review on: Al-Powered Real-Time Multilingual Internet Voice-Calling System
+### MeshGMR: A Multi-Feature Fusion Framework with Gaussian Mixture Modeling for Robust 3D Registration
 
-Archana Ugale, Mukund Thorat, Rohit Mali, Sayali Shinde, Paritosh Shirsath · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Fan Huang, 张善卿, Can Hu, Jianfeng Lu, Li Li · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.85858 | openalex | License unknown
+DOI 10.32604/cmc.2026.087163 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.85858
+https://www.techscience.com/files/onlinefirst/2026/10.13/TSP_CMC_87163/TSP_CMC_87163.pdf
 
 Abstract unavailable.
 
-### A Comparative Review on: Intelligent Data Cleaning, Transformation and Visualization Using the AI-Powered Auto Cleanser System
+### PMV-NET: Adaptive Prototype-Guided Multi-View Metric Learning for Malware Variant Identification
 
-Archana Ugale, Krunal Kadu, Prem Chavan, Ishwari Bhorkade, Vishal Bhabad · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Tuan Nguyen Kim, Nguyen Minh Nhut Pham · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.22214/ijraset.2026.85797 | openalex | License unknown
+DOI 10.32604/cmc.2026.086991 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.85797
+https://www.techscience.com/files/onlinefirst/2026/10.12/TSP_CMC_86991/TSP_CMC_86991.pdf
 
 Abstract unavailable.
 
-### NUISS: A User-Centered Prototype for International Student Administrative Support
+### Trustworthy LLM Grounding: Semantic Synchronization and Reliability-Weighted Verification across Heterogeneous Sources
 
-Juanjuan Huang, Cuicui Li · 2026-12-31 · Venue unspecified
+Danah Algawiaz · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.17613/px901-kjq73 | openalex | License cc-by-nc-nd
+DOI 10.32604/cmc.2026.086939 | openalex | License unknown
 
-https://pub.respai.de/articles/1-1/is1-10.pdf
+https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_CMC_86939/TSP_CMC_86939.pdf
 
 Abstract unavailable.
 
-### SOAR: Smooth Online Activation Routing for Stable Neural Learning from Evolving Streams
+### Knowledge Graph Construction from Science Educational Text Passages Using LearnGraph-AI-Based Deep Language Models
 
-Sizhen Niu · 2026-12-31 · Venue unspecified
+Ayman Ahmad Alghamdi · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.17613/nzztb-q4520 | openalex | License cc-by-nc-nd
+DOI 10.32604/cmc.2026.085656 | openalex | License unknown
 
-https://pub.respai.de/articles/1-2/is2-3.pdf
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_85656/TSP_CMC_85656.pdf
 
 Abstract unavailable.
 
-### Algorithmic Justice and Responsible AI Journalism: A Comparative Communication Policy Perspective in East Asia
+### A Robust RGB Image Encryption Scheme via 3D Henon Map and DNA-Based Techniques
 
-Renxiudi Huang, Linjia Bai · 2026-12-31 · PhilPapers (PhilPapers Foundation)
+Mahwish Bano, Umair Habib, Hela Elmannai, Mohammed Alkhowaiter, Insaf Ullah · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.17613/jchtw-w2z97 | openalex | License unknown
+DOI 10.32604/cmc.2026.085563 | openalex | License unknown
 
-https://philpapers.org/archive/HUAAJA.pdf
+https://www.techscience.com/files/onlinefirst/2026/10.19/TSP_CMC_85563/TSP_CMC_85563.pdf
 
 Abstract unavailable.
 
-### Construction of an Automated Quality Control Model for Industrial Waste Gas Online Monitoring Data Based on Unsupervised Learning
+### A Closed-Loop Framework for Trustworthiness Assessment in Large Language Models
 
-Tao Lin · 2026-12-31 · PhilPapers (PhilPapers Foundation)
+Khadija Parwez, Faheem Shaukat, Faisal Alhwikem, Fawwad Hassan Jaskani, Sardar Asad Arfan Khan · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.17613/g1ft7-d9j25 | openalex | License unknown
+DOI 10.32604/cmc.2026.084743 | openalex | License unknown
 
-https://philpapers.org/archive/LINCOA-4.pdf
+https://www.techscience.com/cmc/online/detail/28734/TSP_CMC_84743.pdf
 
 Abstract unavailable.
 
-### Regulating the Frontier: Model-Level Evidence from the EU AI Act
+### Closed-Loop Edge Intelligence: A Self-Adaptive Multimodal Authentication Framework for Conversational Systems
 
-Han Li · 2026-12-31 · PhilPapers (PhilPapers Foundation)
+Wen‐Yen Lin, Ting-Feng Ho · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.17613/bqzbv-24862 | openalex | License unknown
+DOI 10.32604/cmc.2026.083113 | openalex | License unknown
 
-https://philpapers.org/archive/LIRTFO.pdf
+https://www.techscience.com/files/onlinefirst/2026/10.21/TSP_CMC_83113/TSP_CMC_83113.pdf
 
 Abstract unavailable.
 
-### HF-CAM: A Hard Prototype Anchored Concept Activation Mapping for Interpretable Deep Learning
+### Performance-Centric Optimization of Human-Computer Interaction Systems Using Migrant Trainer Algorithm for Enhanced User Experience
 
-Yuan Liu · 2026-12-31 · PhilPapers (PhilPapers Foundation)
+Asma Aldrees, Majed Alsanea, Vladimir Simic, Mohd Anjum, Sana Shahab, Dragan Pamucar · 2027-01-01 · Computers, Materials &amp; Continua
 
-DOI 10.17613/bbkgt-6jj79 | openalex | License unknown
+DOI 10.32604/cmc.2026.083111 | openalex | License unknown
 
-https://philpapers.org/archive/LIUHAH.pdf
+https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_83111/TSP_CMC_83111.pdf
 
 Abstract unavailable.
 
-### The Sociolinguistics of Machine Identity: LLM Personality and Ideology Propagation
+### Few-shot semantic segmentation of UAV imagery for plant conservation: A systematic comparison of foundation models for Euphorbia resinifera mapping
 
-Guangni Li · 2026-12-31 · Venue unspecified
+Ilias Jennaoui, El Mostafa Bachaoui, Abderrahmane El Ghmari, Mohamed Biniz, Abderrazak El Harti, Mostafa Bousbaa, Imad El-Jamaoui, Yazini Ayoub et al. · 2027-01-01 · DYSONA – Applied Science
 
-DOI 10.17613/90v07-0pa54 | openalex | License cc-by-nc-nd
+DOI 10.30493/das.2026.012110 | openalex | License cc-by
 
-https://pub.respai.de/articles/1-2/is2-4.pdf
+https://applied.dysona.org/data/pdf/Few-shot%20semantic%20segmentation%20of%20UAV%20imagery%20for%20plant%20conservation%20A%20systematic%20comparison%20of%20foundation%20models%20for%20Euphorbia%20resinifera%20mapping.pdf
 
-Abstract unavailable.
+Deep learning has transformed vegetation mapping from UAV imagery, yet state-of-the-art segmentation models require hundreds to thousands of expertly annotated images, creating prohibitive labor costs for conservation applications targeting endangered flora. This study addresses this bottleneck by systematically comparing three foundation models namely: DINOv2 (self-supervised), SegGPT (supervised), and SAM (promptable), for binary segmentation of Euphorbia resinifera, an endemic Moroccan succulent of conservation concern, using patches extracted from a single annotated UAV orthomosaic. A single-image training framework is presented where spatial diversity within one high-resolution orthomosaic substitutes for diversity across multiple images, combined with sliding window inference with vote-based fusion for full-resolution deployment. SegGPT achieved 83.74±2.55% mean IoU across 20 spatially independent test images spanning a 10.5-fold vegetation density gradient (2.01 to 21.11% coverage), outperforming DINOv2 (78.09±6.63%) and SAM (47.03±20.64%). The observed collapse in SAM’s performance, despite billion-mask pretraining, can be attributed to its architectural constraints.…
 
-### The Effectiveness of Digital Drawing Video Tutorials as Instructional Media
+### Becoming the catalyst: Virtual embodiment, interaction, and gaze in enactive learning of biochemical mechanisms
 
-Savira Damayanti, Dwi Widjarnako, Muh Fakhrihul Na'am · 2026-12-31 · Journal of Vocational and Career Education
+Prajakt Pande, Morten Erik Moeller, Biljana Mojsoska · 2027-01-01 · RUCforsk (Roskilde University)
 
-DOI 10.15294/jvce.v11i2.45431 | openalex | License cc-by
+DOI 10.30191/ets.202707_30(3).rp02 | openalex | License cc-by-nc-nd
 
-https://journal.unnes.ac.id/journals/jvce/article/download/45431/8668
+https://rucforsk.ruc.dk/ws/files/129332987/ETS_30_3_RP02.pdf
 
-Students have difficulty understanding the complex techniques of digital drawing without a clear and interactive visual guide. Video tutorials as media are an alternative solution that can provide the visualization in step-by-step and learning flexibility in accordance with students' individual learning pace. This study aims to analyze the effectiveness of video tutorials for using Adobe Illustrator as instructional media. The study used a quasi-experimental design. The subjects of the study were 11th-grade students majoring in Fashion Design at SMK Islam Sudirman 1 Ambarawa, consisting of two classes: XI Tabus 1 with 30 students and X Tabus 2 with 30 students. The techniques for collecting data were a validation sheet from media and material experts, a digital drawing skill test (posttest), and student and teacher questionnaires. Data were analyzed using descriptive statistics and an independent sample t-test to measure the effectiveness of the media. The results of the effectiveness test showed a significant difference in student skills between the experimental and control groups, as reflected in the mean posttest score. The statistical test showed a significance value [0.000]…
+Abstract unavailable.
 
-### ANALYSIS OF GEOMETRIC ACCURACY OF GAOFEN-7 SATELLITE SCENES
+### Cyber security audit in critical infrastructures of the health sector using NIST CSF and OCTAVE Frameworks
 
-Krzysztof Szczepański, Krzysztof Bakuła · 2026-12-31 · Archives of Photogrammetry Cartography and Remote Sensing
+Marco Fabricio Latacumba-Farinango, Fabián Cuzme-Rodríguez, Mauricio Domínguez-Limaico, Henry Farinango-Endara · 2027-01-01 · Revista Facultad de Ingeniería Universidad de Antioquia
 
-DOI 10.14681/apcrs-2025-002 | openalex | License unknown
+DOI 10.17533/udea.redin.20260201 | openalex | License cc-by-nc-sa
 
-https://doi.org/10.14681/apcrs-2025-002
+https://revistas.udea.edu.co/index.php/ingenieria/article/download/359981/20820880
 
 Abstract unavailable.

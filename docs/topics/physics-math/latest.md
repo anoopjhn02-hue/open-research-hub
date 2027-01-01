@@ -1,1001 +1,1001 @@
 # Physics Math
 
-### Kissing Number of Codes: A Survey
+### On putative self-similarity for incompressible 3D Euler
 
-Yi Liu, Wei Kuang Cheng, Olivier Rioul, Sylvain Guilley, Patrick Solé · 2026-12-31 · Galois Journal of Algebra
+Peter Constantin, Mihaela Ignatova, Vlad C. Vicol · 2027-01-01 · Courant Journal of Pure and Applied Mathematics
 
-DOI 10.65908/gja.2026.8375.1020 | openalex | License unknown
+DOI 10.2140/courant.2027.1.1 | openalex | License unknown
 
-https://gja.intrasci.net/article_25199_8c7228219b23699f256dea45ba5cdf13.pdf
-
-Abstract unavailable.
-
-### Practical Research on the Synergy of CV/DV Quantum Key Distribution and Physical-Layer Security: Device Defect Tolerance, Optical-Fiber Chaotic Keys, and QNSC Synchronized Scheduling
-
-Zhihai Zhao · 2026-12-31 · CPS Digital Library - Series of Conferences
-
-DOI unavailable | openalex | License cc-by-nc-nd
-
-https://seriesofconference.com/index.php/SCJ/article/view/849
+https://msp.org/courant/2027/1-1/courant-v1-n1-p01-s.pdf
 
 Abstract unavailable.
 
-### The Evolution of Automotive LiDAR Technology: A Comprehensive Review
+### Statistical Inference For Ultrahigh Dimensional Location Parameter Based On Spatial Median
 
-Zichen Xu · 2026-12-31 · CPS Digital Library - Series of Conferences
+Guanghui Cheng, Liuhua Peng, Changliang Zou · 2027-01-01 · Statistica Sinica
 
-DOI unavailable | openalex | License cc-by-nc-nd
+DOI 10.5705/ss.202023.0242 | openalex | License unknown
 
-https://seriesofconference.com/index.php/SCJ/article/view/826
-
-Abstract unavailable.
-
-### Distributions Modulo One of Slowly Varying Functions of Primes
-
-Arno Berger, Matthew Jamie Liu · 2026-12-31 · Uniform distribution theory
-
-DOI 10.66833/udt-2026-0008 | openalex | License unknown
-
-https://cervantes.erdospublish.org/archive/2026/udt.2026.21.openvl/UDT.2026.1.00008/distributions-modulo-one-of-slowly-varying-functions-of-primes.pdf
+http://dx.doi.org/10.5705/ss.202023.0242
 
 Abstract unavailable.
 
-### Chronological Synthesis of the Vālmīki Rāmāyaṇa: Reconciling Solar Expiry Limits with Lunar Phase Drift via the Continuous-Glide Mechanics of the Vedāṅga Jyotiṣa
+### Spatial-Sign Based Maxsum Test for High Dimensional Location Parameters
 
-Ravi Prakash Arya · 2026-12-31 · Vedic Science
+Jixuan Liu, Long Feng, Ping Zhao, Zhaojun Wang · 2027-01-01 · Statistica Sinica
 
-DOI 10.66718/vsj.v28.i4.09 | openalex | License cc-by
+DOI 10.5705/ss.202024.0051 | openalex | License unknown
 
-https://www.vedicscience.net/_downloads/ae79b589da3891fe6cf0e07fb8347c70
-
-A major challenge in ancient Indian chronology is reconciling the textual data of the Vālmīki Rāmāyaṇa regarding Prince Rāma’s return from exile with modern cultural traditions. The text logs his return on the Pañcamī Tithi exactly upon completing a 14-year decree (Yuddha Kāṇḍa 124.1), traditionally calculated as the spring month of Caitra. Conversely, pan-Indian tradition commemorates his return during the autumn month of Kārtika (Diwali). This paper resolves this discrepancy by demonstrating that the Vālmīki Rāmāyaṇa preserves an ancient astronomical layer matching the continuous-glide, non-repetitive intercalary mechanics of the Vedāṅga Jyotiṣa. By treating intercalary months (Adhimāsas) as nameless numerical runtime blocks rather than hard seasonal resets, the standard 12 lunar month names naturally drift against the solar cycle. Mathematical modeling shows that over 14 solar years (168 solar months), the lunar calendar accumulates exactly 152.32 days (~5.15 lunar months) of retrograde drift. Consequently, when the absolute solar decree expires at the initialization of Solar Month 169, the corresponding lunar position has shifted down the zodiac wheel to land precisely on the…
-
-### Principles of the Quantum World: The Vaiśeṣika Categories as an Ontology for Quanta, Composition, and Persistence
-
-Satinder Singh Malik · 2026-12-31 · Vedic Science
-
-DOI 10.66718/vsj.v28.i4.05 | openalex | License cc-by
-
-https://www.vedicscience.net/_downloads/0ee53d7b6471bd20c79a9d11e6886ac3
-
-The six categories of the Vaiśeṣika Sūtra of Kaṇāda, substance, attribute, action, generality, particularity and inherence, are used as a comparative ontology for quantum theory. Twelve principles are taken from sūtras of the critical edition, each paired with established physics and with the finding that would count against the reading as distinct from the physics. They include a substrate with measurable properties; one rule of potentiality, neither attribute nor action (the Born rule, the same for every kind); a least measure that is eternal while its bearers are created and destroyed; composition by number, magnitude and arrangement, checked for hydrogen to 1 × 10 !"" u; persistence in three tiers; inheritance of attributes in two classes, those carried through every process and those that heat produces anew, matched to gauge charges and to the thermally violated baryon and lepton numbers; number relative to a counting; and inherence as non-separability. The categories place six interpretations of quantum theory side by side and decide one disputed question: in Bohmian mechanics the universal wave function cannot be a substance. The formation of five particles is set out as a…
-
-### The Layered Sky: Archaeo-Astronomical Stratigraphy, Maga Redactions, and the Dual Identity of Varāhamihira
-
-Ravi Prakash Arya · 2026-12-31 · Vedic Science
-
-DOI 10.66718/vsj.v28.i4.01 | openalex | License cc-by
-
-https://www.vedicscience.net/_downloads/08228ae674df41edf22ed500fa231b22
-
-This paper addresses the long-standing chronological paradox in Indian historiography regarding the polymath Varāhamihira. While mainstream Western Indology fixes his era uniformly to the 6th Century CE (c. 505 CE), objective astronomical calculations of the solstitial coordinates recorded in the Bṛhat Saṃhitā and Pañcasiddhāntikā point to an empirical observational epoch of 639 BCE . Conversely, the text's linguistic layers, temple architecture codes, and the heavy presence of Greek horoscopic loanwords in the Bṛhat Jātaka belong to the post-Alexandrian 6th Century CE. This paper resolves this 1,140-year contradiction by demonstrating that the texts are "living manuals." The pristine mathematical core belongs to Varāhamihira I (639 BCE) , which was later systematically redacted, updated, and expanded during the post-Gupta era by Varāhamihira II , a brilliant solar priest of the Maga Brāhmaṇa lineage who used the ancient astronomic.
-
-### Perspectives on Cryptographically Relevant Quantum Computing: Integer Factoring, Discrete Logarithm Problems
-
-C. E. Veni Madhavan · 2026-12-31 · Galois Journal of Algebra
-
-DOI 10.65908/gja.2026.8668.1078 | openalex | License cc-by
-
-https://gja.intrasci.net/article_25236_78ea22b6de9c90b6baaa8328518c05c8.pdf
-
-We present our perspectives on the current status of, integer factoring and discrete logarithm, algorithms underlying the strength of classical public-key cryptography protocols used in key-exchange, encryption and digital signatures. We present an expository overview of the algebraic, number-theoretic and algorithmic principles behind the canonical, powerful algorithms used in the factoring of large, composite RSA modulii. These cover the two main ideas of group order based methods, and quadratic congruence based methods. We provide the resource estimates for the record breaking factoring based on the general number field sieve. Next we present an overview of the algorithmic theory of quantum computation behind, the polynomial time Shor's quantum algorithm for, period finding in hidden subgroup structure problems. This algorithm has played a key role in advancing post-quantum cryptography, and also in the exciting, contemporary developments in quantum computing, networking, sensing, and materials science as a whole. Latest advances in quantum computing rest on a variety of physics, engineering, algorithms, compilation, hardware, software techniques. There are several tradeoffs…
-
-### Codeword Error Probability of Multiple-Burst-Error-Correcting Codes on Fritchman Channel
-
-Achal Agarwal, Pankaj Kumar Das · 2026-12-31 · Galois Journal of Algebra
-
-DOI 10.65908/gja.2026.8625.1071 | openalex | License cc-by
-
-https://gja.intrasci.net/article_25237_0d6c3328aca8283a680588b4b4ea566e.pdf
-
-In this paper, we present the performance of codes correcting m-repeated bursts of length b (fixed) on a 3-state Fritchman channel having two good states and one bad state. We evaluate the codeword error probability of such codes on the Fritchman channel and compare them with the other multiple burst error correcting codes considering different burst length and code length. Additionally, the computational complexity of codeword error probability is also discussed.
-
-### Reciprocal Complementary Distance Eigenvalues and Energy of Some Classes of Graphs
-
-Kuruba Ashoka, Bolle Parvathalu · 2026-12-31 · Galois Journal of Algebra
-
-DOI 10.65908/gja.2026.8511.1045 | openalex | License cc-by
-
-https://gja.intrasci.net/article_25235_9d42d7587d22e1d36d009e89d4a2de98.pdf
-
-For a graph Γ that is connected, the RCD-eigenvalues are defined as the eigenvalues of its reciprocal complementary distance matrix RCD(Γ). The sum of the absolute values of these eigenvalues is called the RCD-energy, denoted by ℰRCD(Γ). Two connected graphs of the same order with equal RCD-energy are said to be RCD-equienergetic. In this work, we study the RCD-spectra of l-fold and strong l-fold graphs. We establish relationships between the RCD-energies of the l-fold graphs and strong l-fold graphs concerning the RCD-energy of the original graph Γ. Notably, the RCD-energy of these graph types exhibits dependence on the diameter of the original graph involved. Furthermore, we present instances of graphs that demonstrate equienergetic properties concerning the adjacency and reciprocal complementary distance matrices.
-
-### On the number of roots of linearised polynomial and classes of cubic Boolean functions with good nonlinearity of order two
-
-Ruchi Telang Gode · 2026-12-31 · Galois Journal of Algebra
-
-DOI 10.65908/gja.2026.8506.1042 | openalex | License cc-by
-
-https://gja.intrasci.net/article_25239_c8abeb065f097f73f7d1cecb33ed6da7.pdf
-
-It is widely recognised that determining a precise lower bound for the nonlinearity of order two for a general class of cubic monomial Boolean functions is a challenging problem. This paper explores for a given integer n ≥ 4, some values of integers s, t where n &gt; s &gt; t ≥ 1 for which cubic monomial Boolean functions having the form Tr1n(μx2s+2t+1), μ ∈ 𝔽2n* possess sharper lower bounds on their nonlinearity of order two. The functions obtained are worth considering for securing symmetric cryptosystems against various quadratic approximation attacks and fast algebraic attacks. The paper also explicitly characterises the parameter configurations (n, s, t, μ) under which the first-order derivative of the function Tr1n(μx2s+2t+1) collapses into an affine mapping. In addition, it is shown that the subclass given by the form Tr13t(μx22t+2t+1) has zero nonlinearity of order two when μ ∈ 𝔽23t* satisfies the condition μ22t + μ2t + μ = 0.
-
-### Constant dimension subspace codes via echelon-Ferrers linkage construction
-
-Ramesh Kumar, Sheo Kumar Singh · 2026-12-31 · Galois Journal of Algebra
-
-DOI 10.65908/gja.2026.8503.1041 | openalex | License cc-by
-
-https://gja.intrasci.net/article_25158_856821bd2b5bc9082efb1f81f17ea132.pdf
-
-The construction of (n, d, k)q constant dimension subspace codes (CDCs) of the maximum possible size over 𝔽q is a basic problem in subspace coding. The echelon-Ferrers construction is one of the most adaptable and efficient methods for creating large CDCs across a wide range of parameters n, d, k, and q. This study presents a combination of the linkage and echelon–Ferrers constructions, utilizing suitable identifying vectors to generate 35 new CDCs with relatively larger sizes for d = 4 and k = 3. Consequently, new and improved lower bounds for several Aq(n, d, k) are established, exceeding prior best-known results.
-
-### Codes of length 18 over Non-Abelian Groups
-
-Sudesh Sehrawat, Manju Pruthi · 2026-12-31 · Galois Journal of Algebra
-
-DOI 10.65908/gja.2026.8489.1038 | openalex | License unknown
-
-https://gja.intrasci.net/article_25196_caf086cb95d6a70f6a0fda05f4e9cc97.pdf
+https://doi.org/10.5705/ss.202024.0051
 
 Abstract unavailable.
 
-### On Additive and Non-Additive Entropies of Continuous Random Variables
+### Positivity of tangent sheaves of projective varieties: The structure of MRC fibrations
 
-Himanshu Bhatt, Dhiraj Kumar Singh · 2026-12-31 · Galois Journal of Algebra
+Masataka Iwai, Shin-ichi Matsumura, Guolei Zhong · 2027-01-01 · Algebraic geometry
 
-DOI 10.65908/gja.2026.8407.1024 | openalex | License cc-by
+DOI 10.14231/ag-2027-004 | openalex | License cc-by
 
-https://gja.intrasci.net/article_25155_2ad3359808b5f313661461e2ed10cc06.pdf
+https://doi.org/10.14231/ag-2027-004
 
-This paper investigates the maximization of the Havrda-Charvat α-entropy for continuous random variables under various constraints. A general form of the probability density function that maximizes this entropy subject to a set of moment constraints is derived. This solution is then applied to three fundamental cases. For a random variable on a finite interval, the entropy is maximized by the uniform distribution. For a non-negative random variable with a specified mean, the maximizing distribution is shown to be a Pareto Type II (Lomax) distribution, valid for the entropy order 1/2 &lt; α &lt; 1. Finally, for a random variable with a specified second moment, the maximum entropy distribution is a scaled Student's t-distribution, which holds for 1/3 &lt; α &lt; 1. The explicit forms of the maximizing distributions and the corresponding maximum entropy values are presented for each scenario, extending the principle of maximum entropy to this generalized framework.
+In this paper, we extend the structure theorems for smooth projective varieties with nef tangent bundle to projective klt varieties whose tangent sheaf is either positively curved or almost nef. Specifically, we show that such a variety X, up to a finite quasiétale cover, admits a rationally connected fibration X → A onto an abelian variety A. For the proof, we develop the theory of positivity of coherent sheaves on projective varieties. As applications, we establish some relations between the geometric properties and positivity of tangent sheaves.
 
-### Regularizing and Solving the Navier-Stokes Equations via Elmas’s Theory of Thermodynamics (The Fifth Law): A Vectorial Momentum-Entropy Coupling Approach for Turbulent and Non-Newtonian Flows
+### Statistical Inference for Local Granger Causality
 
-Emin Taner ELMAS · 2026-12-31 · Journal of Material Sciences and Engineering Technology
+Yan Liu, Masanobu Taniguchi, Hernando C. Ombao · 2027-01-01 · Statistica Sinica
 
-DOI 10.61440/jmset.2026.v4.126 | openalex | License cc-by
+DOI 10.5705/ss.202023.0317 | openalex | License unknown
 
-https://doi.org/10.61440/jmset.2026.v4.126
-
-The three-dimensional incompressible Navier-Stokes equations remain one of the most formidable unsolved problems in mathematical physics, primarily due to the uncontrolled nonlinear energy cascade generated by the convective acceleration term (u · ∇) u at high Reynolds numbers, which raises the risk of finite-time singularities (blow-up) and mathematical non-uniqueness. Traditional formulations rely on scalar viscosity and classical equilibrium thermodynamics, failing to account for the directional, multi-scale entropy generation occurring within turbulent eddies and non-Newtonian boundary layers. This paper proposes a novel thermodynamic regularization and solution framework by coupling the classical Navier-Stokes momentum equations with ELMAS’s Theory of Thermodynamics (the proposed Fifth Law). By decomposing total fluid energy (Et = Ep + En + Ec) and mass (Mt = Mp + Mn + Mc) into constructive (positive), dissipative (negative), and homeostatic (neutral) vectorial states, this approach introduces an ELMAS Vectorial Feedback Force (F_ ev) directly into the momentum conservation equation. We derive the thermodynamic link between F_ev and local volumetric entropy generation…
-
-### Adaptive competition in social influence: a dynamical systems approach
-
-Rodrigo Gutiérrez, Claudia Rojas Andías, Francisca Tapia-Donoso, Gerard Olivar · 2026-12-31 · Revista de modelamiento matemático de sistemas biológicos
-
-DOI 10.58560/rmmsb.v06.e.026.03 | openalex | License unknown
-
-https://revistammsb.utem.cl/wp-content/uploads/sites/27/2026/07/MMSB-2026-Adaptive-competition.pdf
+https://doi.org/10.5705/ss.202023.0317
 
 Abstract unavailable.
 
-### Parametric Predictive Bootstrap for Right-Censored Data
+### ACC for foliated log canonical thresholds
 
-Abdulrahman M. A. Aldawsari · 2026-12-31 · Mathematical sciences
+Yenan Chen · 2027-01-01 · Algebraic geometry
 
-DOI 10.57647/p85005.0091.mathsci | openalex | License cc-by
+DOI 10.14231/ag-2027-003 | openalex | License cc-by
 
-https://doi.org/10.57647/p85005.0091.mathsci
+https://doi.org/10.14231/ag-2027-003
 
-Bootstrap methods are broadly applied in statistical practice because they are easy to implement and can provide reliable inferential performance. This paper introduces the parametric predictive bootstrap for right-censored data, a fully parametric procedure designed for predictive inference. We evaluate this method across scenarios commonly employed to assess bootstrap methods for right-censored data to examine its predictive performance. The proposed method is assessed in comparison with alternative bootstrap procedures on the basis of the coverage probabilities of prediction intervals. We also investigate a coverage accuracy using a global criterion and employ a chi-squared goodness of fit test to evaluate its performance. Simulation results show that the proposed method achieves reliable predictive inference, consistent with its explicitly predictive design.
+It is known that the set of log canonical thresholds (lcts) on any varieties with fixed dimension satisfies the ascending chain condition. Inspired by the foliated minimal model program, it is intriguing to study the foliated version of lcts and ask whether they have the analogous property. We give an affirmative answer in the case of surfaces and threefolds.
 
-### Spline Collocation Method of Lines for Solution of Linear and Nonlinear Parabolic and Hyperbolic Differential Equations with Nonlocal Boundary Conditions
+### Empirical Bayes Estimation with Side Information: A Nonparametric Integrative Tweedie Approach
 
-Iman Aparnak, Mojtaba Nazari, Nozar Safaei · 2026-12-31 · Mathematical sciences
+Jiajun Luo, Trambak Banerjee, Gourab Mukherjee, Wenguang Sun · 2027-01-01 · Statistica Sinica
 
-DOI 10.57647/p85005.0073.mathsci | openalex | License cc-by
+DOI 10.5705/ss.202024.0063 | openalex | License unknown
 
-https://doi.org/10.57647/p85005.0073.mathsci
-
-In this paper, we consider the problem of solving the one-dimensional linear and nonlinear parabolic and hyperbolic partial differential equations subject to given initial and non-local boundary conditions. The approximate solution is found using the method of lines (MOL). The MOL converts a partial differential equation to a system of ordinary differential equations. The partial derivatives with respect to the space variable are discretized by spline collocation method. Numerical results are presented to compare the method of this paper with some existing methods.
-
-### On Interpolative Boyd-Wong and Matkowski Type Contractions in n-Banach Spaces
-
-Jawad Ettayb · 2026-12-31 · OICC Press Journals
-
-DOI 10.57647/maca.2026.0804.21 | openalex | License cc-by
-
-https://doi.org/10.57647/maca.2026.0804.21
-
-In this paper, we demonstrate a fixed point theorem for generalized weakly contraceptive mappings on a nonempty,closed and bounded subset with respect to n linearly independent vectors in an n-Banach space which is a generalization of a Banach contraction mapping principle. On the other hand, we introduce interpolate Boyd-Wong and Matkowski type contractions on nonempty, closed and bounded subsets with respect ton linearly independent vectors in an n-Banach space. In particular, we prove the existence of a fixed point of such mappings in nonempty, closed and bounded subsets with respect to n linearly independent vectors in an n-Banach space.
-
-### The Role of Technology in Statistical System and Education
-
-DS Hooda, Manju Rani · 2026-12-31 · Journal of Artificial Intelligence &amp; Cloud Computing
-
-DOI 10.47363/jaicc/2026(5)547 | openalex | License cc-by
-
-https://srcpublishers.com/ai-cloud-computing/article/download/8819/9147/32456
-
-In the present paper, a brief account of Statistical System and education at various levels in India is provided. The role of technology for effective teaching and learning statistics at different levels is described. In the end some suggestions and future strategies for improvement in statistics education in developing countries particularly in India, are discussed in detail.
-
-### Conformable Fractional Modeling and Stability Analysis of RLC Electrical Circuits
-
-Mohammad Al Masalmeh, Jinendrika Weliwita · 2026-12-31 · International Journal on Engineering, Science and Technology
-
-DOI 10.46328/ijonest.8740 | openalex | License cc-by-nc-sa
-
-https://ijonest.net/index.php/ijonest/article/download/8740/3254
+https://doi.org/10.5705/ss.202024.0063
 
 Abstract unavailable.
 
-### Dynamical Evolution of Bianchi Type-I Cosmological Models with a Varying Planck Constant in Entangled Relativity
+### Estimation of Subsidiary Performance Metrics under Optimal Policies
 
-Muhammad Imran, Husnain Raza, Muhammad Usman Anwar, Fiaz Hussain · 2026-12-31 · Journal of Business and Social Review in Emerging Economies
+Zhaoqi Li, Houssam Nassif, Alex R. Luedtke · 2027-01-01 · Statistica Sinica
 
-DOI 10.26710/jbsee.v12i4.4186 | openalex | License cc-by-nc
+DOI 10.5705/ss.202024.0013 | openalex | License unknown
 
-https://doi.org/10.26710/jbsee.v12i4.4186
-
-Abstract unavailable.
-
-### Super Metric Spaces and Fixed Point Results using (E.A) and (CLRP) Properties
-
-Shalu Hooda, Rajesh Kumar · 2026-12-31 · Journal of Computational Mathematica
-
-DOI 10.26524/cm246 | openalex | License cc-by
-
-https://shcpub.in/index.php/cm/article/download/500/285
-
-In this article, we established the common fixed point results by using property (E.A) and (CLRP) property in the framework of Super metric spaces. The obtained results extend several well-defined findings in classical metric spaces to the more general setting of Super metric spaces. Furthermore, suitable example is provided to demonstrate the effectiveness and applicability of the proposed results.
-
-### Fixed Point Results for Generalized Rational Type (ϑ, ψ,ϕ)-Weak Contractive Mappings in b-Metric Spaces with Application
-
-Poonam T, Rajesh Kumar AS · 2026-12-31 · Journal of Computational Mathematica
-
-DOI 10.26524/cm245 | openalex | License cc-by
-
-https://doi.org/10.26524/cm245
-
-This problem concentrates on existence and uniqueness of common fixed point for two pairs of self mappings gratify broad rational type (ϑ,ψ,ϕ)- weak contractive axiom in the framework of b-Metric Space. The pairs of mappings are weakly compatible and one pair is α- admissible w.r.t. the other. Our results broad and improve some well known results in the literature. As an application of our result, we shall discuss the existence of common solution of integral equations.
-
-### Integral Criteria for Oscillation of Second Order Nonlinear Differential Equation with Mixed Neutral Effects and Damping
-
-G. Prabu, R. Sakthivel · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
-
-DOI 10.22214/ijraset.2026.86469 | openalex | License unknown
-
-https://doi.org/10.22214/ijraset.2026.86469
+https://doi.org/10.5705/ss.202024.0013
 
 Abstract unavailable.
 
-### Nomarski Interferometry Principles Instrumentation and Applications in Modern Optical Microscopy
+### A Locally Adaptive Algorithm for Multiple Testing with Network Structure
 
-Muhammad Arif Bin Jalil, Abubakar Sahabi · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Ziyi Liang, T. Tony Cai, Wenguang Sun, Yin Xia · 2027-01-01 · Statistica Sinica
 
-DOI 10.22214/ijraset.2026.86444 | openalex | License unknown
+DOI 10.5705/ss.202024.0002 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86444
-
-Abstract unavailable.
-
-### The Michelson-Morley Experiment and Its Critics: Measurement, Reanalysis, and the Limits of Inference
-
-maysam Qasim KAITTAN, Emad Ali Al-Helaly, Israa Jameel Muhsin · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
-
-DOI 10.22214/ijraset.2026.86386 | openalex | License unknown
-
-https://doi.org/10.22214/ijraset.2026.86386
+https://doi.org/10.5705/ss.202024.0002
 
 Abstract unavailable.
 
-### Single-Loop Kolams as Spanning Trees: A Verified Graph-Theoretic Framework for Generating and Teaching the Tamil Sikku Kolam
+### Semi-supervised Regression Analysis with Model Misspecification and High-dimensional Data
 
-Lingayya Hiremath, Harsh Patel, Ian Jem, Ishan Kumar · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Ye Tian, Peng Wu, Zhiqiang Tan · 2027-01-01 · Statistica Sinica
 
-DOI 10.22214/ijraset.2026.86363 | openalex | License unknown
+DOI 10.5705/ss.202024.0261 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86363
-
-Abstract unavailable.
-
-### Calculus: A Comprehensive Review of Fundamental Concepts, Mathematical Principles, and Engineering Applications
-
-Akshaya Velagapudi, Arav Doshi · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
-
-DOI 10.22214/ijraset.2026.86306 | openalex | License unknown
-
-https://doi.org/10.22214/ijraset.2026.86306
+https://doi.org/10.5705/ss.202024.0261
 
 Abstract unavailable.
 
-### Gabor Holography and Its Applications in Digital Wavefront Reconstruction and Advanced Optical Imaging
+### Virasoro constraints and representations for quiver moduli spaces
 
-Muhammad Arif Bin Jalil, Abubakar Sahabi · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Woonam Lim, Miguel Moreira · 2027-01-01 · Algebraic geometry
 
-DOI 10.22214/ijraset.2026.86294 | openalex | License unknown
+DOI 10.14231/ag-2027-001 | openalex | License cc-by
 
-https://doi.org/10.22214/ijraset.2026.86294
+https://doi.org/10.14231/ag-2027-001
 
-Abstract unavailable.
+We study the Virasoro constraints for moduli spaces of representations of quivers with relations by Joyce's vertex algebras. Using the framed Virasoro constraints, we construct a representation of half of the Virasoro algebra on the cohomology of moduli stacks of quiver representations under a smoothness assumption. By exploiting the non-commutative nature of the Virasoro operators, we apply our theory for quivers to del Pezzo surfaces using exceptional collections. In particular, the Virasoro constraints and representations are proven for moduli of sheaves on P 2 , P 1 × P 1 and Bl pt (P 2 ). Lastly, we unravel the Virasoro constraints for Grassmannians in terms of symmetric polynomials and Hecke operators.
 
-### Predictive Validation Governance Framework (PVGF): A Held-Out Criterion for Accepting Model Modifications in Computational Biology
+### EOM-fpCCSD: an accurate alternative to EOM-CCSD for doubly excited and charge-transfer states
 
-Joy Kumar Roy · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Katharina Bogusławski, Paweł Tecmer · 2027-01-01 · Faraday Discussions
 
-DOI 10.22214/ijraset.2026.86221 | openalex | License unknown
+DOI 10.1039/d6fd00062b | openalex | License cc-by
 
-https://doi.org/10.22214/ijraset.2026.86221
+https://arxiv.org/pdf/2604.13009
 
-Abstract unavailable.
+We introduce a new equation-of-motion coupled-cluster method based on a pair coupled-cluster doubles (pCCD) reference, termed frozen-pair EOM-CCSD (EOM-fpCCSD). This approach combines the computational efficiency of the pCCD ansatz with a dynamical correlation correction, enabling a reliable description of electronically excited states within the EOM framework. The method has been implemented in the open-source PyBEST software package. Its performance is systematically benchmarked against standard EOM-CCSD and its pair-tailored variant (EOM-ptCCSD), using both canonical Hartree-Fock and pCCD natural orbitals. For charge-transfer (CT) excitations taken from the QUEST database, EOM-fpCCSD yields excitation energies very close to those of EOM-CCSD, outperforming EOM-ptCCSD, as well as to the theoretical best estimates (TBEs). Working within the localized pCCD natural orbital basis allows us to determine the directed CT character, which quantifies the directed charge flow from one molecular domain to another. Numerical results show that EOM-fpCCSD, EOM-CCSD, and EOM-ptCCSD provide nearly identical descriptions of the directed CT character, despite changes in excitation energies. The…
 
-### About the Bounds of Operators in Spline Approximation
+### Large Dimensional Spearman's Rank Correlation Matrices: The Central Limit Theorem and Its Applications
 
-Karun Lata Shukla · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Hantao Chen, Cheng Wang · 2027-01-01 · Statistica Sinica
 
-DOI 10.22214/ijraset.2026.86149 | openalex | License unknown
+DOI 10.5705/ss.202024.0395 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.86149
-
-Abstract unavailable.
-
-### Development of a New Interval-Valued Hesitant Fuzzy Number and Its Application to Fully Hesitant Fuzzy Linear Programming
-
-Sukhpreet Kaur Sidhu · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
-
-DOI 10.22214/ijraset.2026.86145 | openalex | License unknown
-
-https://doi.org/10.22214/ijraset.2026.86145
+https://doi.org/10.5705/ss.202024.0395
 
 Abstract unavailable.
 
-### Convergence Conditions in Cone Optimization: A Study on Usability of its Unifying Features
+### Estimating Covariance Matrices at Different Levels in Repeated Measurements
 
-Jaya Bhushan, Md. Mushtaque Khan · 2026-12-31 · International Journal for Research in Applied Science and Engineering Technology
+Sunpeng Duan, Guo Yu, Juntao Duan, Yuedong Wang · 2027-01-01 · Statistica Sinica
 
-DOI 10.22214/ijraset.2026.85966 | openalex | License unknown
+DOI 10.5705/ss.202024.0279 | openalex | License unknown
 
-https://doi.org/10.22214/ijraset.2026.85966
-
-Abstract unavailable.
-
-### Reinterpreting the puzzling properties of z&gt;6 galaxies within a variable initial mass function framework.
-
-Fabio Fontanot, Gabriella De Lucia, Lizhi Xie, Stefano Zibetti, Francesco La Barbera, Sebastiano Cantarella, Michaela Hirschmann, S. Charlot et al. · 2026-12-30 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202659965 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202659965
-
-Recent results from the James Webb Space Telescope (JWST) report space densities for bright and massive galaxies at z&gt;7 that far exceed expectations of theoretical models of galaxy formation, prompting a revision of our understanding of the physical processes leading to the assembly of the first luminous structures. In this work we present predictions from a realization of the GAlaxy Evolution and Assembly ( model, which implements a prescription for a variable stellar initial mass function (IMF). This prescription is inspired by high-resolution numerical simulations that account for the role of cosmic rays (CRs) as regulators of the star formation rate (SFR) in giant molecular clouds. In our approach, the SFR density is assumed to be a proxy for the CR density, providing a link between the IMF shape and the predicted physical conditions of the star-forming interstellar medium. Our results show that, in our model framework, assuming such a variable IMF reproduces several properties of the z&gt;6 galaxy population, with no further modification of the feedback model, including their UV luminosity functions up to z∼13 (assuming intrinsic, dust-free magnitudes). In order to compare…
-
-### Two-population model of type Ia supernovae and their associations with host galaxies in ZTF DR2
-
-Radosław Wojtak, Lucas Hallgren, Jens Hjorth · 2026-12-30 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202661599 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202661599
-
-We constrained type Ia supernova intrinsic properties, extinction, and probabilistic supernova–host associations using the volume-limited sample from the Transient Facility DR2, the largest selection-free dataset of type Ia supernovae to date. Zwicky We employed Bayesian hierarchical modelling to jointly analyse the distribution of SALT2 light-curve parameters and global host-galaxy properties (stellar mass and rest-frame g-z colour). The adopted model is a mixture of distributions that represents two supernova populations corresponding to two distinct modes of the stretch-parameter distribution, and two host-galaxy populations corresponding to two modes in the host-galaxy parameter space: (i) red and massive and (ii) blue and less massive. Motivated by observations, high-stretch supernovae are allowed to populate both host-galaxy populations, whereas low-stretch supernovae are assumed to be exclusively associated with the red and massive host-galaxy population. The apparent non-linearity of the supernova magnitude–stretch relation implies a luminosity gap between the supernova populations, with the low-stretch population being Δ M_ ̊m B =0.14 =0, and different slopes (Δα=0.065…
-
-### Do z&gt;6 quasars reside in protoclusters?
-
-Fabio Fontanot, Roberto Decarli, Gabriella De Lucia, Olga Cucciati, Lizhi Xie, Michaela Hirschmann · 2026-12-30 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202557256 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202557256
-
-We discuss the properties of a sample of z&gt;6 bright (bolometric luminosity L_ erg/s) quasars (QSOs) drawn from a realisation of the GAlaxy Evolution and Assembly ( predicts that z&gt;6 bright QSOs are located in a variety of environments, and that secular processes such as disc instability are responsible for triggering roughly the same number of QSOs as galaxy mergers. We consider mock fields built around these high-z QSOs, and we show that roughly half of them include other active galaxies (with L_ erg/s). The predicted large field-to-field variance in the number of companions is qualitatively consistent with recent results from JWST observations. Descendants of host galaxies at z=0 cover a wide range of physical properties and environments, with only a small fraction of them belonging to massive galaxy clusters (M_̊m DM&gt;10 bolo&gt;10 46.25 model coupled with the Planck Millennium Simulation. We focus on the properties and environment of host galaxies on cubic boxes of 20 cMpc sides, and their evolution down to z=0, with the aim of assessing how well the bright high-redshift QSO population traces the progenitors of the most massive haloes in the local Universe. bolo&gt;10 44 14.5…
-
-### A comprehensive cluster census of Orion. An application of the Significance Mode Analysis (SigMA) algorithm
-
-Alena Rottensteiner, Sebastian Ratzenböck, J. Alves, Stefan Meingast, Sebastian Hutschenreuter, Laxman Kanagaratnam · 2026-12-30 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202662594 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202662594
-
-Precise astrometric surveys and modern clustering algorithms are working in tandem to transform our view of star-forming regions. By revealing a much richer substructure than previously accessible, they are paving the way to the reconstruction of star formation histories by accurately resolving and age-dating individual subpopulations. The Orion star-forming complex is the best-studied stellar nursery in the solar neighborhood and the nearest one currently forming massive stars. Even so, a comprehensive characterization of its substructure, including a homogeneous age mapping and extinction analysis, is still incomplete. Here, we present the most complete census of stellar populations across the entirety of the Orion complex from the newest version of the Significance Mode Analysis ( ) clustering algorithm. We also outline our additions and improvements to the algorithm that have extended its usage to distant ($&gt;300$ pc) regions. We separated the Orion complex into 48 co-spatial and co-moving stellar groups comprising 14,740 reliable members, with ages ranging from 1.7 to sim22 Myr. To evaluate the statistical robustness of each group, we derived cluster persistence values and…
-
-### Two More Points Each Time, Still One Island: Stationary Points of Ellipsoids in Every Dimension, and the Shapes with the Most of Them
-
-Katsushi Furuta · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25767532 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25767532
-
-From a point inside an ellipsoid, look around at the surface, and measure the angle θ between the line of sight and the normal to the surface by the function −log cos θ. Average it, each direction being weighted by the volume of the thin cone that spreads from the point to the surface. An earlier paper determined all stationary points of this average for ellipses in the plane and ellipsoids in three dimensions. The present paper answers the same question in every dimension from two upwards. For an ellipsoid in d dimensions whose d semi-axes all have different lengths, there are at most 2d − 1 stationary points. One is the centre; the others come in pairs on the axes. An axis carries at most one pair, and the longest axis carries no stationary point besides the centre. Off the axes there is none. Every odd number from 1 to 2d − 1 does occur. When the axes are numbered from the shortest, the axes with pairs always form an unbroken run, and every run that leaves out the longest axis can be realised. Each point of the pair on the i-th shortest axis is a saddle of index i, meaning that its Hessian matrix has exactly i negative eigenvalues. In a group of semi-axes of equal length, if…
-
-### Optimized bounds for the product and the ratios of modified Bessel functions
-
-Javier Segura, Soichiro SUZUKI · 2026-12-30 · Journal of Inequalities and Applications
-
-DOI 10.1186/s13660-026-03569-7 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1186/s13660-026-03569-7
+https://doi.org/10.5705/ss.202024.0279
 
 Abstract unavailable.
 
-### A unified multiscale framework for phase transitions in opinion dynamics: integrating interaction mechanisms, establishing an empirical phase criterion, and predicting cluster structures
+### Catoni-type Confidence Sequences under Infinite Variance
 
-Xingwei Jing, Deyan Hu, Mei Xie, Changhai Liu, Xuan Zhou, Peng Lu · 2026-12-30 · Humanities and Social Sciences Communications
+Guanhua Fang, Sujay Bhatt, Ping Li, Gennady Samorodnitsky · 2027-01-01 · Statistica Sinica
 
-DOI 10.1057/s41599-026-09420-0 | openalex | License cc-by
+DOI 10.5705/ss.202024.0249 | openalex | License unknown
 
-https://www.nature.com/articles/s41599-026-09420-0_reference.pdf
-
-Public discussions on digital platforms often evolve toward different end states, including convergence, polarisation, and the coexistence of multiple camps, even under similar levels of controversy. Existing research on opinion dynamics has examined interaction mechanisms, phase-transition boundaries, steady-state structures, and multistability largely in separate strands. This study proposes and tests a unified multiscale framework that integrates these elements within a single agent-based continuous-opinion model. The framework is built on a dual-threshold mechanism combining assimilation, repulsion, and non-interaction. From the initial distribution of neighbourhood opinion differences, an empirical phase criterion is constructed whose sign indicates whether contraction or expansion and decoupling dominate. A four-coefficient empirical prediction formula is further introduced to estimate the steady-state cluster number under polarised conditions, together with a multistability correction term based on repeated-run statistics. Systematic simulations generate outcomes ranging from consensus and bipolar polarisation to multi-cluster coexistence. Across the baseline parameter…
-
-### Modeling competing narratives in adaptive networks: how social pressure and network dynamics drive tipping and persistence
-
-Hsiu-Chi Lu, Hsuan‐Wei Lee · 2026-12-30 · Humanities and Social Sciences Communications
-
-DOI 10.1057/s41599-026-08287-5 | openalex | License cc-by-nc-nd
-
-https://www.nature.com/articles/s41599-026-08287-5_reference.pdf
+https://doi.org/10.5705/ss.202024.0249
 
 Abstract unavailable.
 
-### Linking multi-scale magnetic field morphology and fragmentation properties in the G11.11-0.12 infrared dark cloud
+### On the Optimality of Functional Sliced Inverse Regression
 
-Alice Nucara, Thushara G. S. Pillai, Alessio Traficante, Sergio Molinari, Gabriel A.P. Franco, Veli-Matti Pelkonen, Ugo Lebreuilly, Seyma Mercimek et al. · 2026-12-30 · Astronomy and Astrophysics
+Rui Chen, Songtao Tian, Dongming Huang, Qian Lin, Jun S. Liu · 2027-01-01 · Statistica Sinica
 
-DOI 10.1051/0004-6361/202661470 | openalex | License cc-by
+DOI 10.5705/ss.202023.0396 | openalex | License unknown
 
-https://doi.org/10.1051/0004-6361/202661470
-
-The interplay of gravity, turbulence, magnetic fields, and radiative feedback regulates the outcome of star formation, shaping how the gas in molecular clouds is assembled into clumps and cores. Yet the role of magnetic fields in governing the transition from large-scale filaments to fragmenting clumps remains among the least constrained aspects of this process. We performed a multi-scale morphological characterization of magnetic fields in the G11.11–0.12 (G11) infrared-dark cloud (IRDC) to explore potential connections between the magnetic field morphology and the fragmentation properties of dense clumps. We used multiwavelength polarization observations, combining data from Observatório do Pico dos Dias (OPD), SOFIA, James Clerk Maxwell Telescope (JCMT), and Atacama Large Millimeter/Submillimeter Array (ALMA), to trace the magnetic fields from the cloud envelope down to the sub-pc scales, and continuum dust emission to characterize fragmentation. To interpret our results, we performed the same analysis on a set of ALMA-like synthetic observations of continuum and polarized dust emission from radiative magnetohydrodynamic (RMHD) simulations designed to explore the impact of…
-
-### Towards regional STEM capability via data-driven interdisciplinary learning
-
-Thabisa T. Maqoqa, Vuyokazi Momoti · 2026-12-30 · Insights into Regional Development
-
-DOI 10.70132/d2427524927 | openalex | License cc-by
-
-https://doi.org/10.70132/d2427524927
-
-Data-intensive work increasingly connects life sciences, mathematics and regional development. However, curricula frequently separate biological understanding from the statistical, computational and modelling practices through which contemporary biological evidence is produced and evaluated. This systematic literature review synthesises 29 empirical studies published between 2008 and 2025 that explicitly integrated life-science learning with mathematics, statistics, quantitative modelling, bioinformatics or data inquiry. The review followed PRISMA 2020 principles and used a structured search, transparent eligibility criteria, an adapted quality appraisal and framework synthesis consistent with Synthesis Without Meta-analysis guidance. Four questions examined pedagogical designs, learning outcomes, enabling conditions, and regional development implications. Across secondary, community college, and university settings, the most consistently productive designs used authentic or realistically complex data, embedded quantitative reasoning within consequential biological questions, and required movement among tables, graphs, equations, and verbal explanations. They provided repeated…
-
-### A Grand Unified Theory of Mathematics
-
-Jonathan Washburn · 2026-12-30 · Venue unspecified
-
-DOI 10.67347/pith.preprint.2026.000197 | openalex | License cc-by
-
-https://doi.org/10.67347/pith.preprint.2026.000197
-
-Two rational algebras of dimension six have the same residue degrees at every prime greater than three. On each set of six geometric points, Frobenius fixes two at 5 and two at 7. In one algebra they are the same two. In the other the pairs are disjoint. For actions of finite p-groups, the least size of two nonisomorphic actions of the same group agreeing on common fixed-point counts for every labelled tuple of length at most k is B = p times the product of (1 + pⁱ) over i from 1 to k on each side. We determine the restrictions at equality. For the elementary abelian group of rank k+1, the largest number of pairwise nonisomorphic actions of size n with the same counts is 1 + ⌊n/B⌋. We give an optimal supplementary observation and transfer these results to Boolean algebras with symmetry and to finite étale algebras. We give a criterion for unifying two subjects by specified tests. The tests must recover maps within each subject, and the same tables of answers must occur on both sides. We characterize when common construction rules and partial evidence force this agreement. We characterize the subexponential allowance in arithmetic tensor geometry by the ability to preserve room…
-
-### Analysis of Multi-Dimensional Nonlinear Mathematical Physics Equations Traveling Wave Solutions and Initial Edge Value Problems
-
-Tao Wang, Gan Yang, Jin Yang, Pengtao Chen, Xiuping Liu · 2026-12-30 · Engineering and Its Applications
-
-DOI 10.66833/eia-2026-0003 | openalex | License unknown
-
-https://cervantes.erdospublish.org/archive/2026/eia.2026.3.issue-1/EIA.2026.1.00003/Analysis_of_Multi-Dimensional_Nonlinear_Mathematical_Physics_Equations_Traveling_Wave_Solutions_and_Initial_Edge_Value_Problems.pdf
+https://doi.org/10.5705/ss.202023.0396
 
 Abstract unavailable.
 
-### Stochastic Stability of a One-Sided Vibro-Impact System Excited by Real Noise
+### Strongly correlated chemical test systems for quantum algorithms
 
-Wenchao Sun, Dongfang Li · 2026-12-30 · Engineering and Its Applications
+Srivathsan Poyyapakkam Sundar, Vibin Abraham, Bo Peng, Ayush Asthana · 2027-01-01 · Digital Discovery
 
-DOI 10.66833/eia-2026-0001 | openalex | License unknown
+DOI 10.1039/d6dd00873a | openalex | License cc-by
 
-https://cervantes.erdospublish.org/archive/2026/eia.2026.3.issue-1/EIA.2026.1.00001/Stochastic_stability_of_a_one-sided_vibro-impact_system.pdf
+https://pubs.rsc.org/dd/article-pdf/doi/10.1039/D6DD00873A/15217308/d6dd00873a.pdf
 
-Abstract unavailable.
+Chemically motivated strongly correlated systems reveal the importance of operator-pool design and adaptive subspace construction in quantum algorithms.
 
-### إسهامات العلماء في تطوير علم الفلك: عن طريق الرصد والتقويم والازياج
+### Asymptotic Normality of Robust Risk Minimizers
 
-مثنى حمد, سعد عبد الحليم · 2026-12-30 · مجلة دراسات في التاريخ والآثار
+Stanislav Minsker · 2027-01-01 · Statistica Sinica
 
-DOI 10.65074/bzecsd53 | openalex | License cc-by
+DOI 10.5705/ss.202024.0268 | openalex | License unknown
 
-https://jcoart.uobaghdad.edu.iq/index.php/2075-3047/article/download/2088/1589
-
-جاء اختيارنا للموضوع (اسهامات العلماء في علم الفلك عن طريق الرصد والتقويم والازياج)، الذي بيَّنا فيه تعريف علم الفلك لغةً واصطلاحاً فضلاً عن سيرة كل من محمد بن موسى الخوارزمي، وحبش الحاسب، والبتاني ثم تطرقنا فيه إلى أبرز الإسهامات العلمية عن طريق الرصد والتقويم والازياج، إذ انتقل الفلكيون من مرحلة النظرية الفلسفية إلى مرحلة الرصد المنظم، وتطوير الآلات، فاخترع العلماء أداوت الرصد الدقيقة وطوروها مثل الاسطرلاب، والآلات ذات الربع، وارتبط علم الفلك في العالم الإسلامي بالحياة اليومية، فبرع العلماء في حساب أوقات الصلاة وتحديد القبلة ورصد أهلة الشهور، ومكنت الازياج الفلكيين من حساب مواقع الأجرام السماوية لأزمنة مستقبلية، واشهرها زيج الصابي للبتاني.
-
-### PENDAMPINGAN ANALISIS DATA KUANTITATIF BERBASIS SPSS UNTUK MENDUKUNG PENYUSUNAN SKRIPSI MAHASISWA
-
-Nugroho Prasetya Adi, Aryadi Nursantoso, Zhul Fahmy Hasani · 2026-12-30 · Jurnal Abdimas Akademika
-
-DOI 10.63864/r4xwte94 | openalex | License cc-by-nc-sa
-
-https://ejournal.aks-akk.id/index.php/JAA/article/view/389
+https://doi.org/10.5705/ss.202024.0268
 
 Abstract unavailable.
 
-### Enhancing Cancer Dynamics Simulation Leveraging Levenberg-Marquardt Backpropagation Neural Network with Numerical Computing Framework
+### Convoluted Support Matrix Machine in High Dimensions
 
-Zawar Hussain, Muhammad Sulaiman, فیضان احمد · 2026-12-30 · Journal of Innovative Research in Mathematical and Computational Sciences
+Bingzhen Chen, Canyi Chen · 2027-01-01 · Statistica Sinica
 
-DOI 10.62270/jirmcs.v5i2.71 | openalex | License cc-by
+DOI 10.5705/ss.202024.0194 | openalex | License unknown
 
-https://doi.org/10.62270/jirmcs.v5i2.71
-
-In the current study, a set of four coupled nonlinear ordinary differential equations is investigated to understand the time-dependent dynamics of interactions between cancer cells, the immune system, anti-PD-L1 antibodies, and interleukin-10 (IL-10). From a mathematical perspective, the solution of two different parameter regions of the proposed model is performed using the widely used fourth-order Runge-Kutta (RK4) method for generating high-quality reference solutions. These numerical solutions are considered as supervised data for training the Levenberg-Marquardt backpropagation neural network (LMB-NN) to solve the solution profile of the coupled nonlinear ordinary differential equation system. MSE, regression analysis, and error histogram analysis are the basic tools for evaluating the performance of the neural network using independent training, validation, and testing data sets. Since the average MSE is of the order 10-12 - 10-15, it can be said that there is very good agreement between the solutions of the RK4 method and the LMB-NN. The mean values of the test MSE for the examined examples are 4.90×10-12, 1.52×10-14, and 3.75×10-15, respectively. Moreover, the error…
-
-### SHeN-ABM: A Socially Heterogeneous Adaptive-Network Agent-Based Model of Epidemic Dynamics under Local and Global Risk Perception
-
-Jacob P. Cherian, Jubilant J Kizhakkethottam · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
-
-DOI 10.58346/jowua.2026.i4.340 | openalex | License unknown
-
-https://doi.org/10.58346/jowua.2026.i4.340
+http://dx.doi.org/10.5705/ss.202024.0194
 
 Abstract unavailable.
 
-### Quantum Key Distribution Integration Framework for Securing Future Internet Backbone Communication Links
+### Joint Mean and Correlation Regression Models for Multivariate Data
 
-Pooja Ashok Shelar, Parul Yadav, Nithya Muthu, Shaik Valli Haseena, Arvind Kumar Pandey, E. Shalini, Manni Sruthi · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
+Zhi Yang Tho, Francis K. C. Hui, Tao Zou · 2027-01-01 · Statistica Sinica
 
-DOI 10.58346/jowua.2026.i4.175 | openalex | License unknown
+DOI 10.5705/ss.202024.0109 | openalex | License unknown
 
-https://doi.org/10.58346/jowua.2026.i4.175
-
-Abstract unavailable.
-
-### Adaptive Quantum Secure Satellite Image Transmission Using Deep Reinforcement Learning and Post Quantum Cryptographic Optimization
-
-N D Veena, M. D. Anithadevi, Kantharaju, Vidyalakshmi Krishne Gowda · 2026-12-30 · Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications
-
-DOI 10.58346/jowua.2026.i4.143 | openalex | License unknown
-
-https://doi.org/10.58346/jowua.2026.i4.143
+https://doi.org/10.5705/ss.202024.0109
 
 Abstract unavailable.
 
-### Disjoint near twins in graphs with equal decks and the resilience of sparse random graphs
+### A Robust Framework for Graph-Based Two-Sample Tests Using Weights
 
-Naoya Kishimoto · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
+Yichuan Bai, Lynna Chu · 2027-01-01 · Statistica Sinica
 
-DOI 10.5281/zenodo.25774125 | openalex | License cc-by
+DOI 10.5705/ss.202023.0408 | openalex | License unknown
 
-https://doi.org/10.5281/zenodo.25774125
-
-Suppose two nonisomorphic graphs of order n have the same deck of induced subgraphs on k = min{⌊αn⌋, n−1} vertices, for fixed 0 0 and sufficiently large n, each graph contains at least (α/3 − ε)n disjoint pairs whose neighbourhoods differ in O_{α,ε}(log n) positions. A second result concerns edits chosen after seeing a random graph. Fix 0 &lt; ρ &lt; 8/9. For every sufficiently large constant d, with probability 1 − exp(−Ω(n)), every graph obtained from G ~ G(n, d/n) by adding or deleting at most ρ·e(G) edges in total is determined by its own vertex-deleted deck. For the k-deck the corresponding guarantee holds for ρ &lt; 1 − (1 − 2α/3)². Both results use a bound on the number of disjoint equal-colour pairs in signed collections of graphs whose induced counts cancel. Disclosure: This manuscript was prepared with AI assistance; the author takes full responsibility for its content.
-
-### Angular variance of Eisenstein primes in thin annuli
-
-Naoya Kishimoto · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25774123 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25774123
-
-We prove an unconditional lower bound for the angular variance of split Eisenstein primes counted with sharp cutoffs in angle and norm. The angular width is 1/M of a turn and the norm runs from x to x·exp(M^{−δ}), with 0 &lt; δ ≤ 1 fixed. After normalization by x/(M^{1+δ} log x), the variance has positive lower limit on averaging over any fixed interval of log_M x of length greater than two in the positive half-line. The underlying mean square estimate holds on every positive proportion of the angular frequencies of order M. We prove an exponential bound for the distances of the Hecke zeros from the critical line in units of 1/log M. A limiting configuration of these complex zeros cannot have the spectral gap that small variance would force. Disclosure: This manuscript was prepared with AI assistance; the author takes full responsibility for its content.
-
-### Amplitude Coordinates and Arbitrary Smooth Bifurcation Laws for Rotating Reaction–Diffusion Waves
-
-Tony Newton · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25773852 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25773852
-
-The parity of a rotating-wave bifurcation depends on its amplitude coordinate. A polyno-mial three-component reaction–diffusion system gives exact counterexamples to Proposition2.5(ii) of Cai, Shi and Su (2026) under their permitted choice of closed complement. We provethe corrected parity statement and classify nearby waves modulo translations. Two-componentsystems realize all possible intrinsic smooth speed and diffusion-ratio germs at the samespectral crossing. Identical Taylor series can correspond to opposite directions, constantbranches or infinitely oscillating branches. The existence theorem is unaffected.
-
-### Stationary Traversable Wormholes with Nonnegative Cosmological Constant in Three-Dimensional Einstein–Nonlinear Electrodynamics
-
-Tony Newton · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25773634 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25773634
-
-We construct geodesically complete, circularly symmetric, genuinely nonstatic traversablewormholes in three-dimensional Einstein–nonlinear electrodynamics for every nonnegativecosmological constant. A fixed two-term electromagnetic Lagrangian supports a continuumof such constants. The constitutive derivative is strictly positive throughout each spacetime,and the axial Komar integral is nonzero. A propagated Einstein constraint and global dif-ferential inequalities give an analytic existence proof without numerical continuation. Wealso establish an obstruction for the normalized, nondegenerate pure azimuthal branch. Theresult answers the stationary existence question raised by Cataldo in the mixed-field sector.
-
-### Time as a Primitive: T-Ontology and the Limits of an Effective Cosmological Description
-
-Alexander Gladkov · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25773478 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25773478
-
-Research preprint v1.6 (30 December 2026), Alexander Gladkov, independent researcher. Complete English and Russian texts. This work proposes a research programme in which events, causal order and duration are primitive, and spatial metric relations are treated as derived. It presents temporal parametrization of redshift, separate effective cosmological branches, entropy correspondence and a negative result limiting direct arithmetic averaging. BBN, BAO and growth comparisons are conditional and retrospective, not a joint independent validation of one model. A common physical law, gravitational dynamics and the value of G remain undetermined. The bilingual supplement includes a provenance register, reproducible Python code for selected mathematical controls and explicitly conditional numerical diagnostics; missing historical inputs are identified. No new empirical validation is claimed. Исследовательский препринт версии 1.6, Александр Гладков, независимый исследователь. Полный английский и русский тексты. Время, события и причинный порядок рассматриваются как первичные; пространственная метрика — как производная. Приведены временная параметризация красного смещения, отдельные…
-
-### Heralded GHZ distillation on weighted hypergraphs: the exact rate–probability–fidelity surface, pure Bell separations with separated helpers, and conference key equivalence
-
-Jing Qian · 2026-12-30 · Hexagon
-
-DOI 10.5281/zenodo.25773416 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.11702
-
-We determine the exact asymptotic rate–probability–fidelity surface for heralded Greenberger–Horne–Zeilinger (GHZ) distillation on arbitrary weighted multihypergraphs when every site is a recipient. Finite-round local operations and classical communication (LOCC) match separable operations (SEP) across the entire surface, from the deterministic capacity to the stochastic LOCC rate. Achievability pairs a sparse positive semidefinite rank theorem with coherent integer score checks. Circuit sizes are polynomial per attempt, and at positive probability exponent independent trials need exponentially many attempts on average. With separated helpers, the terminal-partition bound fails already on pure Bell-pair networks. One helper separates the heralded exponent (2 versus 1 on a five-site network whose full surface we determine). Three independent helpers separate the capacity: on a twelve-site Bell network it lies between 33/10 and 66/19, while the partition bound is 7/2. On an eight-site crossed hypergraph it lies between 23/6 and 43/11, while the partition bound is 4. Conversely, with at most two helpers the partition bound is always achieved on weighted hypergraphs, and for three…
-
-### Frontier K3 Geometry, Elliptic Segre Factorization on LMFDB 170.b1, and an Unconditional Brauer Obstruction in Sector 123 of the Non-Planar Massive Double-Box: 74 Pure Lean 4 Proofs Assisted by Gemini 4 Neon
-
-Carlos Alberto Costa, Gemini 4 Neon · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25773284 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25773284
-
-OVERVIEW &amp; TRANSPARENT AI DISCLOSURE (GEMINI 4 NEON)This deposit provides the complete 26-page preprint, blind first-principles Google Colab execution transcript (SymPy/Fractions modular reconstruction), and three standalone Pure Lean 4 formalization files (74 kernel-checked theorems, zero Mathlib imports, zero sorryAx, zero Lean.ofReduceBool) investigating the frontier K3 geometry and arithmetic obstructions of Sector 123 of the two-loop non-planar massive double-box. The symbolic derivations, conjectural reductions, and Pure Lean 4 proof scripts were produced through human-directed collaboration with the Gemini 4 Neon AI model under an adversarial blind-verification protocol (inputs restricted strictly to the six physical propagators, raw printed outputs, out-of-sample prime validation, and independent kernel checking). We make no unverified claims and explicitly invite theoretical physicists, arithmetic geometers, and formal-verification specialists to inspect, re-run, and attempt to refute every result in this package. FRONTIER MATHEMATICAL &amp; PHYSICAL RESULTSBuilding directly on and crediting the recent full two-variable epsilon-factorized construction of Bree, Melnichenko,…
-
-### Order-Space Turnover and Pauli-Interference Feedback in QED Vacuum-Polarization Chains
-
-SHINO SANADA · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25773250 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25773250
-
-We investigate the finite-order structure of a vacuum-polarization subset of the electron anomalous magnetic moment in quantum electrodynamics (QED). Integrated coefficients of repeated same-mass one-loop insertions attain a minimum at seven loops without imposing this order in the calculation. The coefficient ratio crosses unity there, while the weighted contribution from the locally amplifying region exceeds one half. A momentum cutoff shifts or removes the turnover. An integration-by-parts identity shows that the normalized growth rate approaches 1/3, recovering the known factorial large-order behavior of the chain. Moment log-convexity and positivity constrain persistent oscillations. We isolate negative Pauli-form-factor interference on the pair-production cut and propagate it through the dispersion relation to the magnetic-moment coefficients. Relative to a diagnostic kernel with that component omitted, suppression rises from approximately 14% at three loops to 42% at ten loops. These results identify a signed feedback path in perturbative dependencies, not a demonstrated temporal cycle. Higher-loop polarization and coupled Schwinger–Dyson equations are proposed for the…
-
-### Zero-Work U(1) Floquet Decoupling: Automorphisms of C
-
-Andrew Kim · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25773034 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25773034
-
-Continuing from Part XLIX (How Gravity Explains Music, Zenodo DOI: 10.5281/zenodo.25771951), we apply zero-work U(1) Floquet control (d(theta) = Omega * sin(2*pi*t / T) * dt) to the automorphism group Aut(C), contrasting its two continuous symmetries (identity and complex conjugation) with exponential branching and wild Axiom-of-Choice automorphisms. Executed in double-precision (float64) JAX on an NVIDIA RTX 5090 GPU (1.59 s total wall time) across three gates: 1. Continuous Aut(C) (identity and complex conjugation z -&gt; z*): - Exact |J_0(-beta) - J_0(beta)| max err = 0.00e+00 - JAX conjugation symmetry |g_eff(+beta) - g_eff(-beta)|/g max err = 0.00e+00 2. Exponential Aut(C) (alpha(ln t) = ln t + 2*pi*n*i &amp; U(1) gauge redundancy): - Branches n in [-10, 10] across Q^+ rationals: max |exp(ln t + 2*pi*n*i) - t| = 1.72e-14 3. Wild Aut(C) Decoupling &amp; Zero-Work U(1) Floquet Anchor (80-pt float64 JAX, T = 0.20, g = 1.0): - g_eff/g vs |J0(beta)|: R^2 = 0.999997 | RMSE = 4.162e-04 | ||U^dag U - I|| = 7.55e-15 | |det - 1| = 5.77e-15 - Bessel nulls (basis-independent freeze): j_{0,1} = 2.4048 (g_eff/g = 0.00061) | j_{0,2} = 5.5201 (g_eff/g = 0.00023) Included in this archive are the…
-
-### Undecidability of uniform exponential stability under continuous-time switching between two matrices
-
-Haibo Lu · 2026-12-30 · Hexagon
-
-DOI 10.5281/zenodo.25772902 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.11744
-
-We prove that uniform exponential stability of a continuous-time linear system is undecidable under arbitrary measurable switching between two rational matrices of fixed order. Only one off-diagonal entry need vary. The maximal Lyapunov exponent is computable, and strict negativity is complete for the computably enumerable sets. For rational affine families of finite lists on a parameter cube, the sets where the exponent vanishes are exactly the effectively closed sets. We realize each such set by pairs with nonpositive exponent and exponential decay under every periodic law in the convex hull. For one pair we exhibit a common nonincreasing quadratic norm at each parameter. A second pair is strictly Metzler with parameter changes of rank at most one. For finite lists sharing one nonincreasing norm throughout the cube, such changes give exactly unions of faces as zero sets. Skew changes of rank at most two suffice for all effectively closed sets. Manuscript and LaTeX source. Reproducibility: https://github.com/h-lu/switched-two-matrices-stability-undecidability. CC BY 4.0 applies to the manuscript and original TeX. AI usage: OpenAI Codex (GPT-6.3 Astra) was used extensively to…
-
-### From Electric Charge to Universal Free Fall: The SP3 Dual-Mode Energy Accommodation Principle
-
-James E Beecham · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25772625 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25772625
-
-Nature differentiates positive and negative electric charge, yet electrically neutral matter fallsgravitationally. Further, light can transmit energy and momentum without net electric charge,and laser illumination can reorganize the magnetic response of matter. This paper proposes acommon physical explanation within Space-Phase (SP3) theory: the Space-Phase Medium(SPM) accommodates energy through both polarity-sensitive resonance and polarity-independentcollective conditioning. Confined charged and uncharged energy, together with propagatingenergy, participate in the proposed extended mountain-and-valley architecture. The dualboundary model provides a route by which internal organization can affect an externalmechanical interaction without requiring a change in net charge. The 2026 Okinawa nitrogenvacancy diamond experiment is examined as a documented demonstration of light-controlledspin force, not a demonstration of anomalous gravity. AICJ gravitational coupling and inertialresponse are proposed to originate in common medium dynamics; their equality must be derivedand tested. Quantitative force and energy accounting, controls, and a falsifiable experimentalprogram are presented.
-
-### Quantitative Superspecial Primes for QM Surfaces of Discriminant Six
-
-omoriray · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25772605 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25772605
+https://arxiv.org/pdf/2307.12325
 
 Abstract unavailable.
 
-### Quantitative Picard Rank Jumps for K3 Surfaces over Number Fields
+### Reproducible Learning in Large-Scale Multiple Graphical Models
 
-omoriray · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
+Jia Zhou, Guangming Pan, Zemin Zheng, Changchun Tan · 2027-01-01 · Statistica Sinica
 
-DOI 10.5281/zenodo.25772600 | openalex | License unknown
+DOI 10.5705/ss.202023.0099 | openalex | License unknown
 
-https://doi.org/10.5281/zenodo.25772600
-
-Abstract unavailable.
-
-### McCullough's (2021) Conjecture on the Last Maximal Graded Shift Holds, Even Without Depth Assumptions
-
-Dave Goel · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25771571 | openalex | License unknown
-
-https://doi.org/10.5281/zenodo.25771571
+https://doi.org/10.5705/ss.202023.0099
 
 Abstract unavailable.
 
-### Rank-3 Extremal Complementary Normalized Laplacian Gaps: Split, Crossover, and Scope
+### Symmetry engineering of nonrelativistic spin splitting and spin transport in twisted bilayer altermagnets
 
-Henry Chan Jung · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
+Shantanu Pathak, Saswata Bhattacharya · 2027-01-01 · Journal of Materials Chemistry C
 
-DOI 10.5281/zenodo.25771146 | openalex | License cc-by
+DOI 10.1039/d6tc03304k | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25771146
+https://arxiv.org/pdf/2602.19713
 
-Building on Xianhao Meng and Zhiyuan Zhang (arXiv:2612.41195v1), who determined the first two distinct values of the complementary normalized Laplacian gap sum S(G)=γ(G)+γ(G) and maximum M(G)=maxγ(G),γ(G) at every order n ≥ 2, we extend the classification to Rank 3 under the same distinct-value convention (with γ(G) = 0 when G is disconnected) and with explicit scope separation. For S(G), our classification is complete over all n-vertex simple graphs at n = 6, every odd n ≥ 7, and every even n ≥ 12, while at n ∈ {8, 10} we certify the cone crossover comparison only (no exhaustive graph census is claimed at n = 8, 10). For M(G), our classification is complete over all graphs at n ∈ {6, 7}, over all disconnected-complement pairs at every odd n ≥ 7 and every even n ≥ 12, and over all graphs for every n ≥ 3860 via Schubr's lower bound; the intermediate both-connected range 8 ≤ n ≤ 3859 remains open. Within these boundaries we establish an exact Rank-3 split at n = 6 (M_6^(3)=(7-√(17))/6 θ_(n) hold for every both-connected pair at every 8 ≤ n ≤ 3859, making n = 6 the unique order n ≥ 6 where S and M diverge at Rank 3?
+Twisted collinear magnetic bilayers exhibit d-, g-, and i-wave altermagnetism with nonrelativistic spin splitting; diagonal shear strain reversibly converts g/i-wave states to d-wave states, activating spin transport without spin–orbit coupling.
 
-### Exactly k+2 translates are needed for a zero intersection: subspaces built from k-planes inside (k+1)-planes in representations of GL, Sp and SO
+### Layer-dependent quantum transport in KV 2 Se 2 O-based altermagnetic tunnel junctions
 
-Aditya Reddy Pullagurla · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
+Yue Zhao, Bin Xiao, Jiawei Liu, Hui Zeng, Jun Zhao · 2027-01-01 · Nanoscale
 
-DOI 10.5281/zenodo.25768916 | openalex | License cc-by
+DOI 10.1039/d6nr03811e | openalex | License unknown
 
-https://doi.org/10.5281/zenodo.25768916
-
-Fix integers $k,m,d\ge1$ and let $W$ be a complex vector space of dimension $N$. Realize the irreducible representation $V$ of $\mathrm{GL}(W)$ of highest weight $m\omega_k+d\omega_{k+1}$ by the span of the functions $P(p)Q(q)$, with $P$ and $Q$ homogeneous of degrees $m$ and $d$, on flags of a $k$-plane inside a $(k+1)$-plane of $W^*$, where $p$ and $q$ are the corresponding $k$- and $(k+1)$-vectors. For a nonzero $a\in W$ let $S_a\le V$ be the space of functions $[t^d]F(p+t\,i_aq)$ with $F$ homogeneous of degree $m+d$. These spaces are the group translates of one subspace. Theorem 1: for $N\ge k+2$, translates $S_{a_1},\dots,S_{a_s}$ have zero intersection if and only if $a_1,\dots,a_s$ span at least $k+2$ dimensions. So exactly $k+2$ translates are needed. If the vectors span exactly $k+1$ dimensions, the intersection is given explicitly and has dimension $\binom{m+k}{k}$. The same holds for totally isotropic flags under $\mathrm{Sp}_N$ with $N\ge2k+4$ and, with isotropic $a$, under $\mathrm{SO}_N$ with $N\ge2k+3$. Preprint, not peer reviewed. Further results. A repeated step $h$ gives $S_a\cap hS_a\cap\dots\cap h^jS_a=0$ at $j=k+1$ or for no $j$. The range matters: for…
-
-### Sharp Weyl derivative bounds and compactness for the fourth-order constant Q-curvature equation
-
-Peiwei Wu, Qian PENG · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25768824 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25768824
-
-On a smooth connected closed manifold with invertible Paneitz operator and positive Green function off the diagonal, we determine the sharp order of Weyl vanishing at limits of global maxima of blowing-up solutions of the fourth-order constant positive Q-curvature equation. The first possible nonzero order ℓ is 8 in dimension 25, 6 in dimensions 26–29, 4 in dimensions 30–51, and 2 in dimensions at least 52. At every global maximum of height m the b-th covariant derivative of the Weyl tensor is bounded by a metric-dependent constant times m raised to the power −2(ℓ−b)/(n−4) for 0 ≤ b &lt; ℓ. Absence of a common zero through order ℓ−1 implies smooth compactness. In each dimension a single smooth sphere metric with positive scalar and Q-curvatures and no common zero through order ℓ admits a sequence attaining all the bounds simultaneously. Its conformal volumes approach the round volume from below and concentrate at one point. The proof compares a truncated spherical metric Hessian with the boundary flux at the first departure from a bubble. An axially independent homogeneous term preserves the first nonzero Weyl derivative in the examples.
-
-### Vacuum Energy and Vacuum Decay: Two Theorems of Spatial Particle Field Theory (Fifth Edition)
-
-Yuntian Cong · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25764537 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25764537
-
-Preprint (fifth edition, review-optimized working paper; not peer reviewed). Author: Dr. Yuntian Cong (Independent Researcher, Luoyang, Henan, China; ORCID 0009-0007-8507-0890; Email: 1292215273@qq.com; Phone/WeChat: +86 13837924780; Corresponding author: Yes). Two clouds hang over the vacuum: the vacuum energy density is about 120 orders of magnitude below the naive estimate, and the Standard-Model vacuum is metastable and could in principle decay by quantum tunnelling. Within the existing four axioms, two postulates and action (2) of Spatial Particle Field Theory (SFT), this paper states two conditional propositions: (1) the vacuum energy is the depth of the potential minimum, rho_Lambda = rho* exp(-S) with S = F + 2 = 110, giving rho_Lambda = 2.5342e-47 GeV^4 (0.024% from the Planck reference; 0.13% with the stated conversion chain); (2) the single-well potential V(delta) = rho_Lambda(1 + lambda4 delta^4) has no second minimum, so Gamma = 0 in the classical potential. Boundaries: the counting postulate K is not derived; the propositions are conditional on K and on the classical single-well potential; V''(0)=0 is an O(1)-coupling argument; the zero-point cutoff is parametric;…
-
-### Jet Separation and Low-Rank Congruences for Kronecker Powers
-
-Yuri Odagiri · 2026-12-30 · Hexagon
-
-DOI 10.5281/zenodo.25764465 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.11471
-
-Consider integral matrices on pairs of words, invariant under simultaneous permutations of positions. At each prime \(p\) we compare the best congruence precision attainable by an invariant matrix over the \(p\)-adic integers of rank at most \(T\) with the precision allowed by the integral equations of the rational low-rank span. We give an intersection criterion for bounded loss and determine the first failure on sums of osculating spaces of Kronecker powers. Fix the row alphabet size \(d\ge2\). For all sufficiently large lengths \(N\), uniformly when \((\log T)/N\) stays below \(\log d\) by a fixed positive amount, let \(K\) be the largest row difference \(\lambda_1-\lambda_d\) of a partition of \(N\) with at most \(d\) parts and Specht dimension greater than \(T\). The corresponding polynomial system separates jets of total length at most \(K+1\) at arbitrary projectively distinct full-row-rank centres. In this regime, at each fixed full-row-rank centre, the ratio of the modulus allowed by the equations to the attainable modulus is bounded exactly through order \(K\). For \(d\ge3\) and a limiting rate strictly between zero and \(\log d\), failure at total length \(K+2\) at two…
-
-### Tensor Rank along the Invariant Flag of Two-Row Specht Modules
-
-Yuri Odagiri · 2026-12-30 · Hexagon
-
-DOI 10.5281/zenodo.25763723 | openalex | License cc-by
-
-https://hexagonmath.org/pdf/2612.11439
-
-Every nonzero invariant trilinear form on the complex Specht module \([N-t,t]\) has all three flattening ranks equal to the dimension \(d\). We determine when the ratio of tensor rank to \(d\) stays bounded and when it tends to infinity. For \(1\le t\le N/3\), let \(J\) be the last nonzero index in an invariant basis defined by set intersections. With \(L=J\log_2(N/t)\), we bound the logarithm of the ratio between \(5L/72-O(1)\) and \(L+1\), uniformly in the coefficients. The same bounds hold for asymptotic and symmetric rank. The lower bound holds simultaneously for all such forms at any spectral point assigning at least \(2^{9/4}\) to two-by-two matrix multiplication. Opposite harmonic corrections preserve a full partition tensor at the endpoint \(N=3t\). A separate balanced partition estimate gives the sharp exponent there for even \(t\) and \(J=t/2\). We also give a uniform comparison up to \(t/N=17/50\), after eliminating dependent coordinates. The linked GitHub commit contains the Lean 4.35.0 proofs, verification instructions and a guide to the correspondence between the paper and the Lean declarations. ChatGPT provided review material with alternative proofs and checks.…
-
-### Five sixth powers with a prescribed quartic over local fields
-
-Kota Ozawa · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25762116 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25762116
-
-For a prescribed quartic polynomial q, we ask whether q⁶ can be written as a sum of five sixth powers of polynomials of degree at most four, with at least one of the five polynomials not proportional to q. For q(X) = X⁴ + 2310X² + 8903433, we construct such identities over the real numbers and over the 2-adic numbers. In both constructions, any four of the five polynomials on the left are linearly independent. Among the six sixth powers on the two sides, any five are linearly independent. Over the 3-adic and 7-adic numbers, every polynomial on the left must be a scalar multiple of q. The same restriction therefore holds over the rational numbers. The proof combines a local obstruction with two contraction arguments certified by exact arithmetic. The conclusions hold for infinitely many quartics whose complex root sets are pairwise inequivalent under fractional linear transformations. This preprint has not been peer reviewed. The manuscript describes the use of OpenAI ChatGPT. The supplement includes the English and Japanese LaTeX sources, exact input data, Python verification programs, a numerical example modulo 2²⁵⁶, expected output and instructions. The manuscripts,…
-
-### Linear second moments without a diffusive heat profile in a connected anharmonic chain
-
-Zhonghan Wang · 2026-12-30 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.25761948 | openalex | License cc-by
-
-https://doi.org/10.5281/zenodo.25761948
-
-We construct stationary Hamiltonian chains with positive bonds and a fixed nonlinear potential whose low-frequency current spectrum has power-law mass with any prescribed exponent between zero and two. At exponent one the spatially averaged energy response has a second moment of order time and positive bounded Abel conductivity, while its diffusive rescaling converges to a point mass. A smooth detector at ballistic distances sees a positive signal of order 1/t. The thermodynamic limit precedes the long-time limit, and positive contact strengths can be arbitrarily small. Zhonghan Wang conceived and led the research, defined the objectives and verification standards, reviewed and verified the arguments and results, and takes full responsibility for the manuscript. AI assistance (OpenAI Codex) was used for mathematical derivation, literature checking, numerical and symbolic calculations, drafting, and internal verification. The accompanying archive contains the LaTeX source, reproducible calculations and saved outputs. Paper and citation: https://wangzhonghan311.github.io/research/renewal-chain/
-
-### Noise levels and social perception on bus rapid transit Mi Macro Calzada in Guadalajara, Jalisco, Mexico
-
-María Azucena Arellano Avelar, Martha Georgina Orozco Medina, Arturo Figueroa-Montaño, Javier Omar Martínez Abarca · 2026-12-30 · Journal Urban-Rural and Regional Economy
-
-DOI 10.35429/jurre.2026.10.16.1.1.10 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.35429/jurre.2026.10.16.1.1.10
+https://arxiv.org/pdf/2604.14817
 
 Abstract unavailable.
 
-### A comparative analysis of the Box-Cox and Johnson transformation systems for random variables with a Beta Distribution
+### Unified adiabatic and diabatic excited-state description via the ensemble-variational quantum eigensolver
 
-Alejandra Yáñez-Vázquez · 2026-12-30 · Journal of Quantitative and Statistical Analysis
+Christophe Soule, Bruno Senjean, Benjamin Lasorne · 2027-01-01 · Faraday Discussions
 
-DOI 10.35429/jqsa.2026.13.30.2.1.6 | openalex | License cc-by-nc-nd
+DOI 10.1039/d6fd00064a | openalex | License cc-by-nc
 
-https://doi.org/10.35429/jqsa.2026.13.30.2.1.6
-
-Abstract unavailable.
-
-### Status of a research group focused on Generalized Integral Theory
-
-Francisco J. Mendoza-Torres, Juan H. Arredondo · 2026-12-30 · Journal Mathematical and Quantitative Methods
-
-DOI 10.35429/jmqm.2026.10.16.4.1.7 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.35429/jmqm.2026.10.16.4.1.7
+https://doi.org/10.1039/d6fd00064a
 
 Abstract unavailable.
 
-### Machine Learning-Supported Heat Transfer Prediction Using Differential Equation-Based Models
+### Quantum resource assay for the grid-based simulation of the photodynamics of pyrazine
 
-Srivani M, Ramana K M V, Radhika G, G Sriraja Vijaya Krishna G · 2026-12-30 · Global Journal of Engineering Innovations and Interdisciplinary Research
+Xiaoning Feng, Hans Hon Sang Chan, David P. Tew · 2027-01-01 · Digital Discovery
 
-DOI 10.33425/3066-1226.1191 | openalex | License unknown
+DOI 10.1039/d6dd00747c | openalex | License cc-by
 
-https://sciencexcel.com/articles/ZQhM8gZUuAESCKzRIUZbjGmNQwPCuYASuVsbsxsR.pdf
+https://pubs.rsc.org/dd/article-pdf/doi/10.1039/D6DD00747C/15090278/d6dd00747c.pdf
 
-Abstract unavailable.
+We develop an end-to-end quantum framework for simulating absorption spectra and vibronic dynamics of pyrazine, with explicit estimates of qubit and circuit-depth requirements for both low- and full dimensional models.
 
-### Numerical algorithm for solving an inverse problem for a parabolic equation with point sources
+### Universal initial state preparation for first-quantized quantum simulations
 
-Sergey Grigor'evich Pyatkov, Шморган Сергей Андреевич · 2026-12-30 · Вестник Югорского государственного университета
+Jack S. Baker, Gaurav Saxena, Thi Ha Kyaw · 2027-01-01 · Digital Discovery
 
-DOI 10.18822/byusu20260485-91 | openalex | License cc-by-sa
+DOI 10.1039/d6dd00529b | openalex | License cc-by
 
-https://vestnikugrasu.org/byusu/article/download/706524/229855
+https://pubs.rsc.org/dd/article-pdf/doi/10.1039/D6DD00529B/15163981/d6dd00529b.pdf
 
-Abstract unavailable.
+A universal framework converts fixed-particle-number occupation superpositions into first-quantized states for fermions, bosons, and parastatistics. It combines deterministic Schur-label preparation with an inverse Schur transform.
 
-### On exact solutions for unsteady gradient flows of a viscous incompressible fluid in a channel
+### Explicit Form of the Asymptotic Covariance Matrix of the Normalized Within-Stratum Imbalances Following Minimization with Independent Factors with Application to the Log-Rank Test
 
-Evgenii Yu. Prosviryakov, Kristina Vladimirovna Gubareva · 2026-12-30 · Вестник Югорского государственного университета
+Olga M. Kuznetsova, Victoria P. Johnson, Michael I. Gekhtman · 2027-01-01 · Statistica Sinica
 
-DOI 10.18822/byusu20260478-84 | openalex | License cc-by-sa
+DOI 10.5705/ss.202025.0213 | openalex | License unknown
 
-https://vestnikugrasu.org/byusu/article/download/717407/229854
-
-Abstract unavailable.
-
-### Development of a Computational Thinking-Based Digital Book for Statistics Learning to Support Data Literacy: Validity and Readability
-
-Aryo Andri Nugroho, Ida Dwijayanti · 2026-12-30 · Hipotenusa: Journal of Mathematical Society
-
-DOI 10.18326/hipotenusa.v8i2.7966 | openalex | License cc-by-nc-sa
-
-https://doi.org/10.18326/hipotenusa.v8i2.7966
+https://doi.org/10.5705/ss.202025.0213
 
 Abstract unavailable.
 
-### Solving the problem of penetration of an aggressive medium into a rod of circular cross-section
+### Statistical Inference for Functional Data over Multi Dimensional Domain
 
-Evgenii Borisovich Kuznetsov, Леонов Сергей Сергеевич · 2026-12-30 · Zhurnal Srednevolzhskogo Matematicheskogo Obshchestva
+Qirui Hu, Lijian Yang · 2027-01-01 · Statistica Sinica
 
-DOI 10.15507/2079-6900.28.202604.442-456 | openalex | License cc-by
+DOI 10.5705/ss.202024.0344 | openalex | License unknown
 
-https://journals.rcsi.science/2079-6900/article/download/513389/770336
-
-When solving the problem of aggressive media penetration into the construction material, it is necessary to know the movement of the aggression front, but the classical diffusion equation describing this process is a parabolic equation and does not specify the movement of this front. Therefore, many researchers specify the movement of this front artificially, proposing various mathematical models. These studies are very important, as many applied problems involve processes of deformation of structural elements under conditions of complex stress state and the influence of an external aggressive environment, for example, a corrosive one. Such tasks include operation of gas and oil production fixed offshore platforms mounted on piles, as well as structures built in permafrost conditions. Experiments show that the influence of an aggressive environment significantly affects the long-term strength of construction. In this paper, for the first time, this process is described by a hyperbolic equation that defines the movement of the aggression front: the diffusion of an aggressive medium into the rod material is modeled by the heat wave equation, which makes it possible to isolate the…
-
-### Global weak solutions for an even-order nonlinear Camassa-Holm type equation
-
-Yinyin Li, Xue Xia, Shaoyong Lai · 2026-12-30 · Journal of Inequalities and Applications
-
-DOI 10.1186/s13660-026-03571-z | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1186/s13660-026-03571-z
+https://doi.org/10.5705/ss.202024.0344
 
 Abstract unavailable.
 
-### The minimum-weight principle in sharp variance refinements of Jensen’s inequality with fixed weights
+### Generalized Tensor Regression with Internal Variation Regularization
 
-В. В. Гоцуленко · 2026-12-30 · Journal of Inequalities and Applications
+Yang Bai, Ting Li, Sui Yang · 2027-01-01 · Statistica Sinica
 
-DOI 10.1186/s13660-026-03568-8 | openalex | License cc-by
+DOI 10.5705/ss.202024.0281 | openalex | License unknown
 
-https://doi.org/10.1186/s13660-026-03568-8
-
-For prescribed positive weights and a positive mean we study the largest constant C such that the Jensen gap is bounded below by C times the weighted variance, and we ask when C equals the constant of the two-point weight vector formed by the smallest weight and its complement (the minimum-weight principle). For monotone curvature the principle follows from the weighted left and right convex function theorems of Cîrtoaje and Baiesu, and it extends to quasiconvex curvature. For quasiconcave curvature we prove that the two-point constant is nondecreasing in the smaller weight. If the curvature also has an interior maximum, the sharp constant reduces exactly to finitely many one-dimensional problems; when the sharp constant is strictly smaller than the two-point constant for a given weight vector, every minimizer on the closed weighted simplex has a zero coordinate and some minimizer has exactly three levels. A smooth counterexample whose third derivative changes sign once, from positive to negative, shows that the principle can fail in this class, and the reduction yields the sharp constant of its piecewise-quadratic model in closed form; for the same model and equal weights the…
-
-### Two-term triangular recurrences with arbitrary boundary data
-
-Antonín Slavík, Stevo Stević · 2026-12-30 · Journal of Inequalities and Applications
-
-DOI 10.1186/s13660-026-03566-w | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1186/s13660-026-03566-w
+https://doi.org/10.5705/ss.202024.0281
 
 Abstract unavailable.
 
-### Some results concerning a system of two max difference equations: a new perspective on parameters
+### Center-Outward Ranks and Signs for Testing Conditional Quantile Independence
 
-D. Avramidou, G. Stefanidou, G. Papaschinopoulos, C.J. Schinas · 2026-12-30 · Journal of Inequalities and Applications
+Kai Xu, Huijun Shi, Daojiang He · 2027-01-01 · Statistica Sinica
 
-DOI 10.1186/s13660-026-03564-y | openalex | License cc-by
+DOI 10.5705/ss.202024.0266 | openalex | License unknown
 
-https://doi.org/10.1186/s13660-026-03564-y
-
-We study the following system of difference equations: $$ \begin{aligned} &amp;x_{n+1}=\max \Bigl\{ A,\displaystyle {\frac{y_{n}^{p}}{x_{n-1}^{q}} \Bigr\} }, \\ &amp;y_{n+1}=\max \Bigl\{ B,\displaystyle {\frac{x_{n}^{p}}{y_{n-1}^{q}}} \Bigr\} , \end{aligned} $$ x n + 1 = max { A, y n p x n − 1 q }, y n + 1 = max { B, x n p y n − 1 q }, where $n=0,1,\dots $ n = 0, 1, …, $\min \{A, B, p, q\}&gt;0$ min { A, B, p, q } &gt; 0, $p 0$ min { x − 1, x 0, y − 1, y 0 } &gt; 0. Our results complement some results on the system of difference equations in the literature.
-
-### A fractional order financial crime model to investigate the oscillatory behavior in honest individuals
-
-Sindhu J. Achar, T. Sathiyaraj, Almutairi Mody Saud, S. Harshavarthini, Seng Huat Ong · 2026-12-30 · Journal of Inequalities and Applications
-
-DOI 10.1186/s13660-026-03563-z | openalex | License cc-by
-
-https://doi.org/10.1186/s13660-026-03563-z
-
-Financial crime and fraud refer to illegal activities carried out by individuals or organizations for monetary gain and have significant adverse impacts on national and global financial systems and financial inclusion. Since criminal behavior is strongly influenced by past interactions, repeated exposure, and delayed social responses, a fractional-order framework is particularly suitable for describing the memory-dependent nature of financial crime dynamics. Motivated by this, a fractional-order mathematical model for the spread of financial crime is formulated using the Caputo fractional derivative. The model captures interactions among susceptible individuals, active criminals, prosecution, imprisonment, and honest reintegration. Qualitative analysis establishes the existence of biologically feasible equilibrium points and verifies the conditions for boundedness, existence, and uniqueness of solutions. Stability analysis shows that the crime-free equilibrium is locally asymptotically stable under suitable parameter conditions, whereas the endemic equilibrium reflects the persistent presence of criminal activity. Numerical simulations using the Adams–Bashforth–Moulton method…
-
-### Boas-type theorems for Fourier-Laplace series and the Laplace-Beltrami operator in approximation theory on the unit sphere $\sigma ^{m-1}$, with applications
-
-Ahmed Jmaiai, Salah El Ouadih · 2026-12-30 · Journal of Inequalities and Applications
-
-DOI 10.1186/s13660-026-03561-1 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1186/s13660-026-03561-1
+https://doi.org/10.5705/ss.202024.0266
 
 Abstract unavailable.
 
-### Study of higher-order power hyponormality of operator tuples in semi-Hilbertian space
+### Sufficient Dimension Reduction for the Conditional Quantiles of Functional Data
 
-Sid Ahmed Ould Ahmed Mahmoud, Ali Hamzah Alibrahim · 2026-12-30 · Journal of Inequalities and Applications
+Eliana Christou, Eftychia Solea, Shanshan Wang, Jun Song · 2027-01-01 · Statistica Sinica
 
-DOI 10.1186/s13660-026-03560-2 | openalex | License cc-by-nc-nd
+DOI 10.5705/ss.202024.0211 | openalex | License unknown
 
-https://doi.org/10.1186/s13660-026-03560-2
-
-Abstract unavailable.
-
-### A Darbo-type best proximity point theorem for proximal condensing multifunctions
-
-Moosa Gabeleh, Manuel De la Sen · 2026-12-30 · Journal of Inequalities and Applications
-
-DOI 10.1186/s13660-026-03558-w | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1186/s13660-026-03558-w
+https://doi.org/10.5705/ss.202024.0211
 
 Abstract unavailable.
 
-### Quantum integral Berwald and related inequalities
+### Identification and Efficient Estimation in Regression Analysis with Response Missing Not At Random
 
-Chun Tong, Jingwei Han, Jiao Yu · 2026-12-30 · Journal of Inequalities and Applications
+Qinglong Tian, Donglin Zeng, Jiwei Zhao · 2027-01-01 · Statistica Sinica
 
-DOI 10.1186/s13660-026-03557-x | openalex | License cc-by-nc-nd
+DOI 10.5705/ss.202024.0204 | openalex | License unknown
 
-https://doi.org/10.1186/s13660-026-03557-x
-
-Abstract unavailable.
-
-### Geometric properties of certain entire functions associated with the Rogers–Szegő and Stieltjes–Wigert polynomials
-
-Evrim Toklu · 2026-12-30 · Journal of Inequalities and Applications
-
-DOI 10.1186/s13660-026-03545-1 | openalex | License cc-by
-
-https://doi.org/10.1186/s13660-026-03545-1
-
-In this paper, we investigate the geometric properties of two families of entire functions which are closely related to the Rogers–Szegő and Stieltjes–Wigert polynomials. Using their Laguerre–Pólya class structure and Hadamard factorizations, we determine the radii of starlikeness and convexity of order $\beta \in [0,1)$ β ∈ [0, 1) and the radii of uniform convexity for two natural normalizations. These radii are characterized as the smallest positive zeros of explicit transcendental equations. We also obtain lower and upper bounds from the Euler–Rayleigh inequalities and illustrate the resulting estimates numerically.
-
-### Monotonicity properties of ratios involving confluent hypergeometric functions of the first kind
-
-Bo-Wen Li, Jing-Feng Tian · 2026-12-30 · Journal of Inequalities and Applications
-
-DOI 10.1186/s13660-026-03538-0 | openalex | License cc-by-nc-nd
-
-https://doi.org/10.1186/s13660-026-03538-0
+https://doi.org/10.5705/ss.202024.0204
 
 Abstract unavailable.
 
-### Exact realization of quantum natural gradient descent by directly measuring the quantum Fisher information matrix
+### A Semiparametric Quantile Single-Index Model for Zero-Inflated and Overdispersed Outcomes
 
-Qian Xie, Ben Wang, Qianyi Wang, Lijian Zhang · 2026-12-30 · arXiv
+Zirui Wang, Tianying Wang · 2027-01-01 · Statistica Sinica
 
-DOI 10.1103/1lbz-chl9 | arxiv | License unknown
+DOI 10.5705/ss.202024.0104 | openalex | License unknown
 
-https://arxiv.org/abs/2612.47572v1
-
-Abstract unavailable.
-
-### Ultra-massive white dwarf models for asteroseismology
-
-Francisco C. De Gerónimo, A. H. Córsico, Pilar Gil Pons, L. G. Althaus, Murat Uzundag, Santiago Torres, Alberto Rebassa-Mansergas, María E. Camisassa · 2026-12-30 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202663791 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202663791
-
-The composition of ultra-massive white dwarfs (UMWDs; M_ ̊m WD &gt;1.05M_⊙) has been a subject of debate in recent years. These objects can emerge from distinct progenitor channels, leading to cores composed of oxygen-neon (ONe) or carbon-oxygen (CO) or even a hybrid carbon-oxygen-neon (CONe) composition. By means of asteroseismology, it would be possible to discern the internal composition of pulsating white dwarfs, thus differentiating their origins. Therefore, the development of an extended range of robust numerical models with up-to-date input physics that encompass the possible interior compositions is essential to disentangling the chemical structure and consequently the diverse evolutionary pathways and origins of UMWDs. We present two extended grids of fully evolutionary UMWD models designed for asteroseismic studies. Our goal is to provide a theoretical framework to characterise the growing population of ultra-massive ZZ Ceti stars identified primarly through dedicated ground-based photometric campaigns. Because these intrinsically faint objects are challenging targets for space-based missions such as , high-speed ground-based observations, such as those from the Gran…
-
-### Numerical simulations of superbursts with MESA. II. The superbursts as photodisintegrators of ashes from the rp process
-
-Martín Nava-Callejas, S. Goriely, Nicolas Chamel · 2026-12-30 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202663708 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202663708
-
-Superbursts are very energetic explosions in the crust of neutron stars in low-mass X-ray binaries. Given that the temperatures reached during the explosion are well above 4 GK and the ashes of the rp process being the fuel behind superbursts, these events have been proposed as sites where photodisintegration of heavy elements plays a larger role than fusion. The objective of the present study is to explore in detail the impact of photodisintegration of rp-process ashes on the properties of superbursts and accordingly their effects on the initial abundance needed to trigger an explosion. To simulate superbursts, we employed the public code and 80% of v.24.08.1, which is well suited for simulated energetic explosions at the surface of the accreting neutron star. As an alternative to the canonical fuel composition made of 20% of 56 Fe, we considered the accretion of material with different enrichments in complemented with a scaled distribution of ashes from the rp process. We find that superbursts can be triggered with a mass fraction of no more than 10%, i.e. significantly lower than the value of 20% usually needed, as long as one considers for the remaining 90% a scaled…
-
-### X-rays from RR Lyrae stars. The weak energetic coupling between shock and magnetic activities in the atmosphere
-
-Junzhang Li, Mingjun Liu, Haonan Yang, Yun Wang, He-Yang Liu · 2026-12-30 · Astronomy and Astrophysics
-
-DOI 10.1051/0004-6361/202662857 | openalex | License cc-by
-
-https://doi.org/10.1051/0004-6361/202662857
-
-How does particle acceleration proceed in shock-magnetised environments? RR Lyrae stars exhibit exceptionally strong pulsational shocks compared with classical Cepheids, yet their high-energy activity remains poorly understood. To address this question, we performed a 3D time-dependent magnetohydrodynamic simulation of the global stellar atmosphere and systematically cross-matched several X-ray catalogues with RR Lyrae stars. Our simulations reveal several hydrodynamic structures independent of magnetic reconnection, including localised high-temperature regions and outward propagating shocks. Across the shock front, the magnetic field varies more smoothly than the temperature field. The high-temperature regions lie predominantly downstream of shock fronts, while the high plasma beta indicates gas-pressure dominance and weak energetic coupling between shocks and magnetic fields, including potential reconnection. We found 18 X-ray counterparts associated with 11 RR Lyrae stars. All of their X-ray spectra are well fitted by one or two models, with no evidence of non-thermal emission or strong absorption. Their X-ray-to-bolometric luminosity ratio spans from 10^-7 to 10^-3, far…
-
-### Experimental observation of the operational quantum speed limit
-
-Ben Wang, Qianyi Wang, Huai-Ming Yu, Jun Wang, Liang Xu, Jing Liu, Lijian Zhang · 2026-12-30 · arXiv
-
-DOI 10.1038/s41534-026-01448-z | arxiv | License unknown
-
-https://arxiv.org/abs/2612.47638v1
+http://dx.doi.org/10.5705/ss.202024.0104
 
 Abstract unavailable.
 
-### Quantifying historic district facade colour with digital images and the Natural Colour System
+### Win Ratio for Partially Ordered Data
 
-Ning Zhang, Weiting Li · 2026-12-30 · npj Heritage Science
+Lu Mao · 2027-01-01 · Statistica Sinica
 
-DOI 10.1038/s40494-026-03128-9 | openalex | License cc-by-nc-nd
+DOI 10.5705/ss.202023.0321 | openalex | License unknown
 
-https://www.nature.com/articles/s40494-026-03128-9_reference.pdf
+http://dx.doi.org/10.5705/ss.202023.0321
 
 Abstract unavailable.
+
+### Simultaneous Jump Detection for Multiple Sequences via Screening and Multiple Testing
+
+Shengji Jia, Chunming Zhang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0216 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0216
+
+Abstract unavailable.
+
+### Campana conjecture for coverings of toric varieties over function fields
+
+Carlo Gasbarri, Ji Guo, Julie Tzu‐Yueh Wang · 2027-01-01 · Algebraic geometry
+
+DOI 10.14231/ag-2027-002 | openalex | License cc-by
+
+https://doi.org/10.14231/ag-2027-002
+
+We first prove Vojta's abc conjecture over function fields for Campana points on projective toric varieties with high multiplicity along the boundary. As a consequence, we obtain a version of Campana's conjecture on finite coverings of projective toric varieties over function fields.
+
+### A data-efficient machine-learning approach for modeling the photodynamics of all- trans hexatriene based on multireference configuration interaction calculations
+
+Luan G. F. dos Santos, Julio C. V. Chagas, Mikołaj Martyka, Pavlo O. Dral, Mario Barbatti, Francisco B. C. Machado, Richard Alma Messerly, Hans Lischka · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00061d | openalex | License cc-by
+
+https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15002127/v1
+
+Accurate simulations of excited-state photodynamics of polyenes remain challenging due to the high computational cost of multireference electronic-structure methods required to describe the coexistence of ionic and covalent states. In this work, active learning together with machine learning interatomic potentials (MLIP) trained on multireference configuration interaction with single and double excitations (MR-CISD) level energies and gradients, is used to enable efficient and accurate nonadiabatic molecular dynamics for all-trans-hexatriene. A compact yet representative training set is constructed by reducing an initial pool of ∼850 k configurations to ∼3 k geometries while preserving the regions of configurational space relevant for the dynamics. The resulting model reproduces the topology of the excited-state potential energy surfaces and yields a physically consistent relaxation mechanism, characterized by a sequential S2 → S1 → S0 pathway and time constants in good agreement with experimental data. Analysis of representative trajectories provides mechanistic insight into the structural factors governing nonadiabatic transitions, and identifies a notably broader and more…
+
+### Auxiliary Learning and its Statistical Understanding
+
+Hanchao Yan, Feifei Wang, Chuanxin Xia, Hansheng Wang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0310 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0310
+
+Abstract unavailable.
+
+### Testing for Treatment Effect in Multitreatment Case
+
+Pier Luigi Conti, Livia De Giovanni, Ayoub Mounim · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0255 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0255
+
+Abstract unavailable.
+
+### Maximizing Area Under the Receiver Operating Characteristic Curve for Biomarker Combination
+
+Yuxuan Chen, Yijian Huang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0195 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0195
+
+Abstract unavailable.
+
+### Tests on Dynamic Ranking
+
+Nan Lu, Jian Shi, Xinyu Tian, Kai Song · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0153 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0153
+
+Abstract unavailable.
+
+### Testing High-dimensional White Noise Based On Modified Portmanteau Tests
+
+Zeren Zhou, Min Chen · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0037 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0037
+
+Abstract unavailable.
+
+### Rank-Based Inference for the Accelerated Failure Time Model with Partially Interval-Censored Data
+
+Taehwa Choi, Sangbum Choi, Dipankar Bandyopadhyay · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0003 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0003
+
+Abstract unavailable.
+
+### Functional Linear Operator Quantile Regression for Sparse Longitudinal Data
+
+Xingcai Zhou, Tingyu Lai, Linglong Kong · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0415 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0415
+
+Abstract unavailable.
+
+### Universally Consistent Tests for the Graph of a Gaussian Graphical Model
+
+Thien‐Minh Le, Ping‐Shou Zhong, Chenlei Leng · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0385 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0385
+
+Abstract unavailable.
+
+### Functional Varying-Coefficient Model Under Heteroskedasticity with Application to DTI Data
+
+Pratim Guha Niyogi, Ping‐Shou Zhong, Xiaohong Joe Zhou · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0366 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0366
+
+Abstract unavailable.
+
+### Concentration Inequalities for High-Dimensional Linear Processes with Dependent Innovations
+
+Eduardo Fonseca Mendes, Fellipe Lopes Lima Leite · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0364 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0364
+
+Abstract unavailable.
+
+### New Feature Screening Methods for Massive Interval-censored Failure Time Data
+
+Huiqiong Li, Zhimiao Cao, Jianguo Sun, Niansheng Tang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0309 | openalex | License unknown
+
+http://dx.doi.org/10.5705/ss.202023.0309
+
+Abstract unavailable.
+
+### Kernel Mode-Based Regression under Random Truncation
+
+Tao Wang, Weixin Yao · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0288 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0288
+
+Abstract unavailable.
+
+### Sufficient Dimension Reduction for Classification
+
+Xin Chen, Jingjing Wu, Zhigang Yao, Jia Zhang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0143 | openalex | License unknown
+
+http://dx.doi.org/10.5705/ss.202023.0143
+
+Abstract unavailable.
+
+### A SECOND NOTE ON HOMOLOGICAL SYSTEMS
+
+Jesús Efrén Pérez Terrazas, Luis Fernando Tzec Poot · 2027-01-01 · JP Journal of Algebra, Number Theory and Applications
+
+DOI 10.17654/75231127 | openalex | License cc-by
+
+https://pphmjopenaccess.com/jpjana/article/download/7523?v=18249
+
+Let \((\Delta; \Omega, \leq)\) be a \(b\)-homological system and \(\widetilde{\mathcal{F}}(\Delta)\) be the category of the extended \(\Delta\)-filtered modules. Then we show that \(\widetilde{\mathcal{F}}(\Delta)\) is closed under direct summands.
+
+### Enhanced abiotic RNA homopolymer formation in recirculated microdroplet reactions
+
+Samantha E. Pryor, Morgan F. Schaller, Jacob T. Shelley · 2027-01-01 · Chemical Science
+
+DOI 10.1039/d6sc04660f | openalex | License cc-by-nc
+
+https://pubs.rsc.org/sc/article-pdf/doi/10.1039/D6SC04660F/15292451/d6sc04660f.pdf
+
+Abstract unavailable.
+
+### Cosmic Earliness and Large-World Hypotheses
+
+Bradford Saad · 2027-01-01 · PhilPapers (PhilPapers Foundation)
+
+DOI unavailable | openalex | License unknown
+
+https://philpapers.org/archive/SAACEA.pdf
+
+Abstract unavailable.
+
+### Model-robust Inference for Seamless Ii/iii Trials with Covariate Adaptive Randomization
+
+Kun Yi, Lucy Xia · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202025.0427 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202025.0427
+
+Abstract unavailable.
+
+### Inference for Non-stationary Time Series Quantile Regression with Inequality Constraints
+
+Yan Cui, Yuan Sun, Zhou Zhou · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202025.0108 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202025.0108
+
+Abstract unavailable.
+
+### Robust Score Tests for Censored Outcomes and Incomplete Covariates Leveraging High-Dimensional Auxiliary Variables
+
+Jiahui Feng, Kin Yau Wong · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0391 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0391
+
+Abstract unavailable.
+
+### Quantile Residual Lifetime Regression for Multivariate Failure Time Data
+
+Tonghui Yu, Liming Xiang, Jong‐Hyeon Jeong · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0369 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0369
+
+Abstract unavailable.
+
+### Functional Tensor Regression
+
+Tongyu Li, Fang Yao, Anru R. Zhang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0342 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0342
+
+Abstract unavailable.
+
+### Fast Cost-Constrained High Dimensional Regression
+
+Hyeong Jin Hyun, Xiao Wang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0331 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0331
+
+Abstract unavailable.
+
+### Weighted Conditional Network Testing for Multiple High-Dimensional Correlated Data Sets
+
+Takwon Kim, Inyoung Kim, Ki-Ahm Lee · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0330 | openalex | License unknown
+
+http://dx.doi.org/10.5705/ss.202024.0330
+
+Abstract unavailable.
+
+### Bootstrapping Portmanteau Tests for Functional White Noise under Unknown Dependence
+
+Miao Yu, Muyi Li, Wai Keung Li, Xingbai Xu · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0316 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0316
+
+Abstract unavailable.
+
+### Estimation and Inference for High-dimensional Multi-response Growth Curve Model
+
+Xin Zhou, Xia Yin, Lexin Li · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0307 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0307
+
+Abstract unavailable.
+
+### Rematching Estimators For Average Treatment Effects
+
+Lam Lam Hui, Kin Wai Chan · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0306 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0306
+
+Abstract unavailable.
+
+### Grouped Heterogeneous Gaussian Graphical Models for High-Dimensional Clustered Data
+
+Xin Zeng, Shuangge Ma, Qingzhao Zhang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0258 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0258
+
+Abstract unavailable.
+
+### Conditional Generative Adversarial Network for Individualized Causal Mediation Analysis with Survival Outcome
+
+Cheng Huan, Xinyuan Song, Hongwei Yuan · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0188 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0188
+
+Abstract unavailable.
+
+### Semiparametric Inference for Functional Survival Models
+
+Hongyi Zhou, Wenqing Su, Qixian Zhong, Ying Yang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0180 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0180
+
+Abstract unavailable.
+
+### Network Assisted Approximate Factor Model Estimation
+
+Yuzhou Zhao, Xinyan Fan, B.M. Zhang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0170 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0170
+
+Abstract unavailable.
+
+### Dimension Reduction for Extreme Regression via Contour Projection
+
+Liujun Chen, Jing Zeng · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0159 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0159
+
+Abstract unavailable.
+
+### Semi-nonparametric Varying Coefficients Models
+
+Ting Li, Yang Yu, Xiao Wang, James Stephen Marron, Hongtu Zhu · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0118 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0118
+
+Abstract unavailable.
+
+### Efficient Estimation of the Accelerated Failure Time Model with Auxiliary Aggregate Information
+
+Huijuan Ma, Manli Cheng, Yukun Liu, Donglin Zeng, Yong Zhou · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0105 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0105
+
+Abstract unavailable.
+
+### Probit Time-to-Event Regression for Misclassified Group Testing Data
+
+Lijun Fang, Tao Hu, Shuwei Li, Lianming Wang, Christopher S. McMahan, Joshua M. Tebbs · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0099 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0099
+
+Abstract unavailable.
+
+### Multiple Testing of One-Sided Hypotheses under Unknown Dependence
+
+Seonghun Cho, Youngrae Kim, Johan Lim, Hyungwon Choi, DoHwan Park, Woncheol Jang · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0022 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0022
+
+Abstract unavailable.
+
+### An Ising Similarity Regression Model for Modeling Multivariate Binary Data
+
+Zhi Yang Tho, Francis K. C. Hui, Tao Zou · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0021 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0021
+
+Abstract unavailable.
+
+### Residual-based Alternative Partial Least Squares for Generalized Functional Linear Models
+
+Yue Wang, Xiao Wang, Joseph G. Ibrahim, Hongtu Zhu · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0418 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0418
+
+Abstract unavailable.
+
+### Likelihood-free Gibbs Sequential Monte Carlo Sampling
+
+Weixuan Zhu, Wei Li, Weining Shen · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0332 | openalex | License unknown
+
+http://dx.doi.org/10.5705/ss.202023.0332
+
+Abstract unavailable.
+
+### Adaptive Block Banding Precision Matrix Estimation For Multivariate Longitudinal Data
+
+Chunhui Liang, Wenqing Ma, Yanyuan Ma · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0131 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0131
+
+Abstract unavailable.
+
+### Asymmetric Estimation for Varying-Coefficient Additive Model with Functional Response in Reproducing Kernel Hilbert Space
+
+Yi Liu, Wei Yuan Tu, Yanchun Bao, Bei Jiang, Linglong Kong · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202022.0206 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202022.0206
+
+Abstract unavailable.
+
+### مدل‌سازی نیروی بحرانی منیپولیشن سه بعدی با استفاده از روش طراحی آزمایش‌ها
+
+معین طاهری · 2027-01-01 · مکانیک سازه ها و شاره ها
+
+DOI 10.22044/jsfm.2026.16459.3986 | openalex | License cc-by
+
+https://jsfm.shahroodut.ac.ir/article_3772_b2f29ecd1412d2f8e73d27524ae1f49c.pdf
+
+در این پژوهش، مدل‌سازی نیروی بحرانی منیپولیشن ذرات در فضای سه‌بعدی با استفاده از روش طراحی آزمایش‌ها موردبررسی قرار گرفته است. هدف اصلی، تحلیل تأثیر عوامل هندسی و کنترلی بر نیروی بحرانی لازم جهت منیپولیشن ذره با استفاده از میکروسکوپ نیروی اتمی (AFM) بود. پنج پارامتر کلیدی شامل شعاع ذره، ضخامت تیرک، طول تیرک، عرض تیرک و ارتفاع سوزن به‌عنوان متغیرهای ورودی انتخاب شدند و نیروهای بحرانی در راستاهای X و Y به‌عنوان پاسخ‌های خروجی مورد مدل‌سازی و تحلیل قرار گرفتند. با اجرای ۲۷ آزمایش طراحی‌شده و تحلیل آماری نتایج حاصل از مدل‌ رگرسیونی استخراج شده، مشخص شد که پارامترهای ضخامت تیرک و شعاع ذره بیشترین تأثیر را در افزایش نیروی بحرانی منیپولیشن دارند، درحالی‌که افزایش طول تیرک و ارتفاع سوزن منجر به کاهش این نیرو می‌شود. بررسی نمودارهای سه‌بعدی نشان داد که تأثیر متقابل پارامترها بر نیروی بحرانی قابل‌توجه بوده و عملکرد نهایی منیپولیشن به ترکیب مناسب ویژگی‌های هندسی و فیزیکی وابسته است. همچنین، تحلیل باقیمانده‌ها، توزیع نرمال خطا و دقت بالای مدل (R² &gt; 99%) را تأیید کرد. نتایج این تحقیق می‌تواند به‌عنوان مبنایی برای طراحی و توسعه بهینه ابزارهای منیپولیشن مورداستفاده قرار گیرد.
+
+### بررسی اثر پارامترهای هندسی و ساختاری نانولوله‌های کربنی بر جذب صوت در محیط گازی آرگون با رویکرد شبیه‌سازی دینامیک مولکولی
+
+محمد کمالوند, فهیمه مختاری, محمد مهدی جلیلی · 2027-01-01 · مکانیک سازه ها و شاره ها
+
+DOI 10.22044/jsfm.2026.16429.3982 | openalex | License cc-by
+
+https://jsfm.shahroodut.ac.ir/article_3773_274facca72c3492758def12aa7f869f8.pdf
+
+آلودگی صوتی یکی از چالش‌های مهم محیط زیست است که می‌تواند سلامت انسان و پایداری اکوسیستم را تهدید کند. استفاده از نانوساختارهای کربنی به‌دلیل استحکام مکانیکی بالا و ویژگی‌های منحصربه‌فرد هندسی، رویکردی نوین برای جذب صوت در مقیاس نانو متر به‌شمار می‌آید. در این پژوهش، انتشار و جذب امواج صوتی در محیط گازی آرگون با بهره‌گیری از شبیه‌سازی دینامیک مولکولی بررسی شد. مدل ابتدا در غیاب جاذب اعتبارسنجی گردید و سپس اثر قطر، تعداد، آرایش و فرکانس بر پارامترهای آکوستیکی شامل ضریب میرایی، عدد موج و ضریب جذب تحلیل شد. نتایج نشان داد افزایش قطر نانولوله‌ها سطح تماس مؤثر را گسترش داده و افزایش تعداد آن‌ها با کاهش مسیر آزاد مؤثر مولکول‌ها، کارایی جذب را بهبود می‌دهد. آرایش مثلثی با محدودسازی فضا و افزایش برخوردهای گاز– دیواره، بالاترین ضریب جذب را ایجاد کرد. همچنین بررسی وابستگی فرکانس نشان داد میان فرکانس، ضریب میرایی و ضریب جذب همبستگی مستقیم برقرار است که تطابق آن با مطالعات پیشین، اعتبار شبیه‌سازی حاضر را تأیید می‌کند. محدودیت اصلی مطالعه، تمرکز بر محیط گازی آرگون و استفاده از نانولوله‌های تک‌جداره با ابعاد محدود است. با این وجود، یافته‌ها بر اهمیت بهینه‌سازی هندسه و پارامترهای ساختاری نانوجاذب‌ها برای طراحی سامانه‌های کارآمد کنترل نویز در فرکانس‌های بالا تأکید دارند.
+
+### A novel approach through spherical functions in the characterization of invariant functions
+
+Rocío Díaz Marín, Linda V. Saal · 2027-01-01 · Orbita Mathematicae
+
+DOI 10.2140/om.2027.4.67 | openalex | License unknown
+
+https://msp.org/om/2027/4-1/om-v4-n1-p03-s.pdf
+
+Abstract unavailable.
+
+### Shadowing maps
+
+Alfonso Artigue · 2027-01-01 · Orbita Mathematicae
+
+DOI 10.2140/om.2027.4.29 | openalex | License cc-by
+
+https://arxiv.org/pdf/2504.00171
+
+This article is about the shadowing property of homeomorphisms on compact metric spaces with the focus on the map associating a point of the space to each pseudoorbit — this is what we call a “shadowing map”. Based on some particular dynamical properties, such as expansivity, we develop a brief theory and a hierarchy of such maps. We consider examples as odometers, shifts on infinite spaces, topologically hyperbolic homeomorphisms and north–south dynamics. We revisit a well-known technique for proving shadowing of expansive homeomorphisms with canonical coordinates due to R. Bowen to obtain a shadowing map with the property we call “self-tuning” from a hyperbolic bracket. This notion is introduced as part of the hierarchy of shadowing maps studied herein.
+
+### Coprime extensions of indecomposable solutions to the Yang–Baxter equation
+
+Carsten Dietzel · 2027-01-01 · Orbita Mathematicae
+
+DOI 10.2140/om.2027.4.1 | openalex | License unknown
+
+https://msp.org/om/2027/4-1/om-v4-n1-p01-s.pdf
+
+Abstract unavailable.
+
+### High-frame-rate RIXS spectroscopy using a JUNGFRAU detector with an iLGAD sensor
+
+Nuno Duarte, Loïc Le Guyader, Viktoria Hinger, Marco Ramilli, Justine Schlappa, Robert E. Carley, Maria Carulla, Yi–Ping Chang et al. · 2027-01-01 · Journal of Synchrotron Radiation
+
+DOI 10.1107/s160057752601221x | openalex | License cc-by
+
+https://journals.iucr.org/s/issues/2027/01/00/kam5014/kam5014.pdf
+
+Resonant inelastic X-ray scattering (RIXS) is a powerful photon-in/photon-out spectroscopy technique for probing electronic, magnetic, and lattice excitations in matter. Time-resolved RIXS extends this capability through a stroboscopic optical pump-probe scheme to characterize the time evolution of the photoexcitation and subsequent relaxation dynamics of a sample. This technique is, however, extremely photon-hungry, requiring high repetition rates and intense X-rays. The Heisenberg RIXS (hRIXS) spectrometer at the Spectroscopy and Coherent Scattering (SCS) instrument of the European X-ray Free-Electron Laser (EuXFEL) is designed to exploit its high repetition rate while maintaining optimal time and energy resolution. In this work, we demonstrate the successful deployment of a JUNGFRAU detector equipped with an inverse low gain avalanche diode (iLGAD) sensor for time-resolved RIXS studies in the soft X-ray range, using the hRIXS spectrometer. A spatial resolution of 19.71 ± 0.7 µm and a resolving power exceeding 10000 were achieved at an unprecedented frame rate of 47 kHz. Intra-train resolved data measured from cupric oxide (CuO) with an FEL peak fluence of 1.8 mJ cm-2 for 928.5…
+
+### Guiding isotropic active fluids with anisotropic friction
+
+Cody Dylan Schimming, Brian A. Camley · 2027-01-01 · Soft Matter
+
+DOI 10.1039/d6sm00253f | openalex | License cc-by
+
+https://doi.org/10.1039/d6sm00253f
+
+Inspired by recent experiments of cells accumulating on anisotropic substrates, we study a two-dimensional, compressible, isotropic, active fluid in the presence of anisotropic friction. We find that, at high enough...
+
+### State Localization and Selective Charge Filtering Near a Null Point
+
+Sanjoy Patra, Jibin Sivanarayan, Vivek N. Bhat, Philip Daniel Maret, Atandrita Bhattacharyya, Sayan Ghosh, Mahesh Hariharan, Vivek Tiwari · 2027-01-01 · Chemical Science
+
+DOI 10.1039/d6sc07342e | openalex | License cc-by-nc
+
+https://doi.org/10.1039/d6sc07342e
+
+Abstract unavailable.
+
+### A dual-DBR-enhanced Tamm plasmon nanolaser with enhanced emission, output power and wide near-infrared tunability
+
+Mohammad Tahsin Alam, Zafrin Jahan Nikita, Ying Y. Tsui, Md Zahurul Islam · 2027-01-01 · Nanoscale Advances
+
+DOI 10.1039/d6na00180g | openalex | License cc-by-nc
+
+https://pubs.rsc.org/na/article-pdf/doi/10.1039/d6na00180g/15299668/d6na00180g.pdf
+
+Abstract unavailable.
+
+### Solvent and field effects on photoinduced ring opening: dynamics of furan as a case study
+
+Davide Avagliano, Sandra Gómez, Lea Maria Ibele · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00099a | openalex | License cc-by
+
+https://pubs.rsc.org/FD/article-pdf/doi/10.1039/D6FD00099A/0/D6FD00099A.pdf
+
+In this work, we approach the simulation of the light-induced ultrafast dynamics of furan from a new angle. We deeply investigate the impact of the explicit inclusion of the incident pulse and the description of protic and aprotic solvents on the photorelaxation. Upon excitation, furan is driven back to its electronic ground state via two deactivation channels: one characterized by ring-puckering of the oxygen and one by ring opening via breaking of the carbon-oxygen bond. We found that explicitly including an 11 fs pulse in the simulation has a slight accelerating effect on the population dynamics; in addition, we could see an increase in the coherent motion of the puckering mode of furan. Interestingly, both solvents facilitate the ring opening, but it is more enhanced in protic methanol due to hydrogen-bonding of the solvent stabilizing the ring-open molecule. Overall, the study validates the general robustness of the routine approximation of simulating photodynamics in the gas phase using the sudden excitation approximation, but it also highlights differences that form the basis for future improvements of extending nonadiabatic dynamics simulations to an improved description…
+
+### Towards direct dynamics simulation of photochemistry without the Born–Oppenheimer approximation
+
+Jong‐Kwon Ha, Edith Leal-Sánchez, Ryan J. MacDonell · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00096g | openalex | License cc-by
+
+https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00096g
+
+The simulation of photochemical reactions requires a quantum mechanical treatment of electronic and nuclear dynamics. Most simulation approaches use the Born-Oppenheimer (BO) approximation and calculations of nonadiabatic couplings to evolve a wavefunction on a set of BO electronic states. However, the use of BO states presents several challenges, such as discontinuous surfaces, singular terms in the Hamiltonian, and double-valued boundary conditions. We present a direct dynamics approach for molecular vibronic dynamics which does not invoke the BO approximation simply by avoiding diagonalization of the electronic part of the Hamiltonian. By employing a diabatic propagation scheme for the orbitals, we ensure that all electronic terms vary smoothly as a function of nuclear coordinates in a basis of configuration state functions (CSFs). We derive equations of motion for mixed quantum-classical dynamics techniques employing averaged potentials, such that the simulated trajectories evolve on linear combinations of CSF surfaces. We test our approach for lithium hydride and ethylene. In contrast with BO electronic surfaces, we find that all CSF surfaces and couplings are smooth and…
+
+### Advances in the projected forces and momenta decoherence method for attosecond nonadiabatic molecular dynamics
+
+Gilbert Grell, Joachim Galiana, Stefano M. Cavaletto, Jesús González‐Vázquez, Alicia Palacios, Fernando Martín · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00086j | openalex | License cc-by-nc
+
+https://doi.org/10.1039/d6fd00086j
+
+Abstract unavailable.
+
+### Time-resolved core-level photoelectron spectroscopy of glycine fragmentation: a case study on the capabilities and limitations of site-selective probes at XFELs
+
+Antoine Sarracini, Lorenzo Paoloni, Christopher A. Arrell, Sven Augustin, Loïc Bassement, Christoph Bostedt, Sergio Díaz‐Tendero, Davide Faccialà et al. · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00069j | openalex | License cc-by
+
+https://doi.org/10.1039/d6fd00069j
+
+This paper presents the time-resolved X-ray photoelectron spectroscopy (TR-XPS) setup at the Swiss Free-Electron Laser (SwissFEL) Maloja endstation for investigating the ultrafast dynamics of gas-phase molecules with site-specificity. As a case study, we investigate the dissociative photoionization of glycine. By tracking the C 1s, N 1s, and O 1s core-level edges, we resolve the site-specific dynamics following multiphoton ionization. Guided by ab initio theory, the measurements are modeled using a global kinetic fit. Using this model, we report a glycine parent cation lifetime of 395 ± 25 fs, consistent with the theoretically predicted barrier to C-C bond rupture. We track fragment separation in real time via carboxyl red-shifts, which signal the relaxation of coulombic repulsion between the COOH and the iminium ion (CH2NH2+). Finally, we address fundamental technical challenges, including the temporal limitations imposed by laser-induced optical sidebands in the presence of high-intensity fields, understanding the modulated ground-state bleach signal, and the complexities of the theoretical framework that couples ab initio molecular dynamics with high-level quantum-chemical…
+
+### Spectrally resolved X-ray scattering
+
+David J. Romano, Benjamin H. Savitzky, Andrés Moreno Carrascosa, Alexander Narkiewicz-Jodko, Joseph D. Geiser, Patrick Yuheng Wang, Lisa Huang, Stuart W. Crane et al. · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00068a | openalex | License cc-by
+
+https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00068a
+
+The Bethe surface represents the X-ray scattering cross section as a function of momentum transfer and energy loss, mapping the electronic spectrum of the target via the inelastic transition matrix elements. By effectively merging spectroscopy and scattering, a time-resolved measurement of the molecular Bethe surface during a chemical reaction could reveal details of the reaction path through the manifolds of electronic states and conical intersections. However, conventional imaging detectors used for X-ray scattering lack energy resolution. We demonstrate here how the Bethe surface can be measured with the help of a spectral filter in the form of a thin zinc metal foil inserted between the target and the detector. Harnessing the inherent stochasticity of X-ray pulses generated by self-amplified spontaneous emission at X-ray free-electron lasers (XFELs), we demonstrate how the double-differential X-ray scattering cross section can be reconstructed using a novel ghost-imaging algorithm. Corrections for fluorescence from the metal filter need to be applied. The method requires excellent signal levels that can be obtained for molecules with large scattering cross sections, but…
+
+### Understanding resonant inelastic X-ray scattering experiments of diazines via quantum dynamics simulation
+
+Antonia Freibert, Sebastian Eckert, Vinícius Vaz da Cruz, Alexander Föhlisch, Nils Huse · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00063k | openalex | License cc-by
+
+https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00063k
+
+We present a combined theoretical and experimental study of the three diazine isomers pyrazine, pyrimidine, and pyridazine by means of resonant inelastic X-ray scattering (RIXS) at the nitrogen K-edge, employing fully time-dependent quantum dynamics simulations to understand the role of nuclear motion in core-excited states. The RIXS process is simulated by wave-packet propagation in both the valence- and core-excited state manifolds, carried out with the (multilayer) multiconfigurational time-dependent Hartree [(ML-)MCTDH] method. We use linear vibronic coupling Hamiltonians with up to 22 electronic states and compare a full-dimensional (24-mode) and a reduced six-mode model. We find good agreement between experiment and theory for all three molecules. In particular, our study highlights the essential role of nuclear motions during the population of short-lived intermediate core-excited states. Specifically, we show that ultrafast non-adiabatic transitions induce symmetry distortion that leads to additional emission bands, while interstate vibrational dynamics lead to vibrational progressions in the inelastic scattering spectra. These results establish a dynamical picture of the…
+
+### Beyond minimum energy conical intersections: a data-driven reconstruction of the accessible intersection seam
+
+Conner Baucom, Eleftherios Mainas, Elisa Pieri · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00060f | openalex | License cc-by-nc
+
+https://doi.org/10.1039/d6fd00060f
+
+Abstract unavailable.
+
+### Design and evaluation of a large area lateral dielectric barrier discharge plasma reactor for wastewater treatment
+
+Deepchandra Joshi, G. Veda Prakash, Shaikh Ziauddin Ahammad, Satyananda Kar, Trichur Ramaswamy Sreekrishnan · 2027-01-01 · Environmental Science: Water Research &amp; Technology
+
+DOI 10.1039/d6ew00818f | openalex | License unknown
+
+https://doi.org/10.2139/ssrn.6570252
+
+Abstract unavailable.
+
+### Local structures of uranyl complexes with acetate, carbonate, and cysteine: analyzed by HERFD-XANES and EXAFS spectroscopy
+
+Akihiro Uehara, Daiju Matsumura, Daisuke Akiyama, Akira Kirishima, Shino Homma‐Takeda, Teruaki Konishi, Takumi Yomogida, Kenji Ishii · 2027-01-01 · Dalton Transactions
+
+DOI 10.1039/d6dt02044e | openalex | License cc-by
+
+https://www.researchsquare.com/article/rs-7673847/latest.pdf
+
+Uranium has the potential to form complexes with biological ligands in body fluids upon internal exposure. The coordination of U with biological ligands was analyzed by using high energy resolution fluorescence detected X-ray absorption near edge structure (HERFD-XANES) at the U L3 edge. Samples measured were uranium dioxide, uranyl acetate, carbonate, and cysteine. The symmetry of the compounds was discussed based on the results of linear combination least-squares fit modeling of the spectra. The pre-edge peak, which was not observed in conventional XANES spectra, was observed in HERFD-XANES spectra. The characteristics of the pre-edge corresponding to the quadrupole transition from the 2p3/2 to 5f orbitals by U 5f-O 2p orbital mixing reflected the coordination symmetry of the uranyl compounds. The peak sensitively reflects distortions of the equatorial ligands; steric hindrance between the methyl groups in acetate causes the ligands to bend within the equatorial plane or induces asymmetric distortions in the bond angles. Differences between the shoulder peak of carbonate and that of acetate in the HERFD-XANES spectra were observed, and the peak energies in the experimental data…
+
+### Broadband impulsive stimulated Raman spectroscopy reveals electronic state-specific vibronic coupling and vibrational coherence transfer through nonadiabatic electronic coupling
+
+Ramandeep Kaur, Shaina Dhamija, Garima Bhutani, Amit kumar, Arijit K. De · 2027-01-01 · Physical Chemistry Chemical Physics
+
+DOI 10.1039/d6cp02740g | openalex | License cc-by
+
+https://arxiv.org/pdf/2604.23731
+
+Vibrational wavepacket dynamics in the ground (X0+g) and excited (B0+u) electronic states of iodine (in carbon tetrachloride) under impulsive-pump/broadband-probe excitation are revisited. A method for accurate chirp correction, necessary to determine the zero time for each component of spectrally dispersed data and thereby separate coherent vibrational dynamics from coherent artifacts and population kinetics, is introduced. We show that from these processed time-domain data, or from their Fourier transform (i.e., the spectrum), the absolute Raman cross-section in the ground electronic state can be calculated, and we further extend this method as a benchmark to calculate the same for the excited electronic state; these cross-sections report on vibronic couplings specific to these states. It is argued that, for quantifying vibronic coupling from pump-probe measurements, using the absolute Raman cross-section rather than other parameters (such as the Huang-Rhys parameter) is more appropriate. Further, since the Fourier transform of the processed data yields information on vibrational modes averaged over the dephasing time, a wavelet analysis is performed to yield a joint…
+
+### Elucidating the control of circular dichroism in ion yield via chirped pulses with tailored models
+
+Leon A. Kerber, Daniel M. Reich · 2027-01-01 · Physical Chemistry Chemical Physics
+
+DOI 10.1039/d6cp02521h | openalex | License cc-by
+
+https://doi.org/10.1039/d6cp02521h
+
+We theoretically investigate circular dichroism in the ion yield following 1 + 1 + 1 ionization of 3-methylcyclopentanone using femtosecond linearly chirped laser pulses, inspired by recent experiments [S. Das et al., Phys. Chem. Chem. Phys., 2025, 27, 8043-8051]. To this end, we numerically solve the time-dependent Schrödinger equation and evaluate the total population in the Rydberg states at the end of the second absorption step. The A-band transition in the first absorption step is treated using state-of-the-art quantum-chemical calculations, whereas the second absorption step is described via an effective model. Within our framework, we identify the interplay between the first and second absorption steps as the key explanation for the experimentally observed chirp dependence of the anisotropy. By elucidating this mechanism for the chirp-enhanced signal, our findings contribute to the development of improved control schemes for chiral molecules.
+
+### Interaction-dependent spin-wave nonreciprocity in helical CoFeB/NiFe bilayers
+
+Claudia Negrete, Omar J. Suarez, Attila Kákay, Jorge A. Otálora · 2027-01-01 · Physical Chemistry Chemical Physics
+
+DOI 10.1039/d6cp02465c | openalex | License cc-by
+
+https://arxiv.org/pdf/2604.00922
+
+We investigate the nonreciprocal spin-wave properties of a helical equilibrium state in a versatile CoFeB/NiFe bilayer, focusing in particular on the resulting frequency shift. To this end, we extend the...
+
+### Single-orientation crystalline domains of active Brownian particles lead to collective motions
+
+Cheng Y. Yang, Qiandong Dai, Shun Xu, Xin Zhou · 2027-01-01 · Physical Chemistry Chemical Physics
+
+DOI 10.1039/d6cp01233g | openalex | License cc-by
+
+https://pubs.rsc.org/cp/article-pdf/doi/10.1039/D6CP01233G/15230295/d6cp01233g.pdf
+
+Active Brownian particles, even without attractive and anisotropic inter-particle interactions, undergo motility-induced phase separation (MIPS), with the high-density phase characterized by structurally ordered clusters as well as collective motion regions. However, the connection between the ordered structure and velocity correlation in this high-density phase remains unclear. In this study, we show for the first time that, within the high-density phase of MIPS, the regions of velocity correlation spatially coincide one-to-one with single-orientation crystalline domains. Particles at domain interfaces typically have inward-pointing active forces, which help to form or stabilize these structurally ordered domains. Consequently, the active forces in the bulk of the high-density phase appear random, but they are revealed to be aligned inward when the individual single-orientation crystalline domains are resolved. Each domain translates or rotates as a whole due to the net active force or torque acting upon it, thereby giving rise to a region of collective motion.
