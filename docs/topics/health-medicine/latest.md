@@ -1,5 +1,235 @@
 # Health Medicine
 
+### REABILITAÇÃO ORAL NO SISTEMA PÚBLICO DE SAÚDE DO BRASIL: ANÁLISE DA PRODUTIVIDADE AMBULATORIAL ENTRE 2015 E 2024
+
+Kayo Henrique Lima Fernandes, Luciele de Souza Da Silva, Luan da Silva Santos, Izabella Katarina Mendes e Silva, Bruna Thaís dos Santos Alencar, Luara Santana De Sousa, Anna Júlia Cartaxo Farias de Alencar Brito, Ricardo Barbosa Lima · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/q8m96496 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68559/40926
+
+Abstract unavailable.
+
+### Cold hardening in acute cold respiratory syndrome: Cascade model, boundaries of efficacy, and risk of allostatic overload
+
+V. S. Biryukov, А. І. Гоженко, Walery Żukow · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25523392 | openalex | License cc-by
+
+https://zenodo.org/records/25523393/files/ehs.50001.pdf
+
+EDU OLIMP PUBLICATIONS EDUCATION HEALTH SPORT eISSN IN PROCESS · Open Access · Peer-reviewed BIRYUKOV, Viktor, GOZHENKO, Anatoliy, and ZUKOW, Walery. Cold hardening in acute cold respiratory syndrome: Cascade model, boundaries of efficacy, and risk of allostatic overload. Education Health Sport. 2027;01:00001. https://doi.org/10.5281/zenodo.25523393 The journal has had 5 points in Ministry of Science and Higher Education parametric evaluation. § 8. 2) and § 12. 1. 2) 22.02.2019. © The Authors 2027; This article is published with open access at Licensee Open Journal Systems of Edu Olimp Publications in Torun, Poland Open Access. This article is distributed under the terms of the Creative Commons Attribution Noncommercial License which permits any noncommercial use, distribution, and reproduction in any medium, provided the original author (s) and source are credited. This is an open access article licensed under the terms of the Creative Commons Attribution Non commercial license Share alike. (http://creativecommons.org/licenses/by-nc-sa/4.0/) which permits unrestricted, non commercial use, distribution and reproduction in any medium, provided the work is properly cited. The…
+
+### General theory of cold: Thermodynamic, thermophysiological and pathogenetic foundations of the doctrine of cold syndrome
+
+V. S. Biryukov, Walery Żukow, А. І. Гоженко · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25650290 | openalex | License cc-by
+
+https://zenodo.org/records/25650291/files/00002.pdf
+
+BIRYUKOV, Viktor, ZUKOW, Walery, and GOZHENKO, Anatoliy. General theory of cold: Thermodynamic, thermophysiological and pathogenetic foundations of the doctrine of cold syndrome. Education Health Sport. 2027;01:00002. https://doi.org/10.5281/zenodo.25650291 The journal has had 5 points in Ministry of Science and Higher Education parametric evaluation. § 8. 2) and § 12. 1. 2) 22.02.2019. © The Authors 2027; This article is published with open access at Licensee Open Journal Systems of Edu Olimp Publications in Torun, Poland Open Access. This article is distributed under the terms of the Creative Commons Attribution Noncommercial License which permits any noncommercial use, distribution, and reproduction in any medium, provided the original author (s) and source are credited. This is an open access article licensed under the terms of the Creative Commons Attribution Non commercial license Share alike. (http://creativecommons.org/licenses/by-nc-sa/4.0/) which permits unrestricted, non commercial use, distribution and reproduction in any medium, provided the work is properly cited. The authors declare that there is no conflict of interests regarding the publication of this paper.…
+
+### The Mycobiome Associated with Oral Cancers First Case-Control Study from Iraq Using High Throughput Sequencing
+
+Shatha Ghani Abbas, Rajaa A. A. Al Anbagi · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.95-113 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/72869/34910
+
+Abstract unavailable.
+
+### Evaluation of Phanera semibifida (Kangkang Katup) as a Potential Antidiabetic Agent from Lingga Island, Riau Province, Indonesia
+
+Meyla Suhendra, Huda Shalahudin Darusman, Berry Juliandi, Siti Sa’diah, FITMAWATI, Puji Rianti · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.279-287 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/69964/35074
+
+Abstract unavailable.
+
+### Antidepressant Potential of Masoi (Cryptocarya massoia) Essential Oil Aromatherapy
+
+Lia Rosma Ovianti, Kanthi Arum Widayati, Irmanida Batubara, Berry Juliandi · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.267-278 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/67274/35071
+
+Abstract unavailable.
+
+### Molecular Characterization of Hemagglutinin Gene H5N1 Avian Influenza Viruses Circulating in Indonesian Commercial Poultry During 2023–2024
+
+Aditya Ahkami Pratomo, Yuli Purwandari Kristianingrum, Michael Haryadi Wibowo · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.230-243 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/74335/34956
+
+Abstract unavailable.
+
+### From Forest Floor to Bioactive Potential: Insights into Termitomyces bulborhizus from Indonesia
+
+N S Zahida, Ivan Permana Putra, Muhammad Eka Prastya, Oktan Dwi Nurhayat · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.208-220 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/72963/34953
+
+Abstract unavailable.
+
+### Ethanolic Extract of Citrullus lanatus (Red Watermelon) Mesocarp Reduces Body Weight and Fasting Blood Glucose by Regulating AMPK and Malondialdehyde in a Type 2 Diabetic Rat Model
+
+Melinda Fauziah, Agung Susanto, Ratih Dewi Yudhani, Yuliana Heri Suselo · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.181-194 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/71306/34950
+
+Abstract unavailable.
+
+### Promoting Anti-Inflammatory and Diabetic Wound Healing through the Application of Formulated Andaliman Nanoparticles (Zanthoxylum acanthopodium DC.)
+
+Sri Widia Ningsih, Nadroh Br Sitepu, Ernoviya, Edi Suratno, Saharman Gea · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.11-21 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/64854/34811
+
+Abstract unavailable.
+
+### ALTERAÇÕES EM FÍGADO DE CAMUNDONGOS EXPOSTOS A FUMAÇA DO NARGUILÉ E CIGARRO ELETRÔNICO POR 90 DIAS
+
+Eduardo Padilha Correa Filho, Sarah Freygang Mendes Pilati, Isadora Reis De Souza, Jennifer Pereira Correa · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/tqf0fg35 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/67267/40904
+
+Abstract unavailable.
+
+### PREVALÊNCIA DA DISCREPÂNCIA DE BOLTON EM PACIENTES DA CLÍNICA DE ORTODONTIA DA UNIVERSIDADE FEDERAL FLUMINENSE
+
+Anderson Jãna Rosa, José Carlos Magalhães, Ido Luiz de Azevedo Feiten, Ésio de Oliveira Vieira, Beatriz de Souza Vilella, Oswaldo de Vasconcellos Vilella · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/t1etv978 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68200/40689
+
+Abstract unavailable.
+
+### FECHAMENTO DE DIASTEMAS PELA TÉCNICA DIRETA: RELATO DE CASO CLÍNICO
+
+François Isnaldo Dias Caldeira, Guilherme Vieira Luvisoto Belotto, Bruna Mariano de Jesus Rodrigues, Izabela Carolina Dos Reis, Victor Humberto Obergoso Flores, Larissa Santana Rodriguez · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/smpmyn34 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68258/40733
+
+Abstract unavailable.
+
+### Evidence-Based Guidelines for Patients Rehabilitated with Removable Dentures: An Oral Hygiene Guide
+
+Carlos Roberto Teixeira Rodrigues, Diogo Matos De Carvalho, Wayne José Batista Cordeiro, Plínio Mendes Senna, Mônica Zacharias Jorge, Laila Zarranz, Monique Solon‐de‐Mello, Simone Saldanha Ignácio de Oliveira et al. · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/qj4ghy82 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68866/40972
+
+Abstract unavailable.
+
+### POLÍMERO PEEK COMO ALTERNATIVA NA RETENÇÃO INTRARRADICULAR: UMA REVISÃO INTEGRATIVA DE LITERATURA
+
+Gabriela Silva Generoso, David Sampaio Moreira, Alexandra Amorim Helfenstein, Giselle Maria Marchi · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/qhxey131 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/67623/40567
+
+Abstract unavailable.
+
+### FATORES ASSOCIADOS À CONCLUSÃO DO TRATAMENTO ODONTOLÓGICO EM UMA CLÍNICA-ESCOLA
+
+Ana Vitória Tenório Lima, Túlio Marcílio Araújo Silva, Cinthia Natali Pontes dos Santos, Jackeline Mayara Inácio Magalhães, Gustavo Pina Godoy, Adriano Referino da Silva Sobrinho · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/p0mk3660 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68715/40967
+
+Abstract unavailable.
+
+### TRATAMENTO CIRÚRGICO E REGENERATIVO DE CISTO PERIAPICAL APÓS REINTERVENÇÃO ENDODÔNTICA: RELATO DE CASO
+
+Eduardo Nunes, Beatriz Santos Bernardino, Luana Barros da Matta Santos, Patrick Rocha Osborne, Aida Renée Assayag Hanan, Emílio Carlos Sponchiado Júnior · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/m710z953 | openalex | License unknown
+
+https://doi.org/10.22409/m710z953
+
+Abstract unavailable.
+
+### CORRELAÇÃO ENTRE A REALIZAÇÃO DO PRÉ-NATAL ODONTOLÓGICO PELAS GESTANTES E A SAÚDE BUCAL DE SEUS FILHOS
+
+Sulamita Lemos Lima, Kallana Mezzomo Faccin, Luana Pavoski, Lauren Oliveira Lima Bohner, Maria Tayara Marques de Freitas · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/k9tz1h68 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68946/40979
+
+Abstract unavailable.
+
+### IMPACTO DO TRATAMENTO ORTODÔNTICO SOBRE O COTIDIANO DOS PACIENTES: ALINHADOR ESTÉTICO VS. APARELHO FIXO
+
+Anderson Jãna Rosa, Priscilla Carvalhal de Oliveira, Cláudia Trindade Mattos, Oswaldo de Vasconcellos Vilella, Mariana Martins e Martins, Beatriz de Souza Vilella · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/fharr341 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68293/40759
+
+Abstract unavailable.
+
+### SOLUÇÕES PROTÉTICAS PARA DENTES ANTERIORES DECÍDUOS APÓS EXTENSA LESÃO CARIOSA: UMA ABORDAGEM DA ODONTOLOGIA CONTEMPORÂNEA
+
+Thaina Soares Carvalho, Tamara Rafaela Mendes Rezende, Walber Figueiredo Madureira · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/d750r247 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68050/40583
+
+Abstract unavailable.
+
+### ANÁLISE FRACTAL COMO FERRAMENTA ADJUVANTE NA AVALIAÇÃO DA ESTABILIDADE DE IMPLANTES DENTÁRIOS
+
+Daniel Adrian Silva Souza, Frederico Sampaio Neves, Paulo Cesar Pinheiro Feitosa · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/b7mw0850 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68054/40601
+
+Abstract unavailable.
+
+### MICRORGANISMOS ORAIS: PORTAS DE ENTRADA PARA DOENÇAS LOCAIS E SISTÊMICAS
+
+Brunna de Oliveira Dias, Caroline Mamy Tsuruda, Leonardo Andrade Laurentino, Elisangela de Fátima Gobo Viotto, Alessandra De Lima · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/5jbrar37 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68361/40917
+
+Abstract unavailable.
+
+### RESSONÂNCIA MAGNÉTICA E TOMOGRAFIA COMPUTADORIZADA DE FEIXE CÔNICO PARA O DIAGNÓSTICO DIFERENCIAL ENTRE CISTOS E GRANULOMAS PERIAPICAIS: REVISÃO INTEGRATIVA
+
+Antônio José Araújo Pereira Júnior, Bruna Eulália Da Silva Mateus, Cristiano Jacques Silva Tobias, Izabel Hoelzle Rodrigues, Matheus William Santos Pereira · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/05vfy618 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68478/40918
+
+Abstract unavailable.
+
 ### An integrated, scalable process for adherent cultivated meat production: from adhesion-profile cell selection to the safety-verified product
 
 Hiroaki Hatano, Ibuki Kokido, Keita Tanaka, Satoshi Inoue, Masanobu Kowaka, Takahiro Sunaga, Naomi Nakamura, Misaki Sawada et al. · 2027-01-01 · Sustainable Food Technology
@@ -9,6 +239,16 @@ DOI 10.1039/d6fb00357e | openalex | License cc-by
 https://pubs.rsc.org/fb/article-pdf/doi/10.1039/D6FB00357E/15129225/d6fb00357e.pdf
 
 We established an integrated, scalable packed-bed bioreactor process for adherent cultivated meat, producing safety-verified, low-fat duck liver cell paste.
+
+### Utilizing Lead aVR QRS Morphology to Localize Abnormal Substrates in Arrhythmogenic Right Ventricular Cardiomyopathy
+
+Chiao‐Chin Lee, Chin‐Yu Lin, Fa‐Po Chung, Yenn‐Jiang Lin, Shih‐Lin Chang, Li‐Wei Lo, Yu‐Feng Hu, Ta‐Chuan Tuan et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0547 | openalex | License cc-by-nc
+
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e14.pdf
+
+Abstract unavailable.
 
 ### Occupational participation and occupational therapy care in Myotonic Dystrophy: A narrative literature review
 
@@ -30,13 +270,23 @@ https://www.the-innovation.org/data/article/export-pdf?id=6b0cfbe45a1a0615ab6db9
 
 Background The rapid emergence of drug-resistant SARS-CoV-2 variants poses a persistent challenge to current antiviral strategies. Mutations in key viral targets, including RNA-dependent RNA polymerase (RdRp), main protease (3CLpro), and papain-like protease (PLpro), have been shown to markedly reduce the efficacy of approved therapeutics, highlighting the urgent need for next-generation antivirals capable of overcoming resistance. Methods Here, we report the discovery of a novel class of PLpro inhibitors through an Artificial Intelligence-Driven Drug Discovery (AIDD) strategy based on a topology-constrained molecular generative model (Tree-Invent) integrated with structure-guided optimization. Results Scaffold hopping from a previously reported lead enabled the identification of a quinoline-based chemical series with substantially improved metabolic stability and antiviral potency. Structure-guided optimization yielded compound 16, which exhibited potent enzymatic inhibition of PLpro (IC50 = 10.5 nM), robust antiviral activity against multiple SARS-CoV-2 variants, including Omicron BA.5 and XBB.1, and favorable pharmacokinetic properties following oral administration. Notably,…
 
-### Utilizing Lead aVR QRS Morphology to Localize Abnormal Substrates in Arrhythmogenic Right Ventricular Cardiomyopathy
+### Nationwide Trends in the Incidence and Fatality of Acute Myocardial Infarction and Stroke in Korea, 2011–2023
 
-Chiao‐Chin Lee, Chin‐Yu Lin, Fa‐Po Chung, Yenn‐Jiang Lin, Shih‐Lin Chang, Li‐Wei Lo, Yu‐Feng Hu, Ta‐Chuan Tuan et al. · 2027-01-01 · Korean Circulation Journal
+Jaewon Khil, Sojung Shin, Seo Jeong Shin, J K Lee, Minsung Cho, Na Yeon Ahn, Sang Gyeong Lee, Yeongchang Jo et al. · 2027-01-01 · Korean Circulation Journal
 
-DOI 10.4070/kcj.2025.0547 | openalex | License cc-by-nc
+DOI 10.4070/kcj.2026.0060 | openalex | License cc-by-nc
 
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e14.pdf
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e40.pdf
+
+Abstract unavailable.
+
+### Contemporary Clinical Practices in Korean Patients With Coronary Chronic Total Occlusion: Results From the K-CTO Nationwide Retrospective Registry
+
+Jung‐Joon Cha, Yonggu Lee, Dong-Eon Kim, Byeong‐Keuk Kim, Seung-Jun Lee, Seung‐Woon Rha, J Cho, Jung‐Kyu Han et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0412 | openalex | License cc-by-nc
+
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e4.pdf
 
 Abstract unavailable.
 
@@ -60,13 +310,113 @@ https://doi.org/10.4070/kcj.2026.0176
 
 Abstract unavailable.
 
-### Nationwide Trends in the Incidence and Fatality of Acute Myocardial Infarction and Stroke in Korea, 2011–2023
+### The Stratified Association of Left Atrial Volume Index and Dynamic Change of Pulmonary Arterial Pressure on Prognosis After Catheter Ablation in Patients With Persistent Atrial Fibrillation
 
-Jaewon Khil, Sojung Shin, Seo Jeong Shin, J K Lee, Minsung Cho, Na Yeon Ahn, Sang Gyeong Lee, Yeongchang Jo et al. · 2027-01-01 · Korean Circulation Journal
+Yoon Jung Park, Jiwon Park, Min-Su Jung, Tae-Wan Chung, Hee Jeong Lee, Jongmin Hwang, Hyungseop Kim, Hyoung‐Seob Park et al. · 2027-01-01 · Korean Circulation Journal
 
-DOI 10.4070/kcj.2026.0060 | openalex | License cc-by-nc
+DOI 10.4070/kcj.2026.0065 | openalex | License cc-by-nc
 
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e40.pdf
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e26.pdf
+
+Abstract unavailable.
+
+### Implantable Cardioverter-Defibrillator Therapy in Apical Hypertrophic Cardiomyopathy: Insights From a Multicenter Study
+
+Yae Min Park, Jaemin Shim, Mi Suk Cha, Jong‐Il Choi, Sang Weon Park, In Suck Choi, Young-Hoon Kim · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2026.0049 | openalex | License cc-by-nc
+
+https://doi.org/10.4070/kcj.2026.0049
+
+Abstract unavailable.
+
+### (Pro)renin Receptor Regulates LDL-C Metabolism and Exacerbates Atherosclerosis via SREBP2/PCSK9/LDLR Pathway
+
+Kaiwen Sun, Wei Zhang, Wanyu Liu, Cuiping Bai, Yinong Jiang, Ying Zhang, Wei Song · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2026.0038 | openalex | License cc-by-nc
+
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e25.pdf
+
+Abstract unavailable.
+
+### Differential Prognostic Impact of Potent P2Y 12 Inhibitors in Patients With Acute Myocardial Infarction by Bleeding Risk
+
+Hyun Sung Joh, Seung Hun Lee, Sang Yoon Lee, Hyun Kuk Kim, Woo‐Hyun Lim, Hack‐Lyoung Kim, Jae‐Bin Seo, Woo‐Young Chung et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2026.0033 | openalex | License cc-by-nc
+
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e23.pdf
+
+Abstract unavailable.
+
+### Tailored Calibration Approach for Hemodynamic Boundary Conditions in CT-FFR
+
+Yoon A Kim, Daebeom Park, Doyeon Hwang, Seokhun Yang, Sang‐Hyeon Park, Chang‐Wook Nam, Joon‐Hyung Doh, Hyun Kuk Kim et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0535 | openalex | License cc-by-nc
+
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e20.pdf
+
+Abstract unavailable.
+
+### Initial Antiplatelet Strategy and 1-Year Outcomes in East Asian Patients With Acute Myocardial Infarction and Renal Dysfunction
+
+Seok Kyu Oh, Kyung Hoon Cho, Min Chul Kim, Doo Sun Sim, Young Joon Hong, Ju Han Kim, Jang Hoon Lee, Chang‐Hwan Yoon et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0522 | openalex | License cc-by-nc
+
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e17.pdf
+
+Abstract unavailable.
+
+### Atrial Fibrillation/Flutter After Transcatheter Device vs. Surgical Closure of Atrial Septal Defect in a Korean Nationwide Cohort
+
+Joong Min Lee, Ye‐Jee Kim, Hwa Jung Kim, Young-Sun Park, Min Soo Cho, Myung‐Jin Cha, Gi‐Byoung Nam, Kee‐Joon Choi et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0487 | openalex | License cc-by-nc
+
+https://doi.org/10.4070/kcj.2025.0487
+
+Abstract unavailable.
+
+### LncRNA NRIR Promotes Myocardial Injury Through the miR-515-5p/SLC40A1 Axis: Diagnostic and Prognostic Implications in Acute Myocardial Infarction
+
+Peng Wang, Yuling Ma, Peirong Zhang, Lijun Xu, Yanwei Cheng, Tai Dou · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0472 | openalex | License cc-by-nc
+
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e9.pdf
+
+Abstract unavailable.
+
+### Long-term Impact of Residual Inflammatory Risk in Acute Myocardial Infarction Patients Treated With Percutaneous Coronary Intervention Who Achieved Optimal Lipid Control
+
+Sangho Hyun, Kyung An Kim, Kwan Yong Lee, Sang Hyun Kim, Myunhee Lee, Sungmin Lim, Byung‐Hee Hwang, Eun Ho Choo et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0469 | openalex | License cc-by-nc
+
+https://doi.org/10.4070/kcj.2025.0469
+
+Abstract unavailable.
+
+### Korean Multicenter Registry of Ranger™ Paclitaxel Coated Balloon for Femoropopliteal Artery Disease: K-Ranger Registry
+
+Chang‐Hwan Yoon, Sun–Hwa Kim, Seung‐Woon Rha, Young–Jin Choi, Sanghoon Shin, Gwang-Sil Kim, Sang‐Min Kim, Young-Jin Yoon et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0459 | openalex | License cc-by-nc
+
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e27.pdf
+
+Abstract unavailable.
+
+### Prognostic Value of Exercise-Induced Left Ventricular Functional Reserve Assessed by Left Ventricular Global Strain in Heart Failure With Preserved Ejection Fraction
+
+D R Kim, Jihoon Kim, Eun Kyoung Kim, Sung‐A Chang, Sung‐Ji Park, Jin-Oh Choi, Joonghyun Ahn, Jeong Hoon Yang · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0440 | openalex | License cc-by-nc
+
+https://doi.org/10.4070/kcj.2025.0440
 
 Abstract unavailable.
 
@@ -90,13 +440,23 @@ https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e7.pdf
 
 Abstract unavailable.
 
-### Contemporary Clinical Practices in Korean Patients With Coronary Chronic Total Occlusion: Results From the K-CTO Nationwide Retrospective Registry
+### Predictors and Outcomes of Occlusion of Jailed Side Branches Following Main Vessel Coronary Artery Stenting
 
-Jung‐Joon Cha, Yonggu Lee, Dong-Eon Kim, Byeong‐Keuk Kim, Seung-Jun Lee, Seung‐Woon Rha, J Cho, Jung‐Kyu Han et al. · 2027-01-01 · Korean Circulation Journal
+Tarek Abdel-Hameed Nagib Ahmed, Ahmed Mohammed Mekawy, Amr Youssef, Heba Mahmoud El-Naggar · 2027-01-01 · Korean Circulation Journal
 
-DOI 10.4070/kcj.2025.0412 | openalex | License cc-by-nc
+DOI 10.4070/kcj.2025.0422 | openalex | License cc-by-nc
 
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e4.pdf
+https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e8.pdf
+
+Abstract unavailable.
+
+### Real-World Outcomes of Cryoballoon vs. Radiofrequency Ablation in Atrial Fibrillation: A Multicenter Propensity-Matched Analysis of Short- and Long-term Efficacy
+
+Yeji Kim, Joo Hee Jeong, Hong Euy Lim, Il‐Young Oh, Myung‐Jin Cha, So‐Ryoung Lee, Ju Youn Kim, Chang Hee Kwon et al. · 2027-01-01 · Korean Circulation Journal
+
+DOI 10.4070/kcj.2025.0259 | openalex | License cc-by-nc
+
+https://doi.org/10.4070/kcj.2025.0259
 
 Abstract unavailable.
 
@@ -117,16 +477,6 @@ Yue Huang, Han Gong, Kangni Zou, Bingjie Li, Wen Wen, Zhengyu Li · 2027-01-01 �
 DOI 10.3802/jgo.2027.38.e33 | openalex | License cc-by-nc
 
 https://doi.org/10.3802/jgo.2027.38.e33
-
-Abstract unavailable.
-
-### Correlation of bevacizumab relative dose intensity with first-line treatment outcomes in advanced epithelial ovarian cancer
-
-Liming Zhang, Meilin Chen, Zhen Yang, Meiling Gong, Ruilian Yu · 2027-01-01 · Journal of Gynecologic Oncology
-
-DOI 10.3802/jgo.2027.38.e28 | openalex | License cc-by-nc
-
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e28.pdf
 
 Abstract unavailable.
 
@@ -157,26 +507,6 @@ Mika Okazawa‐Sakai, Takao Fujisawa, Tatsuyuki Chiyoda, Hiroshi Yagi, Ichinosuk
 DOI 10.3802/jgo.2027.38.e11 | openalex | License cc-by-nc
 
 https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e11.pdf
-
-Abstract unavailable.
-
-### Changes in Sepsis Hospitalizations and Mortality After Junior Physicians’ Walkout in the Republic of Korea: A Nationwide Interrupted Time-Series Study
-
-Yongseop Lee, Mun Jeong Choi, Jung Ho Kim, Jaehoon Kim, Min Han, Jung Ah Lee, Jin Young Ahn, Su Jin Jeong et al. · 2027-01-01 · Journal of Korean Medical Science
-
-DOI 10.3346/jkms.2027.42.e6 | openalex | License cc-by-nc
-
-https://jkms.org/Synapse/Data/PDFData/0063JKMS/jkms-42-e6.pdf
-
-Abstract unavailable.
-
-### Utilizing intraindividual cognitive variability to predict progression in stage 2 neuronal synuclein disease.
-
-Hannah Lane Combs, Parkinson's Progression Markers Initiative, Ryan Kurth, Anuprita Nair, Michele K. York, Daniel A. Weintraub, David-Erick Lafontant, Chelsea Caspell‐Garcia · 2027-01-01 · Neuropsychology
-
-DOI 10.1037/neu0001105 | openalex | License cc-by-nc-nd
-
-https://psycnet.apa.org/fulltext/2028-22440-001.pdf
 
 Abstract unavailable.
 
@@ -220,16 +550,6 @@ https://jhrlp.com/index.php/jhrlp/article/download/260/276
 
 Abstract unavailable.
 
-### Desarrollo de los Arcos Faríngeos. Revisión de la literatura
-
-Angela Cristina Astudillo González, Julian Alexandre Salinas Portilla · 2027-01-01 · Revista Multidisciplinaria Investigación Contemporánea
-
-DOI 10.58995/redlic.rmic.v5.n1.a271 | openalex | License cc-by
-
-https://revmic.com/index.php/IC/article/download/271/530
-
-The development of the pharyngeal arches plays a fundamental role in the embryonic formation of the head and neck, due to the diversity of structures that originate from them. The objective of this literature review was to describe the development of the pharyngeal arches and their role in the formation of the major craniofacial structures. To address this topic, a structured search was conducted in Scopus, PubMed/MEDLINE, and SciELO using terms related to the pharyngeal arches, craniofacial development, the neural crest, the mandible, the hyoid bone, the tongue, the oral cavity, and the palate. The analyzed literature showed that cells from the ectoderm, mesoderm, endoderm, and neural crest participate in a coordinated manner in the formation of bony, cartilaginous, muscular, vascular, and nervous components. Furthermore, a direct relationship was observed between the pharyngeal arches and the development of the mandible, tongue, face, and palate. Understanding these processes allows for a clearer interpretation of both normal craniofacial anatomy and the origin of various orofacial congenital anomalies.
-
 ### A Multi-domain Feature Fusion Approach with Ensemble Learning for ECG Arrhythmia Classification
 
 M. Naseri-Nasab, Mohammad‐Hassan Majidi, S. Khorashadizadeh · 2027-01-01 · International Journal of Engineering
@@ -240,45 +560,55 @@ https://www.ije.ir/article_244474_b06d44844a6fe6e315cc818e121b3a82.pdf
 
 Accurate classification of electrocardiogram (ECG) signals is vital for reliable arrhythmia detection and clinical decision support. This study proposes a lightweight ensemble framework for ECG heartbeat classification using compact multi-domain features. ECG segments centered on R-peaks are presented through morphological features generated via novel K-means–based template construction, RR interval–based temporal features, and wavelet features extracted using a four-level discrete wavelet transform. The fused features (269 in total) are classified using an ensemble of five heterogeneous classifiers with majority voting. Unlike deep learning approaches that require large feature sets and high computational cost, the proposed method achieves efficient and robust performance. Experiments on the MIT-BIH Arrhythmia Database demonstrate an overall accuracy of 99.36% and a macro-averaged F1-score of 0.96, indicating reliable performance across both common and rare arrhythmia classes. Unlike prior works that rely on single-feature domains or individual models, the proposed framework effectively leverages both feature fusion and classifier complementarity, making it well suited for…
 
-### Myocardial Bridging: More Than Just a Variant
+### Altered Sense of Self in Autism Spectrum Disorder: Interpretation Based on Predictive Coding Theory.
 
-Mohammad Satya Bhisma, Hyung‐Bok Park · 2027-01-01 · Journal of Cardiovascular Intervention
+Chung S, Son JW, Jeong SH · 2027-01-01 · Journal of the Korean Academy of Child and Adolescent Psychiatry
 
-DOI 10.54912/jci.2026.0035 | openalex | License cc-by-nc
+DOI 10.5765/jkacap.260037 | europe_pmc | License cc by-nc
 
-https://e-jci.org/Synapse/Data/PDFData/9980JCI/jci-6-e1.pdf
-
-Abstract unavailable.
-
-### Three-Year Outcomes of Drug-Eluting Stents, Drug-Coated Balloons, and Non-Drug-Eluting Devices in Native Femoropopliteal Artery Disease: An Analysis of the K-VIS ELLA Registry
-
-Jaeoh Lee, In Tae Jin, Chul‐Min Ahn, Jae‐Hwan Lee, Pil‐Ki Min, Ji‐Yong Jang, Chang‐Hwan Yoon, Seung‐Whan Lee et al. · 2027-01-01 · Journal of Cardiovascular Intervention
-
-DOI 10.54912/jci.2026.0031 | openalex | License cc-by-nc
-
-https://e-jci.org/Synapse/Data/PDFData/9980JCI/jci-6-e2.pdf
+https://europepmc.org/articles/PMC13919724
 
 Abstract unavailable.
 
-### Feature Selection and Hyperparameter Optimization of Convolutional Neural Networks Using the Ocotillo Optimization Algorithm for Pneumonia Detection from Chest X-Ray Images
+### Psychometric Validation of Knowledge and Attitudes to Mental Health Scales-Malay Version Among School-Going Adolescents in West Coast Sabah, Malaysia.
 
-Mona Yassen, Ancy Cheriyan · 2027-01-01 · Journal of Artificial Intelligence and Metaheuristics
+Sekhar SSN, Koh YM, Woon FC, Rahim SSSA · 2027-01-01 · Journal of the Korean Academy of Child and Adolescent Psychiatry
 
-DOI 10.54216/jaim.120103 | openalex | License cc-by
+DOI 10.5765/jkacap.260032 | europe_pmc | License cc by-nc
 
-https://www.americaspg.com/article/4499/pdf/stream
+https://europepmc.org/articles/PMC13919729
 
-Pneumonia diagnosis from chest X-ray images remains clinically important because subtle radiographic abnormalities can be difficult to assess consistently under high workload or limited expert availability. This study proposes an optimization-guided diagnostic framework that integrates the Ocotillo Optimization Algorithm (OcOA) with a Convolutional Neural Network (CNN) for binary pneumonia classification. Rather than introducing OcOA or CNN as new algorithms, the contribution lies in using OcOA in two complementary stages: feature selection over CNN-derived deep representations and hyperparameter optimization of the CNN classifier. The proposed pipeline was evaluated on the Chest X-Ray Images (Pneumonia) dataset, which contains pediatric radiographs labeled as Normal or Pneumonia. In the feature-selection stage, binary Ocotillo Optimization Algorithm (bOcOA) achieved the lowest average error, with a value of 0.523417. After feature selection, the CNN baseline achieved the best classification performance among the evaluated machine-learning models, reaching an accuracy of 0.94985. In the hyperparameter optimization stage, OcOA+CNN achieved the strongest optimized performance, with…
+Abstract unavailable.
 
-### Comparative Explainable Machine Learning Framework for Multiclass Drug Classification
+### Development and Internal Validation of a Global School-Based Student Health Survey-Based Risk Stratification Score for Past-Year Suicide Attempts Among Thai Adolescents Using Least Absolute Shrinkage and Selection Operator Regression.
 
-Ahmed Abdelfatah · 2027-01-01 · Journal of Artificial Intelligence and Metaheuristics
+Phoolawan P, Sarakarn P · 2027-01-01 · Journal of the Korean Academy of Child and Adolescent Psychiatry
 
-DOI 10.54216/jaim.120102 | openalex | License cc-by
+DOI 10.5765/jkacap.260030 | europe_pmc | License cc by-nc
 
-https://www.americaspg.com/article/4498/pdf/stream
+https://europepmc.org/articles/PMC13919728
 
-Accurate drug classification is important for developing intelligent healthcare systems and supporting reliable medication-related decision-making. The relationships between patient characteristics and prescribed drug categories may be nonlinear and difficult to identify using conventional analytical procedures. This study presents a machine learning framework for multiclass drug classification using demographic and clinical patient attributes. The framework includes data cleaning, exploratory data analysis, numerical and categorical feature transformation, model training, comparative evaluation, and explainable artificial intelligence analysis. Nine classification models were investigated, including Random Forest, support vector machine, LightGBM, CatBoost, multilayer perceptron, one-dimensional convolutional neural network, long short-term memory network, gated recurrent unit network, and TabNet. The models were evaluated using accuracy, weighted precision, weighted recall, weighted F1-score, macro F1-score, and balanced accuracy. Random Forest achieved the best overall balance between predictive performance and interpretability, obtaining an accuracy of 97.50%, a macro…
+Abstract unavailable.
+
+### Differential Pathways of Anxiety and Depression to Smartphone Overdependence in Adolescents: Analysis of the Mediating Role of School Adjustment.
+
+Bae JH, Lee C, Hong E, Kim WH, Cho U, Bae JN, Kim Y, Maeng S · 2027-01-01 · Journal of the Korean Academy of Child and Adolescent Psychiatry
+
+DOI 10.5765/jkacap.260024 | europe_pmc | License cc by-nc
+
+https://europepmc.org/articles/PMC13919723
+
+Abstract unavailable.
+
+### Youth Emotional Abuse in Familial Relationships: A Systematic Review of Potential Biopsychological Pathways.
+
+Revita MAC, Tandungan PB, Renaldi R · 2027-01-01 · Journal of the Korean Academy of Child and Adolescent Psychiatry
+
+DOI 10.5765/jkacap.260023 | europe_pmc | License cc by-nc
+
+https://europepmc.org/articles/PMC13919734
+
+Abstract unavailable.
 
 ### Statistical determinants of antenatal care utilization in India: A logistic regression analysis of socio-demographic factors
 
@@ -380,66 +710,6 @@ https://doi.org/10.4070/kcj.2026.0188
 
 Abstract unavailable.
 
-### The Stratified Association of Left Atrial Volume Index and Dynamic Change of Pulmonary Arterial Pressure on Prognosis After Catheter Ablation in Patients With Persistent Atrial Fibrillation
-
-Yoon Jung Park, Jiwon Park, Min-Su Jung, Tae-Wan Chung, Hee Jeong Lee, Jongmin Hwang, Hyungseop Kim, Hyoung‐Seob Park et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2026.0065 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e26.pdf
-
-Abstract unavailable.
-
-### Implantable Cardioverter-Defibrillator Therapy in Apical Hypertrophic Cardiomyopathy: Insights From a Multicenter Study
-
-Yae Min Park, Jaemin Shim, Mi Suk Cha, Jong‐Il Choi, Sang Weon Park, In Suck Choi, Young-Hoon Kim · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2026.0049 | openalex | License cc-by-nc
-
-https://doi.org/10.4070/kcj.2026.0049
-
-Abstract unavailable.
-
-### (Pro)renin Receptor Regulates LDL-C Metabolism and Exacerbates Atherosclerosis via SREBP2/PCSK9/LDLR Pathway
-
-Kaiwen Sun, Wei Zhang, Wanyu Liu, Cuiping Bai, Yinong Jiang, Ying Zhang, Wei Song · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2026.0038 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e25.pdf
-
-Abstract unavailable.
-
-### Differential Prognostic Impact of Potent P2Y 12 Inhibitors in Patients With Acute Myocardial Infarction by Bleeding Risk
-
-Hyun Sung Joh, Seung Hun Lee, Sang Yoon Lee, Hyun Kuk Kim, Woo‐Hyun Lim, Hack‐Lyoung Kim, Jae‐Bin Seo, Woo‐Young Chung et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2026.0033 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e23.pdf
-
-Abstract unavailable.
-
-### Long-Term Impact of New-Onset Diabetes Mellitus in Hypertensive Patients
-
-Sungjoon Park, Suhyun Kim, Ho Gyun Shin, Kyunik Park, Seung‐Pyo Lee, Heesun Lee, Ju‐Yeun Lee, Kwang‐Il Kim et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2026.0017 | openalex | License cc-by-nc
-
-https://doi.org/10.4070/kcj.2026.0017
-
-Abstract unavailable.
-
-### Tailored Calibration Approach for Hemodynamic Boundary Conditions in CT-FFR
-
-Yoon A Kim, Daebeom Park, Doyeon Hwang, Seokhun Yang, Sang‐Hyeon Park, Chang‐Wook Nam, Joon‐Hyung Doh, Hyun Kuk Kim et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0535 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e20.pdf
-
-Abstract unavailable.
-
 ### Impact of Modified Anastomosis Sequence on Warm Ischemic Time and Clinical Outcomes in Orthotopic Heart Transplantation
 
 Joon Young Kim, Eunji Kim, Hong Rae Kim, Sung‐Ho Jung, Jae‐Joong Kim, Jae-Won Lee · 2027-01-01 · Korean Circulation Journal
@@ -450,46 +720,6 @@ https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e18.pdf
 
 Abstract unavailable.
 
-### Initial Antiplatelet Strategy and 1-Year Outcomes in East Asian Patients With Acute Myocardial Infarction and Renal Dysfunction
-
-Seok Kyu Oh, Kyung Hoon Cho, Min Chul Kim, Doo Sun Sim, Young Joon Hong, Ju Han Kim, Jang Hoon Lee, Chang‐Hwan Yoon et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0522 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e17.pdf
-
-Abstract unavailable.
-
-### Atrial Fibrillation/Flutter After Transcatheter Device vs. Surgical Closure of Atrial Septal Defect in a Korean Nationwide Cohort
-
-Joong Min Lee, Ye‐Jee Kim, Hwa Jung Kim, Young-Sun Park, Min Soo Cho, Myung‐Jin Cha, Gi‐Byoung Nam, Kee‐Joon Choi et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0487 | openalex | License cc-by-nc
-
-https://doi.org/10.4070/kcj.2025.0487
-
-Abstract unavailable.
-
-### LncRNA NRIR Promotes Myocardial Injury Through the miR-515-5p/SLC40A1 Axis: Diagnostic and Prognostic Implications in Acute Myocardial Infarction
-
-Peng Wang, Yuling Ma, Peirong Zhang, Lijun Xu, Yanwei Cheng, Tai Dou · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0472 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e9.pdf
-
-Abstract unavailable.
-
-### Long-term Impact of Residual Inflammatory Risk in Acute Myocardial Infarction Patients Treated With Percutaneous Coronary Intervention Who Achieved Optimal Lipid Control
-
-Sangho Hyun, Kyung An Kim, Kwan Yong Lee, Sang Hyun Kim, Myunhee Lee, Sungmin Lim, Byung‐Hee Hwang, Eun Ho Choo et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0469 | openalex | License cc-by-nc
-
-https://doi.org/10.4070/kcj.2025.0469
-
-Abstract unavailable.
-
 ### Revisiting Predicted Age of Disease Onset in a Korean Kindred With the Transthyretin Asp38Val Variant
 
 Seung Hyeok Bang, Darae Kim, Sung Mok Kim, David Hong, Jin‐Oh Choi · 2027-01-01 · Korean Circulation Journal
@@ -497,46 +727,6 @@ Seung Hyeok Bang, Darae Kim, Sung Mok Kim, David Hong, Jin‐Oh Choi · 2027-01-
 DOI 10.4070/kcj.2025.0460 | openalex | License cc-by-nc
 
 https://doi.org/10.4070/kcj.2025.0460
-
-Abstract unavailable.
-
-### Korean Multicenter Registry of Ranger™ Paclitaxel Coated Balloon for Femoropopliteal Artery Disease: K-Ranger Registry
-
-Chang‐Hwan Yoon, Sun–Hwa Kim, Seung‐Woon Rha, Young–Jin Choi, Sanghoon Shin, Gwang-Sil Kim, Sang‐Min Kim, Young-Jin Yoon et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0459 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e27.pdf
-
-Abstract unavailable.
-
-### Prognostic Value of Exercise-Induced Left Ventricular Functional Reserve Assessed by Left Ventricular Global Strain in Heart Failure With Preserved Ejection Fraction
-
-D R Kim, Jihoon Kim, Eun Kyoung Kim, Sung‐A Chang, Sung‐Ji Park, Jin-Oh Choi, Joonghyun Ahn, Jeong Hoon Yang · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0440 | openalex | License cc-by-nc
-
-https://doi.org/10.4070/kcj.2025.0440
-
-Abstract unavailable.
-
-### Predictors and Outcomes of Occlusion of Jailed Side Branches Following Main Vessel Coronary Artery Stenting
-
-Tarek Abdel-Hameed Nagib Ahmed, Ahmed Mohammed Mekawy, Amr Youssef, Heba Mahmoud El-Naggar · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0422 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e8.pdf
-
-Abstract unavailable.
-
-### Real-World Outcomes of Cryoballoon vs. Radiofrequency Ablation in Atrial Fibrillation: A Multicenter Propensity-Matched Analysis of Short- and Long-term Efficacy
-
-Yeji Kim, Joo Hee Jeong, Hong Euy Lim, Il‐Young Oh, Myung‐Jin Cha, So‐Ryoung Lee, Ju Youn Kim, Chang Hee Kwon et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0259 | openalex | License cc-by-nc
-
-https://doi.org/10.4070/kcj.2025.0259
 
 Abstract unavailable.
 
@@ -600,16 +790,6 @@ https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e4.pdf
 
 Abstract unavailable.
 
-### Changes and clinical impact of HER3 and ERBB3 expression in primary and recurrent ovarian cancer
-
-Kota Yokosu, Riu Yamashita, Satoshi Fujii, Hiroshi Tanabe, Toru Mukohara, Saori Sato, Maki Kobayashi, Keiko Oshima et al. · 2027-01-01 · Journal of Gynecologic Oncology
-
-DOI 10.3802/jgo.2027.38.e30 | openalex | License cc-by-nc
-
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e30.pdf
-
-Abstract unavailable.
-
 ### Association between delayed confirmatory testing and cervical cancer detection among women with abnormal screening results
 
 Hai‐Won Yoo, Hyeongsu Kim, Jong Ha Hwang, Dong Hoon Suh, Young Ko, Sungwon Jung · 2027-01-01 · Journal of Gynecologic Oncology
@@ -617,36 +797,6 @@ Hai‐Won Yoo, Hyeongsu Kim, Jong Ha Hwang, Dong Hoon Suh, Young Ko, Sungwon Jun
 DOI 10.3802/jgo.2027.38.e3 | openalex | License cc-by-nc
 
 https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e3.pdf
-
-Abstract unavailable.
-
-### Current status of fertility preservation for borderline ovarian tumor in Asian regions: results from ASGO-special task force for fertility preservation; part I. Fertility-sparing treatment for borderline ovarian tumor
-
-Shiho Kuji, Syamel Muhammad, Sarita Kumari, Romelyn Imperio-Onglao, Mohd Faizal Ahmad, Shohei Iyoshi, Masato Yoshihara, Siew‐Fei Ngu et al. · 2027-01-01 · Journal of Gynecologic Oncology
-
-DOI 10.3802/jgo.2027.38.e24 | openalex | License cc-by-nc
-
-https://doi.org/10.3802/jgo.2027.38.e24
-
-Abstract unavailable.
-
-### Current status of fertility preservation for borderline ovarian tumor in Asian countries: results from ASGO-special task force for fertility preservation; part II. Fertility and pregnancy planning following initial treatment
-
-Shiho Kuji, Mohd Faizal Ahmad, Syamel Muhammad, Sarita Kumari, Romelyn Imperio-Onglao, Shohei Iyoshi, Masato Yoshihara, Siew‐Fei Ngu et al. · 2027-01-01 · Journal of Gynecologic Oncology
-
-DOI 10.3802/jgo.2027.38.e21 | openalex | License cc-by-nc
-
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e21.pdf
-
-Abstract unavailable.
-
-### Survey on the current status of novel cancer drug therapies for gynecological cancers in Japan: a nationwide survey by the Japan Society of Obstetrics and Gynecology (JSOG)
-
-Yusuke Kobayashi, Hidemichi Watari, Katsutoshi Oda, Hidetaka Nomura, Kosei Hasegawa, Noriomi Matsumura, Hirotaka Nishi, Yoh Watanabe et al. · 2027-01-01 · Journal of Gynecologic Oncology
-
-DOI 10.3802/jgo.2027.38.e20 | openalex | License cc-by-nc
-
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e20.pdf
 
 Abstract unavailable.
 
@@ -680,16 +830,6 @@ https://doi.org/10.3802/jgo.2027.38.e17
 
 Abstract unavailable.
 
-### Prognosis and risk factors by histologic type of malignant ovarian germ cell tumors in Japan: a JSOG gynecologic tumor registry-based study
-
-Hirotsugu Sakaki, Tsuyoshi Ohta, Wataru Yamagami, Fumiaki Takahashi, Hideki Tokunaga, Eiko Yamamoto, Yoshihito Yokoyama, Kiyoshi Yoshino et al. · 2027-01-01 · Journal of Gynecologic Oncology
-
-DOI 10.3802/jgo.2027.38.e16 | openalex | License cc-by-nc
-
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e16.pdf
-
-Abstract unavailable.
-
 ### Burden and temporal trends of cervical cancer in reproductive-age females from 1990 to 2021 and projections to 2035 in G20 countries: a systematic analysis of the Global Burden of Disease Study 2021
 
 Xiangwen Li, Siyu Pan, Pengfei Qu, Di Wu, Jian Song, Na Sun, Qiling Liu, Dandan Zhang et al. · 2027-01-01 · Journal of Gynecologic Oncology
@@ -707,56 +847,6 @@ Liqing Chen, Tingting Chen, Nalan Tu, Liya Dong, Yingli Zhang, Hui Wang, Yuanmin
 DOI 10.3802/jgo.2027.38.e1 | openalex | License cc-by-nc
 
 https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e1.pdf
-
-Abstract unavailable.
-
-### Use of Class IC Antiarrhythmic Drugs in Atrial Fibrillation With Structural Heart Disease: A Nationwide Cohort Study in Korea
-
-Joo Hee Jeong, Hoseob Kim, Yoon‐Jong Bae, Yun Gi Kim, Chang-Ok Seo, Jaemin Shim, Young‐Hoon Kim, Jong‐Il Choi · 2027-01-01 · Journal of Korean Medical Science
-
-DOI 10.3346/jkms.2027.42.e9 | openalex | License cc-by-nc
-
-https://doi.org/10.3346/jkms.2027.42.e9
-
-Abstract unavailable.
-
-### Influenza Vaccine Effectiveness in Korean Children: A Registry-Linked, Survey-Based Population Study (2023–2024)
-
-Suyoung Jo, Minyoung Kim, Seunghyun Lee, Hanna Kim, Hyunji Won, Ji Young Lee, Jee Yeon Baek, Jong Gyun Ahn et al. · 2027-01-01 · Journal of Korean Medical Science
-
-DOI 10.3346/jkms.2027.42.e8 | openalex | License cc-by-nc
-
-https://jkms.org/Synapse/Data/PDFData/0063JKMS/jkms-42-e8.pdf
-
-Abstract unavailable.
-
-### Association Between the Preoperative Prognostic Nutritional Index and Postoperative Pulmonary Complications in Gynecological Cancer
-
-Woo-Young Jo, Jeong‐Hwa Seo, Seungeun Choi, Hee‐Soo Kim, Yoon Jung Kim · 2027-01-01 · Journal of Korean Medical Science
-
-DOI 10.3346/jkms.2027.42.e7 | openalex | License cc-by-nc
-
-https://jkms.org/Synapse/Data/PDFData/0063JKMS/jkms-42-e7.pdf
-
-Abstract unavailable.
-
-### Performance Stability in Severe Traumatic Brain Injury Care Despite Increasing Patient Age and Severity: A 10-Year Outcome Analysis at a Regional Trauma Center
-
-Mahnjeong Ha, Sang Hoon Jeong, Seunghan Yu, Byung Chul Kim, Hyuk Jin Choi, Won Ho Cho · 2027-01-01 · Journal of Korean Medical Science
-
-DOI 10.3346/jkms.2027.42.e5 | openalex | License cc-by-nc
-
-https://jkms.org/Synapse/Data/PDFData/0063JKMS/jkms-42-e5.pdf
-
-Abstract unavailable.
-
-### Risk Factors and Outcomes of Opportunistic Infections in Patients With Autoimmune Inflammatory Rheumatic Diseases: A Retrospective Comparative Study of Disease-Modifying Antirheumatic Drugs and Biologics
-
-Hyukbin Kwon, Wooyoung Jang, Choseok Yoon, Se Yoon Park, Jin Nam Kim, Bongyoung Kim · 2027-01-01 · Journal of Korean Medical Science
-
-DOI 10.3346/jkms.2027.42.e4 | openalex | License cc-by-nc
-
-https://jkms.org/Synapse/Data/PDFData/0063JKMS/jkms-42-e4.pdf
 
 Abstract unavailable.
 
@@ -780,55 +870,25 @@ https://jkms.org/Synapse/Data/PDFData/0063JKMS/jkms-42-e19.pdf
 
 Abstract unavailable.
 
-### Colonization Rate and Risk Factors of Carbapenem-Resistant Enterobacterales Colonization on Admission to Long-Term Care Hospitals: A Multicenter Retrospective Study
+### Appropriateness of Guideline-Recommended Statin Therapy and Ldl-C Goal Attainment among Patients with Type 2 Diabetes Mellitus in an Indonesian Primary Care Clinic
 
-Jin Ju Park, Yu Bin Seo, Kibum Jeon, Mi Kyung Shin, Sung Ran Kim, Nan Hyoung Cho, Hee Jung Son, Hye Jin Park et al. · 2027-01-01 · Journal of Korean Medical Science
+Zahrotul Ula, Lisa Aditama · 2027-01-01 · MAHESA: Malahayati Health Student Journal
 
-DOI 10.3346/jkms.2027.42.e13 | openalex | License cc-by-nc
+DOI 10.33024/mahesa.v7i1.26705 | openalex | License cc-by-sa
 
-https://doi.org/10.3346/jkms.2027.42.e13
-
-Abstract unavailable.
-
-### Atrial Fibrillation Risk Score by Artificial Intelligence ECG Predicts 12-Month Recurrence of Atrial Fibrillation After Catheter Ablation
-
-Katrina Qais Khan, Yoo Ri Kim, Ki Hong Lee, Namsik Yoon, Hyung Wook Park · 2027-01-01 · Journal of Korean Medical Science
-
-DOI 10.3346/jkms.2027.42.e12 | openalex | License cc-by-nc
-
-https://doi.org/10.3346/jkms.2027.42.e12
+https://ejurnalmalahayati.ac.id/index.php/MAHESA/article/download/26705/Download%20Artikel
 
 Abstract unavailable.
 
-### Epidemiology and Characteristics of Patients Living at Home Using Home Mechanical Ventilation, Tracheostomy, or Oxygen Therapy: An Analysis of NHIS Claims Data in Korea
+### Gangguan Fungsi Paru Pasca Pengobatan Tuberkulosis Pada Anak: Kajian Naratif
 
-Cho Hee Kim, Ji Weon Lee, Nam Gu Lim, Min Sun Kim, Sun Young Lee · 2027-01-01 · Journal of Korean Medical Science
+Noor Fitria Sari, Fauna Herawati · 2027-01-01 · MAHESA: Malahayati Health Student Journal
 
-DOI 10.3346/jkms.2027.42.e11 | openalex | License cc-by-nc
+DOI 10.33024/mahesa.v7i1.26383 | openalex | License cc-by-sa
 
-https://doi.org/10.3346/jkms.2027.42.e11
-
-Abstract unavailable.
-
-### No Additional Cancer Risk Associated With Adenoviral Vector COVID-19 Vaccine Relative to mRNA Vaccines: A Nationwide Matched Cohort Study
-
-Yewon Na, Min Joo Choi, Jaehun Jung · 2027-01-01 · Journal of Korean Medical Science
-
-DOI 10.3346/jkms.2027.42.e10 | openalex | License cc-by-nc
-
-https://doi.org/10.3346/jkms.2027.42.e10
+https://ejurnalmalahayati.ac.id/index.php/MAHESA/article/download/26383/Download%20Artikel.
 
 Abstract unavailable.
-
-### SNAIL 1 and SNAIL 2 in Chemoresistance and Invasive Potential of Ovarian Cancer–In Vitro and Ex Vivo Study
-
-Michał Kiełbik, Izabela Szulc-Kiełbik, Patrycja Przygodzka, Marek Nowak, Jacek R. Wilczyński, Magdalena Klink · 2027-01-01 · Oncology Research Featuring Preclinical and Clinical Cancer Therapeutics
-
-DOI 10.32604/or.2026.085844 | openalex | License cc-by
-
-https://www.techscience.com/or/online/detail/28269/pdf
-
-OBJECTIVES: Late diagnosis and the development of chemoresistance with metastatic potential are major limitations of effective treatment and long-term survival in epithelial ovarian cancer (EOC) patients. This study aimed to systematically compare the isoform-specific roles of SNAIL 1 and SNAIL 2 in the chemoresistance-invasiveness axis of ovarian cancer. METHODS: We generated a cisplatin-resistant A2780CTP subline through stepwise cisplatin selection and used siRNA-mediated knockdown to evaluate the functional contribution of SNAIL 1 and SNAIL 2 in the resistant A2780CTP and inherently aggressive SK-OV-3 cell lines. These findings were extended by the analysis of clinically relevant models using 60 patient-derived samples (primary tumors and ascites) and 14 established primary ovarian cancer cell lines. RESULTS: Stepwise cisplatin selection increased SNAIL 1 and SNAIL 2 expression, accompanied by enhanced resistance and metastatic traits. Knockdown of either isoform partially reversed cisplatin resistance and reduced migration/invasion, with isoform- and cell line-dependent differences. In patient-derived samples, SNAIL 1 and SNAIL 2 mRNA levels varied by anatomical site. Across…
 
 ### Efficacy and Safety of First-Line Chemoimmunotherapy with Durvalumab or Atezolizumab in Extensive-Stage of Small-Cell Lung Cancer in Real World Practice
 
@@ -860,13 +920,13 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC13890258/pdf/
 
 Background: Breast mucinous cystadenocarcinoma (BMCA) is an ultra-rare primary breast carcinoma classified within the triple-negative breast cancer (TNBC) molecular category. BMCA poses a significant diagnostic challenge because of its morphologic overlap with invasive mucinous carcinoma of the breast and metastatic mucinous carcinomas from the ovary and pancreas. This study aimed to characterize epithelial transcriptional states and identify molecular features with potential diagnostic utility. Methods: High-resolution spatial transcriptomic profiling was performed on three primary BMCA cases using the 10× Genomics Visium HD platform, with a TNBC specimen included as a transcriptomic reference. IHC analysis was performed using pancreatic and ovarian mucinous carcinomas as comparators. Results: Two transcriptionally distinct epithelial tumour populations were identified within BMCA. One population exhibited increased expression of inflammation-associated genes, including S100 calcium-binding protein A8 (S100A8) and S100 calcium-binding protein A8 (S100A9), and was localized to peripheral epithelial regions with limited histological evidence of immune-cell infiltration, suggesting…
 
-### المساندة الاجتماعية المدركة متغير معدل بين الضغوط النفسية وأعراض الاكتئاب لدى مرضى السكري
+### Transcriptomic Profiling of PBMCs to Predict Incident Tuberculosis in People Living with HIV
 
-نعمة محمد عبدالله محمد · 2027-01-01 · Al-Mağallah Al-ʿilmiyyaẗ Li Kulliyyaẗ Al-Adāb - Ǧāmiʿaẗ Asyūṭ
+宁雨平 · 2027-01-01 · China National GeneBank DataBase
 
-DOI 10.21608/aakj.2026.523155.2513 | openalex | License cc-by-nc
+DOI 10.26036/cnp0007889 | openalex | License unknown
 
-https://doi.org/10.21608/aakj.2026.523155.2513
+https://doi.org/10.26036/cnp0007889
 
 Abstract unavailable.
 
@@ -900,102 +960,42 @@ https://www.eurj.org.tr/article/download/1329/1265
 
 Abstract unavailable.
 
-### Clinical Course and Development of Rheumatological Diseases in Individuals With Asymptomatic Rheumatoid Factor Positivity: A Retrospective Cohort Study
+### We will block you: chemical and physical barriers in roots.
 
-Esra Dilsat Imrak · 2027-01-01 · The European Research Journal
+Krohn P, Andersen TG · 2027-01-01 · The Plant journal : for cell and molecular biology
 
-DOI 10.18621/eurj.1324 | openalex | License cc-by-nc-nd
+DOI 10.1111/tpj.71315 | europe_pmc | License cc by
 
-https://www.eurj.org.tr/article/download/1324/1284
+https://europepmc.org/articles/PMC13930968
 
-Abstract unavailable.
+Plant root defences must restrict microbial access while preserving essential functions such as nutrient and water uptake, growth and communication with the surrounding environment. These defence systems are traditionally divided into physical barriers, such as lignified or suberized cell layers, and chemical barriers, mediated by antimicrobial specialized metabolites. While conceptually useful, this distinction obscures how physical and chemical defences are developmentally, metabolically and functionally intertwined. Here, we integrate recent advances in root barrier biology, specialized metabolism and root-microbe interactions to propose a spatial framework linking physical barrier formation and remodelling with the local deployment of chemical protection and communication. Physical barriers establish relatively persistent patterns of blockage and permeability, whereas chemical defences provide flexible, locally deployable layers of protection and selectivity. Such integration may help roots maintain protection at sites where physical barriers are developmentally absent, locally relaxed, remodelled or challenged by microbes. We therefore propose that root barriers are best…
 
-### Connecting homoeolog expression to phenotype in polyploid crops.
+### Arabidopsis DXO1 is an evolutionarily diverged homolog that impacts mRNA surveillance and translation.
 
-Dorussen D, Newell AS, Ji C, Borrill P · 2027-01-01 · The Plant journal : for cell and molecular biology
+Ganguly DR, Yu X, Moore M, Mortimer MD, Khambalkar PB, Paul M, Garrett I, Pogson BJ et al. · 2027-01-01 · The Plant journal : for cell and molecular biology
 
-DOI 10.1111/tpj.71292 | europe_pmc | License cc by
+DOI 10.1111/tpj.71303 | europe_pmc | License cc by
 
-https://europepmc.org/articles/PMC13920324
+https://europepmc.org/articles/PMC13930970
 
-Polyploidy is abundant among plants, including many vital crop species. The cultivation of polyploid crops is often advantageous due to their increased environmental adaptability and stress resilience. However, the genetic improvement of polyploid crops is complicated by their complex genomes, containing multiple copies of many genes. These polyploidy-derived gene copies are known as homoeologs in allopolyploids. Although they have high sequence similarity, homoeologs may differ in their expression levels. Moreover, homoeolog expression patterns can be highly dynamic. The expression of individual homoeologs may be induced by environmental stimuli, change across developmental time or differ between cell types. These differences in expression can affect the function of each homoeolog and how they contribute to the plant's phenotype. In this review, we discuss our current understanding of how differences in homoeolog expression arise, and how a detailed characterisation of homoeolog expression patterns can be harnessed for polyploid crop improvement.
+The Rai1/Dxo1/DXO protein family functions in eukaryotic 5'-end RNA quality control by hydrolyzing non-canonical mRNA cap structures, such as a NAD + 5'-cap. However, the Arabidopsis thaliana ortholog, DXO1, differs biochemically from its fungal and mammalian counterparts and only minor phenotypic effects can be attributed to its NAD + -decapping (deNADding) activity. On the other hand, abnormalities in chloroplast development and growth in dxo1 mutant plants appear linked to the serine-rich N-terminal extension (NTE) of DXO1. Here, we provide evidence that Arabidopsis DXO1 belongs to a divergent plant-specific clade of Rai1/Dxo1/DXO proteins. A distinguishing feature of this lineage is a serine-rich NTE, which is largely restricted to angiosperm homologs and likely arose during the emergence of flowering plants. Degradome analysis revealed that Arabidopsis DXO1 contributes to mRNA surveillance and co-translational RNA decay, in a manner that is reliant on its serine-rich NTE. Analysis of pre-rRNA processing suggested impaired pre-18S and pre-27S maturation, potentiating altered translation. Indeed, polysome profiling revealed that dxo1 seedlings exhibited reduced…
 
-### Enhanced root gravitropism by the qSOR1-v allele promotes vertical rooting, improving drought resistance in rice carrying functional DRO1.
+### Efficacy and Safety of Nano-Sized Ultrafine Water Clusters in the Treatment of Acne Vulgaris.
 
-Kawai T, Kitomi Y, Kuroda R, Nakata R, Iba M, Soma F, Teramoto S, Yamazaki T et al. · 2027-01-01 · The Plant journal : for cell and molecular biology
+Mori M, Inoue S, Tabata Y, Yokoyama K, Kurokawa I · 2027-01-01 · Skin research and technology : official journal of International Society for Bioengineering and the Skin (ISBS) [and] International Society for Digital Imaging of Skin (ISDIS) [and] International Society for Skin Imaging (ISSI)
 
-DOI 10.1111/tpj.71290 | europe_pmc | License cc by
+DOI 10.1111/srt.70397 | europe_pmc | License cc by-nc-nd
 
-https://europepmc.org/articles/PMC13920326
-
-Drought considerably affects crop productivity, and climate change has intensified its severity. Therefore, enhancing drought resistance is a crucial priority in crop breeding to ensure sustainable agriculture. The root system architecture (RSA) influences the efficiency of water acquisition from the land; therefore, a deep RSA is advantageous for avoiding drought stress. Here, we demonstrated that deeper RSA promoted by the qSOR1-v mutant allele (an enhanced functional allele of the quantitative trait locus for SOIL SURFACE ROOTING 1) significantly improves rice yield under drought when combined with the functional allele of DRO1. The qSOR1-v mutant exhibited stronger root gravitropism than the wild type, characterized by more pronounced auxin polarization. This enhanced gravitropic response resulted in a steeper root growth angle (RGA), leading to a robust vertical rooting phenotype expressed across soil-water environments. The rice introgression line carrying the qSOR1-v and the functional DRO1 alleles, developed through marker-assisted selection, showed vertical rooting, resulting in increased grain yield in an upland field under drought stress. No yield penalty was observed…
-
-### Relapse of Psoriasis: In-Depth Understanding and Integrated Management.
-
-Xiao J, Chang H, Kuang Y, Zhu W, Liu P · 2027-01-01 · Skin research and technology : official journal of International Society for Bioengineering and the Skin (ISBS) [and] International Society for Digital Imaging of Skin (ISDIS) [and] International Society for Skin Imaging (ISSI)
-
-DOI 10.1111/srt.70412 | europe_pmc | License cc by-nc-nd
-
-https://europepmc.org/articles/PMC13920348
+https://europepmc.org/articles/PMC13931096
 
 Abstract unavailable.
 
-### Oral Health-Related Quality of Life in Papillon-Lefèvre Syndrome.
+### Sex Differences in Athletic Performance Before Puberty: Examining the Origins of the Pre-Pubertal Performance Gap.
 
-Alomrani AN, Alotibi D, Desai S, AlFirm AT, Alhazzani R, Bawyan N, Zeyad L, Alessa J et al. · 2027-01-01 · Special care in dentistry : official publication of the American Association of Hospital Dentists, the Academy of Dentistry for the Handicapped, and the American Society for Geriatric Dentistry
+Lundberg TR, Senefeld JW, Coleman DL, Joyner MJ, Hunter SK · 2027-01-01 · Scandinavian journal of medicine &amp; science in sports
 
-DOI 10.1111/scd.70306 | europe_pmc | License cc by
+DOI 10.1111/sms.70422 | europe_pmc | License cc by
 
-https://europepmc.org/articles/PMC13919032
+https://europepmc.org/articles/PMC13931866
 
-Background Oral health significantly influences general health and well-being. Papillon-Lefèvre syndrome is a rare autosomal recessive disorder characterized by palmoplantar skin abnormalities and severe periodontal destruction, often resulting in premature tooth loss and functional impairment. This study evaluates the oral health-related quality of life (OHRQoL) in children with Papillon-Lefèvre Syndrome using validated instruments. Methods A cross-sectional observational study was conducted using the Child Perceptions Questionnaire (11-14). Clinical and demographic data were collected. Statistical analysis included Wilcoxon rank-sum tests, with p Results Overall, 130 patients were included in the study, with 26 children with Papillon-Lefèvre Syndrome and 104 controls. Children with Papillon-Lefèvre Syndrome exhibited significantly poorer OHRQoL (median: 16.5 vs. 12.0; p = 0.022) compared to controls, with a difference of 4.5 points. Older children aged 11-14 had poor OHRQoL but similar to controls (median: 15 vs. 15; p = 0.5). The most substantial impairment was observed in the social well-being subscale (median: 4.0 vs. 1.0; p Conclusion Papillon-Lefèvre Syndrome significantly…
-
-### How a Multirisk Approach Differs From Classical Risk Analysis-Insights From a Complex Forest System.
-
-Eckert N, Allard D, Brunette M, Couture S, Curt C, Giacona F, Jactel H, Leroy M et al. · 2027-01-01 · Risk analysis : an official publication of the Society for Risk Analysis
-
-DOI 10.1111/risa.70461 | europe_pmc | License cc by-nc-nd
-
-https://europepmc.org/articles/PMC13923850
-
-Abstract unavailable.
-
-### Risk-Informed Evaluation of Machine Learning Complexity for Water-Main Break Prediction: Evidence From a Municipal Utility Dataset Under Prospective Temporal Validation.
-
-Poudel A · 2027-01-01 · Risk analysis : an official publication of the Society for Risk Analysis
-
-DOI 10.1111/risa.70459 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13920321
-
-Water-main break prediction is a persistent risk management challenge for municipal utilities managing aging distribution networks under constrained capital budgets. Many utilities maintain detailed asset inventories and break records, yet few have a structured method for evaluating whether algorithmic complexity meaningfully improves infrastructure risk decisions. This study compares three machine learning models, a decision tree, XGBoost, and a feedforward neural network, selected to represent three levels of algorithmic complexity relevant to utility model-selection decisions, for predicting pipe-segment-level breaks using 30 years of operational data from the City of Sugar Land, Texas. Models are evaluated under a fixed design trained through 2022 and tested on 2023-2025 outcomes, together with a rolling-origin design using four training cutoffs from 2021 through 2024 and subsequent temporally held-out test years through 2025. Features include pipe age, material, diameter, joint type, length, prior-break history, and spatial break clustering. Missing predictor values were below 1% for all continuous attributes. XGBoost achieved the strongest performance on the primary 2023…
-
-### Occurrence and Risk of Per-and Polyfluoralkyl Substances (PFAS) in Surface and Groundwater in São Paulo State, Brazil.
-
-Takeda SHK, Ferreira VG, da Silva CR, Akemi Niwa N, Nardocci AC, Olympio KPK · 2027-01-01 · Risk analysis : an official publication of the Society for Risk Analysis
-
-DOI 10.1111/risa.70449 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13923812
-
-Per- and polyfluoroalkyl substances (PFAS) are a class of synthetic chemicals known for their high persistence, mobility, and bioaccumulative potential. Their widespread emissions into the environment have led to global contamination, with a high probability of causing adverse effects on both human health and environment. The current study evaluated the concentration of 17 PFAS in surface water and groundwater across São Paulo State, Brazil. Ultrahigh performance liquid chromatograph coupled to a quadrupole time of flight mass spectrometry (UPLC-QToF-MS) was used to determine PFAS concentration in water. In addition, a non-carcinogenic human health risk assessment was performed using deterministic and probabilistic approaches. The occurrence of PFAS in surface and groundwater in the state of São Paulo is extensive, but in low concentrations in most sampled locations of São Paulo State. PFOS, PFHxS, and PFOA were the most frequently found and fluorotelomer sulfonic acid (6:2 FTS) showed the highest concentrations. The human health risk assessment indicated non-carcinogenic risks, particularly associated with exposure to PFOS, PFOA, PFNA, PFDA, and PFHxS in surface water and…
-
-### Mid-Frontal Theta Dynamics across Approach-Approach, Avoidance-Avoidance and Approach-Avoidance Conflicts.
-
-Pandey S, Osinsky R · 2027-01-01 · Psychophysiology
-
-DOI 10.1111/psyp.70492 | europe_pmc | License cc by
-
-https://europepmc.org/articles/PMC13918800
-
-Motivational conflicts are classically categorized into three types: approach-approach (ApAp), in which a choice is made between two desirable alternatives; avoidance-avoidance (AvAv), in which a choice is made between two undesirable alternatives; and approach-avoidance (ApAv), in which a single option is associated with both positive and negative outcomes. Although behavioral differences among these conflict types have been extensively described, little is known about whether they engage distinct neural control systems or a common conflict-resolution mechanism. Addressing this question requires directly comparing all three conflict types within a single experimental paradigm, an approach rarely adopted in previous research. Here, 42 participants performed a novel reward-punishment task while electroencephalography (EEG) was recorded. The task crossed conflict (conflict vs. matched no-conflict trials) with conflict type (ApAp, AvAv, and ApAv). Behaviourally, AvAv conflicts produced the longest decision time. At the neural level, all three conflict types elicited increased mid-frontal theta (MFT) activity compared with their matched no-conflict trials, with the largest theta…
-
-### Histopathological Prognostic Factors of Appendiceal Mucinous Tumors Associated With Pseudomyxoma Peritonei: A Study of 80 Japanese Cases.
-
-Hino M, Takemura S, Mukaisho KI, Nakayama T, Taniura N, Moritani S, Matsubayashi J, Mizumoto A et al. · 2027-01-01 · Pathology international
-
-DOI 10.1111/pin.70222 | europe_pmc | License cc by-nc-nd
-
-https://europepmc.org/articles/PMC13920318
-
-Abstract unavailable.
+Sex differences in athletic performance are well recognized after puberty, but whether a meaningful performance gap exists before puberty-and, if so, what causes it-remains contested. Such differences may have biological, sociocultural, and environmental causes; some have argued that they are negligible and primarily social in origin. This review evaluates the existence and magnitude of the pre-pubertal performance gap and, in particular, the evidence for biological contributions to its origin. Drawing on developmental biology, endocrinology, physiology, population fitness testing, and youth competition data, we find that boys consistently outperform girls in activities requiring strength, power, speed, and endurance. These differences coincide with measurable sex differences in body composition, anthropometry, neuromuscular characteristics, and cardiorespiratory physiology that are present before the onset of male puberty and, in some cases, may originate prenatally. Many of these physiological differences, including several cardiorespiratory differences, largely reflect sex differences in body size and lean mass, which are themselves present from early life. The consistency of…

@@ -1,5 +1,275 @@
 # Engineering Climate
 
+### Seasonal Water-Flow Risk and Business Sustainability in a Mini-Scale Hydropower Enterprise: Evidence from Central Java, Indonesia
+
+Muji Setiyo, Wawan Sadtyo Nugroho, Yun Arifatul Fatimah, Bambang Purnomo, Rachmadian Wulandana · 2027-01-02 · Scientific Experiences in Business and Entrepreneurship
+
+DOI 10.68252/sebe.21 | openalex | License cc-by-nc
+
+https://journal.aisindonesia.id/index.php/sebe/article/download/21/14
+
+Abstract unavailable.
+
+### Performance and Energy Consumption Evaluation of a Yamaha 5TL Converted to BLDC Electric Propulsion
+
+Farras Lutfi Adi, Listiyan Tri Kristanto Kristanto, Muji Setiyo, Thirunavukkarasu Raja, Veeramanikandan Murugan, Sathish Dhandapani · 2027-01-02 · Scientific Experiences in Applied Technology
+
+DOI 10.68252/seat.16 | openalex | License cc-by-nc
+
+https://journal.aisindonesia.id/index.php/seat/article/download/16/9
+
+Abstract unavailable.
+
+### Utilization of the Refrigeration Effect from LPG Expansion for a Refrigerated Display Cabinet (RDC): An Experimental Study of a Half-Cycle System
+
+Muhammad Latifur Rochman, Muhammad Galang Azrul Kurniawan, Kiswantoro, Bayu Aji Saputro, Fungky Dyan Pertiwi, Bagiyo Condro Purnomo, Ilham Habibi, Rachmadian Wulandana · 2027-01-02 · Scientific Experiences in Energy and Thermal Engineering
+
+DOI 10.68252/seete.23 | openalex | License cc-by-nc
+
+https://journal.aisindonesia.id/index.php/seete/article/download/23/15
+
+Abstract unavailable.
+
+### Kinetic Analysis of the Combustion Reaction of Sub-Bituminous Coal Blended with Empty Fruit Bunch (EFB) Waste
+
+Akhmad Faruq Alhikami, Nurcholis Majid, Ena Marlina, Ria Aniza · 2027-01-02 · Scientific Experiences in Energy and Thermal Engineering
+
+DOI 10.68252/seete.17 | openalex | License cc-by-nc
+
+https://journal.aisindonesia.id/index.php/seete/article/download/17/10
+
+Abstract unavailable.
+
+### Comparative Study of a Biomass-Derived Activated Carbon Catalyst and a Synthetic Silica–Alumina Catalyst on the Heat Transfer Rate Characteristics of Coconut Oil Droplet Combustion
+
+Helen Riupassa, Apner Bless, Hendry Y. Nanlohy, Selçuk Sarıkoç · 2027-01-02 · Scientific Experiences in Energy and Thermal Engineering
+
+DOI 10.68252/seete.15 | openalex | License cc-by-nc
+
+https://journal.aisindonesia.id/index.php/seete/article/download/15/13
+
+Abstract unavailable.
+
+### Design and Performance Evaluation of a Semi-Automatic Milk Pie Dough Forming Machine for Small-Scale Food Production
+
+Sugiyanto, Erni Widiastuti, Yitno Puguh Martomo, Reva Andriyanto · 2027-01-02 · Scientific Experiences in Applied Technology
+
+DOI 10.68252/seat.11 | openalex | License cc-by-nc
+
+https://journal.aisindonesia.id/index.php/seat/article/download/11/5
+
+Abstract unavailable.
+
+### Competitive advantage in biodiesel production: conversion of glycerol and phospholipid-rich gum into value-added streams
+
+Rodney Helder Miotti Junior, Emily Vivanco, Diego Yamir Ocán-Torres, Leonardo José Duda, Natália Paes de Oliveira, Thiago Edwiges, Adenise Lorenci Woiciechowski, Carlos Ricardo Soccol et al. · 2027-01-02 · Revista Brasileira de Ciências Ambientais
+
+DOI 10.67790/rbciamb.027.3235 | openalex | License cc-by
+
+https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/3235/1442
+
+The rapid expansion of biodiesel production has reinforced its relevance in low-carbon energy transitions while exposing a critical structural limitation associated with high production costs and narrow profit margins. Under these conditions, the effective utilization of by-products such as crude glycerol, phospholipid-rich gum, and soapstock emerges as a key factor influencing the overall performance and viability of biodiesel systems. This review repositions biodiesel by-products from residual liabilities to strategic resources by examining their conversion into value-added products, including biofertilizers and biogas, with particular emphasis on phosphorus recovery from degumming gum and carbon recovery from crude glycerol. These pathways offer opportunities to enhance resource efficiency and support integrated biorefinery configurations, although they also face key limitations related to process instability, feedstock variability, pretreatment requirements, and regulatory constraints that impact scalability and environmental performance. Overall, by-product valorization can play a central role in improving both the sustainability and the economic performance of biodiesel…
+
+### Anthropogenic marine litter at the Maracá-Jipioca Ecological Station, Brazilian Amazon coast
+
+José Elio Cardoso dos Santos, Danusa da Silveira Machado, Alison Pereira de Magalhães, Emarielle Coelho Pardal, Zenaide Palheta Miranda · 2027-01-02 · Revista Brasileira de Ciências Ambientais
+
+DOI 10.67790/rbciamb.027.3176 | openalex | License cc-by
+
+https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/3176/1439
+
+Ambientes costeiros estão cada vez mais ameaçados pelo lixo antropogênico marinho (LAM), especialmente resíduos plásticos, que podem causar danos ecológicos significativos e comprometer os serviços ecossistêmicos. Este estudo teve como objetivo quantificar e classificar o LAM e avaliar seus impactos ambientais na Estação Ecológica de Maracá-Jipioca (ESECMJ). Os resíduos sólidos foram coletados manualmente in situ ao redor da Ilha de Maracá, posteriormente triados e analisados por meio de métricas de impacto ambiental. Foram registrados 2.067 itens, dos quais 95,4% eram plásticos, seguidos por menores proporções de borracha, vidro e metal. De acordo com o Índice de Limpeza Costeira (CCI), a área foi classificada como moderadamente suja (CCI = 8,3; densidade média de 0,41 itens/m²). A Zona I foi considerada uma costa limpa (CCI = 2,6), enquanto a Zona II foi classificada como suja (CCI = 13,9) e concentrou 84% dos resíduos, com diferença estatisticamente significativa entre as zonas (W = 2; p = 0,031). O acúmulo de LAM pode representar sérios riscos aos recursos pesqueiros, essenciais para a subsistência local, além de poder afetar negativamente a saúde humana, as atividades…
+
+### Institutional arrangements and territorial organization of protected areas in the Atlantic Forest of southern Bahia, Brazil
+
+Elfany Reis do Nascimento Lopes, Igor Emiliano Gomes Pinheiro, João Marcos Brito de Freitas · 2027-01-02 · Revista Brasileira de Ciências Ambientais
+
+DOI 10.67790/rbciamb.027.3067 | openalex | License cc-by
+
+https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/3067/1450
+
+This study examines the institutional arrangements and territorial organization of protected areas (PAs) in the Atlantic Forest of southern Bahia, Brazil, by combining spatial analysis with statistical modeling of the recorded presence of management instruments. A georeferenced database of 136 PAs was compiled, with information on protection category, administrative level, and the recorded presence of management plans and management councils. Spatial distribution patterns were analyzed using kernel density estimation, and logistic regression models were used to examine associations between institutional attributes and the recorded presence of these management instruments. Sustainable-use areas predominated, particularly along the coast, and a high proportion of PAs were privately managed. Territorial overlap among PAs was substantial, suggesting potential institutional fragmentation and challenges for coordination across governance levels. In the management-plan model, the adjusted odds of having a recorded plan were significantly lower in federal PAs than in state-managed PAs and in sustainable-use PAs than in strict-protection PAs. No adjusted contrasts were statistically…
+
+### Zinc phytostabilization potential of the native species Lantana fucata
+
+Manoela Lorentzen Harms, Nataly de Moura Schinvelski, Carla Maria Garlet de Pelegrin, Nessana Dartora, Fabiano Cassol, Marlei Veiga dos Santos · 2027-01-02 · Revista Brasileira de Ciências Ambientais
+
+DOI 10.67790/rbciamb.027.2924 | openalex | License cc-by
+
+https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/2924/1431
+
+A contaminação do solo por metais representa um risco ao ambiente. Embora o zinco (Zn) seja um micronutriente essencial, ele pode bioacumular-se nos organismos vivos, além de apresentar persistência ambiental. Assim, a fitorremediação, enquanto técnica de remediação ambiental, surge como uma alternativa sustentável para a remoção de contaminantes do solo. Nesse sentido, este estudo teve como objetivo avaliar o potencial da espécie nativa brasileira Lantana fucata na remediação de solos contaminados com zinco. Foram testados cinco tratamentos (mg Zn kg-1 de solo): 75, 150, 300, 450 e um controle (sem adição). As plantas foram cultivadas durante 90 dias sob condições controladas. Após o período de cultivo, as concentrações de Zn no solo, nas raízes e na parte aérea das plantas foram determinadas por espectrometria de absorção atômica com chama (FAAS). Com base nos teores obtidos, calcularam-se o fator de bioconcentração (FBC) e o fator de translocação (FT), enquanto o índice de tolerância (IT) foi estimado sobre a biomassa seca total. Os resultados demonstraram que a espécie acumulou significativamente mais zinco nas raízes do que na parte aérea. O FBC &gt; 1 indica elevada capacidade…
+
+### Rancang Bangun Prototipe Palang Parkir Otomatis dengan Pembatasan Kuota Berbasis ESP8266
+
+Bangkit Ririartini, Augusta Dwi Putra, Randi Tegar Primadani, Rifqi Aziz, Feriani Nurya · 2027-01-02 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6458 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6458
+
+Abstract unavailable.
+
+### IN POLYETHYLENE PIPES BURIED IN THE GROUND, HYDRAULIC SHOCK IS INFLUENCED BY SOIL RESISTANCE AND THE INHERENT DAMPING PROPERTIES OF THE PIPE WALLS.
+
+Dildora SALIMOVA · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25794356 | openalex | License cc-by
+
+https://zenodo.org/records/25794357/files/IN-POLYETHYLENE-PIPES-BURIED-IN-THE-GROUND-HYDRAULIC-SHOCK-IS-INFLUENCED-BY-SOIL.pdf
+
+This article evaluates how such resistance modifies hydraulic transients (water hammer). The pipe wall is modeled using a hereditary constitutive law with a weakly singular Rzhanitsyn–Koltunov kernel, the parameters of which are determined from the measured creep function of a high-density polyethylene (HDPE) pipe. The soil is represented by the radial stiffness of a cylindrical cavity within an elastic medium, with hysteretic damping and radiation damping incorporated into the sensitivity analysis. Two independent solutions are derived.
+
+### INFORMATION REGARDING THE VIBRATIONS OF POLYMER PIPELINES
+
+Dildora SALIMOVA · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25794310 | openalex | License cc-by
+
+https://zenodo.org/records/25794311/files/INFORMATION-REGARDING-THE-VIBRATIONS-OF-POLYMER-PIPELINES.pdf
+
+Polymer pipelines are widely used in water supply systems, gas transportation networks, industrial facilities, and other engineering applications due to their corrosion resistance, low weight, flexibility, and durability. However, during operation, these pipelines are subjected to various dynamic loads that may cause vibrations and affect their structural performance and service life. This study examines the main factors influencing the vibration behavior of polymer pipelines, including material properties, geometric parameters, internal fluid flow, pressure fluctuations, and external mechanical loads. Particular attention is given to the mathematical modeling of longitudinal and transverse vibrations, as well as the determination of natural frequencies and wave propagation characteristics. The Euler–Bernoulli beam theory and the one-dimensional elastic wave equation are considered as basic approaches for describing pipeline vibrations. The study demonstrates theoretically that pipeline length, elastic modulus, material density, wall thickness, and boundary conditions significantly influence dynamic behavior. The consideration of viscoelastic properties is also essential for…
+
+### KUCHSIZ SINGULYAR IRSIY YADROLI, SUYUQLIK BILAN TO'LDIRILGAN QOVUSHQOQ-ELASTIK POLIMER SILINDRIK QOBIQDA BOG'LANGAN TO'LQINLAR DISPERSIYASI
+
+Gulbaxor Zaripova, Dildora SALIMOVA · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25793879 | openalex | License cc-by
+
+https://zenodo.org/records/25793880/files/KUCHSIZ-SINGULYAR-IRSIY-YADROLI-SUYUQLIK-BILAN-TOLDIRILGAN-QOVUSHQOQ-ELASTIK-POL.pdf
+
+Qovushqoq-elastiklik sababli polimer quvurlardagi to'lqin dinamikasi po'lat quvurlarnikidan farq qiladi. Ushbu maqolada ideal siqilmas suyuqlik bilan to'ldirilgan cheksiz uzun qovushqoq-elastik polimer silindrik qobiqda bog'langan to'lqinlar dispersiyasi o'rganiladi. Qobiq Kirxgof–Lyavning momentli nazariyasiga, irsiy holat qonuniga va kuchsiz singulyar Rjanitsin–Koltunov yadrosiga bo'ysunadi; suyuqlikning devorga bosimi modifikatsiyalangan Bessel funksiyalari orqali ifodalanadi. Yadro parametrlari Covas va boshq. o'lchagan yuqori zichlikdagi polietilen quvurning sudralish funksiyasidan aniqlangan: dastlabki 20 s bo'yicha eng kichik kvadratlar usuli A = 0.0989, α = 0.322 va β = 0.156 s⁻¹ qiymatlarni beradi, o'rtacha kvadratik xato sudralish deformatsiyasining 1.4% ini tashkil etadi. Yuguruvchi to'lqin ko'rinishidagi yechimlar masalani 3×3 kompleks xos qiymat masalasiga keltiradi; u haqiqiy to'lqin sonida kompleks chastota uchun va haqiqiy chastotada kompleks to'lqin soni uchun (Myuller usuli) "muzlatish" yaqinlashuvi bilan yechiladi. Yechim beshta aniq elastik chegaraviy holatni 0.04% gacha aniqlikda takrorlaydi. Radiusi 0.25 m bo'lgan qobiqda suv eng quyi tarmoq chastotasini h/R…
+
+### ZILZILADAN KEYIN BO'YLAMA YER SILJISHI JOYIDA KO'MILGAN POLIETILEN SUV QUVURLARINING SUDRALISHI: GRUNT ISHQALANISHINING BO'SHASHI DEFORMATSIYA O'SISHINI CHEKLANISHIDAGI O'RNI
+
+Dildora SALIMOVA · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25793766 | openalex | License cc-by
+
+https://zenodo.org/records/25793767/files/ZILZILADAN-KEYIN-BOYLAMA-YER-SILJISHI-JOYIDA-KOMILGAN-POLIETILEN-SUV-QUVURLARINI.pdf
+
+Polietilen suv quvurlari yerning katta doimiy siljishlariga bardosh beradi, va yoriq kesishmalarini loyihalashning amaldagi usullari ularning deformatsiyasini qisqa muddatli material xossalari bilan tekshiradi. Biroq polietilen sudraladi va kuchlanishi bo'shaydi, yoriq yoki yon tomonga surilish cho'zgan quvur esa o'n yillar davomida cho'zilgan holda qoladi. Ushbu maqolada bo'ylama yer siljishi joyidagi deformatsiya va kuchlanish hodisadan keyin qanday o'zgarishi o'rganiladi. Quvur irsiy sterjen sifatida qaraladi, uning relaksatsiya moduli yuqori zichlikdagi polietilen quvur sinovlariga moslangan darajali qonunga bo'ysunadi; grunt elastik-ideal plastik bo'ylama ishqalanish prujinalari orqali ta'sir qiladi; ichki bosim esa halqa kuchlanishi va uning Puasson ta'siri orqali hisobga olinadi. 13 hadli Proni qatorini eksponensial integrallash bilan qurilgan chekli elementlar yechimi yopiq ko'rinishdagi elastik-plastik yechim va Laplas sohasidagi aniq yechim bilan 0,004 % gacha aniqlikda tekshirildi. 1,2 m chuqurlikdagi 315 mm SDR 11 quvur va 0,1–2 m siljishlar uchun eng katta deformatsiya 50 yilda bor-yo'g'i 6–29 % ga oshadi, 50 yillik modul bilan kvazielastik hisob esa 125 % o'sishni…
+
+### RESCUE-LINK: Field Characterization of Two-Node LoRa Telemetry under Static and Obstructed Mobile Conditions
+
+David Sam Limbong, Devon Maulana Alfaridzy, Rifa Permata Ramadhani, Nufri Rafif, Abel Ihsan Renjiro, Amiruddin Amiruddin · 2027-01-02 · SITEKNIK: Sistem Informasi, Teknik dan Teknologi Terapan
+
+DOI 10.5281/zenodo.25093277 | openalex | License cc-by
+
+https://rampublisher.com/index.php/SITEKNIK/article/view/315
+
+Independent local telemetry is relevant when commercial communication networks become unavailable, yet a direct radio link must be evaluated under both unobstructed and obstructed conditions. This paper characterizes RESCUE-LINK, a two-node SX1262 LoRa point-to-point prototype, using received signal strength indicator (RSSI), signal-to-noise ratio (SNR), and sequence-based delivery. A portable node sent numbered P1 heartbeat packets at a nominal 2 s interval to a fixed receiver. Field observations recorded on June 29, 2026 comprised five principal 200-position windows: indoor 1 m, outdoor line-of-sight (LOS) 10, 50, and 100 m, and an approximately 0–50 m obstructed moving route. Packet delivery ratios (PDRs) were 100%, 100%, 98.5%, 99.5%, and 78.5%, respectively. The four static windows yielded 796/800 receptions (99.5%), whereas the moving window yielded 157/200 (78.5%), a descriptive difference of 21 percentage points. In the moving window, 58 of 157 received frames (36.9%) had CRITICAL or DISCONNECTED firmware labels, distinct from the 43 missing positions. Reporting packet gaps alongside receiver-side status distinguishes missing positions from degraded reception. The single…
+
+### Analysis of the Effects Of Distributed Generation on Distribution Networks and Capacity Factor Using Particle Swarm Optimisation
+
+Febriansyah Febriansyah, Jaka Windarta, Asep Yoyo Wardaya · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.2159 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.2159
+
+Uncoordinated distributed generation (DG) may increase feeder losses, cause reverse power flow, and create overvoltage when generation exceeds local demand. This study investigates the coordinated operation of two existing microhydropower plants on the 89-bus, 20 kV Cijedil feeder in West Java, Indonesia. PLTMH Pesantren (1,800 kW, bus 71) and PLTMH Cijampang (1,600 kW, bus 84) were evaluated using Newton–Raphson power-flow analysis and particle swarm optimisation (PSO) under base-load and peak-load conditions. Three scenarios were compared: without DG, with rated DG generation, and with optimised dispatch. PSO determined active-power setpoints to minimise feeder active-power losses, while voltage profiles and reactive-power performance were evaluated through corresponding load-flow solutions. At base load, rated generation increased active losses from 116.224 to 130.144 kW. In contrast, optimised outputs of 976.108 and 511.118 kW reduced losses to 7.593 kW, representing a 93.47% reduction relative to the baseline. At peak load, the optimised outputs of 1,625.529 and 838.183 kW resulted in losses of 18.760 kW, corresponding to a 95.01% reduction. Feeder-level power balances…
+
+### Hydraulic analysis and pump performance evaluation of water-based fire protection systems in a representative building using CANUTE simulation
+
+Donna Amanda, Ades Sriyanto, Annisa Bhikuning · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.2152 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.2152
+
+Data centres depend on reliable fire protection and water delivery to remote outlets. This study evaluates two operating scenarios for an integrated sprinkler and hydrant network against those of selected electric and diesel fire pumps. A deterministic case study used CANUTE hydraulic simulation. Inputs included Ordinary Hazard classification, 8 mm/min design density, sprinkler K-factor 115, two hydrant outlets at 946 L/min each, Schedule 40 pipes, and Hazen–Williams C-factor 120. Condition 1 represented the Level 6 Data Hall with 28 active sprinklers and a 336 m² design area; Condition 2 represented the Level 10 Chiller Panel Room with 20 active sprinklers and an available area of 240 m². Each scenario included two hydrant points. Simulated total flow demands were 1,659.8 and 1,585.8 GPM. Minimum sprinkler pressures were 0.894 and 2.624 bar, and maximum velocities were 8.40 and 8.38 m/s. Critical-path head requirements were 146.598 and 150.572 m. Manufacturer curves indicated approximate heads of 146.5 and 150.4 m at the respective scenario flows. Both flows were below 150% of the selected pumps' rated capacity of 1,250 GPM. Base-case NPSHA estimates were 6.49 m for Condition 1…
+
+### Development and Cross-Basin Verification of Snyder Synthetic Unit Hydrograph Parameters Using Nonlinear Regression: A Parameter-Wise Assessment
+
+Riman Riman, Abdul Halim · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.2104 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.2104
+
+This study addresses the difficulty of estimating Snyder synthetic unit hydrograph (SUH) parameters when hydrological observations are limited, and relationships developed in one basin may not transfer reliably to another. Separate nonlinear regression (NLR) equations were developed for time to peak (Tp), peak discharge (Qp), and base time (Tb) following predictor screening using partial least squares structural equation modelling (PLS-SEM). The dataset comprises 21 Indonesian catchments equipped with Automatic Water Level Recorders (AWLR) and Automatic Rainfall Recorders (ARR). Of these, 17 were used for model development and calibration, while 4 independent catchments were withheld for verification. Hourly rainfall and water-level observations were collected for 2011–2017 (seven years) from agencies including River Basin Organisations (BWS/BBWS), Watershed Management Offices (BPDAS), the Meteorology, Climatology and Geophysics Agency (BMKG), and provincial government agencies. Catchment descriptors were derived primarily from the 8-m DEMNAS digital elevation model, with Sentinel-2 imagery acquired in 2023 used for visual validation. The watershed form factor was defined as Fb =…
+
+### Influence of Recycled Ceramic Fine Aggregate Particle Size on the Mechanical and Physical Properties of Coarse-Aggregate-Free Concrete
+
+Muhammad Zacky Ardhyan, Yulius Rief Alkhaly, Wan Alamsyah, Emi Maulani, Faris Huda · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.2067 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.2067
+
+Recycled ceramic fine aggregate offers an alternative for reusing construction waste, although the influence of particle size on concrete without coarse aggregate requires further investigation. This study compared natural-sand concrete (AN) with three complete ceramic fine-aggregate replacements: AK (4.75), AK (2.36), and AK (1.18), classified according to nominal sieve sizes. Twenty-four specimens were prepared, comprising three cylinders and three cubes per mixture. Portland Composite Cement was used with a cement-to-aggregate mass ratio of 1:1.5, a nominal water-to-cement ratio of 0.60, and a curing period of 28 days. Aggregate moisture was reported as saturated surface-dry, although actual mixing-water adjustments were not documented. The mean compressive strengths were 31.21, 35.10, 32.53, and 27.40 MPa, respectively. AK (4.75) achieved the highest compressive strength (35.10 ± 1.30 MPa), whereas AK (1.18) exhibited the greatest variability (27.40 ± 5.60 MPa). Mean cube water absorption was 12.806% for AN and ranged from 14.168% to 14.225% for ceramic mixtures, indicating relatively small differences among ceramic fractions. Indoor air-dried density after 24 hours ranged…
+
+### Evaluation of Urban Road Pavement Performance Using the Pavement Condition Index (PCI)
+
+Amelia Oktavia, Dimas Pandu Pranata · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.1982 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.1982
+
+Urban pavement deterioration requires systematic condition assessment to support maintenance planning and timely intervention. The Pavement Condition Index (PCI) provides a standardised numerical measure of pavement surface condition; however, an overall PCI rating may not fully capture the distribution and severity of individual distress types within a road section. This study evaluated urban road pavement conditions by integrating PCI assessment with analyses of distress frequency and severity. A quantitative descriptive engineering case study was conducted on a 1,000 m flexible pavement section, divided into 10 observation segments, each 100 m long. Field observations documented the types, severity levels, dimensions, and locations of distress using an adapted assessment procedure based on ASTM D6433-24. The reported PCI values ranged from 46 to 90, with an average of 73.20, corresponding to a Satisfactory pavement condition. Seven distress types were identified among 17 classified records, with alligator cracking being the most frequent (23.5%), followed by longitudinal cracking and potholes (17.6% each). At the segment level, four segments were classified as Low severity,…
+
+### Residual Strength Degradation of Q460 High-Strength Steel after Fire Exposure: A Review and Comparative Data Synthesis
+
+Zel Citra, Yosie Malinda, Paksi Dwiyanto Wibowo · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.1936 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.1936
+
+The residual mechanical properties are very important for the post-fire evaluation of high-strength steel structures. Q460 steel is widely used in high-rise and long-span structures. The reported residual strength behaviour in the existing studies differs, which may be due to differences in specimen thickness, heating protocols, and cooling conditions. The present study provides a comparative review and secondary data analysis of experimental results on the residual yield strength and ultimate tensile strength of Q460 steel after fire exposure, using harmonised data under identical air-cooling conditions. Two experimental studies on 8 mm and 10 mm steel plates were compared over the temperature range of 20–900 °C. The datasets were normalised using strength reduction factors to enable comparison of their temperature-dependent degradation trends. The results show that the residual yield strength remains relatively stable up to about 600–700 °C and then decreases sharply at higher exposure temperatures. The difference between the two datasets, however, is more significant for residual ultimate tensile strength, especially under severe thermal exposure. The 10 mm dataset has a…
+
+### Design and Testing of Electric Trike Subsystems as Environmentally Friendly Logistics Vehicles
+
+Ansor Salim Siregar, Prabuditya Bhisma Wisnu Wardhana, Ansor Salim Siregar, Michael Bryan Althea Wijaya, Raihan Gifari Ramadhan · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.1932 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.1932
+
+Electric trikes as an environmentally friendly transportation system need to be developed with an integrated approach to structural design, manufacturing processes, and propulsion system performance. This research aims to design, develop, and evaluate the performance of an electric cargo trike using a structural approach based on Finite Element Analysis (FEA) and electric energy-consumption analysis. The frame design used a double-cradle topology and was analysed using FEA to determine von Mises stress, deformation, and safety factor under maximum static load conditions. The fabrication process was performed at a low-carbon steel pipe with a diameter of 25.4 mm and a thickness of 2 mm, connected by the Gas Metal Arc Welding (GMAW) process. The propulsion system consisted of a 48 V 500 W brushless direct current (BLDC) motor, and four 12 V 12 Ah valve regulated lead acid (VRLA) batteries were assembled in series to supply power. Energy-consumption tests conducted on a 500-m track with total mass varying from 65 to 95 kg. The FEA results using AISI 304 indicated a von Mises stress of 183.63 MPa, deformation of 0.161 mm, and a safety factor of 1.13. The fabrication process produced…
+
+### Efficient Benzene degradation by a Novel Rhodococcus sp. MKS26 Isolated from Refinery Wastewater
+
+Merry Krisdawati Sipahutar, Ha Danh Duc · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.300-309 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/71136/35092
+
+Abstract unavailable.
+
+### Dietary Overlap and Trophic Relationships Between Endemic and Introduced Fish in Ancient Lake Poso, Central Sulawesi, Indonesia
+
+Novalina Serdiati, Muh Saleh Nurdin, Nur Hasanah, R Adharyan Islamy, Fachri Ramadhan Thamrin, Abigail Mary Moore, Virgiawan Listanto, Raodhatul Jannah et al. · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.255-266 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/69837/35068
+
+Abstract unavailable.
+
+### Microplastics Contamination Assessment in Mactra grandis and Saccostrea cucullata from Maccini Baji Village, Takalar, South Sulawesi, Indonesia
+
+Wulan Purnamasari, Magdalena Litaay, Ambeng Ambeng, Nenis Sardiani · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.195-207 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/73358/34951
+
+Abstract unavailable.
+
+### Evaluation of The Biodegradation Ability of HDPE, LDPE, and Oxium Plastics using Microbial Isolates from Cipayung and Nambo Landfills
+
+Sarah Aprilia, Nisa Rachmania Mubarik, Antonius Suwanto, Rika Indri Astuti, Hasna Qonita, Lisdar A Manaf · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.159-171 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/70470/34947
+
+Abstract unavailable.
+
 ### Magnetic core–satellite Fe/Cu@Zeolite 13X nanocomposite as an efficient catalyst: performance in indigo carmine and tetracycline degradation
 
 Frank Dorinel Solefack Feudjio, Christian Brice Dantio Nguela, Georges Teikam Kenda, Donald Raoul Tchuifon Tchuifon, Roussin Lontio Fomekong, Rhaman Abdoul Ntieche, Julius Nsami Ndi, Horace Manga Ngomo et al. · 2027-01-01 · Materials Advances
@@ -40,25 +310,15 @@ https://pubs.rsc.org/en/content/articlepdf/2026/im/d6im00026f
 
 MnCo 2 S 4 /NF efficiently activates PMS via dual ROS pathways for rapid SMX degradation with high stability and broad applicability.
 
-### Approaches to Controlled Lost Circulation Control in Well Drilling: Technology Analysis, Reagents, and Prospects for Hydrodynamically-Activated Systems Development
+### Diffusion-limited or dissociation-limited charge generation in organic solar cells? I. A combined diffusion-dissociation rate-equation model for charge generation in phase-separated donor–acceptor blends
 
-D. A. Rybakov, Dmitrij V. Mardashov, Mikhail Konstantinovich Rogachev · 2027-01-01 · International Journal of Engineering
+Phillip Teschner, Atul Shukla, Dieter Neher · 2027-01-01 · EES Solar
 
-DOI 10.5829/ije.2027.40.01a.11 | openalex | License cc-by
+DOI 10.1039/d6el00048g | openalex | License cc-by
 
-https://www.ije.ir/article_243229_49290f1c3482cbf4157f75dfd12fc1cc.pdf
+https://doi.org/10.1039/d6el00048g
 
-Lost circulation during drilling and cementing operations is a critical and costly technical challenge, particularly in complex reservoirs with fractured, vugular, and tectonically disturbed formations where conventional mitigation methods are often inadequate. This article presents a systematic analysis of current lost circulation control technologies, classifying them into tool-based and advanced chemical approaches. The analysis identifies a fundamental shortcoming: the lack of precise control over the activation and placement of blocking agents, resulting in dilution and ineffective fracture sealing. To address this, we developed and validated a novel class of chemically delayed, cross-linked polymer systems based on xanthan gum. Laboratory testing on simulated fractures demonstrated the formation of a resilient barrier capable of withstanding pressure differentials up to 8 MPa. Recognizing the inherent constraints of purely chemical activation in downhole environments, this research proposes a paradigm shift towards hydrodynamically-activated systems. The core scientific contribution is the establishment of a methodological framework for such systems, which are designed to…
-
-### A Data-driven XGBoost Model for Robust Prediction of Compressive Strength in Fly Ash-based Concrete
-
-Dinh Son Nguyen · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.06 | openalex | License cc-by
-
-https://www.ije.ir/article_243017_55a2faed9d677a1e73dcfca087f56812.pdf
-
-This study presents a data-driven framework for predicting the compressive strength of fly ash concrete using the Extreme Gradient Boosting (XGBoost) algorithm. A dataset of 1,030 experimental samples was used for model development, and an additional 198 independent samples from external studies were employed for validation. Seven key input parameters—cement, fly ash, water, superplasticizer, coarse aggregate, fine aggregate, and curing age—were considered as predictors. To ensure robustness, a leakage-free preprocessing strategy and randomized search (RandomizedSearchCV) for hyperparameter tuning were applied for hyperparameter tuning. The optimized model achieved excellent predictive accuracy with R^2=0.9949 and RMSE = 1.20 MPa on the training set, and R^2=0.9390 with RMSE = 3.96 MPa on the testing set. When evaluated on the independent validation dataset, the model maintained acceptable accuracy (R^2=0.6745; 73.7% within ±20% tolerance). Feature importance analysis identified curing age and cement content as dominant factors influencing compressive strength. The results demonstrate that while machine learning models can achieve near-perfect accuracy internally, external…
+A unified diffusion–dissociation model reveals how domain size and exciton lifetime determine the driving force required for efficient charge generation. Smaller domains and longer-lived excitons enable efficient generation at reduced LE–CT offsets.
 
 ### Spatiotemporal variability in wastewater-derived carbapenem-resistance genes from diverse municipal sources in the Laurentian great lakes catchment
 
@@ -90,16 +350,6 @@ https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01347C/15120065/d6ma01347c.p
 
 Abstract unavailable.
 
-### Electrocatalytic performance enhancement through coalescence-induced bubble dynamics: the case of the anode
-
-Ryo Kanemoto, Aleksandr Bashkatov, Sunghak Park, Jeffery A. Wood, Marc T. M. Koper, Detlef Lohse, Dominik J. Krug · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00106h | openalex | License cc-by
-
-https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00106h
-
-Electrolytically generated hydrogen and oxygen bubbles can substantially reduce the efficiency of (water) electrolysis by blocking the active electrode area and increasing ohmic losses. There is therefore an interest in strategies to improve bubble removal, particularly under microgravity where buoyancy, which favors bubble departure under terrestrial conditions, is absent. Both in alkaline and acidic electrolytes, O2 bubbles tend to remain at the electrode for longer, in part due to solutal Marangoni effects, and detach at significantly larger sizes compared to H2 bubbles. As an alternative to buoyancy-driven removal, coalescence between a pair of bubbles can induce bubble detachment from the electrode and is therefore a highly attractive mechanism. Building on our previous work demonstrating that coalescence-induced H2 bubble departure can enhance electrochemical performance using a dual Pt microelectrode system, we now extend this approach to the oxygen evolution reaction in HClO4, KOH and H2SO4. By combining high-speed imaging with electrochemical measurements, we show that coalescence can trigger substantially earlier O2 bubble departure as compared to buoyancy effects…
-
 ### Inside the battery box: a cross-technology assessment of PFAS uses, functions, and substitution potential
 
 Amanda Rensmo, Anna J. Miller, Juliane Glüge, Martin Scheringer, Zhanyun Wang, Rainer Lohmann, Carla A. Ng, Xenia Trier et al. · 2027-01-01 · Environmental Science: Processes &amp; Impacts
@@ -110,35 +360,15 @@ https://pubs.rsc.org/em/article-pdf/doi/10.1039/d6em00349d/15081492/d6em00349d.p
 
 Understanding where and why per- and polyfluoroalkyl substances (PFASs) are used in batteries is essential for evaluating their substitution potential, yet detailed information across battery technologies is scarce. We analyzed more than 5600 submissions to the Annex XV public consultation on the proposed universal PFAS restriction in the European Union and extracted information reporting use, associated substance(s), and stated function(s) of PFASs in batteries. 341 records were compiled into a database using our structured Battery Use &amp; Function Framework that incorporates the Functional Substitution Framework. Among these records, 78 contained sufficient information to qualify as a potential PFAS use and were organized into 36 potential PFAS uses, accounting for overlaps. Each potential PFAS use was evaluated using supporting evidence from previous use-mapping studies, input from battery stakeholders, teardown-analysis studies, and other targeted academic literature. Across all lines of evidence, two PFAS uses in batteries were contradicted, indicating already large-scale availability of PFAS-free alternatives, while 16 PFAS uses were confirmed, primarily in cathode components…
 
-### Diffusion-limited or dissociation-limited charge generation in organic solar cells? I. A combined diffusion-dissociation rate-equation model for charge generation in phase-separated donor–acceptor blends
+### Blood Pressure Estimation Based on the Fusion of Features Extracted from Photoplethysmography and Electrocardiography Signals
 
-Phillip Teschner, Atul Shukla, Dieter Neher · 2027-01-01 · EES Solar
+N. Ghanbari, M. R. Pourmir · 2027-01-01 · International Journal of Engineering
 
-DOI 10.1039/d6el00048g | openalex | License cc-by
+DOI 10.5829/ije.2027.40.01a.04 | openalex | License cc-by
 
-https://doi.org/10.1039/d6el00048g
+https://www.ije.ir/article_243069_64eaaf661d9c7a47bb7151703306bf71.pdf
 
-A unified diffusion–dissociation model reveals how domain size and exciton lifetime determine the driving force required for efficient charge generation. Smaller domains and longer-lived excitons enable efficient generation at reduced LE–CT offsets.
-
-### The Effect of Pipe Inclination on the Thermal and Aerodynamic Characteristics of Finned Bundles in Air Cooling Devices
-
-G. S. Marshalova, A. B. Sukhotsky, Vyacheslav Viktorovich Maksarov, M. S. Sinyukov, Е. С. Данильчик, D. V. Ostrovskaya, V. A. Popov · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.15 | openalex | License cc-by
-
-https://www.ije.ir/article_243230_08b15f455c14096f18da01e981136193.pdf
-
-This article presents the results of an experimental and numerical study of the effect of pipe inclination on thermal and aerodynamic characteristics of finned bundles of air cooling devices (ACD). Two four-row staggered beams are compared: a horizontal one (Bundle I) and a beam with a slope of 6° for 2-4 rows with an increased longitudinal pitch (Bundle II). It has been experimentally established that the beam tilt makes it possible to reduce its aerodynamic drag by 14% without significant deterioration in heat transfer, which is explained by a change in the flow structure and turbulence from the first horizontal row. Criterion equations for calculating heat transfer and hydraulic resistance of the studied beams were obtained. Additionally, numerical modeling in ANSYS Fluent has shown that magnetic-abrasive treatment of contact surfaces and fins, simulated by increasing heat transfer coefficients, leads to a decrease in the operating temperature of the structure by 5-7°C, which indicates an increase in the efficiency of heat removal. We concluded that it is promising to use inclined layouts and surface quality improvement technologies to modernize ACD.
-
-### Machine Learning-Based Prediction of Allowable Bearing Capacity for Deep Mat Foundations: A Comprehensive 3D Numerical Study
-
-Mohammad Hazeghian · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.12 | openalex | License cc-by
-
-https://www.ije.ir/article_243296_c819ff131d9e57e894f1b6ba3b39e81f.pdf
-
-The accurate prediction of the allowable bearing capacity (qall) for deep mat foundations, governed by a settlement criterion, is a critical yet complex challenge in geotechnical engineering. This study presents a robust predictive framework by integrating high-fidelity numerical modeling with machine learning. An extensive database of 5000 samples was generated using three-dimensional FLAC3D simulations employing the Hardening Soil model. Three machine learning algorithms—Random Forest, Support Vector Regression, and Gradient Boosting (GB)—were developed and compared. The GB model demonstrated exceptional predictive accuracy (R2=0.9954), significantly outperforming a hierarchy of three traditional elasticity-based analytical methods. A subsequent sensitivity analysis using SHapley Additive exPlanations (SHAP) revealed that the model autonomously learned complex and physically meaningful geotechnical principles, including the inverse relationship between foundation width and the settlement-governed allowable pressure. This research validates the synergy between numerical simulations and machine learning, offering a highly accurate and interpretable tool that surpasses…
+In this paper a novel noninvasive procedure for blood pressure estimation according to the fusion of features extracted from photoplethysmography (PPG) and electrocardiography (ECG) signals is presented. The main goal of the suggested approach is to improve cardiovascular monitoring accuracy by exploiting the complementary information provided by these two physiological signals. In the proposed method PPG and ECG signals are first preprocessed, and a set of 21 blood pressure related physiological features is extracted. These features are then used as predictor variables (inputs) for a set of multivariate linear regression models to estimate blood pressure values. To assess the performance of the presented method, a dataset consisting of multiple signal recordings collected from different patients is utilized. Data preprocessing is carried out through principal component analysis (PCA) while feature dimensionality reduction and selection of the most informative features are achieved through stepwise linear regression. Finally three features exhibiting the highest correlation with blood pressure are identified and selected as the core features of the suggested approach. The…
 
 ### RePatchNet: A Multi-Scale Adaptive Framework for Industrial Anomaly Detection and Localization
 
@@ -147,6 +377,36 @@ Asadulla Ashurov, Mehdhar S. A. M. Al-Gaashani, Dina S. M. Hassan, Mohammad Bany
 DOI 10.32604/rimni.2026.085091 | openalex | License cc-by-nc-sa
 
 https://cdn.techscience.cn/files/rimni/2027/TSP_RIMNI-43-2/TSP_RIMNI_85091/TSP_RIMNI_85091.pdf
+
+Abstract unavailable.
+
+### Robust Model Predictive Control Optimization of Hybrid System with Power-Heat-Hydrogen Storage
+
+Geng Zhang, Fangzheng He, Jiayi Hu, Jiangjiang Wang · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.081393 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/26937/pdf
+
+Abstract unavailable.
+
+### A Physico-Data Hybrid Driven Approach to Digital Twin Modeling and Coordinated Optimization of Generation-Grid-Load-Storage Systems
+
+Xiaowen Liang, Xiaomin Sun, Chunfang Liu, Hongyao Wu, Haonan Xie, Fengming Zhang, Linpo Zhong, Xiaojing Wang · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.079361 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/26947/pdf
+
+Abstract unavailable.
+
+### Performance Evaluation of Gas-Soluble Surfactants for CO2 Injection Development in Tight Oil Reservoirs
+
+Bo Jing, Yuejun Zhu, Wensen Zhao, Bo Huang, Engao Tang, Anfeng Xiao, Mingda Dong · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.079022 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/26614/pdf
 
 Abstract unavailable.
 
@@ -170,16 +430,6 @@ https://www.techscience.com/energy/online/detail/26433/pdf
 
 Abstract unavailable.
 
-### Optimization of Temperature Field Uniformity Induced by Heating-Element Configuration and Its Effect on Melting Rate of Phase Change Materials
-
-Hongtao Li, Liqiang Liang, Jiageng Li, Yunguang Ji, Fuqiang Dong · 2027-01-01 · Energy Engineering
-
-DOI 10.32604/ee.2026.076827 | openalex | License unknown
-
-https://cdn.techscience.cn/files/energy/2027/TSP_EE-124-1/TSP_EE_76827/TSP_EE_76827.pdf
-
-Abstract unavailable.
-
 ### Bi-Level Active-Reactive Voltage Regulation Strategy for Distribution Networks with Hybrid Grid-Forming and Grid-Following PV Inverters
 
 Tongfei Cui, Shiyang Rong, Tengkai Yu, Qi Zhang, S Zhang, Yang Li · 2027-01-01 · Energy Engineering
@@ -200,16 +450,6 @@ https://www.techscience.com/energy/online/detail/26559/pdf
 
 Abstract unavailable.
 
-### Assessing air quality and public health impact under different electricity dispatch strategies
-
-Chin‐An Lin, Juliette Ugirumurera, Yun Li, Vikram Ravi, Devon Sigler, Surya Dhulipala, Sarah Inskeep, Clayton P. Barrows et al. · 2027-01-01 · Environmental Science: Advances
-
-DOI 10.1039/d6va00185h | openalex | License cc-by
-
-https://pubs.rsc.org/va/article-pdf/doi/10.1039/D6VA00185H/15237044/d6va00185h.pdf
-
-An integrated dispatch-air quality-health framework reveals that similar levels of fossil generation produce markedly different health outcomes depending on which plants run.
-
 ### Low-frequency coherent modes reveal the ion transport dynamics of highly concentrated lithium salt electrolytes in acetonitrile
 
 Daniel G. Kuroda, Mario González Jiménez, Orlando Carrillo‐Bohórquez, Klaas Wynne · 2027-01-01 · Chemical Science
@@ -217,16 +457,6 @@ Daniel G. Kuroda, Mario González Jiménez, Orlando Carrillo‐Bohórquez, Klaas
 DOI 10.1039/d6sc05600h | openalex | License cc-by-nc
 
 https://doi.org/10.1039/d6sc05600h
-
-Abstract unavailable.
-
-### A generic solvothermal defluorination method for carboxylate and sulfonate PFAS
-
-Neal Strijckmans, Wouter Stuyck, Floris Hooyberghs, Thibeau Coppée, Gjani Hulaj, Aline Lauwers, Galahad O’Rourke, Rob Ameloot et al. · 2027-01-01 · Chemical Science
-
-DOI 10.1039/d6sc03001g | openalex | License cc-by-nc
-
-https://doi.org/10.1039/d6sc03001g
 
 Abstract unavailable.
 
@@ -290,96 +520,6 @@ https://pubs.rsc.org/en/content/articlepdf/2026/im/d5im00372e
 
 Herein the operating principles of a carbon dioxide electrolyser employing a percolator material and a gravity-fed electrolyte are demonstrated. By precisely adjusting reservoir elevations, the catholyte pressure profile applied to the CO2 gas diffusion electrode as a function of height is deliberately manipulated. This approach enables the control of pressure differentials across the entire electrode, and the mitigation of hydrostatic pressure accumulation within the catholyte which would otherwise exceed the limited pressure resilience of present electrodes. To rationalise the fluid physics of operation, a tractable model that predicts the internal pressure profile within the percolator was developed, requiring only simple reservoir height adjustments to account for head losses specific to the electrolyser architecture. To validate and apply this model, a 32 cm tall electrolyser with vertical differential pressure monitoring was employed, demonstrating sub-millibar pressure gradients during operation. Under these conditions, stable CO2 electrolysis was achieved, demonstrating the prospect of vertically scaled systems which is critical for industrial implementation. Keywords:…
 
-### Dynamic Load Recovery in Hydraulic Force Sensors via Frequency-Domain Signal Separation and Inertia-Damping Correction
-
-I. I. Rastvorova, Vladimir M. Dvoynikov · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.05b.02 | openalex | License cc-by
-
-https://www.ije.ir/article_244705_c3c59ade87b0706df188b00056b821f2.pdf
-
-This study presents an analysis of existing solutions for measuring dynamic loads and introduces an approach for reconstructing dynamic loads from hydraulic force sensor data, that accounts for the sensor's physical and structural characteristics. A mathematical model is proposed that relates the applied force to the measured fluid pressure while incorporating damping and inertia effects. It is demonstrated that parasitic high-frequency waves caused by resonant processes in the fluid column and forced oscillations of the piston and fluid can be separated from the desired signal through spectral analysis. To isolate the mechanical component of pressure, frequency-domain harmonic selection is employed, followed by signal decomposition into Gaussian functions and envelope-based correction, accounting for inertia and damping. The validity of the approach is confirmed by numerical simulation of wave processes in the sensor chamber and laboratory experiments involving impact loads generated by a conical striker in free fall from various heights. A comparison of the reconstructed signals with reference signals obtained using a grapho-analytical method shows excellent agreement.…
-
-### Effect of Process-Controlled Energy Density on Defects and Microstructural Evolution in SLM-Processed Ti-6Al-4V
-
-Maryam Ghaferi, Mohammad Javad Mirnia, Majid Elyasi · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.02b.15 | openalex | License cc-by
-
-https://www.ije.ir/article_243986_234c4464e277c22bf579917743b56044.pdf
-
-This study investigates the effect of various energy density (VED) levels—determined by process parameters such as laser scan spacing (h), layer thickness (t), laser power (P), and scan speed (v)—on the hardness, porosity defects, and microstructure of Ti6Al4V alloy blocks fabricated using the Selective Laser Melting (SLM) process. In this work, the scan spacing (h) and layer thickness (t) were kept constant, while various combinations of laser power (P) and scanning speed (v) were systematically evaluated. In the initial phase of the study, two power levels—200 W and 400 W—were applied under a constant VED of 262 J/mm³ to assess their influence on the process response. The results revealed that the samples produced at the lower power (200 W) exhibited significantly poorer surface quality. In the second stage, ten different parameter combinations were tested using a constant laser power of 400 W, with the corresponding VED values ranging from 97 to 427 J/mm³. The results indicated a substantial reduction in porosity and LOF defects as the VED increased up to 262 J/mm³, beyond which no significant improvement in part quality was observed. Microhardness measurements (Vickers) and…
-
-### Seakeeping Assessment of a High-Slenderness-Ratio Vessel under Varied Physical and Environmental Conditions Using Strip Theory
-
-E. Tariq Almentafge, Hashem Nowruzi, M. Yousefifard · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.21 | openalex | License cc-by
-
-https://www.ije.ir/article_243653_02d1638f41f84e2dfd35a7f74ce01648.pdf
-
-The dynamic behavior of high-slenderness-ratio vessels is critical for operational safety and effectiveness. This study presents a comprehensive numerical investigation into the seakeeping performance of the benchmark DTMB 5415 hull under varied physical and environmental conditions. A validated linear strip theory model, implemented in the TRIBON M3 environment, forms the basis of the analysis. Following successful validation against experimental and URANS data for heave and pitch motions in head seas, a systematic parametric study was conducted. The effects of wave encounter angle (90°–180°), vessel speed (Fr = 0.13–0.5), draft (4.5–7 m), and trim angle (±1°) on Response Amplitude Operators (RAOs) and added resistance were quantified. Furthermore, operational performance was assessed against seakeeping criteria (i.e., NORDFORSK, NATO STANAG 4154) in Sea States 5, 6, and 7. Results indicate that off-design loading conditions, particularly a trim by fore and a reduced draft, significantly amplify dynamic responses and added resistance. The seakeeping assessment reveals the vessel operates within limits in Sea State 5, but critical criteria for lateral accelerations, deck wetness,…
-
-### Rehabilitation of Reinforced Concrete Beams Exposed to Loss of Flexural Strength by Embedded Steel Bars with Numerically Confinement Steel Plate
-
-R. A. Aljazaari, Javad Vaseghi Amiri, Hayder H. Alghazali · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.18 | openalex | License cc-by
-
-https://www.ije.ir/article_243595_13ba209c5c0541fdf82a7943b41a2d33.pdf
-
-A comprehensive nonlinear finite element analysis was conducted to investigate the rehabilitation of reinforced concrete beams that have suffered a significant loss of flexural strength. The proposed rehabilitation strategy integrates near-surface-mounted (NSM) embedded steel bars with externally bonded (EB) steel plate confinement, offering a cost-effective and mechanically reliable alternative to fiber-reinforced polymer (FRP)-based methods. Numerical simulations in ABAQUS assessed the effects of key parameters, including the number, length, and equivalent area of embedded steel bars, the confinement length of steel plates, the presence or absence of lap splices, the loading type, and the concrete compressive strength. Model validation against experimental data showed close agreement in ultimate load, deflection, and load–deflection response. Results demonstrated that NSM steel bars partially restored flexural capacity, while the addition of confinement steel plates substantially improved both strength recovery and deformability. Increased confinement length and continuous main reinforcement were especially effective, resulting in load capacities surpassing those of undamaged…
-
-### Investigation on A-517 GTAW Cladding Effect on Mechanical Properties and Weldability by Stainless Steel Filler Metal
-
-Hosein Rostami, Hamid Baseri, Majid Elyasi · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.17 | openalex | License cc-by
-
-https://www.ije.ir/article_243029_4ae629c3c1c017db0537cb10cbd923d7.pdf
-
-A-517 steel is a low-alloy quench-tempered steel with high strength. This steel finds application in the shipbuilding, boiler, and marine industries. Weldability is generally one of the key factors to consider when selecting raw materials for the construction of an engineering structure. One criterion for weldability was the hardness of the weld and the surrounding regions. In this work, the AISI 420 martensitic stainless-steel cladded over the A-517 by GTAW. The cladded samples were prepared in three types of As-Weld, heat treatment at 200 and 300 degrees. Subsequently, several samples of the Austenitic stainless steel 430 cladded over the A-517 by GTAW were prepared in three types of As-Weld, heat treatment at 200 and 300 degrees for tensile testing and comparison with AISI 420. AISI 420 martensitic stainless-steel has a higher weldability than the A-517 steel. Analysis of the four butt-joint sections of the welded sheets was demonstrated Weldability in the cladded sample is improved compared to the not cladded sample. The results obtained from the pressure test show that the compressive strength has increased slightly. The welding distortion in different lines (A-G) for…
-
-### Optimization of Process Parameters in a Newly Developed UV-Curing 3D Printing System for Printed (UV Resin/HA Particle) Composites
-
-Hendri Van Hoten, Alva Edy Tontowi, H. Herianto, Novalia Nurbaiti, Muchamad Sugarindra · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.16 | openalex | License cc-by
-
-https://www.ije.ir/article_243067_90d92cee41f69eb800156ceedf2b4108.pdf
-
-Currently, three-dimensional printing (3DP) using direct ink writing (DIW), especially for biomaterials, is developing rapidly. However, in printed products, the shrinkage occurs, followed by cracking due to slow solidification. Therefore, an accelerated solidification process is required, which can be achieved by a curing process. The novelty of the study is the development of a new material composite and a modified 3DP DIW by adding UV light. The study aims to determine the optimal parameters and identify the error dimensions. New biomaterial consists of hydroxyapatite/HA (30% w/v) and Permanent ODS Resin A3/PORA3 (100% v/v). The printing parameters were nozzle diameter (0.6, 1.4, 2.2 mm), print speed (1, 20.5, 40 mm/s), layer height (0.1, 0.65, 1.2 mm), and distance from the nozzle (0.1, 0.3, 0.5 mm). Optimum process parameters were determined using the response surface method with Box-Behnken design, involving 27 experiments. The optimum product was in line and circular shape, whereas the error dimension was achieved with characterisation using Fourier transform infrared spectroscopy, scanning electron microscope, and energy dispersive X-ray. The results indicate that the…
-
-### Experimental Results on Solid-Free Well Completion Fluids under Critically Low Temperature Conditions in Arctic Fields
-
-Vyacheslav Kuchin, Mikhail E. Lamosov, P. V. Stepashkina, Artem Kupavykh · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.13 | openalex | License cc-by
-
-https://www.ije.ir/article_243231_c7bbbb3353af7e12fef36e7dcf2ccedc.pdf
-
-The article discusses the development and application of heavy kill fluids (HKF) for well completion and workover operations under conditions of abnormally high formation pressures (AHFP). Particular attention is given to salt-based compositions with densities of 1600, 1800, and 2000 kg/m3, which are designed for use in various climatic environments. Experimental studies were conducted to determine their rheological properties, pH, crystallization temperature, corrosion activity, and contraction behavior when mixed with water and other solutions. It was found that with increasing fluid density, the mass fraction of salts rises, pH decreases, and the corrosion rate at elevated temperatures increases, necessitating the use of corrosion inhibitors. All tested fluids exhibit low crystallization temperatures, which ensures their effective application in winter conditions. The contraction phenomenon˗volume shrinkage upon mixing with water˗was also identified and shown to depend on fluid density and salt concentration. The results obtained make it possible to optimize the composition of HKFs and improve the safety and cost-effectiveness of well completion and workover operations under…
-
-### Reliability-based Retrofitting of Individual Members to Enhance Structural Performance of Fixed Offshore Platforms
-
-S. Khosravi, Kaveh Nezamisavojbolaghi, Osman Mohammadpour · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.10 | openalex | License cc-by
-
-https://www.ije.ir/article_243066_c9260e23ea1037444d88198e4277fd35.pdf
-
-This study presents a dynamic–probabilistic framework for analyzing the behavior of individual members of a fixed offshore platform located in the South Pars field, utilizing the First-Order Reliability Method (FORM) and Importance Sampling (IS) to evaluate the reliability index and determine the required level of strengthening. The 100-year environmental loads—including waves with a maximum height of 12 m, wind with a speed of 36.7 m/s, and current with a velocity of 1.20 m/s—were modeled. A 20-minute time-history analysis with a 0.25-second time step was performed, and 16 representative members were examined under axial forces and bending moments. Probabilistic distributions including Lognormal, Weibull, and Normal were assigned to the environmental loads and material properties. The results indicated that the lowest reliability index occurs in the first mode with β = 4.21, increasing up to β = 9.00 in higher modes. The highest sensitivity of the Limit State Function (LSF) corresponds to the bending moment about the y-axis, contributing over 48%, while axial force contributes only about 12%. Members located in the splash zone exhibited up to 25% reduction in β compared with…
-
-### Enhancing the Reliability of Electric Submersible Pumps in Challenging Operating Environments Using Advanced Engineering Solutions
-
-Shishlyannikov D.I., Ya. V. Kuskova, V.K. Kartavtsev · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.07 | openalex | License cc-by
-
-https://www.ije.ir/article_243233_17b0fe13e838fca76ce36876907f3bac.pdf
-
-This study examines current trends in downhole oil production, with particular emphasis on the growing prevalence of complex wells resulting from the widespread application of advanced stimulation technologies. Special attention is given to the operation of electric submersible pump units (ESPUs) in Russia and the Eurasian region, as well as to the operational challenges associated with their use. High gas content and the presence of solid particles in produced fluids are identified as the primary factors contributing to ESP failures. To mitigate these effects, the implementation of abrasion-resistant gas separators is proposed. Field statistics indicate that approximately 100 gas separators are installed monthly on Russian oil wells. The paper presents experimental results for several separator designs, together with a methodology for accelerated resource testing under laboratory conditions. The findings demonstrate that separator wear is highly localized but can lead to severe damage under harsh operating conditions. A technique for preventing housing cutting and structural degradation of gas separators is also proposed, significantly reducing the probability of equipment…
-
 ### Interlaboratory Comparison Tests of Coal for Fuel and Energy Complex Enterprises
 
 I I Sytko, D. A. Radoushinsky, A. V. Nemchenkova, A. V. Vyacheslavov, A. A. Zarechnova · 2027-01-01 · International Journal of Engineering
@@ -390,26 +530,6 @@ https://www.ije.ir/article_243234_e4977218f06a1fea5901cbddb1f9c728.pdf
 
 The study focuses on four key indicators selected from eleven parameters characterizing hard coal quality. It presents and substantiates statistical approaches for processing the results of interlaboratory comparison testing, with particular attention to the assessment of sample homogeneity and stability. The stages of organizing and conducting interlaboratory comparisons are described, taking into account the specific features of fuel and energy sector enterprises. Selected statistical methods were applied to analyze coal quality indicators and to evaluate the reliability of the obtained measurement results. Based on the analysis, recommendations were developed to improve measurement procedures, enhance the interpretation of statistical outcomes, and increase the reliability and trueness of test results. The findings may be applied by fuel and energy enterprises in the validation and optimization of measurement procedures for hard coal quality indicators. The interlaboratory comparison involving 63 laboratories demonstrated that the measured values of gross calorific value (32225–32275 kJ/kg), volatile matter yield (11.558–11.73%), ash content (8.68–8.74%), and mass fraction of…
 
-### Blood Pressure Estimation Based on the Fusion of Features Extracted from Photoplethysmography and Electrocardiography Signals
-
-N. Ghanbari, M. R. Pourmir · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.04 | openalex | License cc-by
-
-https://www.ije.ir/article_243069_64eaaf661d9c7a47bb7151703306bf71.pdf
-
-In this paper a novel noninvasive procedure for blood pressure estimation according to the fusion of features extracted from photoplethysmography (PPG) and electrocardiography (ECG) signals is presented. The main goal of the suggested approach is to improve cardiovascular monitoring accuracy by exploiting the complementary information provided by these two physiological signals. In the proposed method PPG and ECG signals are first preprocessed, and a set of 21 blood pressure related physiological features is extracted. These features are then used as predictor variables (inputs) for a set of multivariate linear regression models to estimate blood pressure values. To assess the performance of the presented method, a dataset consisting of multiple signal recordings collected from different patients is utilized. Data preprocessing is carried out through principal component analysis (PCA) while feature dimensionality reduction and selection of the most informative features are achieved through stepwise linear regression. Finally three features exhibiting the highest correlation with blood pressure are identified and selected as the core features of the suggested approach. The…
-
-### اثرات کاتینگ مانور پیش‌بینی ‌نشده بر تغییرات دامنه‌ی نیروی عکس‌العمل زمین در ورزشکاران دارای آسیب هم‌زمان همسترینگ- ناحیه‌ی کمری و افراد سالم
-
-فرهاد رضازاده, شیرین عالی, پریا شریفی, مرجان زارعیان, پارسا فرقانی · 2027-01-01 · Majallah-i dānishkadah-i pizishkī-i Iṣfahān.
-
-DOI 10.48305/jims.v43.i842.1688 | openalex | License cc-by-nc
-
-https://jims.mui.ac.ir/article_33234_1211f0aa22b0518fcf1694d875ff259e.pdf
-
-Abstract unavailable.
-
 ### A Multiphysics Simulation and Optimization Framework for Salt-Cavern Iron-Based Flow Batteries
 
 Yujie Li, Chengguo Liu, Haoyu Diao, Song Deng, Xiaopeng Yan, Xiuwen Zhou, Jinyu Cao, Mingguo Peng · 2027-01-01 · Revista Internacional de Métodos Numéricos para Cálculo y Diseño en Ingeniería
@@ -417,16 +537,6 @@ Yujie Li, Chengguo Liu, Haoyu Diao, Song Deng, Xiaopeng Yan, Xiuwen Zhou, Jinyu 
 DOI 10.32604/rimni.2026.083731 | openalex | License cc-by-nc-sa
 
 https://cdn.techscience.cn/files/rimni/2027/TSP_RIMNI-43-2/TSP_RIMNI_83731/TSP_RIMNI_83731.pdf
-
-Abstract unavailable.
-
-### Heavy-Load Start-Up Compensation for an IPMSM-Driven Gravity Energy Storage Hoisting Unit
-
-Zheng Cao, Wei Li, Teng Li · 2027-01-01 · Energy Engineering
-
-DOI 10.32604/ee.2026.085812 | openalex | License unknown
-
-https://www.techscience.com/energy/online/detail/27556/pdf
 
 Abstract unavailable.
 
@@ -450,6 +560,96 @@ https://www.techscience.com/energy/online/detail/27000/pdf
 
 Abstract unavailable.
 
+### Research on a Comprehensive Value Evaluation Model for Grid-Forming Energy Storage from a Power System Resilience Perspective
+
+Huijuan Huo, Peidong Li, Cheng Xin, Xiping Ma, Wenchao Zhai · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.079148 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/27037/pdf
+
+Abstract unavailable.
+
+### Dual-Feature-Driven Adaptive Differential Protection for Active Distribution Networks with T-Connected IIDGs
+
+Hechong Chen, Fan Yang, Shuxian Fan, Lei Xia · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.079083 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/26331/pdf
+
+Abstract unavailable.
+
+### A Novel Method for Formation Energy Assessment in Fractured-Vuggy Carbonate Reservoirs Based on the Kolmogorov-Arnold Network
+
+Liang Yan, Yuhui Zhou, Xinhui Liu, Penghua Luo, Shaoyang Geng, Kaiwen Dong · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.078993 | openalex | License unknown
+
+https://cdn.techscience.cn/files/onlinefirst/2026/4.20/TSP_EE_78993/TSP_EE_78993.pdf
+
+Abstract unavailable.
+
+### Research on a Model-Based and Data-Driven Fusion Estimation Method for Lithium Battery SOP
+
+Qi Wang, Tao Zhu, Yibo Huang · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.078633 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/26308/TSP_EE_78633.pdf
+
+Abstract unavailable.
+
+### Risk-Consistent Assessment of Power-System Flexibility Demand under Stochastic Source–Load Trajectories
+
+Runkai Song, Siyu Zhong, Guangzeng Sun, Zesen Li, Ming Zhou, Zhaoyuan Wu · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.078600 | openalex | License unknown
+
+https://cdn.techscience.cn/files/onlinefirst/2026/5.26/TSP_EE_78600/TSP_EE_78600.pdf
+
+Abstract unavailable.
+
+### Numerical Investigation on the Two-Phase Flow Boiling Thermal Management for the Silicon-Based Bipolar Plate of a PEMFC
+
+Zhanbin Zhao, Li Wan, Yixuan Zheng, Tao Zhang, Zhengrong Shi · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.078598 | openalex | License unknown
+
+https://cdn.techscience.cn/files/onlinefirst/2026/3.27/TSP_EE_78598/TSP_EE_78598.pdf
+
+Abstract unavailable.
+
+### Techno-Economic Assessment on Underground Coal Gasification Incorporating CCUS Deployment in China
+
+Bing Wang, Qingshuai Yang, Lu Zhang, Yuzhi Gao · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.078263 | openalex | License unknown
+
+https://cdn.techscience.cn/files/onlinefirst/2026/3.24/TSP_EE_78263/TSP_EE_78263.pdf
+
+Abstract unavailable.
+
+### Distributionally Robust Coordinated Scheduling of Generalized Energy Storage-Integrated Energy Systems Driven by Dynamic Electricity-Hydrogen Pricing Mechanisms
+
+Changkuan Zhang, Junlong Tang, Qin Yan, Zijian Ye, Yeke Zhang, Xinying Deng · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.078252 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/26772/pdf
+
+Abstract unavailable.
+
+### Load Frequency Control Strategy for Nonlinear Power Systems Based on DL-NMPC
+
+Jian Zhang, Jun Lu, Yu Liu, Yanhua He, Changhui Yu, Lingyao Lei, Xiao Qi · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.078236 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/26279/pdf
+
+Abstract unavailable.
+
 ### A Coordinated Control Strategy for an Off-Grid DC Microgrid Coupling PV and AWE Hydrogen Production
 
 Shuo Tian, Zetao Ma, Jie Shu, Kang Bie, Changhong Wu, Caijun Jiang · 2027-01-01 · Energy Engineering
@@ -457,16 +657,6 @@ Shuo Tian, Zetao Ma, Jie Shu, Kang Bie, Changhong Wu, Caijun Jiang · 2027-01-01
 DOI 10.32604/ee.2026.078142 | openalex | License unknown
 
 https://cdn.techscience.cn/files/onlinefirst/2026/4.9/TSP_EE_78142/TSP_EE_78142.pdf
-
-Abstract unavailable.
-
-### Experimental Investigation of CO2–Gel–Nanowater Multi-Media Flooding for Enhanced Oil Recovery in Tight Reservoir
-
-Yongquan Sun, Wenxin Yan, Guangzhong Lv, Chuixian Kong, Wu Z, Yongmao Hao · 2027-01-01 · Energy Engineering
-
-DOI 10.32604/ee.2026.077987 | openalex | License unknown
-
-https://www.techscience.com/energy/online/detail/27601/pdf
 
 Abstract unavailable.
 
@@ -500,13 +690,13 @@ https://cdn.techscience.cn/files/energy/2027/TSP_EE-124-1/TSP_EE_77923/TSP_EE_77
 
 Abstract unavailable.
 
-### Collaborative Optimization Strategy for Generator Unit Commitment with Wind-Solar Integrated in the Flexible HVDC Transmission Scene of Offshore Wind Power
+### Research on Performance Improvement of Gas Boiler Coupled with Solar Heating System Based on Artificial Neural Network
 
-Weihan Hao, Jinchuan Guo, Peng Guanyan, Zeyong Liang, Kepeng Xia, Peirong Ji · 2027-01-01 · Energy Engineering
+Dong Liu, Xinyu Li, Yuanqiang Zhao, Jinhuan Liu, Xiangfei Kong · 2027-01-01 · Energy Engineering
 
-DOI 10.32604/ee.2026.077652 | openalex | License unknown
+DOI 10.32604/ee.2026.077639 | openalex | License unknown
 
-https://www.techscience.com/energy/online/detail/27600/pdf
+https://cdn.techscience.cn/files/onlinefirst/2026/2.26/TSP_EE_77639/TSP_EE_77639.pdf
 
 Abstract unavailable.
 
@@ -537,16 +727,6 @@ Zheng Zhang, Zhenning Qiao, 杜建波, Yanfeng Gao, Yu Zhao, Yi YANG, Zhibo Xu �
 DOI 10.32604/ee.2026.077029 | openalex | License unknown
 
 https://www.techscience.com/energy/online/detail/26278/pdf
-
-Abstract unavailable.
-
-### Comparative Study on High-Precision Artificial Neural Network Fitting Methods for NMPC under MPPT Operating Conditions of Wind Turbines
-
-Xinyang Zhao, Fei Hong Xie, Jiefeng Duan, Dongran Song, M. Talaat, Mustafa Serdar Genç · 2027-01-01 · Energy Engineering
-
-DOI 10.32604/ee.2026.077001 | openalex | License unknown
-
-https://cdn.techscience.cn/files/onlinefirst/2026/6.16/TSP_EE_77001/TSP_EE_77001.pdf
 
 Abstract unavailable.
 
@@ -597,6 +777,26 @@ Song Gao, Jiarui Wang, Yu E. Zhang, Ling Jiang · 2027-01-01 · Energy Engineeri
 DOI 10.32604/ee.2026.076467 | openalex | License unknown
 
 https://www.techscience.com/energy/online/detail/26190/pdf
+
+Abstract unavailable.
+
+### An Assessment Method for Static Security Regions in Large-Scale Wind-Integrated Power Systems Based on Probabilistic Power Flow
+
+Hongbo Liu, Jingzhou Zhu, Li Sun, Fanjun Zeng · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.075768 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/25802/pdf
+
+Abstract unavailable.
+
+### Hybrid Reactive Power Compensation Strategy Based on SE-Improved SGMD for Wind Power Smoothing
+
+Wenbiao Li, Shengxuan Sun, Cheng Liu, Yuchi Zhang, Yu Qi, Yuhang Li · 2027-01-01 · Energy Engineering
+
+DOI 10.32604/ee.2026.075762 | openalex | License unknown
+
+https://www.techscience.com/energy/online/detail/26101/pdf
 
 Abstract unavailable.
 
@@ -660,36 +860,6 @@ https://www.techscience.com/cmc/online/detail/29135/TSP_CMC_92013.pdf
 
 Abstract unavailable.
 
-### پولیش‌کاری سر فمورال مصنوعی با ابزار مبتنی بر الیاف سیسال زبر
-
-یحیی چوپانی, محسن خواجه زاده, محمدرضا رازفر · 2027-01-01 · مکانیک سازه ها و شاره ها
-
-DOI 10.22044/jsfm.2026.16089.3963 | openalex | License cc-by
-
-https://jsfm.shahroodut.ac.ir/article_3775_4f8ef22046575a71929fba9f84e3b054.pdf
-
-در این پژوهش، پولیش‌کاری به کمک الیاف به عنوان روشی برای رفع عوارض ناخواسته ناشی از ساینده‌ها بر روی سطوح قطعات حساسی مانند پروتزها، عدسی‌ها و پره‌های توربین ارائه شده است. برای این منظور، ابتدا یک ابزار پولیش‌کاری مبتنی بر الیاف سیسال زبر ساخته شد. سپس عملکرد این ابزار بر روی نسبت زبری سطح و نرخ پولیش‌کاری سر فمورال مصنوعی ساخته‌شده از فولاد زنگ نزن 316L مورد بررسی قرار گرفت. نتایج نشان می‌دهد که ابزار پولیش‌کاری مبتنی بر الیاف سیسال زبر در پرداخت سطح سر فمورال مصنوعی مؤثر و کارآمد عمل می‌کند. مشاهدات میکروسکوپی نشان داد که مکانیسم اصلی پرداخت، شکست تدریجی الیاف سیسال و تشکیل ریزرشته‌هایی خودسازگار است که به عنوان ساینده‌ای نرم عمل می‌کنند. این فرآیند در مدت 5/2 ساعت، با عبور از فاز خشن‌کاری به نانوپرداخت‌کاری، سطحی با میانگین زبری 96/36 نانومتر و بازتاب آینه‌ای بر روی سر فمورال ایجاد نمود. در نتیجه، ابزار پولیش‌کاری مبتنی بر الیاف سیسال به‌عنوان روشی کارآمد برای اصلاح سطح قطعات با هندسه پیچیده در صنایع پزشکی، هوافضا و خودروسازی پیشنهاد می‌شود.
-
-### مطالعه تجربی اثر زاویه پس‌گرایی در عملکرد آیرودینامیکی بال‌زن با بال انعطاف‌پذیر
-
-مجتبی رمضانی ولوجردی, حمزه اشراقی, محمود مانی · 2027-01-01 · مکانیک سازه ها و شاره ها
-
-DOI 10.22044/jsfm.2026.15355.3918 | openalex | License cc-by
-
-https://jsfm.shahroodut.ac.ir/article_3776_778654d9f81795e8f86991e3e006a5fb.pdf
-
-اثر زاویه پس‌گرایی و سرعت جریان بر مشخصه‌های آیرودینامیکی بال‌زن با بال انعطاف‌پذیر در زوایای حمله مختلف با استفاده از آزمون تجربی در تونل باد مادون صوت، در این پژوهش مورد بررسی قرار گرفته است. آزمایش‌ها در اعداد رینولدز 42000 تا 170000 که محدوده پرواز برای پرندگان طبیعی با ابعاد نزدیک به کبوتر است انجام شده است. مدل آزمون از دو بخش صلب (در ریشه) و انعطاف‌پذیر (در نوک) تشکیل شده و حرکت نوسانی بال‌زدن در آن توسط سامانه الکترومکانیکی تامین شده است. نتایج نشان می‌دهد افزایش سرعت در بسامد‌های بی‌بعد شده کم‌تر از 2/0، سبب کاهش نیروی برآی بال شده است. رفتار نمودار ضریب پیشران برحسب سرعت در زوایای حمله صفر تا 6 درجه کاملاً متفاوت از زوایای حمله بیش از 6 درجه است؛ به طوری که در زاویه حمله 3 درجه تغییرات بر حسب سرعت کمتر از 10 درصد بوده اما در زاویه حمله 18 درجه ضریب پیشران با افزایش سرعت از 5 به 20 متر برثانیه، 50 درصد کاهش داشته است. همچنین انعطاف‌پذیری بال سبب شده است تا با افزایش سرعت اختلاف فشار دینامیکی جریان سبب تغییر شکل بال و در نهایت کاهش ضریب برآی بال شود. نیز ساختار جریان از زاویه حمله 9 درجه به بعد به گونه‌ای است که توانایی تولید نیروی پیشران نداشته است.
-
-### First record of Artemia franciscana (Crustacea: Anostraca) in a hypersaline system of Zapotitlán Salinas, Puebla, Mexico
-
-Juan Ricardo Cruz-Aviña, Gabriel Gómez-Carreto, María Guadalupe Tenorio Arvide, Carlos Alfonso Álvarez‐González, Rubén Cabrera, Jhoana Díaz‐Larrea, Michelle Xumaly Zaldívar-Hernández · 2027-01-01 · Brazilian Journal of Science
-
-DOI 10.14295/bjs.v6i1.901 | openalex | License cc-by
-
-https://periodicos.cerradopub.com.br/bjs/article/download/901/692
-
-The presence of Artemia franciscana is reported for the first time in the hypersaline saltworks of Zapotitlán Salinas, Puebla, Mexico. The objective of this study was to document the occurrence of this species in an inland hypersaline ecosystem and to evaluate the environmental conditions associated with its presence. Specimens were collected from traditional salt ponds between January 2024 and January 2025. Physicochemical variables, including temperature, salinity, pH, dissolved oxygen, electrical conductivity, and total dissolved solids, were recorded. Taxonomic identification was performed through amplification and sequencing of a fragment of the mitochondrial cytochrome c oxidase subunit I (COI) gene. Obtained sequences showed more than 99% identity with Artemia franciscana records available in GenBank and BOLD Systems. Phylogenetic analyses consistently grouped all samples within the Artemia franciscana clade with high support values. The simultaneous presence of adult organisms and viable cysts throughout different sampling periods indicates the establishment of a persistent population within the saltworks. These findings expand the known distribution of Artemia…
-
 ### On the role of the host–guest interaction in the spin conversion of multi-resonant TADF systems: a vibronic picture
 
 Silvia Cristofaro, Alessandro Landi, David Casanova, Yoann Olivier, Gaetano Ricci · 2027-01-01 · Journal of Materials Chemistry C
@@ -697,56 +867,6 @@ Silvia Cristofaro, Alessandro Landi, David Casanova, Yoann Olivier, Gaetano Ricc
 DOI 10.1039/d6tc03586h | openalex | License cc-by-nc-nd
 
 https://doi.org/10.26434/chemrxiv.15002632/v1
-
-Abstract unavailable.
-
-### Comparative investigation of charge recombination, hysteresis and photovoltaic performance in unencapsulated carbon-based perovskite solar cells
-
-C. K. Vipin, Suraj Soman, K. N. Narayanan Unni · 2027-01-01 · Journal of Materials Chemistry C
-
-DOI 10.1039/d6tc02627c | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.6995716
-
-Abstract unavailable.
-
-### Flow-responsive oxygen evolution on Ti 3 C 2 T x MXene-decorated CuNiFe (oxy)hydroxide electrodes
-
-Shurui Yang, Nusrat Rashid, Anupma Thakur, Tianhao Wu, Jinghui Chen, Steve Dunn, Galyam Sanfo, Preetam Kumar Sharma et al. · 2027-01-01 · Journal of Materials Chemistry A
-
-DOI 10.1039/d6ta09884c | openalex | License cc-by
-
-https://pubs.rsc.org/ta/article-pdf/doi/10.1039/D6TA09884C/15266932/d6ta09884c.pdf
-
-Electrolyte flow improves oxygen evolution reaction (OER) electrodes by renewing reactants and removing bubbles. However, how surface modification of an electrode changes the gain it obtains from electrolyte flow remains little studied. Here we show that coating CuNiFe (oxy)hydroxide with Ti3C2T x MXene makes its OER performance more responsive to anolyte flow rate. In a flow cell, the overpotential advantage of MXene@CuNiFe over CuNiFe grows from about 35 to 48 mV as the flow rate increases from 10 to 60 mL min-1, whereas a reduced graphene oxide (rGO) coating remains about 15 mV above CuNiFe over the same range; at 60 mL min-1, MXene@CuNiFe reaches 10 mA cm-2 at an overpotential of 232 mV. Without flow, in an H-cell, the MXene coating also lowers the overpotential at 10 mA cm-2 by 12.5%. Microscopy shows a thin MXene overlayer in close contact with CuNiFe. Contact-angle measurements rule out improved wetting, and piezoresponse force microscopy with pump- and sonication-switching tests is consistent with a plausible electromechanical contribution from the MXene acting alongside bubble removal. An interfacial coating can therefore raise how much an OER electrode gains from flow,…
-
-### Immobilization in nanocellulose matrix reallocates cyanobacterial proteome resources from growth to bioproduction
-
-Sara Lupacchini, Emil Sporre, Nashwa L. Attallah, Vishnu Arumughan, Eero Kontturi, Hjalmar Brismar, Thaddeus C. Maloney, Elton Paul Hudson et al. · 2027-01-01 · RSC Sustainability
-
-DOI 10.1039/d6su00687f | openalex | License cc-by
-
-https://pubs.rsc.org/su/article-pdf/doi/10.1039/d6su00687f/15315515/d6su00687f.pdf
-
-Immobilization and cultivation conditions shift cyanobacterial physiology from biomass accumulation to chemical production, yielding up to four-fold more sucrose per unit biomass than planktonic culture.
-
-### How much are we really flaring? A new gas flare tracker and the first country-level estimates of routine flaring
-
-Luke Dubey, Mark Davis, Paul Balcombe · 2027-01-01 · RSC Sustainability
-
-DOI 10.1039/d6su00341a | openalex | License cc-by
-
-https://doi.org/10.1039/d6su00341a
-
-Accounting for clouds adds 41% more satellite data on gas flaring. Global flaring hit 167 bcm in 2025, and 80% of this was routine, with no clear difference between signatories of the Zero Routine Flaring by 2030 initiative and non-signatories.
-
-### CTAB-mediated interfacial engineering of ceria for enhanced dispersion stability in P(VDF–TrFE)-based piezoelectric sensors
-
-Yunji CHO, Na Young Lee, Lim Kyung Oh, Si Hyeok Yang, Giljin Lee, Yun Ji Park, Wan‐Gil Jung, Jung-Hoon Song et al. · 2027-01-01 · Sensors &amp; Diagnostics
-
-DOI 10.1039/d6sd00237d | openalex | License cc-by-nc
-
-https://doi.org/10.1039/d6sd00237d
 
 Abstract unavailable.
 
@@ -759,26 +879,6 @@ DOI 10.1039/d6re00328a | openalex | License unknown
 https://doi.org/10.2139/ssrn.5457352
 
 Abstract unavailable.
-
-### Purification performance and mechanisms of the micro-nano bubble/Fe(ii)/peroxymonosulfate coupled process for combined pollution in aquaculture water
-
-Zhiwei He, W Huang, Yanhui Zhan, Weiwei Lv, Quan Yuan, Hang Yang, Yuning Zhang, Wenzong Zhou et al. · 2027-01-01 · RSC Advances
-
-DOI 10.1039/d6ra08619e | openalex | License cc-by-nc
-
-https://pubs.rsc.org/ra/article-pdf/doi/10.1039/d6ra08619e/15288861/d6ra08619e.pdf
-
-Abstract unavailable.
-
-### Structural order boosts spin polarization and chiral enhancement in MOF catalysts for oxygen evolution reaction
-
-Alessio Nicolini, Martina Campi, Anu Gupta, Lara Gigli, Valeria Iacomini, Roberto Biagi, Marco Borsari, Adele Mucci et al. · 2027-01-01 · Inorganic Chemistry Frontiers
-
-DOI 10.1039/d6qi02239a | openalex | License cc-by
-
-https://doi.org/10.26434/chemrxiv.15003990/v2
-
-A Ni 2+ MOF with chiral side chains in its voids produces spin-polarized currents via CISS and has higher OER catalytic activity than its achiral analogue. This effect is stronger than in less crystalline materials embedding more chiral side chains.
 
 ### Wrinkle Patterning via Template-Guided Self-Assembly in Thermosensitive Polymers and Metal Overlayers
 
@@ -810,16 +910,6 @@ https://pubs.rsc.org/nr/article-pdf/doi/10.1039/D6NR02428A/15213883/d6nr02428a.p
 
 Abstract unavailable.
 
-### Let's twist again! Precise single-atom exchange enables selective control of molecular vibrations in donor–acceptor emitters, enhancing TADF and OLED performance
-
-Michał Mońka, Piotr Pander, Michał Frajtag, Andrew P. Monkman, Illia E. Serdiuk · 2027-01-01 · Materials Horizons
-
-DOI 10.1039/d6mh01428c | openalex | License cc-by
-
-https://doi.org/10.26434/chemrxiv.15005299/v1
-
-Thermally activated delayed fluorescence (TADF) represents the most promising pathway toward high-efficiency all-organic light-emitting diodes (OLEDs). However, conventional donor-acceptor (D-A) emitters are fundamentally limited by a critical design trade-off between minimizing the singlet-triplet energy gap (ΔEST) and maintaining strong spin-orbit coupling (SOC) to ensure fast reverse intersystem crossing (rISC). This work addresses this limitation by employing precise single-atom exchange to selectively suppress unfavorable molecular vibrations leading to large ΔEST, while simultaneously inducing vibrationally-assisted SOC enhancement by a moderate heavy-atom effect. By modifying the archetypal DMAC-TRZ scaffold with ortho-halogen substituents, we demonstrate that fluorination (DMAC-diF-TRZ) and chlorination (DMAC-diCl-TRZ) create steric hindrance and effectively "lock" the D-A dihedral angle (θDA) near orthogonality to which the minimal ΔEST corresponds. The combination of reduced rISC activation energy (Ea) and increased SOC leads to a 40-fold acceleration of the rISC rate, successfully reducing the delayed fluorescence lifetime from 17.6 µs (DMAC-TRZ) to 1.1 µs…
-
 ### Photocatalytic activity of UV-assisted hierarchical CuBi 2 O 4 nanorod clusters synthesized via a facile hydrothermal approach
 
 Md Shafayatul Islam, S M Khalid Hossain, Asif Jahan Anu, Mehedi Hasan Prince, Mir Rafsan, Sania Akter Shova, Ahmed Sharif · 2027-01-01 · Materials Advances
@@ -840,26 +930,6 @@ https://pubs.rsc.org/lp/article-pdf/doi/10.1039/D6LP00184J/15174605/d6lp00184j.p
 
 A self-adhesive and self-healing hydration sensor comprising a silver nanowire (AgNW)/polyborosiloxane (PBS) composite has been developed for monitoring skin hydration levels. This sensor exploits the dynamic B-O crosslinked network of PBS, which confers intrinsic mechanical and electrical self-healing capabilities. The PBS substrate exhibits a low Young's modulus (∼240 kPa) matching that of human skin and exceptional stretchability (∼600%), facilitating conformal contact without requiring auxiliary adhesive layers. Mechanical tensile testing demonstrated complete recovery of both Young's modulus and yield strength within three hours following damage, while the AgNW/PBS electrode restored 77% of its electrical conductivity after 24 hours of ambient healing. Notably, PBS maintains superior adhesion under wet conditions compared to commercial electrocardiography (ECG) patches, rendering the sensor particularly suitable for perspiration-intensive applications. On-skin electrochemical impedance spectroscopy (EIS) validated accurate detection of skin hydration variations, with exercise monitoring demonstrating the sensor's capability to track dynamic hydration changes following…
 
-### Navigating mechanical stress in solid-state ionic systems: from multiscale characterization to stress-informed design
-
-Shan He, Neamul Hayet Khansur · 2027-01-01 · RSC Applied Interfaces
-
-DOI 10.1039/d6lf00156d | openalex | License cc-by-nc
-
-https://doi.org/10.1039/d6lf00156d
-
-Abstract unavailable.
-
-### Two-dimensional halide-based hybrid perovskite materials: properties, perspectives, and future scopes
-
-Supriya Ghosh, Amit K. Bhojani, Santosh Kachhap, Gaurav Singh, Tamilselvan Appadurai, Kshitij Bhargava, S.B. Rai, Arnulf Materny et al. · 2027-01-01 · RSC Applied Interfaces
-
-DOI 10.1039/d6lf00062b | openalex | License cc-by
-
-https://doi.org/10.1039/d6lf00062b
-
-A comprehensive overview of two-dimensional halide perovskites, emphasizing structural design, fundamental properties, device application, and future directions for optoelectronics.
-
 ### Sheath-free inertial co-focusing for low-dilution, centrifugation-free leukocyte flow cytometry
 
 Xu Yin, Xueze Zhang, Yuanting Zhang, Tianwei Zhao, Rongrong He, Jinxia Li, Imrich Gablech, Honglong Chang et al. · 2027-01-01 · Lab on a Chip
@@ -869,66 +939,6 @@ DOI 10.1039/d6lc01010e | openalex | License unknown
 https://doi.org/10.2139/ssrn.5732554
 
 Abstract unavailable.
-
-### Modeling and validation of parallel co-flow layer widths of viscous liquids in open-capillary trigger valve systems
-
-Jodie C. Tokihiro, TJ Caira, Ariel Lin, Alya Shaposhnikov, Jamison M. Whitten, Celeste S. Castaneda-Lopez, Xiaojing Su, Albert Shin et al. · 2027-01-01 · Lab on a Chip
-
-DOI 10.1039/d6lc00595k | openalex | License cc-by-nc-nd
-
-https://doi.org/10.64898/2026.06.25.734354
-
-Abstract unavailable.
-
-### Anode-free LiNiO 2 battery: a high energy density, low-cost cell design
-
-Satish Bolloju, Gerard Bree, Jingyi Zhao, Beth J. Johnston, Calum Clenahan, Daniela Proprentner, Louis F. J. Piper · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00108d | openalex | License cc-by-nc
-
-https://doi.org/10.1039/d6fd00108d
-
-Abstract unavailable.
-
-### Investigating halogen-bond-mediated through-space activation of CO 2 for electrocatalytic reduction by iron porphyrins
-
-Cecilia Albanese, Sihem Groni, Lauriane Chevalier, Gabriele Di Carlo, Francesca Tessore, Marc Robert, Bernd Schöllhorn, Niklas von Wolff et al. · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00100a | openalex | License cc-by
-
-https://air.unimi.it/bitstream/2434/1261198/2/Faraday%20Discussion_ESI_merged.pdf
-
-Developing novel molecular catalysts for electrochemical CO2 reduction can play an important role for the development of highly selective transformations towards valuable compounds such as CO, HCOOH and CH3OH. Iron porphyrins have shown promising activity in CO2-to-CO electroreduction, as the porphyrin macrocycle structure can be finely modulated to tune CO2 activation. Both charged and hydrogen-bonding substituents on the porphyrin macrocycle were previously shown to enhance catalytic reduction. In the current study, we probe if halogen bonding (XB) could be leveraged as a new mode of CO2 activation in iron porphyrin electrochemistry. A range of ortho-substituted iodo and bromo iron porphyrins were synthesized and their electrochemical behaviour analyzed in detail. While all iodo-compounds and one bromo-compound led to C-halogen bond cleavage at the potentials necessary for CO2 reduction, all other bromo-complexes were shown to be highly selective for CO2-to-CO electroreduction. Cyclic voltammetry and DFT calculations, combined with a detailed mechanistic analysis, enabled deconvolution of through-bond and through-space effects in these novel XB-capable iron porphyrins and it…
-
-### From amorphous to crystalline: the impact of crystallisation on iron–nickel boride electrocatalysts
-
-Chandraleka Viswanaath Shanthamani, Olga N. Shebanova, Thomas Karagiannis, Aran Rafferty, Raman Bekarevich, Maria Veronica Sofianos · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00081a | openalex | License cc-by
-
-https://doi.org/10.1039/d6fd00081a
-
-Efficient electrocatalysts for direct seawater electrolysis are critical for the sustainable production of green hydrogen without straining freshwater resources. However, linking structure-property relationships to catalytic activity and stability remains challenging. Here, FeNiB electrocatalysts with tuneable crystallinity were synthesised via scalable chemical reduction and controlled thermal treatment, producing amorphous, partially crystalline (200 °C), and fully crystalline (400 °C) structures. Crystallinity strongly influenced surface morphology, electrochemically active surface area (ECSA), and charge transfer. The amorphous FeNiB showed surface fractals with the highest ECSA and double-layer capacitance, delivering the best hydrogen evolution reaction (HER) performance with an overpotential of -0.364 V vs. RHE at 100 mA cm-2, compared to -0.416 V vs. RHE and -0.427 V vs. RHE for the 200 °C and 400 °C samples, respectively. In contrast, the partially crystalline FeNiB (200 °C) exhibited optimal oxygen evolution reaction (OER) activity, requiring 0.314 V vs. RHE at 100 mA cm-2, outperforming the amorphous (0.364 V vs. RHE) and fully crystalline (0.402 V vs. RHE) samples.…
-
-### Mind the coverage gap: the crucial importance of the pH- and potential-dependent surface coverage in oxygen reduction electrocatalysis
-
-Kayvan Moradi, Marko Melander · 2027-01-01 · EES Catalysis
-
-DOI 10.1039/d6ey00329j | openalex | License cc-by
-
-https://doi.org/10.1039/d6ey00329j
-
-ORR on gold is governed by the interplay of pH, potential, and surface coverage. Grand-canonical DFT reveals that coverage-dependent adsorbate interactions control ORR activity and selectivity across reaction conditions.
-
-### Data-driven multi-objective analysis of activity–poisoning resistance trade-offs in complex multimetallic electrocatalysts for glucose oxidation
-
-Divyansh Gautam, Ahmad Tirmidzi, Sarvada Shailesh Andhare, Nicolas Schlegel, Armin Asghari Alamdari, Jonathan Quinson, Gustav K. H. Wiberg, Matthias Arenz · 2027-01-01 · EES Catalysis
-
-DOI 10.1039/d6ey00174b | openalex | License cc-by
-
-https://doi.org/10.1039/d6ey00174b
-
-The discovery of efficient and durable multimetallic nanoparticle electrocatalysts requires effective navigation of vast compositional spaces. However, systematically exploring these spaces while balancing competing performance objectives remains challenging. Here, we present a closed-loop experimental framework for medium-throughput screening and multi-objective analysis of the trade-off between "activity" (nanoparticle-coverage-normalized current density) and "poisoning resistance" (current retention ratio) for the electrochemical glucose oxidation reaction (GOR). The framework couples electrochemical nanoparticle synthesis, performance evaluation, materials characterization, and machine learning to systematically explore the six-element Au-Ir-Pt-Pd-Rh-Ru composition space. Nanoparticles with controlled compositions were synthesized via our recently developed electrodeposition approach and evaluated in terms of nanoparticle-coverage-normalized current density and current retention ratio during GOR under alkaline conditions. The experimental data were used to train Gaussian process regression (GPR) models, which reveal distinct performance landscapes and highlight a trade-off…
 
 ### High-efficiency and salt-resistant solar desalination using 3D-printed PLA/carbon fiber composite evaporators with arrayed axial–radial dual-transport
 
@@ -957,16 +967,6 @@ Keshav Palanchu, Stijn De Baerdemacker, Gobinda C. Saha · 2027-01-01 · Digital
 DOI 10.1039/d6dd00138f | openalex | License cc-by-nc
 
 https://doi.org/10.1039/d6dd00138f
-
-Abstract unavailable.
-
-### Well-utilized Fe sites enabled by confined Fe-MOF pyrolysis within mesoporous SiO 2 for efficient and stable heterogeneous Fenton degradation of tetracycline
-
-Jingui Qu, Rongji Cui, Yonghui Ma, W L Han, Tang Zhicheng · 2027-01-01 · Catalysis Science &amp; Technology
-
-DOI 10.1039/d6cy01504b | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.7002669
 
 Abstract unavailable.
 

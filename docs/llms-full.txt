@@ -4,6 +4,46 @@
 
 ## Computer Science
 
+### New Model for Analyzing Network Attacks to Protect Educational System Networks
+
+Hayder Adnan Al Jasim, Karrar Falah Al-Tayyar · 2027-01-02 · Perfect: Journal of Smart Algorithms
+
+DOI 10.62671/perfect.v4i1.335 | openalex | License cc-by-nc
+
+https://journal.dcircle.org/index.php/perfect/article/download/335/257
+
+Abstract unavailable.
+
+### Pengembangan Purwarupa Asistif Pengenalan Rupiah Berbasis Video Menggunakan YOLOv8n dan EfficientNet-B0 bagi Pengguna Low Vision
+
+Budi Nur Rahman, Rini Nuraini · 2027-01-02 · SITEKNIK: Sistem Informasi, Teknik dan Teknologi Terapan
+
+DOI 10.5281/zenodo.25725446 | openalex | License cc-by
+
+https://rampublisher.com/index.php/SITEKNIK/article/view/322
+
+Penyandang low vision kesulitan membedakan tujuh pecahan Rupiah TE 2022 dalam kondisi genggam. Penelitian ini mengembangkan dan mengevaluasi purwarupa asistif berbasis video pada Flask yang memadukan detektor ROI YOLOv8n beku dan pengklasifikasi EfficientNet-B0 Rect-384, dilengkapi koreksi orientasi otomatis, quality gate, penstabil temporal Exponential Moving Average (EMA), serta suara Bahasa Indonesia luring. Evaluasi terkendali memakai 2.678 citra valid (63 uji statis terkunci) dan 13 video ponsel pintar (1.909 frame) pada tiga konfigurasi Tahap-2 (baseline bawaan Flask, exp_ext_ep2, exp_ext_ep2_calibrated). Pada 63 sampel statis, arsitektur dua tahap meraih akurasi 100,00% (Macro F1 1,0000; 82,54% tanpa rotasi) dengan sampel per kelas terbatas (3 citra untuk Rp10.000 dan Rp20.000). Pada video prarekaman, exp_ext_ep2_calibrated mencatat 0,00% konfirmasi salah dan nol audio salah, dengan konsekuensi abstensi 100,00% pada stres ekstrem dan waktu tunggu 5,5–15,8 detik. Secara terpisah, dua sesi live webcam eksploratif PyTorch FP32 (Rp10.000, Rp100.000) meraih 100,00% selective accuracy (1,79–2,34 FPS), sedangkan tujuh sesi live Hybrid FP32 pasca pembaruan stabilisasi Tahap-1 (655…
+
+### Taxonomy and Comparative Analysis of Dual-Use Offensive AI Frameworks: A Case Study of ARTEX, CyberStrikeAI, PentAGI, HexStrike AI, and RedAmon
+
+Tri Yusnanto, Fatkhurrochman Fatkhurrochman, Muhammad Abdul Muin · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.2151 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.2151
+
+The emergence of autonomous, AI-powered offensive security frameworks has significantly reshaped the cyber threat landscape since mid-2026. Among the most prominent is ARTEX, an open-source command-and-control (C2) platform linked to attacks on global financial institutions, including incidents affecting the Binance ecosystem and several South Korean banks. Despite growing concern, systematic comparisons of these emerging tools remain scarce, leaving defenders without a consistent framework for understanding how they differ in capability and risk. This study develops a comparative taxonomy of five AI-driven offensive frameworks most frequently reported operating alongside one another in real-world incidents: ARTEX, CyberStrikeAI, PentAGI, HexStrike AI, and RedAmon. Drawing on publicly available source repositories, technical documentation, and threat intelligence reports, the analysis examines five key dimensions: system architecture, level of autonomy, large language model (LLM) integration mechanisms, distribution model, and documented threat level. The findings show that the five frameworks can be grouped into three functional classes: fully autonomous C2 platforms (ARTEX,…
+
+### Analysis of Elementary School Students' Reading Ability Using K-Means and Decision Tree Algorithms
+
+Novhirtamely Kahar, Sukma Puspitorini, Irma Suana, Fery Purnama, Lailyn Puad, Hikmatul Ilmi · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.1978 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.1978
+
+Reading ability is a fundamental skill for elementary school students because it supports their understanding of learning materials. However, differences in reading performance are not always identified objectively through manual assessment. This study analyses students' reading abilities using K-Means clustering and Decision Tree classification based on reading speed and comprehension. The dataset comprised 100 elementary school students. Data processing was conducted using RapidMiner, while Python was used to develop the assessment system. K-Means grouped students into three categories: low, medium, and high reading ability. These cluster assignments were then used as class labels to train an interpretable Decision Tree model. The results identified 33 students in the low category, 30 in the medium category, and 37 in the high category. The manuscript reports a Silhouette Score of 0.4815, indicating some separation among the clusters; this value should be retained only if supported by a documented calculation procedure and software output. A comparison with parent questionnaire assessments, involving 47 respondents, yielded 39 matching records, corresponding to 82.98%…
+
 ### Feynman–Kac-flow: inference steering of conditional flow matching to an energy-tilted posterior
 
 Konstantin Mark, Leonard Galustian, Maximilian P.-P. Kovar, Esther Heid · 2027-01-01 · Digital Discovery
@@ -84,16 +124,6 @@ http://dx.doi.org/10.5705/ss.202024.0213
 
 Abstract unavailable.
 
-### Empirical Risk Minimization for Losses without Variance
-
-Guanhua Fang, Ping Li, Gennady Samorodnitsky · 2027-01-01 · Statistica Sinica
-
-DOI 10.5705/ss.202023.0329 | openalex | License unknown
-
-https://doi.org/10.5705/ss.202023.0329
-
-Abstract unavailable.
-
 ### Addressing Label Noise in Causation Classification via Kernel Embeddings
 
 Pingbo Hu, Grace Y. Yi · 2027-01-01 · Statistica Sinica
@@ -124,189 +154,189 @@ https://jhrlp.com/index.php/jhrlp/article/download/389/371
 
 Abstract unavailable.
 
-### Scalable Community-Enriched Graph Representation Learning for Group-Level Anomaly Detection in Financial Transactions
-
-Zahra Nourollah, Mohsen Rezvani, Mahsa Zahedi · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.03c.10 | openalex | License cc-by
-
-https://www.ije.ir/article_244501_3a7d2b9ced875bc18af66a56be41a325.pdf
-
-Identifying suspicious subnetworks in financial transaction systems is crucial for preventing fraud and mitigating institutional risks. However, detecting organized illicit activities remains challenging because of evolving network structures and sophisticated concealment strategies that intentionally obscure connectivity to bypass topology-driven detection. This study presents FinCEG-Net, a scalable framework for group-level anomaly detection. It comprises three stages: (1) Transaction Graph Construction, modeling monetary flows as a directed attributed graph; (2) Community-Enriched Graph Representation Learning, where graph representation learning is employed to estimate semantic edge affinities that guide community structuring. This process enables the discovery of latent illicit structures, which are groups that are topologically sparse yet behaviorally cohesive, thereby mitigating structural bias in density-driven clustering. The representation is further enriched through an Institution-Enriched Group Graph (IEGG), which integrates interbank relationships to enhance cross-institution information propagation. (3) Suspicious Subnetwork Detection, where a supervised classifier…
-
-### Bayesian Inference of Spatially Varying Correlations via the Thresholded Correlation Gaussian Process
-
-Moyan Li, Lexin Li, Jian Kang · 2027-01-01 · Statistica Sinica
-
-DOI 10.5705/ss.202023.0312 | openalex | License unknown
-
-https://doi.org/10.5705/ss.202023.0312
-
-Abstract unavailable.
-
-### Spatial Strategies, Not Actions: Vector-Quantized Geodesics as Tools for LLM-Driven Agents
-
-Gabriel Turinici · 2027-01-01 · Computer Modeling in Engineering &amp; Sciences
-
-DOI 10.32604/cmes.2027.094224 | openalex | License cc-by
-
-https://www.techscience.com/CMES/online/detail/29520/TSP_CMES_94224.pdf
-
-Large language model (LLM) based agents are often criticized for lacking spatial understanding and mainly exploiting statistical text patterns. We investigate their spatial comprehension through an architecture combining geometrical tools with an LLM serving as a high-level orchestrator in a grid-world environment. The agent first collects geodesic trajectories, which are then vector-quantized to extract a small set of representative prototypes. Offline, the LLM associates a natural language description with each prototype, which turns it into a tool. Online, the LLM chooses the appropriate tool conditioned on the current partial observation and goal, and primitive actions execute the multi-step trajectory associated with the chosen tool. From an agentic AI perspective, this approach separates learning into two levels: tool discovery handled through unsupervised quantization of trajectories, while reasoning and decision-making are handled by the LLM. We test the approach in a partially observable, dynamic 2D grid environment with an open vision-language model (Qwen3.6-35B-A3B). Without geometric tools, a non-reasoning configuration reaches the goal in 2% of 100 episodes. Adding…
-
 ## Health Medicine
 
-### An integrated, scalable process for adherent cultivated meat production: from adhesion-profile cell selection to the safety-verified product
+### REABILITAÇÃO ORAL NO SISTEMA PÚBLICO DE SAÚDE DO BRASIL: ANÁLISE DA PRODUTIVIDADE AMBULATORIAL ENTRE 2015 E 2024
 
-Hiroaki Hatano, Ibuki Kokido, Keita Tanaka, Satoshi Inoue, Masanobu Kowaka, Takahiro Sunaga, Naomi Nakamura, Misaki Sawada et al. · 2027-01-01 · Sustainable Food Technology
+Kayo Henrique Lima Fernandes, Luciele de Souza Da Silva, Luan da Silva Santos, Izabella Katarina Mendes e Silva, Bruna Thaís dos Santos Alencar, Luara Santana De Sousa, Anna Júlia Cartaxo Farias de Alencar Brito, Ricardo Barbosa Lima · 2027-01-02 · Revista Fluminense de Odontologia
 
-DOI 10.1039/d6fb00357e | openalex | License cc-by
+DOI 10.22409/q8m96496 | openalex | License unknown
 
-https://pubs.rsc.org/fb/article-pdf/doi/10.1039/D6FB00357E/15129225/d6fb00357e.pdf
-
-We established an integrated, scalable packed-bed bioreactor process for adherent cultivated meat, producing safety-verified, low-fat duck liver cell paste.
-
-### Occupational participation and occupational therapy care in Myotonic Dystrophy: A narrative literature review
-
-Zisis Lazogkas, Pinelopi Vlotinou · 2027-01-01 · Brazilian Journal of Science
-
-DOI 10.14295/bjs.v6i1.930 | openalex | License cc-by
-
-https://periodicos.cerradopub.com.br/bjs/article/download/930/699
-
-Myotonic dystrophy, the most prevalent adult-onset muscular dystrophy, is multisystemic, linking progressive neuromuscular impairment and occupational restriction. Both types share myotonia, chronic fatigue, and executive dysfunction with apathy, but differ in weakness distribution and facial involvement. Over 9 years, participation declines in nutrition, fitness, personal care, mobility, community life, and recreation; 47% of DM1 patients do not work, 23% rate daily activities as affected, and 35% and 22% identify fatigue and muscle-locking as important. This review synthesises evidence within the Occupational Therapy Practice Framework: Domain and Process, Fourth Edition (PubMed, Scopus, Google Scholar; English, 2016–2026). Four participation-restriction drivers emerge: distal-to-proximal muscle weakness with grip myotonia; frontotemporal executive dysfunction and apathy; accelerating fatigue and daytime sleepiness; and progressive restrictions in community life, employment, and psychological functioning. 80% of disabled persons live in low- and middle-income countries, where high-income settings report 22 occupational therapists per 10,000. At the same time, 54 World…
-
-### Discovery of resistance-resilient quinoline papain-like protease inhibitors through topology-constrained molecular generative design
-
-Yongzhi Lu, Ting Ran, Qi Yang, Guihua Zhang, Jiayi Chen, Peiqi Zhou, Wenqi Li, Mingyuan Xu et al. · 2027-01-01 · The Innovation Drug Discovery
-
-DOI 10.59717/j.xinn-drugdisc.2026.100053 | openalex | License cc-by
-
-https://www.the-innovation.org/data/article/export-pdf?id=6b0cfbe45a1a0615ab6db965
-
-Background The rapid emergence of drug-resistant SARS-CoV-2 variants poses a persistent challenge to current antiviral strategies. Mutations in key viral targets, including RNA-dependent RNA polymerase (RdRp), main protease (3CLpro), and papain-like protease (PLpro), have been shown to markedly reduce the efficacy of approved therapeutics, highlighting the urgent need for next-generation antivirals capable of overcoming resistance. Methods Here, we report the discovery of a novel class of PLpro inhibitors through an Artificial Intelligence-Driven Drug Discovery (AIDD) strategy based on a topology-constrained molecular generative model (Tree-Invent) integrated with structure-guided optimization. Results Scaffold hopping from a previously reported lead enabled the identification of a quinoline-based chemical series with substantially improved metabolic stability and antiviral potency. Structure-guided optimization yielded compound 16, which exhibited potent enzymatic inhibition of PLpro (IC50 = 10.5 nM), robust antiviral activity against multiple SARS-CoV-2 variants, including Omicron BA.5 and XBB.1, and favorable pharmacokinetic properties following oral administration. Notably,…
-
-### Utilizing Lead aVR QRS Morphology to Localize Abnormal Substrates in Arrhythmogenic Right Ventricular Cardiomyopathy
-
-Chiao‐Chin Lee, Chin‐Yu Lin, Fa‐Po Chung, Yenn‐Jiang Lin, Shih‐Lin Chang, Li‐Wei Lo, Yu‐Feng Hu, Ta‐Chuan Tuan et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0547 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e14.pdf
+https://periodicos.uff.br/ijosd/article/download/68559/40926
 
 Abstract unavailable.
 
-### A Hybrid Deep Learning Framework Based on ResNet and Vision Transformer for Pneumonia Detection from Chest X-ray Images
+### Cold hardening in acute cold respiratory syndrome: Cascade model, boundaries of efficacy, and risk of allostatic overload
 
-Samira Mavaddati · 2027-01-01 · International Journal of Engineering
+V. S. Biryukov, А. І. Гоженко, Walery Żukow · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.5829/ije.2027.40.02b.06 | openalex | License cc-by
+DOI 10.5281/zenodo.25523392 | openalex | License cc-by
 
-https://www.ije.ir/article_243582_6627aa6b5a9e2f725491629bc0ccc7e3.pdf
+https://zenodo.org/records/25523393/files/ehs.50001.pdf
 
-Pneumonia continues to pose a serious threat to global health, particularly in low-resource settings where timely diagnosis is challenging. To address limitations in both feature extraction and contextual understanding of chest X-ray (CXR) images, we propose a novel hybrid deep learning framework that integrates a customized Residual Neural Network (ResNet) with a Vision Transformer (ViT). Unlike prior works that merely fuse convolutional neural networks (CNNs) and transformers, our architecture introduces a feature fusion strategy that leverages the local spatial encoding capabilities of ResNet and the global self-attention mechanism of ViT in a complementary and optimized manner. Evaluated on benchmark CXR datasets, the proposed ResNet-ViT model achieves an accuracy of 97.03%, with marked improvements in sensitivity and specificity compared to standalone CNN or transformer models. Furthermore, attention visualization highlights critical pneumonia-affected regions, offering clinical interpretability. This hybrid model not only enhances diagnostic performance but also shows potential for deployment in real-world clinical decision support systems, especially in…
+EDU OLIMP PUBLICATIONS EDUCATION HEALTH SPORT eISSN IN PROCESS · Open Access · Peer-reviewed BIRYUKOV, Viktor, GOZHENKO, Anatoliy, and ZUKOW, Walery. Cold hardening in acute cold respiratory syndrome: Cascade model, boundaries of efficacy, and risk of allostatic overload. Education Health Sport. 2027;01:00001. https://doi.org/10.5281/zenodo.25523393 The journal has had 5 points in Ministry of Science and Higher Education parametric evaluation. § 8. 2) and § 12. 1. 2) 22.02.2019. © The Authors 2027; This article is published with open access at Licensee Open Journal Systems of Edu Olimp Publications in Torun, Poland Open Access. This article is distributed under the terms of the Creative Commons Attribution Noncommercial License which permits any noncommercial use, distribution, and reproduction in any medium, provided the original author (s) and source are credited. This is an open access article licensed under the terms of the Creative Commons Attribution Non commercial license Share alike. (http://creativecommons.org/licenses/by-nc-sa/4.0/) which permits unrestricted, non commercial use, distribution and reproduction in any medium, provided the work is properly cited. The…
 
-### Efficacy and Safety of GNX80 in Patients with Peripheral Arterial Disease and Intermittent Claudication
+### General theory of cold: Thermodynamic, thermophysiological and pathogenetic foundations of the doctrine of cold syndrome
 
-Onyou Kim, Seung Hun Lee, Jang Yong Kim, Wonho Kim, Han Cheol Lee, Ji Woong Roh, Jin Hyun Joh, Sang‐Ho Park et al. · 2027-01-01 · Korean Circulation Journal
+V. S. Biryukov, Walery Żukow, А. І. Гоженко · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
 
-DOI 10.4070/kcj.2026.0176 | openalex | License cc-by-nc
+DOI 10.5281/zenodo.25650290 | openalex | License cc-by
 
-https://doi.org/10.4070/kcj.2026.0176
+https://zenodo.org/records/25650291/files/00002.pdf
 
-Abstract unavailable.
+BIRYUKOV, Viktor, ZUKOW, Walery, and GOZHENKO, Anatoliy. General theory of cold: Thermodynamic, thermophysiological and pathogenetic foundations of the doctrine of cold syndrome. Education Health Sport. 2027;01:00002. https://doi.org/10.5281/zenodo.25650291 The journal has had 5 points in Ministry of Science and Higher Education parametric evaluation. § 8. 2) and § 12. 1. 2) 22.02.2019. © The Authors 2027; This article is published with open access at Licensee Open Journal Systems of Edu Olimp Publications in Torun, Poland Open Access. This article is distributed under the terms of the Creative Commons Attribution Noncommercial License which permits any noncommercial use, distribution, and reproduction in any medium, provided the original author (s) and source are credited. This is an open access article licensed under the terms of the Creative Commons Attribution Non commercial license Share alike. (http://creativecommons.org/licenses/by-nc-sa/4.0/) which permits unrestricted, non commercial use, distribution and reproduction in any medium, provided the work is properly cited. The authors declare that there is no conflict of interests regarding the publication of this paper.…
 
-### Nationwide Trends in the Incidence and Fatality of Acute Myocardial Infarction and Stroke in Korea, 2011–2023
+### The Mycobiome Associated with Oral Cancers First Case-Control Study from Iraq Using High Throughput Sequencing
 
-Jaewon Khil, Sojung Shin, Seo Jeong Shin, J K Lee, Minsung Cho, Na Yeon Ahn, Sang Gyeong Lee, Yeongchang Jo et al. · 2027-01-01 · Korean Circulation Journal
+Shatha Ghani Abbas, Rajaa A. A. Al Anbagi · 2027-01-02 · HAYATI Journal of Biosciences
 
-DOI 10.4070/kcj.2026.0060 | openalex | License cc-by-nc
+DOI 10.4308/hjb.34.1.95-113 | openalex | License cc-by-nc
 
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e40.pdf
-
-Abstract unavailable.
-
-### Additive Value of Transesophageal Echocardiography Without Sedation for Diagnosis of a High-Risk Patent Foramen Ovale
-
-Ha Hye Jo, Ga Yun Kim, Jung-Min Ahn, Dayoung Pack, Sahmin Lee, Byung Joo Sun, Jong‐Min Song, Duk‐Hyun Kang et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0433 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e10.pdf
+https://journal.ipb.ac.id/hayati/article/download/72869/34910
 
 Abstract unavailable.
 
-### Clopidogrel Monotherapy in Patients With Chronic Coronary Syndrome Following Coronary Artery Bypass Grafting: A Nationwide Cohort Study
+### Evaluation of Phanera semibifida (Kangkang Katup) as a Potential Antidiabetic Agent from Lingga Island, Riau Province, Indonesia
 
-Onyou Kim, J D Seo, Seung Su Min, Taek Kyu Park, Joo Myung Lee, Juhee Cho, Jeong Hoon Yang, Young Bin Song et al. · 2027-01-01 · Korean Circulation Journal
+Meyla Suhendra, Huda Shalahudin Darusman, Berry Juliandi, Siti Sa’diah, FITMAWATI, Puji Rianti · 2027-01-02 · HAYATI Journal of Biosciences
 
-DOI 10.4070/kcj.2025.0430 | openalex | License cc-by-nc
+DOI 10.4308/hjb.34.1.279-287 | openalex | License cc-by-nc
 
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e7.pdf
-
-Abstract unavailable.
-
-### Contemporary Clinical Practices in Korean Patients With Coronary Chronic Total Occlusion: Results From the K-CTO Nationwide Retrospective Registry
-
-Jung‐Joon Cha, Yonggu Lee, Dong-Eon Kim, Byeong‐Keuk Kim, Seung-Jun Lee, Seung‐Woon Rha, J Cho, Jung‐Kyu Han et al. · 2027-01-01 · Korean Circulation Journal
-
-DOI 10.4070/kcj.2025.0412 | openalex | License cc-by-nc
-
-https://e-kcj.org/Synapse/Data/PDFData/0054KCJ/kcj-57-e4.pdf
+https://journal.ipb.ac.id/hayati/article/download/69964/35074
 
 Abstract unavailable.
 
-### A confirmatory trial of hysterectomy with minimal parametrectomy for stage IB1 cervical cancer involving a tumor diameter of 2 cm or less: a Japan Clinical Oncology Group study (JCOG1101)
+### Antidepressant Potential of Masoi (Cryptocarya massoia) Essential Oil Aromatherapy
 
-Takahide Arimoto, Takahiro Kasamatsu, Ryunosuke Machida, Takafumi Toita, Hiroaki Kobayashi, Haruhiko Fukuda, Takashi Onda, Toru Nakanishi et al. · 2027-01-01 · Journal of Gynecologic Oncology
+Lia Rosma Ovianti, Kanthi Arum Widayati, Irmanida Batubara, Berry Juliandi · 2027-01-02 · HAYATI Journal of Biosciences
 
-DOI 10.3802/jgo.2027.38.e8 | openalex | License cc-by-nc
+DOI 10.4308/hjb.34.1.267-278 | openalex | License cc-by-nc
 
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e8.pdf
-
-Abstract unavailable.
-
-### Ascites-derived interleukin-10 drives tumor invasion in advanced epithelial ovarian cancer via STAT3 and ERK1/2 signaling
-
-Yue Huang, Han Gong, Kangni Zou, Bingjie Li, Wen Wen, Zhengyu Li · 2027-01-01 · Journal of Gynecologic Oncology
-
-DOI 10.3802/jgo.2027.38.e33 | openalex | License cc-by-nc
-
-https://doi.org/10.3802/jgo.2027.38.e33
+https://journal.ipb.ac.id/hayati/article/download/67274/35071
 
 Abstract unavailable.
 
-### Correlation of bevacizumab relative dose intensity with first-line treatment outcomes in advanced epithelial ovarian cancer
+### Molecular Characterization of Hemagglutinin Gene H5N1 Avian Influenza Viruses Circulating in Indonesian Commercial Poultry During 2023–2024
 
-Liming Zhang, Meilin Chen, Zhen Yang, Meiling Gong, Ruilian Yu · 2027-01-01 · Journal of Gynecologic Oncology
+Aditya Ahkami Pratomo, Yuli Purwandari Kristianingrum, Michael Haryadi Wibowo · 2027-01-02 · HAYATI Journal of Biosciences
 
-DOI 10.3802/jgo.2027.38.e28 | openalex | License cc-by-nc
+DOI 10.4308/hjb.34.1.230-243 | openalex | License cc-by-nc
 
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e28.pdf
-
-Abstract unavailable.
-
-### Long-term trends and future projections of cervical cancer burden in China, 1990–2023: a Global Burden of Disease 2023 analysis
-
-Chao Ma, Ping Yin, Nan Hong · 2027-01-01 · Journal of Gynecologic Oncology
-
-DOI 10.3802/jgo.2027.38.e15 | openalex | License cc-by-nc
-
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e15.pdf
+https://journal.ipb.ac.id/hayati/article/download/74335/34956
 
 Abstract unavailable.
 
-### Rising burden and deepening inequalities: a national study of high BMI-related uterine cancer in the United States using GBD and NHANES data
+### From Forest Floor to Bioactive Potential: Insights into Termitomyces bulborhizus from Indonesia
 
-Ju Huang, Xinhui Wu, Dingwen Xu, 严慧深, Zhe Yang, Zhongwei Jia · 2027-01-01 · Journal of Gynecologic Oncology
+N S Zahida, Ivan Permana Putra, Muhammad Eka Prastya, Oktan Dwi Nurhayat · 2027-01-02 · HAYATI Journal of Biosciences
 
-DOI 10.3802/jgo.2027.38.e12 | openalex | License cc-by-nc
+DOI 10.4308/hjb.34.1.208-220 | openalex | License cc-by-nc
 
-https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e12.pdf
+https://journal.ipb.ac.id/hayati/article/download/72963/34953
+
+Abstract unavailable.
+
+### Ethanolic Extract of Citrullus lanatus (Red Watermelon) Mesocarp Reduces Body Weight and Fasting Blood Glucose by Regulating AMPK and Malondialdehyde in a Type 2 Diabetic Rat Model
+
+Melinda Fauziah, Agung Susanto, Ratih Dewi Yudhani, Yuliana Heri Suselo · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.181-194 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/71306/34950
+
+Abstract unavailable.
+
+### Promoting Anti-Inflammatory and Diabetic Wound Healing through the Application of Formulated Andaliman Nanoparticles (Zanthoxylum acanthopodium DC.)
+
+Sri Widia Ningsih, Nadroh Br Sitepu, Ernoviya, Edi Suratno, Saharman Gea · 2027-01-02 · HAYATI Journal of Biosciences
+
+DOI 10.4308/hjb.34.1.11-21 | openalex | License cc-by-nc
+
+https://journal.ipb.ac.id/hayati/article/download/64854/34811
+
+Abstract unavailable.
+
+### ALTERAÇÕES EM FÍGADO DE CAMUNDONGOS EXPOSTOS A FUMAÇA DO NARGUILÉ E CIGARRO ELETRÔNICO POR 90 DIAS
+
+Eduardo Padilha Correa Filho, Sarah Freygang Mendes Pilati, Isadora Reis De Souza, Jennifer Pereira Correa · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/tqf0fg35 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/67267/40904
+
+Abstract unavailable.
+
+### PREVALÊNCIA DA DISCREPÂNCIA DE BOLTON EM PACIENTES DA CLÍNICA DE ORTODONTIA DA UNIVERSIDADE FEDERAL FLUMINENSE
+
+Anderson Jãna Rosa, José Carlos Magalhães, Ido Luiz de Azevedo Feiten, Ésio de Oliveira Vieira, Beatriz de Souza Vilella, Oswaldo de Vasconcellos Vilella · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/t1etv978 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68200/40689
+
+Abstract unavailable.
+
+### FECHAMENTO DE DIASTEMAS PELA TÉCNICA DIRETA: RELATO DE CASO CLÍNICO
+
+François Isnaldo Dias Caldeira, Guilherme Vieira Luvisoto Belotto, Bruna Mariano de Jesus Rodrigues, Izabela Carolina Dos Reis, Victor Humberto Obergoso Flores, Larissa Santana Rodriguez · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/smpmyn34 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68258/40733
+
+Abstract unavailable.
+
+### Evidence-Based Guidelines for Patients Rehabilitated with Removable Dentures: An Oral Hygiene Guide
+
+Carlos Roberto Teixeira Rodrigues, Diogo Matos De Carvalho, Wayne José Batista Cordeiro, Plínio Mendes Senna, Mônica Zacharias Jorge, Laila Zarranz, Monique Solon‐de‐Mello, Simone Saldanha Ignácio de Oliveira et al. · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/qj4ghy82 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/68866/40972
+
+Abstract unavailable.
+
+### POLÍMERO PEEK COMO ALTERNATIVA NA RETENÇÃO INTRARRADICULAR: UMA REVISÃO INTEGRATIVA DE LITERATURA
+
+Gabriela Silva Generoso, David Sampaio Moreira, Alexandra Amorim Helfenstein, Giselle Maria Marchi · 2027-01-02 · Revista Fluminense de Odontologia
+
+DOI 10.22409/qhxey131 | openalex | License unknown
+
+https://periodicos.uff.br/ijosd/article/download/67623/40567
 
 Abstract unavailable.
 
 ## Economics Finance
+
+### Winning Probability Prediction in the FIFA ASEAN Cup 2026 Premier Division Using Naïve Bayes
+
+Mohamad Iqbal Ulumando · 2027-01-02 · Perfect: Journal of Smart Algorithms
+
+DOI 10.62671/perfect.v4i1.337 | openalex | License cc-by-nc
+
+https://journal.dcircle.org/index.php/perfect/article/download/337/260
+
+Abstract unavailable.
+
+### Championship Probability Prediction in the FIFA ASEAN Cup 2026 Challenge Division Using Logistic Regression
+
+Mohamad Iqbal Ulumando · 2027-01-02 · Perfect: Journal of Smart Algorithms
+
+DOI 10.62671/perfect.v4i1.336 | openalex | License cc-by-nc
+
+https://journal.dcircle.org/index.php/perfect/article/download/336/258
+
+Abstract unavailable.
+
+### BUXORO VILOYATIDA RO'YXATGA OLINGAN VA BAHOLANGAN ISHSIZLIK O'RTASIDAGI TAFOVUT
+
+Temurbek Baxodirovich Salimov · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25794380 | openalex | License cc-by
+
+https://zenodo.org/records/25794381/files/BUXORO-VILOYATIDA-ROYXATGA-OLINGAN-VA-BAHOLANGAN-ISHSIZLIK-ORTASIDAGI-TAFOVUT.pdf
+
+Maqolada Buxoro viloyatida mahalliy mehnat organlarida rasman ro'yxatga olingan ishsizlar soni bilan statistik baholangan ishsizlar soni o'rtasidagi tafovut 2010–2025 yillar uchun rasmiy ma'lumotlar asosida tahlil qilingan. Ro'yxatga olinganlarning baholangan ishsizlar sonidagi ulushi (qamrov koeffitsiyenti) hisoblanib, respublika va boshqa hududlar bilan solishtirilgan. 2024 yilda viloyatda taxminan 45,1 ming ishsizdan atigi 2 909 kishi (6,5 %) ro'yxatga olingan; bu ko'rsatkich 14 hudud orasida eng yuqori bo'lsa-da, ishsizlarning 93 foizdan ortig'i davlat bandlik xizmatlari hisobidan tashqarida qolmoqda. Shu davrda viloyatda bandlik darajasi 2010 yildagi 74,5 foizdan 2021–2022 yillarda 67,2 foizgacha pasayib, 2025 yilda 70,8 foizga qayta ko'tarilgan. Hududlararo panel ma'lumotlarida (2021–2024) qamrov koeffitsiyenti kambag'allik darajasi bilan ijobiy bog'liq (r = 0,44). Natijalar ishsizlarni hisobga olish tizimini kengaytirish va ro'yxat ma'lumotlarini tanlama tadqiqotlar bilan muvofiqlashtirish zarurligini ko'rsatadi.
 
 ### Balanced Risk Assessment and Management in Development of Hard-To-Recover Reserves Using Example of Heavy Oil
 
@@ -334,7 +364,7 @@ Timothy Klassen · 2027-01-01 · Wilmott
 
 DOI 10.54946/wilm.12297 | openalex | License unknown
 
-https://doi.org/10.2139/ssrn.2725700
+https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7834081
 
 Abstract unavailable.
 
@@ -374,7 +404,7 @@ Maulana Fajri · 2027-01-01 · Journal of Economics and Business
 
 DOI unavailable | openalex | License cc-by
 
-https://ojs.merivamedia.com/zakatuna/article/view/62
+https://ojs.merivamedia.com/zakatuna/article/download/62/30
 
 This study aims to analyse the opportunities, threats and challenges faced by Indonesia in international trade with Asian countries, with China as the primary focus of the study due to its position as Indonesia’s largest trading and investment partner in the region. The study employs a qualitative descriptive method using a library research approach, supported by secondary data from the Central Statistics Agency (BPS) and the Ministry of Trade of the Republic of Indonesia for the period 2024–2026. The research findings indicate that Indonesia–China trade relations present significant opportunities through the expansion of export markets for nickel and iron and steel downstream products, increased foreign direct investment (FDI) in the mineral processing and electric vehicle battery industries, and the utilisation of the ASEAN–China Free Trade Area (ACFTA) and Regional Comprehensive Economic Partnership (RCEP) schemes. However, these relations also face various challenges, such as increasing dependence on imports of raw materials and capital goods, a non-oil and gas trade deficit, reliance on foreign technology and capital, uncertainty regarding investment policy, and risks to…
 
@@ -384,7 +414,7 @@ Puja Maha Fatekha, Fitri Kurniawati · 2027-01-01 · Journal of Economics and Bu
 
 DOI unavailable | openalex | License cc-by
 
-https://ojs.merivamedia.com/zakatuna/article/view/64
+https://ojs.merivamedia.com/zakatuna/article/download/64/31
 
 This study aims to analyze the impact of global monetary policy, specifically changes in the Fed Funds Rate (FFR) by the Federal Reserve, on the stability of the Indonesian Rupiah (IDR/USD) exchange rate, inflation, and Indonesia's foreign exchange reserves in the era of global uncertainty for the 2020–2026 period. Utilizing a quantitative approach with the Vector Autoregression (VAR) method, Granger causality test, and Forecast Error Variance Decomposition (FEVD), this research simultaneously integrates the Quantity Theory of Money, Keynesian Theory of Money Demand, and the Mundell-Fleming Model. The empirical results indicate that FFR shocks have a significant impact and rapid transmission on Rupiah volatility in the short term, mediated by capital outflows. Through FEVD analysis, The Fed's policy contributes a persistent volatility to Indonesia's foreign exchange reserves due to market intervention measures by Bank Indonesia. Furthermore, the Granger causality test confirms a strong one-way relationship running from the FFR to domestic macroeconomic indicators. Policy recommendations emphasize the importance of Bank Indonesia's policy mix through the optimization of Islamic…
 
@@ -428,37 +458,17 @@ https://aisel.aisnet.org/context/itd_forthcoming/article/1037/viewcontent/auto_c
 
 Abstract unavailable.
 
-### Digital Finance and Coordinated Development of Green Innovation: Mechanism Identification and Spatial Spillovers
-
-Zihan Lin, Zhenning Zhu · 2027-01-01 · AIS Electronic Library (AISeL)
-
-DOI unavailable | openalex | License unknown
-
-https://aisel.aisnet.org/context/itd_forthcoming/article/1038/viewcontent/auto_convert.pdf
-
-Abstract unavailable.
-
-### Can Demand-Side Digitalisation Policies Foster Financial Inclusion? Evidence from Experiences of Demonetisation and COVID-19 in India
-
-Tingxi Ma · 2027-01-01 · AIS Electronic Library (AISeL)
-
-DOI unavailable | openalex | License unknown
-
-https://aisel.aisnet.org/context/itd_forthcoming/article/1039/viewcontent/auto_convert.pdf
-
-Abstract unavailable.
-
-### The Low-Cost Carrier Ascendancy in India: An Empirical Evaluation
-
-Krishna Lok Singh · 2027-01-01 · Multi-Disciplinary Aviation Journal
-
-DOI 10.83952/mdaj.2027.1.1.4 | openalex | License cc-by
-
-https://doi.org/10.83952/mdaj.2027.1.1.4
-
-This study presents a quantitative assessment of the evolution and operating characteristics of low-cost carriers (LCCs) in the Indian aviation market using secondary data from regulatory agencies, government sources, airline disclosures, industry reports, and published literature. The analysis examines market development, fleet strategy, aircraft utilization, passenger load factors, unit operating costs, ancillary revenues, and factors affecting financial sustainability. Particular attention is given to the relationship between operational efficiency and the external cost environment, including aviation turbine fuel expenditure, taxation, airport infrastructure, and competitive pressures. Indian carriers are compared with selected international LCC benchmarks, including Ryanair and AirAsia, where comparable secondary data are available. The findings indicate that fleet standardization, high aircraft utilization, network scale, capacity management, and ancillary revenue generation are important characteristics of the Indian LCC operating model. However, operational efficiency does not necessarily translate into sustained profitability, as airline financial outcomes remain…
-
 ## Physics Math
+
+### Penerapan Konsep Fungsi Linear dalam Menganalisis Pengeluaran Kuota Internet Masyarakat Aceh Utara
+
+Syariful Anam Bil Qisthy, Haris Mukti Siregar, M. Alfikri Shidiq, Muhammad Al Musawwir, M. Qiran Maimun, Bagas Tri Anugrah · 2027-01-02 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6468 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6468
+
+Abstract unavailable.
 
 ### On putative self-similarity for incompressible 3D Euler
 
@@ -550,6 +560,16 @@ https://doi.org/10.5705/ss.202024.0002
 
 Abstract unavailable.
 
+### EOM-fpCCSD: an accurate alternative to EOM-CCSD for doubly excited and charge-transfer states
+
+Katharina Bogusławski, Paweł Tecmer · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00062b | openalex | License cc-by
+
+https://arxiv.org/pdf/2604.13009
+
+We introduce a new equation-of-motion coupled-cluster method based on a pair coupled-cluster doubles (pCCD) reference, termed frozen-pair EOM-CCSD (EOM-fpCCSD). This approach combines the computational efficiency of the pCCD ansatz with a dynamical correlation correction, enabling a reliable description of electronically excited states within the EOM framework. The method has been implemented in the open-source PyBEST software package. Its performance is systematically benchmarked against standard EOM-CCSD and its pair-tailored variant (EOM-ptCCSD), using both canonical Hartree-Fock and pCCD natural orbitals. For charge-transfer (CT) excitations taken from the QUEST database, EOM-fpCCSD yields excitation energies very close to those of EOM-CCSD, outperforming EOM-ptCCSD, as well as to the theoretical best estimates (TBEs). Working within the localized pCCD natural orbital basis allows us to determine the directed CT character, which quantifies the directed charge flow from one molecular domain to another. Numerical results show that EOM-fpCCSD, EOM-CCSD, and EOM-ptCCSD provide nearly identical descriptions of the directed CT character, despite changes in excitation energies. The…
+
 ### Semi-supervised Regression Analysis with Model Misspecification and High-dimensional Data
 
 Ye Tian, Peng Wu, Zhiqiang Tan · 2027-01-01 · Statistica Sinica
@@ -569,16 +589,6 @@ DOI 10.14231/ag-2027-001 | openalex | License cc-by
 https://doi.org/10.14231/ag-2027-001
 
 We study the Virasoro constraints for moduli spaces of representations of quivers with relations by Joyce's vertex algebras. Using the framed Virasoro constraints, we construct a representation of half of the Virasoro algebra on the cohomology of moduli stacks of quiver representations under a smoothness assumption. By exploiting the non-commutative nature of the Virasoro operators, we apply our theory for quivers to del Pezzo surfaces using exceptional collections. In particular, the Virasoro constraints and representations are proven for moduli of sheaves on P 2 , P 1 × P 1 and Bl pt (P 2 ). Lastly, we unravel the Virasoro constraints for Grassmannians in terms of symmetric polynomials and Hecke operators.
-
-### EOM-fpCCSD: an accurate alternative to EOM-CCSD for doubly excited and charge-transfer states
-
-Katharina Bogusławski, Paweł Tecmer · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00062b | openalex | License cc-by
-
-https://arxiv.org/pdf/2604.13009
-
-We introduce a new equation-of-motion coupled-cluster method based on a pair coupled-cluster doubles (pCCD) reference, termed frozen-pair EOM-CCSD (EOM-fpCCSD). This approach combines the computational efficiency of the pCCD ansatz with a dynamical correlation correction, enabling a reliable description of electronically excited states within the EOM framework. The method has been implemented in the open-source PyBEST software package. Its performance is systematically benchmarked against standard EOM-CCSD and its pair-tailored variant (EOM-ptCCSD), using both canonical Hartree-Fock and pCCD natural orbitals. For charge-transfer (CT) excitations taken from the QUEST database, EOM-fpCCSD yields excitation energies very close to those of EOM-CCSD, outperforming EOM-ptCCSD, as well as to the theoretical best estimates (TBEs). Working within the localized pCCD natural orbital basis allows us to determine the directed CT character, which quantifies the directed charge flow from one molecular domain to another. Numerical results show that EOM-fpCCSD, EOM-CCSD, and EOM-ptCCSD provide nearly identical descriptions of the directed CT character, despite changes in excitation energies. The…
 
 ### Large Dimensional Spearman's Rank Correlation Matrices: The Central Limit Theorem and Its Applications
 
@@ -600,316 +610,306 @@ https://doi.org/10.5705/ss.202024.0279
 
 Abstract unavailable.
 
-### Catoni-type Confidence Sequences under Infinite Variance
-
-Guanhua Fang, Sujay Bhatt, Ping Li, Gennady Samorodnitsky · 2027-01-01 · Statistica Sinica
-
-DOI 10.5705/ss.202024.0249 | openalex | License unknown
-
-https://doi.org/10.5705/ss.202024.0249
-
-Abstract unavailable.
-
 ## Engineering Climate
 
-### Magnetic core–satellite Fe/Cu@Zeolite 13X nanocomposite as an efficient catalyst: performance in indigo carmine and tetracycline degradation
+### Seasonal Water-Flow Risk and Business Sustainability in a Mini-Scale Hydropower Enterprise: Evidence from Central Java, Indonesia
 
-Frank Dorinel Solefack Feudjio, Christian Brice Dantio Nguela, Georges Teikam Kenda, Donald Raoul Tchuifon Tchuifon, Roussin Lontio Fomekong, Rhaman Abdoul Ntieche, Julius Nsami Ndi, Horace Manga Ngomo et al. · 2027-01-01 · Materials Advances
+Muji Setiyo, Wawan Sadtyo Nugroho, Yun Arifatul Fatimah, Bambang Purnomo, Rachmadian Wulandana · 2027-01-02 · Scientific Experiences in Business and Entrepreneurship
 
-DOI 10.1039/d5ma01113b | openalex | License cc-by-nc
+DOI 10.68252/sebe.21 | openalex | License cc-by-nc
 
-https://pubs.rsc.org/en/content/articlepdf/2025/ma/d5ma01113b
-
-Abstract unavailable.
-
-### Enhancing the resilience of social-ecological systems to heatwave risk through the Prediction-Adaptation-Integration framework
-
-Zhiwei Yang, Jian Peng · 2027-01-01 · The Innovation Geoscience
-
-DOI 10.59717/j.xinn-geo.2026.100260 | openalex | License cc-by
-
-https://doi.org/10.59717/j.xinn-geo.2026.100260
-
-Under global climate warming, heatwaves have evolved from isolated meteorological events into compound disturbances within social-ecological systems. Current responses, which mainly rely on reactive approaches, cannot effectively address the compound nature of heatwave risks. To address this gap, this study introduces a Prediction-Adaptation-Integration (PAI) framework based on a recursive feedback loop, which reframes heatwave governance as a dynamic system. To put this framework into practice, we outline three design principles: (I) ex-ante risk-informed targeting, (II) in-event risk-proportionate intervention, and (III) ex-post iterative learning. The PAI framework provides a transferable model to strengthen long-term resilience under increasingly severe heatwave conditions.
-
-### Site-specific atomic ordering in Pt-based high-entropy alloys for enhanced methanol oxidation
-
-Guangtao Mao, Xiyue Han, Yuan Xiong, Leqing Luo, Zhouxun Zeng, Qingmei Wang · 2027-01-01 · Industrial Chemistry and Materials
-
-DOI 10.1039/d6im00028b | openalex | License cc-by-nc
-
-https://pubs.rsc.org/en/content/articlepdf/2026/im/d6im00028b
+https://journal.aisindonesia.id/index.php/sebe/article/download/21/14
 
 Abstract unavailable.
 
-### Peroxymonosulfate activation with manganese-cobalt sulfide for antibiotic degradation: coupling electron flow modulation and dual reaction pathways
+### Performance and Energy Consumption Evaluation of a Yamaha 5TL Converted to BLDC Electric Propulsion
 
-Mengqing Hu, Di Zhao, Xinlong Yan, Xiaoyan Hu, Xiaofeng Jiang, Shiwei Yin, Ming Zhou, Yun Wang · 2027-01-01 · Industrial Chemistry and Materials
+Farras Lutfi Adi, Listiyan Tri Kristanto Kristanto, Muji Setiyo, Thirunavukkarasu Raja, Veeramanikandan Murugan, Sathish Dhandapani · 2027-01-02 · Scientific Experiences in Applied Technology
 
-DOI 10.1039/d6im00026f | openalex | License cc-by
+DOI 10.68252/seat.16 | openalex | License cc-by-nc
 
-https://pubs.rsc.org/en/content/articlepdf/2026/im/d6im00026f
-
-MnCo 2 S 4 /NF efficiently activates PMS via dual ROS pathways for rapid SMX degradation with high stability and broad applicability.
-
-### Approaches to Controlled Lost Circulation Control in Well Drilling: Technology Analysis, Reagents, and Prospects for Hydrodynamically-Activated Systems Development
-
-D. A. Rybakov, Dmitrij V. Mardashov, Mikhail Konstantinovich Rogachev · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.11 | openalex | License cc-by
-
-https://www.ije.ir/article_243229_49290f1c3482cbf4157f75dfd12fc1cc.pdf
-
-Lost circulation during drilling and cementing operations is a critical and costly technical challenge, particularly in complex reservoirs with fractured, vugular, and tectonically disturbed formations where conventional mitigation methods are often inadequate. This article presents a systematic analysis of current lost circulation control technologies, classifying them into tool-based and advanced chemical approaches. The analysis identifies a fundamental shortcoming: the lack of precise control over the activation and placement of blocking agents, resulting in dilution and ineffective fracture sealing. To address this, we developed and validated a novel class of chemically delayed, cross-linked polymer systems based on xanthan gum. Laboratory testing on simulated fractures demonstrated the formation of a resilient barrier capable of withstanding pressure differentials up to 8 MPa. Recognizing the inherent constraints of purely chemical activation in downhole environments, this research proposes a paradigm shift towards hydrodynamically-activated systems. The core scientific contribution is the establishment of a methodological framework for such systems, which are designed to…
-
-### A Data-driven XGBoost Model for Robust Prediction of Compressive Strength in Fly Ash-based Concrete
-
-Dinh Son Nguyen · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.06 | openalex | License cc-by
-
-https://www.ije.ir/article_243017_55a2faed9d677a1e73dcfca087f56812.pdf
-
-This study presents a data-driven framework for predicting the compressive strength of fly ash concrete using the Extreme Gradient Boosting (XGBoost) algorithm. A dataset of 1,030 experimental samples was used for model development, and an additional 198 independent samples from external studies were employed for validation. Seven key input parameters—cement, fly ash, water, superplasticizer, coarse aggregate, fine aggregate, and curing age—were considered as predictors. To ensure robustness, a leakage-free preprocessing strategy and randomized search (RandomizedSearchCV) for hyperparameter tuning were applied for hyperparameter tuning. The optimized model achieved excellent predictive accuracy with R^2=0.9949 and RMSE = 1.20 MPa on the training set, and R^2=0.9390 with RMSE = 3.96 MPa on the testing set. When evaluated on the independent validation dataset, the model maintained acceptable accuracy (R^2=0.6745; 73.7% within ±20% tolerance). Feature importance analysis identified curing age and cement content as dominant factors influencing compressive strength. The results demonstrate that while machine learning models can achieve near-perfect accuracy internally, external…
-
-### Spatiotemporal variability in wastewater-derived carbapenem-resistance genes from diverse municipal sources in the Laurentian great lakes catchment
-
-Ethan Harrop, Qiudi Geng, Ryland Corchis-Scott, Mackenzie Beach, Owen Corchis-Scott, John W. Norton, Andrea Elisabeth Busch, Ian Morgan et al. · 2027-01-01 · Environmental Science: Advances
-
-DOI 10.1039/d6va00140h | openalex | License cc-by-nc
-
-https://doi.org/10.1039/d6va00140h
+https://journal.aisindonesia.id/index.php/seat/article/download/16/9
 
 Abstract unavailable.
 
-### Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells
+### Utilization of the Refrigeration Effect from LPG Expansion for a Refrigerated Display Cabinet (RDC): An Experimental Study of a Half-Cycle System
 
-Arpan Sur, Kawshik Nath, Ahmed Zubair · 2027-01-01 · Nanoscale Advances
+Muhammad Latifur Rochman, Muhammad Galang Azrul Kurniawan, Kiswantoro, Bayu Aji Saputro, Fungky Dyan Pertiwi, Bagiyo Condro Purnomo, Ilham Habibi, Rachmadian Wulandana · 2027-01-02 · Scientific Experiences in Energy and Thermal Engineering
 
-DOI 10.1039/d6na00570e | openalex | License cc-by-nc
+DOI 10.68252/seete.23 | openalex | License cc-by-nc
 
-https://doi.org/10.1039/d6na00570e
-
-Abstract unavailable.
-
-### First principles insights into pristine and Fe, Co, Ni-doped 2D AlSb as promising thermodynamically selective electrocatalysts for CO 2 reduction
-
-Monsur Islam, Ahmed Zubair · 2027-01-01 · Materials Advances
-
-DOI 10.1039/d6ma01347c | openalex | License cc-by-nc
-
-https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01347C/15120065/d6ma01347c.pdf
+https://journal.aisindonesia.id/index.php/seete/article/download/23/15
 
 Abstract unavailable.
 
-### Electrocatalytic performance enhancement through coalescence-induced bubble dynamics: the case of the anode
+### Kinetic Analysis of the Combustion Reaction of Sub-Bituminous Coal Blended with Empty Fruit Bunch (EFB) Waste
 
-Ryo Kanemoto, Aleksandr Bashkatov, Sunghak Park, Jeffery A. Wood, Marc T. M. Koper, Detlef Lohse, Dominik J. Krug · 2027-01-01 · Faraday Discussions
+Akhmad Faruq Alhikami, Nurcholis Majid, Ena Marlina, Ria Aniza · 2027-01-02 · Scientific Experiences in Energy and Thermal Engineering
 
-DOI 10.1039/d6fd00106h | openalex | License cc-by
+DOI 10.68252/seete.17 | openalex | License cc-by-nc
 
-https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00106h
-
-Electrolytically generated hydrogen and oxygen bubbles can substantially reduce the efficiency of (water) electrolysis by blocking the active electrode area and increasing ohmic losses. There is therefore an interest in strategies to improve bubble removal, particularly under microgravity where buoyancy, which favors bubble departure under terrestrial conditions, is absent. Both in alkaline and acidic electrolytes, O2 bubbles tend to remain at the electrode for longer, in part due to solutal Marangoni effects, and detach at significantly larger sizes compared to H2 bubbles. As an alternative to buoyancy-driven removal, coalescence between a pair of bubbles can induce bubble detachment from the electrode and is therefore a highly attractive mechanism. Building on our previous work demonstrating that coalescence-induced H2 bubble departure can enhance electrochemical performance using a dual Pt microelectrode system, we now extend this approach to the oxygen evolution reaction in HClO4, KOH and H2SO4. By combining high-speed imaging with electrochemical measurements, we show that coalescence can trigger substantially earlier O2 bubble departure as compared to buoyancy effects…
-
-### Inside the battery box: a cross-technology assessment of PFAS uses, functions, and substitution potential
-
-Amanda Rensmo, Anna J. Miller, Juliane Glüge, Martin Scheringer, Zhanyun Wang, Rainer Lohmann, Carla A. Ng, Xenia Trier et al. · 2027-01-01 · Environmental Science: Processes &amp; Impacts
-
-DOI 10.1039/d6em00349d | openalex | License cc-by
-
-https://pubs.rsc.org/em/article-pdf/doi/10.1039/d6em00349d/15081492/d6em00349d.pdf
-
-Understanding where and why per- and polyfluoroalkyl substances (PFASs) are used in batteries is essential for evaluating their substitution potential, yet detailed information across battery technologies is scarce. We analyzed more than 5600 submissions to the Annex XV public consultation on the proposed universal PFAS restriction in the European Union and extracted information reporting use, associated substance(s), and stated function(s) of PFASs in batteries. 341 records were compiled into a database using our structured Battery Use &amp; Function Framework that incorporates the Functional Substitution Framework. Among these records, 78 contained sufficient information to qualify as a potential PFAS use and were organized into 36 potential PFAS uses, accounting for overlaps. Each potential PFAS use was evaluated using supporting evidence from previous use-mapping studies, input from battery stakeholders, teardown-analysis studies, and other targeted academic literature. Across all lines of evidence, two PFAS uses in batteries were contradicted, indicating already large-scale availability of PFAS-free alternatives, while 16 PFAS uses were confirmed, primarily in cathode components…
-
-### Diffusion-limited or dissociation-limited charge generation in organic solar cells? I. A combined diffusion-dissociation rate-equation model for charge generation in phase-separated donor–acceptor blends
-
-Phillip Teschner, Atul Shukla, Dieter Neher · 2027-01-01 · EES Solar
-
-DOI 10.1039/d6el00048g | openalex | License cc-by
-
-https://doi.org/10.1039/d6el00048g
-
-A unified diffusion–dissociation model reveals how domain size and exciton lifetime determine the driving force required for efficient charge generation. Smaller domains and longer-lived excitons enable efficient generation at reduced LE–CT offsets.
-
-### The Effect of Pipe Inclination on the Thermal and Aerodynamic Characteristics of Finned Bundles in Air Cooling Devices
-
-G. S. Marshalova, A. B. Sukhotsky, Vyacheslav Viktorovich Maksarov, M. S. Sinyukov, Е. С. Данильчик, D. V. Ostrovskaya, V. A. Popov · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.15 | openalex | License cc-by
-
-https://www.ije.ir/article_243230_08b15f455c14096f18da01e981136193.pdf
-
-This article presents the results of an experimental and numerical study of the effect of pipe inclination on thermal and aerodynamic characteristics of finned bundles of air cooling devices (ACD). Two four-row staggered beams are compared: a horizontal one (Bundle I) and a beam with a slope of 6° for 2-4 rows with an increased longitudinal pitch (Bundle II). It has been experimentally established that the beam tilt makes it possible to reduce its aerodynamic drag by 14% without significant deterioration in heat transfer, which is explained by a change in the flow structure and turbulence from the first horizontal row. Criterion equations for calculating heat transfer and hydraulic resistance of the studied beams were obtained. Additionally, numerical modeling in ANSYS Fluent has shown that magnetic-abrasive treatment of contact surfaces and fins, simulated by increasing heat transfer coefficients, leads to a decrease in the operating temperature of the structure by 5-7°C, which indicates an increase in the efficiency of heat removal. We concluded that it is promising to use inclined layouts and surface quality improvement technologies to modernize ACD.
-
-### Machine Learning-Based Prediction of Allowable Bearing Capacity for Deep Mat Foundations: A Comprehensive 3D Numerical Study
-
-Mohammad Hazeghian · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.01a.12 | openalex | License cc-by
-
-https://www.ije.ir/article_243296_c819ff131d9e57e894f1b6ba3b39e81f.pdf
-
-The accurate prediction of the allowable bearing capacity (qall) for deep mat foundations, governed by a settlement criterion, is a critical yet complex challenge in geotechnical engineering. This study presents a robust predictive framework by integrating high-fidelity numerical modeling with machine learning. An extensive database of 5000 samples was generated using three-dimensional FLAC3D simulations employing the Hardening Soil model. Three machine learning algorithms—Random Forest, Support Vector Regression, and Gradient Boosting (GB)—were developed and compared. The GB model demonstrated exceptional predictive accuracy (R2=0.9954), significantly outperforming a hierarchy of three traditional elasticity-based analytical methods. A subsequent sensitivity analysis using SHapley Additive exPlanations (SHAP) revealed that the model autonomously learned complex and physically meaningful geotechnical principles, including the inverse relationship between foundation width and the settlement-governed allowable pressure. This research validates the synergy between numerical simulations and machine learning, offering a highly accurate and interpretable tool that surpasses…
-
-### RePatchNet: A Multi-Scale Adaptive Framework for Industrial Anomaly Detection and Localization
-
-Asadulla Ashurov, Mehdhar S. A. M. Al-Gaashani, Dina S. M. Hassan, Mohammad Bany Baker, Mohammed Muthanna · 2027-01-01 · Revista Internacional de Métodos Numéricos para Cálculo y Diseño en Ingeniería
-
-DOI 10.32604/rimni.2026.085091 | openalex | License cc-by-nc-sa
-
-https://cdn.techscience.cn/files/rimni/2027/TSP_RIMNI-43-2/TSP_RIMNI_85091/TSP_RIMNI_85091.pdf
+https://journal.aisindonesia.id/index.php/seete/article/download/17/10
 
 Abstract unavailable.
+
+### Comparative Study of a Biomass-Derived Activated Carbon Catalyst and a Synthetic Silica–Alumina Catalyst on the Heat Transfer Rate Characteristics of Coconut Oil Droplet Combustion
+
+Helen Riupassa, Apner Bless, Hendry Y. Nanlohy, Selçuk Sarıkoç · 2027-01-02 · Scientific Experiences in Energy and Thermal Engineering
+
+DOI 10.68252/seete.15 | openalex | License cc-by-nc
+
+https://journal.aisindonesia.id/index.php/seete/article/download/15/13
+
+Abstract unavailable.
+
+### Design and Performance Evaluation of a Semi-Automatic Milk Pie Dough Forming Machine for Small-Scale Food Production
+
+Sugiyanto, Erni Widiastuti, Yitno Puguh Martomo, Reva Andriyanto · 2027-01-02 · Scientific Experiences in Applied Technology
+
+DOI 10.68252/seat.11 | openalex | License cc-by-nc
+
+https://journal.aisindonesia.id/index.php/seat/article/download/11/5
+
+Abstract unavailable.
+
+### Competitive advantage in biodiesel production: conversion of glycerol and phospholipid-rich gum into value-added streams
+
+Rodney Helder Miotti Junior, Emily Vivanco, Diego Yamir Ocán-Torres, Leonardo José Duda, Natália Paes de Oliveira, Thiago Edwiges, Adenise Lorenci Woiciechowski, Carlos Ricardo Soccol et al. · 2027-01-02 · Revista Brasileira de Ciências Ambientais
+
+DOI 10.67790/rbciamb.027.3235 | openalex | License cc-by
+
+https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/3235/1442
+
+The rapid expansion of biodiesel production has reinforced its relevance in low-carbon energy transitions while exposing a critical structural limitation associated with high production costs and narrow profit margins. Under these conditions, the effective utilization of by-products such as crude glycerol, phospholipid-rich gum, and soapstock emerges as a key factor influencing the overall performance and viability of biodiesel systems. This review repositions biodiesel by-products from residual liabilities to strategic resources by examining their conversion into value-added products, including biofertilizers and biogas, with particular emphasis on phosphorus recovery from degumming gum and carbon recovery from crude glycerol. These pathways offer opportunities to enhance resource efficiency and support integrated biorefinery configurations, although they also face key limitations related to process instability, feedstock variability, pretreatment requirements, and regulatory constraints that impact scalability and environmental performance. Overall, by-product valorization can play a central role in improving both the sustainability and the economic performance of biodiesel…
+
+### Anthropogenic marine litter at the Maracá-Jipioca Ecological Station, Brazilian Amazon coast
+
+José Elio Cardoso dos Santos, Danusa da Silveira Machado, Alison Pereira de Magalhães, Emarielle Coelho Pardal, Zenaide Palheta Miranda · 2027-01-02 · Revista Brasileira de Ciências Ambientais
+
+DOI 10.67790/rbciamb.027.3176 | openalex | License cc-by
+
+https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/3176/1439
+
+Ambientes costeiros estão cada vez mais ameaçados pelo lixo antropogênico marinho (LAM), especialmente resíduos plásticos, que podem causar danos ecológicos significativos e comprometer os serviços ecossistêmicos. Este estudo teve como objetivo quantificar e classificar o LAM e avaliar seus impactos ambientais na Estação Ecológica de Maracá-Jipioca (ESECMJ). Os resíduos sólidos foram coletados manualmente in situ ao redor da Ilha de Maracá, posteriormente triados e analisados por meio de métricas de impacto ambiental. Foram registrados 2.067 itens, dos quais 95,4% eram plásticos, seguidos por menores proporções de borracha, vidro e metal. De acordo com o Índice de Limpeza Costeira (CCI), a área foi classificada como moderadamente suja (CCI = 8,3; densidade média de 0,41 itens/m²). A Zona I foi considerada uma costa limpa (CCI = 2,6), enquanto a Zona II foi classificada como suja (CCI = 13,9) e concentrou 84% dos resíduos, com diferença estatisticamente significativa entre as zonas (W = 2; p = 0,031). O acúmulo de LAM pode representar sérios riscos aos recursos pesqueiros, essenciais para a subsistência local, além de poder afetar negativamente a saúde humana, as atividades…
+
+### Institutional arrangements and territorial organization of protected areas in the Atlantic Forest of southern Bahia, Brazil
+
+Elfany Reis do Nascimento Lopes, Igor Emiliano Gomes Pinheiro, João Marcos Brito de Freitas · 2027-01-02 · Revista Brasileira de Ciências Ambientais
+
+DOI 10.67790/rbciamb.027.3067 | openalex | License cc-by
+
+https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/3067/1450
+
+This study examines the institutional arrangements and territorial organization of protected areas (PAs) in the Atlantic Forest of southern Bahia, Brazil, by combining spatial analysis with statistical modeling of the recorded presence of management instruments. A georeferenced database of 136 PAs was compiled, with information on protection category, administrative level, and the recorded presence of management plans and management councils. Spatial distribution patterns were analyzed using kernel density estimation, and logistic regression models were used to examine associations between institutional attributes and the recorded presence of these management instruments. Sustainable-use areas predominated, particularly along the coast, and a high proportion of PAs were privately managed. Territorial overlap among PAs was substantial, suggesting potential institutional fragmentation and challenges for coordination across governance levels. In the management-plan model, the adjusted odds of having a recorded plan were significantly lower in federal PAs than in state-managed PAs and in sustainable-use PAs than in strict-protection PAs. No adjusted contrasts were statistically…
+
+### Zinc phytostabilization potential of the native species Lantana fucata
+
+Manoela Lorentzen Harms, Nataly de Moura Schinvelski, Carla Maria Garlet de Pelegrin, Nessana Dartora, Fabiano Cassol, Marlei Veiga dos Santos · 2027-01-02 · Revista Brasileira de Ciências Ambientais
+
+DOI 10.67790/rbciamb.027.2924 | openalex | License cc-by
+
+https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/2924/1431
+
+A contaminação do solo por metais representa um risco ao ambiente. Embora o zinco (Zn) seja um micronutriente essencial, ele pode bioacumular-se nos organismos vivos, além de apresentar persistência ambiental. Assim, a fitorremediação, enquanto técnica de remediação ambiental, surge como uma alternativa sustentável para a remoção de contaminantes do solo. Nesse sentido, este estudo teve como objetivo avaliar o potencial da espécie nativa brasileira Lantana fucata na remediação de solos contaminados com zinco. Foram testados cinco tratamentos (mg Zn kg-1 de solo): 75, 150, 300, 450 e um controle (sem adição). As plantas foram cultivadas durante 90 dias sob condições controladas. Após o período de cultivo, as concentrações de Zn no solo, nas raízes e na parte aérea das plantas foram determinadas por espectrometria de absorção atômica com chama (FAAS). Com base nos teores obtidos, calcularam-se o fator de bioconcentração (FBC) e o fator de translocação (FT), enquanto o índice de tolerância (IT) foi estimado sobre a biomassa seca total. Os resultados demonstraram que a espécie acumulou significativamente mais zinco nas raízes do que na parte aérea. O FBC &gt; 1 indica elevada capacidade…
+
+### Rancang Bangun Prototipe Palang Parkir Otomatis dengan Pembatasan Kuota Berbasis ESP8266
+
+Bangkit Ririartini, Augusta Dwi Putra, Randi Tegar Primadani, Rifqi Aziz, Feriani Nurya · 2027-01-02 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6458 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6458
+
+Abstract unavailable.
+
+### IN POLYETHYLENE PIPES BURIED IN THE GROUND, HYDRAULIC SHOCK IS INFLUENCED BY SOIL RESISTANCE AND THE INHERENT DAMPING PROPERTIES OF THE PIPE WALLS.
+
+Dildora SALIMOVA · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25794356 | openalex | License cc-by
+
+https://zenodo.org/records/25794357/files/IN-POLYETHYLENE-PIPES-BURIED-IN-THE-GROUND-HYDRAULIC-SHOCK-IS-INFLUENCED-BY-SOIL.pdf
+
+This article evaluates how such resistance modifies hydraulic transients (water hammer). The pipe wall is modeled using a hereditary constitutive law with a weakly singular Rzhanitsyn–Koltunov kernel, the parameters of which are determined from the measured creep function of a high-density polyethylene (HDPE) pipe. The soil is represented by the radial stiffness of a cylindrical cavity within an elastic medium, with hysteretic damping and radiation damping incorporated into the sensitivity analysis. Two independent solutions are derived.
+
+### INFORMATION REGARDING THE VIBRATIONS OF POLYMER PIPELINES
+
+Dildora SALIMOVA · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25794310 | openalex | License cc-by
+
+https://zenodo.org/records/25794311/files/INFORMATION-REGARDING-THE-VIBRATIONS-OF-POLYMER-PIPELINES.pdf
+
+Polymer pipelines are widely used in water supply systems, gas transportation networks, industrial facilities, and other engineering applications due to their corrosion resistance, low weight, flexibility, and durability. However, during operation, these pipelines are subjected to various dynamic loads that may cause vibrations and affect their structural performance and service life. This study examines the main factors influencing the vibration behavior of polymer pipelines, including material properties, geometric parameters, internal fluid flow, pressure fluctuations, and external mechanical loads. Particular attention is given to the mathematical modeling of longitudinal and transverse vibrations, as well as the determination of natural frequencies and wave propagation characteristics. The Euler–Bernoulli beam theory and the one-dimensional elastic wave equation are considered as basic approaches for describing pipeline vibrations. The study demonstrates theoretically that pipeline length, elastic modulus, material density, wall thickness, and boundary conditions significantly influence dynamic behavior. The consideration of viscoelastic properties is also essential for…
+
+### KUCHSIZ SINGULYAR IRSIY YADROLI, SUYUQLIK BILAN TO'LDIRILGAN QOVUSHQOQ-ELASTIK POLIMER SILINDRIK QOBIQDA BOG'LANGAN TO'LQINLAR DISPERSIYASI
+
+Gulbaxor Zaripova, Dildora SALIMOVA · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25793879 | openalex | License cc-by
+
+https://zenodo.org/records/25793880/files/KUCHSIZ-SINGULYAR-IRSIY-YADROLI-SUYUQLIK-BILAN-TOLDIRILGAN-QOVUSHQOQ-ELASTIK-POL.pdf
+
+Qovushqoq-elastiklik sababli polimer quvurlardagi to'lqin dinamikasi po'lat quvurlarnikidan farq qiladi. Ushbu maqolada ideal siqilmas suyuqlik bilan to'ldirilgan cheksiz uzun qovushqoq-elastik polimer silindrik qobiqda bog'langan to'lqinlar dispersiyasi o'rganiladi. Qobiq Kirxgof–Lyavning momentli nazariyasiga, irsiy holat qonuniga va kuchsiz singulyar Rjanitsin–Koltunov yadrosiga bo'ysunadi; suyuqlikning devorga bosimi modifikatsiyalangan Bessel funksiyalari orqali ifodalanadi. Yadro parametrlari Covas va boshq. o'lchagan yuqori zichlikdagi polietilen quvurning sudralish funksiyasidan aniqlangan: dastlabki 20 s bo'yicha eng kichik kvadratlar usuli A = 0.0989, α = 0.322 va β = 0.156 s⁻¹ qiymatlarni beradi, o'rtacha kvadratik xato sudralish deformatsiyasining 1.4% ini tashkil etadi. Yuguruvchi to'lqin ko'rinishidagi yechimlar masalani 3×3 kompleks xos qiymat masalasiga keltiradi; u haqiqiy to'lqin sonida kompleks chastota uchun va haqiqiy chastotada kompleks to'lqin soni uchun (Myuller usuli) "muzlatish" yaqinlashuvi bilan yechiladi. Yechim beshta aniq elastik chegaraviy holatni 0.04% gacha aniqlikda takrorlaydi. Radiusi 0.25 m bo'lgan qobiqda suv eng quyi tarmoq chastotasini h/R…
+
+### ZILZILADAN KEYIN BO'YLAMA YER SILJISHI JOYIDA KO'MILGAN POLIETILEN SUV QUVURLARINING SUDRALISHI: GRUNT ISHQALANISHINING BO'SHASHI DEFORMATSIYA O'SISHINI CHEKLANISHIDAGI O'RNI
+
+Dildora SALIMOVA · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25793766 | openalex | License cc-by
+
+https://zenodo.org/records/25793767/files/ZILZILADAN-KEYIN-BOYLAMA-YER-SILJISHI-JOYIDA-KOMILGAN-POLIETILEN-SUV-QUVURLARINI.pdf
+
+Polietilen suv quvurlari yerning katta doimiy siljishlariga bardosh beradi, va yoriq kesishmalarini loyihalashning amaldagi usullari ularning deformatsiyasini qisqa muddatli material xossalari bilan tekshiradi. Biroq polietilen sudraladi va kuchlanishi bo'shaydi, yoriq yoki yon tomonga surilish cho'zgan quvur esa o'n yillar davomida cho'zilgan holda qoladi. Ushbu maqolada bo'ylama yer siljishi joyidagi deformatsiya va kuchlanish hodisadan keyin qanday o'zgarishi o'rganiladi. Quvur irsiy sterjen sifatida qaraladi, uning relaksatsiya moduli yuqori zichlikdagi polietilen quvur sinovlariga moslangan darajali qonunga bo'ysunadi; grunt elastik-ideal plastik bo'ylama ishqalanish prujinalari orqali ta'sir qiladi; ichki bosim esa halqa kuchlanishi va uning Puasson ta'siri orqali hisobga olinadi. 13 hadli Proni qatorini eksponensial integrallash bilan qurilgan chekli elementlar yechimi yopiq ko'rinishdagi elastik-plastik yechim va Laplas sohasidagi aniq yechim bilan 0,004 % gacha aniqlikda tekshirildi. 1,2 m chuqurlikdagi 315 mm SDR 11 quvur va 0,1–2 m siljishlar uchun eng katta deformatsiya 50 yilda bor-yo'g'i 6–29 % ga oshadi, 50 yillik modul bilan kvazielastik hisob esa 125 % o'sishni…
 
 ## Social Sciences
 
-### Journey in the digital era: Exploring doomscrolling, algorithmic literacy, and subjective well-being.
+### Between Religious Norms and Political Rights: Contesting Gendered Barriers to Women's Electoral Participation in Aceh
 
-Nehir Yasan Ak, Tuba LİVBERBER, Tuğba Kamalı Arslantaş · 2027-01-01 · Psychology of Popular Media
+Muhammad Ikhsan Lubis · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
 
-DOI 10.1037/ppm0000644 | openalex | License cc-by
+DOI 10.84079/ijfls.v2i1.36 | openalex | License cc-by
 
-https://avesis.akdeniz.edu.tr/publication/details/5b56dc2b-8284-4102-aa16-6cced4f3ac87/oai/document.pdf
+https://doi.org/10.84079/ijfls.v2i1.36
 
-Engaging in the digital landscape has become an integral part of modern life, offering fulfilling experiences across various domains, from education to health. Yet, as individuals navigate this realm, a relatively new concern has emerged known as doomscrolling, the implications of which remain less understood. In this context, this study aims to investigate the levels of doomscrolling, algorithmic literacy, and subjective well-being (SWB) among higher education students. Additionally, it seeks to explore the factors influencing doomscrolling behavior, such as algorithmic literacy, SWB, daily hours of Internet usage, and Internet use patterns, while also considering gender differences. Employing a correlational research design, the study group consisted of 551 higher education students from various majors in Türkiye. Descriptive results indicate moderate levels of doomscrolling, relatively high algorithmic literacy, and lower SWB among participants. Gender differences in algorithmic literacy were significant, with male students displaying higher levels overall. However, no significant gender difference was observed in doomscrolling behavior. Notably, males reported higher levels…
+Women's electoral participation in religiously governed societies often involves complex negotiations between constitutional rights, religious norms, and gendered political expectations. This article examines the structural and normative barriers confronting women candidates in the 2024 regional elections in Aceh, Indonesia, focusing on the intersection of gender equality, political rights, and freedom of religion or belief (FoRB). Employing a feminist socio-legal approach, the study combines normative analysis of Indonesian constitutional provisions, electoral regulations, human rights instruments, and Aceh's legal framework with qualitative examination of electoral dynamics and women's political experiences. It investigates how religious interpretations, identity-based political mobilisation, and gendered social expectations influence women's opportunities to participate in electoral competition and exercise political agency. The study argues that tensions between religious norms and political rights should not be understood as an inevitable conflict between religion and gender equality. Rather, such tensions are shaped by institutional practices, power relations, and selective…
 
-### Comparison of listening experiences by podcast styles: Monologue versus dialogue.
+### When Victims Are Put on Trial: A Feminist Critique of Victim-Blaming in Judicial Reasoning on Sexual Violence
 
-Jimpei Hitsuwari, Takayoshi Hayashi, Haruki Moriya, Yoichi Ohtake · 2027-01-01 · Psychology of Popular Media
+Ridwan Arifin, Mashaallah Othman Mohamed Al-Zwae, Sergi Fernandez Alejandro, Radha Ranjan · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
 
-DOI 10.1037/ppm0000622 | openalex | License cc-by
+DOI 10.84079/ijfls.v2i1.132 | openalex | License cc-by
 
-https://www.researchsquare.com/article/rs-6217086/latest.pdf
+https://doi.org/10.84079/ijfls.v2i1.132
 
-This study investigates the effects of podcast format (monologue versus dialogue) on listener experience among Japanese participants (N = 296). Despite the growing popularity of dialogue-based podcasts, research comparing podcast formats remains limited. Participants were randomly assigned to listen to either a monologue or dialogue version of an AI-generated podcast discussing psychological research. We hypothesized that dialogue-based podcasts would yield higher impression ratings and better comprehension and that individual differences would moderate format preferences. Contrary to expectations, no significant differences were found in the overall evaluations, including enjoyment, interest, and immersion, between formats. Comprehension results revealed a single advantage of the monologue format: participants showed higher accuracy and confidence in identifying key information. Agreeableness and the need for complexity and novelty positively predicted several evaluation metrics, regardless of the format, while no significant interactions between podcast format and personality traits were observed. Free-response analysis showed predominantly positive reactions to both formats.…
+Judicial reasoning in sexual violence cases is often influenced by gender stereotypes concerning women's sexuality, credibility, consent, and responsibility. This article examines how victim-blaming is reproduced through judicial interpretation and how patriarchal assumptions shape women's access to justice. Employing normative legal research and feminist legal analysis, it examines selected Indonesian court decisions, including the Lubuk Pakam case (2007), Purwodadi District Court Decision No. 37/Pid.B/2020/PN.Pwd., and Pontianak High Court Decision No. 172/PID.SUS/2024/PT PTK. These cases are critically examined alongside the Canadian Supreme Court judgment in R v. Ewanchuk (1999) as a comparative reference on consent and gender stereotypes. Drawing on feminist legal theory and the concept of substantive equality, this study argues that victim-blaming extends beyond individual judicial prejudice, reflecting deeper patriarchal structures embedded in legal reasoning. It further evaluates Indonesia's Supreme Court Regulation No. 3 of 2017 and Law No. 12 of 2022 on Sexual Violence Crimes. The article proposes a feminist framework for gender-responsive judicial reasoning that…
 
-### Democratizing reaction kinetics through machine vision and learning
+### From Gender Mainstreaming to Institutional Accountability: A Feminist Legal Analysis of Gender-Responsive Governance in Indonesia
 
-Mitchell A. Baumer, Liliana C. Gallegos, Dylan M. Anstine, Andrew Kubaney, Jose Emilio Regio, Olexandr Isayev, Stefan Bernhard, Gabe Gomes · 2027-01-01 · Digital Discovery
+Rosa Liliana, Alexander Tristan Louis, Resti Maria · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
 
-DOI 10.1039/d6dd00225k | openalex | License cc-by
+DOI 10.84079/ijfls.v2i1.131 | openalex | License cc-by
 
-https://pubs.rsc.org/dd/article-pdf/doi/10.1039/D6DD00225K/15121057/d6dd00225k.pdf
+https://doi.org/10.84079/ijfls.v2i1.131
 
-A 3D-printed, camera-based reactor reads pH-indicator color changes to measure second-order rate constants in parallel. The 363 amide-coupling rate constants, validated by 19 F NMR, train a two-stage model that predicts reactivity and rate constant.
+Gender mainstreaming has been formally incorporated into Indonesia's public administration and development policies, yet its institutional implementation remains an important challenge for achieving substantive gender equality. The existence of gender-responsive policy commitments does not necessarily ensure their translation into administrative obligations, equitable resource allocation, or accountable public decision-making. This article examines how Indonesian public institutions integrate gender equality into administrative governance and evaluates the legal and institutional mechanisms available to ensure effective implementation. Drawing on feminist administrative law and a socio-legal methodology, the study combines normative analysis of gender equality regulations, administrative policies, and institutional accountability frameworks with comparative case studies of selected national and local government institutions. Empirical data are obtained through policy and budget document analysis, institutional performance assessments, and semi-structured interviews with public officials, gender policy specialists, and civil society representatives. Particular attention is given…
 
-### AUTONOMÍA DE LA CLÁUSULA ARBITRAL Y COMPETENCIA DEL TRIBUNAL ARBITRAL PARA RESOLVER SOBRE SU COMPETENCIA EN EL ARBITRAJE INTERNO URUGUAYO
+### Between Faith and Formal Law: Women's Legal Agency and Gender Justice in Indonesia's Plural Legal System
 
-Santiago Pereira Campos · 2027-01-01 · Revista de Derecho
+Nur Putri Cahyani · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
 
-DOI 10.5281/zenodo.24372620 | openalex | License cc-by
+DOI 10.84079/ijfls.v2i1.130 | openalex | License cc-by
 
-https://revistas.um.edu.uy/index.php/revistaderecho/article/download/1008/1230
+https://doi.org/10.84079/ijfls.v2i1.130
 
-El trabajo analiza la autonomía de la cláusula arbitral y la competencia del tribunal arbitral para resolver sobre su propia competencia en el arbitraje doméstico uruguayo, ámbito en el que no existen normas claras y expresas que regulen la cuestión. Se examinan las hipótesis prácticas en que una de las partes pretende sustraerse del arbitraje pactado y acudir a la justicia estatal, el marco jurídico aplicable, en especial el art. 491 del Código General del Proceso y los tratados ratificados por Uruguay para el arbitraje internacional, y la posición de la doctrina nacional. A continuación, se desarrollan los argumentos que conducen a postular la autonomía de la cláusula arbitral, entre ellos las distintas funciones económicas y jurídicas y la diferente causa de la cláusula y del contrato principal, la solución recogida en el derecho comparado, la integración del vacío legal, la prevalencia del arbitraje en caso de duda, la teoría general de los contratos, la teoría del acto propio y la coherencia del sistema procesal uruguayo. Se concluye que corresponde al tribunal arbitral decidir sobre su propia competencia y sobre la validez o nulidad de la cláusula arbitral y del contrato, y…
+The coexistence of state law, Islamic legal traditions, customary norms, and religious authority creates a complex legal environment for the protection and exercise of women's rights in Indonesia. Although legal pluralism accommodates diverse normative systems, overlapping legal authorities may generate unequal access to justice, particularly for women navigating disputes concerning marriage, divorce, inheritance, and family relations. This article examines how Indonesian women exercise legal agency when negotiating competing normative frameworks and institutional authorities. Adopting a feminist socio-legal methodology, the study combines normative analysis of Indonesian legislation, religious and customary legal frameworks, and selected court decisions with qualitative interviews involving women who have experienced family-related legal disputes, religious court practitioners, legal aid providers, community leaders, and women's rights advocates. Particular attention is given to women's access to legal information, institutional assistance, dispute resolution mechanisms, and effective legal remedies. The analysis explores how economic dependency, social expectations, religious…
 
-### Bibliometric and science mapping analysis of occupational therapy research in Greece (1977–2025)
+### Beyond the Marital Household: Women's Property Rights, Inheritance, and Economic Autonomy under Indonesian Family Law
 
-Anastasia Onoufriou, Ioanna Kargaki, Panagiota Siemou, Konstantinos E. Georgiou, Georgios Kalogirou, Pantelis Pergantis · 2027-01-01 · Brazilian Journal of Science
+Audrey Sophie Purnama, Joan Nathaniel Putra Bagaskara · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
 
-DOI 10.14295/bjs.v6i1.931 | openalex | License cc-by
+DOI 10.84079/ijfls.v2i1.129 | openalex | License cc-by
 
-https://periodicos.cerradopub.com.br/bjs/article/download/931/700
+https://doi.org/10.84079/ijfls.v2i1.129
 
-Occupational therapy research in Greece has developed gradually, yet its scientific output, impact, collaboration patterns, and thematic orientation have not previously been examined systematically. This study aimed to provide the first comprehensive bibliometric analysis and science mapping of occupational therapy research produced by academic staff affiliated with Greek higher education institutions. A bibliometric and science-mapping analysis was conducted, with the identification and selection of publications reported in accordance with the PRISMA 2020 framework. PubMed, Scopus, and Google Scholar were searched for peer-reviewed publications produced between 1977 and 2025 by academic staff affiliated with the three Greek university departments offering undergraduate occupational therapy programmes. Study selection was managed through Covidence, while publication trends, journal rankings, citation performance, keyword co-occurrence, thematic clusters, and co-authorship networks were examined. VOSviewer was used for science mapping and network visualization. Of the 429 records identified, 55 peer-reviewed articles met the eligibility criteria. Research output remained limited…
+Legal recognition of equality within marriage does not necessarily ensure women's equal control over family assets or economic security following divorce. In Indonesia, the regulation of marital property and inheritance operates within a complex legal landscape shaped by national legislation, religious legal traditions, and customary practices. This article examines how Indonesian family law recognises and protects women's economic rights during marriage, marital dissolution, and inheritance distribution. Employing a feminist socio-legal methodology, the study combines normative analysis of marriage and inheritance regulations, selected judicial decisions, and qualitative interviews with family law practitioners, judges, mediators, and women who have experienced marital property or inheritance disputes. Particular attention is given to the distribution of marital assets, recognition of unpaid domestic and care work, women's inheritance entitlements, and barriers to accessing legal remedies. The analysis investigates whether formally recognised property rights translate into substantive economic autonomy in practice. It further explores how religious interpretations, customary…
 
-### ARBITRAGEM NAS RELAÇÕES DE CONSUMO: AGRIDE, OU NÃO, A PROTEÇÃO ESPECIAL CONCEDIDA AO CONSUMIDOR?
+### CENÁRIOS DE CAPTURA DE MAIS-VALIA FUNDIÁRIA URBANA NO ENTORNO DE ESTAÇÕES DO METRÔ DE SALVADOR
 
-Feliciano Alcides Dias, Andrei Duwe · 2027-01-01 · Revista Jurídica (FURB)
+José Lázaro de Carvalho Santos, Juan Pedro Moreno Delgado, Vagner Santana Brandão, André Luís dos Santos, Abne da Silva Dias · 2027-01-02 · Revista Tópicos
 
-DOI 10.5281/zenodo.24372587 | openalex | License unknown
+DOI 10.70773/revistatopicos/798740782 | openalex | License cc-by
 
-https://ojsrevista.furb.br/ojs/index.php/juridica/article/download/5038/3150
+https://doi.org/10.70773/revistatopicos/798740782
 
-Abstract unavailable.
+Nesta pesquisa, busca-se instrumentalizar formas de criar e demonstrar mecanismos voltados à recuperação da mais-valia fundiária urbana, produzida na diferenciação espacial do território: sejam diante de infraestruturas, ou de conexões, ou outros fatores presentes na estruturação do espaço urbano, principalmente, no entorno das estações de metrô, que é foco deste trabalho. É realizado um estudo com simulação quantitativa, uma estimativa de captura de mais-valia fundiária urbana como uma estratégia explorada para expandir o potencial de recursos, para financiar o desenvolvimento urbano. É realizado um estudo no município de Salvador-Ba. Traz uma contribuição de forma crítica a mais-valia fundiária urbana e a aplicação de instrumentos da política urbana e, a abordagem DOT - Desenvolvimento Orientado ao Transporte, numa visão integrada de planejamento de transporte e uso do solo urbano, com enfoque a situações que ocorrem em tais áreas, potencialmente valorizadas diante da aplicação de investimentos, predominantemente, públicos. Utiliza-se análise espacial a partir de dados sobre as características dos imóveis, localizados no entorno de 800m das estações de metrô que segundo a tese…
 
-### Unveiling prevalence, persistence, and sources of fundamental chemical misconceptions among high school students using a four-tier diagnostic instrument
+### Dari Pengecualian Menjadi Kebiasaan: Dispensasi Kawin sebagai Instrumen Normalisasi Perkawinan Anak di Pengadilan Agama Tilamuta
 
-Ayalew Temesgen Eticha, Endale Teju, Kassu Biratu Bedassa, Daniel Deneke, Sisay Wondimu, Kasahun Ejigu, Teshome Bekele, Chala Takala et al. · 2027-01-01 · Chemistry Education Research and Practice
+Revalina Mopangga, Nur Mohamad Kasim, Sri Nanang Meiske Kamba · 2027-01-02 · Jurnal Hukum Sosial dan Humaniora (JHUSUM)
 
-DOI 10.1039/d6rp00134c | openalex | License cc-by-nc
+DOI 10.67755/jhusum.v2i1.379 | openalex | License cc-by-sa
 
-https://doi.org/10.1039/d6rp00134c
-
-Abstract unavailable.
-
-### Why Ferguson’s meta-analysis should not be used to inform debates on social media’s impact on depression and anxiety: Commentary on Ferguson (2024).
-
-Zachary M Rausch, Jonathan Haidt · 2027-01-01 · Psychology of Popular Media
-
-DOI 10.1037/ppm0000662 | openalex | License unknown
-
-https://doi.org/10.2139/ssrn.5224958
+https://ejournal.darulfaizin.or.id/index.php/jhusum/article/download/379/677
 
 Abstract unavailable.
 
-### Legal Foundations of the Prosecutor’s Mandate and Priority Areas of Action Across Different Domains of Public Rights
+### Perlindungan Hukum bagi Konsumen atas Barang Tidak Sesuai Pesanan dalam Transaksi E-Commerce Berdasarkan UUPK
 
-Saeid Dousti Nejad, Ali Najafi Tavana, Mohammad Jafar Saed · 2027-01-01 · Journal of Historical Research, Law and Policy
+Muh Albi Chaira, Andi Rifki Adam · 2027-01-02 · Jurnal Hukum Sosial dan Humaniora (JHUSUM)
 
-DOI 10.61838/jhrlp.395 | openalex | License cc-by-nc
+DOI 10.67755/jhusum.v2i1.230 | openalex | License cc-by-sa
 
-https://jhrlp.com/index.php/jhrlp/article/download/395/376
-
-Abstract unavailable.
-
-### A Comparative Analysis of the Principles and Rules Governing Bankruptcy Proceedings in Iranian and English Law, with Emphasis on the Effectiveness of Creditor-Protection Mechanisms
-
-Roya Abbasi, Hassan Paktinat, Ali Radan Jebeli · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.315 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/315/312
+https://ejournal.darulfaizin.or.id/index.php/jhusum/article/download/230/672
 
 Abstract unavailable.
 
-### Political Thought toward Islamic Unity after the Fall of the Ottoman Caliphate in the First Half of the Twentieth Century
+### Menegakkan Rule Of Ethics dalam Negara Hukum: Urgensi Pembentukan Mahkamah Etik dalam Sistem Hukum Indonesia
 
-Rahman Rahimi Sokeh Raouani, Seyed Ebrahim Mousavi · 2027-01-01 · Journal of Historical Research, Law and Policy
+Risman Setiawan · 2027-01-02 · Jurnal Ilmu Sosial dan Humaniora
 
-DOI 10.61838/jhrlp.278 | openalex | License cc-by-nc
+DOI 10.63822/jisoh.v3i1.6456 | openalex | License cc-by-nc-sa
 
-https://jhrlp.com/index.php/jhrlp/article/download/278/269
-
-Abstract unavailable.
-
-### The Function of Standardized Contracts in Ensuring Transparency and Legal Security in Immovable Property Transactions (A Critical Analysis)
-
-Mostafa Sarkheil, Hojjatollah Ebrahimian, Mohammad Ali Kafaeifar · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.275 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/275/233
+https://indojurnal.com/index.php/jisoh/article/view/6456
 
 Abstract unavailable.
 
-### Feasibility Analysis of the Acceptance of Punitive Damages in the Iranian Civil Liability System with Emphasis on the Deterrent Function
+### Smart Sequencing of Social Media Microlearning for Higher Education: A Transparent Constraint-Based Algorithm
 
-Kourosh Shafiei, Shokrollah Nikvand, Abdolali Mohammadi · 2027-01-01 · Journal of Historical Research, Law and Policy
+Serap Uğur · 2027-01-02 · Perfect: Journal of Smart Algorithms
 
-DOI 10.61838/jhrlp.263 | openalex | License cc-by-nc
+DOI 10.62671/perfect.v4i1.339 | openalex | License cc-by-nc
 
-https://jhrlp.com/index.php/jhrlp/article/download/263/221
-
-Abstract unavailable.
-
-### TRATAMENTO DO CONFLITO JURÍDICO FAMILIAR E O NOVO CÓDIGO DE PROCESSO CIVIL: CONTRIBUIÇÕES DOS CONHECIMENTOS DISCIPLINARES PARA AS OPERAÇÕES DO DIREITO
-
-Leonel Severo Rocha, Giselle Marie Krepsky, Daniela De Souza e Silva · 2027-01-01 · Revista Jurídica (FURB)
-
-DOI 10.5281/zenodo.24372616 | openalex | License unknown
-
-https://ojsrevista.furb.br/ojs/index.php/juridica/article/download/5144/3215
+https://journal.dcircle.org/index.php/perfect/article/download/339/259
 
 Abstract unavailable.
 
-### The evolutionary functions of imaginative-narrative simulation and how they may contribute to psychological well-being.
+### Nostalgia and migration: Translocal habitability of Sinaloan families with relatives in the USA
 
-Valerie van Mulukom, Mathias Clasen · 2027-01-01 · Evolutionary Behavioral Sciences
+Yobana Carolina Tirado Mendoza, Victor Manuel Martínez García, Yennifer Díaz Romero, Pedro Antonio Valdez Lizarraga, Jose de Jesus Reyes Machain, Manuel Iván Tostado Ramírez · 2027-01-02 · SAP Southern Studies
 
-DOI 10.1037/ebs0000397 | openalex | License other-oa
+DOI 10.62486/ss2027110 | openalex | License cc-by
 
-https://pure.au.dk/ws/files/476878636/The_Evolutionary_Functions_of_Imaginative-Narrativ.pdf
+https://southam.pub/journals/article/ss2027110.pdf
 
-Abstract unavailable.
+The migration of a relative to the United States transforms the experience of home for those who remain in the place of origin, yet this translocal habitability is rarely measured. Using the preliminary data cut from the pilot survey of project FZ-HAB-0026 on the Factoriza UAS platform, this study described the initial behaviour of a fifteen-item scale with three dimensions, Bond with the home at a distance, Longing for the migrant relative and Attachment to the family dwelling, among Sinaloan families with relatives in the United States. With a cross-sectional design, 12 cases out of a target of 100 were analysed while data collection remained open. Descriptive statistics, Cronbach’s alpha, McDonald’s omega total and Spearman correlations between dimensions were estimated, and an exploratory factor analysis was attempted. Internal consistency was acceptable for Attachment to the dwelling (α = .719), moderate for Longing (α = .566) and negative for Bond with the home (α = -.948); in all three dimensions, the reverse-worded item did not covary with the rest. The factor analysis was not interpretable because the sample had fewer cases than items, and no correlation between…
+
+### HUBUNGAN SELF-EFFICACY MATEMATIS DAN INTENSITAS PENGGUNAAN CHATBOT AI DENGAN HASIL BELAJAR MATEMATIKA PADA SISWA SMA
+
+Mohammad Fahthul Aziz, Komang Destiana Pratiwi, Erninda Ruanti, Sugiharto Sugiharto, Emy Artuti · 2027-01-02 · FAGURU: Jurnal Ilmiah Mahasiswa Keguruan
+
+DOI 10.57094/faguru.v6i1.6276 | openalex | License cc-by
+
+https://jurnal.uniraya.ac.id/index.php/faguru/article/download/6276/2220
+
+Penelitian ini bertujuan mengetahui hubungan self-efficacy matematis dan intensitas penggunaan chatbot AI dengan hasil belajar matematika secara parsial maupun simultan. Penelitian kuantitatif korelasional ini menggunakan sampel sebanyak 52 siswa kelas X MA Darul Ulum Palangka Raya. Instrumen mencakup angket self-efficacy matematis sebanyak 16 butir dan angket intensitas penggunaan chatbot AI sebanyak 25 butir item yang disebarkan melalui google form, serta tes uraian sebanyak 5 butir. Analisis menggunakan statistik deskriptif, Kolmogorov-Smirnov, Rank Spearman, dan korelasi berganda berbantuan perangkat lunak minitab 21. Berdasarkan hasil analisis, tidak ditemukan adanya hubungan signifikan secara parsial yakni, self-efficacy matematis dan hasil belajar matematika dengan rs = 0,052 dan p-value = 0,716, intensitas penggunaan chatbot AI dan hasil belajar matematika dengan rs = 0,158 dan p-value = 0,263, maupun secara simultan dengan R = 0,163 dan p-value = 0,516. Dari hasil analisis, pembelajaran disarankan mengintegrasikan soal non rutin serta meningkatkan kualitas interaksi dengan chatbot AI secara efektif.
+
+### ANALISIS KEDISIPLINAN SISWA DI SMK NEGERI 1 TOMA
+
+Roswita Riawaty Duha · 2027-01-02 · FAGURU: Jurnal Ilmiah Mahasiswa Keguruan
+
+DOI 10.57094/faguru.v6i1.2101 | openalex | License cc-by
+
+https://jurnal.uniraya.ac.id/index.php/faguru/article/download/2101/2221
+
+The background of this study is student discipline. The purpose of this study is 1) to determine the discipline of students at SMK Negeri 1 Toma. This type of research is qualitative research using a descriptive approach. The subjects in this study were PPKn teachers and students. Data collection techniques using 1) Observation Techniques, 2) Interview Techniques, 3) Documentation Techniques. Data analysis techniques using 1) Data Reduction, 2) Data Display, 3) Coclusion Drawing. The results of this study indicate that student discipline at SMK Negeri 1 Toma includes learning discipline including the ability to manage time, prioritize tasks, and follow lessons diligently. Time discipline is the ability to use time effectively and efficiently. Attitude discipline is the awareness to act in accordance with applicable rules and values. SMK Negeri 1 Toma has succeeded in implementing student discipline well. This can be seen from the implementation of clear and consistent rules, as well as student awareness of the importance of discipline. Good discipline affects student learning achievement and the formation of responsible student character. Based on the conclusion, the suggestion…
+
+### PERAN GURU PPKn DALAM MENINGKATKAN NILAI MORAL SISWA DI KELAS VIII SMP NEGERI 3 SATU ATAP ARAMO
+
+Kiliami Laia · 2027-01-02 · FAGURU: Jurnal Ilmiah Mahasiswa Keguruan
+
+DOI 10.57094/faguru.v6i1.2091 | openalex | License cc-by
+
+https://jurnal.uniraya.ac.id/index.php/faguru/article/download/2091/2219
+
+Penelitian ini bertujuan untuk mengetahui dan mendeskripsikan peran guru PPKn dalam meningkatkan nilai moral siswa di kelas VIII SMP Negeri 3 Satu Atap Aramo, untuk mengetahui dan mendeskripsikan nilai moral siswa di kelas VIII SMP Negeri 3 Satu Atap Aramo. Jenis penelitian ini adalah penelitian kualitatif. Subjek dalam penelitian ini adalah siswa kelas VIII tahun pelajaran 2023/2024 sebanyak 21 siswa. Hasil penelitian menunjukkan bahwa 1) Peran guru PPKn dalam meningkatkan nilai moral siswa yaitu sebagai pendidik, pengajar, pembimbing, dan motivator di mana guru sudah berperan dengan baik dalam meningkatkan nilai moral siswa, hal ini di tandai dengan adanya perubahan tingkah laku siswa kearah yang lebih baik, kemudian dalam pelaksanaan penanaman, guru memberikan pemahaman-pemahaman yang positif kepada siswa. 2) Nilai moral yang diberikan bapak/ibu guru kepada siswa SMP Negeri 3 Satu Atap Aramo yaitu nilai-nilai moral saling menghargai, bersikap jujur, saling menghormati, bersikap rendah hati, dan bertanggung jawab dalam tugas. Maka dapat disimpulkan bahwa guru PPKn berperan dalam meningkatkan nilai moral siswa di kelas VIII SMP Negeri 3 Satu Atap Aramo. Saran yang diajukan…
+
+### INGLIZ TILINI ÖQITIŞDA EXTENSIVE VIEWING TEXNOLOGIYASI ASOSIDA ÖQUVÇILARNING TINGLAB TUŞUNIŞ VA LEKSIK KÖNIKMALARINI RIVOJLANTIRIŞ
+
+Gulbaxor Zaripova, El'gul Hakimovna Xudoynazarova, Eldona Sanjar Qizi Sobirjonova · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25794340 | openalex | License cc-by
+
+https://zenodo.org/records/25794341/files/INGLIZ-TILINI-%C3%96QITI%C5%9EDA-EXTENSIVE-VIEWING-TEXNOLOGIYASI-ASOSIDA-%C3%96QUV%C3%87ILARNING-TIN.pdf
+
+Mazkur maqolada ingliz tilini öqitiş jarayonida Extensive Viewing (keng qamrovli tomoşa qiliş) texnologiyasidan foydalaniş orqali öquvçilarning tinglab tuşuniş va leksik könikmalarini rivojlantirişning nazariy hamda amaliy jihatlari yoritilgan. Xususan, autentik videomateriallar, qisqa metrajli filmlar, multfilmlar, ta'limiy videolar va boşqa audiovizual resurslardan samarali foydalanişning pedagogik imkoniyatlari tahlil qilingan. Extensive Viewing texnologiyasining öquvçilarda ingliz tilidagi nutqni tabiiy tezlikda anglaş, söz va iboralarni kontekst asosida özlaştiriş, luğat boyligini kengaytiriş hamda kommunikativ kompetensiyani rivojlantirişdagi ahamiyati asoslab berilgan. Şuningdek, videomateriallarni tanlaş, ularni dars jarayoniga integratsiya qiliş va tomoşa qilişdan oldingi, tomoşa jarayonidagi hamda undan keyingi topşiriqlarni taşkil etiş böyiça metodik yondaşuvlar körib çiqilgan. Maqolada Extensive Viewing texnologiyasini ingliz tili darslariga tatbiq etiş yuzasidan ilmiy-metodik tavsiyalar işlab çiqilgan.

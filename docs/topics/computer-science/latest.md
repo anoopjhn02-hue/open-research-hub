@@ -1,5 +1,45 @@
 # Computer Science
 
+### New Model for Analyzing Network Attacks to Protect Educational System Networks
+
+Hayder Adnan Al Jasim, Karrar Falah Al-Tayyar · 2027-01-02 · Perfect: Journal of Smart Algorithms
+
+DOI 10.62671/perfect.v4i1.335 | openalex | License cc-by-nc
+
+https://journal.dcircle.org/index.php/perfect/article/download/335/257
+
+Abstract unavailable.
+
+### Pengembangan Purwarupa Asistif Pengenalan Rupiah Berbasis Video Menggunakan YOLOv8n dan EfficientNet-B0 bagi Pengguna Low Vision
+
+Budi Nur Rahman, Rini Nuraini · 2027-01-02 · SITEKNIK: Sistem Informasi, Teknik dan Teknologi Terapan
+
+DOI 10.5281/zenodo.25725446 | openalex | License cc-by
+
+https://rampublisher.com/index.php/SITEKNIK/article/view/322
+
+Penyandang low vision kesulitan membedakan tujuh pecahan Rupiah TE 2022 dalam kondisi genggam. Penelitian ini mengembangkan dan mengevaluasi purwarupa asistif berbasis video pada Flask yang memadukan detektor ROI YOLOv8n beku dan pengklasifikasi EfficientNet-B0 Rect-384, dilengkapi koreksi orientasi otomatis, quality gate, penstabil temporal Exponential Moving Average (EMA), serta suara Bahasa Indonesia luring. Evaluasi terkendali memakai 2.678 citra valid (63 uji statis terkunci) dan 13 video ponsel pintar (1.909 frame) pada tiga konfigurasi Tahap-2 (baseline bawaan Flask, exp_ext_ep2, exp_ext_ep2_calibrated). Pada 63 sampel statis, arsitektur dua tahap meraih akurasi 100,00% (Macro F1 1,0000; 82,54% tanpa rotasi) dengan sampel per kelas terbatas (3 citra untuk Rp10.000 dan Rp20.000). Pada video prarekaman, exp_ext_ep2_calibrated mencatat 0,00% konfirmasi salah dan nol audio salah, dengan konsekuensi abstensi 100,00% pada stres ekstrem dan waktu tunggu 5,5–15,8 detik. Secara terpisah, dua sesi live webcam eksploratif PyTorch FP32 (Rp10.000, Rp100.000) meraih 100,00% selective accuracy (1,79–2,34 FPS), sedangkan tujuh sesi live Hybrid FP32 pasca pembaruan stabilisasi Tahap-1 (655…
+
+### Taxonomy and Comparative Analysis of Dual-Use Offensive AI Frameworks: A Case Study of ARTEX, CyberStrikeAI, PentAGI, HexStrike AI, and RedAmon
+
+Tri Yusnanto, Fatkhurrochman Fatkhurrochman, Muhammad Abdul Muin · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.2151 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.2151
+
+The emergence of autonomous, AI-powered offensive security frameworks has significantly reshaped the cyber threat landscape since mid-2026. Among the most prominent is ARTEX, an open-source command-and-control (C2) platform linked to attacks on global financial institutions, including incidents affecting the Binance ecosystem and several South Korean banks. Despite growing concern, systematic comparisons of these emerging tools remain scarce, leaving defenders without a consistent framework for understanding how they differ in capability and risk. This study develops a comparative taxonomy of five AI-driven offensive frameworks most frequently reported operating alongside one another in real-world incidents: ARTEX, CyberStrikeAI, PentAGI, HexStrike AI, and RedAmon. Drawing on publicly available source repositories, technical documentation, and threat intelligence reports, the analysis examines five key dimensions: system architecture, level of autonomy, large language model (LLM) integration mechanisms, distribution model, and documented threat level. The findings show that the five frameworks can be grouped into three functional classes: fully autonomous C2 platforms (ARTEX,…
+
+### Analysis of Elementary School Students' Reading Ability Using K-Means and Decision Tree Algorithms
+
+Novhirtamely Kahar, Sukma Puspitorini, Irma Suana, Fery Purnama, Lailyn Puad, Hikmatul Ilmi · 2027-01-02 · International Journal of Engineering, Science and Information Technology
+
+DOI 10.52088/ijesty.v7i1.1978 | openalex | License cc-by
+
+https://doi.org/10.52088/ijesty.v7i1.1978
+
+Reading ability is a fundamental skill for elementary school students because it supports their understanding of learning materials. However, differences in reading performance are not always identified objectively through manual assessment. This study analyses students' reading abilities using K-Means clustering and Decision Tree classification based on reading speed and comprehension. The dataset comprised 100 elementary school students. Data processing was conducted using RapidMiner, while Python was used to develop the assessment system. K-Means grouped students into three categories: low, medium, and high reading ability. These cluster assignments were then used as class labels to train an interpretable Decision Tree model. The results identified 33 students in the low category, 30 in the medium category, and 37 in the high category. The manuscript reports a Silhouette Score of 0.4815, indicating some separation among the clusters; this value should be retained only if supported by a documented calculation procedure and software output. A comparison with parent questionnaire assessments, involving 47 respondents, yielded 39 matching records, corresponding to 82.98%…
+
 ### Feynman–Kac-flow: inference steering of conditional flow matching to an energy-tilted posterior
 
 Konstantin Mark, Leonard Galustian, Maximilian P.-P. Kovar, Esther Heid · 2027-01-01 · Digital Discovery
@@ -80,16 +120,6 @@ http://dx.doi.org/10.5705/ss.202024.0213
 
 Abstract unavailable.
 
-### Empirical Risk Minimization for Losses without Variance
-
-Guanhua Fang, Ping Li, Gennady Samorodnitsky · 2027-01-01 · Statistica Sinica
-
-DOI 10.5705/ss.202023.0329 | openalex | License unknown
-
-https://doi.org/10.5705/ss.202023.0329
-
-Abstract unavailable.
-
 ### Addressing Label Noise in Causation Classification via Kernel Embeddings
 
 Pingbo Hu, Grace Y. Yi · 2027-01-01 · Statistica Sinica
@@ -120,6 +150,16 @@ https://jhrlp.com/index.php/jhrlp/article/download/389/371
 
 Abstract unavailable.
 
+### Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review
+
+Ehsan Abedini, Mohsen Nickray, Amir Jalaly Bidgoly · 2027-01-01 · International Journal of Engineering
+
+DOI 10.5829/ije.2027.40.03c.17 | openalex | License cc-by
+
+https://www.ije.ir/article_244843_5b6e22532af7c5bb9b301d8bdf809e31.pdf
+
+Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, their adaptability to dynamic and complex network environments remains limited. Reinforcement learning (RL) offers a promising solution due to its adaptive, data-driven nature and ability to optimize performance through interaction with the environment. This study presents a comprehensive survey of RL-based congestion control algorithms, categorizing and comparing existing research across four key dimensions: 1. the RL algorithms used (e.g., Q-learning, Deep RL, POMDP); 2. the parameters defined as state, action, and reward; 3. the simulation platforms employed (e.g., NS-3, Pantheon, Mininet); and 4. performance outcomes. The analysis highlights dominant trends in algorithm selection, parameter usage, and implementation environments. Our findings confirm that RL-based approaches often outperform traditional methods in terms of throughput, delay, fairness, and adaptability. Finally, we outline the current research gaps and propose directions for…
+
 ### Scalable Community-Enriched Graph Representation Learning for Group-Level Anomaly Detection in Financial Transactions
 
 Zahra Nourollah, Mohsen Rezvani, Mahsa Zahedi · 2027-01-01 · International Journal of Engineering
@@ -129,6 +169,16 @@ DOI 10.5829/ije.2027.40.03c.10 | openalex | License cc-by
 https://www.ije.ir/article_244501_3a7d2b9ced875bc18af66a56be41a325.pdf
 
 Identifying suspicious subnetworks in financial transaction systems is crucial for preventing fraud and mitigating institutional risks. However, detecting organized illicit activities remains challenging because of evolving network structures and sophisticated concealment strategies that intentionally obscure connectivity to bypass topology-driven detection. This study presents FinCEG-Net, a scalable framework for group-level anomaly detection. It comprises three stages: (1) Transaction Graph Construction, modeling monetary flows as a directed attributed graph; (2) Community-Enriched Graph Representation Learning, where graph representation learning is employed to estimate semantic edge affinities that guide community structuring. This process enables the discovery of latent illicit structures, which are groups that are topologically sparse yet behaviorally cohesive, thereby mitigating structural bias in density-driven clustering. The representation is further enriched through an Institution-Enriched Group Graph (IEGG), which integrates interbank relationships to enhance cross-institution information propagation. (3) Suspicious Subnetwork Detection, where a supervised classifier…
+
+### Empirical Risk Minimization for Losses without Variance
+
+Guanhua Fang, Ping Li, Gennady Samorodnitsky · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0329 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0329
+
+Abstract unavailable.
 
 ### Bayesian Inference of Spatially Varying Correlations via the Thresholded Correlation Gaussian Process
 
@@ -330,16 +380,6 @@ https://uet.edu.al/jus-justicia/wp-content/uploads/2026/10/From-Authorship-to-Ac
 
 Abstract unavailable.
 
-### No Species Is an Island, Entire of Itself: Genetic Speciation Algorithm with Interplay among Species
-
-Vasilii A. Gromov, Majid Sohrabi, A. M. Fathollahi-Fard · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.05b.13 | openalex | License cc-by
-
-https://www.ije.ir/article_245399_a1043295b9b79be96bd90d347185e177.pdf
-
-This paper, with a particular emphasis on Genetic Algorithm (GA), proposes a novel approach that integrates clustering mechanisms, predator-prey dynamics, and a distinctive selection strategy for generating subsequent populations. The proposed evolutionary algorithm, referred to as Genetic Speciation Algorithm with Interplay Among Species (GSAIS), is comprehensively evaluated against several variants of GAs as well as a set of widely adopted state-of-the-art optimization algorithms, recognized among the top-performing winners of recent Congress on Evolutionary Computation (CEC) competitions. This thorough comparative study is performed using the most well-established benchmark functions, covering unimodal, multimodal, hybrid, and composition optimization landscapes. The experiments are conducted on medium-, and large-scale problem instances to evaluate the robustness, scalability, convergence behavior, and solution quality of GSAIS across diverse optimization scenarios. The GSAIS achieved rank 2nd, and 1st against the competitors in medium- and large- scale benchmark problems, respectively based on the Friedman Test with receiving 40.3% of top ranking along all instances based on…
-
 ### Optimizing Cooling Mode Switchovers in Green Data Centers via a SC Metric and TRNSYS-PSO Simulation
 
 Yanhui Geng · 2027-01-01 · International Journal of Engineering
@@ -349,16 +389,6 @@ DOI 10.5829/ije.2027.40.04a.16 | openalex | License cc-by
 https://www.ije.ir/article_244487_c1e015d581d2ee7e24dd8427d0dd2015.pdf
 
 Driven by the demand for green and efficient data center cooling, this study develops a rack-level rear-door heat pipe (RDHP) cooling system and proposes a comprehensive metric SC by integrating Power Usage Effectiveness (PUE), Water Usage Effectiveness (WUE), Carbon Usage Effectiveness (CUE), and scoring components from the Chinese green data center standard GB/T 44989-2024. Optimizing the switchover between free, hybrid, and mechanical cooling modes is critical for improving the energy efficiency and reducing the carbon footprint of data centers. A delimiting temperature (Tdelimit) of 17°C was established to optimally balance enhanced free cooling utilization with operational safety, ensuring server inlet temperatures remained within the limits. The switchover temperatures were optimized for four climatically diverse Chinese cities using TRNSYS simulations coupled with the GenOpt tool and a Particle Swarm Optimization algorithm. Results show that SC-oriented optimization effectively prolongs free cooling duration, reduces PUE, WUE, and CUE simultaneously, and outperforms empirical temperature settings. Also, the SC metric presents higher sensitivity than single indicators,…
-
-### Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review
-
-Ehsan Abedini, Mohsen Nickray, Amir Jalaly Bidgoly · 2027-01-01 · International Journal of Engineering
-
-DOI 10.5829/ije.2027.40.03c.17 | openalex | License cc-by
-
-https://www.ije.ir/article_244843_5b6e22532af7c5bb9b301d8bdf809e31.pdf
-
-Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, their adaptability to dynamic and complex network environments remains limited. Reinforcement learning (RL) offers a promising solution due to its adaptive, data-driven nature and ability to optimize performance through interaction with the environment. This study presents a comprehensive survey of RL-based congestion control algorithms, categorizing and comparing existing research across four key dimensions: 1. the RL algorithms used (e.g., Q-learning, Deep RL, POMDP); 2. the parameters defined as state, action, and reward; 3. the simulation platforms employed (e.g., NS-3, Pantheon, Mininet); and 4. performance outcomes. The analysis highlights dominant trends in algorithm selection, parameter usage, and implementation environments. Our findings confirm that RL-based approaches often outperform traditional methods in terms of throughput, delay, fairness, and adaptability. Finally, we outline the current research gaps and propose directions for…
 
 ### Deployment of Deep Learning for Monitoring Size Distribution of Concrete Aggregates
 
@@ -547,16 +577,6 @@ Xuan Wu, Peng Wang, Yafei Song, Deyang Tian, Keyang Huang, Xiaodan Wang · 2027-
 DOI 10.32604/cmc.2026.091625 | openalex | License unknown
 
 https://www.techscience.com/files/onlinefirst/2026/10.19/TSP_CMC_91625/TSP_CMC_91625.pdf
-
-Abstract unavailable.
-
-### MvPatRec: Viewpoint-Aware Collaborative Attention via Textual Prompt for Multi-View Patent Recognition
-
-Longlong Jia, Fei Wang, Jianjun Chen, Dongsheng Wang · 2027-01-01 · Computers, Materials &amp; Continua
-
-DOI 10.32604/cmc.2026.091006 | openalex | License unknown
-
-https://www.techscience.com/cmc/online/detail/28754/TSP_CMC_91006.pdf
 
 Abstract unavailable.
 
@@ -920,16 +940,6 @@ https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_CMC_86939/TSP_CMC_8
 
 Abstract unavailable.
 
-### Knowledge Graph Construction from Science Educational Text Passages Using LearnGraph-AI-Based Deep Language Models
-
-Ayman Ahmad Alghamdi · 2027-01-01 · Computers, Materials &amp; Continua
-
-DOI 10.32604/cmc.2026.085656 | openalex | License unknown
-
-https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_85656/TSP_CMC_85656.pdf
-
-Abstract unavailable.
-
 ### A Robust RGB Image Encryption Scheme via 3D Henon Map and DNA-Based Techniques
 
 Mahwish Bano, Umair Habib, Hela Elmannai, Mohammed Alkhowaiter, Insaf Ullah · 2027-01-01 · Computers, Materials &amp; Continua
@@ -957,16 +967,6 @@ Wen‐Yen Lin, Ting-Feng Ho · 2027-01-01 · Computers, Materials &amp; Continua
 DOI 10.32604/cmc.2026.083113 | openalex | License unknown
 
 https://www.techscience.com/files/onlinefirst/2026/10.21/TSP_CMC_83113/TSP_CMC_83113.pdf
-
-Abstract unavailable.
-
-### Performance-Centric Optimization of Human-Computer Interaction Systems Using Migrant Trainer Algorithm for Enhanced User Experience
-
-Asma Aldrees, Majed Alsanea, Vladimir Simic, Mohd Anjum, Sana Shahab, Dragan Pamucar · 2027-01-01 · Computers, Materials &amp; Continua
-
-DOI 10.32604/cmc.2026.083111 | openalex | License unknown
-
-https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_83111/TSP_CMC_83111.pdf
 
 Abstract unavailable.
 

@@ -1,5 +1,15 @@
 # Physics Math
 
+### Penerapan Konsep Fungsi Linear dalam Menganalisis Pengeluaran Kuota Internet Masyarakat Aceh Utara
+
+Syariful Anam Bil Qisthy, Haris Mukti Siregar, M. Alfikri Shidiq, Muhammad Al Musawwir, M. Qiran Maimun, Bagas Tri Anugrah · 2027-01-02 · Jejak digital: Jurnal Ilmiah Multidisiplin
+
+DOI 10.63822/jejakdigital.v3i1.6468 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jejakdigital/article/view/6468
+
+Abstract unavailable.
+
 ### On putative self-similarity for incompressible 3D Euler
 
 Peter Constantin, Mihaela Ignatova, Vlad C. Vicol · 2027-01-01 · Courant Journal of Pure and Applied Mathematics
@@ -90,6 +100,16 @@ https://doi.org/10.5705/ss.202024.0002
 
 Abstract unavailable.
 
+### EOM-fpCCSD: an accurate alternative to EOM-CCSD for doubly excited and charge-transfer states
+
+Katharina Bogusławski, Paweł Tecmer · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00062b | openalex | License cc-by
+
+https://arxiv.org/pdf/2604.13009
+
+We introduce a new equation-of-motion coupled-cluster method based on a pair coupled-cluster doubles (pCCD) reference, termed frozen-pair EOM-CCSD (EOM-fpCCSD). This approach combines the computational efficiency of the pCCD ansatz with a dynamical correlation correction, enabling a reliable description of electronically excited states within the EOM framework. The method has been implemented in the open-source PyBEST software package. Its performance is systematically benchmarked against standard EOM-CCSD and its pair-tailored variant (EOM-ptCCSD), using both canonical Hartree-Fock and pCCD natural orbitals. For charge-transfer (CT) excitations taken from the QUEST database, EOM-fpCCSD yields excitation energies very close to those of EOM-CCSD, outperforming EOM-ptCCSD, as well as to the theoretical best estimates (TBEs). Working within the localized pCCD natural orbital basis allows us to determine the directed CT character, which quantifies the directed charge flow from one molecular domain to another. Numerical results show that EOM-fpCCSD, EOM-CCSD, and EOM-ptCCSD provide nearly identical descriptions of the directed CT character, despite changes in excitation energies. The…
+
 ### Semi-supervised Regression Analysis with Model Misspecification and High-dimensional Data
 
 Ye Tian, Peng Wu, Zhiqiang Tan · 2027-01-01 · Statistica Sinica
@@ -109,16 +129,6 @@ DOI 10.14231/ag-2027-001 | openalex | License cc-by
 https://doi.org/10.14231/ag-2027-001
 
 We study the Virasoro constraints for moduli spaces of representations of quivers with relations by Joyce's vertex algebras. Using the framed Virasoro constraints, we construct a representation of half of the Virasoro algebra on the cohomology of moduli stacks of quiver representations under a smoothness assumption. By exploiting the non-commutative nature of the Virasoro operators, we apply our theory for quivers to del Pezzo surfaces using exceptional collections. In particular, the Virasoro constraints and representations are proven for moduli of sheaves on P 2 , P 1 × P 1 and Bl pt (P 2 ). Lastly, we unravel the Virasoro constraints for Grassmannians in terms of symmetric polynomials and Hecke operators.
-
-### EOM-fpCCSD: an accurate alternative to EOM-CCSD for doubly excited and charge-transfer states
-
-Katharina Bogusławski, Paweł Tecmer · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00062b | openalex | License cc-by
-
-https://arxiv.org/pdf/2604.13009
-
-We introduce a new equation-of-motion coupled-cluster method based on a pair coupled-cluster doubles (pCCD) reference, termed frozen-pair EOM-CCSD (EOM-fpCCSD). This approach combines the computational efficiency of the pCCD ansatz with a dynamical correlation correction, enabling a reliable description of electronically excited states within the EOM framework. The method has been implemented in the open-source PyBEST software package. Its performance is systematically benchmarked against standard EOM-CCSD and its pair-tailored variant (EOM-ptCCSD), using both canonical Hartree-Fock and pCCD natural orbitals. For charge-transfer (CT) excitations taken from the QUEST database, EOM-fpCCSD yields excitation energies very close to those of EOM-CCSD, outperforming EOM-ptCCSD, as well as to the theoretical best estimates (TBEs). Working within the localized pCCD natural orbital basis allows us to determine the directed CT character, which quantifies the directed charge flow from one molecular domain to another. Numerical results show that EOM-fpCCSD, EOM-CCSD, and EOM-ptCCSD provide nearly identical descriptions of the directed CT character, despite changes in excitation energies. The…
 
 ### Large Dimensional Spearman's Rank Correlation Matrices: The Central Limit Theorem and Its Applications
 
@@ -150,13 +160,13 @@ https://doi.org/10.5705/ss.202024.0249
 
 Abstract unavailable.
 
-### On the Optimality of Functional Sliced Inverse Regression
+### Unified adiabatic and diabatic excited-state description via the ensemble-variational quantum eigensolver
 
-Rui Chen, Songtao Tian, Dongming Huang, Qian Lin, Jun S. Liu · 2027-01-01 · Statistica Sinica
+Christophe Soule, Bruno Senjean, Benjamin Lasorne · 2027-01-01 · Faraday Discussions
 
-DOI 10.5705/ss.202023.0396 | openalex | License unknown
+DOI 10.1039/d6fd00064a | openalex | License cc-by-nc
 
-https://doi.org/10.5705/ss.202023.0396
+https://doi.org/10.1039/d6fd00064a
 
 Abstract unavailable.
 
@@ -180,16 +190,6 @@ https://doi.org/10.5705/ss.202024.0268
 
 Abstract unavailable.
 
-### Convoluted Support Matrix Machine in High Dimensions
-
-Bingzhen Chen, Canyi Chen · 2027-01-01 · Statistica Sinica
-
-DOI 10.5705/ss.202024.0194 | openalex | License unknown
-
-http://dx.doi.org/10.5705/ss.202024.0194
-
-Abstract unavailable.
-
 ### Joint Mean and Correlation Regression Models for Multivariate Data
 
 Zhi Yang Tho, Francis K. C. Hui, Tao Zou · 2027-01-01 · Statistica Sinica
@@ -207,6 +207,16 @@ Yichuan Bai, Lynna Chu · 2027-01-01 · Statistica Sinica
 DOI 10.5705/ss.202023.0408 | openalex | License unknown
 
 https://arxiv.org/pdf/2307.12325
+
+Abstract unavailable.
+
+### On the Optimality of Functional Sliced Inverse Regression
+
+Rui Chen, Songtao Tian, Dongming Huang, Qian Lin, Jun S. Liu · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202023.0396 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202023.0396
 
 Abstract unavailable.
 
@@ -240,15 +250,15 @@ https://arxiv.org/pdf/2604.14817
 
 Abstract unavailable.
 
-### Unified adiabatic and diabatic excited-state description via the ensemble-variational quantum eigensolver
+### A data-efficient machine-learning approach for modeling the photodynamics of all- trans hexatriene based on multireference configuration interaction calculations
 
-Christophe Soule, Bruno Senjean, Benjamin Lasorne · 2027-01-01 · Faraday Discussions
+Luan G. F. dos Santos, Julio C. V. Chagas, Mikołaj Martyka, Pavlo O. Dral, Mario Barbatti, Francisco B. C. Machado, Richard Alma Messerly, Hans Lischka · 2027-01-01 · Faraday Discussions
 
-DOI 10.1039/d6fd00064a | openalex | License cc-by-nc
+DOI 10.1039/d6fd00061d | openalex | License cc-by
 
-https://doi.org/10.1039/d6fd00064a
+https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15002127/v1
 
-Abstract unavailable.
+Accurate simulations of excited-state photodynamics of polyenes remain challenging due to the high computational cost of multireference electronic-structure methods required to describe the coexistence of ionic and covalent states. In this work, active learning together with machine learning interatomic potentials (MLIP) trained on multireference configuration interaction with single and double excitations (MR-CISD) level energies and gradients, is used to enable efficient and accurate nonadiabatic molecular dynamics for all-trans-hexatriene. A compact yet representative training set is constructed by reducing an initial pool of ∼850 k configurations to ∼3 k geometries while preserving the regions of configurational space relevant for the dynamics. The resulting model reproduces the topology of the excited-state potential energy surfaces and yields a physically consistent relaxation mechanism, characterized by a sequential S2 → S1 → S0 pathway and time constants in good agreement with experimental data. Analysis of representative trajectories provides mechanistic insight into the structural factors governing nonadiabatic transitions, and identifies a notably broader and more…
 
 ### Quantum resource assay for the grid-based simulation of the photodynamics of pyrazine
 
@@ -320,13 +330,13 @@ https://doi.org/10.5705/ss.202024.0211
 
 Abstract unavailable.
 
-### Identification and Efficient Estimation in Regression Analysis with Response Missing Not At Random
+### Convoluted Support Matrix Machine in High Dimensions
 
-Qinglong Tian, Donglin Zeng, Jiwei Zhao · 2027-01-01 · Statistica Sinica
+Bingzhen Chen, Canyi Chen · 2027-01-01 · Statistica Sinica
 
-DOI 10.5705/ss.202024.0204 | openalex | License unknown
+DOI 10.5705/ss.202024.0194 | openalex | License unknown
 
-https://doi.org/10.5705/ss.202024.0204
+http://dx.doi.org/10.5705/ss.202024.0194
 
 Abstract unavailable.
 
@@ -370,15 +380,15 @@ https://doi.org/10.14231/ag-2027-002
 
 We first prove Vojta's abc conjecture over function fields for Campana points on projective toric varieties with high multiplicity along the boundary. As a consequence, we obtain a version of Campana's conjecture on finite coverings of projective toric varieties over function fields.
 
-### A data-efficient machine-learning approach for modeling the photodynamics of all- trans hexatriene based on multireference configuration interaction calculations
+### Solvent and field effects on photoinduced ring opening: dynamics of furan as a case study
 
-Luan G. F. dos Santos, Julio C. V. Chagas, Mikołaj Martyka, Pavlo O. Dral, Mario Barbatti, Francisco B. C. Machado, Richard Alma Messerly, Hans Lischka · 2027-01-01 · Faraday Discussions
+Davide Avagliano, Sandra Gómez, Lea Maria Ibele · 2027-01-01 · Faraday Discussions
 
-DOI 10.1039/d6fd00061d | openalex | License cc-by
+DOI 10.1039/d6fd00099a | openalex | License cc-by
 
-https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15002127/v1
+https://pubs.rsc.org/FD/article-pdf/doi/10.1039/D6FD00099A/0/D6FD00099A.pdf
 
-Accurate simulations of excited-state photodynamics of polyenes remain challenging due to the high computational cost of multireference electronic-structure methods required to describe the coexistence of ionic and covalent states. In this work, active learning together with machine learning interatomic potentials (MLIP) trained on multireference configuration interaction with single and double excitations (MR-CISD) level energies and gradients, is used to enable efficient and accurate nonadiabatic molecular dynamics for all-trans-hexatriene. A compact yet representative training set is constructed by reducing an initial pool of ∼850 k configurations to ∼3 k geometries while preserving the regions of configurational space relevant for the dynamics. The resulting model reproduces the topology of the excited-state potential energy surfaces and yields a physically consistent relaxation mechanism, characterized by a sequential S2 → S1 → S0 pathway and time constants in good agreement with experimental data. Analysis of representative trajectories provides mechanistic insight into the structural factors governing nonadiabatic transitions, and identifies a notably broader and more…
+In this work, we approach the simulation of the light-induced ultrafast dynamics of furan from a new angle. We deeply investigate the impact of the explicit inclusion of the incident pulse and the description of protic and aprotic solvents on the photorelaxation. Upon excitation, furan is driven back to its electronic ground state via two deactivation channels: one characterized by ring-puckering of the oxygen and one by ring opening via breaking of the carbon-oxygen bond. We found that explicitly including an 11 fs pulse in the simulation has a slight accelerating effect on the population dynamics; in addition, we could see an increase in the coherent motion of the puckering mode of furan. Interestingly, both solvents facilitate the ring opening, but it is more enhanced in protic methanol due to hydrogen-bonding of the solvent stabilizing the ring-open molecule. Overall, the study validates the general robustness of the routine approximation of simulating photodynamics in the gas phase using the sudden excitation approximation, but it also highlights differences that form the basis for future improvements of extending nonadiabatic dynamics simulations to an improved description…
 
 ### Auxiliary Learning and its Statistical Understanding
 
@@ -397,6 +407,16 @@ Pier Luigi Conti, Livia De Giovanni, Ayoub Mounim · 2027-01-01 · Statistica Si
 DOI 10.5705/ss.202024.0255 | openalex | License unknown
 
 https://doi.org/10.5705/ss.202024.0255
+
+Abstract unavailable.
+
+### Identification and Efficient Estimation in Regression Analysis with Response Missing Not At Random
+
+Qinglong Tian, Donglin Zeng, Jiwei Zhao · 2027-01-01 · Statistica Sinica
+
+DOI 10.5705/ss.202024.0204 | openalex | License unknown
+
+https://doi.org/10.5705/ss.202024.0204
 
 Abstract unavailable.
 
@@ -520,6 +540,16 @@ https://pphmjopenaccess.com/jpjana/article/download/7523?v=18249
 
 Let \((\Delta; \Omega, \leq)\) be a \(b\)-homological system and \(\widetilde{\mathcal{F}}(\Delta)\) be the category of the extended \(\Delta\)-filtered modules. Then we show that \(\widetilde{\mathcal{F}}(\Delta)\) is closed under direct summands.
 
+### The impact of the eROSITA bubbles on Galactic cosmic-ray transport
+
+Benedikt Schroer · 2027-01-01 · Astronomy and Astrophysics
+
+DOI 10.1051/0004-6361/202662608 | openalex | License cc-by
+
+https://doi.org/10.1051/0004-6361/202662608
+
+We propose that the observed spectral hardening in Galactic cosmic-ray fluxes is governed by macroscopic Galactic outflows, such as the eROSITA bubbles, rather than microphysical variations in their scattering properties. By employing a phenomenological transport model, we show that an advective outflow boundary can reproduce the 300,GV hardening in secondary-to-primary ratios, as long as escape through the quiescent halo remains subdominant up to ∼ 10,TV. Global fits to precision AMS-02 data yield an effective local inner halo boundary of ∼ 5,kpc, corresponding to the distance to the outflow, and an area-weighted outflow speed of ∼ 360,km/s, which for the observed bubble geometry corresponds to a wind speed of sim1300-1500,km/s; this is consistent with the upper end of observed launch velocities inferred from independent multiwavelength observations.
+
 ### Enhanced abiotic RNA homopolymer formation in recirculated microdroplet reactions
 
 Samantha E. Pryor, Morgan F. Schaller, Jacob T. Shelley · 2027-01-01 · Chemical Science
@@ -527,6 +557,56 @@ Samantha E. Pryor, Morgan F. Schaller, Jacob T. Shelley · 2027-01-01 · Chemica
 DOI 10.1039/d6sc04660f | openalex | License cc-by-nc
 
 https://pubs.rsc.org/sc/article-pdf/doi/10.1039/D6SC04660F/15292451/d6sc04660f.pdf
+
+Abstract unavailable.
+
+### Towards direct dynamics simulation of photochemistry without the Born–Oppenheimer approximation
+
+Jong‐Kwon Ha, Edith Leal-Sánchez, Ryan J. MacDonell · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00096g | openalex | License cc-by
+
+https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00096g
+
+The simulation of photochemical reactions requires a quantum mechanical treatment of electronic and nuclear dynamics. Most simulation approaches use the Born-Oppenheimer (BO) approximation and calculations of nonadiabatic couplings to evolve a wavefunction on a set of BO electronic states. However, the use of BO states presents several challenges, such as discontinuous surfaces, singular terms in the Hamiltonian, and double-valued boundary conditions. We present a direct dynamics approach for molecular vibronic dynamics which does not invoke the BO approximation simply by avoiding diagonalization of the electronic part of the Hamiltonian. By employing a diabatic propagation scheme for the orbitals, we ensure that all electronic terms vary smoothly as a function of nuclear coordinates in a basis of configuration state functions (CSFs). We derive equations of motion for mixed quantum-classical dynamics techniques employing averaged potentials, such that the simulated trajectories evolve on linear combinations of CSF surfaces. We test our approach for lithium hydride and ethylene. In contrast with BO electronic surfaces, we find that all CSF surfaces and couplings are smooth and…
+
+### Advances in the projected forces and momenta decoherence method for attosecond nonadiabatic molecular dynamics
+
+Gilbert Grell, Joachim Galiana, Stefano M. Cavaletto, Jesús González‐Vázquez, Alicia Palacios, Fernando Martín · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00086j | openalex | License cc-by-nc
+
+https://doi.org/10.1039/d6fd00086j
+
+Abstract unavailable.
+
+### Spectrally resolved X-ray scattering
+
+David J. Romano, Benjamin H. Savitzky, Andrés Moreno Carrascosa, Alexander Narkiewicz-Jodko, Joseph D. Geiser, Patrick Yuheng Wang, Lisa Huang, Stuart W. Crane et al. · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00068a | openalex | License cc-by
+
+https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00068a
+
+The Bethe surface represents the X-ray scattering cross section as a function of momentum transfer and energy loss, mapping the electronic spectrum of the target via the inelastic transition matrix elements. By effectively merging spectroscopy and scattering, a time-resolved measurement of the molecular Bethe surface during a chemical reaction could reveal details of the reaction path through the manifolds of electronic states and conical intersections. However, conventional imaging detectors used for X-ray scattering lack energy resolution. We demonstrate here how the Bethe surface can be measured with the help of a spectral filter in the form of a thin zinc metal foil inserted between the target and the detector. Harnessing the inherent stochasticity of X-ray pulses generated by self-amplified spontaneous emission at X-ray free-electron lasers (XFELs), we demonstrate how the double-differential X-ray scattering cross section can be reconstructed using a novel ghost-imaging algorithm. Corrections for fluorescence from the metal filter need to be applied. The method requires excellent signal levels that can be obtained for molecules with large scattering cross sections, but…
+
+### Understanding resonant inelastic X-ray scattering experiments of diazines via quantum dynamics simulation
+
+Antonia Freibert, Sebastian Eckert, Vinícius Vaz da Cruz, Alexander Föhlisch, Nils Huse · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00063k | openalex | License cc-by
+
+https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00063k
+
+We present a combined theoretical and experimental study of the three diazine isomers pyrazine, pyrimidine, and pyridazine by means of resonant inelastic X-ray scattering (RIXS) at the nitrogen K-edge, employing fully time-dependent quantum dynamics simulations to understand the role of nuclear motion in core-excited states. The RIXS process is simulated by wave-packet propagation in both the valence- and core-excited state manifolds, carried out with the (multilayer) multiconfigurational time-dependent Hartree [(ML-)MCTDH] method. We use linear vibronic coupling Hamiltonians with up to 22 electronic states and compare a full-dimensional (24-mode) and a reduced six-mode model. We find good agreement between experiment and theory for all three molecules. In particular, our study highlights the essential role of nuclear motions during the population of short-lived intermediate core-excited states. Specifically, we show that ultrafast non-adiabatic transitions induce symmetry distortion that leads to additional emission bands, while interstate vibrational dynamics lead to vibrational progressions in the inelastic scattering spectra. These results establish a dynamical picture of the…
+
+### Beyond minimum energy conical intersections: a data-driven reconstruction of the accessible intersection seam
+
+Conner Baucom, Eleftherios Mainas, Elisa Pieri · 2027-01-01 · Faraday Discussions
+
+DOI 10.1039/d6fd00060f | openalex | License cc-by-nc
+
+https://doi.org/10.1039/d6fd00060f
 
 Abstract unavailable.
 
@@ -780,16 +860,6 @@ https://doi.org/10.5705/ss.202022.0206
 
 Abstract unavailable.
 
-### مدل‌سازی نیروی بحرانی منیپولیشن سه بعدی با استفاده از روش طراحی آزمایش‌ها
-
-معین طاهری · 2027-01-01 · مکانیک سازه ها و شاره ها
-
-DOI 10.22044/jsfm.2026.16459.3986 | openalex | License cc-by
-
-https://jsfm.shahroodut.ac.ir/article_3772_b2f29ecd1412d2f8e73d27524ae1f49c.pdf
-
-در این پژوهش، مدل‌سازی نیروی بحرانی منیپولیشن ذرات در فضای سه‌بعدی با استفاده از روش طراحی آزمایش‌ها موردبررسی قرار گرفته است. هدف اصلی، تحلیل تأثیر عوامل هندسی و کنترلی بر نیروی بحرانی لازم جهت منیپولیشن ذره با استفاده از میکروسکوپ نیروی اتمی (AFM) بود. پنج پارامتر کلیدی شامل شعاع ذره، ضخامت تیرک، طول تیرک، عرض تیرک و ارتفاع سوزن به‌عنوان متغیرهای ورودی انتخاب شدند و نیروهای بحرانی در راستاهای X و Y به‌عنوان پاسخ‌های خروجی مورد مدل‌سازی و تحلیل قرار گرفتند. با اجرای ۲۷ آزمایش طراحی‌شده و تحلیل آماری نتایج حاصل از مدل‌ رگرسیونی استخراج شده، مشخص شد که پارامترهای ضخامت تیرک و شعاع ذره بیشترین تأثیر را در افزایش نیروی بحرانی منیپولیشن دارند، درحالی‌که افزایش طول تیرک و ارتفاع سوزن منجر به کاهش این نیرو می‌شود. بررسی نمودارهای سه‌بعدی نشان داد که تأثیر متقابل پارامترها بر نیروی بحرانی قابل‌توجه بوده و عملکرد نهایی منیپولیشن به ترکیب مناسب ویژگی‌های هندسی و فیزیکی وابسته است. همچنین، تحلیل باقیمانده‌ها، توزیع نرمال خطا و دقت بالای مدل (R² &gt; 99%) را تأیید کرد. نتایج این تحقیق می‌تواند به‌عنوان مبنایی برای طراحی و توسعه بهینه ابزارهای منیپولیشن مورداستفاده قرار گیرد.
-
 ### بررسی اثر پارامترهای هندسی و ساختاری نانولوله‌های کربنی بر جذب صوت در محیط گازی آرگون با رویکرد شبیه‌سازی دینامیک مولکولی
 
 محمد کمالوند, فهیمه مختاری, محمد مهدی جلیلی · 2027-01-01 · مکانیک سازه ها و شاره ها
@@ -846,7 +916,7 @@ Cody Dylan Schimming, Brian A. Camley · 2027-01-01 · Soft Matter
 
 DOI 10.1039/d6sm00253f | openalex | License cc-by
 
-https://doi.org/10.1039/d6sm00253f
+https://pubs.rsc.org/sm/article-pdf/doi/10.1039/D6SM00253F/15338775/d6sm00253f.pdf
 
 Inspired by recent experiments of cells accumulating on anisotropic substrates, we study a two-dimensional, compressible, isotropic, active fluid in the presence of anisotropic friction. We find that, at high enough...
 
@@ -867,76 +937,6 @@ Mohammad Tahsin Alam, Zafrin Jahan Nikita, Ying Y. Tsui, Md Zahurul Islam · 202
 DOI 10.1039/d6na00180g | openalex | License cc-by-nc
 
 https://pubs.rsc.org/na/article-pdf/doi/10.1039/d6na00180g/15299668/d6na00180g.pdf
-
-Abstract unavailable.
-
-### Solvent and field effects on photoinduced ring opening: dynamics of furan as a case study
-
-Davide Avagliano, Sandra Gómez, Lea Maria Ibele · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00099a | openalex | License cc-by
-
-https://pubs.rsc.org/FD/article-pdf/doi/10.1039/D6FD00099A/0/D6FD00099A.pdf
-
-In this work, we approach the simulation of the light-induced ultrafast dynamics of furan from a new angle. We deeply investigate the impact of the explicit inclusion of the incident pulse and the description of protic and aprotic solvents on the photorelaxation. Upon excitation, furan is driven back to its electronic ground state via two deactivation channels: one characterized by ring-puckering of the oxygen and one by ring opening via breaking of the carbon-oxygen bond. We found that explicitly including an 11 fs pulse in the simulation has a slight accelerating effect on the population dynamics; in addition, we could see an increase in the coherent motion of the puckering mode of furan. Interestingly, both solvents facilitate the ring opening, but it is more enhanced in protic methanol due to hydrogen-bonding of the solvent stabilizing the ring-open molecule. Overall, the study validates the general robustness of the routine approximation of simulating photodynamics in the gas phase using the sudden excitation approximation, but it also highlights differences that form the basis for future improvements of extending nonadiabatic dynamics simulations to an improved description…
-
-### Towards direct dynamics simulation of photochemistry without the Born–Oppenheimer approximation
-
-Jong‐Kwon Ha, Edith Leal-Sánchez, Ryan J. MacDonell · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00096g | openalex | License cc-by
-
-https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00096g
-
-The simulation of photochemical reactions requires a quantum mechanical treatment of electronic and nuclear dynamics. Most simulation approaches use the Born-Oppenheimer (BO) approximation and calculations of nonadiabatic couplings to evolve a wavefunction on a set of BO electronic states. However, the use of BO states presents several challenges, such as discontinuous surfaces, singular terms in the Hamiltonian, and double-valued boundary conditions. We present a direct dynamics approach for molecular vibronic dynamics which does not invoke the BO approximation simply by avoiding diagonalization of the electronic part of the Hamiltonian. By employing a diabatic propagation scheme for the orbitals, we ensure that all electronic terms vary smoothly as a function of nuclear coordinates in a basis of configuration state functions (CSFs). We derive equations of motion for mixed quantum-classical dynamics techniques employing averaged potentials, such that the simulated trajectories evolve on linear combinations of CSF surfaces. We test our approach for lithium hydride and ethylene. In contrast with BO electronic surfaces, we find that all CSF surfaces and couplings are smooth and…
-
-### Advances in the projected forces and momenta decoherence method for attosecond nonadiabatic molecular dynamics
-
-Gilbert Grell, Joachim Galiana, Stefano M. Cavaletto, Jesús González‐Vázquez, Alicia Palacios, Fernando Martín · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00086j | openalex | License cc-by-nc
-
-https://doi.org/10.1039/d6fd00086j
-
-Abstract unavailable.
-
-### Time-resolved core-level photoelectron spectroscopy of glycine fragmentation: a case study on the capabilities and limitations of site-selective probes at XFELs
-
-Antoine Sarracini, Lorenzo Paoloni, Christopher A. Arrell, Sven Augustin, Loïc Bassement, Christoph Bostedt, Sergio Díaz‐Tendero, Davide Faccialà et al. · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00069j | openalex | License cc-by
-
-https://doi.org/10.1039/d6fd00069j
-
-This paper presents the time-resolved X-ray photoelectron spectroscopy (TR-XPS) setup at the Swiss Free-Electron Laser (SwissFEL) Maloja endstation for investigating the ultrafast dynamics of gas-phase molecules with site-specificity. As a case study, we investigate the dissociative photoionization of glycine. By tracking the C 1s, N 1s, and O 1s core-level edges, we resolve the site-specific dynamics following multiphoton ionization. Guided by ab initio theory, the measurements are modeled using a global kinetic fit. Using this model, we report a glycine parent cation lifetime of 395 ± 25 fs, consistent with the theoretically predicted barrier to C-C bond rupture. We track fragment separation in real time via carboxyl red-shifts, which signal the relaxation of coulombic repulsion between the COOH and the iminium ion (CH2NH2+). Finally, we address fundamental technical challenges, including the temporal limitations imposed by laser-induced optical sidebands in the presence of high-intensity fields, understanding the modulated ground-state bleach signal, and the complexities of the theoretical framework that couples ab initio molecular dynamics with high-level quantum-chemical…
-
-### Spectrally resolved X-ray scattering
-
-David J. Romano, Benjamin H. Savitzky, Andrés Moreno Carrascosa, Alexander Narkiewicz-Jodko, Joseph D. Geiser, Patrick Yuheng Wang, Lisa Huang, Stuart W. Crane et al. · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00068a | openalex | License cc-by
-
-https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00068a
-
-The Bethe surface represents the X-ray scattering cross section as a function of momentum transfer and energy loss, mapping the electronic spectrum of the target via the inelastic transition matrix elements. By effectively merging spectroscopy and scattering, a time-resolved measurement of the molecular Bethe surface during a chemical reaction could reveal details of the reaction path through the manifolds of electronic states and conical intersections. However, conventional imaging detectors used for X-ray scattering lack energy resolution. We demonstrate here how the Bethe surface can be measured with the help of a spectral filter in the form of a thin zinc metal foil inserted between the target and the detector. Harnessing the inherent stochasticity of X-ray pulses generated by self-amplified spontaneous emission at X-ray free-electron lasers (XFELs), we demonstrate how the double-differential X-ray scattering cross section can be reconstructed using a novel ghost-imaging algorithm. Corrections for fluorescence from the metal filter need to be applied. The method requires excellent signal levels that can be obtained for molecules with large scattering cross sections, but…
-
-### Understanding resonant inelastic X-ray scattering experiments of diazines via quantum dynamics simulation
-
-Antonia Freibert, Sebastian Eckert, Vinícius Vaz da Cruz, Alexander Föhlisch, Nils Huse · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00063k | openalex | License cc-by
-
-https://pubs.rsc.org/en/content/articlepdf/2026/fd/d6fd00063k
-
-We present a combined theoretical and experimental study of the three diazine isomers pyrazine, pyrimidine, and pyridazine by means of resonant inelastic X-ray scattering (RIXS) at the nitrogen K-edge, employing fully time-dependent quantum dynamics simulations to understand the role of nuclear motion in core-excited states. The RIXS process is simulated by wave-packet propagation in both the valence- and core-excited state manifolds, carried out with the (multilayer) multiconfigurational time-dependent Hartree [(ML-)MCTDH] method. We use linear vibronic coupling Hamiltonians with up to 22 electronic states and compare a full-dimensional (24-mode) and a reduced six-mode model. We find good agreement between experiment and theory for all three molecules. In particular, our study highlights the essential role of nuclear motions during the population of short-lived intermediate core-excited states. Specifically, we show that ultrafast non-adiabatic transitions induce symmetry distortion that leads to additional emission bands, while interstate vibrational dynamics lead to vibrational progressions in the inelastic scattering spectra. These results establish a dynamical picture of the…
-
-### Beyond minimum energy conical intersections: a data-driven reconstruction of the accessible intersection seam
-
-Conner Baucom, Eleftherios Mainas, Elisa Pieri · 2027-01-01 · Faraday Discussions
-
-DOI 10.1039/d6fd00060f | openalex | License cc-by-nc
-
-https://doi.org/10.1039/d6fd00060f
 
 Abstract unavailable.
 

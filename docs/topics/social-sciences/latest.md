@@ -1,5 +1,175 @@
 # Social Sciences
 
+### Between Religious Norms and Political Rights: Contesting Gendered Barriers to Women's Electoral Participation in Aceh
+
+Muhammad Ikhsan Lubis · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
+
+DOI 10.84079/ijfls.v2i1.36 | openalex | License cc-by
+
+https://doi.org/10.84079/ijfls.v2i1.36
+
+Women's electoral participation in religiously governed societies often involves complex negotiations between constitutional rights, religious norms, and gendered political expectations. This article examines the structural and normative barriers confronting women candidates in the 2024 regional elections in Aceh, Indonesia, focusing on the intersection of gender equality, political rights, and freedom of religion or belief (FoRB). Employing a feminist socio-legal approach, the study combines normative analysis of Indonesian constitutional provisions, electoral regulations, human rights instruments, and Aceh's legal framework with qualitative examination of electoral dynamics and women's political experiences. It investigates how religious interpretations, identity-based political mobilisation, and gendered social expectations influence women's opportunities to participate in electoral competition and exercise political agency. The study argues that tensions between religious norms and political rights should not be understood as an inevitable conflict between religion and gender equality. Rather, such tensions are shaped by institutional practices, power relations, and selective…
+
+### When Victims Are Put on Trial: A Feminist Critique of Victim-Blaming in Judicial Reasoning on Sexual Violence
+
+Ridwan Arifin, Mashaallah Othman Mohamed Al-Zwae, Sergi Fernandez Alejandro, Radha Ranjan · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
+
+DOI 10.84079/ijfls.v2i1.132 | openalex | License cc-by
+
+https://doi.org/10.84079/ijfls.v2i1.132
+
+Judicial reasoning in sexual violence cases is often influenced by gender stereotypes concerning women's sexuality, credibility, consent, and responsibility. This article examines how victim-blaming is reproduced through judicial interpretation and how patriarchal assumptions shape women's access to justice. Employing normative legal research and feminist legal analysis, it examines selected Indonesian court decisions, including the Lubuk Pakam case (2007), Purwodadi District Court Decision No. 37/Pid.B/2020/PN.Pwd., and Pontianak High Court Decision No. 172/PID.SUS/2024/PT PTK. These cases are critically examined alongside the Canadian Supreme Court judgment in R v. Ewanchuk (1999) as a comparative reference on consent and gender stereotypes. Drawing on feminist legal theory and the concept of substantive equality, this study argues that victim-blaming extends beyond individual judicial prejudice, reflecting deeper patriarchal structures embedded in legal reasoning. It further evaluates Indonesia's Supreme Court Regulation No. 3 of 2017 and Law No. 12 of 2022 on Sexual Violence Crimes. The article proposes a feminist framework for gender-responsive judicial reasoning that…
+
+### From Gender Mainstreaming to Institutional Accountability: A Feminist Legal Analysis of Gender-Responsive Governance in Indonesia
+
+Rosa Liliana, Alexander Tristan Louis, Resti Maria · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
+
+DOI 10.84079/ijfls.v2i1.131 | openalex | License cc-by
+
+https://doi.org/10.84079/ijfls.v2i1.131
+
+Gender mainstreaming has been formally incorporated into Indonesia's public administration and development policies, yet its institutional implementation remains an important challenge for achieving substantive gender equality. The existence of gender-responsive policy commitments does not necessarily ensure their translation into administrative obligations, equitable resource allocation, or accountable public decision-making. This article examines how Indonesian public institutions integrate gender equality into administrative governance and evaluates the legal and institutional mechanisms available to ensure effective implementation. Drawing on feminist administrative law and a socio-legal methodology, the study combines normative analysis of gender equality regulations, administrative policies, and institutional accountability frameworks with comparative case studies of selected national and local government institutions. Empirical data are obtained through policy and budget document analysis, institutional performance assessments, and semi-structured interviews with public officials, gender policy specialists, and civil society representatives. Particular attention is given…
+
+### Between Faith and Formal Law: Women's Legal Agency and Gender Justice in Indonesia's Plural Legal System
+
+Nur Putri Cahyani · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
+
+DOI 10.84079/ijfls.v2i1.130 | openalex | License cc-by
+
+https://doi.org/10.84079/ijfls.v2i1.130
+
+The coexistence of state law, Islamic legal traditions, customary norms, and religious authority creates a complex legal environment for the protection and exercise of women's rights in Indonesia. Although legal pluralism accommodates diverse normative systems, overlapping legal authorities may generate unequal access to justice, particularly for women navigating disputes concerning marriage, divorce, inheritance, and family relations. This article examines how Indonesian women exercise legal agency when negotiating competing normative frameworks and institutional authorities. Adopting a feminist socio-legal methodology, the study combines normative analysis of Indonesian legislation, religious and customary legal frameworks, and selected court decisions with qualitative interviews involving women who have experienced family-related legal disputes, religious court practitioners, legal aid providers, community leaders, and women's rights advocates. Particular attention is given to women's access to legal information, institutional assistance, dispute resolution mechanisms, and effective legal remedies. The analysis explores how economic dependency, social expectations, religious…
+
+### Beyond the Marital Household: Women's Property Rights, Inheritance, and Economic Autonomy under Indonesian Family Law
+
+Audrey Sophie Purnama, Joan Nathaniel Putra Bagaskara · 2027-01-02 · The Indonesian Journal of Feminist Legal Studies
+
+DOI 10.84079/ijfls.v2i1.129 | openalex | License cc-by
+
+https://doi.org/10.84079/ijfls.v2i1.129
+
+Legal recognition of equality within marriage does not necessarily ensure women's equal control over family assets or economic security following divorce. In Indonesia, the regulation of marital property and inheritance operates within a complex legal landscape shaped by national legislation, religious legal traditions, and customary practices. This article examines how Indonesian family law recognises and protects women's economic rights during marriage, marital dissolution, and inheritance distribution. Employing a feminist socio-legal methodology, the study combines normative analysis of marriage and inheritance regulations, selected judicial decisions, and qualitative interviews with family law practitioners, judges, mediators, and women who have experienced marital property or inheritance disputes. Particular attention is given to the distribution of marital assets, recognition of unpaid domestic and care work, women's inheritance entitlements, and barriers to accessing legal remedies. The analysis investigates whether formally recognised property rights translate into substantive economic autonomy in practice. It further explores how religious interpretations, customary…
+
+### CENÁRIOS DE CAPTURA DE MAIS-VALIA FUNDIÁRIA URBANA NO ENTORNO DE ESTAÇÕES DO METRÔ DE SALVADOR
+
+José Lázaro de Carvalho Santos, Juan Pedro Moreno Delgado, Vagner Santana Brandão, André Luís dos Santos, Abne da Silva Dias · 2027-01-02 · Revista Tópicos
+
+DOI 10.70773/revistatopicos/798740782 | openalex | License cc-by
+
+https://doi.org/10.70773/revistatopicos/798740782
+
+Nesta pesquisa, busca-se instrumentalizar formas de criar e demonstrar mecanismos voltados à recuperação da mais-valia fundiária urbana, produzida na diferenciação espacial do território: sejam diante de infraestruturas, ou de conexões, ou outros fatores presentes na estruturação do espaço urbano, principalmente, no entorno das estações de metrô, que é foco deste trabalho. É realizado um estudo com simulação quantitativa, uma estimativa de captura de mais-valia fundiária urbana como uma estratégia explorada para expandir o potencial de recursos, para financiar o desenvolvimento urbano. É realizado um estudo no município de Salvador-Ba. Traz uma contribuição de forma crítica a mais-valia fundiária urbana e a aplicação de instrumentos da política urbana e, a abordagem DOT - Desenvolvimento Orientado ao Transporte, numa visão integrada de planejamento de transporte e uso do solo urbano, com enfoque a situações que ocorrem em tais áreas, potencialmente valorizadas diante da aplicação de investimentos, predominantemente, públicos. Utiliza-se análise espacial a partir de dados sobre as características dos imóveis, localizados no entorno de 800m das estações de metrô que segundo a tese…
+
+### Dari Pengecualian Menjadi Kebiasaan: Dispensasi Kawin sebagai Instrumen Normalisasi Perkawinan Anak di Pengadilan Agama Tilamuta
+
+Revalina Mopangga, Nur Mohamad Kasim, Sri Nanang Meiske Kamba · 2027-01-02 · Jurnal Hukum Sosial dan Humaniora (JHUSUM)
+
+DOI 10.67755/jhusum.v2i1.379 | openalex | License cc-by-sa
+
+https://ejournal.darulfaizin.or.id/index.php/jhusum/article/download/379/677
+
+Abstract unavailable.
+
+### Perlindungan Hukum bagi Konsumen atas Barang Tidak Sesuai Pesanan dalam Transaksi E-Commerce Berdasarkan UUPK
+
+Muh Albi Chaira, Andi Rifki Adam · 2027-01-02 · Jurnal Hukum Sosial dan Humaniora (JHUSUM)
+
+DOI 10.67755/jhusum.v2i1.230 | openalex | License cc-by-sa
+
+https://ejournal.darulfaizin.or.id/index.php/jhusum/article/download/230/672
+
+Abstract unavailable.
+
+### Menegakkan Rule Of Ethics dalam Negara Hukum: Urgensi Pembentukan Mahkamah Etik dalam Sistem Hukum Indonesia
+
+Risman Setiawan · 2027-01-02 · Jurnal Ilmu Sosial dan Humaniora
+
+DOI 10.63822/jisoh.v3i1.6456 | openalex | License cc-by-nc-sa
+
+https://indojurnal.com/index.php/jisoh/article/view/6456
+
+Abstract unavailable.
+
+### Smart Sequencing of Social Media Microlearning for Higher Education: A Transparent Constraint-Based Algorithm
+
+Serap Uğur · 2027-01-02 · Perfect: Journal of Smart Algorithms
+
+DOI 10.62671/perfect.v4i1.339 | openalex | License cc-by-nc
+
+https://journal.dcircle.org/index.php/perfect/article/download/339/259
+
+Abstract unavailable.
+
+### Nostalgia and migration: Translocal habitability of Sinaloan families with relatives in the USA
+
+Yobana Carolina Tirado Mendoza, Victor Manuel Martínez García, Yennifer Díaz Romero, Pedro Antonio Valdez Lizarraga, Jose de Jesus Reyes Machain, Manuel Iván Tostado Ramírez · 2027-01-02 · SAP Southern Studies
+
+DOI 10.62486/ss2027110 | openalex | License cc-by
+
+https://southam.pub/journals/article/ss2027110.pdf
+
+The migration of a relative to the United States transforms the experience of home for those who remain in the place of origin, yet this translocal habitability is rarely measured. Using the preliminary data cut from the pilot survey of project FZ-HAB-0026 on the Factoriza UAS platform, this study described the initial behaviour of a fifteen-item scale with three dimensions, Bond with the home at a distance, Longing for the migrant relative and Attachment to the family dwelling, among Sinaloan families with relatives in the United States. With a cross-sectional design, 12 cases out of a target of 100 were analysed while data collection remained open. Descriptive statistics, Cronbach’s alpha, McDonald’s omega total and Spearman correlations between dimensions were estimated, and an exploratory factor analysis was attempted. Internal consistency was acceptable for Attachment to the dwelling (α = .719), moderate for Longing (α = .566) and negative for Bond with the home (α = -.948); in all three dimensions, the reverse-worded item did not covary with the rest. The factor analysis was not interpretable because the sample had fewer cases than items, and no correlation between…
+
+### HUBUNGAN SELF-EFFICACY MATEMATIS DAN INTENSITAS PENGGUNAAN CHATBOT AI DENGAN HASIL BELAJAR MATEMATIKA PADA SISWA SMA
+
+Mohammad Fahthul Aziz, Komang Destiana Pratiwi, Erninda Ruanti, Sugiharto Sugiharto, Emy Artuti · 2027-01-02 · FAGURU: Jurnal Ilmiah Mahasiswa Keguruan
+
+DOI 10.57094/faguru.v6i1.6276 | openalex | License cc-by
+
+https://jurnal.uniraya.ac.id/index.php/faguru/article/download/6276/2220
+
+Penelitian ini bertujuan mengetahui hubungan self-efficacy matematis dan intensitas penggunaan chatbot AI dengan hasil belajar matematika secara parsial maupun simultan. Penelitian kuantitatif korelasional ini menggunakan sampel sebanyak 52 siswa kelas X MA Darul Ulum Palangka Raya. Instrumen mencakup angket self-efficacy matematis sebanyak 16 butir dan angket intensitas penggunaan chatbot AI sebanyak 25 butir item yang disebarkan melalui google form, serta tes uraian sebanyak 5 butir. Analisis menggunakan statistik deskriptif, Kolmogorov-Smirnov, Rank Spearman, dan korelasi berganda berbantuan perangkat lunak minitab 21. Berdasarkan hasil analisis, tidak ditemukan adanya hubungan signifikan secara parsial yakni, self-efficacy matematis dan hasil belajar matematika dengan rs = 0,052 dan p-value = 0,716, intensitas penggunaan chatbot AI dan hasil belajar matematika dengan rs = 0,158 dan p-value = 0,263, maupun secara simultan dengan R = 0,163 dan p-value = 0,516. Dari hasil analisis, pembelajaran disarankan mengintegrasikan soal non rutin serta meningkatkan kualitas interaksi dengan chatbot AI secara efektif.
+
+### ANALISIS KEDISIPLINAN SISWA DI SMK NEGERI 1 TOMA
+
+Roswita Riawaty Duha · 2027-01-02 · FAGURU: Jurnal Ilmiah Mahasiswa Keguruan
+
+DOI 10.57094/faguru.v6i1.2101 | openalex | License cc-by
+
+https://jurnal.uniraya.ac.id/index.php/faguru/article/download/2101/2221
+
+The background of this study is student discipline. The purpose of this study is 1) to determine the discipline of students at SMK Negeri 1 Toma. This type of research is qualitative research using a descriptive approach. The subjects in this study were PPKn teachers and students. Data collection techniques using 1) Observation Techniques, 2) Interview Techniques, 3) Documentation Techniques. Data analysis techniques using 1) Data Reduction, 2) Data Display, 3) Coclusion Drawing. The results of this study indicate that student discipline at SMK Negeri 1 Toma includes learning discipline including the ability to manage time, prioritize tasks, and follow lessons diligently. Time discipline is the ability to use time effectively and efficiently. Attitude discipline is the awareness to act in accordance with applicable rules and values. SMK Negeri 1 Toma has succeeded in implementing student discipline well. This can be seen from the implementation of clear and consistent rules, as well as student awareness of the importance of discipline. Good discipline affects student learning achievement and the formation of responsible student character. Based on the conclusion, the suggestion…
+
+### PERAN GURU PPKn DALAM MENINGKATKAN NILAI MORAL SISWA DI KELAS VIII SMP NEGERI 3 SATU ATAP ARAMO
+
+Kiliami Laia · 2027-01-02 · FAGURU: Jurnal Ilmiah Mahasiswa Keguruan
+
+DOI 10.57094/faguru.v6i1.2091 | openalex | License cc-by
+
+https://jurnal.uniraya.ac.id/index.php/faguru/article/download/2091/2219
+
+Penelitian ini bertujuan untuk mengetahui dan mendeskripsikan peran guru PPKn dalam meningkatkan nilai moral siswa di kelas VIII SMP Negeri 3 Satu Atap Aramo, untuk mengetahui dan mendeskripsikan nilai moral siswa di kelas VIII SMP Negeri 3 Satu Atap Aramo. Jenis penelitian ini adalah penelitian kualitatif. Subjek dalam penelitian ini adalah siswa kelas VIII tahun pelajaran 2023/2024 sebanyak 21 siswa. Hasil penelitian menunjukkan bahwa 1) Peran guru PPKn dalam meningkatkan nilai moral siswa yaitu sebagai pendidik, pengajar, pembimbing, dan motivator di mana guru sudah berperan dengan baik dalam meningkatkan nilai moral siswa, hal ini di tandai dengan adanya perubahan tingkah laku siswa kearah yang lebih baik, kemudian dalam pelaksanaan penanaman, guru memberikan pemahaman-pemahaman yang positif kepada siswa. 2) Nilai moral yang diberikan bapak/ibu guru kepada siswa SMP Negeri 3 Satu Atap Aramo yaitu nilai-nilai moral saling menghargai, bersikap jujur, saling menghormati, bersikap rendah hati, dan bertanggung jawab dalam tugas. Maka dapat disimpulkan bahwa guru PPKn berperan dalam meningkatkan nilai moral siswa di kelas VIII SMP Negeri 3 Satu Atap Aramo. Saran yang diajukan…
+
+### INGLIZ TILINI ÖQITIŞDA EXTENSIVE VIEWING TEXNOLOGIYASI ASOSIDA ÖQUVÇILARNING TINGLAB TUŞUNIŞ VA LEKSIK KÖNIKMALARINI RIVOJLANTIRIŞ
+
+Gulbaxor Zaripova, El'gul Hakimovna Xudoynazarova, Eldona Sanjar Qizi Sobirjonova · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25794340 | openalex | License cc-by
+
+https://zenodo.org/records/25794341/files/INGLIZ-TILINI-%C3%96QITI%C5%9EDA-EXTENSIVE-VIEWING-TEXNOLOGIYASI-ASOSIDA-%C3%96QUV%C3%87ILARNING-TIN.pdf
+
+Mazkur maqolada ingliz tilini öqitiş jarayonida Extensive Viewing (keng qamrovli tomoşa qiliş) texnologiyasidan foydalaniş orqali öquvçilarning tinglab tuşuniş va leksik könikmalarini rivojlantirişning nazariy hamda amaliy jihatlari yoritilgan. Xususan, autentik videomateriallar, qisqa metrajli filmlar, multfilmlar, ta'limiy videolar va boşqa audiovizual resurslardan samarali foydalanişning pedagogik imkoniyatlari tahlil qilingan. Extensive Viewing texnologiyasining öquvçilarda ingliz tilidagi nutqni tabiiy tezlikda anglaş, söz va iboralarni kontekst asosida özlaştiriş, luğat boyligini kengaytiriş hamda kommunikativ kompetensiyani rivojlantirişdagi ahamiyati asoslab berilgan. Şuningdek, videomateriallarni tanlaş, ularni dars jarayoniga integratsiya qiliş va tomoşa qilişdan oldingi, tomoşa jarayonidagi hamda undan keyingi topşiriqlarni taşkil etiş böyiça metodik yondaşuvlar körib çiqilgan. Maqolada Extensive Viewing texnologiyasini ingliz tili darslariga tatbiq etiş yuzasidan ilmiy-metodik tavsiyalar işlab çiqilgan.
+
+### BUXORO VILOYATIDA AHOLI DAROMADLARI O'SISHI VA KAMBAG'ALLIKNING QISQARISHI: HUDUDLARARO QIYOSIY TAHLIL (2021–2025)
+
+Temurbek Baxodirovich Salimov · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25793955 | openalex | License cc-by
+
+https://zenodo.org/records/25793956/files/BUXORO-VILOYATIDA-AHOLI-DAROMADLARI-OSISHI-VA-KAMBAGALLIKNING-QISQARISHI-HUDUDLA.pdf
+
+Maqolada 2021–2025 yillarda Buxoro viloyatida aholi daromadlari o'sishi va kambag'allik darajasining qisqarishi o'rtasidagi bog'liqlik O'zbekistonning 14 hududi bilan qiyosan tahlil qilingan. Milliy statistika qo'mitasining kambag'allik darajasi, aholi jon boshiga real umumiy daromadlar o'sish sur'ati, jon boshiga umumiy daromadlar va yalpi hududiy mahsulot (YaHM) ko'rsatkichlaridan foydalanildi. Buxoroda kambag'allik 14,5 foizdan 6,0 foizga (58,6 %) kamaygan, real daromadlar esa jami 22,8 foizga o'sgan; respublikada bu ko'rsatkichlar mos ravishda 65,9 va 29,8 foizni tashkil etgan. Kambag'allikning daromadga nisbatan elastikligi Buxoroda –4,3, respublikada –4,1 ga teng. Hududlar kesimida kambag'allik qisqarishi daromadlar o'sishiga qaraganda boshlang'ich kambag'allik darajasi bilan kuchliroq bog'liq (r = –0,79). 2025 yilda Buxoro jon boshiga daromad bo'yicha uchinchi o'rinda (respublika darajasining 117,5 %) bo'lsa-da, jon boshiga YaHM respublikaning 83,5 foizini tashkil etgan va 2010 yildan beri pasaygan. Natijalar viloyatda daromadlar o'sishini mahalliy ishlab chiqarish va bandlikning o'sishi bilan mustahkamlash zarurligini ko'rsatadi.
+
+### Participatory WebGIS for Crop Planning to Prevent Oversupply in Sugihmukti Village, Bandung Regency
+
+Murman Dwi Prasetio, Ekky Novriza Alam, Sinung Suakanto, Istifa Shania Putri, Widia Febriyani · 2027-01-02 · NJCOM: Community Service Journal
+
+DOI 10.5281/zenodo.25540714 | openalex | License cc-by
+
+https://zenodo.org/records/25540715/files/Participatory%20WebGIS%20for%20Crop%20Planning%20to%20Prevent%20Oversupply%20in%20Sugihmukti%20Village,%20Bandung%20Regency.pdf
+
+Farmers in Sugihmukti Village, Bandung Regency, often choose crops based on last season's prices. Simultaneous planting can cause oversupply and falling prices, yet the village has no shared harvest data. This community service designed and implemented a participatory web-based geographic information system (WebGIS) for crop planning. Village officials, farmers, and collectors took part in five stages, from situation analysis to evaluation. Farmers submit harvest data, and a village admin reviews it before publication. The map combines village records with official production data from West Java and Central Java. A qualitative evaluation used training observation and interviews with selected participants, analyzed thematically. Participants described the system as helpful and fairly good, with a positive overall tone. The system has the potential to support village planting decisions as an initial step against oversupply. Its impact on actual planting decisions has not yet been measured.
+
 ### Journey in the digital era: Exploring doomscrolling, algorithmic literacy, and subjective well-being.
 
 Nehir Yasan Ak, Tuba LİVBERBER, Tuğba Kamalı Arslantaş · 2027-01-01 · Psychology of Popular Media
@@ -77,16 +247,6 @@ Zachary M Rausch, Jonathan Haidt · 2027-01-01 · Psychology of Popular Media
 DOI 10.1037/ppm0000662 | openalex | License unknown
 
 https://doi.org/10.2139/ssrn.5224958
-
-Abstract unavailable.
-
-### Legal Foundations of the Prosecutor’s Mandate and Priority Areas of Action Across Different Domains of Public Rights
-
-Saeid Dousti Nejad, Ali Najafi Tavana, Mohammad Jafar Saed · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.395 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/395/376
 
 Abstract unavailable.
 
@@ -240,26 +400,6 @@ https://jhrlp.com/index.php/jhrlp/article/download/396/373
 
 Abstract unavailable.
 
-### The Impact of Legal Culture on the Development of Criminal Policy in the Field of Registration of Immovable Property Transactions: A Comparative Study of Iran and the European Union
-
-Mohammad Hasan Ashrafi Moghaddam, Hamidreza Mirzajani, حسین تاجی · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.386 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/386/324
-
-Abstract unavailable.
-
-### From Obedience to Excommunication: Dissecting the Concept of Ulul-Amr in the Contemporary Discourse of Salafism
-
-Hamdallah Akvani · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.385 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/385/326
-
-Abstract unavailable.
-
 ### Centralized State-Building and Indigenous Resistance: A Sociological Analysis of the Political-Social Transformations of the Rostam District of Mamasani in the Pahlavi Era
 
 Roham Ansari, Naser Jadidi, Feizollah Boushasb Gousheh · 2027-01-01 · Journal of Historical Research, Law and Policy
@@ -270,16 +410,6 @@ https://jhrlp.com/index.php/jhrlp/article/download/384/325
 
 Abstract unavailable.
 
-### The West’s Self-Perceived Mission: Bernard Lewis’s Views on Western Saviorism
-
-Milad Yari, Ahmad Bakhshayeshiardestani, Mohammad Tohidfam · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.382 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/382/372
-
-Abstract unavailable.
-
 ### The Evolution of Educational Discourse in Iran (1906–1941): From the Project of National Salvation to Authoritarian Modernization
 
 Zahra Soleymani, Javad Sakha, Masoud Mohammadi, Morteza Shahsavari · 2027-01-01 · Journal of Historical Research, Law and Policy
@@ -287,16 +417,6 @@ Zahra Soleymani, Javad Sakha, Masoud Mohammadi, Morteza Shahsavari · 2027-01-01
 DOI 10.61838/jhrlp.381 | openalex | License cc-by-nc
 
 https://jhrlp.com/index.php/jhrlp/article/download/381/355
-
-Abstract unavailable.
-
-### Human Rights and the Ontological Security of States through the Application of Anthony Giddens’s Structuration Theory
-
-Amirreza Hojati, Mehdi Zakerian, Keyhan Barzegar · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.379 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/379/356
 
 Abstract unavailable.
 
@@ -380,16 +500,6 @@ https://jhrlp.com/index.php/jhrlp/article/download/358/296
 
 Abstract unavailable.
 
-### Legal Challenges of Automating Construction Contracts Through the Use of Blockchain and Artificial Intelligence Technologies: A Comparative Perspective on International Legal Systems
-
-Sara Abbaszade Lima, Seyed Morteza Naeemi, Mahmood Kohani Khoshkbejari · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.349 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/349/346
-
-Abstract unavailable.
-
 ### Investigating the Impact of Women’s Family Position on Their Tendency Toward Delinquency
 
 Mirza Ali Darvishi, Yaser Yahyazadeh, Bahram Dehghan · 2027-01-01 · Journal of Historical Research, Law and Policy
@@ -397,16 +507,6 @@ Mirza Ali Darvishi, Yaser Yahyazadeh, Bahram Dehghan · 2027-01-01 · Journal of
 DOI 10.61838/jhrlp.347 | openalex | License cc-by-nc
 
 https://jhrlp.com/index.php/jhrlp/article/download/347/363
-
-Abstract unavailable.
-
-### Prevention of Child Sexual Grooming in Cyberspace with Emphasis on the Capacities of the Optional Protocol to the Convention on the Rights of the Child
-
-Faranak Habibi · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.346 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/346/345
 
 Abstract unavailable.
 
@@ -437,16 +537,6 @@ Khaleel Ibrahim Jalood Al Jalood, Leila Raisi, Jaafar Naser Abdulridha, Zeynab P
 DOI 10.61838/jhrlp.338 | openalex | License cc-by-nc
 
 https://jhrlp.com/index.php/jhrlp/article/download/338/289
-
-Abstract unavailable.
-
-### Multi-Tier Dispute Resolution Clauses in Commercial Contracts with Emphasis on the Judicial Practice of England
-
-Meysam Amanatkar, Alireza Entezari Najafabadi, Mohammadreza Moeinfard · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.335 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/335/320
 
 Abstract unavailable.
 
@@ -540,26 +630,6 @@ https://jhrlp.com/index.php/jhrlp/article/download/321/368
 
 Abstract unavailable.
 
-### Explaining the Challenges and Gaps in Combating Money Laundering from the Perspective of Criminal Policy in Iran and England
-
-Ahmad Mehdipour Pirbazari, Asghar Abbasi, Mahdi Esmaeili · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.318 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/318/264
-
-Abstract unavailable.
-
-### Contractual Equity as a Remedial Instrument in Dispute Resolution: A Comparative Approach between Iran and England
-
-Zahra Kamali Dehghan, Hossein Shafiei Fini, Alireza Salehifar · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.316 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/316/299
-
-Abstract unavailable.
-
 ### Retention of Title Clause with Reference to Juristic Opinions and Iranian Positive Law
 
 Mohammad Reza Rostami, Seyed Mehdi Salehi, Reza Nikkhah Sarnaghi · 2027-01-01 · Journal of Historical Research, Law and Policy
@@ -600,16 +670,6 @@ https://jhrlp.com/index.php/jhrlp/article/download/306/249
 
 Abstract unavailable.
 
-### Factors Shaping the Personality of Reza Khan as a Psychological Construct Influencing His Rise to Power
-
-Hamid Manavi, Mohammad Taqi Latifi Shirdar · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.305 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/305/247
-
-Abstract unavailable.
-
 ### The Role of Think Tanks in U.S. Foreign Policy After September 11
 
 Mohammad Qasim Erfani, Reza Jallali, Sayed Ali Tabatabaie Panah, Ardeshir Sannaie · 2027-01-01 · Journal of Historical Research, Law and Policy
@@ -640,26 +700,6 @@ https://jhrlp.com/index.php/jhrlp/article/download/294/297
 
 Abstract unavailable.
 
-### Protection of Palestinian Children in Armed Conflicts after 7 October 2023 from the Perspective of International Human Rights Law and International Humanitarian Law
-
-Maryam Valadkhani, Fariba Moshirpoor, Ahmad Reza Tohidi · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.293 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/293/248
-
-Abstract unavailable.
-
-### State Nationalism and the Reproduction of Political Authority during the First Pahlavi Era: An Analysis within the Framework of the Authoritarian Modern State
-
-Sanaz Bakefi, Mirebrahim Seddigh, Mohammad Tohidfam, Ali Ashraf Nazari · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.290 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/290/242
-
-Abstract unavailable.
-
 ### The Role of Social Media in Shaping Public Opinion and Its Impact on Criminal Policy in Iran and Afghanistan
 
 Ali Danesh Bakhteari, Abbas Tadayyon, Mahdi Esmaeili · 2027-01-01 · Journal of Historical Research, Law and Policy
@@ -677,36 +717,6 @@ Amirmohammad Dehpyazi, Ghasem Torabi, Alireza Rezaei · 2027-01-01 · Journal of
 DOI 10.61838/jhrlp.262 | openalex | License cc-by-nc
 
 https://jhrlp.com/index.php/jhrlp/article/download/262/250
-
-Abstract unavailable.
-
-### Transformation in the Hegemonic Logic of U.S. Foreign Policy in the Persian Gulf: From the Unipolar Order to Multipolar Challenges (1990–2021)
-
-Hassan Deilamipour, Mohammad Ali Khosravi, Hossein Karimifard · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.261 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/261/219
-
-Abstract unavailable.
-
-### Analysis of the Differences in Criminal Liability of Physicians in Cosmetic Surgery Compared to Other Types of Surgery
-
-Jamshid Mousavi, Mahdi Forouzesh, Parviz Mohammadnejad, Amin Golriz · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.252 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/252/214
-
-Abstract unavailable.
-
-### Rethinking the Concept of Sovereignty in Light of the Responsibility to Protect Principle
-
-Fathollah Rahimi, Ali Akbar Gorji Azandriani, Samaneh Rahmatifar, Alireza Habibi · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.249 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/249/282
 
 Abstract unavailable.
 
@@ -737,16 +747,6 @@ Siamak Jedii Rahim Bigloo, Yaser Yahyazadeh, Hossein Hajitabar, Mehdi Esmaeili �
 DOI 10.61838/jhrlp.233 | openalex | License cc-by-nc
 
 https://jhrlp.com/index.php/jhrlp/article/download/233/257
-
-Abstract unavailable.
-
-### Comparative Analysis of the Jurisprudential Effects of Gender Reassignment in Imami and Hanafi Jurisprudence and Its Reflection in Iranian Law
-
-Farideh Vakili, سعید شریعتی فرانی, Seyed Mehdi Jalali · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.226 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/226/272
 
 Abstract unavailable.
 
@@ -797,16 +797,6 @@ Farideh Khalilpour Qopuz, Yaghoob Pourjamal, Saeid Hassanzadeh Delgosha · 2027-
 DOI 10.61838/jhrlp.209 | openalex | License cc-by-nc
 
 https://jhrlp.com/index.php/jhrlp/article/download/209/366
-
-Abstract unavailable.
-
-### External Causes and Factors of the Rise, Decline, and Transformation of Leftist Discourse in Iran, 1941–1953
-
-Mohammad Javad Maleki, Ali Akbar Amini, Yaser Kahrazeh · 2027-01-01 · Journal of Historical Research, Law and Policy
-
-DOI 10.61838/jhrlp.205 | openalex | License cc-by-nc
-
-https://jhrlp.com/index.php/jhrlp/article/download/205/271
 
 Abstract unavailable.
 
@@ -957,6 +947,16 @@ Abstract unavailable.
 DOI 10.21608/aakj.2026.423769.2228 | openalex | License cc-by-nc
 
 https://doi.org/10.21608/aakj.2026.423769.2228
+
+Abstract unavailable.
+
+### Constant Electric Field Implies Electroneutrality, but Electroneutrality Does Not Imply a Constant Electric Field
+
+Ankur Gupta · 2027-01-01 · Chemical Engineering Education
+
+DOI 10.18260/2-1-370.660-142133 | openalex | License cc-by-nc-nd
+
+https://arxiv.org/pdf/2605.00928
 
 Abstract unavailable.
 

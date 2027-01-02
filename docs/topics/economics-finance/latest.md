@@ -1,5 +1,35 @@
 # Economics Finance
 
+### Winning Probability Prediction in the FIFA ASEAN Cup 2026 Premier Division Using Naïve Bayes
+
+Mohamad Iqbal Ulumando · 2027-01-02 · Perfect: Journal of Smart Algorithms
+
+DOI 10.62671/perfect.v4i1.337 | openalex | License cc-by-nc
+
+https://journal.dcircle.org/index.php/perfect/article/download/337/260
+
+Abstract unavailable.
+
+### Championship Probability Prediction in the FIFA ASEAN Cup 2026 Challenge Division Using Logistic Regression
+
+Mohamad Iqbal Ulumando · 2027-01-02 · Perfect: Journal of Smart Algorithms
+
+DOI 10.62671/perfect.v4i1.336 | openalex | License cc-by-nc
+
+https://journal.dcircle.org/index.php/perfect/article/download/336/258
+
+Abstract unavailable.
+
+### BUXORO VILOYATIDA RO'YXATGA OLINGAN VA BAHOLANGAN ISHSIZLIK O'RTASIDAGI TAFOVUT
+
+Temurbek Baxodirovich Salimov · 2027-01-02 · Zenodo (CERN European Organization for Nuclear Research)
+
+DOI 10.5281/zenodo.25794380 | openalex | License cc-by
+
+https://zenodo.org/records/25794381/files/BUXORO-VILOYATIDA-ROYXATGA-OLINGAN-VA-BAHOLANGAN-ISHSIZLIK-ORTASIDAGI-TAFOVUT.pdf
+
+Maqolada Buxoro viloyatida mahalliy mehnat organlarida rasman ro'yxatga olingan ishsizlar soni bilan statistik baholangan ishsizlar soni o'rtasidagi tafovut 2010–2025 yillar uchun rasmiy ma'lumotlar asosida tahlil qilingan. Ro'yxatga olinganlarning baholangan ishsizlar sonidagi ulushi (qamrov koeffitsiyenti) hisoblanib, respublika va boshqa hududlar bilan solishtirilgan. 2024 yilda viloyatda taxminan 45,1 ming ishsizdan atigi 2 909 kishi (6,5 %) ro'yxatga olingan; bu ko'rsatkich 14 hudud orasida eng yuqori bo'lsa-da, ishsizlarning 93 foizdan ortig'i davlat bandlik xizmatlari hisobidan tashqarida qolmoqda. Shu davrda viloyatda bandlik darajasi 2010 yildagi 74,5 foizdan 2021–2022 yillarda 67,2 foizgacha pasayib, 2025 yilda 70,8 foizga qayta ko'tarilgan. Hududlararo panel ma'lumotlarida (2021–2024) qamrov koeffitsiyenti kambag'allik darajasi bilan ijobiy bog'liq (r = 0,44). Natijalar ishsizlarni hisobga olish tizimini kengaytirish va ro'yxat ma'lumotlarini tanlama tadqiqotlar bilan muvofiqlashtirish zarurligini ko'rsatadi.
+
 ### Balanced Risk Assessment and Management in Development of Hard-To-Recover Reserves Using Example of Heavy Oil
 
 Т. В. Семенова, I. O. Sokolov, Л. В. Медведева, Elena Katysheva · 2027-01-01 · International Journal of Engineering
@@ -26,7 +56,7 @@ Timothy Klassen · 2027-01-01 · Wilmott
 
 DOI 10.54946/wilm.12297 | openalex | License unknown
 
-https://doi.org/10.2139/ssrn.2725700
+https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7834081
 
 Abstract unavailable.
 
@@ -66,7 +96,7 @@ Maulana Fajri · 2027-01-01 · Journal of Economics and Business
 
 DOI unavailable | openalex | License cc-by
 
-https://ojs.merivamedia.com/zakatuna/article/view/62
+https://ojs.merivamedia.com/zakatuna/article/download/62/30
 
 This study aims to analyse the opportunities, threats and challenges faced by Indonesia in international trade with Asian countries, with China as the primary focus of the study due to its position as Indonesia’s largest trading and investment partner in the region. The study employs a qualitative descriptive method using a library research approach, supported by secondary data from the Central Statistics Agency (BPS) and the Ministry of Trade of the Republic of Indonesia for the period 2024–2026. The research findings indicate that Indonesia–China trade relations present significant opportunities through the expansion of export markets for nickel and iron and steel downstream products, increased foreign direct investment (FDI) in the mineral processing and electric vehicle battery industries, and the utilisation of the ASEAN–China Free Trade Area (ACFTA) and Regional Comprehensive Economic Partnership (RCEP) schemes. However, these relations also face various challenges, such as increasing dependence on imports of raw materials and capital goods, a non-oil and gas trade deficit, reliance on foreign technology and capital, uncertainty regarding investment policy, and risks to…
 
@@ -76,7 +106,7 @@ Puja Maha Fatekha, Fitri Kurniawati · 2027-01-01 · Journal of Economics and Bu
 
 DOI unavailable | openalex | License cc-by
 
-https://ojs.merivamedia.com/zakatuna/article/view/64
+https://ojs.merivamedia.com/zakatuna/article/download/64/31
 
 This study aims to analyze the impact of global monetary policy, specifically changes in the Fed Funds Rate (FFR) by the Federal Reserve, on the stability of the Indonesian Rupiah (IDR/USD) exchange rate, inflation, and Indonesia's foreign exchange reserves in the era of global uncertainty for the 2020–2026 period. Utilizing a quantitative approach with the Vector Autoregression (VAR) method, Granger causality test, and Forecast Error Variance Decomposition (FEVD), this research simultaneously integrates the Quantity Theory of Money, Keynesian Theory of Money Demand, and the Mundell-Fleming Model. The empirical results indicate that FFR shocks have a significant impact and rapid transmission on Rupiah volatility in the short term, mediated by capital outflows. Through FEVD analysis, The Fed's policy contributes a persistent volatility to Indonesia's foreign exchange reserves due to market intervention measures by Bank Indonesia. Furthermore, the Granger causality test confirms a strong one-way relationship running from the FFR to domestic macroeconomic indicators. Policy recommendations emphasize the importance of Bank Indonesia's policy mix through the optimization of Islamic…
 
@@ -210,6 +240,16 @@ https://journals.cpsa.lt/ts/article/download/46/52
 
 Abstract unavailable.
 
+### Diplomasi Kazandırır mı? Türk Lider Ziyaretleri ile İhracat Arasındaki İlişki
+
+Abdüssamet Pulat, Mustafa Şeyhmus Küpeli · 2027-01-01 · Uluslararası İlişkiler ve Politika Dergisi
+
+DOI 10.62334/ulipod.2051843 | openalex | License cc-by-nc
+
+https://doi.org/10.62334/ulipod.2051843
+
+Abstract unavailable.
+
 ### Economic Analysis of Negotiation as a Method of Dispute Resolution in Commercial Contracts, with Emphasis on Contractual Liability
 
 Morteza Ali Daei Ahmadi, Vahid Ghasemi Ahd, Seyed Vahid Lajevardi · 2027-01-01 · Legal Studies in Digital Age
@@ -300,6 +340,16 @@ https://www.fesc.edu.co/Revistas/OJS/index.php/mundofesc/article/download/2337/1
 
 Abstract unavailable.
 
+### أثر المناطق اللوجستية على تحقيق التنمية المستدامة بالمدن الصناعية
+
+محمد اسماعيل صادق هيكل, هشام محمود هلال, أمیر محمد موسى السمان · 2027-01-01 · AIN Journal
+
+DOI 10.59660/53132 | openalex | License unknown
+
+https://doi.org/10.59660/53132
+
+Abstract unavailable.
+
 ### Balancing Risk and Efficiency: Optimal Capital Adequacy Insights for Vietnam’s Banking Sector Using Two-Stage DEA
 
 Unknown authors · 2027-01-01 · Review of Integrative Business and Economics Research
@@ -359,6 +409,16 @@ DOI 10.5705/ss.202022.0397 | openalex | License unknown
 https://doi.org/10.5705/ss.202022.0397
 
 Abstract unavailable.
+
+### Modern Management Mechanisms for the Financial Support of Small and Medium-Sized Businesses
+
+Shakhlo Abdujabbarova · 2027-01-01 · Journal of Interdisciplinary Human Studies
+
+DOI 10.57033/mijournals-2026-12-0435 | openalex | License cc-by
+
+https://doi.org/10.57033/mijournals-2026-12-0435
+
+The paper analyses in depth the transition of Uzbekistan’s system of financial support for small and medium-sized businesses (SMEs) from one-off budget subsidies to management mechanisms that are based on market principles, digitalised and oriented towards results. It examines the conceptual approaches envisaged for 2026–2030 and the management effectiveness of the guarantee, interest compensation, grant and collateral-free microcredit instruments of the “Continuous Support for Small Business” programme, the principles of balancing risks, and practical proposals.
 
 ### Financial Toxicity and Drug-Related Problems on Quality of Life in Cancer Care
 
@@ -430,15 +490,15 @@ https://www.americaspg.com/article/4521/pdf/stream
 
 Procurement teams often rank destination markets using a single published tariff average. Whether that ordering survives a change of measurement is a practical question for business intelligence. We audit the 2025 World Tariff Profiles, retaining 101 economies with matching 2024 most-favoured-nation (MFN) applied tariffs, reported trade-weighted tariffs, and 2023 import totals. A reproducible screen compares simple and trade-weighted averages, ranking changes, duty-free subheading shares, and the share of subheadings facing duties above 15%. The median simple average is 7.5% and the median trade-weighted average is 6.9%; the within-economy weighted-minus-simple median is −0.6 percentage points. Thirty-five economies differ by at least two points. With ties retained at each top-25 cutoff, 28 economies qualify under the simple rate and 26 under the weighted rate, but only 20 qualify under both. Türkiye falls from 17.3% to 7.0%, whereas Dominica rises from 10.7% to 15.9%. Disagreement persists among larger import markets: 13 of 31 economies with at least US$50 billion in 2023 imports have a gap of two points or more. A layered dashboard should therefore trigger product-level…
 
-### BUXORO VILOYATIDA RO'YXATGA OLINGAN VA BAHOLANGAN ISHSIZLIK O'RTASIDAGI TAFOVUT
+### An Exact Configuration-LP Integrality Gap of Three for Restricted Max-Min Fair Allocation, with Sharp Topological and Local-Receipt Obstructions
 
-Temurbek Baxodirovich Salimov · 2027-01-01 · Zenodo (CERN European Organization for Nuclear Research)
+Jing Qian · 2027-01-01 · Hexagon
 
-DOI 10.5281/zenodo.25788780 | openalex | License cc-by
+DOI 10.5281/zenodo.25840462 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25788780
+https://hexagonmath.org/pdf/2612.13437
 
-Maqolada Buxoro viloyatida mahalliy mehnat organlarida rasman ro'yxatga olingan ishsizlar soni bilan statistik baholangan ishsizlar soni o'rtasidagi tafovut 2010–2025 yillar uchun rasmiy ma'lumotlar asosida tahlil qilingan. Ro'yxatga olinganlarning baholangan ishsizlar sonidagi ulushi (qamrov koeffitsiyenti) hisoblanib, respublika va boshqa hududlar bilan solishtirilgan. 2024 yilda viloyatda taxminan 45,1 ming ishsizdan atigi 2 909 kishi (6,5 %) ro'yxatga olingan; bu ko'rsatkich 14 hudud orasida eng yuqori bo'lsa-da, ishsizlarning 93 foizdan ortig'i davlat bandlik xizmatlari hisobidan tashqarida qolmoqda. Shu davrda viloyatda bandlik darajasi 2010 yildagi 74,5 foizdan 2021–2022 yillarda 67,2 foizgacha pasayib, 2025 yilda 70,8 foizga qayta ko'tarilgan. Hududlararo panel ma'lumotlarida (2021–2024) qamrov koeffitsiyenti kambag'allik darajasi bilan ijobiy bog'liq (r = 0,44). Natijalar ishsizlarni hisobga olish tizimini kengaytirish va ro'yxat ma'lumotlarini tanlama tadqiqotlar bilan muvofiqlashtirish zarurligini ko'rsatadi.
+We prove unconditionally that for every finite instance of the restricted max-min fair allocation problem (the Santa Claus problem) with nonnegative item values, the integrality gap of the Bansal–Sviridenko configuration linear program is at most 3. This improves upon Boehmer and Huang's 3.4 (November 2026), Correia's Lean-verified 13/4 = 3.25 (December 2026), and our earlier multi-phase preprint bounds of 3.127436 and 3.124346 (hexagon:2612.12592, doi:10.5281/zenodo.25834681), while radically simplifying the proof: a single exact-value phase (p_i = u_i) coupled to an elementary, computer-free exact half-rate packing theorem (P + 2A + Z ≤ 2η(G)) closes the bound at 3 directly without elevated pricing phases or auxiliary spectral bounds. We also map the exact landscape below 3: (1) the first configuration-LP-feasible separation of the Aharoni–Haxell criterion η(G[Q]) ≥ |Q| on the full labelled minimal-bundle graph (gap 1), defeating the residual thin budget η(G_thin) = N/2 + L 2η) and 9-vertex (zero-weight-pair (4/3)Z = 56/27 &gt; 2η) counterexamples; and (4) exact sub-3 bounds in structured regimes (Gap ≤ 2 without fat items or with all thin ≥ 1/2; Gap ≤ 3 - 1/(k-1) on [1/k,…
 
 ### The Joule Protocol (v1.0): An Open-Source Thermodynamic Monetary System
 
@@ -446,7 +506,7 @@ Maqolada Buxoro viloyatida mahalliy mehnat organlarida rasman ro'yxatga olingan 
 
 DOI 10.5281/zenodo.25776968 | openalex | License cc-by
 
-https://doi.org/10.5281/zenodo.25776968
+https://zenodo.org/records/25776969/files/The_Joule_Protocol_v1.0.pdf
 
 For two centuries, monetary theory has oscillated between two fundamentally opposed doctrines: the Currency School, which seeks to constrain money creation through artificial supply restrictions to simulate scarcity and prevent inflation, and the Banking School, which insists credit must expand elastically in response to the demands of real economic activity. Yet neither offers a sufficient account of systemic financial instability. Both frameworks underestimate the capacity of non-bank institutions and shadow banking networks to create credit independently of conventional monetary aggregates and traditional banking balance sheets. Through bills of exchange, repo chains, collateral rehypothecation, and synthetic financial instruments, financial obligations can proliferate far beyond the apparent boundaries of the regulated perimeter whenever base money is either artificially rigid or privately hoardable with positive risk-free carry. Simultaneously, the prospective emergence of Artificial Superintelligence (ASI), high-efficiency solar conversion, and controlled nuclear fusion disrupts both wage-based income distribution and the pre-industrial premise of energy scarcity, raising…
 
@@ -570,6 +630,16 @@ https://journal.lembagakita.com/emt/article/download/8491/5350
 
 This research was conducted to determine and analyze the influence of liquidity risk (LDR), credit risk (NPL), and the Economic Policy Uncertainty (EPU) Index on profitability (ROA), mediated by banking operational efficiency (BOPO). The research focuses on the Foreign-Owned Private Banking Sector listed under the Financial Services Authority (OJK) during the 2020–2024 period. The analytical techniques include descriptive statistical analysis, panel data regression. Hypothesis testing was performed through the F-test, t-test, and coefficient of determination. The results partially indicate that liquidity risk does not have a significant effect on profitability, with a probability value of 0,0587 (p &gt; Sig 0,05). Conversely, credit risk and the Economic Policy Uncertainty Index are found to significantly influence profitability, with probability values of 0,0310 and 0,0003, respectively (p Sig 0,05). In contrast, credit risk and the Economic Policy Uncertainty Index significantly affect operational efficiency, with probability values of 0,0420 and 0,0020, respectively (p &lt; Sig 0,05). Simultaneously, all independent variables exert a significant influence on profitability, with a…
 
+### فعالية بعض أدوات السياسة المالية في تحفيز مؤشرات التنمية البشرية في البلدان الريعية العراق حالة دراسية للمدة 2004 - 2023.
+
+كوفان طه عبدالله, خليل غازي حسن · 2027-01-01 · Dirāsāt iqlīmiyyaẗ
+
+DOI 10.33899/rsj.v21i71.64457 | openalex | License cc-by
+
+https://doi.org/10.33899/rsj.v21i71.64457
+
+فكرة البحث: يبحث هذا البحث في فعالية أدوات السياسة المالية في تعزيز التنمية البشرية في الاقتصادات الريعية، مستخدمًا العراق كحالة دراسية للفترة 2004–2023. الهدف: يهدف البحث إلى دراسة العلاقة بين أدوات السياسة المالية ومؤشر التنمية البشرية (HDI)، وتقييم مدى مساهمة الإيرادات العامة والإنفاق والديون في التنمية البشرية. المنهج: يعتمد البحث على نهج وصفية-تحليلية وكمية. ويحلل اتجاهات السياسة المالية ومؤشر التنمية البشرية في العراق، ويقوم بتقدير نموذج التباطؤ الموزع الذاتي الارتجاعي (ARDL) باستخدام برنامج EViews 13، استنادًا إلى اختبارات الجذر الوحدوي. النتائج: تكشف النتائج أن جميع المتغيرات التفسيرية ذات دلالة إحصائية على المدى القصير. أما على المدى الطويل، فتؤثر الإيرادات والنفقات العامة تأثيرًا كبيرًا على مؤشر التنمية البشرية، في حين لا يكون للديون العامة أي تأثير ذي دلالة إحصائية. وتتعاكس آثار الإيرادات والنفقات بين الفترتين، حيث تتعارض النتائج قصيرة المدى مع النظرية الاقتصادية. ومع ذلك، فإن المعاملات المُقدَّرة صغيرة جدًّا، مما يشير إلى مساهمة محدودة للسياسة المالية في التنمية البشرية. الاستنتاج: تعكس الفعالية المحدودة للسياسة المالية الخصائص الهيكلية لاقتصاد العراق القائم على الريع، ولا سيما اعتماده على عائدات النفط وهيمنة النفقات التشغيلية على نفقات الاستثمار، مما يحد من مساهمة…
+
 ### Geographic Variation in Healthcare Expenditure Across 246 Districts in Korea: Warranted or Unwarranted?
 
 Sanghyun Cho, Haibin Bai, Jin Hwan Kim, Youngs Chang, Jin Yong Lee, Jin-Seok Lee · 2027-01-01 · Journal of Korean Medical Science
@@ -650,6 +720,26 @@ https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_EE_85626/TSP_EE_856
 
 Abstract unavailable.
 
+### Do Green Taxes Work? Evidence and Public Policy Lessons from International Carbon Pricing
+
+Barrak Ghanim Algharabali · 2027-01-01 · International Journal of Energy Economics and Policy
+
+DOI 10.32479/ijeep.25222 | openalex | License cc-by
+
+https://doi.org/10.32479/ijeep.25222
+
+Green taxes have become an important policy tool for addressing climate change and other environmental problems by incorporating the social costs of pollution into economic decisions. This paper reviews the theoretical foundations and empirical evidence on green taxation, with particular attention to carbon and energy taxes. Drawing on systematic reviews, empirical studies, and international experiences, it examines whether green taxes reduce emissions and why their effects differ across countries and policy settings. Overall, the evidence suggests that green taxes and other forms of carbon pricing can reduce emissions, although their effectiveness varies considerably. Outcomes depend on tax rates, policy coverage, exemptions, policy stability, revenue use, and the availability of cleaner alternatives. The literature also highlights challenges related to income distribution, political acceptance, competitiveness, carbon leakage, and administrative capacity. Revenue recycling and gradual implementation can help address some of these concerns, while extensive exemptions may weaken environmental incentives. Important research gaps remain regarding developing and emerging economies,…
+
+### Environmental Impact Assessment and Sustainable Development in Selected SADC Countries: Evidence from a Two-Way Fixed Effects Approach
+
+Simion Matsvai · 2027-01-01 · International Journal of Energy Economics and Policy
+
+DOI 10.32479/ijeep.25001 | openalex | License cc-by
+
+https://doi.org/10.32479/ijeep.25001
+
+This study investigated the impact of Environmental Impact Assessment (EIA) on Sustainable Development in selected SADC countries for the period 2010 to 2023. Following recent empirical literature, sustainable development was narrowed to SDG 12 (sustainable consumption and production) effectively measured by material footprint and EIA to regulatory quality. Against the backdrop of global efforts towards achieving Sustainable Development Goals (specific to this study SDG12- Sustainable Consumption and Production), the study used panel data to analyze the statistical relationship between the Environmental Impact Assessment proxied to Regulatory Quality (RQ) and Sustainable development proxied to Material Footprint (MF) for SDG12. The study also sought to examine the effect of Corruption Control (CC) on sustainable development (SCP). Diagnostic tests confirmed the presence of heteroskedasticity and autocorrelation, which were subsequently corrected using Heteroskedasticity and Autocorrelation Consistent (HAC) standard errors in a fixed effects model. The findings reveal that regulatory quality has a positive and statistically significant relationship with sustainable development…
+
 ### Innovación docente y del aprendizaje en la ciencia económica tras la síntesis neoclásica y ante la inteligencia artificial
 
 Antonio Sánchez‐Bayón · 2027-01-01 · Semestre Económico
@@ -659,6 +749,16 @@ DOI 10.26867/se.2027.v16.401 | openalex | License cc-by
 https://semestreeconomico.unap.edu.pe/index.php/revista/article/download/401/416
 
 Esta revisión de los fundamentos económicos sirve para ofrecer respuesta a una serie de paradojas interconectadas que envuelven el declive de la síntesis neoclásica y preparan ante la incertidumbre de la postglobalización y el avance de la inteligencia artificial. Para su análisis se recurre a una comparación de marcos teóricos y metodológicos entre las escuelas de la síntesis neoclásica y su alternativa. Como resultado, no sólo se sabrá cómo resolver las citadas paradojas (de la prosperidad, de la ciencia económica y de la singularidad), sino también cómo superar el cuasi-monopolio educativo y profesional de la síntesis neoclásica a la vez que se capacita en el correcto manejo de la inteligencia artificial y su integración en el aula y preparación para el trabajo
+
+### التحول نحو الاقتصاد الدائري ودوره في تحقيق أهداف التنمية المستدامة في مصر The Transition Toward a Circular Economy and Its Contribution to Achieving the Sustainable Development Goals: Evidence from Egypt
+
+ثريا محمد عبد النبي جاد · 2027-01-01 · مجلة البحوث المالیة والتجاریة
+
+DOI 10.21608/jsst.2026.557116.2424 | openalex | License cc-by-nc
+
+https://doi.org/10.21608/jsst.2026.557116.2424
+
+Abstract unavailable.
 
 ### دور الإنفاق العام في تعزيز ريادة الأعمال مع الإشارة إلى مصر
 
@@ -880,122 +980,22 @@ https://www.scielo.br/j/rcf/a/QjFy9QbBvZrnKTkKwg7pCGc/?lang=en&amp;format=pdf
 
 This paper investigates the relationship between investor sentiment, short-termism, and the cost of debt in the Brazilian capital market. Specifically, it examines whether investor sentiment amplifies the impact of short-termism on debt costs and whether short-term-oriented firms can effectively reduce financing costs by exploiting optimistic market conditions. The study addresses a gap in the literature by exploring how investor sentiment interacts with short-termism in shaping corporate financing behavior, particularly in emerging markets characterized by weaker governance and limited information quality. By highlighting the limited role of sentiment and the importance of investment horizon in debt pricing, this study contributes to the behavioral corporate finance literature and offers empirical evidence from a market context often overlooked in global studies. The findings suggest that prioritizing long-term fundamentals over sentiment-driven strategies helps firms lower borrowing costs. This has implications for managers, investors, and policymakers seeking to foster financial stability and sustainable value creation through governance aligned with long-term strategic…
 
-### Ecosystem Banking: Redefining Banking Services in an Interconnected World
+### The role of ecological sustainability in professional team sports: an analysis of spectators' willingness to pay for a CO2-levy in the German ice hockey league
 
-Ragib Mammadli · 2026-12-31 · Journal of Business Sectors
+Peter Ehnold, Andreas Gohritz · 2027-01-01 · Sport, Business and Management: An International Journal
 
-DOI 10.62222/pefm4824 | openalex | License cc-by
+DOI 10.1108/sbm-03-2026-0080 | openalex | License cc-by
 
-https://www.jobsjournal.eu/_files/ugd/a7cf91_28c93670d8cc4462b13f8750a1b3b6e9.pdf
+https://doi.org/10.1108/sbm-03-2026-0080
 
-Research background: The rapid digital transformation of the banking industry is accelerating the emergence of ecosystem banking as a new strategic paradigm in global finance. Technologies such as fintech, artificial intelligence (AI), open banking, and application programming interfaces (APIs) have transformed traditional banks into interconnected digital platforms. Furthermore, growing customer demand for fast, personalised, and integrated mobile banking services, together with evolving regulatory policies, is further increasing the importance of the ecosystem banking model. Purpose of the article: This study aims to identify the main drivers of banking ecosystem development and assess their effects on competitiveness, operational efficiency, profitability, innovation, and customer satisfaction in the banking sector. It also analyses differences among banking ecosystem models in Europe, Asia, and North America. Methods: The study adopts a mixed-methods approach combining quantitative and qualitative methods. Descriptive statistics and multiple regression models are used to analyse the relationship between ecosystem integration and bank performance indicators. The empirical…
+Purpose Professional sports leagues increasingly address environmental impacts, but the high upfront investment costs associated with sustainability measures pose challenges for clubs. Involving spectators in covering these costs is one possible solution. This study examines ice hockey spectators' willingness to pay (WTP) for a CO2-levy and its influencing factors. Design/methodology/approach An online survey was conducted among spectators of all 15 German Ice Hockey League (DEL) clubs. Only questionnaires with complete data for all variables included in the analyses were retained, resulting in a final sample of n = 9,270. Spectator preferences and WTP were analysed using adaptive choice-based conjoint analysis (ACBC). Logistic and linear regressions examined influencing factors. Findings About half of spectators are willing to pay at least 2 € for a CO2-levy, with an average WTP of 10.10 € among those willing to pay. Socio-demographic characteristics (age, gender, education, income) and spectator-related factors (team identification, motives) influence WTP, though effect sizes are generally small. Practical implications The results show that ecological sustainability is relevant…
 
-### Overeducation and Earnings in Croatia: Evidence from PIAAC
+### Stability of Linear Models Under Temporal Aggregation
 
-Marija Bečić · 2026-12-31 · Drustvena istrazivanja
+Stoyan V. Stoyanov · 2026-12-31 · arXiv
 
-DOI 10.5559/di.34.4.03 | openalex | License cc-by-nc
+DOI 10.1017/s0266466625100261 | arxiv | License unknown
 
-https://hrcak.srce.hr/file/497859
-
-Abstract unavailable.
-
-### Analyzing Farmers' Awareness and Perceptions of Digital Financial Services (DFS): A Step Towards Digital Agricultural Financing
-
-Marcus Olaitan Ogunfolaju, Tijani Abdulhamid Ahmed, Ebenezer Ayorinde Kolawole, F. O. Oyibo, A.I. Eti-Ukwu, Jones Adebola Akangbe · 2026-12-31 · International Journal of agricultural science, research and technology in extension and education systems
-
-DOI 10.71505/ijasrt.2025.1211332 | openalex | License cc-by
-
-https://doi.org/10.71505/ijasrt.2025.1211332
-
-Digital Financial Services (DFS) have the potential to revolutionize access to financial resources for smallholder farmers in Nigeria, thereby improving financial inclusion. This study examined farmers’ awareness, perceptions, and use of Digital Financial Services (DFS) as a pathway toward strengthening digital agricultural financing in North-Central Nigeria. Specifically, the study identified the types of DFS available to farmers, assessed their awareness of these services, analyzed farmers’ perceptions of DFS, and examined the determinants of their perception. A multistage sampling procedure was used to select respondents, and data were analyzed using descriptive statistics and multiple linear regression. Findings revealed varying levels of awareness across DFS types. Agent banking services recorded the highest awareness (61.8%), while mobile-based microloan services had the lowest (21.4%). In terms of usage, POS (90.4%) and ATMs (90.3%) were the most widely used, whereas e-wallet adoption remained relatively low (43.8%). Perception analysis showed that most farmers viewed DFS as easy to use, beneficial for farm financial management, and capable of improving convenience and…
-
-### Consumer Behavior Characteristics and Cultural Aspects in Marketing Israel’s Public Housing
-
-Amihay Magar · 2026-12-31 · CROSS-CULTURAL MANAGEMENT JOURNAL
-
-DOI 10.70147/c28117132 | openalex | License unknown
-
-https://seaopenresearch.eu/Journals/articles/CMJ2026_I2_1.pdf
+https://arxiv.org/abs/2612.50470v1
 
 Abstract unavailable.
-
-### Capacity Utilization: The Forgotten Secret in Trading Out Poverty
-
-XN Iraki · 2026-12-31 · DBA Africa Management Review
-
-DOI 10.66563/wy42y036 | openalex | License cc-by-nc
-
-https://uonjournals.uonbi.ac.ke/index.php/DBAAMR/article/download/4236/2978
-
-Abstract unavailable.
-
-### Term at Risk Estimation: Results for the Philippines
-
-Justin Raymond Eloriaga · 2026-12-31 · Asia-Pacific social science review
-
-DOI 10.59588/2350-8329.1628 | openalex | License unknown
-
-https://animorepository.dlsu.edu.ph/cgi/viewcontent.cgi?article=1628&amp;context=apssr
-
-Abstract unavailable.
-
-### Strategic conditions for the development of civil aviation in Poland
-
-Dariusz Bogusz, Grzegorz Brychczyński · 2026-12-31 · Scientific Journal of Safety and Logistics
-
-DOI 10.5281/zenodo.21444732 | openalex | License cc-by-nc-nd
-
-https://www.sjsl.net/index.php/journal/article/view/73
-
-Abstract unavailable.
-
-### OʻZBEKISTONDA YASHIL SUGʻURTA MAHSULOTLARINI RIVOJLANTIRISHNING NAZARIY VA AMALIY ASOSLARI
-
-Raxim Kadirov · 2026-12-31 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.18308463 | openalex | License cc-by
-
-https://zenodo.org/records/18308464/files/R.Kadirov+-+MPK+-+2025,+%E2%84%962+-+352-357+b..pdf
-
-Ushbu maqolada O‘zbekistonda ESG tamoyillari asosida yashil sug‘urta mahsulotlarini rivojlantirishning nazariy va amaliy asoslari tadqiq etilgan. Tadqiqotda yashil sug‘urta mahsulotlarining mazmuni, ularning sug‘urta bozoridagi o‘rni hamda ekologik va iqlimoiy risklarni boshqarishdagi ahamiyati tahlil qilinadi. Xalqaro tajriba va milliy sharoitlar asosida O‘zbekistonda joriy etilishi mumkin bo‘lgan yashil sug‘urta mahsulotlari turlari va ularning kutilayotgan samaralari aniqlangan. Tadqiqot natijalari yashil sug‘urta mahsulotlarini rivojlantirish sug‘urta bozorining barqarorligi, raqobatbardoshligi va innovatsion rivojlanishini ta’minlashda muhim omil ekanini ko‘rsatadi.
-
-### XORIJIY MAMLAKATLARDA PAXTA-TO'QIMACHILIK KLASTERLARI FAOLIYATINI RIVOJLANTIRISHNING USTUVOR YO'NALISHLARI
-
-Bahodir Shodmonov · 2026-12-31 · Zenodo (CERN European Organization for Nuclear Research)
-
-DOI 10.5281/zenodo.18264860 | openalex | License cc-by
-
-https://zenodo.org/records/18264861/files/B.Shodmonov%20-%20MPK%20-%202025,%20%E2%84%962%20-%20365-373%20b._compressed.pdf
-
-Mazkur maqolada global paxta-to‘qimachilik sanoatining klaster asosida rivojlanish tendensiyalari, yetakchi mamlakatlar tajribasi hamda investitsion faoliyatning ustuvor yo‘nalishlari tahlil qilinadi. Tadqiqotning asosiy maqsadi taraqqiy etgan mamlakatlarda paxta-to‘qimachilik klasterlari orqali investitsiya jalb qilish, ishlab chiqarish samaradorligini oshirish va eksport salohiyatini mustahkamlash mexanizmlarini ilmiy asosda baholashdan iborat. Shuningdek, tadqiqot natijalari shuni ko‘rsatadiki, klasterlarga yo‘naltirilgan investitsiyalar sanoatni modernizatsiya qilish, yuqori texnologiyalarni joriy etish, ish o‘rinlari yaratish va raqobatbardosh mahsulot ishlab chiqarishni ta’minlashda muhim strategik omil hisoblanadi. Shu bilan birga, pandemiya davrida yuzaga kelgan global ta’minot zanjiri muammolari sanoatni diversifikatsiya qilish va innovatsion yondashuvlarni kuchaytirish zarurligini ko‘rsatdi.
-
-### Structural heterogeneity of European Union member states: a multivariate analysis and structural divergence index (2015–2024)
-
-Zlatko Čehulić, Rajka Hrbić · 2026-12-31 · Notitia
-
-DOI 10.32676/n.12.1.7 | openalex | License unknown
-
-https://hrcak.srce.hr/file/505015
-
-Abstract unavailable.
-
-### Firm complexity and dividend policy: evidence from corporate payout decisions
-
-Rajib Chowdhury, John A. Doukas · 2026-12-31 · Review of Corporate Finance
-
-DOI 10.1108/rcf-06-2026-0019 | openalex | License unknown
-
-http://doi.org/10.2139/ssrn.4751090
-
-Abstract unavailable.
-
-### The biological endowment curse: trade, invasive species and the erosion of comparative advantage
-
-C. Figuières · 2026-12-31 · Journal of International Economics and Management
-
-DOI 10.1108/jiem-06-2026-0138 | openalex | License cc-by
-
-https://www.emerald.com/jiem/article-pdf/doi/10.1108/JIEM-06-2026-0138/12056020/jiem-06-2026-0138en.pdf
-
-Purpose This article introduces the concept of the biological endowment curse: international trade exposes land-abundant countries to invasive alien species in proportion to their specialisation, progressively eroding the very factor endowment that generates their comparative advantage – a dynamic cost absent from received trade theory. Using a tractable log-Cobb–Douglas framework, the article establishes existence and stability of long-run endowment equilibria, derives closed-form Nash and cooperative solutions to a two-country biosecurity game and shows that both countries under-invest in inspection effort relative to the cooperative benchmark, and characterises the structure of self-enforcing international agreements, with implications for Sanitary and Phytosanitary (SPS) reform. Design/methodology/approach The article develops two discrete-time dynamic models with Cobb–Douglas endowment dynamics and logarithmic utility, a structure that yields closed-form solutions. First, a single-country model establishes existence, uniqueness and global stability of the long-run healthy endowment via a fixed-point and monotonicity argument, with comparative statics in import pressure and…
